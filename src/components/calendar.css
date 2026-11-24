@@ -1,0 +1,165 @@
+/* Semester calendar: week rows with free windows drawn as bands. */
+
+.cal {
+  --cell-h: 38px;
+  display: grid;
+  gap: 3px;
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: var(--fs-xs);
+}
+
+.cal-head,
+.cal-week {
+  display: grid;
+  grid-template-columns: 36px repeat(7, minmax(0, 1fr));
+  align-items: center;
+}
+
+.cal-head {
+  color: var(--ink-soft);
+  font-weight: var(--fw-strong);
+  text-align: center;
+}
+
+.cal-month {
+  color: var(--ink-soft);
+  font-family: var(--font-bricolage), system-ui, sans-serif;
+  font-weight: var(--fw-strong);
+}
+
+.cal-day {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: var(--cell-h);
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: var(--fw-regular);
+}
+
+button.cal-day {
+  cursor: pointer;
+}
+
+button.cal-day:hover:not([data-window]) {
+  background: var(--paper);
+}
+
+button.cal-day:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: -3px;
+  z-index: 1;
+}
+
+.cal-day[data-weekend]:not([data-window]) {
+  color: var(--ink-soft);
+}
+
+.cal-day[data-out] {
+  opacity: 0.22;
+}
+
+/* A free window: one band across its days, rounded at each end. */
+.cal-day[data-window] {
+  border-radius: 0;
+  background: var(--sunflower);
+  color: var(--board);
+  font-weight: var(--fw-strong);
+}
+
+.cal-day[data-window="start"] {
+  border-radius: var(--r-pill) 0 0 var(--r-pill);
+}
+
+.cal-day[data-window="end"] {
+  border-radius: 0 var(--r-pill) var(--r-pill) 0;
+}
+
+/* Selected: ink band, so it differs in more than hue. */
+.cal-day[data-window][data-selected] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Clashing with an exam: striped. */
+.cal-day[data-window][data-conflict] {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent 0 5px,
+    color-mix(in srgb, var(--coral) 85%, transparent) 5px 8px
+  );
+}
+
+.cal-num {
+  position: relative;
+}
+
+/* Marks sit under the number. Each kind has its own shape. */
+.cal-mark {
+  position: absolute;
+  left: 50%;
+  bottom: 3px;
+  width: 7px;
+  height: 7px;
+  translate: -50% 0;
+}
+
+.cal-exam {
+  rotate: 45deg;
+  background: var(--coral);
+  outline: 1.5px solid var(--raised);
+}
+
+.cal-excursion {
+  border: 2px solid var(--airmail-blue);
+  border-radius: var(--r-pill);
+  background: var(--raised);
+}
+
+.cal-break {
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  top: 3px;
+  height: 3px;
+  border-radius: var(--r-pill);
+  background: var(--lilac);
+}
+
+.cal-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--ink-soft);
+  font-family: var(--font-bricolage), system-ui, sans-serif;
+}
+
+.cal-key li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.cal-key i {
+  position: static;
+  translate: none;
+  flex: none;
+}
+
+.cal-key .cal-break {
+  width: 16px;
+}
+
+.cal-key-window {
+  width: 18px;
+  height: 10px;
+  border-radius: var(--r-pill);
+  background: var(--sunflower);
+}

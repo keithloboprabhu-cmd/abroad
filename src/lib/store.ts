@@ -1,0 +1,293 @@
+"use client";
+
+/**
+ * The semester store. For now it saves to this device (localStorage); the
+ * shapes match the Postgres tables so swapping in Supabase later only changes
+ * where it loads from and saves to.
+ */
+import { create } from "zustand";
+import { persist } from "zustand/middleware";
+import { CITIES } from "@/data/cities";
+import { demoSemester, type SemesterData } from "@/data/demo";
+import { rangesOverlap, weekStart, addDays } from "./dates";
+import { draftPlan, minDaysFor } from "./draftPlan";
+import type {
+  ClassMeeting,
+  DatedEvent,
+  ISODate,
+  Semester,
+  TravelWindow,
+  Trip,
+  TripStatus,
+  WishlistItem,
+} from "./model";
+import {
+  WEEKEND_SHAPES,
+  classifyWindow,
+  isValidWindow,
+  resizeWindow,
+  sortWindows,
+  weekendWindow,
+  windowDays,
+  type Suggestion,
+} from "./windows";
+
+export type WeekendLength = 2 | 3 | 4 | 5;
+
+interface State {
+  /** False until saved data has been read from the device. */
+  hydrated: boolean;
+  semester: Semester | null;
+  classes: ClassMeeting[];
+  events: DatedEvent[];
+  windows: TravelWindow[];
+  wishlist: WishlistItem[];
+  trips: Trip[];
+  /** How long a usual weekend is in this program. */
+  weekendLength: WeekendLength;
+}
+
+interface Actions {
+  setSemester: (s: Semester) => void;
+  setWeekendLength: (n: WeekendLength) => void;
+
+  addClass: (c: Omit<ClassMeeting, "id">) => void;
+  removeClass: (id: string) => void;
+  addEvent: (e: Omit<DatedEvent, "id">) => void;
+  removeEvent: (id: string) => void;
+
+  /** Adds this week's weekend as a window, or removes it if it is already there. */
+  toggleWeekend: (anyDay: ISODate) => void;
+  markAllWeekends: () => void;
+  clearWindows: () => void;
+  resizeWindow: (id: string, edge: "start" | "end", delta: number) => boolean;
+  removeWindow: (id: string) => void;
+  acceptSuggestion: (s: Suggestion) => void;
+
+  toggleWish: (cityId: string) => void;
+  moveWish: (cityId: string, direction: -1 | 1) => void;
+
+  /** Fills free windows from the wishlist, keeping anything past the idea stage. */
+  buildDraft: () => void;
+  setTripStatus: (windowId: string, status: TripStatus) => void;
+  shuffleIdeas: () => void;
+
+  loadDemo: () => void;
+  reset: () => void;
+}
+
+const EMPTY: Omit<State, "hydrated"> = {
+  semester: null,
+  classes: [],
+  events: [],
+  windows: [],
+  wishlist: [],
+  trips: [],
+  weekendLength: 3,
+};
+
+const newId = () =>
+  typeof crypto !== "undefined" && "randomUUID" in crypto
+    ? crypto.randomUUID()
+    : `id-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+
+const retype = (windows: TravelWindow[], events: DatedEvent[]) =>
+  sortWindows(windows).map((w) => ({ ...w, type: classifyWindow(w, events) }));
+
+const dropOrphans = (trips: Trip[], windows: TravelWindow[]) => {
+  const ids = new Set(windows.map((w) => w.id));
+  return trips.filter((t) => ids.has(t.windowId));
+};
+
+const rerank = (list: WishlistItem[]) => list.map((w, i) => ({ ...w, rank: i + 1 }));
+
+export const useSemester = create<State & Actions>()(
+  persist(
+    (set, get) => ({
+      hydrated: false,
+      ...EMPTY,
+
+      setSemester: (semester) =>
+        set((s) => {
+          const windows = s.windows.filter((w) => w.start >= semester.start && w.end <= semester.end);
+          const wishlist = rerank(s.wishlist.filter((w) => w.cityId !== semester.cityId));
+          return { semester, windows, wishlist, trips: dropOrphans(s.trips, windows).filter((t) => t.cityId !== semester.cityId) };
+        }),
+      setWeekendLength: (weekendLength) => set({ weekendLength }),
+
+      addClass: (c) => set((s) => ({ classes: [...s.classes, { ...c, id: newId() }] })),
+      removeClass: (id) => set((s) => ({ classes: s.classes.filter((c) => c.id !== id) })),
+      addEvent: (e) =>
+        set((s) => {
+          const events = [...s.events, { ...e, id: newId() }].sort((a, b) => (a.start < b.start ? -1 : 1));
+          return { events, windows: retype(s.windows, events) };
+        }),
+      removeEvent: (id) =>
+        set((s) => {
+          const events = s.events.filter((e) => e.id !== id);
+          return { events, windows: retype(s.windows, events) };
+        }),
+
+      toggleWeekend: (anyDay) =>
+        set((s) => {
+          if (!s.semester) return s;
+          const sat = addDays(weekStart(anyDay), 5);
+          const sun = addDays(sat, 1);
+          const hit = s.windows.find((w) => rangesOverlap(w.start, w.end, sat, sun));
+          if (hit) {
+            const windows = s.windows.filter((w) => w.id !== hit.id);
+            return { windows, trips: dropOrphans(s.trips, windows) };
+          }
+          // Try the usual shape first, then shorter ones if a neighbour is in the way.
+          for (let n = s.weekendLength; n >= 2; n--) {
+            const range = weekendWindow(anyDay, WEEKEND_SHAPES[n as WeekendLength], s.semester);
+            if (range && isValidWindow(range, s.semester, s.windows)) {
+              const w: TravelWindow = { id: newId(), ...range, type: "weekend", source: "user" };
+              return { windows: retype([...s.windows, w], s.events) };
+            }
+          }
+          return s;
+        }),
+
+      markAllWeekends: () =>
+        set((s) => {
+          if (!s.semester) return s;
+          const windows = [...s.windows];
+          for (let d = weekStart(s.semester.start); d <= s.semester.end; d = addDays(d, 7)) {
+            const sat = addDays(d, 5);
+            if (windows.some((w) => rangesOverlap(w.start, w.end, sat, addDays(sat, 1)))) continue;
+            const range = weekendWindow(d, WEEKEND_SHAPES[s.weekendLength], s.semester);
+            if (range && isValidWindow(range, s.semester, windows)) {
+              windows.push({ id: newId(), ...range, type: "weekend", source: "user" });
+            }
+          }
+          return { windows: retype(windows, s.events) };
+        }),
+
+      clearWindows: () => set({ windows: [], trips: [] }),
+
+      resizeWindow: (id, edge, delta) => {
+        const s = get();
+        const w = s.windows.find((x) => x.id === id);
+        if (!w || !s.semester) return false;
+        const next = resizeWindow(w, edge, delta, s.semester, s.windows.filter((x) => x.id !== id));
+        if (!next) return false;
+        const windows = retype(s.windows.map((x) => (x.id === id ? { ...x, ...next } : x)), s.events);
+        // A trip that no longer fits its shortened window goes back to the wishlist.
+        const home = CITIES[s.semester.cityId];
+        const trips = s.trips.filter((t) => {
+          if (t.windowId !== id || t.status !== "idea") return true;
+          const city = CITIES[t.cityId];
+          return !city || !home || windowDays(next) >= minDaysFor(home, city);
+        });
+        set({ windows, trips });
+        return true;
+      },
+
+      removeWindow: (id) =>
+        set((s) => {
+          const windows = s.windows.filter((w) => w.id !== id);
+          return { windows, trips: dropOrphans(s.trips, windows) };
+        }),
+
+      acceptSuggestion: (sug) =>
+        set((s) => {
+          if (!s.semester) return s;
+          const others = s.windows.filter((w) => w.id !== sug.stretches);
+          if (!isValidWindow(sug, s.semester, others)) return s;
+          const windows = sug.stretches
+            ? s.windows.map((w) => (w.id === sug.stretches ? { ...w, start: sug.start, end: sug.end } : w))
+            : [...s.windows, { id: newId(), start: sug.start, end: sug.end, type: sug.type, source: "suggested" as const }];
+          return { windows: retype(windows, s.events) };
+        }),
+
+      toggleWish: (cityId) =>
+        set((s) => {
+          const has = s.wishlist.some((w) => w.cityId === cityId);
+          if (has) {
+            return {
+              wishlist: rerank(s.wishlist.filter((w) => w.cityId !== cityId)),
+              trips: s.trips.filter((t) => t.cityId !== cityId || t.status !== "idea"),
+            };
+          }
+          if (!CITIES[cityId] || cityId === s.semester?.cityId) return s;
+          return { wishlist: rerank([...s.wishlist, { cityId, rank: 0 }]) };
+        }),
+
+      moveWish: (cityId, direction) =>
+        set((s) => {
+          const list = [...s.wishlist].sort((a, b) => a.rank - b.rank);
+          const i = list.findIndex((w) => w.cityId === cityId);
+          const j = i + direction;
+          if (i < 0 || j < 0 || j >= list.length) return s;
+          [list[i], list[j]] = [list[j], list[i]];
+          return { wishlist: rerank(list) };
+        }),
+
+      buildDraft: () =>
+        set((s) => {
+          const home = s.semester && CITIES[s.semester.cityId];
+          if (!home) return s;
+          const keep = s.trips.filter((t) => t.status !== "idea");
+          return { trips: draftPlan(s.windows, s.wishlist, CITIES, home, keep) };
+        }),
+
+      setTripStatus: (windowId, status) =>
+        set((s) => ({ trips: s.trips.map((t) => (t.windowId === windowId ? { ...t, status } : t)) })),
+
+      shuffleIdeas: () =>
+        set((s) => {
+          const home = s.semester && CITIES[s.semester.cityId];
+          if (!home) return s;
+          const ideas = s.trips.filter((t) => t.status === "idea");
+          if (ideas.length < 2) return s;
+          const byId = new Map(s.windows.map((w) => [w.id, w]));
+          const current = ideas.map((t) => t.cityId);
+          for (let attempt = 0; attempt < 80; attempt++) {
+            const next = [...current];
+            for (let i = next.length - 1; i > 0; i--) {
+              const j = Math.floor(Math.random() * (i + 1));
+              [next[i], next[j]] = [next[j], next[i]];
+            }
+            const changed = next.some((c, i) => c !== current[i]);
+            const fits = next.every((c, i) => {
+              const w = byId.get(ideas[i].windowId);
+              return w && windowDays(w) >= minDaysFor(home, CITIES[c]);
+            });
+            if (!changed || !fits) continue;
+            const swap = new Map(ideas.map((t, i) => [t.windowId, next[i]]));
+            return {
+              trips: s.trips.map((t) =>
+                swap.has(t.windowId) ? { ...t, cityId: swap.get(t.windowId)!, id: `${t.windowId}:${swap.get(t.windowId)}` } : t,
+              ),
+            };
+          }
+          return s;
+        }),
+
+      loadDemo: () => set({ ...EMPTY, ...(demoSemester() satisfies SemesterData), weekendLength: 3 }),
+      reset: () => set({ ...EMPTY }),
+    }),
+    {
+      name: "abroad-semester-v1",
+      skipHydration: true,
+      partialize: ({ semester, classes, events, windows, wishlist, trips, weekendLength }) => ({
+        semester,
+        classes,
+        events,
+        windows,
+        wishlist,
+        trips,
+        weekendLength,
+      }),
+      onRehydrateStorage: () => () => {
+        useSemester.setState({ hydrated: true });
+      },
+    },
+  ),
+);
+
+/** Reads saved data once on the client. Call from the top of each screen. */
+export function hydrateSemester() {
+  if (!useSemester.getState().hydrated) void useSemester.persist.rehydrate();
+}

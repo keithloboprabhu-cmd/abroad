@@ -16,7 +16,7 @@ import {
   SRGBColorSpace,
   Vector3,
 } from "three";
-import { accent, airmail, type AccentName } from "@/design/tokens";
+import { accent, airmail, arc, type AccentName } from "@/design/tokens";
 import { RELIEF } from "./ClayGlobe";
 import type { GlobeController } from "./controller";
 import { latLonToVec3 } from "./geo";
@@ -28,7 +28,8 @@ export interface PinSpec {
   lat: number;
   lon: number;
   accent: AccentName;
-  kind: "home" | "city";
+  /** "candidate" is a city you could pick but have not: a small grey dot. */
+  kind: "home" | "city" | "candidate";
   /** Done cities wear their sticker instead of a pin. */
   sticker: boolean;
   selected: boolean;
@@ -73,7 +74,11 @@ class Spring {
 function Bead({ spec, controller, reducedMotion }: { spec: PinSpec; controller: GlobeController; reducedMotion: boolean }) {
   const group = useRef<Group>(null);
   const frame = useMemo(() => surfaceFrame(spec.lat, spec.lon, 0.0012), [spec.lat, spec.lon]);
-  const material = useMemo(() => makeMatte({ color: accent[spec.accent] }), [spec.accent]);
+  const candidate = spec.kind === "candidate";
+  const material = useMemo(
+    () => makeMatte({ color: candidate ? arc.day.idea : accent[spec.accent] }),
+    [spec.accent, candidate],
+  );
   const collarMaterial = useMemo(() => makeMatte({ color: airmail.white }), []);
   useEffect(
     () => () => {
@@ -84,7 +89,7 @@ function Bead({ spec, controller, reducedMotion }: { spec: PinSpec; controller: 
   );
 
   const spring = useRef(new Spring(1, 1, 320, 15));
-  const size = spec.kind === "home" ? 0.0098 : 0.0072;
+  const size = spec.kind === "home" ? 0.0098 : candidate ? 0.0046 : 0.0072;
 
   useFrame((state, delta) => {
     const s = spring.current;

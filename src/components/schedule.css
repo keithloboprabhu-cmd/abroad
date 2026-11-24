@@ -1,0 +1,93 @@
+/* Schedule: a scrolling page of panels, two columns on wide screens. */
+
+.page {
+  position: fixed;
+  inset: 0;
+  overflow-y: auto;
+}
+
+.page .topbar {
+  position: sticky;
+  top: 0;
+  background: linear-gradient(var(--paper) 70%, transparent);
+}
+
+.page-body {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 4px max(14px, env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom))
+    max(14px, env(safe-area-inset-left));
+}
+
+.page-head {
+  max-width: 34rem;
+  margin: 8px 4px 20px;
+}
+
+.schedule-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.schedule-col {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+}
+
+.panel {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.panel-title {
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-heavy);
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+
+.add-form {
+  padding-top: 14px;
+  border-top: 2px solid var(--line);
+}
+
+.add-form .btn {
+  width: 100%;
+}
+
+.suggestions {
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.panel .window-editor,
+.panel .tools-count {
+  margin: 0;
+}
+
+.redraft {
+  justify-self: start;
+}
+
+@media (min-width: 900px) {
+  .page-body {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .schedule-grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: 20px;
+  }
+}

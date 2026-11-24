@@ -29,6 +29,33 @@
   gap: 8px;
 }
 
+.logo-link {
+  color: inherit;
+  text-decoration: none;
+  border-radius: var(--r-sm);
+}
+
+.logo-link:focus-visible,
+.topbar-link:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 4px;
+}
+
+.topbar-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: var(--r-pill);
+  background: var(--raised);
+  box-shadow: var(--shadow-pill);
+  color: var(--ink);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  text-decoration: none;
+  transition: background-color var(--dur-slow) var(--ease-out);
+}
+
 .logo {
   display: inline-flex;
   align-items: baseline;
@@ -120,6 +147,12 @@
   display: grid;
 }
 
+a.nudge-action {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
 .nudge {
   display: flex;
   align-items: center;
@@ -173,6 +206,14 @@
 
   .nudge-text {
     font-size: var(--fs-base);
+  }
+
+  /* The timeline runs along the bottom of the globe, clear of the board column. */
+  .scrub-slot {
+    position: fixed;
+    left: 28px;
+    right: calc(min(540px, 44vw) + 12px);
+    bottom: 28px;
   }
 }
 

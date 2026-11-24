@@ -1,0 +1,105 @@
+import { CITY_LIST, CITIES } from "@/data/cities";
+import type { ArcSpec } from "@/globe/Arcs";
+import { frameFor, labelSideFor } from "@/globe/geo";
+import type { GlobeLabel, Overview } from "@/globe/GlobeCanvas";
+import type { PinSpec } from "@/globe/Pins";
+import type { City, Trip, WishlistItem } from "@/lib/model";
+import { STATUS_LABEL } from "./StatusGlyph";
+
+interface Options {
+  home: City | null;
+  wishlist?: WishlistItem[];
+  trips?: Trip[];
+  /** Window whose trip is in focus. */
+  selectedWindowId?: string | null;
+  /** City in focus when there is no trip for it (e.g. picking a home base). */
+  selectedCityId?: string | null;
+  /** Show every catalog city as a small tappable dot. */
+  showCandidates?: boolean;
+  /** Number the wishlist cities. */
+  showRanks?: boolean;
+}
+
+/** Turns semester data into what the globe draws: pins, name labels, arcs and a camera framing. */
+export function buildGlobe({
+  home,
+  wishlist = [],
+  trips = [],
+  selectedWindowId = null,
+  selectedCityId = null,
+  showCandidates = false,
+  showRanks = false,
+}: Options) {
+  const pins: PinSpec[] = [];
+  const labels: GlobeLabel[] = [];
+  const arcs: ArcSpec[] = [];
+  const seen = new Set<string>();
+  const anchor = home ?? { lat: 49, lon: 6 };
+
+  if (home) {
+    seen.add(home.id);
+    pins.push({ id: home.id, lat: home.lat, lon: home.lon, accent: home.accent, kind: "home", sticker: false, selected: false });
+    labels.push({ id: home.id, name: home.name, lat: home.lat, lon: home.lon, kind: "home", side: "left", selected: false });
+  }
+
+  const rankOf = new Map(wishlist.map((w) => [w.cityId, w.rank]));
+
+  for (const t of trips) {
+    const c = CITIES[t.cityId];
+    if (!c || !home) continue;
+    const selected = t.windowId === selectedWindowId;
+    arcs.push({ id: `${t.windowId}-${t.cityId}`, from: home, to: c, status: t.status, selected });
+    if (seen.has(c.id)) continue;
+    seen.add(c.id);
+    pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "city", sticker: t.status === "done", selected });
+    labels.push({
+      id: c.id,
+      name: c.name,
+      lat: c.lat,
+      lon: c.lon,
+      kind: "city",
+      side: labelSideFor(anchor, c),
+      selected,
+      sticker: t.status === "done",
+      statusLabel: STATUS_LABEL[t.status],
+      rank: showRanks ? rankOf.get(c.id) : undefined,
+    });
+  }
+
+  for (const w of [...wishlist].sort((a, b) => a.rank - b.rank)) {
+    const c = CITIES[w.cityId];
+    if (!c || seen.has(c.id)) continue;
+    seen.add(c.id);
+    const selected = c.id === selectedCityId;
+    pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "city", sticker: false, selected });
+    labels.push({
+      id: c.id,
+      name: c.name,
+      lat: c.lat,
+      lon: c.lon,
+      kind: "city",
+      side: labelSideFor(anchor, c),
+      selected,
+      rank: showRanks ? w.rank : undefined,
+    });
+  }
+
+  if (showCandidates) {
+    for (const c of CITY_LIST) {
+      if (seen.has(c.id)) continue;
+      const selected = c.id === selectedCityId;
+      pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "candidate", sticker: false, selected });
+      labels.push({ id: c.id, name: c.name, lat: c.lat, lon: c.lon, kind: "candidate", side: labelSideFor(anchor, c), selected });
+    }
+  }
+
+  // Frame what matters: home and the places in play. While picking from the
+  // whole catalog, keep most of Europe in view.
+  const focusPoints = labels.filter((l) => l.kind !== "candidate");
+  const overview: Overview =
+    showCandidates || focusPoints.length < 2
+      ? frameFor(home ? [home, ...CITY_LIST] : CITY_LIST, 30)
+      : frameFor(focusPoints);
+
+  return { pins, labels, arcs, overview };
+}

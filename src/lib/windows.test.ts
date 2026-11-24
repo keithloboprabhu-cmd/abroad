@@ -21,7 +21,7 @@ const cls = (weekdays: number[]): ClassMeeting => ({
   startTime: "10:00",
   endTime: "11:30",
 });
-const event = (kind: DatedEvent["kind"], start: string, end = start, name = kind): DatedEvent => ({
+const event = (kind: DatedEvent["kind"], start: string, end = start, name: string = kind): DatedEvent => ({
   id: `${kind}-${start}`,
   kind,
   name,

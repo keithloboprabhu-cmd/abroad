@@ -42,3 +42,32 @@ export function wrapAngle(a: number): number {
   const t = (a + Math.PI) % (2 * Math.PI);
   return (t < 0 ? t + 2 * Math.PI : t) - Math.PI;
 }
+
+/**
+ * A camera framing that fits all the points: where to look, and how many
+ * degrees of globe need to fit on screen.
+ */
+export function frameFor(points: { lat: number; lon: number }[], minSpanDeg = 16) {
+  if (points.length === 0) return { lat: 48, lon: 8, spanDeg: 34 };
+  const sum = new Vector3();
+  const vs = points.map((p) => latLonToVec3(p.lat, p.lon));
+  for (const v of vs) sum.add(v);
+  const center = sum.lengthSq() > 1e-9 ? sum.normalize() : vs[0].clone();
+  let reach = 0;
+  for (const v of vs) reach = Math.max(reach, angleBetween(center, v));
+  return {
+    lat: Math.asin(center.y) / DEG,
+    lon: Math.atan2(-center.z, center.x) / DEG,
+    spanDeg: Math.min(120, Math.max(minSpanDeg, (2 * reach) / DEG + 7)),
+  };
+}
+
+export type LabelSide = "left" | "right" | "top" | "bottom";
+
+/** Puts a city's label on the side facing away from home, so labels fan outward. */
+export function labelSideFor(home: { lat: number; lon: number }, city: { lat: number; lon: number }): LabelSide {
+  const dLon = (city.lon - home.lon) * Math.cos(city.lat * DEG);
+  const dLat = city.lat - home.lat;
+  if (Math.abs(dLon) < 2.2) return dLat >= 0 ? "top" : "bottom";
+  return dLon > 0 ? "right" : "left";
+}

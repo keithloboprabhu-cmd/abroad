@@ -1,4 +1,4 @@
-import type { TripStatus } from "@/data/seed";
+import type { TripStatus } from "@/lib/model";
 
 export const STATUS_LABEL: Record<TripStatus, string> = {
   idea: "Idea",

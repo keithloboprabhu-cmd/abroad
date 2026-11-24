@@ -28,16 +28,49 @@
   pointer-events: none;
 }
 
-/* A zero-size point glued to the city; the label hangs off one side of it. */
+/*
+ * A zero-size button glued to the city. Its tap target is a circle over the
+ * pin, so a city stays tappable even when its name is hidden to avoid clutter.
+ */
 .globe-anchor {
   position: absolute;
   left: 0;
   top: 0;
   width: 0;
   height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
   opacity: 0;
+  cursor: pointer;
   transition: opacity var(--dur-quick) linear;
   will-change: transform;
+}
+
+.globe-anchor::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  top: -20px;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--r-pill);
+}
+
+.globe-anchor[data-kind="candidate"]::before {
+  left: -14px;
+  top: -14px;
+  width: 28px;
+  height: 28px;
+}
+
+.globe-anchor:focus-visible {
+  outline: none;
+}
+
+.globe-anchor:focus-visible::before {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: -4px;
 }
 
 .globe-label {
@@ -47,33 +80,39 @@
   align-items: center;
   gap: 5px;
   padding: 4px 10px 5px;
-  border: 0;
   border-radius: var(--r-pill);
   background: var(--raised);
   color: var(--ink);
   box-shadow: var(--shadow-pill);
-  font-family: var(--font-display);
+  font-family: var(--font-bricolage), system-ui, sans-serif;
   font-size: var(--fs-xs);
   font-weight: var(--fw-strong);
   line-height: 1.2;
   white-space: nowrap;
-  cursor: pointer;
   transition:
     background-color var(--dur-quick) var(--ease-out),
     color var(--dur-quick) var(--ease-out),
+    opacity var(--dur-quick) linear,
     scale var(--dur-base) var(--ease-bounce);
+}
+
+.globe-label[data-hidden="true"] {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .globe-label[data-sticker] {
   --offset: 36px;
 }
 
-/* What the selected trip is: "Idea", "Planned", "Booked" or "Done". */
-.globe-label-status {
-  padding-left: 7px;
-  border-left: 1.5px solid currentColor;
+/* Cities you could pick but have not: quiet names, no card. */
+.globe-label[data-kind="candidate"] {
+  --offset: 9px;
+  padding: 2px 7px 3px;
+  background: color-mix(in srgb, var(--raised) 78%, transparent);
+  color: var(--ink-soft);
+  box-shadow: none;
   font-weight: var(--fw-regular);
-  opacity: 0.75;
 }
 
 .globe-label[data-side="right"] {
@@ -100,19 +139,44 @@
   translate: -50% 0;
 }
 
-.globe-label[aria-pressed="true"],
+.globe-label[data-selected],
 .globe-label[data-kind="home"] {
   background: var(--ink);
   color: var(--paper);
 }
 
-.globe-label[aria-pressed="true"] {
+.globe-label[data-selected] {
   scale: 1.08;
 }
 
-.globe-label:focus-visible {
-  outline: 3px solid var(--airmail-blue);
-  outline-offset: 2px;
+/* Wishlist rank. */
+.globe-label-rank {
+  display: grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  margin-left: -6px;
+  padding: 0 4px;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  line-height: 1;
+}
+
+.globe-label[data-selected] .globe-label-rank {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* What the selected trip is: "Idea", "Planned", "Booked" or "Done". */
+.globe-label-status {
+  padding-left: 7px;
+  border-left: 1.5px solid currentColor;
+  font-weight: var(--fw-regular);
+  opacity: 0.75;
 }
 
 .globe-perf {
@@ -123,7 +187,7 @@
   border-radius: var(--r-sm);
   background: var(--ink);
   color: var(--paper);
-  font-family: var(--font-mono);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
   font-size: var(--fs-xs);
   font-weight: var(--fw-regular);
   pointer-events: none;
@@ -131,7 +195,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .globe-label {
+  .globe-label,
+  .globe-anchor {
     transition: none;
   }
 }

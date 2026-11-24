@@ -1,0 +1,122 @@
+/* Semester scrubber: a timeline you drag to see where you are each weekend. */
+
+.scrub {
+  padding: 12px 18px 10px;
+  border-radius: var(--r-lg);
+  background: var(--raised);
+  box-shadow: var(--shadow-card);
+  transition: background-color var(--dur-slow) var(--ease-out);
+}
+
+.scrub-readout {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 6px;
+  font-size: var(--fs-sm);
+  line-height: 1.2;
+}
+
+.scrub-readout .mono {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+
+.scrub-readout strong {
+  font-weight: var(--fw-strong);
+}
+
+.scrub-track {
+  position: relative;
+  height: 52px;
+  touch-action: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.scrub-rail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 13px;
+  height: 6px;
+  border-radius: var(--r-pill);
+  background: var(--line);
+}
+
+/* A free window. Hollow = still open, solid = a city is planned there. */
+.scrub-window {
+  position: absolute;
+  top: 7px;
+  height: 18px;
+  min-width: 8px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-pill);
+  background: var(--raised);
+  transition: scale var(--dur-base) var(--ease-bounce);
+}
+
+.scrub-window[data-filled] {
+  border-color: var(--sunflower);
+  background: var(--sunflower);
+}
+
+.scrub-window[data-current] {
+  scale: 1 1.35;
+  border-color: var(--ink);
+  background: var(--ink);
+}
+
+.scrub-thumb {
+  position: absolute;
+  top: 0;
+  width: 4px;
+  height: 32px;
+  margin-left: -2px;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+  pointer-events: none;
+}
+
+.scrub-thumb::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -5px;
+  width: 14px;
+  height: 14px;
+  translate: -50% 0;
+  border: 3px solid var(--raised);
+  border-radius: var(--r-pill);
+  background: var(--ink);
+}
+
+.scrub-track:focus-visible .scrub-thumb::after {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}
+
+.scrub-months {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 34px;
+  height: 18px;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-regular);
+}
+
+.scrub-months span {
+  position: absolute;
+  top: 0;
+  padding-left: 5px;
+  border-left: 2px solid var(--line);
+  line-height: 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scrub-window {
+    transition: none;
+  }
+}

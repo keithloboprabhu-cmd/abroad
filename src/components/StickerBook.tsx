@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { cities, home, type City } from "@/data/seed";
+import { CITY_LIST } from "@/data/cities";
+import type { City } from "@/lib/model";
 import { drawSticker } from "@/globe/stickerArt";
 import "./stickers.css";
 
@@ -22,12 +23,11 @@ function Sticker({ city }: { city: City }) {
 
 /** The sticker book: one die-cut sticker per city. */
 export function StickerBook() {
-  const all = [home, ...Object.values(cities)];
   return (
     <main className="sticker-book">
       <h1>Sticker book</h1>
       <ul>
-        {all.map((c) => (
+        {CITY_LIST.map((c) => (
           <Sticker key={c.id} city={c} />
         ))}
       </ul>

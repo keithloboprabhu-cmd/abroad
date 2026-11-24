@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
 import { Curve, TubeGeometry, Vector3 } from "three";
 import { airmail, arc as arcTokens, type ThemeName } from "@/design/tokens";
-import type { TripStatus } from "@/data/seed";
+import type { TripStatus } from "@/lib/model";
 import { RELIEF } from "./ClayGlobe";
 import type { GlobeController } from "./controller";
 import { angleBetween, latLonToVec3, slerpUnit } from "./geo";

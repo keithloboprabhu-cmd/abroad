@@ -1,9 +1,6 @@
-import { Prototype } from "@/components/Prototype";
+import { MapScreen } from "@/components/MapScreen";
 
-/**
- * Look-lock prototype: the clay globe and the departure board on one screen,
- * running on the seeded "Spring in London" semester.
- */
+/** Home: your semester on the globe. Sends first-time visitors to onboarding. */
 export default function Home() {
-  return <Prototype />;
+  return <MapScreen />;
 }
