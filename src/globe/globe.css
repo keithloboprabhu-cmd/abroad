@@ -1,0 +1,129 @@
+.globe {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.globe:active {
+  cursor: grabbing;
+}
+
+.globe:focus-visible::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border-radius: var(--r-lg);
+  border: 3px solid var(--airmail-blue);
+  pointer-events: none;
+}
+
+.globe-labels {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* A zero-size point glued to the city; the label hangs off one side of it. */
+.globe-anchor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  transition: opacity var(--dur-quick) linear;
+  will-change: transform;
+}
+
+.globe-label {
+  --offset: 14px;
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px 5px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: var(--raised);
+  color: var(--ink);
+  box-shadow: var(--shadow-pill);
+  font-family: var(--font-display);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-quick) var(--ease-out),
+    color var(--dur-quick) var(--ease-out),
+    scale var(--dur-base) var(--ease-bounce);
+}
+
+.globe-label[data-sticker] {
+  --offset: 30px;
+}
+
+.globe-label[data-side="right"] {
+  left: var(--offset);
+  top: 0;
+  translate: 0 -50%;
+}
+
+.globe-label[data-side="left"] {
+  right: var(--offset);
+  top: 0;
+  translate: 0 -50%;
+}
+
+.globe-label[data-side="top"] {
+  left: 0;
+  bottom: var(--offset);
+  translate: -50% 0;
+}
+
+.globe-label[data-side="bottom"] {
+  left: 0;
+  top: var(--offset);
+  translate: -50% 0;
+}
+
+.globe-label[aria-pressed="true"],
+.globe-label[data-kind="home"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.globe-label[aria-pressed="true"] {
+  scale: 1.08;
+}
+
+.globe-label:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}
+
+.globe-perf {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  padding: 4px 10px;
+  border-radius: var(--r-sm);
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-regular);
+  pointer-events: none;
+  z-index: 50;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .globe-label {
+    transition: none;
+  }
+}
