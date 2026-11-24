@@ -11,6 +11,7 @@
   --flap: #253150;
   --flap-text: #FBF7EE;
   --flap-seam: rgba(8, 12, 24, 0.55);
+  --board-line: #86A8FF;
   --sky: #4FB4F2;
   --coral: #FF7B62;
   --sunflower: #FFC83A;
@@ -57,6 +58,7 @@
   --flap: #0B1228;
   --flap-text: #F6F1E6;
   --flap-seam: rgba(0, 0, 0, 0.6);
+  --board-line: #86A8FF;
   color-scheme: dark;
 }
 
@@ -79,6 +81,7 @@
   --color-flap: var(--flap);
   --color-flap-text: var(--flap-text);
   --color-flap-seam: var(--flap-seam);
+  --color-board-line: var(--board-line);
   --color-sky: var(--sky);
   --color-coral: var(--coral);
   --color-sunflower: var(--sunflower);

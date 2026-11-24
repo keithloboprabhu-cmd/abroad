@@ -22,6 +22,7 @@ export const surface = {
     flap: "#253150",
     flapText: "#FBF7EE",
     flapSeam: "rgba(8, 12, 24, 0.55)",
+    boardLine: "#86A8FF",
   },
   night: {
     paper: "#0D1630",
@@ -34,6 +35,7 @@ export const surface = {
     flap: "#0B1228",
     flapText: "#F6F1E6",
     flapSeam: "rgba(0, 0, 0, 0.6)",
+    boardLine: "#86A8FF",
   },
 } as const;
 
@@ -55,29 +57,36 @@ export const airmail = {
   white: "#FFFDF8",
 } as const;
 
-/** Trip-arc colors on the globe. Brighter at night so they stay readable on navy. */
+/**
+ * Trip-arc colors on the globe. Commitment reads as color: ideas are pencil
+ * grey, planned trips are inked in blue, booked trips get the full airmail ribbon.
+ * `fade` is what unselected arcs sink toward when one trip is in focus.
+ */
 export const arc = {
-  day: { line: "#1F4FD1", done: "#566079", shadow: "#172033" },
-  night: { line: "#86A8FF", done: "#A9B3CC", shadow: "#050914" },
+  day: { idea: "#6F7A94", line: "#1F4FD1", fade: "#CDE8F6", shadow: "#172033" },
+  night: { idea: "#8E9AC0", line: "#86A8FF", fade: "#111D42", shadow: "#050914" },
 } as const;
 
-/** Clay globe materials. */
+/** Globe materials: flat, crisp land sitting a layer above the water. */
 export const globe = {
   day: {
-    ocean: "#BFE3F1",
-    shallow: "#D8F1F6",
-    land: "#F8EDD9",
-    shore: "#E9D7B8",
-    rim: "#FFFFFF",
-    shade: "#7C93B8",
+    ocean: "#CDE8F6",
+    land: "#FFFCF5",
+    /** The visible edge of the land layer. */
+    wall: "#D9C6A3",
+    border: "#DCCFB6",
+    /** Water in the land's shadow. */
+    shadow: "#A9CBE0",
+    /** Tint on the side of the planet where it is night. */
+    shade: "#9DB4D6",
     lights: "#FFD88A",
   },
   night: {
-    ocean: "#14224B",
-    shallow: "#1C3063",
-    land: "#52639A",
-    shore: "#3E4E84",
-    rim: "#6C80BC",
+    ocean: "#111D42",
+    land: "#4A5C98",
+    wall: "#1B2650",
+    border: "#6072B2",
+    shadow: "#0A1230",
     shade: "#060B1C",
     lights: "#FFD88A",
   },

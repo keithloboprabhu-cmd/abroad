@@ -11,24 +11,24 @@ import {
   ShaderMaterial,
   SphereGeometry,
   TextureLoader,
-  Vector2,
   Vector3,
 } from "three";
 import { globe as globeTokens, type ThemeName } from "@/design/tokens";
+import type { GlobeController } from "./controller";
 import { vec3FromHex } from "./materials";
 import { clayFragment, clayVertex } from "./shaders/clay";
 import { sunDirection } from "./sun";
 
-/** How far land stands proud of the water, in globe radii. */
-export const RELIEF = 0.012;
+/** How far pins, arcs and stickers float above the surface, in globe radii. */
+export const RELIEF = 0.004;
 
-const COLOR_KEYS = ["ocean", "shallow", "land", "shore", "rim", "shade"] as const;
+const COLOR_KEYS = ["ocean", "land", "wall", "border", "shadow", "shade"] as const;
 const UNIFORM_FOR = {
   ocean: "uOcean",
-  shallow: "uShallow",
   land: "uLand",
-  shore: "uShore",
-  rim: "uRim",
+  wall: "uWall",
+  border: "uBorder",
+  shadow: "uShadow",
   shade: "uShade",
 } as const;
 
@@ -37,49 +37,50 @@ const palettes = {
   night: Object.fromEntries(COLOR_KEYS.map((k) => [k, vec3FromHex(globeTokens.night[k])])),
 } as Record<ThemeName, Record<(typeof COLOR_KEYS)[number], Vector3>>;
 
-const TERMINATOR = { day: 0.2, night: 0.42 };
+/** How strongly the night side of the planet is tinted, per theme. */
+const TERMINATOR = { day: 0.14, night: 0.32 };
+
+/** Thickness of the land layer's visible edge, in radians at normal zoom. */
+const DEPTH = 0.0034;
 
 interface Props {
   theme: ThemeName;
   /** 0 = day, 1 = night. Shared with the city lights so they fade together. */
   nightRef: React.RefObject<{ value: number }>;
+  controller: GlobeController;
   reducedMotion: boolean;
 }
 
-export function ClayGlobe({ theme, nightRef, reducedMotion }: Props) {
-  const sdf = useLoader(TextureLoader, "/globe/land-sdf.png");
+export function ClayGlobe({ theme, nightRef, controller, reducedMotion }: Props) {
+  const map = useLoader(TextureLoader, "/globe/earth.png");
 
-  const geometry = useMemo(() => new SphereGeometry(1, 320, 160), []);
+  const geometry = useMemo(() => new SphereGeometry(1, 128, 64), []);
 
   const material = useMemo(() => {
-    sdf.wrapS = RepeatWrapping;
-    sdf.wrapT = ClampToEdgeWrapping;
-    sdf.minFilter = LinearMipmapLinearFilter;
-    sdf.magFilter = LinearFilter;
-    sdf.colorSpace = NoColorSpace;
-    sdf.anisotropy = 4;
-    sdf.needsUpdate = true;
-    const { width, height } = sdf.image as { width: number; height: number };
+    map.wrapS = RepeatWrapping;
+    map.wrapT = ClampToEdgeWrapping;
+    map.minFilter = LinearMipmapLinearFilter;
+    map.magFilter = LinearFilter;
+    map.colorSpace = NoColorSpace;
+    map.anisotropy = 8;
+    map.needsUpdate = true;
     return new ShaderMaterial({
       vertexShader: clayVertex,
       fragmentShader: clayFragment,
       uniforms: {
-        uSdf: { value: sdf },
-        uTexel: { value: new Vector2(1 / width, 1 / height) },
-        uRelief: { value: RELIEF },
-        uBump: { value: 0.017 },
-        uShadowLen: { value: 0.0058 },
+        uMap: { value: map },
+        uDepth: { value: DEPTH },
         uOcean: { value: palettes.day.ocean.clone() },
-        uShallow: { value: palettes.day.shallow.clone() },
         uLand: { value: palettes.day.land.clone() },
-        uShore: { value: palettes.day.shore.clone() },
-        uRim: { value: palettes.day.rim.clone() },
+        uWall: { value: palettes.day.wall.clone() },
+        uBorder: { value: palettes.day.border.clone() },
+        uShadow: { value: palettes.day.shadow.clone() },
         uShade: { value: palettes.day.shade.clone() },
         uSunDir: { value: sunDirection(new Date()) },
         uTerminator: { value: TERMINATOR.day },
       },
     });
-  }, [sdf]);
+  }, [map]);
 
   // Keep the day/night line honest: move the sun once a minute.
   const invalidateRef = useRef<() => void>(() => {});
@@ -98,6 +99,10 @@ export function ClayGlobe({ theme, nightRef, reducedMotion }: Props) {
 
   useFrame((state, delta) => {
     invalidateRef.current = state.invalidate;
+    const u = material.uniforms;
+    // Keep the land's edge about the same thickness on screen at any zoom.
+    u.uDepth.value = DEPTH * Math.min(1.8, Math.max(0.75, controller.zoomScale));
+
     const target = theme === "night" ? 1 : 0;
     const night = nightRef.current;
     // A fresh material starts on the day palette; bring it up to date once.
@@ -107,7 +112,6 @@ export function ClayGlobe({ theme, nightRef, reducedMotion }: Props) {
     const step = reducedMotion ? 1 : Math.min(1, delta * 3.2);
     night.value += (target - night.value) * step;
     if (Math.abs(target - night.value) < 0.004) night.value = target;
-    const u = material.uniforms;
     for (const k of COLOR_KEYS) {
       (u[UNIFORM_FOR[k]].value as Vector3).lerpVectors(palettes.day[k], palettes.night[k], night.value);
     }
