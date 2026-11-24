@@ -250,7 +250,11 @@ export default function GlobeCanvas(props: Props) {
       onKeyDown={onKeyDown}
       onPointerDown={(e) => {
         if ((e.target as HTMLElement).closest("button")) return;
-        e.currentTarget.setPointerCapture(e.pointerId);
+        try {
+          e.currentTarget.setPointerCapture(e.pointerId);
+        } catch {
+          // Capture is a nicety (keeps the drag alive off-canvas); the drag works without it.
+        }
         controller.pointerDown(e.pointerId, e.clientX, e.clientY);
         invalidate();
       }}
