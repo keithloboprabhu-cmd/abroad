@@ -11,7 +11,9 @@
     "heightmap": "node --max-old-space-size=4096 scripts/build-heightmap.mjs",
     "predev": "npm run tokens",
     "prebuild": "npm run tokens",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",
@@ -19,12 +21,13 @@
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
-    "three": "^0.187.0"
+    "three": "^0.187.0",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
     "@types/d3-geo": "^3.1.1",
-    "@types/node": "^20",
+    "@types/node": "^24.19.2",
     "@types/pngjs": "^6.0.5",
     "@types/react": "^19",
     "@types/react-dom": "^19",
@@ -37,6 +40,7 @@
     "tailwindcss": "4.3.3",
     "topojson-client": "^3.1.0",
     "typescript": "^5",
+    "vitest": "^5.1.1",
     "world-atlas": "^2.0.2"
   }
 }
