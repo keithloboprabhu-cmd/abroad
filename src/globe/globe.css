@@ -65,7 +65,15 @@
 }
 
 .globe-label[data-sticker] {
-  --offset: 30px;
+  --offset: 36px;
+}
+
+/* What the selected trip is: "Idea", "Planned", "Booked" or "Done". */
+.globe-label-status {
+  padding-left: 7px;
+  border-left: 1.5px solid currentColor;
+  font-weight: var(--fw-regular);
+  opacity: 0.75;
 }
 
 .globe-label[data-side="right"] {

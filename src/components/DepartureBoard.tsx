@@ -54,6 +54,15 @@ export function DepartureBoard({ rows, from, selectedId, live, fetchedLabel, can
         </button>
       </header>
 
+      <ul className="board-legend" aria-label="What the symbols mean">
+        {STATUSES.map((s) => (
+          <li key={s}>
+            <StatusGlyph status={s} />
+            {STATUS_LABEL[s]}
+          </li>
+        ))}
+      </ul>
+
       <div className="board-cols" aria-hidden="true">
         <span className="board-col-glyph" />
         <span style={{ "--cells": 9 } as React.CSSProperties}>Dates</span>
@@ -70,6 +79,7 @@ export function DepartureBoard({ rows, from, selectedId, live, fetchedLabel, can
               <button
                 type="button"
                 className="board-row"
+                data-status={r.status}
                 aria-pressed={selectedId === r.windowId}
                 aria-label={`${r.dateSpoken}, ${r.city}, ${r.fare} euros, high of ${r.high} degrees, ${STATUS_LABEL[r.status]}`}
                 onClick={() => onSelect(r.windowId)}
@@ -86,14 +96,6 @@ export function DepartureBoard({ rows, from, selectedId, live, fetchedLabel, can
       </ul>
 
       <footer className="board-foot">
-        <ul className="board-legend" aria-label="What the symbols mean">
-          {STATUSES.map((s) => (
-            <li key={s}>
-              <StatusGlyph status={s} />
-              {STATUS_LABEL[s]}
-            </li>
-          ))}
-        </ul>
         <p className="board-note">Fares seen recently, fetched {fetchedLabel}. Sample data.</p>
       </footer>
     </section>

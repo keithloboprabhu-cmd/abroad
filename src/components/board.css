@@ -2,7 +2,7 @@
 
 .board {
   --gap: 7px;
-  --glyph: 20px;
+  --glyph: 24px;
   /* 26 cells per row, sized to fill the board. */
   --cell: min(21px, calc((100cqi - var(--glyph) - 4 * var(--gap)) / 26));
   container-type: inline-size;
@@ -19,7 +19,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .board-title {
@@ -162,7 +162,15 @@
 .status-glyph {
   flex: none;
   width: var(--glyph);
-  height: var(--glyph);
+  height: calc(var(--glyph) / 2);
+}
+
+/* Ideas are not real yet, so their rows sit back. */
+.board-row[data-status="idea"] .flap {
+  color: var(--board-soft);
+}
+
+.board-row[data-status="idea"][aria-pressed="true"] .flap {
   color: var(--flap-text);
 }
 
@@ -278,23 +286,28 @@
   display: flex;
   flex-wrap: wrap;
   gap: 4px 14px;
+  margin-bottom: 12px;
+  padding-bottom: 11px;
+  border-bottom: 1.5px solid color-mix(in srgb, var(--board-soft) 28%, transparent);
+  font-size: var(--fs-xs);
+  line-height: 1.3;
 }
 
 .board-legend li {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
   color: var(--flap-text);
   font-weight: var(--fw-regular);
 }
 
 .board-legend .status-glyph {
-  width: 16px;
-  height: 16px;
+  width: 20px;
+  height: 10px;
 }
 
 .board-note {
-  margin: 6px 0 0;
+  margin: 0;
 }
 
 @media (prefers-reduced-motion: reduce) {

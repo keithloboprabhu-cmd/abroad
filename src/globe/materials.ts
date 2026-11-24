@@ -4,7 +4,7 @@ import { matteFragment, matteVertex } from "./shaders/matte";
 
 export const vec3FromHex = (hex: string) => new Vector3(...hexToRgb(hex));
 
-export const RIBBON_MODE = { idea: 0, planned: 1, booked: 2, done: 3 } as const;
+export const RIBBON_MODE = { idea: 0, planned: 1, booked: 2 } as const;
 
 interface MatteOptions {
   color: string;
@@ -35,6 +35,8 @@ export function makeMatte(o: MatteOptions): ShaderMaterial {
       uDash: { value: 0.012 },
       uProgress: { value: 1 },
       uAlpha: { value: alpha },
+      uFade: { value: vec3FromHex(o.color) },
+      uDim: { value: 0 },
     },
   });
 }

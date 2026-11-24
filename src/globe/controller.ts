@@ -50,7 +50,7 @@ export class GlobeController {
 
   /** How much to scale arcs and pins so they keep a steady size on screen. */
   get zoomScale() {
-    return Math.min(2.6, Math.max(0.6, (this.dist - 1) / (this.refDist - 1)));
+    return Math.min(2.6, Math.max(0.3, (this.dist - 1) / (this.refDist - 1)));
   }
 
   /** Radians of globe surface under one screen pixel, at the center. */

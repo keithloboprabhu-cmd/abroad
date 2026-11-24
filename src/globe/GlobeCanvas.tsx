@@ -23,6 +23,8 @@ export interface GlobeLabel {
   selected: boolean;
   /** The city wears a sticker, which is bigger than a pin, so the label sits further out. */
   sticker: boolean;
+  /** Shown next to the name while the trip is selected, e.g. "Planned". */
+  statusLabel?: string;
 }
 
 /** Screen space covered by other UI, in px. The globe centers in what is left. */
@@ -135,7 +137,7 @@ function Scene({
     <group ref={tilt}>
       <group ref={spin}>
         <Suspense fallback={null}>
-          <ClayGlobe theme={theme} nightRef={nightRef} reducedMotion={reducedMotion} />
+          <ClayGlobe theme={theme} nightRef={nightRef} controller={controller} reducedMotion={reducedMotion} />
           <CityLights nightRef={nightRef} controller={controller} />
           <Arcs arcs={arcs} theme={theme} controller={controller} reducedMotion={reducedMotion} />
           <Pins pins={pins} controller={controller} reducedMotion={reducedMotion} />
@@ -273,7 +275,7 @@ export default function GlobeCanvas(props: Props) {
     >
       <Canvas
         frameloop="demand"
-        dpr={[1, 1.75]}
+        dpr={[1, 2]}
         camera={{ fov: FOV, near: 0.05, far: 30, position: [0, 0, controller.dist] }}
         gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
       >
@@ -307,6 +309,7 @@ export default function GlobeCanvas(props: Props) {
               )}
               {l.name}
               {l.kind === "home" && <span className="sr-only"> (home)</span>}
+              {l.selected && l.statusLabel && <span className="globe-label-status">{l.statusLabel}</span>}
             </button>
           </div>
         ))}

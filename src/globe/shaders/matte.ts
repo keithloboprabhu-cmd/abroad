@@ -3,10 +3,12 @@
  * ground shadows and city pins. Same studio key light as the clay.
  *
  * Ribbon modes:
- *   0 idea     dashed
+ *   0 idea     dotted
  *   1 planned  solid
  *   2 booked   airmail stripes (red, white, blue, white)
- *   3 done     solid, in the muted color
+ *
+ * uDim fades a ribbon toward uFade (the water color) when another trip is in
+ * focus, without the sorting problems real transparency would bring.
  */
 
 export const matteVertex = /* glsl */ `
@@ -37,6 +39,8 @@ uniform float uLength;
 uniform float uDash;
 uniform float uProgress;
 uniform float uAlpha;
+uniform vec3 uFade;
+uniform float uDim;
 
 varying vec2 vUv;
 varying vec3 vNormal;
@@ -50,14 +54,15 @@ void main() {
   vec3 col = uColorA;
 
   if (uMode == 0) {
-    if (fract(along / uDash) > 0.56) discard;
+    if (fract(along / uDash) > 0.42) discard;
   } else if (uMode == 2) {
     float t = fract(along / (uDash * 2.6));
     col = t < 0.3 ? uColorA : t < 0.5 ? uColorC : t < 0.8 ? uColorB : uColorC;
   }
 
   float wrap = clamp((dot(normalize(vNormal), KEY) + 0.6) / 1.6, 0.0, 1.0);
-  col *= mix(0.8, 1.06, wrap);
+  col *= mix(0.86, 1.04, wrap);
+  col = mix(col, uFade, uDim);
 
   gl_FragColor = vec4(col, uAlpha);
 }

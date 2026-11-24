@@ -25,6 +25,7 @@ import type { GlobeLabel, Insets, Overview } from "@/globe/GlobeCanvas";
 import type { PinSpec } from "@/globe/Pins";
 import { DepartureBoard, type BoardRow } from "./DepartureBoard";
 import { Logo } from "./Logo";
+import { STATUS_LABEL } from "./StatusGlyph";
 import "./app.css";
 
 const GlobeCanvas = dynamic(() => import("@/globe/GlobeCanvas"), { ssr: false });
@@ -251,6 +252,7 @@ export function Prototype() {
           side: c.labelSide,
           selected: r.windowId === selectedId,
           sticker: r.status === "done",
+          statusLabel: STATUS_LABEL[r.status],
         };
       }),
     ],
