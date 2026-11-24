@@ -1,0 +1,36 @@
+.sticker-book {
+  height: 100%;
+  overflow: auto;
+  padding: 28px 20px 48px;
+}
+
+.sticker-book h1 {
+  margin: 0 0 20px;
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-heavy);
+  letter-spacing: -0.03em;
+}
+
+.sticker-book ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sticker-card {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+}
+
+.sticker-card canvas {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  filter: drop-shadow(0 6px 10px rgba(23, 32, 51, 0.18));
+}

@@ -116,8 +116,8 @@ function Sticker({ spec, controller, reducedMotion }: { spec: PinSpec; controlle
 
   const material = useMemo(() => {
     const canvas = document.createElement("canvas");
-    canvas.width = canvas.height = 256;
-    drawSticker(canvas.getContext("2d")!, 256, spec.id, spec.accent);
+    canvas.width = canvas.height = 384;
+    drawSticker(canvas.getContext("2d")!, 384, spec.id, spec.accent);
     const map = new CanvasTexture(canvas);
     map.colorSpace = SRGBColorSpace;
     map.minFilter = LinearMipmapLinearFilter;
@@ -140,7 +140,7 @@ function Sticker({ spec, controller, reducedMotion }: { spec: PinSpec; controlle
   useFrame((state, delta) => {
     const a = slap.current;
     const b = select.current;
-    b.target = spec.selected ? 1.18 : 1;
+    b.target = spec.selected ? 1.25 : 1;
     let moving = false;
     if (reducedMotion) {
       a.x = 1;
@@ -150,7 +150,7 @@ function Sticker({ spec, controller, reducedMotion }: { spec: PinSpec; controlle
       moving = b.step(delta) || moving;
     }
     if (moving) state.invalidate();
-    const base = 0.0215 * controller.zoomScale * b.x;
+    const base = 0.027 * controller.zoomScale * b.x;
     const squash = Math.max(0.6, 2 - a.x);
     group.current?.scale.set(base * a.x, base * squash, base);
     material.opacity = Math.min(1, Math.max(0, (2.2 - a.x) / 0.6));

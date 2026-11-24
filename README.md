@@ -13,8 +13,9 @@ temperatures are sample data. No backend yet.
 
 What works today:
 
-- Clay globe with raised land, momentum spin, pinch and wheel zoom, day and night
-- Trip arcs in four states: dashed (idea), solid (planned), airmail stripes (booked), sticker (done)
+- Globe with crisp, layered land and country borders, momentum spin, pinch and wheel zoom, day and night
+- Trips in four states: grey dots (idea), blue line (planned), airmail ribbon (booked), city sticker (done)
+- A landmark sticker per city; see them all at `/stickers`
 - Departure board with split-flap flips; tap a row to fly the globe there
 - Step a trip from idea to done and watch the arc change and the sticker land
 - Reduced-motion mode, keyboard control, and a phone layout
@@ -43,7 +44,7 @@ Open http://localhost:3000. Add `?perf=1` to see frame times while the globe mov
 
 ```
 src/design/      Design tokens (the only source of colors, radii, type, motion)
-src/globe/       Clay globe: shaders, spin physics, arcs, pins, stickers
+src/globe/       Globe: shaders, spin physics, arcs, pins, stickers
 src/components/  Departure board, split-flap cells, logo, prototype screen
 src/data/        Seeded demo semester
 scripts/         Token and land-texture build steps
