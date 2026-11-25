@@ -4,12 +4,14 @@
 // offline support is simple:
 //   - Build assets, the globe texture and icons never change under the same
 //     URL, so they are served from the cache first.
+//   - City guides (/kb/) are fetched fresh when online and kept, so the ones
+//     for your wishlist and trips can be read with no signal.
 //   - Pages are fetched fresh when online and fall back to the cached copy
 //     when the network is down.
 // Nothing from other origins is ever cached or intercepted.
 
 const CACHE = "abroad-v1";
-const PAGES = ["/", "/onboarding", "/schedule", "/budget", "/friends", "/stickers", "/wrapped", "/trip"];
+const PAGES = ["/", "/onboarding", "/schedule", "/budget", "/friends", "/stickers", "/wrapped", "/trip", "/city"];
 const STATIC = ["/globe/earth.png", "/icons/icon-192.png", "/icons/icon-512.png", "/manifest.webmanifest"];
 
 const isAsset = (url) =>
@@ -72,6 +74,20 @@ async function networkFirst(request, fallbackKey) {
   }
 }
 
+// City guides: fresh when online, the last copy seen when not.
+async function freshThenCached(request) {
+  const cache = await caches.open(CACHE);
+  try {
+    const res = await fetch(request);
+    if (res.ok) cache.put(request, res.clone());
+    return res;
+  } catch (error) {
+    const hit = await cache.match(request);
+    if (hit) return hit;
+    throw error;
+  }
+}
+
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
@@ -80,6 +96,8 @@ self.addEventListener("fetch", (event) => {
 
   if (isAsset(url)) {
     event.respondWith(cacheFirst(request));
+  } else if (url.pathname.startsWith("/kb/")) {
+    event.respondWith(freshThenCached(request));
   } else if (request.mode === "navigate") {
     event.respondWith(networkFirst(request, url.pathname));
   }

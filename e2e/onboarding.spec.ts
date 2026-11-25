@@ -330,3 +330,51 @@ test("stickers, Wrapped and the home summary reflect the semester", async ({ pag
   await expect(numbers).toContainText("7trips");
   await expect(page.getByRole("heading", { name: "Better with friends" })).toBeVisible();
 });
+
+test("city guides: browse, read a researched guide, and add it to the wishlist", async ({ page }) => {
+  await page.goto("/onboarding");
+  await page.getByRole("button", { name: "Try the demo" }).click();
+  await page.getByRole("navigation", { name: "Screens" }).getByRole("link", { name: "Cities" }).click();
+
+  // Every city is listed; search finds one by its local name.
+  await expect(page.getByRole("heading", { name: "Cities", level: 1 })).toBeVisible();
+  await expect(page.getByText(/^150 study-abroad cities\./)).toBeVisible();
+  await page.getByLabel("Find a city").fill("Firenze");
+  await page.getByRole("link", { name: /^Florence/ }).click();
+
+  // A researched guide: status, tabs, and a verification mark on each price.
+  await expect(page.getByRole("heading", { name: "Florence", level: 1 })).toBeVisible();
+  await expect(page.getByText("Auto-researched")).toBeVisible();
+  await expect(page.getByRole("tab")).toHaveCount(11);
+  await page.getByRole("tab", { name: "Getting in" }).click();
+  const tram = page.getByRole("listitem").filter({ hasText: "T2 Vespucci" });
+  await expect(tram).toContainText("20 min · €2");
+  await expect(tram).toContainText("Verified");
+  await expect(tram.getByRole("link", { name: "florence-on-line.com" })).toBeVisible();
+  await expect(page.getByRole("listitem").filter({ hasText: "PisaMover" })).toContainText("Not checked yet");
+  await expect(page.getByRole("heading", { name: "Entry for US citizens" })).toBeVisible();
+
+  // Keyboard: arrow keys move between tabs.
+  await page.getByRole("tab", { name: "Getting in" }).press("ArrowRight");
+  await expect(page.getByRole("tab", { name: "Getting around" })).toHaveAttribute("aria-selected", "true");
+
+  // Cannabis law is headed as law, comes from the country record, and can be hidden.
+  await page.getByRole("tab", { name: "Nightlife" }).click();
+  await expect(page.getByRole("heading", { name: "Laws & safety" })).toBeVisible();
+  await expect(page.getByText("General information, not legal advice.")).toBeVisible();
+  await expect(page.getByText(/Recreational cannabis is illegal/)).toBeVisible();
+  await page.getByRole("button", { name: "Show cannabis laws" }).click();
+  await expect(page.getByText(/Recreational cannabis is illegal/)).toBeHidden();
+
+  await page.getByRole("tab", { name: "Sources" }).click();
+  await expect(page.getByText("Weather data by Open-Meteo.com, CC BY 4.0.")).toBeVisible();
+
+  // Add it to the wishlist from the guide.
+  await page.getByRole("group", { name: "Add Florence as" }).getByRole("button", { name: "Must" }).click();
+  await expect(page.getByText(/^On your wishlist, number \d+$/)).toBeVisible();
+
+  // A city with no guide yet says so, and can still be wished for.
+  await page.goto("/city?id=dublin");
+  await expect(page.getByText("Researching…")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "This guide is being researched" })).toBeVisible();
+});

@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import { Reorder, useDragControls } from "motion/react";
 import { CITIES, KB_INDEX } from "@/data/cities";
 import { searchCities } from "@/kb/search";
@@ -95,7 +96,11 @@ function Row({
         {item.rank}
       </span>
       <div className="row-main">
-        <div className="row-title">{city.name}</div>
+        <div className="row-title">
+          <Link href={`/city?id=${city.id}`} className="wl-guide" aria-label={`${city.name} guide`}>
+            {city.name}
+          </Link>
+        </div>
         <div className="row-sub">
           {city.country}
           {needs > 2 ? `, needs ${needs} days or more` : ""}

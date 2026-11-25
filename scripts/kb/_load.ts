@@ -36,8 +36,29 @@ export function load(only?: string[]): Loaded {
   const stubs = readJson("data/destination-stubs.json");
   const bounds = readJson("data/country-bounds.json");
 
-  const parsed = CountriesFile.safeParse(readJson("data/countries.json"));
-  const countryIssues = parsed.success ? [] : parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`);
+  // Countries: the shared file, plus one file per country in data/countries/
+  // so several people can research different regions without colliding.
+  const file = readJson("data/countries.json");
+  const extraDir = new URL("data/countries/", root);
+  const extraFiles = existsSync(extraDir) ? readdirSync(extraDir).filter((f) => f.endsWith(".json")).sort() : [];
+  const countryIssues: string[] = [];
+  for (const f of extraFiles) {
+    try {
+      const record = readJson(`data/countries/${f}`);
+      if (record.code !== f.replace(/\.json$/, "")) countryIssues.push(`countries/${f}: the code "${record.code}" does not match the file name`);
+      if (file.countries.some((c: { code: string }) => c.code === record.code)) countryIssues.push(`countries/${f}: ${record.code} is already in data/countries.json`);
+      else file.countries.push(record);
+    } catch (err) {
+      countryIssues.push(`countries/${f}: not valid JSON (${(err as Error).message})`);
+    }
+  }
+  const parsed = CountriesFile.safeParse(file);
+  if (!parsed.success) {
+    for (const i of parsed.error.issues) {
+      const code = i.path[0] === "countries" && typeof i.path[1] === "number" ? `${file.countries[i.path[1]]?.code ?? "?"} ` : "";
+      countryIssues.push(`${code}${i.path.join(".")}: ${i.message}`);
+    }
+  }
   const countries: Record<string, CountryRecord> = parsed.success ? Object.fromEntries(parsed.data.countries.map((c) => [c.code, c])) : {};
 
   const knownIds = new Set<string>([...catalog.map((c) => c.id), ...stubs.map((s: { id: string }) => s.id)]);

@@ -174,3 +174,20 @@
   cursor: grabbing;
   color: var(--ink);
 }
+
+.wl-guide {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.wl-guide:hover {
+  text-decoration-color: var(--ink);
+}
+
+.wl-guide:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}

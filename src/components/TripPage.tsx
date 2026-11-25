@@ -354,6 +354,15 @@ function Itinerary({ city, w, trip }: { city: City; w: TravelWindow; trip: Trip 
         )}
       </div>
 
+      {city.kb && (
+        <p className="panel-note">
+          Sights, transport, prices and rules are in the{" "}
+          <Link className="text-link" href={`/city?id=${city.id}`}>
+            {city.name} guide
+          </Link>
+          .
+        </p>
+      )}
       {places.length === 0 ? (
         <p className="empty">
           No places seeded for {city.name} yet.{" "}

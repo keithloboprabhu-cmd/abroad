@@ -1,0 +1,363 @@
+/* City guides: header, tab strip, fact lists, and the verification mark. */
+
+.guide {
+  display: grid;
+  gap: 14px;
+  max-width: 760px;
+}
+
+.guide-head {
+  display: grid;
+  gap: 8px;
+  max-width: none;
+  margin-bottom: 4px;
+}
+
+.guide-head > * {
+  margin: 0;
+}
+
+.guide-crumb {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.guide a {
+  color: inherit;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.guide a:focus-visible,
+.guide-tabs button:focus-visible,
+.guide-panels:focus-visible,
+.guide-scroll:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}
+
+/* Status: verified = solid dot, auto-researched = ring, researching = dashed ring. */
+.guide-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  font-size: var(--fs-sm);
+}
+
+.guide-status span {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+
+.guide-status i,
+.guide-city::before {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-pill);
+}
+
+.guide-status[data-status="verified"] i {
+  background: var(--ink);
+}
+
+.guide-status[data-status="stub"] i,
+.guide-status[data-status="needs_review"] i {
+  border-style: dashed;
+}
+
+.guide-wish {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 4px;
+}
+
+.guide-home {
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+}
+
+/* ---- Tabs: one scrolling row ---- */
+
+.guide-tabs {
+  position: sticky;
+  top: 64px;
+  z-index: 2;
+  display: flex;
+  gap: 6px;
+  margin: 0 -14px;
+  padding: 8px 14px;
+  overflow-x: auto;
+  background: var(--paper);
+  scrollbar-width: none;
+}
+
+.guide-tabs button {
+  flex: none;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-pill);
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  cursor: pointer;
+}
+
+.guide-tabs button[aria-selected="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.guide-panels {
+  display: grid;
+  gap: 14px;
+}
+
+.guide .panel p {
+  margin: 0;
+  max-width: 62ch;
+  line-height: 1.5;
+}
+
+.guide-sub {
+  margin: 6px 0 0;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-heavy);
+}
+
+/* ---- Lists ---- */
+
+.guide-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 1.1em;
+  max-width: 62ch;
+  line-height: 1.45;
+}
+
+.guide-cards,
+.guide-sources,
+.guide-cities {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guide-cards > li {
+  display: grid;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-md);
+  line-height: 1.4;
+}
+
+.guide-cards > li > span {
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+}
+
+.guide-cards > li > .guide-if {
+  color: var(--ink);
+}
+
+.guide-sights {
+  counter-reset: sight;
+}
+
+.guide-sights > li {
+  counter-increment: sight;
+  padding-left: 44px;
+  position: relative;
+}
+
+.guide-sights > li::before {
+  content: counter(sight);
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+[data-booking="required"] {
+  color: var(--ink);
+  font-weight: var(--fw-strong);
+}
+
+.guide-facts {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.guide-facts > div {
+  display: grid;
+  grid-template-columns: minmax(96px, 30%) 1fr;
+  gap: 4px 12px;
+  line-height: 1.4;
+}
+
+.guide-facts dt {
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+}
+
+.guide-facts dd {
+  margin: 0;
+}
+
+.guide-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* ---- Verification mark: a labelled shape, never color alone ---- */
+
+.verify {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 6px;
+  width: fit-content;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.verify i {
+  width: 9px;
+  height: 9px;
+  border: 2px solid currentColor;
+  border-radius: var(--r-pill);
+}
+
+.verify[data-state="verified"] {
+  color: var(--ink);
+}
+
+.verify[data-state="verified"] i {
+  background: currentColor;
+}
+
+.verify[data-state="knowledge"] i {
+  border-style: dashed;
+}
+
+.verify[data-state="estimate"] i {
+  border-radius: 2px;
+}
+
+.verify-date {
+  font-family: var(--font-mono);
+  font-weight: var(--fw-regular);
+}
+
+/* ---- Climate table ---- */
+
+.guide-scroll {
+  overflow-x: auto;
+}
+
+.guide-climate {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: var(--fs-xs);
+}
+
+.guide-climate th,
+.guide-climate td {
+  padding: 6px 4px;
+  border-bottom: 2px solid var(--line);
+  text-align: right;
+}
+
+.guide-climate th:first-child {
+  text-align: left;
+  white-space: nowrap;
+}
+
+.guide-climate thead th {
+  color: var(--ink-soft);
+  font-weight: var(--fw-strong);
+}
+
+/* ---- Sources and the city list ---- */
+
+.guide-sources li {
+  display: grid;
+  gap: 2px;
+}
+
+.guide-sources span {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+
+.guide-cities {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+.guide-city {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 2px 8px;
+  height: 100%;
+  padding: 10px 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-md);
+  text-decoration: none;
+}
+
+.guide-city::before {
+  content: "";
+  margin-top: 4px;
+}
+
+.guide-city:not([data-status="stub"])::before {
+  background: var(--ink);
+}
+
+.guide-city[data-status="stub"]::before {
+  border-style: dashed;
+}
+
+.guide-city span {
+  grid-column: 2;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  line-height: 1.35;
+}
+
+.guide-city:hover {
+  border-color: var(--ink);
+}
+
+.guide-advisory a {
+  font-weight: var(--fw-strong);
+}

@@ -2,6 +2,7 @@
 const SCREENS = [
   { href: "/", label: "Map" },
   { href: "/schedule", label: "Schedule" },
+  { href: "/city", label: "Cities" },
   { href: "/budget", label: "Budget" },
   { href: "/friends", label: "Friends" },
   { href: "/stickers", label: "Stickers" },

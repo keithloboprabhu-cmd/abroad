@@ -67,6 +67,8 @@ interface State {
   presences: FriendPresence[];
   /** Ids of nudges you waved away. */
   dismissed: string[];
+  /** Setting: show cannabis laws in city guides. */
+  showCannabisLaws: boolean;
 }
 
 interface Actions {
@@ -95,6 +97,7 @@ interface Actions {
   setWishTier: (cityId: string, tier: WishTier) => void;
   /** Sets a tier's order after a drag. */
   reorderWishTier: (tier: WishTier, cityIds: string[]) => void;
+  setShowCannabisLaws: (show: boolean) => void;
 
   /** Runs the optimizer: re-plans every unlocked idea around what is locked, planned or booked. */
   replan: () => void;
@@ -143,6 +146,7 @@ const EMPTY: Omit<State, "hydrated"> = {
   friends: [],
   presences: [],
   dismissed: [],
+  showCannabisLaws: true,
 };
 
 const newId = () =>
@@ -347,6 +351,7 @@ export const useSemester = create<State & Actions>()(
       addPresence: (p) =>
         set((s) => ({ presences: [...s.presences, { ...p, id: newId() }].sort((a, b) => (a.start < b.start ? -1 : 1)) })),
       removePresence: (id) => set((s) => ({ presences: s.presences.filter((p) => p.id !== id) })),
+      setShowCannabisLaws: (show) => set({ showCannabisLaws: show }),
       dismissNudge: (id) => set((s) => ({ dismissed: s.dismissed.includes(id) ? s.dismissed : [...s.dismissed, id] })),
 
       loadDemo: () => set({ ...EMPTY, ...(demoSemester() satisfies SemesterData) }),
@@ -358,7 +363,7 @@ export const useSemester = create<State & Actions>()(
       // Older saves lack newer fields (budget and weights in v2, friends in v3); fill those in.
       migrate: (saved) => ({ ...EMPTY, ...(saved as Partial<State>) }),
       skipHydration: true,
-      partialize: ({ semester, classes, events, windows, wishlist, trips, weekendLength, skipped, weights, budget, expenses, clock, friends, presences, dismissed }) => ({
+      partialize: ({ semester, classes, events, windows, wishlist, trips, weekendLength, skipped, weights, budget, expenses, clock, friends, presences, dismissed, showCannabisLaws }) => ({
         semester,
         classes,
         events,
@@ -374,6 +379,7 @@ export const useSemester = create<State & Actions>()(
         friends,
         presences,
         dismissed,
+        showCannabisLaws,
       }),
       onRehydrateStorage: () => () => {
         useSemester.setState({ hydrated: true });

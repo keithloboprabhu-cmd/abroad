@@ -11,7 +11,7 @@ const only = process.argv.slice(2).filter((a) => !a.startsWith("-"));
 const { cities, countryIssues, stubs, catalog } = load(only);
 
 let errors = countryIssues.length;
-for (const issue of countryIssues) console.log(`countries.json  ERROR  ${issue}`);
+for (const issue of countryIssues) console.log(`countries  ERROR  ${issue}`);
 
 const catalogIds = new Set(catalog.map((c) => c.id));
 for (const s of stubs) {
