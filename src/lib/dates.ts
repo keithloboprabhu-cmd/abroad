@@ -88,8 +88,9 @@ export function formatWithWeekday(iso: ISODate): string {
   return `${WEEKDAYS_SHORT[weekday(iso)]} ${formatShort(iso)}`;
 }
 
-/** "Mar 12–15", or "Mar 30 – Apr 2" across months. */
+/** "Mar 12–15", "Mar 30 – Apr 2" across months, or just "Mar 12" for a single day. */
 export function formatRange(start: ISODate, end: ISODate): string {
+  if (start === end) return formatShort(start);
   return month(start) === month(end)
     ? `${formatShort(start)}–${dayOfMonth(end)}`
     : `${formatShort(start)} – ${formatShort(end)}`;

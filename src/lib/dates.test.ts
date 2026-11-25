@@ -48,6 +48,7 @@ describe("dates", () => {
   it("formats ranges for people and for the board", () => {
     expect(formatRange("2027-03-12", "2027-03-15")).toBe("Mar 12–15");
     expect(formatRange("2027-03-30", "2027-04-02")).toBe("Mar 30 – Apr 2");
+    expect(formatRange("2027-03-15", "2027-03-15")).toBe("Mar 15");
     expect(boardDate("2027-03-12", "2027-03-15")).toBe("MAR 12–15");
     expect(boardDate("2027-02-05", "2027-02-07")).toHaveLength(9);
   });

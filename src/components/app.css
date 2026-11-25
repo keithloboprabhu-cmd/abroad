@@ -187,6 +187,18 @@ a.nudge-action {
   cursor: pointer;
 }
 
+/* Narrow phones: the time alone is enough; the city is on the map. */
+@media (max-width: 440px) {
+  .clock-city {
+    display: none;
+  }
+
+  .topbar-link,
+  .clock {
+    padding: 0 12px;
+  }
+}
+
 @media (min-width: 900px) {
   .logo {
     font-size: var(--fs-xl);

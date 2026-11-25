@@ -28,7 +28,7 @@
 
 .scrub-track {
   position: relative;
-  height: 52px;
+  height: 58px;
   touch-action: none;
   cursor: pointer;
   outline: none;
@@ -38,7 +38,7 @@
   position: absolute;
   left: 0;
   right: 0;
-  top: 13px;
+  top: 20px;
   height: 6px;
   border-radius: var(--r-pill);
   background: var(--line);
@@ -47,7 +47,7 @@
 /* A free window. Hollow = still open, solid = a city is planned there. */
 .scrub-window {
   position: absolute;
-  top: 7px;
+  top: 14px;
   height: 18px;
   min-width: 8px;
   border: 2px solid var(--ink);
@@ -69,9 +69,9 @@
 
 .scrub-thumb {
   position: absolute;
-  top: 0;
+  top: 4px;
   width: 4px;
-  height: 32px;
+  height: 34px;
   margin-left: -2px;
   border-radius: var(--r-pill);
   background: var(--ink);
@@ -82,9 +82,9 @@
   content: "";
   position: absolute;
   left: 50%;
-  top: -5px;
-  width: 14px;
-  height: 14px;
+  top: -4px;
+  width: 12px;
+  height: 12px;
   translate: -50% 0;
   border: 3px solid var(--raised);
   border-radius: var(--r-pill);
@@ -100,7 +100,7 @@
   position: absolute;
   left: 0;
   right: 0;
-  top: 34px;
+  top: 40px;
   height: 18px;
   color: var(--ink-soft);
   font-size: var(--fs-xs);
