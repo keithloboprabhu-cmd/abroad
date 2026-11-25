@@ -78,15 +78,20 @@ describe("safe spend", () => {
     expect(s.safeSpend).toBe((4800 - 700) / 2);
   });
 
-  it("replaces a trip's estimate with its logged expenses", () => {
+  it("replaces a trip's estimate with logged expenses as they come in", () => {
     const trips = [trip("w1", "booked", 400)];
     const before = summarize(base({ trips }));
     const after = summarize(base({ trips, expenses: [expense(250, "USD", "2027-01-20", "w1")] }));
     expect(before.planned).toBe(400);
-    expect(after.planned).toBe(0);
     expect(after.spent).toBe(250);
+    expect(after.planned).toBe(150); // the rest of the estimate is still set aside
     expect(after.spentByWindow.w1).toBe(250);
-    expect(after.left).toBe(before.left + 150);
+    expect(after.left).toBe(before.left); // nothing counted twice
+
+    // Spending past the estimate does not make "planned" negative.
+    const over = summarize(base({ trips, expenses: [expense(520, "USD", "2027-01-20", "w1")] }));
+    expect(over.planned).toBe(0);
+    expect(over.left).toBe(before.left - 120);
   });
 
   it("stops counting an estimate once the trip is done", () => {

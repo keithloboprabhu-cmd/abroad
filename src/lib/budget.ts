@@ -4,9 +4,10 @@
  *   discretionary = total - fixed costs
  *   safe spend per weekend = (total - fixed - spent - planned) / free windows remaining
  *
- * "Planned" is the estimated cost of trips you have committed to (planned or
- * booked). Once you log real expenses against a trip, those replace its
- * estimate, so nothing is counted twice.
+ * "Planned" is what is still to pay on trips you have committed to (planned
+ * or booked): the estimate minus what you have already logged against the
+ * trip. Logged expenses replace the estimate as they come in, so nothing is
+ * counted twice, and a finished trip counts only what you actually spent.
  */
 import type { Budget, Expense, ISODate, TravelWindow, Trip } from "./model";
 
@@ -40,7 +41,7 @@ export interface BudgetSummary {
   discretionary: number;
   /** Everything logged so far. */
   spent: number;
-  /** Estimates for committed trips that have no logged expenses yet. */
+  /** What is still to pay on committed trips: estimates minus what is already logged. */
   planned: number;
   /** discretionary - spent - planned. Can go negative. */
   left: number;
@@ -67,12 +68,13 @@ export function summarize(input: BudgetInput): BudgetSummary {
     if (e.windowId) spentByWindow[e.windowId] = (spentByWindow[e.windowId] ?? 0) + amount;
   }
 
-  // A trip's estimate counts only until real expenses are logged against it.
+  // Logged expenses eat into a trip's estimate: only what is still to pay is
+  // set aside. Once the trip is done, only what you actually spent counts.
   let planned = 0;
   for (const t of trips) {
     if (!isCommitted(t) || t.status === "done") continue;
-    if (spentByWindow[t.windowId]) continue;
-    planned += t.estimatedCost ?? input.estimateFor(t);
+    const estimate = t.estimatedCost ?? input.estimateFor(t);
+    planned += Math.max(0, estimate - (spentByWindow[t.windowId] ?? 0));
   }
 
   const committed = new Set(trips.filter(isCommitted).map((t) => t.windowId));

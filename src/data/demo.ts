@@ -2,7 +2,7 @@
  * The seeded "Spring in London" semester. Powers the public demo so visitors
  * can explore without signing up.
  */
-import type { ClassMeeting, DatedEvent, Semester, TravelWindow, Trip, WishlistItem } from "@/lib/model";
+import type { Budget, ClassMeeting, DatedEvent, Expense, ISODate, Semester, TravelWindow, Trip, WishlistItem } from "@/lib/model";
 import { classifyWindow } from "@/lib/windows";
 
 export interface SemesterData {
@@ -12,7 +12,13 @@ export interface SemesterData {
   windows: TravelWindow[];
   wishlist: WishlistItem[];
   trips: Trip[];
+  budget: Budget;
+  expenses: Expense[];
+  clock: ISODate | null;
 }
+
+/** The demo pretends it is this day, three weeks into the semester. */
+export const DEMO_TODAY: ISODate = "2027-02-01";
 
 export function demoSemester(): SemesterData {
   const semester: Semester = {
@@ -68,5 +74,25 @@ export function demoSemester(): SemesterData {
     { id: "w7:paris", windowId: "w7", cityId: "paris", status: "idea" },
   ];
 
-  return { semester, classes, events, windows, wishlist, trips };
+  const budget: Budget = {
+    total: 6000,
+    currency: "USD",
+    fixed: [
+      { id: "f1", name: "Phone plan", amount: 120, currency: "USD" },
+      { id: "f2", name: "Transit pass", amount: 300, currency: "GBP" },
+      { id: "f3", name: "Books", amount: 150, currency: "USD" },
+    ],
+  };
+
+  // Edinburgh is done, so it has real expenses. Dublin's flight is already paid.
+  const expenses: Expense[] = [
+    { id: "x6", windowId: "w2", amount: 38, currency: "EUR", category: "flights", date: "2027-01-28", note: "Dublin flights" },
+    { id: "x5", amount: 25, currency: "GBP", category: "fun", date: "2027-01-27", note: "Theatre tickets" },
+    { id: "x4", windowId: "w1", amount: 18, currency: "GBP", category: "fun", date: "2027-01-23", note: "Castle entry" },
+    { id: "x3", windowId: "w1", amount: 41, currency: "GBP", category: "food", date: "2027-01-23", note: "Food in Edinburgh" },
+    { id: "x2", windowId: "w1", amount: 58, currency: "GBP", category: "stay", date: "2027-01-22", note: "Hostel, two nights" },
+    { id: "x1", windowId: "w1", amount: 52, currency: "GBP", category: "transport", date: "2027-01-14", note: "Train to Edinburgh" },
+  ];
+
+  return { semester, classes, events, windows, wishlist, trips, budget, expenses, clock: DEMO_TODAY };
 }

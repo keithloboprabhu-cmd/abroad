@@ -10,10 +10,13 @@ import { persist } from "zustand/middleware";
 import { CITIES } from "@/data/cities";
 import { demoSemester, type SemesterData } from "@/data/demo";
 import { rangesOverlap, weekStart, addDays } from "./dates";
-import { draftPlan, minDaysFor } from "./draftPlan";
+import { isFar, minDaysFor } from "./draftPlan";
 import type {
+  Budget,
   ClassMeeting,
   DatedEvent,
+  Expense,
+  FixedCost,
   ISODate,
   Semester,
   TravelWindow,
@@ -21,6 +24,8 @@ import type {
   TripStatus,
   WishlistItem,
 } from "./model";
+import { fitScore, DEFAULT_WEIGHTS, type Weights } from "./optimizer/score";
+import { replan } from "./plan";
 import {
   WEEKEND_SHAPES,
   classifyWindow,
@@ -45,6 +50,14 @@ interface State {
   trips: Trip[];
   /** How long a usual weekend is in this program. */
   weekendLength: WeekendLength;
+  /** Windows you chose to keep open; the optimizer leaves them alone. */
+  skipped: string[];
+  /** Optimizer priorities, 0 to 100 each. */
+  weights: Weights;
+  budget: Budget;
+  expenses: Expense[];
+  /** The demo runs on a fixed "today" so its past trips make sense. Null means the real date. */
+  clock: ISODate | null;
 }
 
 interface Actions {
@@ -67,10 +80,26 @@ interface Actions {
   toggleWish: (cityId: string) => void;
   moveWish: (cityId: string, direction: -1 | 1) => void;
 
-  /** Fills free windows from the wishlist, keeping anything past the idea stage. */
-  buildDraft: () => void;
+  /** Runs the optimizer: re-plans every unlocked idea around what is locked, planned or booked. */
+  replan: () => void;
+  setWeights: (w: Weights) => void;
+  toggleLock: (windowId: string) => void;
+  /** Moves a trip to another window, swapping if that window has a trip. Returns false if a city would not fit. */
+  moveTrip: (fromWindowId: string, toWindowId: string) => boolean;
+  /** Takes the trip off a window and keeps the window open. */
+  removeTrip: (windowId: string) => void;
+  /** Lets the optimizer use a window you had kept open. */
+  reopenWindow: (windowId: string) => void;
+  /** Puts a city you picked into a window, locked. */
+  setDestination: (windowId: string, cityId: string) => void;
   setTripStatus: (windowId: string, status: TripStatus) => void;
-  shuffleIdeas: () => void;
+  updateTrip: (windowId: string, patch: Partial<Pick<Trip, "estimatedCost" | "lodgingId" | "stops">>) => void;
+
+  setBudgetTotal: (total: number) => void;
+  addFixedCost: (f: Omit<FixedCost, "id">) => void;
+  removeFixedCost: (id: string) => void;
+  addExpense: (e: Omit<Expense, "id">) => void;
+  removeExpense: (id: string) => void;
 
   loadDemo: () => void;
   reset: () => void;
@@ -84,6 +113,11 @@ const EMPTY: Omit<State, "hydrated"> = {
   wishlist: [],
   trips: [],
   weekendLength: 3,
+  skipped: [],
+  weights: DEFAULT_WEIGHTS,
+  budget: { total: 0, currency: "USD", fixed: [] },
+  expenses: [],
+  clock: null,
 };
 
 const newId = () =>
@@ -164,7 +198,7 @@ export const useSemester = create<State & Actions>()(
           return { windows: retype(windows, s.events) };
         }),
 
-      clearWindows: () => set({ windows: [], trips: [] }),
+      clearWindows: () => set({ windows: [], trips: [], skipped: [] }),
 
       resizeWindow: (id, edge, delta) => {
         const s = get();
@@ -187,7 +221,7 @@ export const useSemester = create<State & Actions>()(
       removeWindow: (id) =>
         set((s) => {
           const windows = s.windows.filter((w) => w.id !== id);
-          return { windows, trips: dropOrphans(s.trips, windows) };
+          return { windows, trips: dropOrphans(s.trips, windows), skipped: s.skipped.filter((x) => x !== id) };
         }),
 
       acceptSuggestion: (sug) =>
@@ -224,54 +258,80 @@ export const useSemester = create<State & Actions>()(
           return { wishlist: rerank(list) };
         }),
 
-      buildDraft: () =>
+      replan: () =>
         set((s) => {
-          const home = s.semester && CITIES[s.semester.cityId];
-          if (!home) return s;
-          const keep = s.trips.filter((t) => t.status !== "idea");
-          return { trips: draftPlan(s.windows, s.wishlist, CITIES, home, keep) };
+          const result = replan(s);
+          return result ? { trips: result.trips } : s;
+        }),
+
+      setWeights: (weights) => set({ weights }),
+
+      toggleLock: (windowId) =>
+        set((s) => ({ trips: s.trips.map((t) => (t.windowId === windowId ? { ...t, locked: !t.locked } : t)) })),
+
+      moveTrip: (fromId, toId) => {
+        const s = get();
+        const home = s.semester && CITIES[s.semester.cityId];
+        const from = s.trips.find((t) => t.windowId === fromId);
+        const fromWindow = s.windows.find((w) => w.id === fromId);
+        const toWindow = s.windows.find((w) => w.id === toId);
+        if (!home || !from || !fromWindow || !toWindow || fromId === toId) return false;
+        const other = s.trips.find((t) => t.windowId === toId);
+        const fits = (cityId: string, w: TravelWindow) => fitScore(windowDays(w), isFar(home, CITIES[cityId])) !== null;
+        if (!fits(from.cityId, toWindow)) return false;
+        if (other && !fits(other.cityId, fromWindow)) return false;
+        // Stops are planned per day, so they do not survive a move to a different window.
+        const moved = (t: Trip, windowId: string): Trip => ({ ...t, id: `${windowId}:${t.cityId}`, windowId, locked: true, stops: undefined });
+        set({
+          trips: s.trips.map((t) => (t === from ? moved(t, toId) : t === other ? moved(t, fromId) : t)),
+          skipped: s.skipped.filter((id) => id !== toId),
+        });
+        return true;
+      },
+
+      removeTrip: (windowId) =>
+        set((s) => ({
+          trips: s.trips.filter((t) => t.windowId !== windowId),
+          skipped: s.skipped.includes(windowId) ? s.skipped : [...s.skipped, windowId],
+        })),
+
+      reopenWindow: (windowId) => set((s) => ({ skipped: s.skipped.filter((id) => id !== windowId) })),
+
+      setDestination: (windowId, cityId) =>
+        set((s) => {
+          if (!CITIES[cityId] || cityId === s.semester?.cityId || !s.windows.some((w) => w.id === windowId)) return s;
+          const current = s.trips.find((t) => t.windowId === windowId);
+          if (current?.cityId === cityId) return s;
+          // The city can only be in one place: drop any other draft of it.
+          const trips = s.trips.filter((t) => t.windowId !== windowId && !(t.cityId === cityId && t.status === "idea"));
+          trips.push({ id: `${windowId}:${cityId}`, windowId, cityId, status: current?.status ?? "idea", locked: true });
+          const wishlist = s.wishlist.some((w) => w.cityId === cityId) ? s.wishlist : rerank([...s.wishlist, { cityId, rank: 0 }]);
+          return { trips, wishlist, skipped: s.skipped.filter((id) => id !== windowId) };
         }),
 
       setTripStatus: (windowId, status) =>
         set((s) => ({ trips: s.trips.map((t) => (t.windowId === windowId ? { ...t, status } : t)) })),
 
-      shuffleIdeas: () =>
-        set((s) => {
-          const home = s.semester && CITIES[s.semester.cityId];
-          if (!home) return s;
-          const ideas = s.trips.filter((t) => t.status === "idea");
-          if (ideas.length < 2) return s;
-          const byId = new Map(s.windows.map((w) => [w.id, w]));
-          const current = ideas.map((t) => t.cityId);
-          for (let attempt = 0; attempt < 80; attempt++) {
-            const next = [...current];
-            for (let i = next.length - 1; i > 0; i--) {
-              const j = Math.floor(Math.random() * (i + 1));
-              [next[i], next[j]] = [next[j], next[i]];
-            }
-            const changed = next.some((c, i) => c !== current[i]);
-            const fits = next.every((c, i) => {
-              const w = byId.get(ideas[i].windowId);
-              return w && windowDays(w) >= minDaysFor(home, CITIES[c]);
-            });
-            if (!changed || !fits) continue;
-            const swap = new Map(ideas.map((t, i) => [t.windowId, next[i]]));
-            return {
-              trips: s.trips.map((t) =>
-                swap.has(t.windowId) ? { ...t, cityId: swap.get(t.windowId)!, id: `${t.windowId}:${swap.get(t.windowId)}` } : t,
-              ),
-            };
-          }
-          return s;
-        }),
+      updateTrip: (windowId, patch) =>
+        set((s) => ({ trips: s.trips.map((t) => (t.windowId === windowId ? { ...t, ...patch } : t)) })),
 
-      loadDemo: () => set({ ...EMPTY, ...(demoSemester() satisfies SemesterData), weekendLength: 3 }),
+      setBudgetTotal: (total) => set((s) => ({ budget: { ...s.budget, total: Math.max(0, total) } })),
+      addFixedCost: (f) => set((s) => ({ budget: { ...s.budget, fixed: [...s.budget.fixed, { ...f, id: newId() }] } })),
+      removeFixedCost: (id) => set((s) => ({ budget: { ...s.budget, fixed: s.budget.fixed.filter((f) => f.id !== id) } })),
+      addExpense: (e) =>
+        set((s) => ({ expenses: [...s.expenses, { ...e, id: newId() }].sort((a, b) => (a.date < b.date ? 1 : -1)) })),
+      removeExpense: (id) => set((s) => ({ expenses: s.expenses.filter((e) => e.id !== id) })),
+
+      loadDemo: () => set({ ...EMPTY, ...(demoSemester() satisfies SemesterData) }),
       reset: () => set({ ...EMPTY }),
     }),
     {
       name: "abroad-semester-v1",
+      version: 2,
+      // Version 1 had no budget, weights or kept-open windows; fill those in.
+      migrate: (saved) => ({ ...EMPTY, ...(saved as Partial<State>) }),
       skipHydration: true,
-      partialize: ({ semester, classes, events, windows, wishlist, trips, weekendLength }) => ({
+      partialize: ({ semester, classes, events, windows, wishlist, trips, weekendLength, skipped, weights, budget, expenses, clock }) => ({
         semester,
         classes,
         events,
@@ -279,6 +339,11 @@ export const useSemester = create<State & Actions>()(
         wishlist,
         trips,
         weekendLength,
+        skipped,
+        weights,
+        budget,
+        expenses,
+        clock,
       }),
       onRehydrateStorage: () => () => {
         useSemester.setState({ hydrated: true });

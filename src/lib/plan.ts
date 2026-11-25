@@ -1,0 +1,123 @@
+/**
+ * The planning context: one place that joins the saved semester with fares,
+ * weather, lodging and exchange rates, so the optimizer, the trip planner and
+ * the budget all work from the same numbers.
+ */
+import { CITIES } from "@/data/cities";
+import { lodgingFor } from "@/data/places";
+import { RATES } from "@/data/rates";
+import { sampleFareIndex, sampleHigh } from "@/data/sample";
+import { convert, summarize, type BudgetSummary } from "./budget";
+import type { FareIndex } from "./fares";
+import type { Budget, City, Expense, FareQuote, ISODate, Semester, TravelWindow, Trip, WishlistItem } from "./model";
+import { optimize, type OptimizeResult } from "./optimizer/optimize";
+import type { ScoreParts, Weights } from "./optimizer/score";
+import { cheapestBed, estimateTripCost, type CostBreakdown } from "./tripCost";
+import { windowDays } from "./windows";
+
+/** Today as a calendar day in the device's own time zone. */
+export function todayISO(): ISODate {
+  const d = new Date();
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+
+export interface PlanState {
+  semester: Semester | null;
+  windows: TravelWindow[];
+  wishlist: WishlistItem[];
+  trips: Trip[];
+  skipped: string[];
+  weights: Weights;
+  budget: Budget;
+  expenses: Expense[];
+  /** The demo runs on a fixed "today" so its past trips make sense. */
+  clock: ISODate | null;
+}
+
+export interface PlanContext {
+  home: City;
+  today: ISODate;
+  fares: FareIndex;
+  quoteFor: (city: City, w: TravelWindow) => FareQuote | null;
+  fareFor: (city: City, w: TravelWindow) => number | null;
+  highFor: (city: City, w: TravelWindow) => number;
+  /** Estimated cost in EUR. `lodgingId` picks a neighborhood; otherwise the cheapest bed. */
+  costFor: (city: City, w: TravelWindow, lodgingId?: string) => CostBreakdown;
+  /** A trip's cost in the budget currency: your own estimate if you set one. */
+  estimateFor: (trip: Trip) => number;
+  /** True once a total budget has been entered. */
+  hasBudget: boolean;
+  summary: BudgetSummary;
+  /** Safe spend per window in EUR, for comparing against trip costs. Null with no budget. */
+  safeSpendEur: number | null;
+}
+
+export function planContext(s: PlanState): PlanContext | null {
+  const home = s.semester && CITIES[s.semester.cityId];
+  if (!s.semester || !home) return null;
+  const today = s.clock ?? todayISO();
+  const fares = sampleFareIndex(home, s.semester.start, s.semester.end);
+  const windowById = new Map(s.windows.map((w) => [w.id, w]));
+
+  const quoteFor = (city: City, w: TravelWindow) => fares.forWindow(home.code, city.code, w);
+  const fareFor = (city: City, w: TravelWindow) => quoteFor(city, w)?.price ?? null;
+  const costFor = (city: City, w: TravelWindow, lodgingId?: string) => {
+    const bands = lodgingFor(city);
+    const nightly = bands.find((b) => b.id === lodgingId)?.hostel ?? cheapestBed(bands);
+    return estimateTripCost(city, windowDays(w), fareFor(city, w), nightly);
+  };
+  const estimateFor = (trip: Trip) => {
+    if (trip.estimatedCost !== undefined) return trip.estimatedCost;
+    const w = windowById.get(trip.windowId);
+    const city = CITIES[trip.cityId];
+    if (!w || !city) return 0;
+    return convert(costFor(city, w, trip.lodgingId).total, "EUR", s.budget.currency, RATES);
+  };
+
+  const summary = summarize({
+    budget: s.budget,
+    expenses: s.expenses,
+    trips: s.trips,
+    windows: s.windows,
+    rates: RATES,
+    estimateFor,
+    today,
+  });
+  const hasBudget = s.budget.total > 0;
+  const safeSpendEur =
+    hasBudget && summary.safeSpend !== null ? convert(summary.safeSpend, s.budget.currency, "EUR", RATES) : null;
+
+  return { home, today, fares, quoteFor, fareFor, highFor: sampleHigh, costFor, estimateFor, hasBudget, summary, safeSpendEur };
+}
+
+function optimizeInput(s: PlanState, ctx: PlanContext, trips: Trip[]) {
+  return {
+    windows: s.windows,
+    wishlist: s.wishlist,
+    trips,
+    skipped: s.skipped,
+    cities: CITIES,
+    home: ctx.home,
+    weights: s.weights,
+    fareFor: ctx.fareFor,
+    highFor: ctx.highFor,
+    costFor: (city: City, w: TravelWindow) => ctx.costFor(city, w).total,
+    safeSpend: ctx.safeSpendEur,
+    today: ctx.today,
+  };
+}
+
+/** Re-plans every unlocked idea around what is fixed. */
+export function replan(s: PlanState): OptimizeResult | null {
+  const ctx = planContext(s);
+  return ctx ? optimize(optimizeInput(s, ctx, s.trips)) : null;
+}
+
+/** Scores the plan as it stands, without moving anything. */
+export function scorePlan(s: PlanState): Record<string, ScoreParts> {
+  const ctx = planContext(s);
+  if (!ctx) return {};
+  const frozen = s.trips.map((t) => ({ ...t, locked: true }));
+  return optimize({ ...optimizeInput(s, ctx, frozen), wishlist: [] }).parts;
+}
