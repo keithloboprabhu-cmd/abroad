@@ -50,7 +50,8 @@
   gap: 6px;
 }
 
-.topbar-menu-btn {
+/* (Two classes so this beats .topbar-link's own display.) */
+.topbar-menu-btn.topbar-link {
   display: none;
   border: 0;
   cursor: pointer;
@@ -181,6 +182,7 @@
 .nudge-kind .mono {
   margin-left: 4px;
   font-weight: var(--fw-regular);
+  white-space: nowrap;
 }
 
 .nudge-kind i {
@@ -225,16 +227,20 @@
   color: var(--paper);
 }
 
-@media (max-width: 599px) {
-  .nudge[data-tall] {
-    flex-wrap: wrap;
-    padding: 12px 12px 10px 16px;
-  }
+/* A card with several controls: words on top, buttons on their own row. */
+.nudge[data-tall] {
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 14px 12px 12px 18px;
+}
 
-  .nudge[data-tall] .nudge-actions {
-    width: 100%;
-    justify-content: flex-end;
-  }
+.nudge[data-tall] .nudge-main {
+  flex-basis: 100%;
+}
+
+.nudge[data-tall] .nudge-actions {
+  width: 100%;
+  justify-content: flex-end;
 }
 
 a.nudge-action {
@@ -292,7 +298,7 @@ a.nudge-action {
 
 /* Below this width the screen links fold into a menu under the Menu button. */
 @media (max-width: 759px) {
-  .topbar-menu-btn {
+  .topbar-menu-btn.topbar-link {
     display: inline-flex;
   }
 
