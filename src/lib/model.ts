@@ -16,8 +16,12 @@ export interface City {
   accent: AccentName;
   /** IANA time zone, for the home clock. */
   tz: string;
+  /** City code used for fares, e.g. "LON". */
+  code: string;
   /** Main airport codes. */
   airports: string[];
+  /** Rough cost of a day there: 1 cheap, 2 mid, 3 expensive. */
+  costLevel: 1 | 2 | 3;
   /** Average daily high in °C for each month, January first. */
   highs: number[];
 }
@@ -74,9 +78,92 @@ export interface WishlistItem {
 
 export type TripStatus = "idea" | "planned" | "booked" | "done";
 
+/** One stop on a trip's day-by-day plan. */
+export interface TripStop {
+  /** 1 = the first day of the window. */
+  day: number;
+  order: number;
+  placeId: string;
+}
+
 export interface Trip {
   id: string;
   windowId: string;
   cityId: string;
   status: TripStatus;
+  /** Locked picks stay put when the semester is re-planned. */
+  locked?: boolean;
+  /** Your own estimate of the trip's cost, in the budget currency. Overrides the app's guess. */
+  estimatedCost?: number;
+  /** Neighborhood chosen to stay in. */
+  lodgingId?: string;
+  stops?: TripStop[];
+}
+
+/** A cached fare: the cheapest round trip seen for these dates. */
+export interface FareQuote {
+  /** City codes, e.g. "LON" and "ROM". */
+  origin: string;
+  destination: string;
+  departDate: ISODate;
+  returnDate: ISODate;
+  price: number;
+  currency: string;
+  /** When this price was seen, as an ISO timestamp. */
+  fetchedAt: string;
+}
+
+export type PlaceCategory = "sight" | "museum" | "food" | "park" | "view" | "market";
+
+export interface Place {
+  id: string;
+  cityId: string;
+  name: string;
+  category: PlaceCategory;
+  lat: number;
+  lon: number;
+  /** Typical time to spend, in minutes. */
+  minutes: number;
+  /** Where the entry came from, and a link to read more. */
+  source: string;
+  link: string;
+}
+
+/** A neighborhood to stay in, with typical nightly prices in EUR. */
+export interface LodgingBand {
+  id: string;
+  cityId: string;
+  name: string;
+  note: string;
+  /** Dorm bed per night. */
+  hostel: number;
+  /** Private room or small flat per night. */
+  privateRoom: number;
+}
+
+export interface FixedCost {
+  id: string;
+  name: string;
+  amount: number;
+  currency: string;
+}
+
+export type ExpenseCategory = "flights" | "stay" | "food" | "fun" | "transport" | "other";
+
+export interface Expense {
+  id: string;
+  /** The trip's window, when the expense belongs to a trip. */
+  windowId?: string;
+  amount: number;
+  currency: string;
+  category: ExpenseCategory;
+  date: ISODate;
+  note: string;
+}
+
+export interface Budget {
+  /** Everything you have for the semester, in `currency`. */
+  total: number;
+  currency: string;
+  fixed: FixedCost[];
 }

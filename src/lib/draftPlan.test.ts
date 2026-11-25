@@ -10,7 +10,9 @@ const city = (id: string, lat: number, lon: number): City => ({
   lon,
   accent: "sky",
   tz: "UTC",
+  code: id.slice(0, 3).toUpperCase(),
   airports: [],
+  costLevel: 2,
   highs: Array(12).fill(15),
 });
 
