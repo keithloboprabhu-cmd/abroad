@@ -21,6 +21,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Deno code, checked by Supabase's own tooling.
     "supabase/functions/**",
+    // The service worker runs in its own global scope.
+    "public/sw.js",
   ]),
 ]);
 

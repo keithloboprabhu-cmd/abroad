@@ -128,8 +128,9 @@ test("one trip can be planned end to end", async ({ page }) => {
   // Itinerary: a first pass across the days, with travel times between stops.
   const days = page.getByRole("region", { name: "Day by day" });
   await days.getByRole("button", { name: "Plan my days" }).click();
-  await expect(days.getByText("Colosseum", { exact: true })).toBeVisible();
+  await expect(days.locator(".days").getByText("Colosseum", { exact: true })).toBeVisible();
   await expect(days.getByText(/min (walk|by transit)/).first()).toBeVisible();
+  await expect(days.getByRole("img", { name: /^Day \d in Rome: / })).toBeVisible();
   await days.getByRole("button", { name: "Remove Trevi Fountain" }).click();
   await expect(days.getByRole("button", { name: "Add Trevi Fountain" })).toBeVisible();
 
@@ -142,7 +143,7 @@ test("one trip can be planned end to end", async ({ page }) => {
   await page.getByRole("navigation", { name: "Screens" }).getByRole("link", { name: "Map" }).click();
   await expect(page.getByRole("button", { name: /^March 12 to 15, Rome, .*Booked/ })).toBeVisible();
   await page.goto("/trip?w=w4");
-  await expect(page.getByRole("region", { name: "Day by day" }).getByText("Colosseum", { exact: true })).toBeVisible();
+  await expect(page.getByRole("region", { name: "Day by day" }).locator(".days").getByText("Colosseum", { exact: true })).toBeVisible();
 });
 
 test("the budget turns spending into a safe spend per weekend", async ({ page }) => {
@@ -260,4 +261,60 @@ test("friends appear by weekend, and nudges can be dismissed or acted on", async
   await page.getByRole("button", { name: "Menu" }).click();
   await page.getByRole("link", { name: "Budget" }).click();
   await expect(page).toHaveURL(/\/budget$/);
+});
+
+test("the app still opens with no connection", async ({ page, context }) => {
+  await page.goto("/onboarding");
+  await page.getByRole("button", { name: "Try the demo" }).click();
+  await expect(page.getByRole("button", { name: /^February 5 to 7, Dublin/ })).toBeVisible();
+
+  // Wait for the service worker to finish caching and take control, then reload
+  // once online so every request for this page has passed through it.
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+    if (!navigator.serviceWorker.controller) {
+      await new Promise<void>((resolve) => navigator.serviceWorker.addEventListener("controllerchange", () => resolve(), { once: true }));
+    }
+  });
+  await page.reload();
+  await expect(page.getByRole("button", { name: /^February 5 to 7, Dublin/ })).toBeVisible();
+
+  await context.setOffline(true);
+  await page.reload();
+  // The saved semester and the whole screen come back from the device.
+  await expect(page.getByRole("button", { name: /^February 5 to 7, Dublin/ })).toBeVisible();
+  await expect(page.getByRole("slider", { name: "Semester timeline" })).toBeVisible();
+
+  // Another screen that was never opened also works offline.
+  await page.goto("/budget");
+  await expect(page.getByRole("heading", { name: "Budget", level: 1 })).toBeVisible();
+  await expect(page.locator(".tile-hero dd")).toHaveText(/^\$[\d,]+$/);
+});
+
+test("stickers, Wrapped and the home summary reflect the semester", async ({ page }) => {
+  await page.goto("/onboarding");
+  await page.getByRole("button", { name: "Try the demo" }).click();
+
+  // Home summary: the next committed trip, money left, windows left, countries.
+  const summary = page.getByRole("list", { name: "Your semester at a glance" });
+  await expect(summary.getByRole("link", { name: /^Dublin in 4 days$/ })).toBeVisible();
+  await expect(summary.getByRole("link", { name: /^\$[\d,]+ left$/ })).toBeVisible();
+  await expect(summary.getByRole("link", { name: "4 free windows left" })).toBeVisible();
+  await summary.getByRole("link", { name: "0 countries visited" }).click();
+
+  // Sticker book: Edinburgh is earned, the rest are waiting.
+  await expect(page.getByRole("heading", { name: "Sticker book", level: 1 })).toBeVisible();
+  const earned = page.getByRole("region", { name: /^Earned/ });
+  await expect(earned.getByRole("listitem")).toHaveText([/Edinburgh.*Jan 22–24/]);
+  await expect(page.getByRole("img", { name: "Rome sticker, not earned yet" })).toBeVisible();
+
+  // Wrapped: so far it is one trip; the preview counts the whole plan.
+  await page.getByRole("link", { name: "See your Wrapped" }).click();
+  await expect(page.getByRole("heading", { name: "Your semester in London", level: 1 })).toBeVisible();
+  const numbers = page.locator(".wrapped-numbers");
+  await expect(numbers).toContainText("1trip");
+  await expect(page.getByText(/^My semester in London: 1 trip, 1 country, [\d,]+ km\. Edinburgh\./)).toBeVisible();
+  await page.getByRole("radio", { name: "If the whole plan happens" }).click();
+  await expect(numbers).toContainText("7trips");
+  await expect(page.getByRole("heading", { name: "Better with friends" })).toBeVisible();
 });
