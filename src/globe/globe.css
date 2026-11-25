@@ -50,7 +50,8 @@
   will-change: transform;
 }
 
-.globe-anchor[data-kind="candidate"] {
+.globe-anchor[data-kind="candidate"],
+.globe-anchor[data-kind="friend"] {
   --hit: 28px;
 }
 
@@ -99,6 +100,24 @@
   color: var(--ink-soft);
   box-shadow: none;
   font-weight: var(--fw-regular);
+}
+
+/* Friends in a city: a lilac chip with a two-person mark. */
+.globe-label[data-kind="friend"] {
+  --offset: 12px;
+  padding: 3px 9px 4px 7px;
+  background: var(--lilac);
+  color: var(--board);
+  box-shadow: var(--shadow-pill);
+}
+
+.globe-label[data-kind="friend"]::before {
+  content: "";
+  width: 15px;
+  height: 9px;
+  background:
+    radial-gradient(circle at 4.5px 4.5px, currentColor 4px, transparent 4.5px),
+    radial-gradient(circle at 10.5px 4.5px, currentColor 4px, transparent 4.5px);
 }
 
 .globe-label[data-side="right"] {

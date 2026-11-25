@@ -17,6 +17,8 @@ import type {
   DatedEvent,
   Expense,
   FixedCost,
+  Friend,
+  FriendPresence,
   ISODate,
   Semester,
   TravelWindow,
@@ -58,6 +60,11 @@ interface State {
   expenses: Expense[];
   /** The demo runs on a fixed "today" so its past trips make sense. Null means the real date. */
   clock: ISODate | null;
+  friends: Friend[];
+  /** Friends' trips away from their program cities. */
+  presences: FriendPresence[];
+  /** Ids of nudges you waved away. */
+  dismissed: string[];
 }
 
 interface Actions {
@@ -101,6 +108,12 @@ interface Actions {
   addExpense: (e: Omit<Expense, "id">) => void;
   removeExpense: (id: string) => void;
 
+  addFriend: (f: Omit<Friend, "id">) => void;
+  removeFriend: (id: string) => void;
+  addPresence: (p: Omit<FriendPresence, "id">) => void;
+  removePresence: (id: string) => void;
+  dismissNudge: (id: string) => void;
+
   loadDemo: () => void;
   reset: () => void;
 }
@@ -118,6 +131,9 @@ const EMPTY: Omit<State, "hydrated"> = {
   budget: { total: 0, currency: "USD", fixed: [] },
   expenses: [],
   clock: null,
+  friends: [],
+  presences: [],
+  dismissed: [],
 };
 
 const newId = () =>
@@ -324,16 +340,24 @@ export const useSemester = create<State & Actions>()(
         set((s) => ({ expenses: [...s.expenses, { ...e, id: newId() }].sort((a, b) => (a.date < b.date ? 1 : -1)) })),
       removeExpense: (id) => set((s) => ({ expenses: s.expenses.filter((e) => e.id !== id) })),
 
+      addFriend: (f) => set((s) => ({ friends: [...s.friends, { ...f, id: newId() }] })),
+      removeFriend: (id) =>
+        set((s) => ({ friends: s.friends.filter((f) => f.id !== id), presences: s.presences.filter((p) => p.friendId !== id) })),
+      addPresence: (p) =>
+        set((s) => ({ presences: [...s.presences, { ...p, id: newId() }].sort((a, b) => (a.start < b.start ? -1 : 1)) })),
+      removePresence: (id) => set((s) => ({ presences: s.presences.filter((p) => p.id !== id) })),
+      dismissNudge: (id) => set((s) => ({ dismissed: s.dismissed.includes(id) ? s.dismissed : [...s.dismissed, id] })),
+
       loadDemo: () => set({ ...EMPTY, ...(demoSemester() satisfies SemesterData) }),
       reset: () => set({ ...EMPTY }),
     }),
     {
       name: "abroad-semester-v1",
-      version: 2,
-      // Version 1 had no budget, weights or kept-open windows; fill those in.
+      version: 3,
+      // Older saves lack newer fields (budget and weights in v2, friends in v3); fill those in.
       migrate: (saved) => ({ ...EMPTY, ...(saved as Partial<State>) }),
       skipHydration: true,
-      partialize: ({ semester, classes, events, windows, wishlist, trips, weekendLength, skipped, weights, budget, expenses, clock }) => ({
+      partialize: ({ semester, classes, events, windows, wishlist, trips, weekendLength, skipped, weights, budget, expenses, clock, friends, presences, dismissed }) => ({
         semester,
         classes,
         events,
@@ -346,6 +370,9 @@ export const useSemester = create<State & Actions>()(
         budget,
         expenses,
         clock,
+        friends,
+        presences,
+        dismissed,
       }),
       onRehydrateStorage: () => () => {
         useSemester.setState({ hydrated: true });

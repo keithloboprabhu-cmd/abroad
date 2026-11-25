@@ -2,7 +2,19 @@
  * The seeded "Spring in London" semester. Powers the public demo so visitors
  * can explore without signing up.
  */
-import type { Budget, ClassMeeting, DatedEvent, Expense, ISODate, Semester, TravelWindow, Trip, WishlistItem } from "@/lib/model";
+import type {
+  Budget,
+  ClassMeeting,
+  DatedEvent,
+  Expense,
+  Friend,
+  FriendPresence,
+  ISODate,
+  Semester,
+  TravelWindow,
+  Trip,
+  WishlistItem,
+} from "@/lib/model";
 import { classifyWindow } from "@/lib/windows";
 
 export interface SemesterData {
@@ -15,6 +27,8 @@ export interface SemesterData {
   budget: Budget;
   expenses: Expense[];
   clock: ISODate | null;
+  friends: Friend[];
+  presences: FriendPresence[];
 }
 
 /** The demo pretends it is this day, three weeks into the semester. */
@@ -94,5 +108,20 @@ export function demoSemester(): SemesterData {
     { id: "x1", windowId: "w1", amount: 52, currency: "GBP", category: "transport", date: "2027-01-14", note: "Train to Edinburgh" },
   ];
 
-  return { semester, classes, events, windows, wishlist, trips, budget, expenses, clock: DEMO_TODAY };
+  // Five ghost friends at other programs, with a few trips of their own.
+  const friends: Friend[] = [
+    { id: "maya", name: "Maya", programCityId: "barcelona", canHost: true },
+    { id: "sam", name: "Sam", programCityId: "rome", canHost: true },
+    { id: "priya", name: "Priya", programCityId: "paris", canHost: false },
+    { id: "leo", name: "Leo", programCityId: "edinburgh", canHost: true },
+    { id: "noor", name: "Noor", programCityId: "copenhagen", canHost: false },
+  ];
+  const presences: FriendPresence[] = [
+    { id: "p1", friendId: "noor", cityId: "amsterdam", start: "2027-02-19", end: "2027-02-22", canHost: false },
+    { id: "p2", friendId: "priya", cityId: "london", start: "2027-02-26", end: "2027-02-28", canHost: false },
+    { id: "p3", friendId: "maya", cityId: "lisbon", start: "2027-03-26", end: "2027-03-29", canHost: false },
+    { id: "p4", friendId: "sam", cityId: "paris", start: "2027-04-16", end: "2027-04-18", canHost: false },
+  ];
+
+  return { semester, classes, events, windows, wishlist, trips, budget, expenses, clock: DEMO_TODAY, friends, presences };
 }

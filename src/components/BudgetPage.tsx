@@ -10,6 +10,7 @@ import type { ExpenseCategory, ISODate } from "@/lib/model";
 import type { PlanContext, PlanState } from "@/lib/plan";
 import { useSemester } from "@/lib/store";
 import { sortWindows } from "@/lib/windows";
+import { navFrom } from "./nav";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { usePlan } from "./usePlan";
@@ -20,10 +21,7 @@ import "./schedule.css";
 import "./trip.css";
 import "./budget.css";
 
-const LINKS = [
-  { href: "/", label: "Map" },
-  { href: "/schedule", label: "Schedule" },
-];
+const LINKS = navFrom("/budget");
 const CATEGORIES: { id: ExpenseCategory; label: string }[] = [
   { id: "flights", label: "Flights" },
   { id: "stay", label: "Stay" },

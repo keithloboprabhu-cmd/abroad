@@ -41,9 +41,19 @@
   outline-offset: 4px;
 }
 
+.topbar-menu {
+  position: relative;
+}
+
 .topbar-nav {
   display: flex;
   gap: 6px;
+}
+
+.topbar-menu-btn {
+  display: none;
+  border: 0;
+  cursor: pointer;
 }
 
 .topbar-link {
@@ -157,6 +167,43 @@
   min-width: 0;
 }
 
+/* What kind of suggestion this is: a shape and a word, never color alone. */
+.nudge-kind {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 3px;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.nudge-kind .mono {
+  margin-left: 4px;
+  font-weight: var(--fw-regular);
+}
+
+.nudge-kind i {
+  width: 10px;
+  height: 10px;
+  background: var(--sunflower);
+}
+
+/* Price: a diamond. Friends: a circle. Budget: a square. */
+.nudge-kind[data-type="price"] i {
+  rotate: 45deg;
+  scale: 0.85;
+}
+
+.nudge-kind[data-type="friend"] i {
+  border-radius: var(--r-pill);
+  background: var(--lilac);
+}
+
+.nudge-kind[data-type="budget"] i {
+  background: var(--coral);
+}
+
 /* Why the planner picked this, or what to do next. */
 .nudge-detail {
   margin: 3px 0 0;
@@ -178,7 +225,7 @@
   color: var(--paper);
 }
 
-@media (max-width: 440px) {
+@media (max-width: 599px) {
   .nudge[data-tall] {
     flex-wrap: wrap;
     padding: 12px 12px 10px 16px;
@@ -241,9 +288,42 @@ a.nudge-action {
     padding: 0 12px;
   }
 
-  /* With two or more links there is no room for the clock on a small phone. */
-  .topbar:not([data-links="0"]):not([data-links="1"]) .clock {
+}
+
+/* Below this width the screen links fold into a menu under the Menu button. */
+@media (max-width: 759px) {
+  .topbar-menu-btn {
+    display: inline-flex;
+  }
+
+  .topbar-menu-btn[aria-expanded="true"] {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .topbar-nav {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: 30;
     display: none;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 168px;
+    padding: 8px;
+    border-radius: var(--r-md);
+    background: var(--raised);
+    box-shadow: var(--shadow-lift);
+  }
+
+  .topbar-menu[data-open="true"] .topbar-nav {
+    display: flex;
+  }
+
+  .topbar-nav .topbar-link {
+    justify-content: flex-start;
+    background: var(--paper);
+    box-shadow: none;
   }
 }
 

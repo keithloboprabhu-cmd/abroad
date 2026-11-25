@@ -12,6 +12,7 @@ import { convert, overSafeSpend } from "@/lib/budget";
 import { addDays, formatRange, formatShort, formatWithWeekday, WEEKDAYS_SHORT, weekday } from "@/lib/dates";
 import { flightLinks, stayLinks } from "@/lib/deeplinks";
 import { isFar } from "@/lib/draftPlan";
+import { friendsIn } from "@/lib/friends";
 import { autoItinerary, dayPlans, formatMinutes, normalizeStops } from "@/lib/itinerary";
 import type { City, Place, TravelWindow, Trip, TripStatus, TripStop } from "@/lib/model";
 import { fitScore } from "@/lib/optimizer/score";
@@ -22,6 +23,7 @@ import { windowDays } from "@/lib/windows";
 import { Globe } from "./Globe";
 import { buildGlobe } from "./globeData";
 import { STATUS_LABEL } from "./StatusGlyph";
+import { navFrom } from "./nav";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { usePlan } from "./usePlan";
@@ -31,10 +33,7 @@ import "./onboarding.css";
 import "./schedule.css";
 import "./trip.css";
 
-const LINKS = [
-  { href: "/", label: "Map" },
-  { href: "/budget", label: "Budget" },
-];
+const LINKS = navFrom("/trip");
 const STATUSES: TripStatus[] = ["idea", "planned", "booked", "done"];
 const CATEGORY: Record<Place["category"], string> = {
   sight: "Sight",
@@ -522,6 +521,9 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
   const city = trip ? (CITIES[trip.cityId] ?? null) : null;
   const [picking, setPicking] = useState(!city);
   const quote = city ? ctx.quoteFor(city, w) : null;
+  const friends = useSemester((s) => s.friends);
+  const presences = useSemester((s) => s.presences);
+  const there = city ? friendsIn(city.id, w, friends, presences) : [];
 
   return (
     <main className="page">
@@ -537,6 +539,16 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
         {city && trip && (
           <>
             <Ticket home={ctx.home} city={city} w={w} trip={trip} fare={quote?.price ?? null} fetched={quote ? fetchedLabel(quote.fetchedAt) : null} />
+            {there.length > 0 && (
+              <ul className="there" aria-label={`Friends in ${city.name} then`}>
+                {there.map((x) => (
+                  <li className="ok" key={x.friend.id}>
+                    {x.friend.name} {x.presence ? `is in ${city.name} then` : `studies in ${city.name}`}
+                    {x.canHost ? ", and can host" : ""}.
+                  </li>
+                ))}
+              </ul>
+            )}
             <div className="status-row">
               <div className="chips" role="radiogroup" aria-label="Trip status">
                 {STATUSES.map((s) => (

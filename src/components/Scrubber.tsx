@@ -21,13 +21,15 @@ interface Props {
   /** The day the thumb is on. */
   value: ISODate;
   onChange: (day: ISODate) => void;
+  /** Friends in the same city as you that day, e.g. "Noor is here too". */
+  company?: string | null;
 }
 
 /**
  * Semester scrubber: drag along the term to see where you are each weekend.
  * Free windows are blocks on the track; the readout names the place.
  */
-export function Scrubber({ start, end, stops, home, value, onChange }: Props) {
+export function Scrubber({ start, end, stops, home, value, onChange, company }: Props) {
   const track = useRef<HTMLDivElement>(null);
   const total = Math.max(1, diffDays(start, end));
   const pct = (day: ISODate) => (Math.min(total, Math.max(0, diffDays(start, day))) / total) * 100;
@@ -67,6 +69,7 @@ export function Scrubber({ start, end, stops, home, value, onChange }: Props) {
       <p className="scrub-readout" aria-hidden="true">
         <span className="mono">{readout.split("  ")[0]}</span>
         <strong>{readout.split("  ")[1]}</strong>
+        {company && <span className="scrub-company">{company}</span>}
       </p>
       <div
         ref={track}
@@ -77,7 +80,7 @@ export function Scrubber({ start, end, stops, home, value, onChange }: Props) {
         aria-valuemin={0}
         aria-valuemax={total}
         aria-valuenow={diffDays(start, value)}
-        aria-valuetext={readout.replace("  ", ", ")}
+        aria-valuetext={`${readout.replace("  ", ", ")}${company ? `. ${company}` : ""}`}
         onPointerDown={(e) => {
           e.currentTarget.setPointerCapture(e.pointerId);
           onChange(dayAt(e.clientX));

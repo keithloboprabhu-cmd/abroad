@@ -1,6 +1,6 @@
 "use client";
 
-import { forwardRef, useEffect, useState } from "react";
+import { forwardRef, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useTheme } from "@/lib/theme";
 import { Logo } from "./Logo";
@@ -65,20 +65,43 @@ interface Props {
 }
 
 export const TopBar = forwardRef<HTMLElement, Props>(function TopBar({ clock, links = [] }, ref) {
+  const [open, setOpen] = useState(false);
+  const menu = useRef<HTMLDivElement>(null);
+
+  // On phones the links fold into a menu. Close it on Escape or a tap elsewhere.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    const onDown = (e: PointerEvent) => {
+      if (!menu.current?.contains(e.target as Node)) setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("pointerdown", onDown);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("pointerdown", onDown);
+    };
+  }, [open]);
+
   return (
-    <header ref={ref} className="topbar" data-links={links.length}>
+    <header ref={ref} className="topbar">
       <Link href="/" className="logo-link" aria-label="Abroad! home">
         <Logo />
       </Link>
       <div className="topbar-side">
         {links.length > 0 && (
-          <nav className="topbar-nav" aria-label="Screens">
-            {links.map((l) => (
-              <Link key={l.href} href={l.href} className="topbar-link">
-                {l.label}
-              </Link>
-            ))}
-          </nav>
+          <div ref={menu} className="topbar-menu" data-open={open}>
+            <button type="button" className="topbar-link topbar-menu-btn" aria-expanded={open} aria-controls="screens" onClick={() => setOpen((o) => !o)}>
+              Menu
+            </button>
+            <nav id="screens" className="topbar-nav" aria-label="Screens">
+              {links.map((l) => (
+                <Link key={l.href} href={l.href} className="topbar-link" onClick={() => setOpen(false)}>
+                  {l.label}
+                </Link>
+              ))}
+            </nav>
+          </div>
         )}
         {clock && <HomeClock city={clock.city} timeZone={clock.timeZone} />}
         <ThemeToggle />

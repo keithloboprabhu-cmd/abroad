@@ -3,6 +3,7 @@ import type { ArcSpec } from "@/globe/Arcs";
 import { frameFor, labelSideFor } from "@/globe/geo";
 import type { GlobeLabel, Overview } from "@/globe/GlobeCanvas";
 import type { PinSpec } from "@/globe/Pins";
+import { nameList } from "@/lib/friends";
 import type { City, Trip, WishlistItem } from "@/lib/model";
 import { STATUS_LABEL } from "./StatusGlyph";
 
@@ -23,6 +24,8 @@ interface Options {
    * they are, and their labels show the fare.
    */
   fareOf?: (city: City) => number | null;
+  /** Friends' names by the city they are in right now. */
+  friendsByCity?: Map<string, string[]>;
 }
 
 /** Turns semester data into what the globe draws: pins, name labels, arcs and a camera framing. */
@@ -35,6 +38,7 @@ export function buildGlobe({
   showCandidates = false,
   showRanks = false,
   fareOf,
+  friendsByCity,
 }: Options) {
   const pins: PinSpec[] = [];
   const labels: GlobeLabel[] = [];
@@ -119,9 +123,32 @@ export function buildGlobe({
     }
   }
 
+  // Friends: one chip per city, naming who is there.
+  if (friendsByCity) {
+    for (const [cityId, names] of friendsByCity) {
+      const c = CITIES[cityId];
+      if (!c || names.length === 0) continue;
+      if (!seen.has(c.id)) {
+        seen.add(c.id);
+        pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "candidate", sticker: false, selected: false });
+      }
+      const short = names.length <= 2 ? names.join(", ") : `${names[0]} +${names.length - 1}`;
+      labels.push({
+        id: `friends@${c.id}`,
+        name: short,
+        lat: c.lat,
+        lon: c.lon,
+        kind: "friend",
+        side: "top",
+        selected: false,
+        ariaLabel: `${nameList(names)}, in ${c.name}`,
+      });
+    }
+  }
+
   // Frame what matters: home and the places in play. While picking from the
   // whole catalog, keep most of Europe in view.
-  const focusPoints = labels.filter((l) => l.kind !== "candidate");
+  const focusPoints = labels.filter((l) => l.kind === "home" || l.kind === "city");
   const overview: Overview =
     showCandidates || focusPoints.length < 2
       ? frameFor(home ? [home, ...CITY_LIST] : CITY_LIST, 30)

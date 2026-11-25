@@ -1,0 +1,10 @@
+/** The app's screens, in the order they appear in the top bar. */
+const SCREENS = [
+  { href: "/", label: "Map" },
+  { href: "/schedule", label: "Schedule" },
+  { href: "/budget", label: "Budget" },
+  { href: "/friends", label: "Friends" },
+];
+
+/** Links to every screen except the one you are on. */
+export const navFrom = (current: string) => SCREENS.filter((s) => s.href !== current);

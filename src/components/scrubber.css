@@ -26,6 +26,21 @@
   font-weight: var(--fw-strong);
 }
 
+/* Friends in the same city as you that day. */
+.scrub-company {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  padding: 2px 9px;
+  border-radius: var(--r-pill);
+  background: var(--lilac);
+  color: var(--board);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  white-space: nowrap;
+}
+
 .scrub-track {
   position: relative;
   height: 58px;

@@ -8,6 +8,7 @@ import type { EventKind, Semester } from "@/lib/model";
 import { useSemester } from "@/lib/store";
 import { findConflicts, suggestWindows, windowDays } from "@/lib/windows";
 import { SemesterCalendar } from "./SemesterCalendar";
+import { navFrom } from "./nav";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { WindowEditor } from "./WindowEditor";
@@ -167,7 +168,7 @@ function Schedule({ semester }: { semester: Semester }) {
 
   return (
     <main className="page">
-      <TopBar clock={home ? { city: home.name, timeZone: home.tz } : undefined} links={[{ href: "/", label: "Map" }, { href: "/budget", label: "Budget" }]} />
+      <TopBar clock={home ? { city: home.name, timeZone: home.tz } : undefined} links={navFrom("/schedule")} />
 
       <div className="page-body">
         <header className="page-head">

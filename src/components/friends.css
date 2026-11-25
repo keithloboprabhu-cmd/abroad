@@ -1,0 +1,148 @@
+/* Friends: the list, and the who's-where table by weekend. */
+
+.friends {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.friend {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  border-radius: var(--r-md);
+  background: var(--paper);
+}
+
+.friend-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--r-pill);
+  background: var(--lilac);
+  color: var(--board);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-heavy);
+}
+
+.friend-trips .row {
+  min-height: 44px;
+  background: var(--raised);
+}
+
+.friend-add-trip {
+  justify-self: start;
+}
+
+.friend-trip-form {
+  padding: 12px;
+  border-radius: var(--r-md);
+  background: var(--raised);
+}
+
+/* ---- Who's where ---- */
+
+.where-scroll {
+  overflow-x: auto;
+  margin: 0 -18px;
+  padding: 0 18px;
+}
+
+.where-scroll:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: -3px;
+}
+
+.where {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 3px;
+  font-size: var(--fs-xs);
+  line-height: 1.25;
+}
+
+.where th,
+.where td {
+  padding: 7px 10px;
+  text-align: left;
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+.where thead th {
+  padding-top: 0;
+  color: var(--ink-soft);
+  font-weight: var(--fw-strong);
+}
+
+.where tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--raised);
+  color: var(--ink-soft);
+  font-weight: var(--fw-regular);
+}
+
+.where td {
+  background: var(--paper);
+  font-weight: var(--fw-regular);
+}
+
+.where td:first-of-type {
+  border-radius: var(--r-sm) 0 0 var(--r-sm);
+}
+
+.where td:last-child {
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+}
+
+.where td[data-me] {
+  font-weight: var(--fw-strong);
+}
+
+/* Same city as you: a dot and bold text, not just a tint. */
+.where td[data-together] {
+  background: color-mix(in srgb, var(--mint) 30%, var(--paper));
+  font-weight: var(--fw-heavy);
+}
+
+.where-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+}
+
+.where-sub {
+  display: block;
+  color: var(--ink-soft);
+  font-weight: var(--fw-regular);
+}
+
+.where tr[data-past] td,
+.where tr[data-past] th {
+  opacity: 0.45;
+}
+
+.where-key {
+  display: block;
+}
+
+@media (min-width: 900px) {
+  .friends-grid {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  }
+}

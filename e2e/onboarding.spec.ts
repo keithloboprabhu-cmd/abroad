@@ -89,7 +89,8 @@ test("the demo board can be explored, locked and re-planned", async ({ page }) =
   const timeline = page.getByRole("slider", { name: "Semester timeline" });
   await timeline.press("Home");
   await timeline.press("ArrowRight");
-  await expect(timeline).toHaveAttribute("aria-valuetext", "Jan 22–24, Edinburgh");
+  // Leo studies in Edinburgh, so the timeline says so.
+  await expect(timeline).toHaveAttribute("aria-valuetext", "Jan 22–24, Edinburgh. Leo is here too");
 });
 
 test("one trip can be planned end to end", async ({ page }) => {
@@ -193,4 +194,70 @@ test("the schedule suggests long weekends and flags exam clashes", async ({ page
   await dates.getByLabel("From").fill("2027-03-13");
   await dates.getByRole("button", { name: "Add date" }).click();
   await expect(windows.getByText(/One window clashes/)).toBeVisible();
+});
+
+test("friends appear by weekend, and nudges can be dismissed or acted on", async ({ page }) => {
+  await page.goto("/onboarding");
+  await page.getByRole("button", { name: "Try the demo" }).click();
+  await expect(page).toHaveURL(/\/$/);
+
+  // The map's card offers suggestions, one at a time.
+  // (The card cross-fades when it changes, so always read the newest one.)
+  const card = page.locator(".nudge").last();
+  const counter = card.locator(".nudge-kind .mono");
+  await expect(counter).toHaveText(/^1 of \d+$/);
+  const total = Number((await counter.innerText()).split(" of ")[1]);
+  expect(total).toBeGreaterThan(1);
+
+  // "Not now" removes one for good.
+  await card.getByRole("button", { name: "Not now" }).click();
+  if (total > 2) await expect(counter).toHaveText(`1 of ${total - 1}`);
+  await page.reload();
+  await expect(card.locator(".nudge-text")).toBeVisible();
+  if (total > 2) await expect(counter).toHaveText(`1 of ${total - 1}`);
+
+  // Page through to the friend overlap and open that trip.
+  for (let i = 0; i < total; i++) {
+    if (await card.getByText("Noor's in Amsterdam when you are, Feb 19–22.").isVisible()) break;
+    await card.getByRole("button", { name: "Next suggestion" }).click();
+  }
+  await expect(card.getByText("Noor's in Amsterdam when you are, Feb 19–22.")).toBeVisible();
+  await card.getByRole("button", { name: "Open trip" }).click();
+  await expect(page).toHaveURL(/\/trip\?w=w3$/);
+  await expect(page.getByRole("list", { name: "Friends in Amsterdam then" })).toContainText("Noor is in Amsterdam then.");
+
+  // Friends screen: who's where, by weekend.
+  await page.getByRole("navigation", { name: "Screens" }).getByRole("link", { name: "Friends" }).click();
+  await expect(page.getByRole("heading", { name: "Friends", level: 1 })).toBeVisible();
+  const table = page.getByRole("table");
+  await expect(table.getByRole("columnheader")).toHaveText(["Weekend", "You", "Maya", "Sam", "Priya", "Leo", "Noor"]);
+  const amsterdamWeekend = table.getByRole("row", { name: /Feb 19–22/ });
+  await expect(amsterdamWeekend).toContainText("same city as you");
+
+  // Add a ghost friend with a trip; both show up.
+  const friends = page.getByRole("region", { name: "Your friends" });
+  await friends.getByRole("button", { name: "Add friend" }).click();
+  await expect(friends.getByText("Add your friend's name.")).toBeVisible();
+  await friends.getByLabel("Friend’s name").fill("Ava");
+  await friends.getByLabel("Studying in").selectOption("vienna");
+  await friends.getByRole("button", { name: "Can host me there" }).click();
+  await friends.getByRole("button", { name: "Add friend" }).click();
+  await expect(friends.getByText("Studying in Vienna, can host")).toBeVisible();
+  await expect(table.getByRole("columnheader", { name: "Ava" })).toBeVisible();
+
+  await friends.getByRole("button", { name: "Add a trip for Ava" }).click();
+  await friends.getByLabel("Where Ava is going").selectOption("rome");
+  await friends.getByLabel("From").fill("2027-03-12");
+  await friends.getByLabel("To", { exact: true }).fill("2027-03-14");
+  await friends.getByRole("button", { name: "Save trip" }).click();
+  await expect(friends.getByRole("list", { name: "Ava's trips" })).toContainText("Rome");
+  // You have Rome that weekend too, so Ava is marked as with you.
+  await expect(table.getByRole("row", { name: /Mar 12–15/ }).getByRole("cell").last()).toContainText("same city as you");
+
+  // On a phone the screens fold into a menu.
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect(page.getByRole("link", { name: "Budget" })).toBeHidden();
+  await page.getByRole("button", { name: "Menu" }).click();
+  await page.getByRole("link", { name: "Budget" }).click();
+  await expect(page).toHaveURL(/\/budget$/);
 });

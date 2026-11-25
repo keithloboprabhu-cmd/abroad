@@ -17,8 +17,10 @@ export interface GlobeLabel {
   name: string;
   lat: number;
   lon: number;
-  /** "candidate" cities are quiet and give way to everything else. */
-  kind: "home" | "city" | "candidate";
+  /** "candidate" cities are quiet and give way to everything else. "friend" is a chip naming friends in that city. */
+  kind: "home" | "city" | "candidate" | "friend";
+  /** Full spoken label, when the name alone is not enough. */
+  ariaLabel?: string;
   /** Preferred side for the name; it moves if that side is taken. */
   side: LabelSide;
   selected: boolean;
@@ -71,7 +73,7 @@ interface LabelEl {
 }
 
 const SIDES: LabelSide[] = ["right", "left", "bottom", "top"];
-const PRIORITY = { home: 0, city: 1, candidate: 3 } as const;
+const PRIORITY = { home: 0, city: 1, friend: 2, candidate: 3 } as const;
 
 function Scene({
   controller,
@@ -102,7 +104,7 @@ function Scene({
           id: l.id,
           local: latLonToVec3(l.lat, l.lon, 1 + RELIEF + 0.004),
           side: l.side,
-          offset: l.sticker ? 36 : l.kind === "candidate" ? 9 : 14,
+          offset: l.sticker ? 36 : l.kind === "candidate" ? 9 : l.kind === "friend" ? 12 : 14,
           order: l.selected ? 0.5 : PRIORITY[l.kind] + (l.rank ? l.rank / 100 : l.kind === "candidate" ? 0 : 0.5),
         }))
         .sort((a, b) => a.order - b.order),
@@ -406,8 +408,8 @@ export default function GlobeCanvas(props: Props) {
             type="button"
             className="globe-anchor"
             data-kind={l.kind}
-            aria-pressed={l.kind === "home" ? undefined : l.selected}
-            aria-label={`${l.name}${l.price ? `, ${l.price}` : ""}${l.kind === "home" ? ", home" : ""}${l.rank ? `, number ${l.rank} on your wishlist` : ""}${l.statusLabel ? `, ${l.statusLabel}` : ""}`}
+            aria-pressed={l.kind === "home" || l.kind === "friend" ? undefined : l.selected}
+            aria-label={l.ariaLabel ?? `${l.name}${l.price ? `, ${l.price}` : ""}${l.kind === "home" ? ", home" : ""}${l.rank ? `, number ${l.rank} on your wishlist` : ""}${l.statusLabel ? `, ${l.statusLabel}` : ""}`}
             onClick={() => onSelect(l.id)}
             ref={(el) => {
               if (!el) {
