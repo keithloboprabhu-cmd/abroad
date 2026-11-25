@@ -79,8 +79,10 @@ function monthly(body) {
 const out = {};
 let fetched = 0;
 for (const city of catalog) {
-  if (only?.length && !only.includes(city.id)) continue;
   const file = new URL(`${city.id}.json`, cacheDir);
+  // With --only, the other cities still come from the cache so the output stays whole.
+  const skip = only?.length && !only.includes(city.id);
+  if (skip && !existsSync(file)) continue;
   if (existsSync(file)) {
     out[city.id] = JSON.parse(await readFile(file, "utf8"));
     continue;
