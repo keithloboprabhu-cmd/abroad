@@ -106,6 +106,7 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
       buildGlobe({
         home,
         trips,
+        showDots: true,
         wishlist: openSelected ? wishlist : [],
         selectedWindowId: selectedId,
         // Only cities that could still go there glow: not ones already planned, booked or done.

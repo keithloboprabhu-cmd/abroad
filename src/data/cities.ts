@@ -40,7 +40,8 @@ export const CITY_LIST: City[] = KB_INDEX.map((c, i) => ({
   airports: c.airports,
   code: c.fare_code,
   costLevel: costLevel(c.budget_tier),
-  highs: c.climate?.high ?? NO_CLIMATE,
+  // Whole degrees: the board and labels show these as they are.
+  highs: c.climate?.high.map(Math.round) ?? NO_CLIMATE,
   rainDays: c.climate?.rain_days,
   accent: ACCENT_OVERRIDE[c.id] ?? CYCLE[i % CYCLE.length],
   region: c.region,

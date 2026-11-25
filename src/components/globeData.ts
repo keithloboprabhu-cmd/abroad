@@ -21,6 +21,8 @@ interface Options {
   selectedCityId?: string | null;
   /** Show every catalog city as a small tappable dot. */
   showCandidates?: boolean;
+  /** Show every catalog city as a quiet dot with no label: the map's backdrop. */
+  showDots?: boolean;
   /** Number the wishlist cities. */
   showRanks?: boolean;
   /**
@@ -40,6 +42,7 @@ export function buildGlobe({
   selectedWindowId = null,
   selectedCityId = null,
   showCandidates = false,
+  showDots = false,
   showRanks = false,
   fareOf,
   friendsByCity,
@@ -141,6 +144,14 @@ export function buildGlobe({
         labels.push(label);
       }
       label.friends = names;
+    }
+  }
+
+  // Backdrop dots go in last so they never take a label or a price.
+  if (showDots && !showCandidates) {
+    for (const c of CITY_LIST) {
+      if (seen.has(c.id)) continue;
+      pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "candidate", sticker: false, selected: false });
     }
   }
 
