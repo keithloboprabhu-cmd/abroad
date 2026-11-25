@@ -24,6 +24,8 @@ import { navFrom } from "./nav";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { useInsets } from "./useInsets";
+import { money } from "@/data/rates";
+import { homeStats } from "@/lib/wrapped";
 import { useNudges } from "./useNudges";
 import { usePlan } from "./usePlan";
 import "./app.css";
@@ -201,6 +203,8 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
     navigator.vibrate?.(10);
   };
 
+  const stats = useMemo(() => homeStats(home, windows, trips, CITIES, ctx.today), [home, windows, trips, ctx.today]);
+
   // Let the globe arrive first, then flip the board in.
   const onReady = useCallback(() => {
     window.setTimeout(() => setLive(true), reducedMotion ? 0 : 900);
@@ -259,7 +263,40 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
         onReady={onReady}
       />
 
-      <TopBar ref={bar} clock={{ city: home.name, timeZone: home.tz }} links={LINKS} />
+      <TopBar ref={bar} clock={{ city: home.name, timeZone: home.tz }} links={LINKS}>
+        <ul className="home-stats" aria-label="Your semester at a glance">
+          {stats.next && (
+            <li>
+              <Link className="home-stat" href={`/trip?w=${stats.next.window.id}`}>
+                <strong>{stats.next.city.name}</strong>
+                {stats.next.days === 0 ? "now" : stats.next.days === 1 ? "tomorrow" : `in ${stats.next.days} days`}
+                {stats.next.trip.status === "idea" ? ", if you go" : ""}
+              </Link>
+            </li>
+          )}
+          <li>
+            <Link className="home-stat" href="/budget">
+              {ctx.hasBudget ? (
+                <>
+                  <strong>{money(ctx.summary.left, state.budget.currency)}</strong> left
+                </>
+              ) : (
+                "Set a budget"
+              )}
+            </Link>
+          </li>
+          <li>
+            <Link className="home-stat" href="/schedule">
+              <strong>{stats.windowsLeft}</strong> free {stats.windowsLeft === 1 ? "window" : "windows"} left
+            </Link>
+          </li>
+          <li>
+            <Link className="home-stat" href="/stickers">
+              <strong>{stats.countries.length}</strong> {stats.countries.length === 1 ? "country" : "countries"} visited
+            </Link>
+          </li>
+        </ul>
+      </TopBar>
 
       <div ref={dock} className="dock">
         <div className="nudge-slot" aria-live="polite">

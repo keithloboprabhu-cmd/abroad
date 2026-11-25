@@ -62,9 +62,11 @@ interface Props {
   clock?: { city: string; timeZone: string };
   /** Links to the other screens. */
   links?: { href: string; label: string }[];
+  /** An optional second row under the bar. */
+  children?: React.ReactNode;
 }
 
-export const TopBar = forwardRef<HTMLElement, Props>(function TopBar({ clock, links = [] }, ref) {
+export const TopBar = forwardRef<HTMLElement, Props>(function TopBar({ clock, links = [], children }, ref) {
   const [open, setOpen] = useState(false);
   const menu = useRef<HTMLDivElement>(null);
 
@@ -106,6 +108,7 @@ export const TopBar = forwardRef<HTMLElement, Props>(function TopBar({ clock, li
         {clock && <HomeClock city={clock.city} timeZone={clock.timeZone} />}
         <ThemeToggle />
       </div>
+      {children && <div className="topbar-below">{children}</div>}
     </header>
   );
 });

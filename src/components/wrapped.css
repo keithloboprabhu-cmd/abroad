@@ -1,0 +1,207 @@
+/* Abroad Wrapped: big numbers and stickers. Loud on purpose; everything else in the app is quiet. */
+
+.wrapped {
+  display: grid;
+  gap: 14px;
+  max-width: 760px;
+}
+
+.wrapped-hero {
+  margin: 10px 4px 8px;
+}
+
+.wrapped-kicker {
+  margin: 0 0 6px;
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+}
+
+.wrapped-hero h1 {
+  margin: 0 0 16px;
+  font-size: var(--fs-xxl);
+  font-weight: var(--fw-heavy);
+  font-variation-settings: "wdth" 88;
+  letter-spacing: -0.04em;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+
+.wrapped-numbers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+}
+
+.wrapped-numbers > div {
+  display: grid;
+  align-content: end;
+  min-height: 132px;
+  padding: 16px 18px;
+  border-radius: var(--r-lg);
+  color: var(--board);
+}
+
+.wrapped-numbers [data-tone="sunflower"] {
+  background: var(--sunflower);
+}
+
+.wrapped-numbers [data-tone="sky"] {
+  background: var(--sky);
+}
+
+.wrapped-numbers [data-tone="mint"] {
+  background: var(--mint);
+}
+
+.wrapped-numbers [data-tone="lilac"] {
+  background: var(--lilac);
+}
+
+.wrapped-numbers dd {
+  margin: 0;
+  font-size: var(--fs-xxl);
+  font-weight: var(--fw-strong);
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.wrapped-numbers dt {
+  margin-top: 6px;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+}
+
+.wrapped-card {
+  padding: 22px 20px;
+  border-radius: var(--r-lg);
+  background: var(--raised);
+  box-shadow: var(--shadow-card);
+}
+
+.wrapped-card[data-tone="ink"] {
+  background: var(--board);
+  color: var(--flap-text);
+}
+
+.wrapped-card[data-tone="lilac"] {
+  background: var(--lilac);
+  color: var(--board);
+  box-shadow: none;
+}
+
+.wrapped-card h2 {
+  margin: 0 0 12px;
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-heavy);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.wrapped-big {
+  margin: 0;
+  font-size: var(--fs-xxl);
+  font-weight: var(--fw-strong);
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.wrapped-line {
+  margin: 10px 0 0;
+  font-size: var(--fs-base);
+  line-height: 1.35;
+}
+
+.wrapped-note {
+  min-height: 1.3em;
+  margin: 10px 0 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+
+.wrapped-stickers {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  gap: 14px 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wrapped-stickers li {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.wrapped-records {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+}
+
+.wrapped-records > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--line);
+}
+
+.wrapped-records dt {
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+}
+
+.wrapped-records dd {
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-heavy);
+  text-align: right;
+}
+
+.wrapped-records dd .mono {
+  margin-left: 6px;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-regular);
+}
+
+.wrapped-friends {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-strong);
+  line-height: 1.25;
+}
+
+.wrapped-share {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  margin: 10px 4px 30px;
+}
+
+.wrapped-quote {
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-strong);
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+@media (min-width: 700px) {
+  .wrapped-numbers {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .wrapped-numbers dd {
+    font-size: var(--fs-xl);
+  }
+}
