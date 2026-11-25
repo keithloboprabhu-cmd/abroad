@@ -20,7 +20,9 @@
     "kb:index": "node --no-warnings scripts/kb/build-index.ts",
     "kb:validate": "node --no-warnings scripts/kb/validate.ts",
     "kb:coverage": "node --no-warnings scripts/kb/coverage.ts",
-    "kb:seed": "node --no-warnings scripts/kb/seed.ts"
+    "kb:seed": "node --no-warnings scripts/kb/seed.ts",
+    "kb:airports": "node scripts/kb/fetch-airports.mjs",
+    "kb:research": "node --no-warnings scripts/kb/research-city.ts"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",

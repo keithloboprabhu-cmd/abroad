@@ -64,6 +64,31 @@ A group is complete when it has what the thinnest sample has (for example
 events in at least four months). Two samples are still partial on a real gap:
 Rome and Amsterdam have no priced transit ticket.
 
+**2026-11-25 · REST Countries is out; country basics come from Wikidata.**
+The prompt names REST Countries for a new country's currency and languages.
+Its free v3.1 API was retired and the replacement needs an API key, so the
+pipeline reads the same facts from the country's Wikidata item (CC0, no key).
+
+**2026-11-25 · Wikimedia's `maxlag` is honored, then dropped on the last try.**
+Requests send `maxlag=5`. Wikidata often reports more lag than that for hours
+at a time, which would fail every lookup. The fetcher waits and retries, and
+on its final attempt asks without the limit: one cached read per city.
+
+**2026-11-25 · The pipeline needs a contact in its User-Agent before it runs for real.**
+Wikimedia and Nominatim ask automated clients to identify themselves with a
+way to reach the operator. The command-line tool sends a generic name for now
+and was rate-limited (HTTP 429) in testing. Set a project URL or address in
+the User-Agent before the engine goes live.
+
+**2026-11-25 · On-demand research: stages 1 to 6 are built; the rest wait for keys.**
+`src/kb/pipeline/` identifies a place on Wikidata, dedupes it against the KB,
+finds airports, pulls Wikipedia and Wikivoyage text, computes climate and
+borrows cost bands, with every stage logged and a failed stage skipped. The
+grounding checks are built and tested. Not built: OpenTripMap and Overpass
+places (OpenTripMap needs a key), official-source lookups (needs a search
+API), synthesis (needs a Gemini or Groq key), and everything that stores or
+shares results (stubs, job queue, notifications), which needs Supabase.
+
 **2026-11-25 · `seed.ts` has only been run with `--dry-run`.**
 There is no Supabase project to write to yet.
 
