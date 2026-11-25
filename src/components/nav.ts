@@ -4,6 +4,7 @@ const SCREENS = [
   { href: "/schedule", label: "Schedule" },
   { href: "/budget", label: "Budget" },
   { href: "/friends", label: "Friends" },
+  { href: "/stickers", label: "Stickers" },
 ];
 
 /** Links to every screen except the one you are on. */

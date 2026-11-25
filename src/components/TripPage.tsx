@@ -1,13 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useReducedMotion } from "motion/react";
 import { CITIES, CITY_LIST } from "@/data/cities";
 import { hasSeededLodging, lodgingFor, placesFor, wikivoyageLink } from "@/data/places";
 import { RATES, money, ratesDate } from "@/data/rates";
-import { drawSticker } from "@/globe/stickerArt";
 import { convert, overSafeSpend } from "@/lib/budget";
 import { addDays, formatRange, formatShort, formatWithWeekday, WEEKDAYS_SHORT, weekday } from "@/lib/dates";
 import { flightLinks, stayLinks } from "@/lib/deeplinks";
@@ -20,7 +19,9 @@ import type { PlanContext } from "@/lib/plan";
 import { useSemester } from "@/lib/store";
 import { useTheme } from "@/lib/theme";
 import { windowDays } from "@/lib/windows";
+import { CitySticker } from "./CitySticker";
 import { Globe } from "./Globe";
+import { ItineraryMap } from "./ItineraryMap";
 import { buildGlobe } from "./globeData";
 import { STATUS_LABEL } from "./StatusGlyph";
 import { navFrom } from "./nav";
@@ -50,13 +51,7 @@ const fetchedLabel = (iso: string) =>
 
 /** The trip as a boarding pass. When the trip is done the stub tears off and shows the city's sticker. */
 function Ticket({ home, city, w, trip, fare, fetched }: { home: City; city: City; w: TravelWindow; trip: Trip; fare: number | null; fetched: string | null }) {
-  const sticker = useRef<HTMLCanvasElement>(null);
   const done = trip.status === "done";
-  useEffect(() => {
-    const el = sticker.current;
-    const c = el?.getContext("2d");
-    if (el && c) drawSticker(c, el.width, city.id, city.accent);
-  }, [city, done]);
 
   return (
     <section className="ticket" data-done={done || undefined} aria-label={`Trip to ${city.name}`}>
@@ -93,7 +88,7 @@ function Ticket({ home, city, w, trip, fare, fetched }: { home: City; city: City
       </div>
       <div className="ticket-stub">
         {done ? (
-          <canvas ref={sticker} width={240} height={240} role="img" aria-label={`${city.name} sticker`} />
+          <CitySticker city={city} size={240} />
         ) : (
           <>
             <div className="ticket-fare mono">{fare !== null ? `€${fare}` : "No fare"}</div>
@@ -358,6 +353,8 @@ function Itinerary({ city, w, trip }: { city: City; w: TravelWindow; trip: Trip 
       ) : stops.length === 0 ? (
         <p className="empty">Nothing planned yet. Press &ldquo;Plan my days&rdquo; for a first pass, or add places one at a time.</p>
       ) : (
+        <>
+        <ItineraryMap plans={plans} places={places} cityName={city.name} />
         <ol className="days">
           {plans.map((plan) => (
             <li key={plan.day}>
@@ -409,6 +406,7 @@ function Itinerary({ city, w, trip }: { city: City; w: TravelWindow; trip: Trip 
             </li>
           ))}
         </ol>
+        </>
       )}
 
       {unplanned.length > 0 && (

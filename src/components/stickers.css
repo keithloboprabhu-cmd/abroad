@@ -1,20 +1,42 @@
-.sticker-book {
-  height: 100%;
-  overflow: auto;
-  padding: 28px 20px 48px;
+/* Sticker book: your profile. Earned stickers in full color, the rest waiting. */
+
+.sticker {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 6px 10px rgba(23, 32, 51, 0.18));
 }
 
-.sticker-book h1 {
-  margin: 0 0 20px;
-  font-size: var(--fs-xl);
+.sticker-home {
+  grid-template-columns: 120px minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  max-width: 520px;
+  margin-bottom: 22px;
+}
+
+.sticker-home .btn {
+  margin-top: 12px;
+}
+
+.sticker-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 22px 4px 12px;
+  font-size: var(--fs-md);
   font-weight: var(--fw-heavy);
-  letter-spacing: -0.03em;
 }
 
-.sticker-book ul {
+.sticker-heading .mono {
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-regular);
+}
+
+.sticker-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 18px 14px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -23,14 +45,29 @@
 .sticker-card {
   display: grid;
   justify-items: center;
-  gap: 8px;
+  gap: 2px;
   font-size: var(--fs-sm);
   font-weight: var(--fw-strong);
+  text-align: center;
 }
 
-.sticker-card canvas {
-  width: 100%;
-  max-width: 180px;
-  height: auto;
-  filter: drop-shadow(0 6px 10px rgba(23, 32, 51, 0.18));
+.sticker-card .sticker {
+  max-width: 150px;
+  margin-bottom: 6px;
+}
+
+.sticker-when {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-regular);
+}
+
+/* Not earned: faded and flat, with "Not yet" in words underneath. */
+.sticker-card[data-locked] .sticker {
+  opacity: 0.32;
+  filter: grayscale(1);
+}
+
+.sticker-card[data-locked] {
+  color: var(--ink-soft);
 }

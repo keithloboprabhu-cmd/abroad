@@ -1,36 +1,107 @@
 "use client";
 
-import { useEffect, useRef } from "react";
-import { CITY_LIST } from "@/data/cities";
-import type { City } from "@/lib/model";
-import { drawSticker } from "@/globe/stickerArt";
+import { useEffect, useMemo } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { CITIES, CITY_LIST } from "@/data/cities";
+import { formatRange } from "@/lib/dates";
+import { useSemester } from "@/lib/store";
+import { homeStats } from "@/lib/wrapped";
+import { CitySticker } from "./CitySticker";
+import { navFrom } from "./nav";
+import { TopBar } from "./TopBar";
+import { useAppReady } from "./useAppReady";
+import { usePlan } from "./usePlan";
+import "./app.css";
+import "./ui.css";
+import "./schedule.css";
 import "./stickers.css";
 
-function Sticker({ city }: { city: City }) {
-  const canvas = useRef<HTMLCanvasElement>(null);
-  useEffect(() => {
-    const el = canvas.current;
-    const ctx = el?.getContext("2d");
-    if (el && ctx) drawSticker(ctx, el.width, city.id, city.accent);
-  }, [city]);
-  return (
-    <li className="sticker-card">
-      <canvas ref={canvas} width={480} height={480} role="img" aria-label={`${city.name} sticker`} />
-      <span>{city.name}</span>
-    </li>
-  );
-}
+const LINKS = navFrom("/stickers");
 
-/** The sticker book: one die-cut sticker per city. */
+/** Your profile: one die-cut sticker for every city you have been to, and the ones still to earn. */
 export function StickerBook() {
+  const ready = useAppReady();
+  const router = useRouter();
+  const { state, ctx } = usePlan();
+  const windows = useSemester((s) => s.windows);
+
+  useEffect(() => {
+    if (ready && !ctx) router.replace("/onboarding");
+  }, [ready, ctx, router]);
+
+  const earned = useMemo(() => {
+    const byId = new Map(windows.map((w) => [w.id, w]));
+    const out = new Map<string, string>();
+    for (const t of state.trips) {
+      const w = byId.get(t.windowId);
+      if (t.status === "done" && w && CITIES[t.cityId]) out.set(t.cityId, formatRange(w.start, w.end));
+    }
+    return out;
+  }, [state.trips, windows]);
+
+  if (!ready || !ctx) return <main className="page" aria-busy="true" />;
+
+  const stats = homeStats(ctx.home, windows, state.trips, CITIES, ctx.today);
+  const mine = CITY_LIST.filter((c) => earned.has(c.id));
+  const rest = CITY_LIST.filter((c) => !earned.has(c.id) && c.id !== ctx.home.id);
+
   return (
-    <main className="sticker-book">
-      <h1>Sticker book</h1>
-      <ul>
-        {CITY_LIST.map((c) => (
-          <Sticker key={c.id} city={c} />
-        ))}
-      </ul>
+    <main className="page">
+      <TopBar clock={{ city: ctx.home.name, timeZone: ctx.home.tz }} links={LINKS} />
+      <div className="page-body">
+        <header className="page-head">
+          <h1 className="sheet-title">Sticker book</h1>
+          <p className="sheet-lede">
+            Every city you finish earns its sticker. {mine.length === 0 ? "Mark a trip done to earn your first." : `${mine.length} so far, across ${stats.countries.length + 1} ${stats.countries.length === 0 ? "country" : "countries"}.`}
+          </p>
+        </header>
+
+        <section className="sheet panel sticker-home" aria-label="Home base">
+          <CitySticker city={ctx.home} />
+          <div>
+            <h2 className="panel-title">{ctx.home.name}</h2>
+            <p className="sheet-lede">Home base this semester.</p>
+            <Link className="btn btn-primary" href="/wrapped">
+              See your Wrapped
+            </Link>
+          </div>
+        </section>
+
+        <section aria-labelledby="earned-title">
+          <h2 id="earned-title" className="sticker-heading">
+            Earned <span className="mono">{mine.length}</span>
+          </h2>
+          {mine.length === 0 ? (
+            <p className="empty">Nothing yet. Open a trip and set it to Done when you are back.</p>
+          ) : (
+            <ul className="sticker-grid">
+              {mine.map((c) => (
+                <li className="sticker-card" key={c.id}>
+                  <CitySticker city={c} />
+                  <span>{c.name}</span>
+                  <span className="mono sticker-when">{earned.get(c.id)}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+
+        <section aria-labelledby="todo-title">
+          <h2 id="todo-title" className="sticker-heading">
+            Still to earn <span className="mono">{rest.length}</span>
+          </h2>
+          <ul className="sticker-grid">
+            {rest.map((c) => (
+              <li className="sticker-card" data-locked key={c.id}>
+                <CitySticker city={c} label={`${c.name} sticker, not earned yet`} />
+                <span>{c.name}</span>
+                <span className="sticker-when">Not yet</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
     </main>
   );
 }

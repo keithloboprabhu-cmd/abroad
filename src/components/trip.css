@@ -63,7 +63,7 @@
   border-left-color: transparent;
 }
 
-.ticket-stub canvas {
+.ticket-stub .sticker {
   width: 104px;
   height: 104px;
 }
@@ -316,6 +316,75 @@
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
+}
+
+/* ---- Itinerary map: a to-scale sketch of one day ---- */
+
+.imap {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.imap svg {
+  width: 100%;
+  height: auto;
+}
+
+.imap-bg {
+  fill: var(--paper);
+}
+
+.imap-other {
+  fill: var(--raised);
+  stroke: var(--ink-soft);
+  stroke-width: 2;
+}
+
+.imap-leg {
+  stroke: var(--ink);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 0.1 8;
+}
+
+.imap-leg[data-mode="transit"] {
+  stroke-dasharray: none;
+}
+
+.imap-stop {
+  fill: var(--ink);
+  stroke: var(--paper);
+  stroke-width: 3;
+}
+
+.imap-num {
+  fill: var(--paper);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.imap-name {
+  fill: var(--ink);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  paint-order: stroke;
+  stroke: var(--paper);
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+
+.imap-scale {
+  stroke: var(--ink-soft);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.imap-scale-text {
+  fill: var(--ink-soft);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: var(--fs-xs);
 }
 
 /* ---- Itinerary ---- */
