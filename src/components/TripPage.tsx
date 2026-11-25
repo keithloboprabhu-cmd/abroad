@@ -111,7 +111,13 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
   const theme = useTheme((s) => s.theme);
   const reducedMotion = useReducedMotion() ?? false;
   const wishlist = useSemester((s) => s.wishlist);
+  const trips = useSemester((s) => s.trips);
   const days = windowDays(w);
+  // Cities already planned, booked or done in another window keep that window.
+  const taken = useMemo(
+    () => new Set(trips.filter((t) => t.status !== "idea" && t.windowId !== w.id).map((t) => t.cityId)),
+    [trips, w.id],
+  );
 
   const options = useMemo(() => {
     const rank = new Map(wishlist.map((x) => [x.cityId, x.rank]));
@@ -122,15 +128,25 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
         high: ctx.highFor(c, w),
         fits: fitScore(days, isFar(ctx.home, c)) !== null,
         rank: rank.get(c.id) ?? null,
+        taken: taken.has(c.id),
       }))
-      .sort((a, b) => Number(b.fits) - Number(a.fits) || (a.fare ?? 9999) - (b.fare ?? 9999));
-  }, [ctx, w, wishlist, days]);
+      .sort((a, b) => Number(b.fits && !b.taken) - Number(a.fits && !a.taken) || (a.fare ?? 9999) - (b.fare ?? 9999));
+  }, [ctx, w, wishlist, days, taken]);
 
   const globe = useMemo(
-    () => buildGlobe({ home: ctx.home, showCandidates: true, selectedCityId: currentId, fareOf: (c) => ctx.fareFor(c, w) }),
-    [ctx, w, currentId],
+    () =>
+      buildGlobe({
+        home: ctx.home,
+        showCandidates: true,
+        selectedCityId: currentId,
+        fareOf: (c) => (taken.has(c.id) ? null : ctx.fareFor(c, w)),
+      }),
+    [ctx, w, currentId, taken],
   );
-  const fits = (id: string) => options.find((o) => o.city.id === id)?.fits ?? false;
+  const fits = (id: string) => {
+    const o = options.find((x) => x.city.id === id);
+    return Boolean(o && o.fits && !o.taken);
+  };
 
   return (
     <div className="picker">
@@ -158,7 +174,7 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
             <button
               type="button"
               className="row row-button"
-              disabled={!o.fits}
+              disabled={!o.fits || o.taken}
               aria-pressed={o.city.id === currentId}
               onClick={() => onPick(o.city.id)}
             >
@@ -167,7 +183,9 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
                   {o.city.name}
                   {o.rank !== null && <span className="tag">Wishlist {o.rank}</span>}
                 </div>
-                <div className="row-sub">{o.fits ? `${o.city.country}, high of ${o.high}°C` : `Too far for ${days} days`}</div>
+                <div className="row-sub">
+                  {o.taken ? "Already on your plan" : o.fits ? `${o.city.country}, high of ${o.high}°C` : `Too far for ${days} days`}
+                </div>
               </div>
               <span className="mono row-price">{o.fare !== null ? `€${o.fare}` : "No fare"}</span>
             </button>
@@ -184,7 +202,10 @@ function Flights({ ctx, city, w }: { ctx: PlanContext; city: City; w: TravelWind
   const max = Math.max(1, ...priced.map((d) => d.quote!.price));
   const lowest = priced.length ? priced.reduce((a, b) => (b.quote!.price < a.quote!.price ? b : a)) : null;
   const mine = days.find((d) => d.date === w.start)?.quote ?? null;
-  const saving = lowest && mine && lowest.date !== w.start ? mine.price - lowest.quote!.price : 0;
+  // Only a day either side of your window is a realistic swap; further out you would miss class.
+  const near = priced.filter((d) => d.date === addDays(w.start, -1) || d.date === addDays(w.start, 1));
+  const better = mine && near.length ? near.reduce((a, b) => (b.quote!.price < a.quote!.price ? b : a)) : null;
+  const saving = better && mine ? mine.price - better.quote!.price : 0;
   const fetched = priced[0] ? fetchedLabel(priced[0].quote!.fetchedAt) : null;
 
   return (
@@ -207,17 +228,17 @@ function Flights({ ctx, city, w }: { ctx: PlanContext; city: City; w: TravelWind
                   <span className="fare-price mono">{d.quote ? `€${d.quote.price}` : "–"}</span>
                   <span className="fare-day">
                     {WEEKDAYS_SHORT[weekday(d.date)]}
-                    <span className="mono"> {formatShort(d.date).split(" ")[1]}</span>
+                    <span className="mono">{formatShort(d.date).split(" ")[1]}</span>
                   </span>
                 </li>
               );
             })}
           </ol>
           <p className="panel-note">
-            {saving > 0 && lowest
-              ? `Leaving ${formatWithWeekday(lowest.date)} is €${saving} cheaper than your window's first day. `
+            {saving > 0 && better
+              ? `Leaving ${formatWithWeekday(better.date)} instead would save €${saving}. `
               : mine
-                ? "Your window starts on the cheapest day nearby. "
+                ? "A day earlier or later would not be cheaper. "
                 : ""}
             Round-trip fares seen recently, fetched {fetched}. Sample data.
           </p>

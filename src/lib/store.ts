@@ -302,6 +302,8 @@ export const useSemester = create<State & Actions>()(
           if (!CITIES[cityId] || cityId === s.semester?.cityId || !s.windows.some((w) => w.id === windowId)) return s;
           const current = s.trips.find((t) => t.windowId === windowId);
           if (current?.cityId === cityId) return s;
+          // A city you have already planned, booked or been to keeps its own window.
+          if (s.trips.some((t) => t.cityId === cityId && t.status !== "idea" && t.windowId !== windowId)) return s;
           // The city can only be in one place: drop any other draft of it.
           const trips = s.trips.filter((t) => t.windowId !== windowId && !(t.cityId === cityId && t.status === "idea"));
           trips.push({ id: `${windowId}:${cityId}`, windowId, cityId, status: current?.status ?? "idea", locked: true });

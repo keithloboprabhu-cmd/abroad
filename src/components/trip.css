@@ -243,7 +243,7 @@
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 5px;
-  height: 172px;
+  height: 188px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -289,7 +289,10 @@
 }
 
 .fare-day {
+  display: grid;
+  justify-items: center;
   color: var(--ink-soft);
+  line-height: 1.2;
   white-space: nowrap;
 }
 

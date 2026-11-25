@@ -93,7 +93,11 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
         trips,
         wishlist: openSelected ? wishlist : [],
         selectedWindowId: selectedId,
-        fareOf: openSelected && selectedWindow ? (c) => ctx.fareFor(c, selectedWindow) : undefined,
+        // Only cities that could still go there glow: not ones already planned, booked or done.
+        fareOf:
+          openSelected && selectedWindow
+            ? (c) => (trips.some((t) => t.cityId === c.id && t.status !== "idea") ? null : ctx.fareFor(c, selectedWindow))
+            : undefined,
       }),
     [home, trips, wishlist, selectedId, openSelected, selectedWindow, ctx],
   );
@@ -152,12 +156,12 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
   const selectCity = (cityId: string) => {
     if (cityId === home.id) return select(null);
     // With an open window selected, tapping a city puts it there.
-    if (openSelected && selectedWindow) {
+    const trip = trips.find((t) => t.cityId === cityId);
+    if (openSelected && selectedWindow && (!trip || trip.status === "idea")) {
       store.setDestination(selectedWindow.id, cityId);
       navigator.vibrate?.(10);
       return;
     }
-    const trip = trips.find((t) => t.cityId === cityId);
     if (trip) select(trip.windowId === selectedId ? null : trip.windowId);
   };
 
@@ -185,7 +189,7 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
   } else if (selectedWindow) {
     text = `${formatRange(selectedWindow.start, selectedWindow.end)} is open.`;
     detail = skipped.includes(selectedWindow.id)
-      ? "You are keeping it free. Tap a city to fill it."
+      ? "Kept free. Tap a city to fill it."
       : "Tap a glowing city to go there. Brighter is cheaper.";
   } else if (windows.length === 0) {
     text = "No free windows yet.";

@@ -109,14 +109,14 @@ function BurnChart({ points, start, end, today, total, currency }: { points: Bur
 
         {/* Even pace: spend the same every day and land on zero. */}
         <line x1={x(start)} y1={y(total)} x2={x(end)} y2={y(0)} className="burn-pace" />
-        <text x={x(end) - 4} y={y(0) - 8} textAnchor="end" className="burn-note">
+        <text x={x(addDays(start, Math.round(span * 0.62))) + 8} y={y(total * 0.38) - 10} className="burn-note">
           Even pace
         </text>
 
         {todayInRange && (
           <>
             <line x1={x(today)} x2={x(today)} y1={pad.top - 6} y2={H - pad.bottom} className="burn-today" />
-            <text x={x(today) + 5} y={pad.top + 2} className="burn-note">
+            <text x={x(today) + 6} y={H - pad.bottom - 7} className="burn-note">
               Today
             </text>
           </>
@@ -125,7 +125,13 @@ function BurnChart({ points, start, end, today, total, currency }: { points: Bur
         <path d={path} className="burn-line" />
         <circle cx={x(last.date)} cy={y(last.left)} r="5" className="burn-dot" />
         {!shown && (
-          <text x={Math.min(x(last.date) + 10, width - pad.right)} y={y(last.left) - 10} textAnchor={x(last.date) > width * 0.7 ? "end" : "start"} className="burn-value">
+          <text
+            x={x(last.date) > width * 0.7 ? x(last.date) - 10 : x(last.date) + 10}
+            y={y(last.left)}
+            dy={y(last.left) < pad.top + 14 ? "1.5em" : "-0.7em"}
+            textAnchor={x(last.date) > width * 0.7 ? "end" : "start"}
+            className="burn-value"
+          >
             {money(last.left, currency)} left
           </text>
         )}

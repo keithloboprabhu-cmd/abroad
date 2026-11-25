@@ -7,21 +7,26 @@ weekends, trips, budget and friends in one place.
 
 ## Status
 
-Phase 1 of 4: globe and home base. Everything saves on your device; there is
-no backend or sign-in yet. Fares and temperatures are sample data, and the app
-says so wherever a price appears.
+Phases 1 and 2 of 4 are built: the globe and home base, then trips and budget.
+Everything saves on your device; there is no backend or sign-in yet. Fares,
+lodging prices and exchange rates are sample data, and the app says so wherever
+a number appears.
 
 What works today:
 
-- **Onboarding** (`/onboarding`): home base, a wishlist you rank by tapping cities on the globe, free weekends on a semester calendar, and a first draft plan. Or load the seeded "Spring in London" demo.
-- **Map** (`/`): the globe with your trips, a timeline you drag to see where you are each weekend, and a split-flap departure board.
+- **Onboarding** (`/onboarding`): home base, a wishlist you rank by tapping cities on the globe, free weekends on a semester calendar, and a first plan. Or load the seeded "Spring in London" demo.
+- **Map** (`/`): the globe with your trips, a timeline you drag to see where you are each weekend, and the departure board.
+- **Semester optimizer**: the board's Re-plan button assigns wishlist cities to free windows, scored on fare, weather, fit, budget and wishlist rank. Lock a pick, move it to another window (it swaps if that one is taken), remove it, or shift the price and weather priorities; everything unlocked is re-planned around what is fixed.
+- **Trip planner** (`/trip`): pick a destination (cheaper cities glow brighter on the globe), compare fares by departure day, choose a neighborhood, build a day-by-day itinerary, check the cost against your safe spend, and book through deep links.
+- **Budget** (`/budget`): total, fixed costs and expenses in several currencies, and the safe spend per weekend they leave.
 - **Class schedule** (`/schedule`): classes, exams, excursions and breaks. It suggests the long weekends your timetable allows and flags windows that clash with an exam.
 - **Trips in four states**: grey dots (idea), blue line (planned), heavier red line (booked), city sticker (done).
 - **Sticker book** (`/stickers`): one sticker per city. Eight have landmark art so far; the rest use a star.
 - Day and night themes, reduced-motion mode, keyboard control, phone layout, installable as a home-screen app.
 
-Not built yet: the semester optimizer, trip planner, fare cache, budget,
-friends and nudges (Phases 2 and 3), and saving to Supabase.
+Not built yet: friends and nudges (Phase 3), city-zoom maps and Abroad Wrapped
+(Phase 4), and saving to Supabase. The fare cache schema and nightly refresh
+function are written but have never run against the live Travelpayouts API.
 
 ## Run it
 
@@ -52,9 +57,10 @@ Open http://localhost:3000. Add `?perf=1` to see frame times while the globe mov
 src/design/           Design tokens: the only source of colors, radii, type and motion
 src/globe/            Globe: shaders, spin physics, arcs, pins, stickers, city labels
 src/components/       Screens and UI: onboarding, map, schedule, board, calendar, timeline
-src/lib/              Data model, date math, travel-window rules, draft plan, saved store
-src/data/             City catalog, sample fares and weather, the demo semester
+src/lib/              Data model, travel windows, optimizer, fares, budget, itineraries, saved store
+src/data/             City catalog, places, sample fares and rates, the demo semester
 supabase/migrations/  Postgres schema with row level security (not connected yet)
+supabase/functions/   Nightly fare refresh (Deno Edge Function)
 scripts/              Token, texture and icon build steps
 e2e/                  End-to-end tests
 ```
@@ -68,3 +74,33 @@ Monday), stopping at five days, an exam or an excursion. Days inside a break
 are always free. Windows never overlap, and one that lands on an exam is
 flagged rather than silently removed. The rules live in `src/lib/windows.ts`
 with tests beside them.
+
+## How the optimizer works
+
+Planning a semester is an assignment problem: each free window gets at most one
+city and each city at most one window. Every possible pairing gets a score from
+0 to 1, built from five parts:
+
+| Part | What scores well |
+| --- | --- |
+| Price | A cheap date for that city, and cheap in absolute terms |
+| Weather | An average high between 18 and 26°C |
+| Fit | Far cities in 4 to 5 day windows; near cities in 2 to 3 |
+| Budget | A trip cost at or under your safe spend per weekend |
+| Rank | Higher on your wishlist |
+
+Price and weather share 55% of the score in the proportion you set with the
+sliders; fit takes 20%, rank 15% and budget 10%. Pairings that cannot work (a
+far city in a 3-day window) are ruled out, and the Hungarian algorithm then
+finds the set of pairings with the highest total. That is the best plan
+overall, which a first-come greedy pass can miss. Anything locked, pinned,
+planned or booked is taken out of the problem first and left where it is.
+
+The code is in `src/lib/optimizer/`, with tests that check it against brute
+force on small cases.
+
+## Decisions
+
+- **Cached fares, not live ones.** A nightly job stores the cheapest fare seen per route and day in Postgres, and the app only ever reads that table. It is free, fast, and works on a train with no signal. The cost is that a price can be a day or two old, so every price is shown as "seen recently" with the date it was fetched, and booking always happens on the airline or search site.
+- **The client never calls outside APIs.** Fares, places, routing, weather and exchange rates all go through Supabase and are cached there. API keys stay on the server, one student's lookup warms the cache for everyone, and a third-party outage cannot break the app.
+- **Safe spend, not a spreadsheet.** The budget boils down to one number: what you can spend on each free weekend left. Logged expenses replace a trip's estimate as they come in, so nothing is counted twice.
