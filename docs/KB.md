@@ -1,0 +1,141 @@
+# The city knowledge base (KB)
+
+Student-focused guides for every city in the catalog. They power search, the
+wishlist, the guide pages, the optimizer's hints and the trip cost estimate.
+
+## Where things live
+
+| Path | What it is |
+| --- | --- |
+| `data/catalog.json` | The 150 seed cities: id, name, country, coordinates, time zone, airports, aliases |
+| `data/cities/<id>.json` | One researched guide per city |
+| `data/countries.json`, `data/countries/<CODE>.json` | Country rules. New countries go in their own file |
+| `data/destination-stubs.json` | Trip-worthy places that are not full cities (Cinque Terre, Isle of Skye) |
+| `data/climate.json` | Monthly climate per city, from Open-Meteo |
+| `data/seed/` | The gold-standard samples as delivered. Do not edit |
+| `packages/kb-schema/src/city.ts` | The schema. Every object is strict |
+| `src/kb/` | Search, record scoring, validation, tourist-tax parsing |
+| `scripts/kb/` | `validate`, `coverage`, `seed`, `build-index`, `fetch-climate` |
+
+Commands: `npm run kb:validate -- <id> <id>`, `npm run kb:coverage -- --region "Italy"`,
+`npm run kb:index` (rebuilds what the app reads), `npm run kb:seed -- --dry-run`.
+
+## Writing a city guide
+
+Copy the shape of `data/cities/florence.json` exactly. Same fields, same
+depth, same tone. The schema rejects unknown or misspelled fields.
+
+### The rules
+
+1. **Never invent a number.** A price, tax, fine, date or law is either
+   - `"verification": "verified"` with a `source` (or `sources`) URL you
+     actually opened and that states the fact, or
+   - `"verification": "knowledge"` when you are confident from background
+     knowledge but did not confirm it; add it to `meta.verify_before_launch`, or
+   - `"verification": "estimate"` for a rough figure (typical prices, lodging
+     bands, daily budget).
+   If you cannot find a price, set `"price": null` and say what you know in
+   `notes`. A null is better than a guess.
+2. **Prefer official sources**: tourism boards, transit operators' fare pages,
+   airport sites, city tax pages, national government sites. Reputable press
+   for 2026 changes. Blogs are leads to confirm, not sources, unless nothing
+   better exists.
+3. **Every URL you cite goes in the record's `sources` list too**, with a
+   short label and `"accessed": "<today>"`.
+4. **When sources disagree**, record the most authoritative value and say so in
+   `notes` (the Barcelona sample does this for the Aerobús).
+5. **Stable facts must be right**: neighborhoods, classic sights, dishes, day
+   trips. Cross-check when unsure.
+6. **Venues**: only long-established bars, clubs and cafes that you have
+   confirmed are open. Two to four per city. Prefer area-level guidance.
+   `venues_note` must say to verify before display.
+7. **Write for students**: plain words, practical tips that save money, time
+   or trouble. No filler, no sales language.
+8. **Use the catalog's `lat`, `lng`, `timezone` and `country_code`** for the
+   city. Time zones are IANA zones ("Europe/Rome", never "Europe/Florence").
+9. **`weekend_trips_from_here`** holds ids only, each from `data/catalog.json`
+   or `data/destination-stubs.json`. If a great weekend trip is in neither,
+   add a stub for it to `data/destination-stubs.json`.
+10. **`region`** is the broad area the samples use: "Western Europe",
+    "Southern Europe", "Central Europe", "Northern Europe", "Eastern Europe",
+    and so on.
+
+### Content policy
+
+- **Cannabis and drugs**: legal status, visitor rules, public-use rules,
+  fines and scams, and how legal retail works where it exists (Dutch
+  coffeeshops). Never name or link illegal sellers, gray-area clubs or ways
+  around the law. If the city follows the country rule with nothing local to
+  add, the summary is `"See country rules."`.
+- **Safety**: factual and practical. Only specific, sourced night-time
+  cautions. Do not stigmatize whole neighborhoods.
+- **Nightlife**: the guide page adds drink-spiking advice and the emergency
+  number itself; keep `safety.emergency` correct.
+- **Travel advisories**: outside the EU and UK, the country (or city) record
+  needs `travel_advisory {level, checked_on, url}` from travel.state.gov, and
+  `health_notes`. Never state a level without the date you checked it.
+
+### Tourist tax sentences
+
+`costs.tourist_tax.summary` is parsed into a rule, so write it in one of these
+patterns. Use the three-letter currency code before the amount.
+
+| Situation | Write it like this |
+| --- | --- |
+| No tax | `No overnight tourist tax in force in <city> as of this research.` |
+| Flat per person | `EUR 4 per person per night (guests over 13).` |
+| By kind of stay | `Per person per night: hostels EUR 4, 1-star EUR 3.50, 3-star EUR 6; short-term rentals EUR 6. Charged for up to 7 consecutive nights.` |
+| Percentage | `7.5% of the net room price for all paid overnight stays.` |
+| Percentage, night cap | `5% of the accommodation cost, capped at 5 consecutive nights.` |
+| Percentage, money cap | `5% of the room price, capped at EUR 10 per night.` |
+
+Labels the parser knows: hostels, 1-star to 5-star, luxury hotels, hotels,
+short-term rentals, tourist apartments, campsites. `npm run kb:validate` fails
+if the sentence cannot be parsed.
+
+### Seasonality
+
+`best_months` and `shoulder` are three-letter month names. In
+`avoid_or_caution`, `month` is a month ("Aug"), a span ("Jul-Aug", "Nov-Feb")
+or a single date ("27 April").
+
+### Before you call a city done
+
+```bash
+npm run kb:validate -- <id>
+```
+
+It must report 0 errors and 0 warnings for the city. Then check its row in
+`npm run kb:coverage`: every group should show ● (complete).
+
+## Country records
+
+One entry per country, in the shape of `data/seed/countries.json`. Research
+the country before its cities, so a city can say "See country rules." New
+countries go in `data/countries/<CODE>.json` (a single record, not wrapped in
+a list).
+
+Entry rules and cannabis law must be `verified` with sources, or `knowledge`
+and listed for checking. Never present an unverified entry rule as fact.
+
+## Status and scores
+
+- **Volatile facts** are the ones carrying a `verification`: airport
+  transfers, tickets, sourced attraction prices, typical prices, cannabis and
+  alcohol rules, lodging costs, tourist tax, entry rules.
+- **Status**: a city is `verified` only when every volatile fact is
+  `verified` or `estimate`. Otherwise it is `auto_researched`, and the guide
+  says which facts are not checked.
+- **Completeness**: share of field groups filled. Getting in, getting around,
+  sights, costs, safety and practical count double.
+- **Quality score**: 40% completeness, 30% share of volatile facts verified,
+  15% source diversity (full marks at six publishers), 15% freshness (falls
+  after six months). Under 50 shows a "Limited info" note.
+
+## Licences
+
+- Weather: Open-Meteo, CC BY 4.0. Credited on every guide.
+- Wikivoyage and Wikipedia text is CC BY-SA 4.0. Write original text; never
+  copy sentences. A guide that cites them shows the attribution line.
+- OpenStreetMap data is ODbL; show "© OpenStreetMap contributors" wherever it
+  is used.
