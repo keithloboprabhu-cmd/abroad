@@ -21,6 +21,7 @@ data, and the app says so wherever a number appears.
 What works today:
 
 - **Onboarding** (`/onboarding`): home base, a wishlist of as many cities as you like, free weekends on a semester calendar, and a first plan. Or load the seeded "Spring in London" demo.
+- **City guides** (`/city`): every city in the catalog, with a researched guide for the ones done so far. Eleven tabs from getting in to sources; every price, tax and rule says whether it was verified, with its source and date. Tourist tax and airport transfers feed the trip estimate.
 - **Ranked wishlist**: search 150 cities by name or local name ("Praha", "Firenze"), add each as a Must, Want or Maybe, and drag to rank within a tier. Cities the plan cannot place go to a bench with the reason. Edit it any time on the schedule screen.
 - **Map** (`/`): the globe with your trips, a timeline you drag to see where you are each weekend, and the departure board.
 - **Semester optimizer**: the board's Re-plan button assigns wishlist cities to free windows, scored on fare, weather, fit, budget and wishlist rank. Lock a pick, move it to another window (it swaps if that one is taken), remove it, or shift the price and weather priorities; everything unlocked is re-planned around what is fixed.
@@ -38,7 +39,7 @@ What works today:
 
 Not built yet:
 
-- **City guides.** The knowledge base has its tables, schema core, search and a 150-city catalog with real climate data, but every city is still a stub: the researched guides, the guide screen, the on-demand research engine and the review queue are not built. See `docs/DECISIONS.md`.
+- **Most city guides.** The guide screen, schema, validator and scoring are built, and the ten sample cities have full guides. The other 140 are being researched region by region; until then they show "Researching…". The on-demand research engine, student reports and the admin review queue are not built: they need a live Supabase project. See `docs/KB.md` and `docs/DECISIONS.md`.
 - **Saving to Supabase and sign-in.** The schema, row level security and the nightly fare job are written, but no project is connected, so the fare job has never run against the live Travelpayouts API.
 - **Street-level city maps.** The trip planner draws each day to scale without streets. MapLibre takes over once a tile source is chosen.
 - **Real friend accounts.** Friends are "ghosts" you type in yourself.
@@ -67,7 +68,10 @@ Open http://localhost:3000. Add `?perf=1` to see frame times while the globe mov
 | `npm run heightmap` | Re-bake the globe's land and border texture from Natural Earth data |
 | `npm run icons` | Regenerate the app icons |
 | `npm run kb:climate` | Fetch five-year monthly climate for every catalog city from Open-Meteo (resumable) |
-| `npm run kb:index` | Rebuild the bundled city index from the catalog, climate and guides |
+| `npm run kb:index` | Rebuild the bundled city index and the guide files the app serves (runs before dev and build) |
+| `npm run kb:validate` | Check every guide against the schema and the custom rules |
+| `npm run kb:coverage` | Table of field groups, verification counts and quality score per city |
+| `npm run kb:seed -- --dry-run` | Show what would be written to Supabase |
 | `node scripts/record-hero.mjs` | Re-record the hero GIF (needs a production server on port 3100 and ffmpeg) |
 
 ## Layout

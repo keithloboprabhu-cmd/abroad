@@ -32,6 +32,9 @@ jobs:
       - name: Unit tests
         run: npm test
 
+      - name: Validate the knowledge base
+        run: npm run kb:validate && npm run kb:coverage
+
       - name: Build
         run: npm run build
 

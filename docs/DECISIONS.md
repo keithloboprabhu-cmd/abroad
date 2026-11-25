@@ -5,13 +5,67 @@ picking this up would otherwise have to rediscover. Newest first.
 
 ## Knowledge base (KB)
 
-**2026-11-25 · The two seed files have not arrived.**
-`data/seed/cities-sample.json` and `data/seed/countries.json` were not attached
-to the KB prompt. The full city schema has to mirror the sample exactly, so
-`packages/kb-schema` holds only the shared pieces for now (verification states,
-sources, tourist-tax rule, index entry). The city record schema, the tax
-*parser* (sample text to rule), the guide page and the seed research wait for
-them. The tax *calculator* (rule to amount) is built and tested.
+**2026-11-25 · The samples are the standard, so the validator was fitted to them.**
+The seed files arrived and `packages/kb-schema/src/city.ts` mirrors them with
+strict objects. Three checks from the prompt had to bend, because the gold
+samples themselves do not meet them:
+
+- *"Volatile fields must have a source unless they are an estimate."* Many
+  sample facts are `knowledge` with no source, and four tickets (London, Paris)
+  are `verified` with no source of their own. So `knowledge` needs no source,
+  and a `verified` fact without one is a warning, not an error. New guides are
+  held to zero warnings.
+- *"Currencies match the country."* Prague quotes lodging and its daily budget
+  in EUR while tickets are in CZK. `costs.currency` may be the city's currency
+  or EUR; everything else must be the city's currency.
+- *Every cited URL also appears in the record's `sources` list.* Six samples
+  cite field sources that are missing from their list. Not enforced; the
+  Sources tab shows both.
+
+**2026-11-25 · One fix to a sample: Florence's time zone.**
+The sample says `Europe/Florence`, which is not an IANA zone and breaks any
+clock. `data/cities/florence.json` uses `Europe/Rome`. `data/seed/` is kept as
+delivered, and a test pins this as the only difference.
+
+**2026-11-25 · `rules_and_fines_2026` and `whats_new_2026` carry no per-item verification.**
+The prompt lists them as volatile, but in the sample shape they are plain
+strings. They are covered by the record's `sources` and `verify_before_launch`
+rather than a mark on each line.
+
+**2026-11-25 · Even the gold samples are "Auto-researched", not "Verified".**
+Section 6.2 makes a city `verified` only when every volatile fact is verified
+or an estimate. Each sample has at least one `knowledge` fact, so all ten show
+the Auto-researched badge. That is the rule working as written.
+
+**2026-11-25 · `costs.daily_budget` is read as a full day including a hostel bed.**
+The samples do not say. Florence at EUR 60 with a EUR 30 bed and London at
+GBP 70 with a GBP 25 bed only make sense with the bed included. The trip
+estimate therefore uses `daily_budget − hostel_bed[0]` for food, transport and
+sights (never less than 40% of the day), and does not add local transit on top.
+If the samples meant the day without lodging, estimates run low; say so and it
+is a one-line change in `guideExtras`.
+
+**2026-11-25 · Airport transfers use the first priced option listed, not the cheapest.**
+London's cheapest way in is a GBP 1.75 night bus. Guides list the usual way
+first, so the estimate takes that, both ways, at the destination and at home.
+
+**2026-11-25 · The tourist tax is parsed from the guide's sentence.**
+The sample shape has only `tourist_tax.summary`. `src/kb/touristTaxParse.ts`
+reads it into the rule shape from the prompt, and the validator fails any
+sentence it cannot read. `docs/KB.md` lists the patterns to write in.
+
+**2026-11-25 · Guides are served as static files from `public/kb/`.**
+`npm run kb:index` (run before dev and build) writes one JSON per guide. The
+page fetches it from the app's own origin and the service worker keeps a copy.
+Swapping to Supabase later changes `src/kb/useGuide.ts` only.
+
+**2026-11-25 · Completeness thresholds are set at the samples' level.**
+A group is complete when it has what the thinnest sample has (for example
+events in at least four months). Two samples are still partial on a real gap:
+Rome and Amsterdam have no priced transit ticket.
+
+**2026-11-25 · `seed.ts` has only been run with `--dry-run`.**
+There is no Supabase project to write to yet.
 
 **2026-11-25 · The app reads the KB from bundled JSON until Supabase is connected.**
 There is still no Supabase project or sign-in. The `kb_*` migration is written
