@@ -5,20 +5,12 @@
  * where it came from, a city's status, the parsed tourist-tax rule, and the
  * small index entry the app bundles for search, the globe and the optimizer.
  *
- * The full city record schema mirrors data/seed/cities-sample.json and lives
- * in ./city.ts once those samples are in the repo.
+ * The full city and country records are in ./city.ts, which mirrors
+ * data/seed/cities-sample.json.
  */
 import { z } from "zod";
 
-/**
- * How far a volatile fact (a price, tax, law, rule or dated event) can be trusted.
- * - verified: checked against a cited source by a person
- * - auto: taken by the pipeline from a cited open source, not yet human-checked
- * - knowledge: general knowledge, no source checked
- * - estimate: a computed or rough figure, labelled as such
- */
-export const Verification = z.enum(["verified", "auto", "knowledge", "estimate"]);
-export type Verification = z.infer<typeof Verification>;
+export { Verification } from "./verification.ts";
 
 export const KbStatus = z.enum(["stub", "auto_researched", "verified", "needs_review"]);
 export type KbStatus = z.infer<typeof KbStatus>;
@@ -126,7 +118,30 @@ export const KbIndexEntry = z.object({
    */
   hints: z.enum(["research", "derived"]),
   climate: Climate.nullable(),
+  /** From the researched guide; absent while the city is a stub. */
+  guide: z
+    .object({
+      tagline: z.string(),
+      /** The city's own currency. */
+      currency: z.string(),
+      ideal_stay_days: z.number(),
+      crowd_peaks: z.array(month),
+      daytrip_hub: z.boolean(),
+      /** A student's day all in, and a hostel bed (low, high), in `costs_currency`. */
+      daily_budget: z.number(),
+      hostel_bed: z.tuple([z.number(), z.number()]),
+      costs_currency: z.string(),
+      /** Null when the city has no overnight tax. In the city's currency. */
+      tourist_tax: TouristTaxRule.nullable(),
+      /** The usual way in from the main airport (the first priced one listed), in the city's currency. */
+      airport_transfer: z.number().nullable(),
+      quality: z.number().int().min(0).max(100),
+      last_researched: isoDate,
+    })
+    .optional(),
 });
 export type KbIndexEntry = z.infer<typeof KbIndexEntry>;
 
 export const KbIndex = z.array(KbIndexEntry);
+
+export * from "./city.ts";

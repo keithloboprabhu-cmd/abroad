@@ -1,0 +1,522 @@
+{
+  "id": "amsterdam",
+  "name": "Amsterdam",
+  "country_code": "NL",
+  "region": "Western Europe",
+  "lat": 52.3676,
+  "lng": 4.9041,
+  "timezone": "Europe/Amsterdam",
+  "currency": "EUR",
+  "languages": [
+    "Dutch",
+    "English widely spoken"
+  ],
+  "tagline": "Canals, bikes, Rembrandt and Van Gogh, and coffeeshops with stricter rules than you think.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "University of Amsterdam (UvA)",
+      "Vrije Universiteit (VU)",
+      "CIEE and IES program centers"
+    ],
+    "note": "The Netherlands is a growing destination; most programs teach in English."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "AMS",
+        "name": "Schiphol",
+        "km_to_center": 15
+      },
+      {
+        "iata": "EIN",
+        "name": "Eindhoven (budget airlines)",
+        "km_to_center": 125
+      }
+    ],
+    "main_rail_stations": [
+      "Amsterdam Centraal (Eurostar to London/Brussels/Paris, ICE to Germany)",
+      "Amsterdam Zuid"
+    ],
+    "intercity_bus": "FlixBus from Sloterdijk and Duivendrecht"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "AMS",
+      "mode": "train",
+      "route": "NS Intercity / Sprinter",
+      "to": "Amsterdam Centraal",
+      "minutes": 15,
+      "price": 6,
+      "currency": "EUR",
+      "notes": "Trains every few minutes, nearly 24 hours; tap a contactless card (OVpay) at the gates.",
+      "verification": "estimate",
+      "source": "https://www.thetrainline.com/train-times/amsterdam-schiphol-airport-to-amsterdam-centraal"
+    },
+    {
+      "from_iata": "AMS",
+      "mode": "bus",
+      "route": "Bus 397 (Amsterdam Airport Express)",
+      "to": "Museumplein / Leidseplein",
+      "minutes": 30,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Good for the museum quarter.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Bike like a local; trams, metro and ferries fill in. Tap contactless in and out (OVpay).",
+    "tickets": [
+      {
+        "name": "GVB 1-hour ticket",
+        "price": null,
+        "currency": "EUR",
+        "notes": "Contactless tap in/out also works; verify current price.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "GVB 1-7 day tickets",
+      "Free ferries behind Centraal to Amsterdam-Noord"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "9292",
+      "NS",
+      "GVB",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt"
+    ],
+    "bikes_scooters": "Rent a bike (Swapfiets monthly subscription for semester students; day rentals widely available). Lock it to something with two locks.",
+    "night_transport": "Night buses; trams stop around 12:30am."
+  },
+  "neighborhoods": [
+    {
+      "name": "Jordaan",
+      "vibe": "Canals, brown cafes, markets",
+      "stay_here_if": "You want classic Amsterdam"
+    },
+    {
+      "name": "De Pijp",
+      "vibe": "Albert Cuyp market, cafes, young crowd",
+      "stay_here_if": "You want lively and local"
+    },
+    {
+      "name": "Oud-West",
+      "vibe": "Foodhallen, Vondelpark, residential",
+      "stay_here_if": "You want calmer and good value"
+    },
+    {
+      "name": "Amsterdam-Noord",
+      "vibe": "Creative docklands, NDSM wharf, festivals",
+      "stay_here_if": "You want edgy and cheaper"
+    },
+    {
+      "name": "Museum Quarter",
+      "vibe": "Rijksmuseum, Van Gogh, upscale",
+      "stay_here_if": "You want culture on the doorstep"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Rijksmuseum",
+      "category": "museum",
+      "why": "Rembrandt's Night Watch, Vermeer",
+      "price_note": "Paid; timed tickets",
+      "booking": "recommended"
+    },
+    {
+      "name": "Van Gogh Museum",
+      "category": "museum",
+      "why": "The largest Van Gogh collection",
+      "price_note": "Paid; timed tickets sell out",
+      "booking": "required"
+    },
+    {
+      "name": "Anne Frank House",
+      "category": "museum",
+      "why": "The secret annex",
+      "price_note": "Online only; tickets released about 6 weeks ahead",
+      "booking": "required"
+    },
+    {
+      "name": "Canal cruise",
+      "category": "experience",
+      "why": "See the UNESCO canal ring",
+      "price_note": "Paid; small open boats beat big glass ones",
+      "booking": "recommended"
+    },
+    {
+      "name": "Vondelpark",
+      "category": "outdoors",
+      "why": "Picnics, bikes, open-air theater in summer",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "A'DAM Lookout",
+      "category": "viewpoint",
+      "why": "Rooftop with Europe's highest swing",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "NDSM Wharf",
+      "category": "neighborhood",
+      "why": "Street art, flea market, festivals",
+      "price_note": "Free (ferry free)",
+      "booking": "none"
+    },
+    {
+      "name": "Albert Cuyp Market",
+      "category": "food",
+      "why": "Stroopwafels, herring, cheese",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Heineken Experience",
+      "category": "experience",
+      "why": "Touristy but popular brewery tour",
+      "price_note": "Paid",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "Free ferry to Noord",
+    "Begijnhof courtyard",
+    "Free lunchtime concerts at the Concertgebouw (Wednesdays, Sep-Jun)",
+    "Bloemenmarkt",
+    "Rijksmuseum gardens"
+  ],
+  "student_discounts": [
+    "CJP cultural youth pass for residents",
+    "Museumkaart (museum card) pays off after about 4-5 museums for long stays"
+  ],
+  "hidden_gems": [
+    "Brouwerij 't IJ windmill brewery",
+    "De Hallen / Foodhallen",
+    "Hortus Botanicus",
+    "Eye Film Museum",
+    "Westerpark"
+  ],
+  "day_trips": [
+    {
+      "name": "Zaanse Schans",
+      "minutes": 20,
+      "mode": "train + walk or bus",
+      "why": "Windmills"
+    },
+    {
+      "name": "Haarlem",
+      "minutes": 15,
+      "mode": "train",
+      "why": "Smaller, charming Amsterdam alternative"
+    },
+    {
+      "name": "Utrecht",
+      "minutes": 27,
+      "mode": "train",
+      "why": "Sunken canal wharfs, student city"
+    },
+    {
+      "name": "Keukenhof",
+      "minutes": 45,
+      "mode": "bus from Schiphol",
+      "why": "Tulip gardens (mid-March to mid-May only)"
+    },
+    {
+      "name": "Rotterdam",
+      "minutes": 40,
+      "mode": "train",
+      "why": "Modern architecture, Markthal"
+    },
+    {
+      "name": "The Hague & Delft",
+      "minutes": 50,
+      "mode": "train",
+      "why": "Girl with a Pearl Earring (Mauritshuis), Delft blue"
+    },
+    {
+      "name": "Giethoorn",
+      "minutes": 120,
+      "mode": "train + bus",
+      "why": "Car-free canal village"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "brussels",
+    "bruges",
+    "paris",
+    "london",
+    "berlin",
+    "cologne",
+    "copenhagen"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Stroopwafel (fresh at a market)",
+      "Herring with onions",
+      "Bitterballen with beer",
+      "Dutch fries with mayo",
+      "Apple pie (Winkel 43)",
+      "Indonesian rijsttafel",
+      "Poffertjes"
+    ],
+    "cheap_eats": [
+      "FEBO wall snacks (krokets)",
+      "Foodhallen",
+      "Surinamese roti and broodje",
+      "Albert Heijn supermarket meals"
+    ],
+    "coffee": [
+      "Lot Sixty One",
+      "Back to Black"
+    ],
+    "markets": [
+      "Albert Cuyp",
+      "Noordermarkt (Saturdays)",
+      "Ten Katemarkt"
+    ],
+    "typical_prices": {
+      "coffee": 3.5,
+      "beer": 6,
+      "cheap_meal": 15,
+      "sit_down_meal": 32,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Leidseplein",
+        "vibe": "Bars, clubs, touristy"
+      },
+      {
+        "name": "Rembrandtplein",
+        "vibe": "Clubs and bars"
+      },
+      {
+        "name": "Jordaan",
+        "vibe": "Brown cafes (traditional pubs)"
+      },
+      {
+        "name": "Noord",
+        "vibe": "Warehouse parties and festivals"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Paradiso",
+        "type": "music venue",
+        "note": "Concerts and club nights in a former church"
+      },
+      {
+        "name": "Melkweg",
+        "type": "music venue",
+        "note": "Concerts and club nights near Leidseplein"
+      },
+      {
+        "name": "Café 't Smalle",
+        "type": "brown cafe",
+        "note": "Canalside traditional pub in the Jordaan"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to 1-3am; clubs later; earlier closing for bars in the Red Light District.",
+    "dress_code_note": "Casual.",
+    "student_nights": "Club nights are cheaper Thursdays."
+  },
+  "cannabis": {
+    "status": "tolerated in licensed coffeeshops",
+    "summary": "About 160 coffeeshops, most in the center; 18+ with passport ID; no alcohol inside. Smoking cannabis in public is banned in the Red Light District, Dam Square, Damrak and Nieuwmarkt (warning, then a EUR 100 fine); coffeeshop terraces are exempt. The city has debated banning tourists from coffeeshops but had not implemented a ban as of 2026. Edibles are strong and slow; never buy from street dealers.",
+    "verification": "verified",
+    "sources": [
+      "https://nltimes.nl/node/66199",
+      "https://www.timeout.com/amsterdam/things-to-do/smoking-weed-amsterdam-guide",
+      "https://nltimes.nl/2026/03/06/red-light-district-businesses-vexed-amsterdam-plan-ban-tourists-coffeeshops"
+    ]
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in the Red Light District and many central areas.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Keukenhof opens (to mid-May)"
+    ],
+    "Apr": [
+      "King's Day, a citywide orange street party (27 April)"
+    ],
+    "May": [
+      "Liberation Day festivals (5 May)"
+    ],
+    "Aug": [
+      "Amsterdam Pride with the Canal Parade",
+      "Grachtenfestival"
+    ],
+    "Oct": [
+      "Amsterdam Dance Event (ADE)"
+    ],
+    "Dec": [
+      "Amsterdam Light Festival (Dec-Jan)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Mar",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Wet, windy and dark (but Light Festival in December)"
+      },
+      {
+        "month": "27 April",
+        "why": "King's Day: hotel prices triple"
+      }
+    ],
+    "weather_summary": "Mild, wet and windy year-round."
+  },
+  "costs": {
+    "hostel_bed": [
+      35,
+      80
+    ],
+    "budget_hotel": [
+      110,
+      190
+    ],
+    "mid_hotel": [
+      190,
+      320
+    ],
+    "daily_budget": 75,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "12.5% of the room price (excluding VAT) in 2026, Europe's highest, on top of 21% hotel VAT; rising to 16% in 2027 (approved November 2026) and planned to reach 20% by 2030-2031.",
+      "verification": "verified",
+      "sources": [
+        "https://nltimes.nl/2026/11/12/amsterdam-approves-sharp-tourist-tax-increase-despite-objections-businesses",
+        "https://www.iamexpat.nl/expat-info/dutch-news/amsterdam-raise-tourist-tax-20-2031"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe; the biggest risk is getting hit by a bike.",
+    "pickpocket_hotspots": [
+      "Centraal Station",
+      "Dam Square",
+      "Trams 2 and 12",
+      "Red Light District"
+    ],
+    "scams": [
+      "Street dealers selling fake or dangerous drugs",
+      "Fake ticket sellers"
+    ],
+    "areas_caution_night": [
+      "Red Light District alleys late at night",
+      "Canals edges when drunk (falls)"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards everywhere; some places are card-only.",
+    "tap_water": "Excellent.",
+    "plug": "Type C/F",
+    "closures": "Shops open shorter hours on Sundays.",
+    "lgbtq": "One of the world's most LGBTQ+ friendly cities.",
+    "accessibility": "Flat, but cobbles and narrow canal-house stairs."
+  },
+  "etiquette": [
+    "Never walk in bike lanes",
+    "No photos of Red Light District workers (fined)",
+    "Lock your bike to something fixed"
+  ],
+  "rules_and_fines_2026": [
+    "Public cannabis smoking ban in the Red Light District, Dam, Damrak and Nieuwmarkt (EUR 100)",
+    "Photographing sex workers prohibited",
+    "Drinking in public banned in the center"
+  ],
+  "whats_new_2026": [
+    "Hotel VAT rose to 21%",
+    "Tourist tax to rise from 12.5% to 16% in 2027",
+    "Coffeeshop tourist-ban proposal under debate"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "museums",
+      "canals",
+      "biking",
+      "nightlife",
+      "festivals"
+    ],
+    "budget_tier": 5,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "May",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Expensive nights (tax + VAT); consider staying in Haarlem or Utrecht. Boost April for tulips and King's Day."
+  },
+  "sources": [
+    {
+      "label": "Amsterdam tourist tax 2027 approval",
+      "url": "https://nltimes.nl/2026/11/12/amsterdam-approves-sharp-tourist-tax-increase-despite-objections-businesses",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Amsterdam tax and VAT",
+      "url": "https://www.iamexpat.nl/expat-info/dutch-news/amsterdam-raise-tourist-tax-20-2031",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Red Light District smoking ban",
+      "url": "https://nltimes.nl/node/66199",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Coffeeshop rules (Time Out)",
+      "url": "https://www.timeout.com/amsterdam/things-to-do/smoking-weed-amsterdam-guide",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Coffeeshop tourist ban debate",
+      "url": "https://nltimes.nl/2026/03/06/red-light-district-businesses-vexed-amsterdam-plan-ban-tourists-coffeeshops",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Exact NS Schiphol fare",
+      "GVB ticket prices",
+      "bus 397 fare",
+      "coffeeshop tourist-ban status",
+      "venue list"
+    ]
+  }
+}

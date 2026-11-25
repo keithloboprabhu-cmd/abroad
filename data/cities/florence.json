@@ -1,0 +1,523 @@
+{
+  "id": "florence",
+  "name": "Florence",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 43.7696,
+  "lng": 11.2558,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian"
+  ],
+  "tagline": "The Renaissance in a walkable city; the US study-abroad capital of Italy, with Tuscany on the doorstep.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Florence University of the Arts (FUA)",
+      "Lorenzo de' Medici Institute",
+      "NYU Florence",
+      "Syracuse Florence",
+      "Florida State Florence",
+      "Kent State Florence"
+    ],
+    "note": "Has one of the highest concentrations of US study-abroad students anywhere."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "FLR",
+        "name": "Florence Peretola (Amerigo Vespucci)",
+        "km_to_center": 5
+      },
+      {
+        "iata": "PSA",
+        "name": "Pisa Galileo Galilei (more budget flights)",
+        "km_to_center": 85
+      },
+      {
+        "iata": "BLQ",
+        "name": "Bologna (alternative)",
+        "km_to_center": 105
+      }
+    ],
+    "main_rail_stations": [
+      "Firenze Santa Maria Novella (SMN)"
+    ],
+    "intercity_bus": "FlixBus from Villa Costanza (tram T1) or Piazzale Montelungo"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "FLR",
+      "mode": "tram",
+      "route": "T2 Vespucci",
+      "to": "Santa Maria Novella station (continues to Piazza San Marco)",
+      "minutes": 20,
+      "price": 2,
+      "currency": "EUR",
+      "notes": "Same ticket as any city ride; price rose from EUR 1.70 on 1 August 2026. Tap contactless on board.",
+      "verification": "verified",
+      "source": "https://florence-on-line.com/travel-tips/buses/florence-tramvia.html"
+    },
+    {
+      "from_iata": "FLR",
+      "mode": "taxi",
+      "route": "Flat fare",
+      "to": "Historic center",
+      "minutes": 20,
+      "price": 25,
+      "currency": "EUR",
+      "notes": "Daytime flat fare; night and holiday surcharges apply.",
+      "verification": "verified",
+      "source": "https://thebettervacation.com/florence/florence-airport-to-city-centre/amp/"
+    },
+    {
+      "from_iata": "PSA",
+      "mode": "people mover + train",
+      "route": "PisaMover to Pisa Centrale, then regional train",
+      "to": "Firenze SMN",
+      "minutes": 80,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Regional train about EUR 9; check PisaMover fare.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Almost everything is walkable; trams T1 and T2 plus buses cover the edges. No metro.",
+    "tickets": [
+      {
+        "name": "Single ticket (bus + tram, 90 minutes)",
+        "price": 2,
+        "currency": "EUR",
+        "notes": "From 1 August 2026 (was EUR 1.70); EUR 3 if bought from the driver.",
+        "verification": "verified",
+        "source": "https://www.feelflorence.it/en/dalle-redazioni/bus-and-tram-florence"
+      },
+      {
+        "name": "10-ride carnet",
+        "price": 18,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.feelflorence.it/en/dalle-redazioni/bus-and-tram-florence"
+      }
+    ],
+    "passes": [
+      "Monthly urban pass EUR 42.20 from August 2026"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "at bus (Autolinee Toscane)",
+      "Moovit",
+      "Trenitalia",
+      "Italo",
+      "itTaxi"
+    ],
+    "rideshare": [
+      "itTaxi",
+      "Uber (limited)"
+    ],
+    "bikes_scooters": "RideMovi bike share; the ZTL limits cars in the center.",
+    "night_transport": "Trams to about 12:30am; taxis via itTaxi."
+  },
+  "neighborhoods": [
+    {
+      "name": "Oltrarno / Santo Spirito",
+      "vibe": "Artisans, piazza nightlife, local feel",
+      "stay_here_if": "You want the best evenings"
+    },
+    {
+      "name": "Sant'Ambrogio",
+      "vibe": "Market, local restaurants, quieter",
+      "stay_here_if": "You want authentic and calm"
+    },
+    {
+      "name": "San Lorenzo",
+      "vibe": "Central Market, near SMN, busy",
+      "stay_here_if": "You want convenience on a budget"
+    },
+    {
+      "name": "Santa Croce",
+      "vibe": "Student bars, basilica, leather school",
+      "stay_here_if": "You want nightlife nearby"
+    },
+    {
+      "name": "Duomo area",
+      "vibe": "The tourist core",
+      "stay_here_if": "You want to be steps from the sights"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Uffizi Gallery",
+      "category": "museum",
+      "why": "Botticelli's Birth of Venus and Primavera",
+      "price_note": "Paid; book a timed slot; first Sunday free",
+      "booking": "required"
+    },
+    {
+      "name": "Galleria dell'Accademia",
+      "category": "museum",
+      "why": "Michelangelo's David",
+      "price_note": "Paid; timed slot",
+      "booking": "required"
+    },
+    {
+      "name": "Duomo complex (Brunelleschi's Dome, Giotto's Bell Tower, Baptistery)",
+      "category": "landmark",
+      "why": "Climb 463 steps to the top of the dome",
+      "price_note": "Cathedral free; climbs need a pass with a timed dome slot",
+      "booking": "required"
+    },
+    {
+      "name": "Ponte Vecchio",
+      "category": "landmark",
+      "why": "Medieval bridge lined with jewelers",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Piazzale Michelangelo",
+      "category": "viewpoint",
+      "why": "The classic sunset over the city",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Climb further to San Miniato al Monte for monks' chant at vespers"
+    },
+    {
+      "name": "Palazzo Pitti & Boboli Gardens",
+      "category": "museum",
+      "why": "Medici palace and terraced gardens",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Palazzo Vecchio",
+      "category": "landmark",
+      "why": "Town hall with a tower climb and secret passages",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Mercato Centrale",
+      "category": "food",
+      "why": "Food hall upstairs, produce market below",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Basilica di Santa Croce",
+      "category": "landmark",
+      "why": "Tombs of Michelangelo, Galileo and Machiavelli",
+      "price_note": "Paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "First Sunday of the month: state museums free (Uffizi, Accademia, Pitti)",
+    "Sunset at Piazzale Michelangelo",
+    "Santo Spirito piazza evenings",
+    "Rose Garden (Giardino delle Rose)",
+    "Window-shopping Oltrarno artisan workshops"
+  ],
+  "student_discounts": [
+    "Reduced state-museum tickets for EU residents aged 18-25 (permesso di soggiorno may qualify)",
+    "Many restaurants offer student menus near the universities"
+  ],
+  "hidden_gems": [
+    "Wine windows (buchette del vino)",
+    "Bardini Garden",
+    "Officina Profumo-Farmaceutica di Santa Maria Novella",
+    "Le Murate (former prison turned cultural hub)",
+    "Fiesole hilltop (bus 7)"
+  ],
+  "day_trips": [
+    {
+      "name": "Pisa & Lucca",
+      "minutes": 60,
+      "mode": "regional train",
+      "why": "Leaning Tower; bike Lucca's walls"
+    },
+    {
+      "name": "Siena",
+      "minutes": 75,
+      "mode": "bus (faster than train) or train",
+      "why": "Piazza del Campo, the Palio (2 Jul / 16 Aug)"
+    },
+    {
+      "name": "San Gimignano",
+      "minutes": 90,
+      "mode": "bus via Poggibonsi",
+      "why": "Medieval towers, Vernaccia wine"
+    },
+    {
+      "name": "Chianti",
+      "minutes": 60,
+      "mode": "bus or wine tour",
+      "why": "Vineyards and tastings"
+    },
+    {
+      "name": "Cinque Terre",
+      "minutes": 150,
+      "mode": "train via La Spezia",
+      "why": "Cliffside villages (better as a weekend)"
+    },
+    {
+      "name": "Bologna",
+      "minutes": 37,
+      "mode": "Frecciarossa",
+      "why": "Food capital, porticoes"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "rome",
+    "venice",
+    "cinque-terre",
+    "milan",
+    "bologna",
+    "verona",
+    "como",
+    "nice"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Bistecca alla fiorentina",
+      "Lampredotto sandwich (tripe; try it once)",
+      "Schiacciata (All'Antico Vinaio is the famous one; lines)",
+      "Ribollita",
+      "Pappa al pomodoro",
+      "Chianti wine",
+      "Cantucci with vin santo"
+    ],
+    "cheap_eats": [
+      "Schiacciata shops",
+      "Mercato Centrale",
+      "Lampredotto carts",
+      "Aperitivo buffets"
+    ],
+    "coffee": [
+      "Ditta Artigianale (specialty coffee)",
+      "Caffè Gilli (historic, pricey)"
+    ],
+    "markets": [
+      "Mercato Centrale (San Lorenzo)",
+      "Mercato di Sant'Ambrogio"
+    ],
+    "typical_prices": {
+      "coffee": 1.3,
+      "beer": 6,
+      "cheap_meal": 10,
+      "sit_down_meal": 30,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Santo Spirito",
+        "vibe": "Piazza drinking, mixed local and student crowd"
+      },
+      {
+        "name": "Santa Croce",
+        "vibe": "American student bars"
+      },
+      {
+        "name": "Sant'Ambrogio",
+        "vibe": "Wine bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Volume",
+        "type": "bar",
+        "note": "Former hat workshop bar on Piazza Santo Spirito"
+      },
+      {
+        "name": "Space Club Firenze",
+        "type": "club",
+        "note": "Popular with study-abroad students"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to about 2am; clubs to 4am.",
+    "dress_code_note": "Smart-casual.",
+    "student_nights": "Study-abroad nights rotate through Santa Croce bars."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Takeaway alcohol sales restricted at night in parts of the center; glass bans in summer.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Pitti Uomo menswear fair (also June)"
+    ],
+    "Apr": [
+      "Scoppio del Carro, an exploding cart at the Duomo (Easter Sunday)"
+    ],
+    "Jun": [
+      "Calcio Storico medieval football (final on 24 June)",
+      "Festa di San Giovanni fireworks (24 June)"
+    ],
+    "Jul": [
+      "Siena Palio (2 July)"
+    ],
+    "Aug": [
+      "Siena Palio (16 August)",
+      "Ferragosto closures"
+    ],
+    "Sep": [
+      "Festa della Rificolona lantern festival (7 September)"
+    ],
+    "Nov": [
+      "Wine and olive oil harvest season in Tuscany"
+    ],
+    "Dec": [
+      "Christmas market in Piazza Santa Croce"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Very hot (bowl valley) and packed"
+      }
+    ],
+    "weather_summary": "Hot summers, cool damp winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      60
+    ],
+    "budget_hotel": [
+      90,
+      160
+    ],
+    "mid_hotel": [
+      160,
+      260
+    ],
+    "daily_budget": 60,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hostels EUR 4, 1-star EUR 3.50, 2-star EUR 4.50, 3-star EUR 6, 4-star EUR 7, 5-star EUR 8; short-term rentals EUR 6. Charged for up to 7 consecutive nights.",
+      "verification": "verified",
+      "source": "https://chekin.com/it/?p=396852"
+    }
+  },
+  "safety": {
+    "overall": "Very safe; petty theft in crowds.",
+    "pickpocket_hotspots": [
+      "SMN station",
+      "Duomo square",
+      "Ponte Vecchio",
+      "Bus 12/13 to Piazzale Michelangelo"
+    ],
+    "scams": [
+      "Fake 'charity' petitions",
+      "Street vendors with counterfeit goods (buyers can be fined too)"
+    ],
+    "areas_caution_night": [
+      "Around SMN station and Fortezza late at night",
+      "Cascine Park after dark"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely; small cash for markets.",
+    "tap_water": "Safe; public water kiosks ('fontanelli') dispense still and sparkling water.",
+    "plug": "Type F/L",
+    "closures": "Many state museums close on Mondays.",
+    "lgbtq": "Friendly.",
+    "accessibility": "Flat center, but narrow sidewalks and cobbles."
+  },
+  "etiquette": [
+    "Don't eat on church steps",
+    "Respect quiet hours in residential Oltrarno",
+    "Order coffee at the bar to save money"
+  ],
+  "rules_and_fines_2026": [
+    "Eating on the sidewalks of some central streets is restricted at peak hours",
+    "Buying counterfeit goods from street vendors can be fined",
+    "ZTL camera fines for cars"
+  ],
+  "whats_new_2026": [
+    "Tram and bus ticket up to EUR 2.00 from 1 August 2026",
+    "T2 tram now continues to Piazza San Marco"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "art",
+      "food",
+      "wine",
+      "history",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Sep"
+    ],
+    "notes": "Ideal base for weekend trips across Tuscany; penalize July-August heat."
+  },
+  "sources": [
+    {
+      "label": "Florence tram fares 2026",
+      "url": "https://florence-on-line.com/travel-tips/buses/florence-tramvia.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Feel Florence buses and trams",
+      "url": "https://www.feelflorence.it/en/dalle-redazioni/bus-and-tram-florence",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Florence tourist tax rates",
+      "url": "https://chekin.com/it/?p=396852",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Florence airport to center",
+      "url": "https://thebettervacation.com/florence/florence-airport-to-city-centre/amp/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Pisa transfer prices",
+      "sidewalk-eating rules",
+      "venue list",
+      "Calcio Storico schedule"
+    ]
+  }
+}

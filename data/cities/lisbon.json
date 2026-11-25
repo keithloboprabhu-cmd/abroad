@@ -1,0 +1,527 @@
+{
+  "id": "lisbon",
+  "name": "Lisbon",
+  "country_code": "PT",
+  "region": "Southern Europe",
+  "lat": 38.7223,
+  "lng": -9.1393,
+  "timezone": "Europe/Lisbon",
+  "currency": "EUR",
+  "languages": [
+    "Portuguese"
+  ],
+  "tagline": "Sunny hills, tiled facades, pastéis de nata and Atlantic beaches 30 minutes away.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universidade de Lisboa",
+      "Universidade Nova de Lisboa",
+      "ISCTE",
+      "CIEE, IES and API programs"
+    ],
+    "note": "Growing destination; strong startup and digital-nomad scene."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "LIS",
+        "name": "Humberto Delgado",
+        "km_to_center": 7
+      }
+    ],
+    "main_rail_stations": [
+      "Santa Apolónia",
+      "Oriente (to Porto and the Algarve)",
+      "Rossio (to Sintra)",
+      "Cais do Sodré (to Cascais)"
+    ],
+    "intercity_bus": "FlixBus and Rede Expressos from Sete Rios and Oriente"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "LIS",
+      "mode": "metro",
+      "route": "Red line (change to blue/green for Baixa)",
+      "to": "Baixa-Chiado / Marquês",
+      "minutes": 25,
+      "price": 1.9,
+      "currency": "EUR",
+      "notes": "Metro entrance is a short walk from Terminal 1 arrivals; needs a reloadable Navegante card (small card fee). Most tourist areas require one change.",
+      "verification": "verified",
+      "source": "https://blog.wego.com/lisbon-airport-to-city-centre/"
+    },
+    {
+      "from_iata": "LIS",
+      "mode": "taxi",
+      "route": "Official taxi rank, fixed fares since 15 Oct 2026",
+      "to": "Zone 1 / Zone 2",
+      "minutes": 20,
+      "price": 16,
+      "currency": "EUR",
+      "notes": "Zone 1 EUR 16 by day / EUR 20 at night; Zone 2 EUR 19 / EUR 23.",
+      "verification": "verified",
+      "source": "https://www.travelextra.ie/?p=155100"
+    },
+    {
+      "from_iata": "LIS",
+      "mode": "rideshare",
+      "route": "Uber / Bolt",
+      "to": "Center",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Typically EUR 10-15; pickup at the P2 car park.",
+      "verification": "verified",
+      "source": "https://thebettervacation.com/lisbon/lisbon-airport-to-city-centre/amp/"
+    },
+    {
+      "from_iata": "LIS",
+      "mode": "bus",
+      "route": "Aerobus",
+      "to": null,
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Permanently cancelled in 2022; older guides still list it.",
+      "verification": "verified",
+      "source": "https://lisbonlisboaportugal.com/ar/airport-to-city-ar.html"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Walkable but very hilly; metro, buses, historic trams, funiculars and ferries across the Tagus.",
+    "tickets": [
+      {
+        "name": "Metro / Carris single (Navegante)",
+        "price": 1.9,
+        "currency": "EUR",
+        "notes": "Zapping (stored-value) is cheaper per ride.",
+        "verification": "verified",
+        "source": "https://blog.wego.com/lisbon-airport-to-city-centre/"
+      }
+    ],
+    "passes": [
+      "Navegante monthly pass (very cheap for residents)",
+      "24-hour pass"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Carris Metropolitana",
+      "Metro Lisboa",
+      "CP (trains)",
+      "Citymapper"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW"
+    ],
+    "bikes_scooters": "GIRA e-bikes; plenty of rental scooters (hills and cobbles are slippery).",
+    "night_transport": "Metro to about 1am; night buses."
+  },
+  "neighborhoods": [
+    {
+      "name": "Alfama",
+      "vibe": "Oldest quarter, fado, viewpoints",
+      "stay_here_if": "You want atmosphere (expect hills)"
+    },
+    {
+      "name": "Bairro Alto",
+      "vibe": "Street-drinking nightlife",
+      "stay_here_if": "You want to party (noisy)"
+    },
+    {
+      "name": "Príncipe Real",
+      "vibe": "Boutiques, gardens, LGBTQ+ scene",
+      "stay_here_if": "You want stylish and calm"
+    },
+    {
+      "name": "Baixa / Chiado",
+      "vibe": "Central grid, shopping",
+      "stay_here_if": "You want flat and central"
+    },
+    {
+      "name": "Cais do Sodré",
+      "vibe": "Pink Street bars, Time Out Market",
+      "stay_here_if": "You want nightlife and trains to the beach"
+    },
+    {
+      "name": "Intendente / Arroios",
+      "vibe": "Multicultural, up-and-coming, cheaper",
+      "stay_here_if": "You're on a budget"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Belém (Jerónimos Monastery, Belém Tower)",
+      "category": "landmark",
+      "why": "Manueline architecture of the Age of Discovery",
+      "price_note": "Paid; long lines",
+      "booking": "recommended",
+      "student_tip": "Pair with the original Pastéis de Belém"
+    },
+    {
+      "name": "Alfama & São Jorge Castle",
+      "category": "landmark",
+      "why": "Castle walls and city views",
+      "price_note": "Castle paid",
+      "booking": "none"
+    },
+    {
+      "name": "Tram 28",
+      "category": "experience",
+      "why": "Historic tram through Alfama and Graça",
+      "price_note": "Single fare; very crowded and a pickpocket hotspot",
+      "booking": "none",
+      "student_tip": "Ride early morning or walk the route"
+    },
+    {
+      "name": "Miradouros (viewpoints)",
+      "category": "viewpoint",
+      "why": "Senhora do Monte, Santa Luzia, São Pedro de Alcântara",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "LX Factory",
+      "category": "neighborhood",
+      "why": "Converted factory with shops, bookstore and Sunday market",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "MAAT & Riverside",
+      "category": "museum",
+      "why": "Contemporary art and architecture",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Oceanário de Lisboa",
+      "category": "experience",
+      "why": "One of Europe's best aquariums",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Time Out Market",
+      "category": "food",
+      "why": "Food hall of top local chefs",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Fado show",
+      "category": "culture",
+      "why": "Melancholic Portuguese music in Alfama",
+      "price_note": "Dinner shows pricey; tasca fado nights cheaper",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "Miradouros at sunset",
+    "Ginjinha shot (about EUR 1.50) at A Ginjinha",
+    "Ferry to Cacilhas for skyline views",
+    "Some museums free on Sundays and holidays for residents",
+    "Feira da Ladra flea market (Tue/Sat)"
+  ],
+  "student_discounts": [
+    "Youth card (Cartão Jovem) for residents under 30",
+    "Student discounts at most museums"
+  ],
+  "hidden_gems": [
+    "Igreja de São Roque",
+    "Gulbenkian gardens and museum",
+    "Pink Street (Rua Nova do Carvalho)",
+    "Park Bar on a car-park rooftop",
+    "Estufa Fria greenhouse"
+  ],
+  "day_trips": [
+    {
+      "name": "Sintra",
+      "minutes": 40,
+      "mode": "train from Rossio",
+      "why": "Pena Palace, Quinta da Regaleira, Moorish Castle"
+    },
+    {
+      "name": "Cascais",
+      "minutes": 40,
+      "mode": "train from Cais do Sodré",
+      "why": "Beach town, Boca do Inferno"
+    },
+    {
+      "name": "Costa da Caparica",
+      "minutes": 40,
+      "mode": "bus",
+      "why": "Long Atlantic beaches and surf"
+    },
+    {
+      "name": "Évora",
+      "minutes": 90,
+      "mode": "train or bus",
+      "why": "Roman temple, Chapel of Bones"
+    },
+    {
+      "name": "Óbidos",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "Walled village, ginjinha in chocolate cups"
+    },
+    {
+      "name": "Nazaré",
+      "minutes": 110,
+      "mode": "bus",
+      "why": "Giant waves (October-March)"
+    },
+    {
+      "name": "Arrábida & Setúbal",
+      "minutes": 60,
+      "mode": "bus or car",
+      "why": "Turquoise coves"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "porto",
+    "lagos",
+    "seville",
+    "madrid",
+    "barcelona",
+    "marrakech",
+    "coimbra"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pastel de nata",
+      "Bifana pork sandwich",
+      "Bacalhau (salt cod, dozens of ways)",
+      "Grilled sardines (June)",
+      "Polvo à lagareiro",
+      "Ginjinha",
+      "Vinho verde"
+    ],
+    "cheap_eats": [
+      "Tascas with daily lunch menus",
+      "Bifanas at O Trevo",
+      "Time Out Market (pricier)"
+    ],
+    "coffee": [
+      "A bica (espresso)",
+      "Specialty spots in Santos and Príncipe Real"
+    ],
+    "markets": [
+      "Mercado da Ribeira",
+      "Mercado de Campo de Ourique"
+    ],
+    "typical_prices": {
+      "coffee": 1,
+      "beer": 3,
+      "cheap_meal": 12,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Bairro Alto",
+        "vibe": "Street drinking, packed lanes"
+      },
+      {
+        "name": "Cais do Sodré / Pink Street",
+        "vibe": "Bars and clubs"
+      },
+      {
+        "name": "Príncipe Real",
+        "vibe": "Cocktails and LGBTQ+ bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Pensão Amor",
+        "type": "bar",
+        "note": "Former brothel turned bar on Pink Street"
+      },
+      {
+        "name": "Park",
+        "type": "rooftop bar",
+        "note": "On top of a car park in Bairro Alto"
+      },
+      {
+        "name": "Lux Frágil",
+        "type": "club",
+        "note": "Iconic riverside club"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bairro Alto bars to 2am; clubs to 6am.",
+    "dress_code_note": "Casual.",
+    "student_nights": "Erasmus nights midweek."
+  },
+  "cannabis": {
+    "status": "decriminalized for personal use (no legal sales)",
+    "summary": "See country rules. Men offering 'hashish' in Baixa and Bairro Alto mostly sell fakes; buying from them is still illegal.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Street drinking is common in Bairro Alto, but glass and late takeaway sales are restricted in some zones.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Carnival"
+    ],
+    "Jun": [
+      "Festas de Lisboa / Santo António street festival with sardines (night of 12-13 June)",
+      "Rock in Rio Lisboa (even years)"
+    ],
+    "Jul": [
+      "NOS Alive festival"
+    ],
+    "Oct": [
+      "Nazaré big-wave season begins"
+    ],
+    "Nov": [
+      "Web Summit"
+    ],
+    "Dec": [
+      "Christmas lights and markets"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak crowds and prices"
+      },
+      {
+        "month": "Dec-Feb",
+        "why": "Rainy (but mild)"
+      }
+    ],
+    "weather_summary": "Sunny and mild most of the year; rainy winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      45
+    ],
+    "budget_hotel": [
+      70,
+      130
+    ],
+    "mid_hotel": [
+      130,
+      220
+    ],
+    "daily_budget": 50,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 4 per person per night (guests over 13).",
+      "verification": "verified",
+      "source": "https://passport.news/article/2249"
+    }
+  },
+  "safety": {
+    "overall": "Very safe.",
+    "pickpocket_hotspots": [
+      "Tram 28",
+      "Tram 15 to Belém",
+      "Baixa",
+      "Santa Justa elevator lines"
+    ],
+    "scams": [
+      "Fake drug sellers",
+      "Overpriced tuk-tuks"
+    ],
+    "areas_caution_night": [
+      "Martim Moniz and Intendente late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely; some tascas cash-only.",
+    "tap_water": "Safe.",
+    "plug": "Type F",
+    "closures": "Some museums close Mondays.",
+    "lgbtq": "Friendly; Príncipe Real hub.",
+    "accessibility": "Steep hills and slippery cobbles (calçada); wear grippy shoes."
+  },
+  "etiquette": [
+    "Couvert (bread, olives) brought to the table is charged if eaten; send it back if you don't want it",
+    "Lunch is the main meal"
+  ],
+  "rules_and_fines_2026": [
+    "Fixed airport taxi fares from 15 October 2026"
+  ],
+  "whats_new_2026": [
+    "Airport taxi fixed fares",
+    "Aerobus no longer runs (ignore outdated guides)"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "beach",
+      "food",
+      "viewpoints",
+      "nightlife",
+      "surf",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Boost June for Santo António; good warm option in October and early spring."
+  },
+  "sources": [
+    {
+      "label": "Lisbon airport fixed taxi fares",
+      "url": "https://www.travelextra.ie/?p=155100",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Lisbon airport transfer guide 2026",
+      "url": "https://blog.wego.com/lisbon-airport-to-city-centre/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Aerobus cancelled",
+      "url": "https://lisbonlisboaportugal.com/ar/airport-to-city-ar.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Lisbon tourist tax",
+      "url": "https://passport.news/article/2249",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Navegante card fee and single fare",
+      "venue list",
+      "Rock in Rio schedule (even years only)"
+    ]
+  }
+}

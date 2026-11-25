@@ -51,6 +51,18 @@ export const CITY_LIST: City[] = KB_INDEX.map((c, i) => ({
   bestMonths: c.best_months,
   avoidMonths: c.avoid_months,
   tags: c.trip_tags,
+  kb: c.guide && {
+    tagline: c.guide.tagline,
+    currency: c.guide.currency,
+    idealStay: c.guide.ideal_stay_days,
+    dailyBudget: c.guide.daily_budget,
+    hostelBed: c.guide.hostel_bed,
+    costsCurrency: c.guide.costs_currency,
+    touristTax: c.guide.tourist_tax,
+    airportTransfer: c.guide.airport_transfer,
+    quality: c.guide.quality,
+    lastResearched: c.guide.last_researched,
+  },
 }));
 
 export const CITIES: Record<string, City> = Object.fromEntries(CITY_LIST.map((c) => [c.id, c]));

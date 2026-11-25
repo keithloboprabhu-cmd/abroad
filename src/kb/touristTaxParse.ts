@@ -1,0 +1,104 @@
+/**
+ * Turns a guide's tourist-tax sentence into a rule the cost estimate can
+ * apply. The sentences follow a few patterns (see docs/KB.md):
+ *
+ *   "No overnight tourist tax ..."                      -> none
+ *   "12.5% of the room price ..."                       -> percent_of_room
+ *   "5% of the accommodation cost ..., capped at 5 consecutive nights"
+ *                                                       -> percent_capped
+ *   "Per person per night: hostels EUR 4, 3-star EUR 6 ... up to 7 consecutive nights"
+ *   "EUR 4 per person per night", "about EUR 6 per night in hostels"
+ *                                                       -> per_person_night
+ */
+import type { TouristTaxRule } from "../../packages/kb-schema/src/index.ts";
+
+export type ParsedTax = { kind: "none" } | { kind: "rule"; rule: TouristTaxRule; currency: string | null } | { kind: "unparsed" };
+
+const NUM = String.raw`(\d+(?:\.\d+)?)`;
+const CUR = String.raw`([A-Z]{3})`;
+
+/** Labels a guide uses for kinds of stay, and the key each maps to. */
+const LABELS: [RegExp, string][] = [
+  [/hostels?/, "hostel"],
+  [/([1-5])-star(?: hotels?)?/, "hotel_$1"],
+  [/luxury hotels?/, "hotel_5"],
+  [/(?:short-term|tourist|holiday|unclassified) (?:rentals?|apartments?|lets?)/, "rental"],
+  [/campsites?|camping/, "campsite"],
+  [/hotels?/, "hotel"],
+];
+const LABEL = String.raw`(?:hostels?|[1-5]-star(?: hotels?)?|luxury hotels?|(?:short-term|tourist|holiday|unclassified) (?:rentals?|apartments?|lets?)|campsites?|camping|hotels?)`;
+
+function keyFor(label: string): string | null {
+  for (const [pattern, key] of LABELS) {
+    const m = label.match(new RegExp(`^${pattern.source}$`));
+    if (m) return key.replace("$1", m[1] ?? "");
+  }
+  return null;
+}
+
+function maxNights(text: string): number | undefined {
+  const m =
+    text.match(/(?:capped at|up to|for up to|maximum of|first)\s+(\d+)\s+(?:consecutive\s+)?nights/i) ??
+    text.match(/(\d+)\s+consecutive nights/i);
+  return m ? Number(m[1]) : undefined;
+}
+
+export function parseTouristTax(summary: string): ParsedTax {
+  const text = summary.replace(/\s+/g, " ").trim();
+  if (/^no (?:overnight |city |local )?(?:tourist|visitor|accommodation|city) (?:tax|levy)/i.test(text) || /^none\b/i.test(text)) return { kind: "none" };
+
+  const nights = maxNights(text);
+  const perPerson = /per person|per night/i.test(text.split(/[.;]/)[0]) && !/^\s*(?:city tax: )?\d+(?:\.\d+)?%/i.test(text);
+
+  // A percentage of the room price, unless the sentence leads with per-night amounts.
+  const pct = text.match(new RegExp(`${NUM}% of the (?:net |nightly )?(?:room|accommodation|nightly)`, "i"));
+  const leadsWithAmounts = new RegExp(`^[^%]*?${CUR} ${NUM}`).test(text) && perPerson;
+  if (pct && !leadsWithAmounts) {
+    const percent = Number(pct[1]);
+    const capM = text.match(new RegExp(`capped at ${CUR} ${NUM}`, "i"));
+    if (nights !== undefined || capM) {
+      return {
+        kind: "rule",
+        currency: capM?.[1] ?? null,
+        rule: { type: "percent_capped", percent, ...(capM ? { cap: Number(capM[2]) } : {}), ...(nights ? { max_nights: nights } : {}) },
+      };
+    }
+    return { kind: "rule", currency: null, rule: { type: "percent_of_room", percent } };
+  }
+
+  // Per person per night, with rates by kind of stay where the sentence gives them.
+  const rates: Record<string, number> = {};
+  let currency: string | null = null;
+  const put = (label: string, value: number, cur: string) => {
+    const key = keyFor(label.trim().toLowerCase());
+    if (key && rates[key] === undefined) rates[key] = value;
+    currency ??= cur;
+  };
+  // "hostels and 1-star EUR 2.60", "hotels about EUR 4-10" (a range takes its low end).
+  const forward = new RegExp(`(${LABEL}(?:(?:,| and) ${LABEL})*) (?:about |around |from )?${CUR} ${NUM}(?:-${NUM})?`, "gi");
+  for (const m of text.matchAll(forward)) {
+    for (const label of m[1].split(/,| and /)) put(label, Number(m[3]), m[2]);
+  }
+  // "EUR 6 per night in hostels", "EUR 8.40 in 4-star hotels".
+  const reverse = new RegExp(`${CUR} ${NUM}(?: per (?:person per )?night)? in (${LABEL})`, "gi");
+  for (const m of text.matchAll(reverse)) put(m[3], Number(m[2]), m[1]);
+
+  const flat = text.match(new RegExp(`${CUR} ${NUM} per person per night`, "i")) ?? text.match(new RegExp(`${CUR} ${NUM} (?:a|per) night`, "i"));
+  if (flat) currency ??= flat[1];
+
+  const keys = Object.keys(rates);
+  if (keys.length === 0 && !flat) return { kind: "unparsed" };
+
+  // The base rate is what a student most likely pays: a hostel, else the lowest listed.
+  const amount = flat && keys.length === 0 ? Number(flat[2]) : (rates.hostel ?? Math.min(...Object.values(rates)));
+  return {
+    kind: "rule",
+    currency,
+    rule: {
+      type: "per_person_night",
+      amount,
+      ...(nights ? { max_nights: nights } : {}),
+      ...(keys.length ? { by_accommodation_type: rates } : {}),
+    },
+  };
+}

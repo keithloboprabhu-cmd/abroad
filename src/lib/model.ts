@@ -2,6 +2,7 @@
  * The app's data model. These shapes mirror the Postgres tables in
  * supabase/migrations so the local store and the database stay interchangeable.
  */
+import type { TouristTaxRule } from "@kb/schema";
 import type { AccentName } from "@/design/tokens";
 
 /** A calendar day as "YYYY-MM-DD". Trips are about days, not instants, so no time zones here. */
@@ -40,6 +41,25 @@ export interface City {
   bestMonths?: number[];
   avoidMonths?: number[];
   tags?: string[];
+  /** Costs and hints from the city's researched guide; absent while it is a stub. */
+  kb?: CityGuideFacts;
+}
+
+export interface CityGuideFacts {
+  tagline: string;
+  /** The city's own currency. */
+  currency: string;
+  idealStay: number;
+  /** A student's day all in (hostel bed included) and a hostel bed (low, high), in `costsCurrency`. */
+  dailyBudget: number;
+  hostelBed: [number, number];
+  costsCurrency: string;
+  /** Null when there is no overnight tax. Amounts are in the city's currency. */
+  touristTax: TouristTaxRule | null;
+  /** The usual way in from the main airport (the first priced one listed), in the city's currency. */
+  airportTransfer: number | null;
+  quality: number;
+  lastResearched: ISODate;
 }
 
 export interface Semester {

@@ -12,7 +12,8 @@ import type { FareIndex } from "./fares";
 import type { Budget, City, Expense, FareQuote, ISODate, Semester, TravelWindow, Trip, WishlistItem } from "./model";
 import { daysNeeded, optimize, type BenchEntry, type OptimizeResult } from "./optimizer/optimize";
 import type { ScoreParts, Weights } from "./optimizer/score";
-import { cheapestBed, estimateTripCost, type CostBreakdown } from "./tripCost";
+import { touristTax } from "@/kb/touristTax";
+import { cheapestBed, estimateTripCost, type CostBreakdown, type CostExtras } from "./tripCost";
 import { orderWishlist } from "./wishlist";
 import { windowDays } from "./windows";
 
@@ -54,6 +55,26 @@ export interface PlanContext {
   safeSpendEur: number | null;
 }
 
+const toEur = (amount: number, currency: string) => convert(amount, currency, "EUR", RATES);
+
+/**
+ * What the city's guide adds to a trip's cost, in EUR: the tourist tax on a
+ * hostel stay, airport transfers both ways at each end, and a daily figure
+ * taken from the guide's own budget (its all-in day less the hostel bed).
+ */
+export function guideExtras(home: City, city: City, days: number, nightlyEur: number): CostExtras {
+  const kb = city.kb;
+  if (!kb) return {};
+  const nights = Math.max(1, days - 1);
+  const nightlyLocal = convert(nightlyEur, "EUR", kb.currency, RATES);
+  const tax = toEur(touristTax(kb.touristTax, { nights, nightlyRate: nightlyLocal, accommodationType: "hostel" }), kb.currency);
+  const there = kb.airportTransfer !== null ? 2 * toEur(kb.airportTransfer, kb.currency) : 0;
+  const back = home.kb && home.kb.airportTransfer !== null ? 2 * toEur(home.kb.airportTransfer, home.kb.currency) : 0;
+  // Never less than 40% of the day, in case the hostel range runs high.
+  const dailySpend = toEur(Math.max(kb.dailyBudget - kb.hostelBed[0], 0.4 * kb.dailyBudget), kb.costsCurrency);
+  return { dailySpend, tax, transfers: there + back };
+}
+
 export function planContext(s: PlanState): PlanContext | null {
   const home = s.semester && CITIES[s.semester.cityId];
   if (!s.semester || !home) return null;
@@ -66,7 +87,7 @@ export function planContext(s: PlanState): PlanContext | null {
   const costFor = (city: City, w: TravelWindow, lodgingId?: string) => {
     const bands = lodgingFor(city);
     const nightly = bands.find((b) => b.id === lodgingId)?.hostel ?? cheapestBed(bands);
-    return estimateTripCost(city, windowDays(w), fareFor(city, w), nightly);
+    return estimateTripCost(city, windowDays(w), fareFor(city, w), nightly, guideExtras(home, city, windowDays(w), nightly));
   };
   const estimateFor = (trip: Trip) => {
     if (trip.estimatedCost !== undefined) return trip.estimatedCost;

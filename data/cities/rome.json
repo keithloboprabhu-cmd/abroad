@@ -1,0 +1,558 @@
+{
+  "id": "rome",
+  "name": "Rome",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 41.9028,
+  "lng": 12.4964,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian"
+  ],
+  "tagline": "Ancient ruins on every corner, the best pasta of your life, and fast trains to Florence and Naples.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "John Cabot University",
+      "American University of Rome",
+      "Sapienza",
+      "Temple Rome",
+      "Loyola Rome",
+      "many US program centers"
+    ],
+    "note": "Italy is the #2 destination for US students."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "FCO",
+        "name": "Fiumicino (Leonardo da Vinci)",
+        "km_to_center": 30
+      },
+      {
+        "iata": "CIA",
+        "name": "Ciampino (budget airlines)",
+        "km_to_center": 15
+      }
+    ],
+    "main_rail_stations": [
+      "Roma Termini",
+      "Roma Tiburtina"
+    ],
+    "intercity_bus": "FlixBus and Itabus from Tiburtina"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "FCO",
+      "mode": "train",
+      "route": "Leonardo Express (non-stop)",
+      "to": "Roma Termini",
+      "minutes": 32,
+      "price": 14,
+      "currency": "EUR",
+      "notes": "Every 15 minutes, about 5:38am-11:27pm from the airport; tap a contactless card at the gate.",
+      "verification": "verified",
+      "source": "https://bluekeys.it/blog/fiumicino-rome-transfer-leonardo-express-train"
+    },
+    {
+      "from_iata": "FCO",
+      "mode": "train",
+      "route": "FL1 regional",
+      "to": "Trastevere / Ostiense / Tiburtina",
+      "minutes": 30,
+      "price": 8,
+      "currency": "EUR",
+      "notes": "Cheaper; doesn't stop at Termini.",
+      "verification": "verified",
+      "source": "https://bluekeys.it/blog/fiumicino-rome-transfer-leonardo-express-train"
+    },
+    {
+      "from_iata": "FCO",
+      "mode": "taxi",
+      "route": "Official white taxi, flat fare",
+      "to": "Anywhere inside the Aurelian Walls",
+      "minutes": 45,
+      "price": 55,
+      "currency": "EUR",
+      "notes": "Fixed fare; use only the official taxi rank.",
+      "verification": "verified",
+      "source": "https://untolditaly.com/rome-airport-transfers/"
+    },
+    {
+      "from_iata": "CIA",
+      "mode": "bus + train",
+      "route": "Ciampino Airlink",
+      "to": "Roma Termini",
+      "minutes": 40,
+      "price": 2.7,
+      "currency": "EUR",
+      "notes": "Bus to Ciampino station, then regional train.",
+      "verification": "verified",
+      "source": "https://untolditaly.com/rome-airport-transfers/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Walk the historic center; metro (lines A, B, C) and buses fill gaps. Buses can be slow and crowded.",
+    "tickets": [
+      {
+        "name": "BIT 100-minute ticket",
+        "price": null,
+        "currency": "EUR",
+        "notes": "Contactless tap-in on metro and many buses; verify current price.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "24/48/72-hour passes",
+      "Monthly pass for students"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Moovit",
+      "Google Maps",
+      "Trenitalia",
+      "Italo",
+      "FREENOW"
+    ],
+    "rideshare": [
+      "FREENOW",
+      "itTaxi",
+      "Uber (taxi/Black only)"
+    ],
+    "bikes_scooters": "Lime and Dott e-bikes and scooters; cobblestones and traffic make it tricky.",
+    "night_transport": "Metro runs to about 11:30pm (1:30am Fri/Sat); night buses ('N' lines)."
+  },
+  "neighborhoods": [
+    {
+      "name": "Trastevere",
+      "vibe": "Ivy-covered lanes, trattorias, student nightlife",
+      "stay_here_if": "You want atmosphere and bars"
+    },
+    {
+      "name": "Monti",
+      "vibe": "Boutiques, wine bars, near the Colosseum",
+      "stay_here_if": "You want central and stylish"
+    },
+    {
+      "name": "Centro Storico (Pantheon / Navona)",
+      "vibe": "The postcard core",
+      "stay_here_if": "You want to walk to everything"
+    },
+    {
+      "name": "Testaccio",
+      "vibe": "Foodie, local, Roman classics",
+      "stay_here_if": "You care most about food"
+    },
+    {
+      "name": "Pigneto",
+      "vibe": "Alternative, street art, cheap aperitivo",
+      "stay_here_if": "You want an off-center local scene"
+    },
+    {
+      "name": "Prati",
+      "vibe": "Elegant, near the Vatican, quieter",
+      "stay_here_if": "You want calm and safe"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Colosseum, Roman Forum & Palatine Hill",
+      "category": "landmark",
+      "why": "The icon of ancient Rome",
+      "price_note": "Combined ticket; nominative (bring ID matching the booking)",
+      "booking": "required",
+      "student_tip": "Book on the official Parco Colosseo site; resellers mark up heavily"
+    },
+    {
+      "name": "Vatican Museums & Sistine Chapel",
+      "category": "museum",
+      "why": "Michelangelo's ceiling, Raphael Rooms",
+      "price_note": "Paid; last Sunday of the month free (huge lines)",
+      "booking": "required"
+    },
+    {
+      "name": "St Peter's Basilica",
+      "category": "landmark",
+      "why": "Largest church in the world; climb the dome",
+      "price_note": "Free entry; dome climb paid",
+      "booking": "none",
+      "student_tip": "Shoulders and knees must be covered"
+    },
+    {
+      "name": "Pantheon",
+      "category": "landmark",
+      "why": "2,000-year-old dome with an open oculus",
+      "price_note": "Small fee (EUR 5)",
+      "booking": "recommended"
+    },
+    {
+      "name": "Trevi Fountain",
+      "category": "landmark",
+      "why": "Toss a coin to return to Rome",
+      "price_note": "EUR 2 ticket for the area by the basin since 2 Feb 2026; viewing from the piazza stays free",
+      "booking": "recommended",
+      "verification": "verified",
+      "source": "https://www.turismoroma.it/en/news/trevi-fountain-new-entry-fee-one-romes-symbols"
+    },
+    {
+      "name": "Borghese Gallery",
+      "category": "museum",
+      "why": "Bernini and Caravaggio in a villa",
+      "price_note": "Paid; timed slots",
+      "booking": "required"
+    },
+    {
+      "name": "Piazza Navona & Campo de' Fiori",
+      "category": "neighborhood",
+      "why": "Baroque squares, market by day, bars by night",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Spanish Steps",
+      "category": "landmark",
+      "why": "Iconic staircase",
+      "price_note": "Free; sitting on the steps is fined",
+      "booking": "none"
+    },
+    {
+      "name": "Appian Way (Via Appia Antica)",
+      "category": "outdoors",
+      "why": "Bike the ancient road past catacombs",
+      "price_note": "Free; bike rental paid",
+      "booking": "none"
+    },
+    {
+      "name": "Giardino degli Aranci & Aventine Keyhole",
+      "category": "viewpoint",
+      "why": "Sunset views; peek at St Peter's through a keyhole",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "First Sunday of the month: state museums and sites free",
+    "Churches with Caravaggios (San Luigi dei Francesi, Santa Maria del Popolo)",
+    "Gianicolo hill sunset",
+    "Drink from the nasoni fountains",
+    "Aperitivo with free snacks"
+  ],
+  "student_discounts": [
+    "EU residents aged 18-25 get reduced tickets at state museums; US students with an Italian permesso di soggiorno may qualify",
+    "ISIC discounts at some private sites"
+  ],
+  "hidden_gems": [
+    "Basilica di San Clemente (three layers of churches)",
+    "Quartiere Coppedè",
+    "Capuchin Crypt",
+    "Centrale Montemartini (statues among turbines)",
+    "Non-Catholic Cemetery and the Pyramid of Cestius"
+  ],
+  "day_trips": [
+    {
+      "name": "Pompeii",
+      "minutes": 150,
+      "mode": "Frecciarossa to Naples + Circumvesuviana",
+      "why": "Ruins frozen by Vesuvius"
+    },
+    {
+      "name": "Tivoli (Villa d'Este & Hadrian's Villa)",
+      "minutes": 60,
+      "mode": "regional train or bus",
+      "why": "Renaissance fountains and an emperor's villa"
+    },
+    {
+      "name": "Ostia Antica",
+      "minutes": 40,
+      "mode": "Roma-Lido train",
+      "why": "Ancient port city, fewer crowds than Pompeii"
+    },
+    {
+      "name": "Orvieto",
+      "minutes": 75,
+      "mode": "regional train",
+      "why": "Hilltop town and cathedral"
+    },
+    {
+      "name": "Florence",
+      "minutes": 90,
+      "mode": "Frecciarossa / Italo",
+      "why": "Renaissance art (better as a weekend)"
+    },
+    {
+      "name": "Civita di Bagnoregio",
+      "minutes": 120,
+      "mode": "train to Orvieto + bus",
+      "why": "'Dying town' on a crumbling hill"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "florence",
+    "naples",
+    "sorrento",
+    "venice",
+    "siena",
+    "bologna",
+    "palermo",
+    "athens"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Cacio e pepe",
+      "Carbonara (no cream)",
+      "Amatriciana",
+      "Supplì",
+      "Pizza al taglio",
+      "Carciofi alla giudia (Jewish Ghetto, in season)",
+      "Maritozzo",
+      "Gelato (avoid neon-colored mountains)"
+    ],
+    "cheap_eats": [
+      "Pizza al taglio by weight (Pizzarium, Forno Campo de' Fiori)",
+      "Testaccio Market",
+      "Trapizzino"
+    ],
+    "coffee": [
+      "Sant'Eustachio Il Caffè",
+      "Tazza d'Oro"
+    ],
+    "markets": [
+      "Testaccio",
+      "Campo de' Fiori",
+      "Mercato Trionfale"
+    ],
+    "typical_prices": {
+      "coffee": 1.3,
+      "beer": 6,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Trastevere",
+        "vibe": "Student bars, crowded piazzas"
+      },
+      {
+        "name": "Campo de' Fiori",
+        "vibe": "Pubs, American students"
+      },
+      {
+        "name": "Pigneto",
+        "vibe": "Alternative bars"
+      },
+      {
+        "name": "Testaccio / Ostiense",
+        "vibe": "Clubs"
+      },
+      {
+        "name": "Monti",
+        "vibe": "Wine bars and cocktails"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Freni e Frizioni",
+        "type": "aperitivo bar",
+        "note": "Trastevere aperitivo spot"
+      },
+      {
+        "name": "Ma Che Siete Venuti a Fà",
+        "type": "craft beer pub",
+        "note": "Tiny Trastevere beer bar"
+      },
+      {
+        "name": "Drink Kong",
+        "type": "cocktail bar",
+        "note": "Highly ranked Monti cocktails"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Aperitivo 6-9pm; bars to 2am; clubs to 4am.",
+    "dress_code_note": "Italians dress up; avoid athleisure for clubs.",
+    "student_nights": "Campo de' Fiori bars run cheap student deals."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules (including the 2025 ban on 'cannabis light' flower).",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Glass and takeaway alcohol banned at night in parts of the center; ordinances change seasonally.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Rome Marathon",
+      "Easter Week at the Vatican (Mar/Apr)"
+    ],
+    "Apr": [
+      "Natale di Roma, Rome's birthday (21 April)"
+    ],
+    "Jun": [
+      "Feast of Saints Peter and Paul (29 June)",
+      "Estate Romana summer events begin"
+    ],
+    "Jul": [
+      "Festa de' Noantri in Trastevere"
+    ],
+    "Oct": [
+      "Rome Film Fest"
+    ],
+    "Dec": [
+      "Christmas market in Piazza Navona",
+      "Vatican Christmas"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Sep",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Extreme heat (often 35°C+) and crowds; mid-August (Ferragosto) closures"
+      }
+    ],
+    "weather_summary": "Hot dry summers, mild wet winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      60
+    ],
+    "budget_hotel": [
+      90,
+      150
+    ],
+    "mid_hotel": [
+      150,
+      260
+    ],
+    "daily_budget": 65,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hotels about EUR 4-10 depending on stars (campsites EUR 3); short-term rentals EUR 6; charged for up to 10 consecutive nights.",
+      "verification": "verified",
+      "source": "https://www.idealista.it/en/news/legal-advice-in-italy/2026/02/03/260733-tourist-tax-in-italy-2025-city-rules-and-rates"
+    }
+  },
+  "safety": {
+    "overall": "Safe; pickpocketing is the main risk.",
+    "pickpocket_hotspots": [
+      "Bus 64 and 40 to the Vatican",
+      "Metro line A",
+      "Termini station",
+      "Trevi and the Spanish Steps"
+    ],
+    "scams": [
+      "Costumed 'gladiators' who demand money for photos",
+      "Unofficial taxis at Termini",
+      "Roses or bracelets pushed into your hand",
+      "Fake petitions"
+    ],
+    "areas_caution_night": [
+      "Around Termini and Esquilino"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules (coperto common).",
+    "cash_vs_card": "Cards widely; carry coins for coffee at the bar.",
+    "tap_water": "Safe; nasoni fountains everywhere.",
+    "plug": "Type F/L",
+    "closures": "Some shops close for lunch; Ferragosto (15 Aug) closures.",
+    "lgbtq": "Friendly; scene around the Colosseum (Gay Street) and Pigneto.",
+    "accessibility": "Cobblestones and steps; metro accessibility varies."
+  },
+  "etiquette": [
+    "Coffee standing at the bar is cheaper than sitting",
+    "No cappuccino after about 11am (locals' rule)",
+    "Cover shoulders and knees in churches"
+  ],
+  "rules_and_fines_2026": [
+    "EUR 2 Trevi basin ticket (from 2 Feb 2026)",
+    "Sitting on the Spanish Steps is fined",
+    "Wading in fountains is fined",
+    "Nominative Colosseum tickets: ID checked"
+  ],
+  "whats_new_2026": [
+    "Trevi Fountain fee",
+    "New EUR 5 tourist fee at some civic museums (Roma MIC rules)",
+    "Jubilee 2025 ended in January 2026, so crowds are back to normal levels"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "history",
+      "food",
+      "art",
+      "religion",
+      "romance"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Oct"
+    ],
+    "notes": "Penalize July-August heat; boost spring and October."
+  },
+  "sources": [
+    {
+      "label": "Trevi Fountain fee (Turismo Roma)",
+      "url": "https://www.turismoroma.it/en/news/trevi-fountain-new-entry-fee-one-romes-symbols",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Fiumicino transfers 2026",
+      "url": "https://bluekeys.it/blog/fiumicino-rome-transfer-leonardo-express-train",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Rome airport transfers 2026",
+      "url": "https://untolditaly.com/rome-airport-transfers/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Italy tourist tax 2026",
+      "url": "https://www.idealista.it/en/news/legal-advice-in-italy/2026/02/03/260733-tourist-tax-in-italy-2025-city-rules-and-rates",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Rome civic museum fees 2026",
+      "url": "https://theartnewspaper.com/2026/02/03/rome-introduces-trevi-fountain-tourist-fee",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "BIT ticket price",
+      "Colosseum ticketing rules",
+      "Pantheon price",
+      "venue list"
+    ]
+  }
+}

@@ -1,0 +1,490 @@
+{
+  "id": "edinburgh",
+  "name": "Edinburgh",
+  "country_code": "GB",
+  "region": "Western Europe",
+  "lat": 55.9533,
+  "lng": -3.1883,
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English"
+  ],
+  "tagline": "A castle on a volcano, the world's biggest arts festival, and the gateway to the Highlands.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "University of Edinburgh",
+      "Edinburgh Napier",
+      "Heriot-Watt"
+    ],
+    "note": "Top UK destination for US students outside London."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "EDI",
+        "name": "Edinburgh Airport",
+        "km_to_center": 13
+      }
+    ],
+    "main_rail_stations": [
+      "Edinburgh Waverley (LNER to London in about 4h20; trains to Glasgow, the Highlands)",
+      "Haymarket"
+    ],
+    "intercity_bus": "Citylink and Megabus from Edinburgh Bus Station"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "EDI",
+      "mode": "bus",
+      "route": "Airlink 100",
+      "to": "Waverley Bridge",
+      "minutes": 30,
+      "price": 6,
+      "currency": "GBP",
+      "notes": "Return GBP 8.50; runs 24 hours; contactless accepted.",
+      "verification": "verified",
+      "source": "https://www.lothianbuses.com/fares-and-tickets/"
+    },
+    {
+      "from_iata": "EDI",
+      "mode": "tram",
+      "route": "Edinburgh Trams",
+      "to": "St Andrew Square / Princes Street",
+      "minutes": 35,
+      "price": 7.9,
+      "currency": "GBP",
+      "notes": "Airport single (the airport is its own fare zone); runs about 6:15am-10:45pm. One source lists GBP 8.50; confirm.",
+      "verification": "verified",
+      "source": "https://www.airporttransferportal.com/es/airport-guides/edi/cost-to-city"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Compact and walkable (with hills and steps); Lothian buses and one tram line.",
+    "tickets": [
+      {
+        "name": "Single bus/tram (city zone)",
+        "price": null,
+        "currency": "GBP",
+        "notes": "Contactless 'TapTapCap' caps daily spend; verify current single fare.",
+        "verification": "knowledge"
+      },
+      {
+        "name": "Network Day ticket (incl. airport)",
+        "price": 14,
+        "currency": "GBP",
+        "verification": "verified",
+        "source": "https://www.airporttransferportal.com/es/airport-guides/edi/cost-to-city"
+      }
+    ],
+    "passes": [
+      "Under-22s living in Scotland get free bus travel (residents only)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Transport for Edinburgh",
+      "Lothian Buses m-tickets",
+      "ScotRail",
+      "Trainline"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "City Cabs / Central Taxis"
+    ],
+    "bikes_scooters": "No city bike share; hilly.",
+    "night_transport": "Lothian night buses."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town",
+      "vibe": "Royal Mile, closes and wynds, castle",
+      "stay_here_if": "You want medieval atmosphere"
+    },
+    {
+      "name": "New Town",
+      "vibe": "Georgian grid, Princes Street, bars on Rose Street",
+      "stay_here_if": "You want central and elegant"
+    },
+    {
+      "name": "Leith",
+      "vibe": "Port, food scene, tram-connected",
+      "stay_here_if": "You want local and cheaper"
+    },
+    {
+      "name": "Marchmont / Newington",
+      "vibe": "Student flats near the Meadows",
+      "stay_here_if": "You want student life"
+    },
+    {
+      "name": "Stockbridge",
+      "vibe": "Village feel, Sunday market",
+      "stay_here_if": "You want charming and calm"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Edinburgh Castle",
+      "category": "landmark",
+      "why": "Crown Jewels of Scotland and the One O'Clock Gun",
+      "price_note": "Paid; timed tickets",
+      "booking": "required"
+    },
+    {
+      "name": "Arthur's Seat",
+      "category": "outdoors",
+      "why": "Hike an extinct volcano in the middle of the city",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Sunrise hike; windy and slippery in rain"
+    },
+    {
+      "name": "Royal Mile",
+      "category": "neighborhood",
+      "why": "Old Town spine from castle to palace",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "National Museum of Scotland",
+      "category": "museum",
+      "why": "Dolly the sheep; free rooftop terrace views",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Calton Hill",
+      "category": "viewpoint",
+      "why": "Classic sunset view",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Palace of Holyroodhouse",
+      "category": "landmark",
+      "why": "The King's official residence in Scotland",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Victoria Street & Grassmarket",
+      "category": "neighborhood",
+      "why": "Colorful curved street said to inspire Diagon Alley",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Underground vaults / Mary King's Close",
+      "category": "experience",
+      "why": "Hidden streets beneath the Old Town; ghost tours",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Dean Village",
+      "category": "neighborhood",
+      "why": "Mill village on the Water of Leith",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "National Museum, National Galleries and Portrait Gallery are free",
+    "Arthur's Seat and Calton Hill",
+    "Free Fringe shows in August",
+    "Water of Leith walkway",
+    "Ceilidh dances (cheap or free some nights)"
+  ],
+  "student_discounts": [
+    "UK student discounts and 16-25 Railcard",
+    "Fringe student tickets and 'Fringe Friday' deals"
+  ],
+  "hidden_gems": [
+    "Circus Lane",
+    "Greyfriars Kirkyard",
+    "Royal Botanic Garden (free main garden)",
+    "Portobello Beach",
+    "Cramond Island (tidal; check tide times)"
+  ],
+  "day_trips": [
+    {
+      "name": "Scottish Highlands & Loch Ness",
+      "minutes": 720,
+      "mode": "full-day coach tour",
+      "why": "Glencoe, lochs and mountains (better as a 2-3 day trip)"
+    },
+    {
+      "name": "Stirling",
+      "minutes": 50,
+      "mode": "train",
+      "why": "Stirling Castle, Wallace Monument"
+    },
+    {
+      "name": "St Andrews",
+      "minutes": 80,
+      "mode": "train to Leuchars + bus",
+      "why": "University town, golf, beaches"
+    },
+    {
+      "name": "Glasgow",
+      "minutes": 50,
+      "mode": "train",
+      "why": "Music scene, Kelvingrove Museum (free)"
+    },
+    {
+      "name": "North Berwick",
+      "minutes": 35,
+      "mode": "train",
+      "why": "Seaside town, Bass Rock gannets"
+    },
+    {
+      "name": "Rosslyn Chapel",
+      "minutes": 45,
+      "mode": "bus",
+      "why": "Ornate chapel from The Da Vinci Code"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "glasgow",
+    "inverness",
+    "isle-of-skye",
+    "london",
+    "york",
+    "dublin",
+    "belfast"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Haggis, neeps and tatties",
+      "Full Scottish breakfast",
+      "Cullen skink (smoked haddock soup)",
+      "Scotch whisky (try a tasting flight)",
+      "Irn-Bru",
+      "Tablet (sweet)"
+    ],
+    "cheap_eats": [
+      "Oink hog roast rolls",
+      "Mosque Kitchen",
+      "Student cafes near George Square"
+    ],
+    "coffee": [
+      "Brew Lab",
+      "Fortitude"
+    ],
+    "markets": [
+      "Stockbridge Sunday Market",
+      "Edinburgh Farmers' Market (Saturdays)"
+    ],
+    "typical_prices": {
+      "coffee": 3.5,
+      "pint": 5.5,
+      "cheap_meal": 12,
+      "sit_down_meal": 25,
+      "currency": "GBP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Cowgate & Grassmarket",
+        "vibe": "Pubs and clubs under the bridges"
+      },
+      {
+        "name": "Rose Street",
+        "vibe": "Pub crawl street"
+      },
+      {
+        "name": "Leith",
+        "vibe": "Bars and live music"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Sandy Bell's",
+        "type": "pub",
+        "note": "Nightly traditional folk music sessions"
+      },
+      {
+        "name": "The Bow Bar",
+        "type": "pub",
+        "note": "Classic whisky and real-ale pub on Victoria Street"
+      },
+      {
+        "name": "Stramash",
+        "type": "live music bar",
+        "note": "Live bands nightly in a former church"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs to 1am; clubs to 3am.",
+    "dress_code_note": "Casual.",
+    "student_nights": "Big student city; weekly university nights."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See UK country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in public places in Edinburgh (by-law), except at licensed events.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Burns Night (25 January)",
+      "Hogmanay ends 1 January"
+    ],
+    "Apr": [
+      "Edinburgh Science Festival",
+      "Beltane Fire Festival (30 April)"
+    ],
+    "Aug": [
+      "Edinburgh Festival Fringe (7-31 Aug 2026; 6-30 Aug 2027)",
+      "Edinburgh International Festival",
+      "Royal Edinburgh Military Tattoo"
+    ],
+    "Dec": [
+      "Christmas market",
+      "Hogmanay New Year festival (29 Dec-1 Jan)"
+    ]
+  },
+  "events_verification": "Fringe 2026/2027 dates verified; others recurring",
+  "events_sources": [
+    "https://www.edfringe.com/",
+    "https://www.edfringe.com/about/what-is-the-fringe/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Aug",
+        "why": "Fringe: amazing, but accommodation prices triple and sell out; book months ahead"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Dark by 3:45pm in midwinter, cold and wet"
+      }
+    ],
+    "weather_summary": "Cool year-round; changeable; long summer evenings."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      50
+    ],
+    "budget_hotel": [
+      80,
+      150
+    ],
+    "mid_hotel": [
+      150,
+      250
+    ],
+    "daily_budget": 55,
+    "currency": "GBP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Visitor levy of 5% of the accommodation cost for stays from 24 July 2026 (the UK's first), capped at 5 consecutive nights, same rate year-round.",
+      "verification": "verified",
+      "source": "https://www.edinburgh.gov.uk/news/article/14452/edinburgh-visitor-levy-comes-into-effect"
+    }
+  },
+  "safety": {
+    "overall": "Very safe.",
+    "pickpocket_hotspots": [
+      "Royal Mile in August",
+      "Princes Street"
+    ],
+    "scams": [
+      "Overpriced 'Highland experience' tours sold on the street"
+    ],
+    "areas_caution_night": [
+      "Cowgate late at night (rowdy)"
+    ],
+    "emergency": "999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See UK rules.",
+    "cash_vs_card": "Card everywhere.",
+    "tap_water": "Excellent.",
+    "plug": "Type G",
+    "closures": "Some attractions have shorter winter hours.",
+    "lgbtq": "Friendly; 'Pink Triangle' around Broughton Street.",
+    "accessibility": "Steep closes and steps in the Old Town."
+  },
+  "etiquette": [
+    "Scottish banknotes are legal in the UK but sometimes refused in England; spend them before you leave Scotland",
+    "Don't call Scots 'English'"
+  ],
+  "rules_and_fines_2026": [
+    "Public drinking banned (city by-law)",
+    "5% visitor levy on accommodation since 24 July 2026"
+  ],
+  "whats_new_2026": [
+    "Edinburgh Visitor Levy live from 24 July 2026",
+    "UK ETA required (GBP 20)"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "history",
+      "hiking",
+      "festivals",
+      "whisky",
+      "highlands-gateway"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Boost August for festival lovers but multiply lodging cost by about 2.5-3x; long daylight in June."
+  },
+  "sources": [
+    {
+      "label": "Edinburgh Visitor Levy (Council)",
+      "url": "https://www.edinburgh.gov.uk/news/article/14452/edinburgh-visitor-levy-comes-into-effect",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Lothian Buses Airlink fares",
+      "url": "https://www.lothianbuses.com/fares-and-tickets/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Edinburgh airport tram fare",
+      "url": "https://www.airporttransferportal.com/es/airport-guides/edi/cost-to-city",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Edinburgh Fringe dates",
+      "url": "https://www.edfringe.com/about/what-is-the-fringe/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Tram airport fare (sources: GBP 7.90 vs 8.50)",
+      "city single fare",
+      "venue list"
+    ]
+  }
+}

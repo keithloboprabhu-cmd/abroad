@@ -16,18 +16,34 @@ export const UNKNOWN_FARE = 120;
 export interface CostBreakdown {
   flights: number;
   stay: number;
+  /** Food, local transport and sights. */
   daily: number;
+  /** The city's tourist tax on the stay. */
+  tax: number;
+  /** Airport to town and back, at both ends where the price is known. */
+  transfers: number;
   total: number;
   nights: number;
 }
 
+/** Costs the knowledge base adds on top of flights, a bed and daily spending. */
+export interface CostExtras {
+  /** Daily spending without lodging, when the city's guide gives one. */
+  dailySpend?: number;
+  tax?: number;
+  transfers?: number;
+}
+
 /** `nightly` is the price per night of wherever you plan to stay. */
-export function estimateTripCost(city: City, days: number, fare: number | null, nightly: number): CostBreakdown {
+export function estimateTripCost(city: City, days: number, fare: number | null, nightly: number, extras: CostExtras = {}): CostBreakdown {
   const nights = Math.max(1, days - 1);
   const flights = fare ?? UNKNOWN_FARE;
   const stay = nights * nightly;
-  const daily = days * (DAILY_SPEND_BY_TIER[city.budgetTier ?? 0] ?? DAILY_SPEND[city.costLevel]);
-  return { flights, stay, daily, total: Math.round(flights + stay + daily), nights };
+  const perDay = extras.dailySpend ?? DAILY_SPEND_BY_TIER[city.budgetTier ?? 0] ?? DAILY_SPEND[city.costLevel];
+  const daily = Math.round(days * perDay);
+  const tax = Math.round(extras.tax ?? 0);
+  const transfers = Math.round(extras.transfers ?? 0);
+  return { flights, stay, daily, tax, transfers, total: Math.round(flights + stay + daily + tax + transfers), nights };
 }
 
 /** The cheapest hostel bed among a city's neighborhoods: the default assumption. */

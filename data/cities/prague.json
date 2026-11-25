@@ -1,0 +1,519 @@
+{
+  "id": "prague",
+  "name": "Prague",
+  "country_code": "CZ",
+  "region": "Central Europe",
+  "lat": 50.0755,
+  "lng": 14.4378,
+  "timezone": "Europe/Prague",
+  "currency": "CZK",
+  "languages": [
+    "Czech"
+  ],
+  "tagline": "A fairy-tale old town, the world's best beer culture, and prices that stretch a student budget.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Charles University",
+      "Anglo-American University",
+      "Prague College",
+      "CIEE, CEA, AIFS, NYU Prague program centers"
+    ],
+    "note": "Popular, affordable Central European base."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "PRG",
+        "name": "Václav Havel Airport Prague",
+        "km_to_center": 17
+      }
+    ],
+    "main_rail_stations": [
+      "Praha hlavní nádraží (to Berlin, Vienna, Budapest, Kraków)"
+    ],
+    "intercity_bus": "FlixBus and RegioJet from Florenc"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "PRG",
+      "mode": "trolleybus + metro",
+      "route": "Trolleybus 59 to Nádraží Veleslavín, then metro A",
+      "to": "Old Town / Můstek",
+      "minutes": 35,
+      "price": 50,
+      "currency": "CZK",
+      "notes": "Regular 90-minute ticket; 46 CZK in the PID Lítačka app. Buy before boarding.",
+      "verification": "verified",
+      "source": "https://pid.cz/en/travel-information/how-do-i-get-from/"
+    },
+    {
+      "from_iata": "PRG",
+      "mode": "bus",
+      "route": "Airport Express (AE)",
+      "to": "Praha hlavní nádraží",
+      "minutes": 40,
+      "price": 200,
+      "currency": "CZK",
+      "notes": "Price doubled from 100 CZK in January 2026; regular tickets not valid.",
+      "verification": "verified",
+      "source": "https://www.expats.cz/czech-news/article/prague-transport-fares-increase-from-january-don-t-pay-more-than-you-have-to"
+    },
+    {
+      "from_iata": "PRG",
+      "mode": "bus + metro",
+      "route": "Bus 100 to Zličín, then metro B",
+      "to": "Center",
+      "minutes": 45,
+      "price": 50,
+      "currency": "CZK",
+      "notes": "Regular ticket.",
+      "verification": "verified",
+      "source": "https://prg.aero/en/public-transport-buses"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Excellent metro (A, B, C), trams and buses on one PID ticket. Fares rose about 30% in January 2026; buying digitally is cheaper.",
+    "tickets": [
+      {
+        "name": "90-minute ticket",
+        "price": 50,
+        "currency": "CZK",
+        "notes": "46 CZK in the app.",
+        "verification": "verified",
+        "source": "https://pid.cz/en/travel-information/how-do-i-get-from/"
+      }
+    ],
+    "passes": [
+      "24h and 72h passes",
+      "Monthly and student discounts in the Lítačka app"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "PID Lítačka",
+      "Mapy.com",
+      "IDOS",
+      "RegioJet",
+      "Bolt"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Liftago"
+    ],
+    "bikes_scooters": "Rekola and Nextbike; scooters are restricted in the center.",
+    "night_transport": "Night trams every 20-30 minutes; metro stops around midnight."
+  },
+  "neighborhoods": [
+    {
+      "name": "Vinohrady",
+      "vibe": "Leafy, wine bars, expat-friendly",
+      "stay_here_if": "You want local and pretty"
+    },
+    {
+      "name": "Žižkov",
+      "vibe": "Most pubs per capita in Europe, TV tower",
+      "stay_here_if": "You want cheap beer and nightlife"
+    },
+    {
+      "name": "Malá Strana",
+      "vibe": "Baroque lanes below the castle",
+      "stay_here_if": "You want romantic and central"
+    },
+    {
+      "name": "Old Town & Josefov",
+      "vibe": "Tourist core, Jewish Quarter",
+      "stay_here_if": "You want to walk everywhere (pricier)"
+    },
+    {
+      "name": "Holešovice",
+      "vibe": "Galleries, Vnitroblock, DOX art center",
+      "stay_here_if": "You want creative and up-and-coming"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Charles Bridge",
+      "category": "landmark",
+      "why": "Statue-lined 14th-century bridge",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Go at sunrise to beat the crowds"
+    },
+    {
+      "name": "Prague Castle & St Vitus Cathedral",
+      "category": "landmark",
+      "why": "The largest ancient castle complex in the world",
+      "price_note": "Grounds free; interiors paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Old Town Square & Astronomical Clock",
+      "category": "landmark",
+      "why": "Medieval clock show on the hour",
+      "price_note": "Free; tower climb paid",
+      "booking": "none"
+    },
+    {
+      "name": "Jewish Quarter (Josefov)",
+      "category": "history",
+      "why": "Old Jewish Cemetery and synagogues",
+      "price_note": "Paid combined ticket",
+      "booking": "recommended"
+    },
+    {
+      "name": "Petřín Hill",
+      "category": "viewpoint",
+      "why": "Mini Eiffel tower, rose gardens, funicular",
+      "price_note": "Park free; tower paid",
+      "booking": "none"
+    },
+    {
+      "name": "Vyšehrad",
+      "category": "outdoors",
+      "why": "Fortress, cemetery and river views with few tourists",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Letná Park beer garden",
+      "category": "experience",
+      "why": "Beer with a view over the bridges",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Lennon Wall",
+      "category": "landmark",
+      "why": "Graffiti wall of peace messages",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Strahov Monastery Library",
+      "category": "landmark",
+      "why": "Baroque library halls",
+      "price_note": "Paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Castle grounds and gardens",
+    "Vyšehrad",
+    "Riegrovy Sady beer garden sunsets",
+    "Náplavka riverbank (farmers market on Saturdays)",
+    "Beer for about 60-80 CZK in local pubs"
+  ],
+  "student_discounts": [
+    "Student prices at most museums and the castle",
+    "ISIC discounts widely accepted in Czechia"
+  ],
+  "hidden_gems": [
+    "Vrtba Garden",
+    "Wallenstein Garden (free, peacocks)",
+    "Franz Kafka rotating head (Quadrio)",
+    "Žižkov TV Tower crawling babies",
+    "Café Louvre"
+  ],
+  "day_trips": [
+    {
+      "name": "Kutná Hora",
+      "minutes": 60,
+      "mode": "train",
+      "why": "Sedlec Ossuary (bone church), St Barbara's Cathedral"
+    },
+    {
+      "name": "Český Krumlov",
+      "minutes": 180,
+      "mode": "RegioJet bus or train",
+      "why": "Fairy-tale town in a river bend (better overnight)"
+    },
+    {
+      "name": "Karlštejn Castle",
+      "minutes": 40,
+      "mode": "train",
+      "why": "Gothic castle in the hills"
+    },
+    {
+      "name": "Bohemian Switzerland",
+      "minutes": 120,
+      "mode": "train + bus",
+      "why": "Pravčická brána sandstone arch hikes"
+    },
+    {
+      "name": "Plzeň",
+      "minutes": 75,
+      "mode": "train",
+      "why": "Pilsner Urquell brewery tour"
+    },
+    {
+      "name": "Terezín",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "WWII ghetto and fortress memorial"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "vienna",
+    "budapest",
+    "berlin",
+    "krakow",
+    "dresden",
+    "munich",
+    "salzburg",
+    "cesky-krumlov"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Svíčková (beef in cream sauce with dumplings)",
+      "Goulash with dumplings",
+      "Smažený sýr (fried cheese)",
+      "Trdelník is a tourist invention; try a koláč instead",
+      "Pilsner Urquell from a tank (tankové pivo)",
+      "Chlebíčky open sandwiches"
+    ],
+    "cheap_eats": [
+      "Lokál pub chain for classic Czech food",
+      "Jídelna (canteen) lunch menus",
+      "Sisters Bistro chlebíčky"
+    ],
+    "coffee": [
+      "EMA Espresso Bar",
+      "Café Savoy (classic)"
+    ],
+    "markets": [
+      "Náplavka farmers market",
+      "Jiřího z Poděbrad market",
+      "Manifesto food markets"
+    ],
+    "typical_prices": {
+      "coffee": 75,
+      "beer": 70,
+      "cheap_meal": 250,
+      "sit_down_meal": 500,
+      "currency": "CZK",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Žižkov",
+        "vibe": "Dive pubs, cheap"
+      },
+      {
+        "name": "Old Town (Dlouhá Street)",
+        "vibe": "Bars and clubs, touristy"
+      },
+      {
+        "name": "Holešovice",
+        "vibe": "Alternative clubs"
+      },
+      {
+        "name": "Vinohrady",
+        "vibe": "Wine and cocktail bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Lucerna Music Bar",
+        "type": "club",
+        "note": "Famous 80s/90s video party nights"
+      },
+      {
+        "name": "Cross Club",
+        "type": "club",
+        "note": "Steampunk industrial club in Holešovice"
+      },
+      {
+        "name": "U Fleků",
+        "type": "historic brewpub",
+        "note": "Brewing since 1499 (touristy)"
+      },
+      {
+        "name": "Hemingway Bar",
+        "type": "cocktail bar",
+        "note": "Top-rated cocktails; book ahead"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs to midnight-2am; clubs to 5am.",
+    "dress_code_note": "Casual.",
+    "student_nights": "Erasmus parties and international student nights weekly."
+  },
+  "cannabis": {
+    "status": "legal possession for adults 21+ (no sales)",
+    "summary": "See country rules: since January 2026, 21+ may possess up to 25 g in public; buying or selling is still a crime. Shops sell legal CBD/hemp products only.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in much of the center (Prague 1) and near schools; fines apply.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Easter markets in Old Town Square (Mar/Apr)"
+    ],
+    "May": [
+      "Prague Spring classical music festival (May-June)"
+    ],
+    "Sep": [
+      "Burčák (young wine) season (Sep-Oct)"
+    ],
+    "Oct": [
+      "Signal Festival of light art"
+    ],
+    "Nov": [
+      "Christmas markets open late November"
+    ],
+    "Dec": [
+      "Christmas markets at Old Town Square and Wenceslas Square"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak crowds in the old town"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold and grey"
+      }
+    ],
+    "weather_summary": "Continental; snow possible in winter, warm summers."
+  },
+  "costs": {
+    "hostel_bed": [
+      15,
+      35
+    ],
+    "budget_hotel": [
+      60,
+      100
+    ],
+    "mid_hotel": [
+      100,
+      170
+    ],
+    "daily_budget": 40,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "CZK 50 per person per night (city fee); the city has proposed raising it, so check before launch.",
+      "verification": "verified",
+      "source": "https://www.expats.cz/czech-news/article/prague-pushes-for-new-airbnb-rules-as-residents-demand-more-control"
+    }
+  },
+  "safety": {
+    "overall": "Very safe; scams around money are the main risk.",
+    "pickpocket_hotspots": [
+      "Charles Bridge",
+      "Astronomical Clock crowd",
+      "Tram 22",
+      "Wenceslas Square"
+    ],
+    "scams": [
+      "Exchange booths advertising '0% commission' with terrible rates",
+      "Euronet ATMs and dynamic currency conversion (always choose CZK)",
+      "Taxi overcharging (use Bolt, Uber or Liftago)",
+      "Strip-club touts on Wenceslas Square with huge bills"
+    ],
+    "areas_caution_night": [
+      "Wenceslas Square and the main station park late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted; always pay in CZK.",
+    "tap_water": "Safe.",
+    "plug": "Type E",
+    "closures": "Most shops open daily in the center.",
+    "lgbtq": "Friendly; scene in Vinohrady.",
+    "accessibility": "Cobbles and hills; newer metro stations accessible."
+  },
+  "etiquette": [
+    "Say 'Na zdraví' with eye contact when toasting",
+    "Coasters on the table mean you want another beer in many pubs",
+    "Keep your voice down in pubs and on trams"
+  ],
+  "rules_and_fines_2026": [
+    "Organized night pub crawls banned 10pm-6am (since November 2024)",
+    "Public drinking banned across much of Prague 1",
+    "Validate paper tickets; inspectors fine on the spot"
+  ],
+  "whats_new_2026": [
+    "Cannabis possession legal for 21+ from 1 January 2026",
+    "Transit fares up about 30%; Airport Express up to 200 CZK"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "budget",
+      "beer",
+      "history",
+      "architecture",
+      "nightlife",
+      "christmas-markets"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Boost December for Christmas markets; a cheap weekend that leaves room in the budget."
+  },
+  "sources": [
+    {
+      "label": "PID airport connections",
+      "url": "https://pid.cz/en/travel-information/how-do-i-get-from/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Prague fares January 2026",
+      "url": "https://www.expats.cz/czech-news/article/prague-transport-fares-increase-from-january-don-t-pay-more-than-you-have-to",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Czech cannabis law 2026",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_the_Czech_Republic",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Prague pub crawl ban",
+      "url": "https://fortune.com/europe/2024/10/15/prague-bans-pub-crawls/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Prague accommodation fee",
+      "url": "https://www.expats.cz/czech-news/article/prague-pushes-for-new-airbnb-rules-as-residents-demand-more-control",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Tourist fee change",
+      "24h/72h pass prices",
+      "venue list"
+    ]
+  }
+}

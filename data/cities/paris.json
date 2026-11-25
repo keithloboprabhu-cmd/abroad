@@ -1,0 +1,595 @@
+{
+  "id": "paris",
+  "name": "Paris",
+  "country_code": "FR",
+  "region": "Western Europe",
+  "lat": 48.8566,
+  "lng": 2.3522,
+  "timezone": "Europe/Paris",
+  "currency": "EUR",
+  "languages": [
+    "French"
+  ],
+  "tagline": "Art, cafes, the Seine (now swimmable in summer), and the high-speed rail hub of Western Europe.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Sorbonne Université",
+      "Sciences Po",
+      "American University of Paris",
+      "Parsons Paris",
+      "CIEE, IES and many US program centers"
+    ],
+    "note": "France is a top-5 destination for US students."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "CDG",
+        "name": "Charles de Gaulle",
+        "km_to_center": 25
+      },
+      {
+        "iata": "ORY",
+        "name": "Orly",
+        "km_to_center": 14
+      },
+      {
+        "iata": "BVA",
+        "name": "Beauvais (budget airlines)",
+        "km_to_center": 85
+      }
+    ],
+    "main_rail_stations": [
+      "Gare du Nord (Eurostar to London, Brussels, Amsterdam)",
+      "Gare de Lyon (TGV south, Italy, Switzerland)",
+      "Gare de l'Est (Germany)",
+      "Gare Montparnasse (Bordeaux, Brittany)",
+      "Gare Saint-Lazare (Normandy)"
+    ],
+    "intercity_bus": "FlixBus and BlaBlaCar Bus from Bercy-Seine"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "CDG",
+      "mode": "train",
+      "route": "RER B",
+      "to": "Gare du Nord / Châtelet / Saint-Michel",
+      "minutes": 40,
+      "price": 14,
+      "currency": "EUR",
+      "notes": "Paris Region-Airports ticket; valid 2 hours including metro connections. Load on a Navigo Easy card or the IDF Mobilités app.",
+      "verification": "verified",
+      "source": "https://www.iledefrance-mobilites.fr/en/tickets-fares/detail/paris-region-airports-ticket"
+    },
+    {
+      "from_iata": "ORY",
+      "mode": "metro",
+      "route": "Metro line 14",
+      "to": "Châtelet / Gare de Lyon",
+      "minutes": 35,
+      "price": 14,
+      "currency": "EUR",
+      "notes": "Same Paris Region-Airports ticket.",
+      "verification": "verified",
+      "source": "https://www.bonjour-ratp.fr/en/titres-tarifs/ticket-paris-region-aeroports/"
+    },
+    {
+      "from_iata": "CDG",
+      "mode": "bus",
+      "route": "Roissybus",
+      "to": "Opéra",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Discontinued; older guides still list it.",
+      "verification": "verified",
+      "source": "https://parisjetaime.com/eng/article/taxis-in-paris-a078"
+    },
+    {
+      "from_iata": "BVA",
+      "mode": "shuttle bus",
+      "route": "Beauvais airport shuttle",
+      "to": "Porte Maillot",
+      "minutes": 80,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Timed to Ryanair/Wizz arrivals; allow plenty of margin.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Metro, RER, tram and bus. Since 2025 one flat fare covers the whole region by mode.",
+    "tickets": [
+      {
+        "name": "Metro-Train-RER ticket",
+        "price": 2.55,
+        "currency": "EUR",
+        "notes": "Not valid to the airports.",
+        "verification": "verified"
+      },
+      {
+        "name": "Bus-Tram ticket",
+        "price": 2.05,
+        "currency": "EUR",
+        "verification": "verified"
+      },
+      {
+        "name": "Navigo Semaine (weekly pass, all zones)",
+        "price": null,
+        "currency": "EUR",
+        "notes": "Runs Monday-Sunday and covers the airports; best value for a week-long stay.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "Under-26 'Imagine R' annual pass for students living in the region",
+      "Navigo Easy card holds single tickets"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "IDF Mobilités",
+      "Bonjour RATP",
+      "Citymapper",
+      "SNCF Connect"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "G7 taxis",
+      "Heetch"
+    ],
+    "bikes_scooters": "Vélib' bike share (classic and electric). Rental e-scooters were banned in Paris in 2023.",
+    "night_transport": "Noctilien night buses; metro runs until about 1:15am (2:15am on Fri/Sat)."
+  },
+  "neighborhoods": [
+    {
+      "name": "Le Marais (3rd/4th)",
+      "vibe": "Medieval streets, falafel, galleries, LGBTQ+ scene",
+      "stay_here_if": "You want central and lively"
+    },
+    {
+      "name": "Latin Quarter (5th)",
+      "vibe": "Students, bookshops, Sorbonne",
+      "stay_here_if": "You want student energy near sights"
+    },
+    {
+      "name": "Saint-Germain (6th)",
+      "vibe": "Classic cafes, Luxembourg Gardens",
+      "stay_here_if": "You want postcard Paris"
+    },
+    {
+      "name": "Canal Saint-Martin / Oberkampf (10th/11th)",
+      "vibe": "Bars, young crowd, canalside picnics",
+      "stay_here_if": "Nightlife and cheaper eats"
+    },
+    {
+      "name": "Montmartre (18th)",
+      "vibe": "Hilltop village, Sacré-Cœur, artists",
+      "stay_here_if": "You want charm and views (watch for scams)"
+    },
+    {
+      "name": "Belleville (19th/20th)",
+      "vibe": "Multicultural, street art, cheap eats",
+      "stay_here_if": "You're on a budget"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Louvre",
+      "category": "museum",
+      "why": "Mona Lisa, Venus de Milo, the largest art museum in the world",
+      "price_note": "EUR 32 for non-EU visitors since 14 Jan 2026 (EUR 22 for EU/EEA residents); under-18s free",
+      "booking": "required",
+      "student_tip": "EU residents under 26 enter free; US students with a French residence permit or long-stay visa usually qualify",
+      "verification": "verified",
+      "source": "https://abc7chicago.com/post/louvre-museum-paris-hikes-ticket-prices-most-european-tourists-what-know/18401055/"
+    },
+    {
+      "name": "Eiffel Tower",
+      "category": "landmark",
+      "why": "Summit views; sparkles for 5 minutes on the hour after dark",
+      "price_note": "Stairs cheaper than lift",
+      "booking": "recommended"
+    },
+    {
+      "name": "Musée d'Orsay",
+      "category": "museum",
+      "why": "Impressionists in a former train station",
+      "price_note": "Paid; under-26 EU residents free",
+      "booking": "recommended"
+    },
+    {
+      "name": "Notre-Dame",
+      "category": "landmark",
+      "why": "Reopened December 2024 after the fire restoration",
+      "price_note": "Free entry; reserve a timed slot to skip the line",
+      "booking": "recommended"
+    },
+    {
+      "name": "Sainte-Chapelle",
+      "category": "landmark",
+      "why": "Floor-to-ceiling stained glass",
+      "price_note": "EUR 22 for non-EU visitors (EUR 16 EU) from 2026",
+      "booking": "recommended",
+      "verification": "verified",
+      "source": "https://abc7ny.com/post/louvre-museum-paris-hikes-ticket-prices-most-european-tourists-what-know/18401055/"
+    },
+    {
+      "name": "Montmartre & Sacré-Cœur",
+      "category": "neighborhood",
+      "why": "Free basilica and city views",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Centre Pompidou",
+      "category": "museum",
+      "why": "Modern art",
+      "price_note": "Closed for renovation from late 2025 until about 2030; check for satellite shows",
+      "booking": "none",
+      "verification": "knowledge"
+    },
+    {
+      "name": "Luxembourg Gardens",
+      "category": "outdoors",
+      "why": "Classic picnic and people-watching spot",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Seine swimming sites",
+      "category": "outdoors",
+      "why": "Swim in the Seine for free (Bras Marie, Grenelle, Bercy), a legacy of the 2024 Olympics",
+      "price_note": "Free; summer only (about 4 July to end of August in 2026), subject to water quality",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://parisjetaime.com/eng/article/paris-plages-a962"
+    },
+    {
+      "name": "Catacombs",
+      "category": "unique",
+      "why": "Ossuary tunnels holding millions of remains",
+      "price_note": "Paid",
+      "booking": "required"
+    }
+  ],
+  "free_and_cheap": [
+    "First Sunday of the month: some museums free (check each museum)",
+    "Picnic on the Champ de Mars or Canal Saint-Martin",
+    "Père Lachaise Cemetery",
+    "Paris Plages (summer)",
+    "Free concerts at Fête de la Musique (21 June)",
+    "Walk the Promenade Plantée elevated park"
+  ],
+  "student_discounts": [
+    "Under-26 discounts at monuments (free for EU residents at national sites)",
+    "Cinema student rates",
+    "SNCF Carte Avantage Jeune (ages 12-27) for 30% off trains"
+  ],
+  "hidden_gems": [
+    "Rue Crémieux pastel street",
+    "Parc des Buttes-Chaumont",
+    "Shakespeare and Company (go early)",
+    "Musée de la Vie Romantique (free permanent collection)",
+    "Petite Ceinture abandoned railway walk sections",
+    "Galerie Vivienne covered passage"
+  ],
+  "day_trips": [
+    {
+      "name": "Versailles",
+      "minutes": 45,
+      "mode": "RER C or train from Saint-Lazare/Montparnasse",
+      "why": "Palace and gardens; non-EU 'Passport' ticket EUR 35 in high season"
+    },
+    {
+      "name": "Giverny",
+      "minutes": 75,
+      "mode": "train to Vernon + shuttle",
+      "why": "Monet's gardens (April-October)"
+    },
+    {
+      "name": "Reims",
+      "minutes": 45,
+      "mode": "TGV from Gare de l'Est",
+      "why": "Champagne houses and cathedral"
+    },
+    {
+      "name": "Fontainebleau",
+      "minutes": 40,
+      "mode": "train from Gare de Lyon",
+      "why": "Chateau and forest bouldering"
+    },
+    {
+      "name": "Mont-Saint-Michel",
+      "minutes": 240,
+      "mode": "TGV to Rennes + bus",
+      "why": "Tidal island abbey (long day; better overnight)"
+    },
+    {
+      "name": "Disneyland Paris",
+      "minutes": 40,
+      "mode": "RER A",
+      "why": "Theme parks"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "london",
+    "brussels",
+    "amsterdam",
+    "bruges",
+    "lyon",
+    "bordeaux",
+    "strasbourg",
+    "nice"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Croissant and pain au chocolat from a real boulangerie",
+      "Steak frites",
+      "Crêpes",
+      "Falafel in the Marais (L'As du Fallafel)",
+      "Cheese and wine picnic",
+      "Macarons",
+      "Croque monsieur"
+    ],
+    "cheap_eats": [
+      "Bouillon Chartier and Bouillon Pigalle (classic dishes under EUR 15)",
+      "Belleville Chinese and Vietnamese",
+      "Formule déjeuner (lunch set menus)",
+      "Market crêpes"
+    ],
+    "coffee": [
+      "Café de Flore and Les Deux Magots (iconic, pricey)",
+      "Specialty spots in the 10th and 11th"
+    ],
+    "markets": [
+      "Marché des Enfants Rouges",
+      "Marché d'Aligre",
+      "Rue Cler"
+    ],
+    "typical_prices": {
+      "coffee": 2.5,
+      "beer": 7,
+      "cheap_meal": 15,
+      "sit_down_meal": 30,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Oberkampf & Bastille",
+        "vibe": "Bars and dive bars, young crowd"
+      },
+      {
+        "name": "Canal Saint-Martin",
+        "vibe": "Canalside drinks, natural wine bars"
+      },
+      {
+        "name": "Pigalle / SoPi",
+        "vibe": "Cocktail bars, Moulin Rouge area"
+      },
+      {
+        "name": "Le Marais",
+        "vibe": "LGBTQ+ bars and terraces"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Rosa Bonheur",
+        "type": "bar",
+        "note": "Guinguette-style bar in Buttes-Chaumont park"
+      },
+      {
+        "name": "Le Syndicat",
+        "type": "cocktail bar",
+        "note": "French-spirits-only cocktails"
+      },
+      {
+        "name": "Rex Club",
+        "type": "club",
+        "note": "Long-running techno club"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to about 2am; clubs to 6am+.",
+    "dress_code_note": "Smart-casual for clubs.",
+    "student_nights": "Happy hours ('happy hour' signs) 5-8pm are the cheap way to drink."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Generally tolerated for picnics, but banned in some zones and times (posted locally).",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Winter sales (soldes)"
+    ],
+    "Feb": [
+      "Paris Fashion Week (also Sep/Oct)"
+    ],
+    "May": [
+      "Roland-Garros starts late May"
+    ],
+    "Jun": [
+      "Fête de la Musique (21 June)",
+      "Paris Pride"
+    ],
+    "Jul": [
+      "Bastille Day fireworks (14 July)",
+      "Paris Plages and Seine swimming",
+      "Tour de France finish"
+    ],
+    "Aug": [
+      "Paris Plages (to end of Aug); many local businesses close"
+    ],
+    "Oct": [
+      "Paris Fashion Week"
+    ],
+    "Dec": [
+      "Christmas markets and department store window displays"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Nov",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Aug",
+        "why": "Locals leave; many small shops and restaurants close"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Heatwaves and peak crowds"
+      }
+    ],
+    "weather_summary": "Temperate; hot spells in summer, grey winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      35,
+      70
+    ],
+    "budget_hotel": [
+      100,
+      170
+    ],
+    "mid_hotel": [
+      170,
+      300
+    ],
+    "daily_budget": 75,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in 2026: hostels and 1-star EUR 2.60, 2-star EUR 3.25, 3-star EUR 5.53; unclassified rentals 5% of the nightly price, capped at EUR 15.93.",
+      "verification": "verified",
+      "source": "https://www.service-public.gouv.fr/particuliers/actualites/A17929?lang=fr"
+    }
+  },
+  "safety": {
+    "overall": "Safe overall; pickpocketing is very common.",
+    "pickpocket_hotspots": [
+      "Metro line 1",
+      "RER B",
+      "Eiffel Tower area",
+      "Sacré-Cœur steps",
+      "Louvre lines"
+    ],
+    "scams": [
+      "Friendship bracelet scam at Sacré-Cœur",
+      "Fake petition signers",
+      "'Found' gold ring",
+      "Shell game on bridges"
+    ],
+    "areas_caution_night": [
+      "Châtelet-Les Halles",
+      "Gare du Nord and Gare de l'Est surroundings",
+      "Stalingrad / La Chapelle"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards nearly everywhere.",
+    "tap_water": "Safe; Wallace fountains around the city.",
+    "plug": "Type C/E",
+    "closures": "Many museums close Monday or Tuesday (Louvre: Tuesday).",
+    "lgbtq": "Very friendly; Le Marais is the hub.",
+    "accessibility": "Most metro stations are not step-free; buses and line 14 are accessible."
+  },
+  "etiquette": [
+    "Always say 'Bonjour' when entering a shop",
+    "Keep your voice down on the metro",
+    "Don't expect the bill until you ask ('l'addition, s'il vous plaît')"
+  ],
+  "rules_and_fines_2026": [
+    "Non-EU pricing at the Louvre, Versailles and Sainte-Chapelle",
+    "Validate tickets; inspectors fine on the spot",
+    "Rental e-scooters banned since 2023"
+  ],
+  "whats_new_2026": [
+    "Louvre non-EU price EUR 32 (from 14 Jan 2026)",
+    "Seine swimming sites open in summer",
+    "Airport ticket EUR 14",
+    "Paris tourist tax rates rose 1 Jan 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "art",
+      "museums",
+      "food",
+      "romance",
+      "nightlife",
+      "history"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Penalize August for local closures; boost June for Fête de la Musique and Seine swimming from July."
+  },
+  "sources": [
+    {
+      "label": "Île-de-France Mobilités airport ticket 2026",
+      "url": "https://www.iledefrance-mobilites.fr/en/tickets-fares/detail/paris-region-airports-ticket",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "IDF Mobilités 2026 fares",
+      "url": "https://tzen4.iledefrance-mobilites.fr/en/tarifs-titre-de-transport-en-commun-2026",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Louvre non-EU price (AP)",
+      "url": "https://abc7chicago.com/post/louvre-museum-paris-hikes-ticket-prices-most-european-tourists-what-know/18401055/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Paris taxe de séjour 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17929?lang=fr",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Paris Plages and Seine swimming 2026",
+      "url": "https://parisjetaime.com/eng/article/paris-plages-a962",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Navigo weekly price",
+      "Beauvais shuttle price",
+      "Pompidou reopening status",
+      "venue list",
+      "Seine swimming dates for 2027"
+    ]
+  }
+}

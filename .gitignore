@@ -47,3 +47,6 @@ next-env.d.ts
 
 # research caches
 /data/.cache/
+
+# generated from data/ by npm run kb:index
+/public/kb/

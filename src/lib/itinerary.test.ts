@@ -124,7 +124,7 @@ describe("trip cost", () => {
   it("adds flights, nights and daily spending", () => {
     const rome = city("rome", "Rome", "Italy", "ROM");
     const c = estimateTripCost(rome, 4, 89, 30);
-    expect(c).toEqual({ flights: 89, stay: 90, daily: 200, total: 379, nights: 3 });
+    expect(c).toEqual({ flights: 89, stay: 90, daily: 200, tax: 0, transfers: 0, total: 379, nights: 3 });
   });
 
   it("assumes a typical fare when none is cached", () => {

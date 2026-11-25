@@ -1,0 +1,638 @@
+{
+  "id": "london",
+  "name": "London",
+  "country_code": "GB",
+  "region": "Western Europe",
+  "lat": 51.5074,
+  "lng": -0.1278,
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English"
+  ],
+  "tagline": "Free world-class museums, a pub on every corner, and the cheapest flight hub in Europe.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "UCL",
+      "King's College London",
+      "LSE",
+      "Queen Mary",
+      "Imperial College",
+      "University of the Arts London",
+      "many US program centers (NYU, Boston U, etc.)"
+    ],
+    "note": "The UK is the top destination for US students; London alone hosts dozens of US program centers."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "LHR",
+        "name": "Heathrow",
+        "km_to_center": 24
+      },
+      {
+        "iata": "LGW",
+        "name": "Gatwick",
+        "km_to_center": 45
+      },
+      {
+        "iata": "STN",
+        "name": "Stansted",
+        "km_to_center": 60
+      },
+      {
+        "iata": "LTN",
+        "name": "Luton",
+        "km_to_center": 55
+      },
+      {
+        "iata": "LCY",
+        "name": "London City",
+        "km_to_center": 11
+      }
+    ],
+    "main_rail_stations": [
+      "St Pancras International (Eurostar to Paris, Brussels, Amsterdam)",
+      "King's Cross",
+      "Euston",
+      "Paddington",
+      "Victoria",
+      "Waterloo",
+      "Liverpool Street"
+    ],
+    "intercity_bus": "National Express and FlixBus from Victoria Coach Station"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "LHR",
+      "mode": "tube",
+      "route": "Piccadilly line",
+      "to": "Piccadilly Circus / King's Cross",
+      "minutes": 55,
+      "price": 5.9,
+      "currency": "GBP",
+      "notes": "Cheapest; always charged at peak fare. Pay by contactless.",
+      "verification": "verified",
+      "source": "https://www.airalo.com/blog/the-cheapest-way-to-get-to-heathrow-airport-from-london"
+    },
+    {
+      "from_iata": "LHR",
+      "mode": "train",
+      "route": "Elizabeth line",
+      "to": "Paddington / Bond St / Tottenham Court Rd / Liverpool St",
+      "minutes": 35,
+      "price": 15.5,
+      "currency": "GBP",
+      "notes": "Best all-rounder; raised from GBP 13.90 in March 2026.",
+      "verification": "verified",
+      "source": "https://www.airalo.com/blog/the-cheapest-way-to-get-to-heathrow-airport-from-london"
+    },
+    {
+      "from_iata": "LHR",
+      "mode": "train",
+      "route": "Heathrow Express",
+      "to": "Paddington",
+      "minutes": 15,
+      "price": 25,
+      "currency": "GBP",
+      "notes": "About GBP 10 if booked 30+ days ahead.",
+      "verification": "verified",
+      "source": "https://heathrowairport-info.co.uk/airport-transfers"
+    },
+    {
+      "from_iata": "LHR",
+      "mode": "night bus",
+      "route": "N9",
+      "to": "Aldwych",
+      "minutes": 75,
+      "price": 1.75,
+      "currency": "GBP",
+      "notes": "Runs roughly midnight to 5am.",
+      "verification": "verified",
+      "source": "https://londonairport-taxi.com/cheapest-way-heathrow-to-london"
+    },
+    {
+      "from_iata": "LGW",
+      "mode": "train",
+      "route": "Thameslink / Southern (cheaper) or Gatwick Express",
+      "to": "London Bridge / Victoria",
+      "minutes": 30,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Thameslink and Southern are usually much cheaper than Gatwick Express; contactless accepted.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "STN",
+      "mode": "train or coach",
+      "route": "Stansted Express or National Express coach",
+      "to": "Liverpool Street / Victoria",
+      "minutes": 50,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Book ahead for cheaper fares.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "LTN",
+      "mode": "shuttle + train",
+      "route": "Luton DART to Luton Airport Parkway, then Thameslink or EMR",
+      "to": "St Pancras",
+      "minutes": 45,
+      "price": null,
+      "currency": "GBP",
+      "notes": "The DART shuttle has its own fee.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Tube, Elizabeth line, Overground, DLR, buses and river boats; all accept contactless with automatic daily and weekly caps.",
+    "tickets": [
+      {
+        "name": "Zone 1-6 daily cap (contactless)",
+        "price": 16.3,
+        "currency": "GBP",
+        "notes": "Frozen in March 2026.",
+        "verification": "verified"
+      },
+      {
+        "name": "Bus or tram fare",
+        "price": 1.75,
+        "currency": "GBP",
+        "notes": "Unlimited bus/tram transfers within 1 hour ('Hopper').",
+        "verification": "verified"
+      }
+    ],
+    "passes": [
+      "Use one contactless card or phone for everything so caps apply.",
+      "A 16-25 Railcard gives one-third off most National Rail fares and can be added to an Oyster card for off-peak Tube discounts."
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Citymapper",
+      "TfL Go",
+      "Trainline",
+      "National Rail"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW",
+      "black cabs (hail or Gett/FREENOW)"
+    ],
+    "bikes_scooters": "Santander Cycles (docked, cheap) plus Lime and Forest e-bikes.",
+    "night_transport": "Night Tube on Fridays and Saturdays on the Central, Jubilee, Northern, Piccadilly and Victoria lines; extensive night buses every night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Bloomsbury / King's Cross",
+      "vibe": "University quarter, British Museum, canalside Coal Drops Yard",
+      "stay_here_if": "You want central, transit-rich and student-heavy"
+    },
+    {
+      "name": "Shoreditch / Hackney",
+      "vibe": "Street art, vintage, bars, clubs",
+      "stay_here_if": "Nightlife is a priority"
+    },
+    {
+      "name": "South Bank / Borough",
+      "vibe": "Thames walk, Tate Modern, Borough Market",
+      "stay_here_if": "You want walkable sightseeing"
+    },
+    {
+      "name": "Camden",
+      "vibe": "Markets, live music, alternative scene",
+      "stay_here_if": "You like gigs and markets"
+    },
+    {
+      "name": "Brixton / Peckham",
+      "vibe": "Food, rooftop bars, music, more local",
+      "stay_here_if": "You want south London energy at lower prices"
+    },
+    {
+      "name": "Notting Hill / Kensington",
+      "vibe": "Pastel houses, Portobello Market, museums",
+      "stay_here_if": "You want classic and calm"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "British Museum",
+      "category": "museum",
+      "why": "Rosetta Stone, Parthenon sculptures, Egyptian galleries",
+      "price_note": "Free (book a timed slot)",
+      "booking": "recommended",
+      "student_tip": "Go Friday evening late opening"
+    },
+    {
+      "name": "Tate Modern",
+      "category": "museum",
+      "why": "Modern art in a power station; free 10th-floor viewing level",
+      "price_note": "Free (special exhibitions paid)",
+      "booking": "none"
+    },
+    {
+      "name": "National Gallery",
+      "category": "museum",
+      "why": "Van Gogh's Sunflowers, Turner, da Vinci",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Tower of London",
+      "category": "landmark",
+      "why": "Crown Jewels, Beefeaters, 1,000 years of history",
+      "price_note": "Paid; student discount",
+      "booking": "recommended"
+    },
+    {
+      "name": "Westminster (Big Ben, Abbey, Parliament)",
+      "category": "landmark",
+      "why": "Classic London; Abbey is paid, Parliament tours sometimes available",
+      "price_note": "Abbey paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Borough Market",
+      "category": "food",
+      "why": "London's best food market",
+      "price_note": "Free entry",
+      "booking": "none",
+      "student_tip": "Go on a weekday; Saturdays are packed"
+    },
+    {
+      "name": "Natural History Museum",
+      "category": "museum",
+      "why": "Dinosaurs and the blue whale in a cathedral-like hall",
+      "price_note": "Free",
+      "booking": "recommended"
+    },
+    {
+      "name": "Hyde Park & Kensington Gardens",
+      "category": "outdoors",
+      "why": "Serpentine lake, Winter Wonderland (Nov-Jan)",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Sky Garden",
+      "category": "viewpoint",
+      "why": "Free rooftop garden with skyline views",
+      "price_note": "Free, book slots weeks ahead",
+      "booking": "required"
+    },
+    {
+      "name": "West End show",
+      "category": "culture",
+      "why": "World-class theater",
+      "price_note": "Day seats, rush tickets and TodayTix lotteries from about GBP 20-30",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "Almost all major museums are free",
+    "Changing of the Guard at Buckingham Palace",
+    "Primrose Hill and Parliament Hill views",
+    "Columbia Road Flower Market (Sundays)",
+    "Free walking tours (tip-based)",
+    "Thames path walk from Westminster to Tower Bridge"
+  ],
+  "student_discounts": [
+    "UNiDAYS and Student Beans codes for shops and restaurants",
+    "ISIC or university ID for theater student rush and attraction discounts",
+    "16-25 Railcard for day trips"
+  ],
+  "hidden_gems": [
+    "Leadenhall Market",
+    "Postman's Park",
+    "Little Venice canal walk to Camden",
+    "God's Own Junkyard neon gallery (Walthamstow)",
+    "Daunt Books Marylebone",
+    "Kyoto Garden in Holland Park"
+  ],
+  "day_trips": [
+    {
+      "name": "Oxford",
+      "minutes": 60,
+      "mode": "train from Paddington or Marylebone",
+      "why": "Colleges, Bodleian Library, punting"
+    },
+    {
+      "name": "Cambridge",
+      "minutes": 50,
+      "mode": "train from King's Cross",
+      "why": "King's College Chapel, punting on the Cam"
+    },
+    {
+      "name": "Bath",
+      "minutes": 80,
+      "mode": "train from Paddington",
+      "why": "Roman Baths, Georgian crescents, Thermae spa"
+    },
+    {
+      "name": "Brighton",
+      "minutes": 60,
+      "mode": "train from Victoria or London Bridge",
+      "why": "Pier, beach, nightlife, the Lanes"
+    },
+    {
+      "name": "Windsor",
+      "minutes": 40,
+      "mode": "train from Waterloo or Paddington",
+      "why": "Windsor Castle"
+    },
+    {
+      "name": "Stonehenge",
+      "minutes": 120,
+      "mode": "train to Salisbury + tour bus",
+      "why": "Prehistoric stone circle; pair with Salisbury Cathedral"
+    },
+    {
+      "name": "Seven Sisters cliffs",
+      "minutes": 100,
+      "mode": "train to Seaford or Eastbourne + bus",
+      "why": "White chalk cliffs and coastal hike"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "edinburgh",
+    "paris",
+    "amsterdam",
+    "dublin",
+    "brussels",
+    "bath",
+    "york",
+    "liverpool"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Sunday roast at a pub",
+      "Fish and chips",
+      "Full English breakfast",
+      "Curry on Brick Lane or in Tooting",
+      "Salt beef bagel (Beigel Bake, Brick Lane, 24h)",
+      "Afternoon tea"
+    ],
+    "cheap_eats": [
+      "Borough, Camden and Maltby Street markets",
+      "Dishoom (Indian; queue or book)",
+      "Chinatown",
+      "Pret, Leon and Itsu for daily lunches",
+      "Too Good To Go app for end-of-day bargains"
+    ],
+    "coffee": [
+      "Monmouth",
+      "Prufrock",
+      "Workshop"
+    ],
+    "markets": [
+      "Borough",
+      "Camden",
+      "Broadway (Saturdays)",
+      "Spitalfields",
+      "Portobello Road (Saturdays)"
+    ],
+    "typical_prices": {
+      "coffee": 3.8,
+      "pint": 7,
+      "cheap_meal": 14,
+      "sit_down_meal": 30,
+      "currency": "GBP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Shoreditch & Dalston",
+        "vibe": "Clubs, cocktail bars, late-night"
+      },
+      {
+        "name": "Soho",
+        "vibe": "Bars, LGBTQ+ scene, theater crowd"
+      },
+      {
+        "name": "Camden",
+        "vibe": "Live music, indie, alternative"
+      },
+      {
+        "name": "Peckham & Brixton",
+        "vibe": "Rooftops, music venues, south London crowd"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Fabric",
+        "type": "club",
+        "note": "Legendary techno/drum and bass club in Farringdon"
+      },
+      {
+        "name": "Ministry of Sound",
+        "type": "club",
+        "note": "Big-name house club in Elephant & Castle"
+      },
+      {
+        "name": "Frank's Cafe",
+        "type": "rooftop bar",
+        "note": "Seasonal Peckham rooftop with skyline views (spring-summer)"
+      },
+      {
+        "name": "Ye Olde Cheshire Cheese",
+        "type": "historic pub",
+        "note": "17th-century pub off Fleet Street"
+      },
+      {
+        "name": "Electric Ballroom / KOKO",
+        "type": "music venue",
+        "note": "Camden gig venues"
+      }
+    ],
+    "venues_note": "Venues open and close often; verify each before display.",
+    "typical_hours": "Pubs usually close 11pm-midnight (later on weekends); clubs run to 3-6am.",
+    "dress_code_note": "Most bars are casual; some clubs refuse sportswear.",
+    "student_nights": "Big student nights midweek (often Wednesdays); student unions host cheap nights."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules: illegal (Class B). CBD shops are legal. Drug offences can affect visas.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Legal in many places, but banned on all TfL transport and in designated zones.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Winter Wonderland (until early Jan)",
+      "London Art Fair"
+    ],
+    "Mar": [
+      "St Patrick's Day parade"
+    ],
+    "May": [
+      "Chelsea Flower Show"
+    ],
+    "Jun": [
+      "Wimbledon starts late June",
+      "Pride in London (often late June/early July)"
+    ],
+    "Jul": [
+      "BBC Proms (to September)",
+      "Wimbledon finals"
+    ],
+    "Aug": [
+      "Notting Hill Carnival (August bank holiday weekend)"
+    ],
+    "Oct": [
+      "Frieze art fair",
+      "London Film Festival"
+    ],
+    "Nov": [
+      "Bonfire Night fireworks (5 Nov)",
+      "Winter Wonderland opens",
+      "Christmas lights on Oxford and Regent Streets"
+    ],
+    "Dec": [
+      "Christmas markets",
+      "New Year's Eve fireworks (ticketed riverside viewing)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak tourist prices and crowds"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Dark by 4:30pm, cold and grey (but cheapest)"
+      }
+    ],
+    "weather_summary": "Mild and changeable; rain any month, rarely extreme. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      55
+    ],
+    "budget_hotel": [
+      90,
+      160
+    ],
+    "mid_hotel": [
+      160,
+      280
+    ],
+    "daily_budget": 70,
+    "currency": "GBP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in London as of this research; check for any new mayoral visitor levy.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Generally safe; petty theft is the main risk.",
+    "pickpocket_hotspots": [
+      "Oxford Street",
+      "Westminster",
+      "Covent Garden",
+      "Camden Market",
+      "crowded Tube lines"
+    ],
+    "scams": [
+      "Phone snatching by thieves on e-bikes or mopeds: keep phones away from the curb",
+      "Street card games on Westminster Bridge"
+    ],
+    "areas_caution_night": [
+      "Quiet streets around major stations late at night"
+    ],
+    "emergency": "999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone everywhere.",
+    "tap_water": "Safe; refill stations across the city.",
+    "plug": "Type G",
+    "sim_esim": "See country rules.",
+    "closures": "Sunday trading hours are shorter (typically 6 hours for big shops).",
+    "lgbtq": "Very LGBTQ+ friendly; Soho and Vauxhall are hubs.",
+    "accessibility": "Step-free routes are marked in TfL Go; many older Tube stations have stairs only."
+  },
+  "etiquette": [
+    "Stand on the right on escalators",
+    "Queue properly",
+    "Let passengers off the Tube before boarding",
+    "Buy drinks in rounds at the pub"
+  ],
+  "rules_and_fines_2026": [
+    "UK ETA (GBP 20) required before boarding",
+    "Drinking banned on all TfL transport",
+    "Touching in and out on contactless is required; failing to touch out triggers a maximum fare"
+  ],
+  "whats_new_2026": [
+    "UK ETA mandatory since 25 February 2026; fee GBP 20 since 8 April 2026",
+    "Elizabeth line Heathrow fare up to GBP 15.50; Zone 1-6 cap frozen at GBP 16.30"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "museums",
+      "nightlife",
+      "theater",
+      "food",
+      "history",
+      "markets"
+    ],
+    "budget_tier": 5,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Most expensive sample city; cheapest when based here and visiting as a day trip from elsewhere in the UK."
+  },
+  "sources": [
+    {
+      "label": "TfL Heathrow fares March 2026 (Airalo summary)",
+      "url": "https://www.airalo.com/blog/the-cheapest-way-to-get-to-heathrow-airport-from-london",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Heathrow transfers spring 2026",
+      "url": "https://heathrowairport-info.co.uk/airport-transfers",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "UK ETA fee rise to GBP 20",
+      "url": "https://visasnews.com/?p=36712",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Gatwick/Stansted/Luton transfer prices",
+      "venue list",
+      "event dates for the study year",
+      "any new London visitor levy"
+    ]
+  }
+}

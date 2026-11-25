@@ -1,0 +1,5464 @@
+{
+  "meta": {
+    "last_researched": "2026-11-25",
+    "count": 10,
+    "purpose": "Gold-standard sample city records for Abroad!. Every one of the 150 cities must match this shape and depth.",
+    "verification_legend": {
+      "verified": "Checked against a 2026 source listed in this entry's sources.",
+      "knowledge": "Stable fact from background knowledge; re-verify before launch.",
+      "estimate": "Approximate number; display with an 'approx.' label."
+    }
+  },
+  "cities": [
+    {
+      "id": "london",
+      "name": "London",
+      "country_code": "GB",
+      "region": "Western Europe",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "timezone": "Europe/London",
+      "currency": "GBP",
+      "languages": [
+        "English"
+      ],
+      "tagline": "Free world-class museums, a pub on every corner, and the cheapest flight hub in Europe.",
+      "study_abroad": {
+        "hub_level": "major",
+        "host_institutions": [
+          "UCL",
+          "King's College London",
+          "LSE",
+          "Queen Mary",
+          "Imperial College",
+          "University of the Arts London",
+          "many US program centers (NYU, Boston U, etc.)"
+        ],
+        "note": "The UK is the top destination for US students; London alone hosts dozens of US program centers."
+      },
+      "getting_there": {
+        "airports": [
+          {
+            "iata": "LHR",
+            "name": "Heathrow",
+            "km_to_center": 24
+          },
+          {
+            "iata": "LGW",
+            "name": "Gatwick",
+            "km_to_center": 45
+          },
+          {
+            "iata": "STN",
+            "name": "Stansted",
+            "km_to_center": 60
+          },
+          {
+            "iata": "LTN",
+            "name": "Luton",
+            "km_to_center": 55
+          },
+          {
+            "iata": "LCY",
+            "name": "London City",
+            "km_to_center": 11
+          }
+        ],
+        "main_rail_stations": [
+          "St Pancras International (Eurostar to Paris, Brussels, Amsterdam)",
+          "King's Cross",
+          "Euston",
+          "Paddington",
+          "Victoria",
+          "Waterloo",
+          "Liverpool Street"
+        ],
+        "intercity_bus": "National Express and FlixBus from Victoria Coach Station"
+      },
+      "airport_to_center": [
+        {
+          "from_iata": "LHR",
+          "mode": "tube",
+          "route": "Piccadilly line",
+          "to": "Piccadilly Circus / King's Cross",
+          "minutes": 55,
+          "price": 5.9,
+          "currency": "GBP",
+          "notes": "Cheapest; always charged at peak fare. Pay by contactless.",
+          "verification": "verified",
+          "source": "https://www.airalo.com/blog/the-cheapest-way-to-get-to-heathrow-airport-from-london"
+        },
+        {
+          "from_iata": "LHR",
+          "mode": "train",
+          "route": "Elizabeth line",
+          "to": "Paddington / Bond St / Tottenham Court Rd / Liverpool St",
+          "minutes": 35,
+          "price": 15.5,
+          "currency": "GBP",
+          "notes": "Best all-rounder; raised from GBP 13.90 in March 2026.",
+          "verification": "verified",
+          "source": "https://www.airalo.com/blog/the-cheapest-way-to-get-to-heathrow-airport-from-london"
+        },
+        {
+          "from_iata": "LHR",
+          "mode": "train",
+          "route": "Heathrow Express",
+          "to": "Paddington",
+          "minutes": 15,
+          "price": 25,
+          "currency": "GBP",
+          "notes": "About GBP 10 if booked 30+ days ahead.",
+          "verification": "verified",
+          "source": "https://heathrowairport-info.co.uk/airport-transfers"
+        },
+        {
+          "from_iata": "LHR",
+          "mode": "night bus",
+          "route": "N9",
+          "to": "Aldwych",
+          "minutes": 75,
+          "price": 1.75,
+          "currency": "GBP",
+          "notes": "Runs roughly midnight to 5am.",
+          "verification": "verified",
+          "source": "https://londonairport-taxi.com/cheapest-way-heathrow-to-london"
+        },
+        {
+          "from_iata": "LGW",
+          "mode": "train",
+          "route": "Thameslink / Southern (cheaper) or Gatwick Express",
+          "to": "London Bridge / Victoria",
+          "minutes": 30,
+          "price": null,
+          "currency": "GBP",
+          "notes": "Thameslink and Southern are usually much cheaper than Gatwick Express; contactless accepted.",
+          "verification": "knowledge"
+        },
+        {
+          "from_iata": "STN",
+          "mode": "train or coach",
+          "route": "Stansted Express or National Express coach",
+          "to": "Liverpool Street / Victoria",
+          "minutes": 50,
+          "price": null,
+          "currency": "GBP",
+          "notes": "Book ahead for cheaper fares.",
+          "verification": "knowledge"
+        },
+        {
+          "from_iata": "LTN",
+          "mode": "shuttle + train",
+          "route": "Luton DART to Luton Airport Parkway, then Thameslink or EMR",
+          "to": "St Pancras",
+          "minutes": 45,
+          "price": null,
+          "currency": "GBP",
+          "notes": "The DART shuttle has its own fee.",
+          "verification": "knowledge"
+        }
+      ],
+      "getting_around": {
+        "walkability": 4,
+        "transit_summary": "Tube, Elizabeth line, Overground, DLR, buses and river boats; all accept contactless with automatic daily and weekly caps.",
+        "tickets": [
+          {
+            "name": "Zone 1-6 daily cap (contactless)",
+            "price": 16.3,
+            "currency": "GBP",
+            "notes": "Frozen in March 2026.",
+            "verification": "verified"
+          },
+          {
+            "name": "Bus or tram fare",
+            "price": 1.75,
+            "currency": "GBP",
+            "notes": "Unlimited bus/tram transfers within 1 hour ('Hopper').",
+            "verification": "verified"
+          }
+        ],
+        "passes": [
+          "Use one contactless card or phone for everything so caps apply.",
+          "A 16-25 Railcard gives one-third off most National Rail fares and can be added to an Oyster card for off-peak Tube discounts."
+        ],
+        "pay_contactless": true,
+        "apps": [
+          "Citymapper",
+          "TfL Go",
+          "Trainline",
+          "National Rail"
+        ],
+        "rideshare": [
+          "Uber",
+          "Bolt",
+          "FREENOW",
+          "black cabs (hail or Gett/FREENOW)"
+        ],
+        "bikes_scooters": "Santander Cycles (docked, cheap) plus Lime and Forest e-bikes.",
+        "night_transport": "Night Tube on Fridays and Saturdays on the Central, Jubilee, Northern, Piccadilly and Victoria lines; extensive night buses every night."
+      },
+      "neighborhoods": [
+        {
+          "name": "Bloomsbury / King's Cross",
+          "vibe": "University quarter, British Museum, canalside Coal Drops Yard",
+          "stay_here_if": "You want central, transit-rich and student-heavy"
+        },
+        {
+          "name": "Shoreditch / Hackney",
+          "vibe": "Street art, vintage, bars, clubs",
+          "stay_here_if": "Nightlife is a priority"
+        },
+        {
+          "name": "South Bank / Borough",
+          "vibe": "Thames walk, Tate Modern, Borough Market",
+          "stay_here_if": "You want walkable sightseeing"
+        },
+        {
+          "name": "Camden",
+          "vibe": "Markets, live music, alternative scene",
+          "stay_here_if": "You like gigs and markets"
+        },
+        {
+          "name": "Brixton / Peckham",
+          "vibe": "Food, rooftop bars, music, more local",
+          "stay_here_if": "You want south London energy at lower prices"
+        },
+        {
+          "name": "Notting Hill / Kensington",
+          "vibe": "Pastel houses, Portobello Market, museums",
+          "stay_here_if": "You want classic and calm"
+        }
+      ],
+      "top_attractions": [
+        {
+          "name": "British Museum",
+          "category": "museum",
+          "why": "Rosetta Stone, Parthenon sculptures, Egyptian galleries",
+          "price_note": "Free (book a timed slot)",
+          "booking": "recommended",
+          "student_tip": "Go Friday evening late opening"
+        },
+        {
+          "name": "Tate Modern",
+          "category": "museum",
+          "why": "Modern art in a power station; free 10th-floor viewing level",
+          "price_note": "Free (special exhibitions paid)",
+          "booking": "none"
+        },
+        {
+          "name": "National Gallery",
+          "category": "museum",
+          "why": "Van Gogh's Sunflowers, Turner, da Vinci",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Tower of London",
+          "category": "landmark",
+          "why": "Crown Jewels, Beefeaters, 1,000 years of history",
+          "price_note": "Paid; student discount",
+          "booking": "recommended"
+        },
+        {
+          "name": "Westminster (Big Ben, Abbey, Parliament)",
+          "category": "landmark",
+          "why": "Classic London; Abbey is paid, Parliament tours sometimes available",
+          "price_note": "Abbey paid",
+          "booking": "recommended"
+        },
+        {
+          "name": "Borough Market",
+          "category": "food",
+          "why": "London's best food market",
+          "price_note": "Free entry",
+          "booking": "none",
+          "student_tip": "Go on a weekday; Saturdays are packed"
+        },
+        {
+          "name": "Natural History Museum",
+          "category": "museum",
+          "why": "Dinosaurs and the blue whale in a cathedral-like hall",
+          "price_note": "Free",
+          "booking": "recommended"
+        },
+        {
+          "name": "Hyde Park & Kensington Gardens",
+          "category": "outdoors",
+          "why": "Serpentine lake, Winter Wonderland (Nov-Jan)",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Sky Garden",
+          "category": "viewpoint",
+          "why": "Free rooftop garden with skyline views",
+          "price_note": "Free, book slots weeks ahead",
+          "booking": "required"
+        },
+        {
+          "name": "West End show",
+          "category": "culture",
+          "why": "World-class theater",
+          "price_note": "Day seats, rush tickets and TodayTix lotteries from about GBP 20-30",
+          "booking": "recommended"
+        }
+      ],
+      "free_and_cheap": [
+        "Almost all major museums are free",
+        "Changing of the Guard at Buckingham Palace",
+        "Primrose Hill and Parliament Hill views",
+        "Columbia Road Flower Market (Sundays)",
+        "Free walking tours (tip-based)",
+        "Thames path walk from Westminster to Tower Bridge"
+      ],
+      "student_discounts": [
+        "UNiDAYS and Student Beans codes for shops and restaurants",
+        "ISIC or university ID for theater student rush and attraction discounts",
+        "16-25 Railcard for day trips"
+      ],
+      "hidden_gems": [
+        "Leadenhall Market",
+        "Postman's Park",
+        "Little Venice canal walk to Camden",
+        "God's Own Junkyard neon gallery (Walthamstow)",
+        "Daunt Books Marylebone",
+        "Kyoto Garden in Holland Park"
+      ],
+      "day_trips": [
+        {
+          "name": "Oxford",
+          "minutes": 60,
+          "mode": "train from Paddington or Marylebone",
+          "why": "Colleges, Bodleian Library, punting"
+        },
+        {
+          "name": "Cambridge",
+          "minutes": 50,
+          "mode": "train from King's Cross",
+          "why": "King's College Chapel, punting on the Cam"
+        },
+        {
+          "name": "Bath",
+          "minutes": 80,
+          "mode": "train from Paddington",
+          "why": "Roman Baths, Georgian crescents, Thermae spa"
+        },
+        {
+          "name": "Brighton",
+          "minutes": 60,
+          "mode": "train from Victoria or London Bridge",
+          "why": "Pier, beach, nightlife, the Lanes"
+        },
+        {
+          "name": "Windsor",
+          "minutes": 40,
+          "mode": "train from Waterloo or Paddington",
+          "why": "Windsor Castle"
+        },
+        {
+          "name": "Stonehenge",
+          "minutes": 120,
+          "mode": "train to Salisbury + tour bus",
+          "why": "Prehistoric stone circle; pair with Salisbury Cathedral"
+        },
+        {
+          "name": "Seven Sisters cliffs",
+          "minutes": 100,
+          "mode": "train to Seaford or Eastbourne + bus",
+          "why": "White chalk cliffs and coastal hike"
+        }
+      ],
+      "weekend_trips_from_here": [
+        "edinburgh",
+        "paris",
+        "amsterdam",
+        "dublin",
+        "brussels",
+        "bath",
+        "york",
+        "liverpool"
+      ],
+      "food_drink": {
+        "must_try": [
+          "Sunday roast at a pub",
+          "Fish and chips",
+          "Full English breakfast",
+          "Curry on Brick Lane or in Tooting",
+          "Salt beef bagel (Beigel Bake, Brick Lane, 24h)",
+          "Afternoon tea"
+        ],
+        "cheap_eats": [
+          "Borough, Camden and Maltby Street markets",
+          "Dishoom (Indian; queue or book)",
+          "Chinatown",
+          "Pret, Leon and Itsu for daily lunches",
+          "Too Good To Go app for end-of-day bargains"
+        ],
+        "coffee": [
+          "Monmouth",
+          "Prufrock",
+          "Workshop"
+        ],
+        "markets": [
+          "Borough",
+          "Camden",
+          "Broadway (Saturdays)",
+          "Spitalfields",
+          "Portobello Road (Saturdays)"
+        ],
+        "typical_prices": {
+          "coffee": 3.8,
+          "pint": 7.0,
+          "cheap_meal": 14,
+          "sit_down_meal": 30,
+          "currency": "GBP",
+          "verification": "estimate"
+        }
+      },
+      "nightlife": {
+        "areas": [
+          {
+            "name": "Shoreditch & Dalston",
+            "vibe": "Clubs, cocktail bars, late-night"
+          },
+          {
+            "name": "Soho",
+            "vibe": "Bars, LGBTQ+ scene, theater crowd"
+          },
+          {
+            "name": "Camden",
+            "vibe": "Live music, indie, alternative"
+          },
+          {
+            "name": "Peckham & Brixton",
+            "vibe": "Rooftops, music venues, south London crowd"
+          }
+        ],
+        "venues": [
+          {
+            "name": "Fabric",
+            "type": "club",
+            "note": "Legendary techno/drum and bass club in Farringdon"
+          },
+          {
+            "name": "Ministry of Sound",
+            "type": "club",
+            "note": "Big-name house club in Elephant & Castle"
+          },
+          {
+            "name": "Frank's Cafe",
+            "type": "rooftop bar",
+            "note": "Seasonal Peckham rooftop with skyline views (spring-summer)"
+          },
+          {
+            "name": "Ye Olde Cheshire Cheese",
+            "type": "historic pub",
+            "note": "17th-century pub off Fleet Street"
+          },
+          {
+            "name": "Electric Ballroom / KOKO",
+            "type": "music venue",
+            "note": "Camden gig venues"
+          }
+        ],
+        "venues_note": "Venues open and close often; verify each before display.",
+        "typical_hours": "Pubs usually close 11pm-midnight (later on weekends); clubs run to 3-6am.",
+        "dress_code_note": "Most bars are casual; some clubs refuse sportswear.",
+        "student_nights": "Big student nights midweek (often Wednesdays); student unions host cheap nights."
+      },
+      "cannabis": {
+        "status": "illegal",
+        "summary": "See country rules: illegal (Class B). CBD shops are legal. Drug offences can affect visas.",
+        "verification": "knowledge"
+      },
+      "alcohol_rules": {
+        "drinking_age": "18",
+        "public_drinking": "Legal in many places, but banned on all TfL transport and in designated zones.",
+        "verification": "knowledge"
+      },
+      "events_by_month": {
+        "Jan": [
+          "Winter Wonderland (until early Jan)",
+          "London Art Fair"
+        ],
+        "Mar": [
+          "St Patrick's Day parade"
+        ],
+        "May": [
+          "Chelsea Flower Show"
+        ],
+        "Jun": [
+          "Wimbledon starts late June",
+          "Pride in London (often late June/early July)"
+        ],
+        "Jul": [
+          "BBC Proms (to September)",
+          "Wimbledon finals"
+        ],
+        "Aug": [
+          "Notting Hill Carnival (August bank holiday weekend)"
+        ],
+        "Oct": [
+          "Frieze art fair",
+          "London Film Festival"
+        ],
+        "Nov": [
+          "Bonfire Night fireworks (5 Nov)",
+          "Winter Wonderland opens",
+          "Christmas lights on Oxford and Regent Streets"
+        ],
+        "Dec": [
+          "Christmas markets",
+          "New Year's Eve fireworks (ticketed riverside viewing)"
+        ]
+      },
+      "events_verification": "knowledge (recurring; confirm yearly dates)",
+      "seasonality": {
+        "best_months": [
+          "May",
+          "Jun",
+          "Sep"
+        ],
+        "shoulder": [
+          "Apr",
+          "Oct",
+          "Dec"
+        ],
+        "avoid_or_caution": [
+          {
+            "month": "Jul-Aug",
+            "why": "Peak tourist prices and crowds"
+          },
+          {
+            "month": "Jan-Feb",
+            "why": "Dark by 4:30pm, cold and grey (but cheapest)"
+          }
+        ],
+        "weather_summary": "Mild and changeable; rain any month, rarely extreme. Pull exact monthly averages from Open-Meteo."
+      },
+      "costs": {
+        "hostel_bed": [
+          25,
+          55
+        ],
+        "budget_hotel": [
+          90,
+          160
+        ],
+        "mid_hotel": [
+          160,
+          280
+        ],
+        "daily_budget": 70,
+        "currency": "GBP",
+        "verification": "estimate",
+        "tourist_tax": {
+          "summary": "No overnight tourist tax in force in London as of this research; check for any new mayoral visitor levy.",
+          "verification": "knowledge"
+        }
+      },
+      "safety": {
+        "overall": "Generally safe; petty theft is the main risk.",
+        "pickpocket_hotspots": [
+          "Oxford Street",
+          "Westminster",
+          "Covent Garden",
+          "Camden Market",
+          "crowded Tube lines"
+        ],
+        "scams": [
+          "Phone snatching by thieves on e-bikes or mopeds: keep phones away from the curb",
+          "Street card games on Westminster Bridge"
+        ],
+        "areas_caution_night": [
+          "Quiet streets around major stations late at night"
+        ],
+        "emergency": "999",
+        "verification": "knowledge"
+      },
+      "practical": {
+        "tipping": "See country rules.",
+        "cash_vs_card": "Card and phone everywhere.",
+        "tap_water": "Safe; refill stations across the city.",
+        "plug": "Type G",
+        "sim_esim": "See country rules.",
+        "closures": "Sunday trading hours are shorter (typically 6 hours for big shops).",
+        "lgbtq": "Very LGBTQ+ friendly; Soho and Vauxhall are hubs.",
+        "accessibility": "Step-free routes are marked in TfL Go; many older Tube stations have stairs only."
+      },
+      "etiquette": [
+        "Stand on the right on escalators",
+        "Queue properly",
+        "Let passengers off the Tube before boarding",
+        "Buy drinks in rounds at the pub"
+      ],
+      "rules_and_fines_2026": [
+        "UK ETA (GBP 20) required before boarding",
+        "Drinking banned on all TfL transport",
+        "Touching in and out on contactless is required; failing to touch out triggers a maximum fare"
+      ],
+      "whats_new_2026": [
+        "UK ETA mandatory since 25 February 2026; fee GBP 20 since 8 April 2026",
+        "Elizabeth line Heathrow fare up to GBP 15.50; Zone 1-6 cap frozen at GBP 16.30"
+      ],
+      "optimizer": {
+        "min_stay_days": 2,
+        "ideal_stay_days": 4,
+        "trip_tags": [
+          "museums",
+          "nightlife",
+          "theater",
+          "food",
+          "history",
+          "markets"
+        ],
+        "budget_tier": 5,
+        "daytrip_hub": true,
+        "crowd_peaks": [
+          "Jul",
+          "Aug",
+          "Dec"
+        ],
+        "notes": "Most expensive sample city; cheapest when based here and visiting as a day trip from elsewhere in the UK."
+      },
+      "sources": [
+        {
+          "label": "TfL Heathrow fares March 2026 (Airalo summary)",
+          "url": "https://www.airalo.com/blog/the-cheapest-way-to-get-to-heathrow-airport-from-london",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Heathrow transfers spring 2026",
+          "url": "https://heathrowairport-info.co.uk/airport-transfers",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "UK ETA fee rise to GBP 20",
+          "url": "https://visasnews.com/?p=36712",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "meta": {
+        "last_researched": "2026-11-25",
+        "verify_before_launch": [
+          "Gatwick/Stansted/Luton transfer prices",
+          "venue list",
+          "event dates for the study year",
+          "any new London visitor levy"
+        ]
+      }
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "country_code": "FR",
+      "region": "Western Europe",
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "timezone": "Europe/Paris",
+      "currency": "EUR",
+      "languages": [
+        "French"
+      ],
+      "tagline": "Art, cafes, the Seine (now swimmable in summer), and the high-speed rail hub of Western Europe.",
+      "study_abroad": {
+        "hub_level": "major",
+        "host_institutions": [
+          "Sorbonne Université",
+          "Sciences Po",
+          "American University of Paris",
+          "Parsons Paris",
+          "CIEE, IES and many US program centers"
+        ],
+        "note": "France is a top-5 destination for US students."
+      },
+      "getting_there": {
+        "airports": [
+          {
+            "iata": "CDG",
+            "name": "Charles de Gaulle",
+            "km_to_center": 25
+          },
+          {
+            "iata": "ORY",
+            "name": "Orly",
+            "km_to_center": 14
+          },
+          {
+            "iata": "BVA",
+            "name": "Beauvais (budget airlines)",
+            "km_to_center": 85
+          }
+        ],
+        "main_rail_stations": [
+          "Gare du Nord (Eurostar to London, Brussels, Amsterdam)",
+          "Gare de Lyon (TGV south, Italy, Switzerland)",
+          "Gare de l'Est (Germany)",
+          "Gare Montparnasse (Bordeaux, Brittany)",
+          "Gare Saint-Lazare (Normandy)"
+        ],
+        "intercity_bus": "FlixBus and BlaBlaCar Bus from Bercy-Seine"
+      },
+      "airport_to_center": [
+        {
+          "from_iata": "CDG",
+          "mode": "train",
+          "route": "RER B",
+          "to": "Gare du Nord / Châtelet / Saint-Michel",
+          "minutes": 40,
+          "price": 14,
+          "currency": "EUR",
+          "notes": "Paris Region-Airports ticket; valid 2 hours including metro connections. Load on a Navigo Easy card or the IDF Mobilités app.",
+          "verification": "verified",
+          "source": "https://www.iledefrance-mobilites.fr/en/tickets-fares/detail/paris-region-airports-ticket"
+        },
+        {
+          "from_iata": "ORY",
+          "mode": "metro",
+          "route": "Metro line 14",
+          "to": "Châtelet / Gare de Lyon",
+          "minutes": 35,
+          "price": 14,
+          "currency": "EUR",
+          "notes": "Same Paris Region-Airports ticket.",
+          "verification": "verified",
+          "source": "https://www.bonjour-ratp.fr/en/titres-tarifs/ticket-paris-region-aeroports/"
+        },
+        {
+          "from_iata": "CDG",
+          "mode": "bus",
+          "route": "Roissybus",
+          "to": "Opéra",
+          "minutes": null,
+          "price": null,
+          "currency": "EUR",
+          "notes": "Discontinued; older guides still list it.",
+          "verification": "verified",
+          "source": "https://parisjetaime.com/eng/article/taxis-in-paris-a078"
+        },
+        {
+          "from_iata": "BVA",
+          "mode": "shuttle bus",
+          "route": "Beauvais airport shuttle",
+          "to": "Porte Maillot",
+          "minutes": 80,
+          "price": null,
+          "currency": "EUR",
+          "notes": "Timed to Ryanair/Wizz arrivals; allow plenty of margin.",
+          "verification": "knowledge"
+        }
+      ],
+      "getting_around": {
+        "walkability": 5,
+        "transit_summary": "Metro, RER, tram and bus. Since 2025 one flat fare covers the whole region by mode.",
+        "tickets": [
+          {
+            "name": "Metro-Train-RER ticket",
+            "price": 2.55,
+            "currency": "EUR",
+            "notes": "Not valid to the airports.",
+            "verification": "verified"
+          },
+          {
+            "name": "Bus-Tram ticket",
+            "price": 2.05,
+            "currency": "EUR",
+            "verification": "verified"
+          },
+          {
+            "name": "Navigo Semaine (weekly pass, all zones)",
+            "price": null,
+            "currency": "EUR",
+            "notes": "Runs Monday-Sunday and covers the airports; best value for a week-long stay.",
+            "verification": "knowledge"
+          }
+        ],
+        "passes": [
+          "Under-26 'Imagine R' annual pass for students living in the region",
+          "Navigo Easy card holds single tickets"
+        ],
+        "pay_contactless": true,
+        "apps": [
+          "IDF Mobilités",
+          "Bonjour RATP",
+          "Citymapper",
+          "SNCF Connect"
+        ],
+        "rideshare": [
+          "Uber",
+          "Bolt",
+          "G7 taxis",
+          "Heetch"
+        ],
+        "bikes_scooters": "Vélib' bike share (classic and electric). Rental e-scooters were banned in Paris in 2023.",
+        "night_transport": "Noctilien night buses; metro runs until about 1:15am (2:15am on Fri/Sat)."
+      },
+      "neighborhoods": [
+        {
+          "name": "Le Marais (3rd/4th)",
+          "vibe": "Medieval streets, falafel, galleries, LGBTQ+ scene",
+          "stay_here_if": "You want central and lively"
+        },
+        {
+          "name": "Latin Quarter (5th)",
+          "vibe": "Students, bookshops, Sorbonne",
+          "stay_here_if": "You want student energy near sights"
+        },
+        {
+          "name": "Saint-Germain (6th)",
+          "vibe": "Classic cafes, Luxembourg Gardens",
+          "stay_here_if": "You want postcard Paris"
+        },
+        {
+          "name": "Canal Saint-Martin / Oberkampf (10th/11th)",
+          "vibe": "Bars, young crowd, canalside picnics",
+          "stay_here_if": "Nightlife and cheaper eats"
+        },
+        {
+          "name": "Montmartre (18th)",
+          "vibe": "Hilltop village, Sacré-Cœur, artists",
+          "stay_here_if": "You want charm and views (watch for scams)"
+        },
+        {
+          "name": "Belleville (19th/20th)",
+          "vibe": "Multicultural, street art, cheap eats",
+          "stay_here_if": "You're on a budget"
+        }
+      ],
+      "top_attractions": [
+        {
+          "name": "Louvre",
+          "category": "museum",
+          "why": "Mona Lisa, Venus de Milo, the largest art museum in the world",
+          "price_note": "EUR 32 for non-EU visitors since 14 Jan 2026 (EUR 22 for EU/EEA residents); under-18s free",
+          "booking": "required",
+          "student_tip": "EU residents under 26 enter free; US students with a French residence permit or long-stay visa usually qualify",
+          "verification": "verified",
+          "source": "https://abc7chicago.com/post/louvre-museum-paris-hikes-ticket-prices-most-european-tourists-what-know/18401055/"
+        },
+        {
+          "name": "Eiffel Tower",
+          "category": "landmark",
+          "why": "Summit views; sparkles for 5 minutes on the hour after dark",
+          "price_note": "Stairs cheaper than lift",
+          "booking": "recommended"
+        },
+        {
+          "name": "Musée d'Orsay",
+          "category": "museum",
+          "why": "Impressionists in a former train station",
+          "price_note": "Paid; under-26 EU residents free",
+          "booking": "recommended"
+        },
+        {
+          "name": "Notre-Dame",
+          "category": "landmark",
+          "why": "Reopened December 2024 after the fire restoration",
+          "price_note": "Free entry; reserve a timed slot to skip the line",
+          "booking": "recommended"
+        },
+        {
+          "name": "Sainte-Chapelle",
+          "category": "landmark",
+          "why": "Floor-to-ceiling stained glass",
+          "price_note": "EUR 22 for non-EU visitors (EUR 16 EU) from 2026",
+          "booking": "recommended",
+          "verification": "verified",
+          "source": "https://abc7ny.com/post/louvre-museum-paris-hikes-ticket-prices-most-european-tourists-what-know/18401055/"
+        },
+        {
+          "name": "Montmartre & Sacré-Cœur",
+          "category": "neighborhood",
+          "why": "Free basilica and city views",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Centre Pompidou",
+          "category": "museum",
+          "why": "Modern art",
+          "price_note": "Closed for renovation from late 2025 until about 2030; check for satellite shows",
+          "booking": "none",
+          "verification": "knowledge"
+        },
+        {
+          "name": "Luxembourg Gardens",
+          "category": "outdoors",
+          "why": "Classic picnic and people-watching spot",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Seine swimming sites",
+          "category": "outdoors",
+          "why": "Swim in the Seine for free (Bras Marie, Grenelle, Bercy), a legacy of the 2024 Olympics",
+          "price_note": "Free; summer only (about 4 July to end of August in 2026), subject to water quality",
+          "booking": "none",
+          "verification": "verified",
+          "source": "https://parisjetaime.com/eng/article/paris-plages-a962"
+        },
+        {
+          "name": "Catacombs",
+          "category": "unique",
+          "why": "Ossuary tunnels holding millions of remains",
+          "price_note": "Paid",
+          "booking": "required"
+        }
+      ],
+      "free_and_cheap": [
+        "First Sunday of the month: some museums free (check each museum)",
+        "Picnic on the Champ de Mars or Canal Saint-Martin",
+        "Père Lachaise Cemetery",
+        "Paris Plages (summer)",
+        "Free concerts at Fête de la Musique (21 June)",
+        "Walk the Promenade Plantée elevated park"
+      ],
+      "student_discounts": [
+        "Under-26 discounts at monuments (free for EU residents at national sites)",
+        "Cinema student rates",
+        "SNCF Carte Avantage Jeune (ages 12-27) for 30% off trains"
+      ],
+      "hidden_gems": [
+        "Rue Crémieux pastel street",
+        "Parc des Buttes-Chaumont",
+        "Shakespeare and Company (go early)",
+        "Musée de la Vie Romantique (free permanent collection)",
+        "Petite Ceinture abandoned railway walk sections",
+        "Galerie Vivienne covered passage"
+      ],
+      "day_trips": [
+        {
+          "name": "Versailles",
+          "minutes": 45,
+          "mode": "RER C or train from Saint-Lazare/Montparnasse",
+          "why": "Palace and gardens; non-EU 'Passport' ticket EUR 35 in high season"
+        },
+        {
+          "name": "Giverny",
+          "minutes": 75,
+          "mode": "train to Vernon + shuttle",
+          "why": "Monet's gardens (April-October)"
+        },
+        {
+          "name": "Reims",
+          "minutes": 45,
+          "mode": "TGV from Gare de l'Est",
+          "why": "Champagne houses and cathedral"
+        },
+        {
+          "name": "Fontainebleau",
+          "minutes": 40,
+          "mode": "train from Gare de Lyon",
+          "why": "Chateau and forest bouldering"
+        },
+        {
+          "name": "Mont-Saint-Michel",
+          "minutes": 240,
+          "mode": "TGV to Rennes + bus",
+          "why": "Tidal island abbey (long day; better overnight)"
+        },
+        {
+          "name": "Disneyland Paris",
+          "minutes": 40,
+          "mode": "RER A",
+          "why": "Theme parks"
+        }
+      ],
+      "weekend_trips_from_here": [
+        "london",
+        "brussels",
+        "amsterdam",
+        "bruges",
+        "lyon",
+        "bordeaux",
+        "strasbourg",
+        "nice"
+      ],
+      "food_drink": {
+        "must_try": [
+          "Croissant and pain au chocolat from a real boulangerie",
+          "Steak frites",
+          "Crêpes",
+          "Falafel in the Marais (L'As du Fallafel)",
+          "Cheese and wine picnic",
+          "Macarons",
+          "Croque monsieur"
+        ],
+        "cheap_eats": [
+          "Bouillon Chartier and Bouillon Pigalle (classic dishes under EUR 15)",
+          "Belleville Chinese and Vietnamese",
+          "Formule déjeuner (lunch set menus)",
+          "Market crêpes"
+        ],
+        "coffee": [
+          "Café de Flore and Les Deux Magots (iconic, pricey)",
+          "Specialty spots in the 10th and 11th"
+        ],
+        "markets": [
+          "Marché des Enfants Rouges",
+          "Marché d'Aligre",
+          "Rue Cler"
+        ],
+        "typical_prices": {
+          "coffee": 2.5,
+          "beer": 7.0,
+          "cheap_meal": 15,
+          "sit_down_meal": 30,
+          "currency": "EUR",
+          "verification": "estimate"
+        }
+      },
+      "nightlife": {
+        "areas": [
+          {
+            "name": "Oberkampf & Bastille",
+            "vibe": "Bars and dive bars, young crowd"
+          },
+          {
+            "name": "Canal Saint-Martin",
+            "vibe": "Canalside drinks, natural wine bars"
+          },
+          {
+            "name": "Pigalle / SoPi",
+            "vibe": "Cocktail bars, Moulin Rouge area"
+          },
+          {
+            "name": "Le Marais",
+            "vibe": "LGBTQ+ bars and terraces"
+          }
+        ],
+        "venues": [
+          {
+            "name": "Rosa Bonheur",
+            "type": "bar",
+            "note": "Guinguette-style bar in Buttes-Chaumont park"
+          },
+          {
+            "name": "Le Syndicat",
+            "type": "cocktail bar",
+            "note": "French-spirits-only cocktails"
+          },
+          {
+            "name": "Rex Club",
+            "type": "club",
+            "note": "Long-running techno club"
+          }
+        ],
+        "venues_note": "Verify each venue is open before display.",
+        "typical_hours": "Bars to about 2am; clubs to 6am+.",
+        "dress_code_note": "Smart-casual for clubs.",
+        "student_nights": "Happy hours ('happy hour' signs) 5-8pm are the cheap way to drink."
+      },
+      "cannabis": {
+        "status": "illegal",
+        "summary": "See country rules.",
+        "verification": "knowledge"
+      },
+      "alcohol_rules": {
+        "drinking_age": "18",
+        "public_drinking": "Generally tolerated for picnics, but banned in some zones and times (posted locally).",
+        "verification": "knowledge"
+      },
+      "events_by_month": {
+        "Jan": [
+          "Winter sales (soldes)"
+        ],
+        "Feb": [
+          "Paris Fashion Week (also Sep/Oct)"
+        ],
+        "May": [
+          "Roland-Garros starts late May"
+        ],
+        "Jun": [
+          "Fête de la Musique (21 June)",
+          "Paris Pride"
+        ],
+        "Jul": [
+          "Bastille Day fireworks (14 July)",
+          "Paris Plages and Seine swimming",
+          "Tour de France finish"
+        ],
+        "Aug": [
+          "Paris Plages (to end of Aug); many local businesses close"
+        ],
+        "Oct": [
+          "Paris Fashion Week"
+        ],
+        "Dec": [
+          "Christmas markets and department store window displays"
+        ]
+      },
+      "events_verification": "knowledge (recurring; confirm yearly dates)",
+      "seasonality": {
+        "best_months": [
+          "Apr",
+          "May",
+          "Jun",
+          "Sep",
+          "Oct"
+        ],
+        "shoulder": [
+          "Mar",
+          "Nov",
+          "Dec"
+        ],
+        "avoid_or_caution": [
+          {
+            "month": "Aug",
+            "why": "Locals leave; many small shops and restaurants close"
+          },
+          {
+            "month": "Jul-Aug",
+            "why": "Heatwaves and peak crowds"
+          }
+        ],
+        "weather_summary": "Temperate; hot spells in summer, grey winters."
+      },
+      "costs": {
+        "hostel_bed": [
+          35,
+          70
+        ],
+        "budget_hotel": [
+          100,
+          170
+        ],
+        "mid_hotel": [
+          170,
+          300
+        ],
+        "daily_budget": 75,
+        "currency": "EUR",
+        "verification": "estimate",
+        "tourist_tax": {
+          "summary": "Per person per night in 2026: hostels and 1-star EUR 2.60, 2-star EUR 3.25, 3-star EUR 5.53; unclassified rentals 5% of the nightly price, capped at EUR 15.93.",
+          "verification": "verified",
+          "source": "https://www.service-public.gouv.fr/particuliers/actualites/A17929?lang=fr"
+        }
+      },
+      "safety": {
+        "overall": "Safe overall; pickpocketing is very common.",
+        "pickpocket_hotspots": [
+          "Metro line 1",
+          "RER B",
+          "Eiffel Tower area",
+          "Sacré-Cœur steps",
+          "Louvre lines"
+        ],
+        "scams": [
+          "Friendship bracelet scam at Sacré-Cœur",
+          "Fake petition signers",
+          "'Found' gold ring",
+          "Shell game on bridges"
+        ],
+        "areas_caution_night": [
+          "Châtelet-Les Halles",
+          "Gare du Nord and Gare de l'Est surroundings",
+          "Stalingrad / La Chapelle"
+        ],
+        "emergency": "112",
+        "verification": "knowledge"
+      },
+      "practical": {
+        "tipping": "See country rules.",
+        "cash_vs_card": "Cards nearly everywhere.",
+        "tap_water": "Safe; Wallace fountains around the city.",
+        "plug": "Type C/E",
+        "closures": "Many museums close Monday or Tuesday (Louvre: Tuesday).",
+        "lgbtq": "Very friendly; Le Marais is the hub.",
+        "accessibility": "Most metro stations are not step-free; buses and line 14 are accessible."
+      },
+      "etiquette": [
+        "Always say 'Bonjour' when entering a shop",
+        "Keep your voice down on the metro",
+        "Don't expect the bill until you ask ('l'addition, s'il vous plaît')"
+      ],
+      "rules_and_fines_2026": [
+        "Non-EU pricing at the Louvre, Versailles and Sainte-Chapelle",
+        "Validate tickets; inspectors fine on the spot",
+        "Rental e-scooters banned since 2023"
+      ],
+      "whats_new_2026": [
+        "Louvre non-EU price EUR 32 (from 14 Jan 2026)",
+        "Seine swimming sites open in summer",
+        "Airport ticket EUR 14",
+        "Paris tourist tax rates rose 1 Jan 2026"
+      ],
+      "optimizer": {
+        "min_stay_days": 2,
+        "ideal_stay_days": 4,
+        "trip_tags": [
+          "art",
+          "museums",
+          "food",
+          "romance",
+          "nightlife",
+          "history"
+        ],
+        "budget_tier": 4,
+        "daytrip_hub": true,
+        "crowd_peaks": [
+          "Jun",
+          "Jul",
+          "Aug",
+          "Dec"
+        ],
+        "notes": "Penalize August for local closures; boost June for Fête de la Musique and Seine swimming from July."
+      },
+      "sources": [
+        {
+          "label": "Île-de-France Mobilités airport ticket 2026",
+          "url": "https://www.iledefrance-mobilites.fr/en/tickets-fares/detail/paris-region-airports-ticket",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "IDF Mobilités 2026 fares",
+          "url": "https://tzen4.iledefrance-mobilites.fr/en/tarifs-titre-de-transport-en-commun-2026",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Louvre non-EU price (AP)",
+          "url": "https://abc7chicago.com/post/louvre-museum-paris-hikes-ticket-prices-most-european-tourists-what-know/18401055/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Paris taxe de séjour 2026",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17929?lang=fr",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Paris Plages and Seine swimming 2026",
+          "url": "https://parisjetaime.com/eng/article/paris-plages-a962",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "meta": {
+        "last_researched": "2026-11-25",
+        "verify_before_launch": [
+          "Navigo weekly price",
+          "Beauvais shuttle price",
+          "Pompidou reopening status",
+          "venue list",
+          "Seine swimming dates for 2027"
+        ]
+      }
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "country_code": "IT",
+      "region": "Southern Europe",
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "timezone": "Europe/Rome",
+      "currency": "EUR",
+      "languages": [
+        "Italian"
+      ],
+      "tagline": "Ancient ruins on every corner, the best pasta of your life, and fast trains to Florence and Naples.",
+      "study_abroad": {
+        "hub_level": "major",
+        "host_institutions": [
+          "John Cabot University",
+          "American University of Rome",
+          "Sapienza",
+          "Temple Rome",
+          "Loyola Rome",
+          "many US program centers"
+        ],
+        "note": "Italy is the #2 destination for US students."
+      },
+      "getting_there": {
+        "airports": [
+          {
+            "iata": "FCO",
+            "name": "Fiumicino (Leonardo da Vinci)",
+            "km_to_center": 30
+          },
+          {
+            "iata": "CIA",
+            "name": "Ciampino (budget airlines)",
+            "km_to_center": 15
+          }
+        ],
+        "main_rail_stations": [
+          "Roma Termini",
+          "Roma Tiburtina"
+        ],
+        "intercity_bus": "FlixBus and Itabus from Tiburtina"
+      },
+      "airport_to_center": [
+        {
+          "from_iata": "FCO",
+          "mode": "train",
+          "route": "Leonardo Express (non-stop)",
+          "to": "Roma Termini",
+          "minutes": 32,
+          "price": 14,
+          "currency": "EUR",
+          "notes": "Every 15 minutes, about 5:38am-11:27pm from the airport; tap a contactless card at the gate.",
+          "verification": "verified",
+          "source": "https://bluekeys.it/blog/fiumicino-rome-transfer-leonardo-express-train"
+        },
+        {
+          "from_iata": "FCO",
+          "mode": "train",
+          "route": "FL1 regional",
+          "to": "Trastevere / Ostiense / Tiburtina",
+          "minutes": 30,
+          "price": 8,
+          "currency": "EUR",
+          "notes": "Cheaper; doesn't stop at Termini.",
+          "verification": "verified",
+          "source": "https://bluekeys.it/blog/fiumicino-rome-transfer-leonardo-express-train"
+        },
+        {
+          "from_iata": "FCO",
+          "mode": "taxi",
+          "route": "Official white taxi, flat fare",
+          "to": "Anywhere inside the Aurelian Walls",
+          "minutes": 45,
+          "price": 55,
+          "currency": "EUR",
+          "notes": "Fixed fare; use only the official taxi rank.",
+          "verification": "verified",
+          "source": "https://untolditaly.com/rome-airport-transfers/"
+        },
+        {
+          "from_iata": "CIA",
+          "mode": "bus + train",
+          "route": "Ciampino Airlink",
+          "to": "Roma Termini",
+          "minutes": 40,
+          "price": 2.7,
+          "currency": "EUR",
+          "notes": "Bus to Ciampino station, then regional train.",
+          "verification": "verified",
+          "source": "https://untolditaly.com/rome-airport-transfers/"
+        }
+      ],
+      "getting_around": {
+        "walkability": 5,
+        "transit_summary": "Walk the historic center; metro (lines A, B, C) and buses fill gaps. Buses can be slow and crowded.",
+        "tickets": [
+          {
+            "name": "BIT 100-minute ticket",
+            "price": null,
+            "currency": "EUR",
+            "notes": "Contactless tap-in on metro and many buses; verify current price.",
+            "verification": "knowledge"
+          }
+        ],
+        "passes": [
+          "24/48/72-hour passes",
+          "Monthly pass for students"
+        ],
+        "pay_contactless": true,
+        "apps": [
+          "Moovit",
+          "Google Maps",
+          "Trenitalia",
+          "Italo",
+          "FREENOW"
+        ],
+        "rideshare": [
+          "FREENOW",
+          "itTaxi",
+          "Uber (taxi/Black only)"
+        ],
+        "bikes_scooters": "Lime and Dott e-bikes and scooters; cobblestones and traffic make it tricky.",
+        "night_transport": "Metro runs to about 11:30pm (1:30am Fri/Sat); night buses ('N' lines)."
+      },
+      "neighborhoods": [
+        {
+          "name": "Trastevere",
+          "vibe": "Ivy-covered lanes, trattorias, student nightlife",
+          "stay_here_if": "You want atmosphere and bars"
+        },
+        {
+          "name": "Monti",
+          "vibe": "Boutiques, wine bars, near the Colosseum",
+          "stay_here_if": "You want central and stylish"
+        },
+        {
+          "name": "Centro Storico (Pantheon / Navona)",
+          "vibe": "The postcard core",
+          "stay_here_if": "You want to walk to everything"
+        },
+        {
+          "name": "Testaccio",
+          "vibe": "Foodie, local, Roman classics",
+          "stay_here_if": "You care most about food"
+        },
+        {
+          "name": "Pigneto",
+          "vibe": "Alternative, street art, cheap aperitivo",
+          "stay_here_if": "You want an off-center local scene"
+        },
+        {
+          "name": "Prati",
+          "vibe": "Elegant, near the Vatican, quieter",
+          "stay_here_if": "You want calm and safe"
+        }
+      ],
+      "top_attractions": [
+        {
+          "name": "Colosseum, Roman Forum & Palatine Hill",
+          "category": "landmark",
+          "why": "The icon of ancient Rome",
+          "price_note": "Combined ticket; nominative (bring ID matching the booking)",
+          "booking": "required",
+          "student_tip": "Book on the official Parco Colosseo site; resellers mark up heavily"
+        },
+        {
+          "name": "Vatican Museums & Sistine Chapel",
+          "category": "museum",
+          "why": "Michelangelo's ceiling, Raphael Rooms",
+          "price_note": "Paid; last Sunday of the month free (huge lines)",
+          "booking": "required"
+        },
+        {
+          "name": "St Peter's Basilica",
+          "category": "landmark",
+          "why": "Largest church in the world; climb the dome",
+          "price_note": "Free entry; dome climb paid",
+          "booking": "none",
+          "student_tip": "Shoulders and knees must be covered"
+        },
+        {
+          "name": "Pantheon",
+          "category": "landmark",
+          "why": "2,000-year-old dome with an open oculus",
+          "price_note": "Small fee (EUR 5)",
+          "booking": "recommended"
+        },
+        {
+          "name": "Trevi Fountain",
+          "category": "landmark",
+          "why": "Toss a coin to return to Rome",
+          "price_note": "EUR 2 ticket for the area by the basin since 2 Feb 2026; viewing from the piazza stays free",
+          "booking": "recommended",
+          "verification": "verified",
+          "source": "https://www.turismoroma.it/en/news/trevi-fountain-new-entry-fee-one-romes-symbols"
+        },
+        {
+          "name": "Borghese Gallery",
+          "category": "museum",
+          "why": "Bernini and Caravaggio in a villa",
+          "price_note": "Paid; timed slots",
+          "booking": "required"
+        },
+        {
+          "name": "Piazza Navona & Campo de' Fiori",
+          "category": "neighborhood",
+          "why": "Baroque squares, market by day, bars by night",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Spanish Steps",
+          "category": "landmark",
+          "why": "Iconic staircase",
+          "price_note": "Free; sitting on the steps is fined",
+          "booking": "none"
+        },
+        {
+          "name": "Appian Way (Via Appia Antica)",
+          "category": "outdoors",
+          "why": "Bike the ancient road past catacombs",
+          "price_note": "Free; bike rental paid",
+          "booking": "none"
+        },
+        {
+          "name": "Giardino degli Aranci & Aventine Keyhole",
+          "category": "viewpoint",
+          "why": "Sunset views; peek at St Peter's through a keyhole",
+          "price_note": "Free",
+          "booking": "none"
+        }
+      ],
+      "free_and_cheap": [
+        "First Sunday of the month: state museums and sites free",
+        "Churches with Caravaggios (San Luigi dei Francesi, Santa Maria del Popolo)",
+        "Gianicolo hill sunset",
+        "Drink from the nasoni fountains",
+        "Aperitivo with free snacks"
+      ],
+      "student_discounts": [
+        "EU residents aged 18-25 get reduced tickets at state museums; US students with an Italian permesso di soggiorno may qualify",
+        "ISIC discounts at some private sites"
+      ],
+      "hidden_gems": [
+        "Basilica di San Clemente (three layers of churches)",
+        "Quartiere Coppedè",
+        "Capuchin Crypt",
+        "Centrale Montemartini (statues among turbines)",
+        "Non-Catholic Cemetery and the Pyramid of Cestius"
+      ],
+      "day_trips": [
+        {
+          "name": "Pompeii",
+          "minutes": 150,
+          "mode": "Frecciarossa to Naples + Circumvesuviana",
+          "why": "Ruins frozen by Vesuvius"
+        },
+        {
+          "name": "Tivoli (Villa d'Este & Hadrian's Villa)",
+          "minutes": 60,
+          "mode": "regional train or bus",
+          "why": "Renaissance fountains and an emperor's villa"
+        },
+        {
+          "name": "Ostia Antica",
+          "minutes": 40,
+          "mode": "Roma-Lido train",
+          "why": "Ancient port city, fewer crowds than Pompeii"
+        },
+        {
+          "name": "Orvieto",
+          "minutes": 75,
+          "mode": "regional train",
+          "why": "Hilltop town and cathedral"
+        },
+        {
+          "name": "Florence",
+          "minutes": 90,
+          "mode": "Frecciarossa / Italo",
+          "why": "Renaissance art (better as a weekend)"
+        },
+        {
+          "name": "Civita di Bagnoregio",
+          "minutes": 120,
+          "mode": "train to Orvieto + bus",
+          "why": "'Dying town' on a crumbling hill"
+        }
+      ],
+      "weekend_trips_from_here": [
+        "florence",
+        "naples",
+        "sorrento",
+        "venice",
+        "siena",
+        "bologna",
+        "palermo",
+        "athens"
+      ],
+      "food_drink": {
+        "must_try": [
+          "Cacio e pepe",
+          "Carbonara (no cream)",
+          "Amatriciana",
+          "Supplì",
+          "Pizza al taglio",
+          "Carciofi alla giudia (Jewish Ghetto, in season)",
+          "Maritozzo",
+          "Gelato (avoid neon-colored mountains)"
+        ],
+        "cheap_eats": [
+          "Pizza al taglio by weight (Pizzarium, Forno Campo de' Fiori)",
+          "Testaccio Market",
+          "Trapizzino"
+        ],
+        "coffee": [
+          "Sant'Eustachio Il Caffè",
+          "Tazza d'Oro"
+        ],
+        "markets": [
+          "Testaccio",
+          "Campo de' Fiori",
+          "Mercato Trionfale"
+        ],
+        "typical_prices": {
+          "coffee": 1.3,
+          "beer": 6,
+          "cheap_meal": 12,
+          "sit_down_meal": 28,
+          "currency": "EUR",
+          "verification": "estimate"
+        }
+      },
+      "nightlife": {
+        "areas": [
+          {
+            "name": "Trastevere",
+            "vibe": "Student bars, crowded piazzas"
+          },
+          {
+            "name": "Campo de' Fiori",
+            "vibe": "Pubs, American students"
+          },
+          {
+            "name": "Pigneto",
+            "vibe": "Alternative bars"
+          },
+          {
+            "name": "Testaccio / Ostiense",
+            "vibe": "Clubs"
+          },
+          {
+            "name": "Monti",
+            "vibe": "Wine bars and cocktails"
+          }
+        ],
+        "venues": [
+          {
+            "name": "Freni e Frizioni",
+            "type": "aperitivo bar",
+            "note": "Trastevere aperitivo spot"
+          },
+          {
+            "name": "Ma Che Siete Venuti a Fà",
+            "type": "craft beer pub",
+            "note": "Tiny Trastevere beer bar"
+          },
+          {
+            "name": "Drink Kong",
+            "type": "cocktail bar",
+            "note": "Highly ranked Monti cocktails"
+          }
+        ],
+        "venues_note": "Verify each venue is open before display.",
+        "typical_hours": "Aperitivo 6-9pm; bars to 2am; clubs to 4am.",
+        "dress_code_note": "Italians dress up; avoid athleisure for clubs.",
+        "student_nights": "Campo de' Fiori bars run cheap student deals."
+      },
+      "cannabis": {
+        "status": "illegal",
+        "summary": "See country rules (including the 2025 ban on 'cannabis light' flower).",
+        "verification": "verified"
+      },
+      "alcohol_rules": {
+        "drinking_age": "18",
+        "public_drinking": "Glass and takeaway alcohol banned at night in parts of the center; ordinances change seasonally.",
+        "verification": "knowledge"
+      },
+      "events_by_month": {
+        "Mar": [
+          "Rome Marathon",
+          "Easter Week at the Vatican (Mar/Apr)"
+        ],
+        "Apr": [
+          "Natale di Roma, Rome's birthday (21 April)"
+        ],
+        "Jun": [
+          "Feast of Saints Peter and Paul (29 June)",
+          "Estate Romana summer events begin"
+        ],
+        "Jul": [
+          "Festa de' Noantri in Trastevere"
+        ],
+        "Oct": [
+          "Rome Film Fest"
+        ],
+        "Dec": [
+          "Christmas market in Piazza Navona",
+          "Vatican Christmas"
+        ]
+      },
+      "events_verification": "knowledge (recurring; confirm yearly dates)",
+      "seasonality": {
+        "best_months": [
+          "Apr",
+          "May",
+          "Oct"
+        ],
+        "shoulder": [
+          "Mar",
+          "Jun",
+          "Sep",
+          "Nov"
+        ],
+        "avoid_or_caution": [
+          {
+            "month": "Jul-Aug",
+            "why": "Extreme heat (often 35°C+) and crowds; mid-August (Ferragosto) closures"
+          }
+        ],
+        "weather_summary": "Hot dry summers, mild wet winters."
+      },
+      "costs": {
+        "hostel_bed": [
+          30,
+          60
+        ],
+        "budget_hotel": [
+          90,
+          150
+        ],
+        "mid_hotel": [
+          150,
+          260
+        ],
+        "daily_budget": 65,
+        "currency": "EUR",
+        "verification": "estimate",
+        "tourist_tax": {
+          "summary": "Per person per night: hotels about EUR 4-10 depending on stars (campsites EUR 3); short-term rentals EUR 6; charged for up to 10 consecutive nights.",
+          "verification": "verified",
+          "source": "https://www.idealista.it/en/news/legal-advice-in-italy/2026/02/03/260733-tourist-tax-in-italy-2025-city-rules-and-rates"
+        }
+      },
+      "safety": {
+        "overall": "Safe; pickpocketing is the main risk.",
+        "pickpocket_hotspots": [
+          "Bus 64 and 40 to the Vatican",
+          "Metro line A",
+          "Termini station",
+          "Trevi and the Spanish Steps"
+        ],
+        "scams": [
+          "Costumed 'gladiators' who demand money for photos",
+          "Unofficial taxis at Termini",
+          "Roses or bracelets pushed into your hand",
+          "Fake petitions"
+        ],
+        "areas_caution_night": [
+          "Around Termini and Esquilino"
+        ],
+        "emergency": "112",
+        "verification": "knowledge"
+      },
+      "practical": {
+        "tipping": "See country rules (coperto common).",
+        "cash_vs_card": "Cards widely; carry coins for coffee at the bar.",
+        "tap_water": "Safe; nasoni fountains everywhere.",
+        "plug": "Type F/L",
+        "closures": "Some shops close for lunch; Ferragosto (15 Aug) closures.",
+        "lgbtq": "Friendly; scene around the Colosseum (Gay Street) and Pigneto.",
+        "accessibility": "Cobblestones and steps; metro accessibility varies."
+      },
+      "etiquette": [
+        "Coffee standing at the bar is cheaper than sitting",
+        "No cappuccino after about 11am (locals' rule)",
+        "Cover shoulders and knees in churches"
+      ],
+      "rules_and_fines_2026": [
+        "EUR 2 Trevi basin ticket (from 2 Feb 2026)",
+        "Sitting on the Spanish Steps is fined",
+        "Wading in fountains is fined",
+        "Nominative Colosseum tickets: ID checked"
+      ],
+      "whats_new_2026": [
+        "Trevi Fountain fee",
+        "New EUR 5 tourist fee at some civic museums (Roma MIC rules)",
+        "Jubilee 2025 ended in January 2026, so crowds are back to normal levels"
+      ],
+      "optimizer": {
+        "min_stay_days": 2,
+        "ideal_stay_days": 4,
+        "trip_tags": [
+          "history",
+          "food",
+          "art",
+          "religion",
+          "romance"
+        ],
+        "budget_tier": 3,
+        "daytrip_hub": true,
+        "crowd_peaks": [
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Oct"
+        ],
+        "notes": "Penalize July-August heat; boost spring and October."
+      },
+      "sources": [
+        {
+          "label": "Trevi Fountain fee (Turismo Roma)",
+          "url": "https://www.turismoroma.it/en/news/trevi-fountain-new-entry-fee-one-romes-symbols",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Fiumicino transfers 2026",
+          "url": "https://bluekeys.it/blog/fiumicino-rome-transfer-leonardo-express-train",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Rome airport transfers 2026",
+          "url": "https://untolditaly.com/rome-airport-transfers/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Italy tourist tax 2026",
+          "url": "https://www.idealista.it/en/news/legal-advice-in-italy/2026/02/03/260733-tourist-tax-in-italy-2025-city-rules-and-rates",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Rome civic museum fees 2026",
+          "url": "https://theartnewspaper.com/2026/02/03/rome-introduces-trevi-fountain-tourist-fee",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "meta": {
+        "last_researched": "2026-11-25",
+        "verify_before_launch": [
+          "BIT ticket price",
+          "Colosseum ticketing rules",
+          "Pantheon price",
+          "venue list"
+        ]
+      }
+    },
+    {
+      "id": "florence",
+      "name": "Florence",
+      "country_code": "IT",
+      "region": "Southern Europe",
+      "lat": 43.7696,
+      "lng": 11.2558,
+      "timezone": "Europe/Florence",
+      "currency": "EUR",
+      "languages": [
+        "Italian"
+      ],
+      "tagline": "The Renaissance in a walkable city; the US study-abroad capital of Italy, with Tuscany on the doorstep.",
+      "study_abroad": {
+        "hub_level": "major",
+        "host_institutions": [
+          "Florence University of the Arts (FUA)",
+          "Lorenzo de' Medici Institute",
+          "NYU Florence",
+          "Syracuse Florence",
+          "Florida State Florence",
+          "Kent State Florence"
+        ],
+        "note": "Has one of the highest concentrations of US study-abroad students anywhere."
+      },
+      "getting_there": {
+        "airports": [
+          {
+            "iata": "FLR",
+            "name": "Florence Peretola (Amerigo Vespucci)",
+            "km_to_center": 5
+          },
+          {
+            "iata": "PSA",
+            "name": "Pisa Galileo Galilei (more budget flights)",
+            "km_to_center": 85
+          },
+          {
+            "iata": "BLQ",
+            "name": "Bologna (alternative)",
+            "km_to_center": 105
+          }
+        ],
+        "main_rail_stations": [
+          "Firenze Santa Maria Novella (SMN)"
+        ],
+        "intercity_bus": "FlixBus from Villa Costanza (tram T1) or Piazzale Montelungo"
+      },
+      "airport_to_center": [
+        {
+          "from_iata": "FLR",
+          "mode": "tram",
+          "route": "T2 Vespucci",
+          "to": "Santa Maria Novella station (continues to Piazza San Marco)",
+          "minutes": 20,
+          "price": 2.0,
+          "currency": "EUR",
+          "notes": "Same ticket as any city ride; price rose from EUR 1.70 on 1 August 2026. Tap contactless on board.",
+          "verification": "verified",
+          "source": "https://florence-on-line.com/travel-tips/buses/florence-tramvia.html"
+        },
+        {
+          "from_iata": "FLR",
+          "mode": "taxi",
+          "route": "Flat fare",
+          "to": "Historic center",
+          "minutes": 20,
+          "price": 25,
+          "currency": "EUR",
+          "notes": "Daytime flat fare; night and holiday surcharges apply.",
+          "verification": "verified",
+          "source": "https://thebettervacation.com/florence/florence-airport-to-city-centre/amp/"
+        },
+        {
+          "from_iata": "PSA",
+          "mode": "people mover + train",
+          "route": "PisaMover to Pisa Centrale, then regional train",
+          "to": "Firenze SMN",
+          "minutes": 80,
+          "price": null,
+          "currency": "EUR",
+          "notes": "Regional train about EUR 9; check PisaMover fare.",
+          "verification": "knowledge"
+        }
+      ],
+      "getting_around": {
+        "walkability": 5,
+        "transit_summary": "Almost everything is walkable; trams T1 and T2 plus buses cover the edges. No metro.",
+        "tickets": [
+          {
+            "name": "Single ticket (bus + tram, 90 minutes)",
+            "price": 2.0,
+            "currency": "EUR",
+            "notes": "From 1 August 2026 (was EUR 1.70); EUR 3 if bought from the driver.",
+            "verification": "verified",
+            "source": "https://www.feelflorence.it/en/dalle-redazioni/bus-and-tram-florence"
+          },
+          {
+            "name": "10-ride carnet",
+            "price": 18.0,
+            "currency": "EUR",
+            "verification": "verified",
+            "source": "https://www.feelflorence.it/en/dalle-redazioni/bus-and-tram-florence"
+          }
+        ],
+        "passes": [
+          "Monthly urban pass EUR 42.20 from August 2026"
+        ],
+        "pay_contactless": true,
+        "apps": [
+          "at bus (Autolinee Toscane)",
+          "Moovit",
+          "Trenitalia",
+          "Italo",
+          "itTaxi"
+        ],
+        "rideshare": [
+          "itTaxi",
+          "Uber (limited)"
+        ],
+        "bikes_scooters": "RideMovi bike share; the ZTL limits cars in the center.",
+        "night_transport": "Trams to about 12:30am; taxis via itTaxi."
+      },
+      "neighborhoods": [
+        {
+          "name": "Oltrarno / Santo Spirito",
+          "vibe": "Artisans, piazza nightlife, local feel",
+          "stay_here_if": "You want the best evenings"
+        },
+        {
+          "name": "Sant'Ambrogio",
+          "vibe": "Market, local restaurants, quieter",
+          "stay_here_if": "You want authentic and calm"
+        },
+        {
+          "name": "San Lorenzo",
+          "vibe": "Central Market, near SMN, busy",
+          "stay_here_if": "You want convenience on a budget"
+        },
+        {
+          "name": "Santa Croce",
+          "vibe": "Student bars, basilica, leather school",
+          "stay_here_if": "You want nightlife nearby"
+        },
+        {
+          "name": "Duomo area",
+          "vibe": "The tourist core",
+          "stay_here_if": "You want to be steps from the sights"
+        }
+      ],
+      "top_attractions": [
+        {
+          "name": "Uffizi Gallery",
+          "category": "museum",
+          "why": "Botticelli's Birth of Venus and Primavera",
+          "price_note": "Paid; book a timed slot; first Sunday free",
+          "booking": "required"
+        },
+        {
+          "name": "Galleria dell'Accademia",
+          "category": "museum",
+          "why": "Michelangelo's David",
+          "price_note": "Paid; timed slot",
+          "booking": "required"
+        },
+        {
+          "name": "Duomo complex (Brunelleschi's Dome, Giotto's Bell Tower, Baptistery)",
+          "category": "landmark",
+          "why": "Climb 463 steps to the top of the dome",
+          "price_note": "Cathedral free; climbs need a pass with a timed dome slot",
+          "booking": "required"
+        },
+        {
+          "name": "Ponte Vecchio",
+          "category": "landmark",
+          "why": "Medieval bridge lined with jewelers",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Piazzale Michelangelo",
+          "category": "viewpoint",
+          "why": "The classic sunset over the city",
+          "price_note": "Free",
+          "booking": "none",
+          "student_tip": "Climb further to San Miniato al Monte for monks' chant at vespers"
+        },
+        {
+          "name": "Palazzo Pitti & Boboli Gardens",
+          "category": "museum",
+          "why": "Medici palace and terraced gardens",
+          "price_note": "Paid",
+          "booking": "recommended"
+        },
+        {
+          "name": "Palazzo Vecchio",
+          "category": "landmark",
+          "why": "Town hall with a tower climb and secret passages",
+          "price_note": "Paid",
+          "booking": "recommended"
+        },
+        {
+          "name": "Mercato Centrale",
+          "category": "food",
+          "why": "Food hall upstairs, produce market below",
+          "price_note": "Free entry",
+          "booking": "none"
+        },
+        {
+          "name": "Basilica di Santa Croce",
+          "category": "landmark",
+          "why": "Tombs of Michelangelo, Galileo and Machiavelli",
+          "price_note": "Paid",
+          "booking": "none"
+        }
+      ],
+      "free_and_cheap": [
+        "First Sunday of the month: state museums free (Uffizi, Accademia, Pitti)",
+        "Sunset at Piazzale Michelangelo",
+        "Santo Spirito piazza evenings",
+        "Rose Garden (Giardino delle Rose)",
+        "Window-shopping Oltrarno artisan workshops"
+      ],
+      "student_discounts": [
+        "Reduced state-museum tickets for EU residents aged 18-25 (permesso di soggiorno may qualify)",
+        "Many restaurants offer student menus near the universities"
+      ],
+      "hidden_gems": [
+        "Wine windows (buchette del vino)",
+        "Bardini Garden",
+        "Officina Profumo-Farmaceutica di Santa Maria Novella",
+        "Le Murate (former prison turned cultural hub)",
+        "Fiesole hilltop (bus 7)"
+      ],
+      "day_trips": [
+        {
+          "name": "Pisa & Lucca",
+          "minutes": 60,
+          "mode": "regional train",
+          "why": "Leaning Tower; bike Lucca's walls"
+        },
+        {
+          "name": "Siena",
+          "minutes": 75,
+          "mode": "bus (faster than train) or train",
+          "why": "Piazza del Campo, the Palio (2 Jul / 16 Aug)"
+        },
+        {
+          "name": "San Gimignano",
+          "minutes": 90,
+          "mode": "bus via Poggibonsi",
+          "why": "Medieval towers, Vernaccia wine"
+        },
+        {
+          "name": "Chianti",
+          "minutes": 60,
+          "mode": "bus or wine tour",
+          "why": "Vineyards and tastings"
+        },
+        {
+          "name": "Cinque Terre",
+          "minutes": 150,
+          "mode": "train via La Spezia",
+          "why": "Cliffside villages (better as a weekend)"
+        },
+        {
+          "name": "Bologna",
+          "minutes": 37,
+          "mode": "Frecciarossa",
+          "why": "Food capital, porticoes"
+        }
+      ],
+      "weekend_trips_from_here": [
+        "rome",
+        "venice",
+        "cinque-terre",
+        "milan",
+        "bologna",
+        "verona",
+        "como",
+        "nice"
+      ],
+      "food_drink": {
+        "must_try": [
+          "Bistecca alla fiorentina",
+          "Lampredotto sandwich (tripe; try it once)",
+          "Schiacciata (All'Antico Vinaio is the famous one; lines)",
+          "Ribollita",
+          "Pappa al pomodoro",
+          "Chianti wine",
+          "Cantucci with vin santo"
+        ],
+        "cheap_eats": [
+          "Schiacciata shops",
+          "Mercato Centrale",
+          "Lampredotto carts",
+          "Aperitivo buffets"
+        ],
+        "coffee": [
+          "Ditta Artigianale (specialty coffee)",
+          "Caffè Gilli (historic, pricey)"
+        ],
+        "markets": [
+          "Mercato Centrale (San Lorenzo)",
+          "Mercato di Sant'Ambrogio"
+        ],
+        "typical_prices": {
+          "coffee": 1.3,
+          "beer": 6,
+          "cheap_meal": 10,
+          "sit_down_meal": 30,
+          "currency": "EUR",
+          "verification": "estimate"
+        }
+      },
+      "nightlife": {
+        "areas": [
+          {
+            "name": "Santo Spirito",
+            "vibe": "Piazza drinking, mixed local and student crowd"
+          },
+          {
+            "name": "Santa Croce",
+            "vibe": "American student bars"
+          },
+          {
+            "name": "Sant'Ambrogio",
+            "vibe": "Wine bars"
+          }
+        ],
+        "venues": [
+          {
+            "name": "Volume",
+            "type": "bar",
+            "note": "Former hat workshop bar on Piazza Santo Spirito"
+          },
+          {
+            "name": "Space Club Firenze",
+            "type": "club",
+            "note": "Popular with study-abroad students"
+          }
+        ],
+        "venues_note": "Verify each venue is open before display.",
+        "typical_hours": "Bars to about 2am; clubs to 4am.",
+        "dress_code_note": "Smart-casual.",
+        "student_nights": "Study-abroad nights rotate through Santa Croce bars."
+      },
+      "cannabis": {
+        "status": "illegal",
+        "summary": "See country rules.",
+        "verification": "verified"
+      },
+      "alcohol_rules": {
+        "drinking_age": "18",
+        "public_drinking": "Takeaway alcohol sales restricted at night in parts of the center; glass bans in summer.",
+        "verification": "knowledge"
+      },
+      "events_by_month": {
+        "Jan": [
+          "Pitti Uomo menswear fair (also June)"
+        ],
+        "Apr": [
+          "Scoppio del Carro, an exploding cart at the Duomo (Easter Sunday)"
+        ],
+        "Jun": [
+          "Calcio Storico medieval football (final on 24 June)",
+          "Festa di San Giovanni fireworks (24 June)"
+        ],
+        "Jul": [
+          "Siena Palio (2 July)"
+        ],
+        "Aug": [
+          "Siena Palio (16 August)",
+          "Ferragosto closures"
+        ],
+        "Sep": [
+          "Festa della Rificolona lantern festival (7 September)"
+        ],
+        "Nov": [
+          "Wine and olive oil harvest season in Tuscany"
+        ],
+        "Dec": [
+          "Christmas market in Piazza Santa Croce"
+        ]
+      },
+      "events_verification": "knowledge (recurring; confirm yearly dates)",
+      "seasonality": {
+        "best_months": [
+          "Apr",
+          "May",
+          "Sep",
+          "Oct"
+        ],
+        "shoulder": [
+          "Mar",
+          "Jun",
+          "Nov"
+        ],
+        "avoid_or_caution": [
+          {
+            "month": "Jul-Aug",
+            "why": "Very hot (bowl valley) and packed"
+          }
+        ],
+        "weather_summary": "Hot summers, cool damp winters."
+      },
+      "costs": {
+        "hostel_bed": [
+          30,
+          60
+        ],
+        "budget_hotel": [
+          90,
+          160
+        ],
+        "mid_hotel": [
+          160,
+          260
+        ],
+        "daily_budget": 60,
+        "currency": "EUR",
+        "verification": "estimate",
+        "tourist_tax": {
+          "summary": "Per person per night: hostels EUR 4, 1-star EUR 3.50, 2-star EUR 4.50, 3-star EUR 6, 4-star EUR 7, 5-star EUR 8; short-term rentals EUR 6. Charged for up to 7 consecutive nights.",
+          "verification": "verified",
+          "source": "https://chekin.com/it/?p=396852"
+        }
+      },
+      "safety": {
+        "overall": "Very safe; petty theft in crowds.",
+        "pickpocket_hotspots": [
+          "SMN station",
+          "Duomo square",
+          "Ponte Vecchio",
+          "Bus 12/13 to Piazzale Michelangelo"
+        ],
+        "scams": [
+          "Fake 'charity' petitions",
+          "Street vendors with counterfeit goods (buyers can be fined too)"
+        ],
+        "areas_caution_night": [
+          "Around SMN station and Fortezza late at night",
+          "Cascine Park after dark"
+        ],
+        "emergency": "112",
+        "verification": "knowledge"
+      },
+      "practical": {
+        "tipping": "See country rules.",
+        "cash_vs_card": "Cards widely; small cash for markets.",
+        "tap_water": "Safe; public water kiosks ('fontanelli') dispense still and sparkling water.",
+        "plug": "Type F/L",
+        "closures": "Many state museums close on Mondays.",
+        "lgbtq": "Friendly.",
+        "accessibility": "Flat center, but narrow sidewalks and cobbles."
+      },
+      "etiquette": [
+        "Don't eat on church steps",
+        "Respect quiet hours in residential Oltrarno",
+        "Order coffee at the bar to save money"
+      ],
+      "rules_and_fines_2026": [
+        "Eating on the sidewalks of some central streets is restricted at peak hours",
+        "Buying counterfeit goods from street vendors can be fined",
+        "ZTL camera fines for cars"
+      ],
+      "whats_new_2026": [
+        "Tram and bus ticket up to EUR 2.00 from 1 August 2026",
+        "T2 tram now continues to Piazza San Marco"
+      ],
+      "optimizer": {
+        "min_stay_days": 2,
+        "ideal_stay_days": 3,
+        "trip_tags": [
+          "art",
+          "food",
+          "wine",
+          "history",
+          "day-trips"
+        ],
+        "budget_tier": 3,
+        "daytrip_hub": true,
+        "crowd_peaks": [
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Sep"
+        ],
+        "notes": "Ideal base for weekend trips across Tuscany; penalize July-August heat."
+      },
+      "sources": [
+        {
+          "label": "Florence tram fares 2026",
+          "url": "https://florence-on-line.com/travel-tips/buses/florence-tramvia.html",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Feel Florence buses and trams",
+          "url": "https://www.feelflorence.it/en/dalle-redazioni/bus-and-tram-florence",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Florence tourist tax rates",
+          "url": "https://chekin.com/it/?p=396852",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Florence airport to center",
+          "url": "https://thebettervacation.com/florence/florence-airport-to-city-centre/amp/",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "meta": {
+        "last_researched": "2026-11-25",
+        "verify_before_launch": [
+          "Pisa transfer prices",
+          "sidewalk-eating rules",
+          "venue list",
+          "Calcio Storico schedule"
+        ]
+      }
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "country_code": "ES",
+      "region": "Southern Europe",
+      "lat": 41.3874,
+      "lng": 2.1686,
+      "timezone": "Europe/Madrid",
+      "currency": "EUR",
+      "languages": [
+        "Catalan",
+        "Spanish"
+      ],
+      "tagline": "Gaudí, beaches and the latest nights in Europe; 2026 is Gaudí's centenary year.",
+      "study_abroad": {
+        "hub_level": "major",
+        "host_institutions": [
+          "Universitat Pompeu Fabra",
+          "Universitat de Barcelona",
+          "ESADE",
+          "CIEE, IES, API, Barcelona SAE program centers"
+        ],
+        "note": "Spain is a top-3 destination for US students; Barcelona and Madrid lead."
+      },
+      "getting_there": {
+        "airports": [
+          {
+            "iata": "BCN",
+            "name": "Josep Tarradellas Barcelona-El Prat",
+            "km_to_center": 14
+          },
+          {
+            "iata": "GRO",
+            "name": "Girona (some Ryanair)",
+            "km_to_center": 100
+          },
+          {
+            "iata": "REU",
+            "name": "Reus (some Ryanair)",
+            "km_to_center": 105
+          }
+        ],
+        "main_rail_stations": [
+          "Barcelona Sants (high-speed AVE/Ouigo/Iryo to Madrid, TGV to France)",
+          "Estació de França"
+        ],
+        "intercity_bus": "FlixBus and Alsa from Barcelona Nord"
+      },
+      "airport_to_center": [
+        {
+          "from_iata": "BCN",
+          "mode": "bus",
+          "route": "Aerobús A1 (T1) / A2 (T2)",
+          "to": "Plaça de Catalunya",
+          "minutes": 35,
+          "price": 7.75,
+          "currency": "EUR",
+          "notes": "Direct, 24/7-ish, every 5-10 minutes. One 2026 source lists a higher price; confirm before display.",
+          "verification": "verified",
+          "source": "https://www.travelguide.barcelona/airport-elprat-bcn/transfer-city-center/"
+        },
+        {
+          "from_iata": "BCN",
+          "mode": "metro",
+          "route": "L9 Sud",
+          "to": "City network (change for the center)",
+          "minutes": 50,
+          "price": 5.9,
+          "currency": "EUR",
+          "notes": "Requires the Airport ticket; T-casual and single tickets are not valid at the airport stations. Hola Barcelona card covers it.",
+          "verification": "verified",
+          "source": "https://www.barcelona.com/transportation/barcelona-airport-bcn/metro"
+        },
+        {
+          "from_iata": "BCN",
+          "mode": "train",
+          "route": "R2 Nord (from T2 only)",
+          "to": "Barcelona Sants / Passeig de Gràcia",
+          "minutes": 20,
+          "price": null,
+          "currency": "EUR",
+          "notes": "Cheapest fast option from T2; T-casual is valid. T1 passengers take the free shuttle bus to T2.",
+          "verification": "verified",
+          "source": "https://luggit.app/blog/how-to-go-from-barcelona-airport-to-the-city-center"
+        }
+      ],
+      "getting_around": {
+        "walkability": 4,
+        "transit_summary": "Excellent metro, buses, trams and FGC trains.",
+        "tickets": [
+          {
+            "name": "Single ticket (zone 1)",
+            "price": 2.9,
+            "currency": "EUR",
+            "verification": "verified",
+            "source": "https://www.barcelona.com/fr/transport/aeroport-barcelone-bcn/metro"
+          },
+          {
+            "name": "T-casual (10 trips, 1 person)",
+            "price": 13.0,
+            "currency": "EUR",
+            "verification": "verified",
+            "source": "https://www.barcelona.com/fr/transport/aeroport-barcelone-bcn/metro"
+          }
+        ],
+        "passes": [
+          "T-usual monthly pass",
+          "T-jove (90-day youth pass under 30) for long stays",
+          "Hola Barcelona (2-5 days, includes airport metro)"
+        ],
+        "pay_contactless": true,
+        "apps": [
+          "TMB App",
+          "Citymapper",
+          "Renfe",
+          "Cabify"
+        ],
+        "rideshare": [
+          "Uber (licensed VTC and taxis)",
+          "Cabify",
+          "Bolt",
+          "FREENOW"
+        ],
+        "bikes_scooters": "Bicing is for residents; private e-bike rentals are common. Rental e-scooters are restricted.",
+        "night_transport": "Metro runs all night on Saturdays and until 2am on Fridays; NitBus night buses."
+      },
+      "neighborhoods": [
+        {
+          "name": "Gràcia",
+          "vibe": "Village squares, local bars, young creatives",
+          "stay_here_if": "You want local life and plazas"
+        },
+        {
+          "name": "El Born",
+          "vibe": "Medieval lanes, cocktail bars, Picasso Museum",
+          "stay_here_if": "You want central and atmospheric"
+        },
+        {
+          "name": "Gothic Quarter (Barri Gòtic)",
+          "vibe": "Old town core",
+          "stay_here_if": "You want to be in the thick of it"
+        },
+        {
+          "name": "Eixample",
+          "vibe": "Grid of modernista buildings, Passeig de Gràcia",
+          "stay_here_if": "You want safe, central and elegant"
+        },
+        {
+          "name": "Poble Sec",
+          "vibe": "Tapas street (Carrer de Blai), under Montjuïc",
+          "stay_here_if": "You want budget eats and bars"
+        },
+        {
+          "name": "Barceloneta",
+          "vibe": "Beach neighborhood",
+          "stay_here_if": "The beach is the point (watch belongings)"
+        }
+      ],
+      "top_attractions": [
+        {
+          "name": "Sagrada Família",
+          "category": "landmark",
+          "why": "Gaudí's basilica; the Tower of Jesus was topped out on 20 Feb 2026, making it the world's tallest church",
+          "price_note": "EUR 26 basic, EUR 36 with tower; under 30 or students EUR 24 basic. Online booking mandatory.",
+          "booking": "required",
+          "student_tip": "Book days ahead in Gaudí Year 2026; the new 9-10am quiet hour is calmer",
+          "verification": "verified",
+          "source": "https://tarifs.org/en/sagrada-familia-tickets"
+        },
+        {
+          "name": "Park Güell",
+          "category": "landmark",
+          "why": "Gaudí's mosaic park and city views",
+          "price_note": "Paid monumental zone; timed entry",
+          "booking": "required"
+        },
+        {
+          "name": "Casa Batlló & Casa Milà (La Pedrera)",
+          "category": "landmark",
+          "why": "Gaudí houses on Passeig de Gràcia",
+          "price_note": "Paid; night shows available",
+          "booking": "recommended"
+        },
+        {
+          "name": "Gothic Quarter & Cathedral",
+          "category": "neighborhood",
+          "why": "Roman walls, medieval lanes",
+          "price_note": "Free to wander",
+          "booking": "none"
+        },
+        {
+          "name": "Picasso Museum",
+          "category": "museum",
+          "why": "Picasso's early work",
+          "price_note": "Paid; free some Thursday evenings and first Sundays",
+          "booking": "recommended"
+        },
+        {
+          "name": "Montjuïc",
+          "category": "outdoors",
+          "why": "Castle, MNAC art museum, Magic Fountain shows",
+          "price_note": "Mostly free",
+          "booking": "none"
+        },
+        {
+          "name": "Bunkers del Carmel",
+          "category": "viewpoint",
+          "why": "360° sunset views",
+          "price_note": "Free; access restricted at night",
+          "booking": "none"
+        },
+        {
+          "name": "La Boqueria market",
+          "category": "food",
+          "why": "Famous market off La Rambla",
+          "price_note": "Free entry; go early",
+          "booking": "none"
+        },
+        {
+          "name": "Beaches (Barceloneta, Bogatell)",
+          "category": "outdoors",
+          "why": "City beaches; Bogatell is less touristy",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Camp Nou / Spotify Camp Nou",
+          "category": "sports",
+          "why": "FC Barcelona's stadium",
+          "price_note": "Paid tours and matches",
+          "booking": "recommended"
+        }
+      ],
+      "free_and_cheap": [
+        "Many museums are free on the first Sunday of the month and Sunday afternoons",
+        "Magic Fountain of Montjuïc shows (seasonal schedule)",
+        "Carrer de Blai pintxos (about EUR 1-2.50 each)",
+        "Ciutadella Park",
+        "Sunset at Bunkers del Carmel"
+      ],
+      "student_discounts": [
+        "Under-30/student Sagrada Família tickets",
+        "T-jove youth transit pass",
+        "Carnet Jove (Catalan youth card) for long-stay residents"
+      ],
+      "hidden_gems": [
+        "Hospital de Sant Pau modernista complex",
+        "Labyrinth Park of Horta",
+        "Carmel bunkers at sunrise",
+        "El Born Centre de Cultura (excavated 1714 city)",
+        "Sant Antoni market"
+      ],
+      "day_trips": [
+        {
+          "name": "Montserrat",
+          "minutes": 75,
+          "mode": "FGC train + rack railway or cable car",
+          "why": "Monastery in jagged mountains; hikes"
+        },
+        {
+          "name": "Sitges",
+          "minutes": 40,
+          "mode": "Rodalies R2 Sud",
+          "why": "Beach town, nightlife, LGBTQ+ hub"
+        },
+        {
+          "name": "Girona",
+          "minutes": 40,
+          "mode": "high-speed train",
+          "why": "Medieval old town, Game of Thrones filming"
+        },
+        {
+          "name": "Costa Brava (Tossa de Mar, Calella de Palafrugell)",
+          "minutes": 90,
+          "mode": "bus",
+          "why": "Coves and beaches"
+        },
+        {
+          "name": "Figueres",
+          "minutes": 55,
+          "mode": "high-speed train",
+          "why": "Dalí Theatre-Museum"
+        },
+        {
+          "name": "Tarragona",
+          "minutes": 35,
+          "mode": "train",
+          "why": "Roman amphitheater by the sea"
+        }
+      ],
+      "weekend_trips_from_here": [
+        "madrid",
+        "valencia",
+        "palma",
+        "ibiza",
+        "san-sebastian",
+        "lisbon",
+        "nice",
+        "seville"
+      ],
+      "food_drink": {
+        "must_try": [
+          "Pan con tomate",
+          "Patatas bravas",
+          "Paella or arròs negre (lunch, by the sea)",
+          "Pintxos",
+          "Crema catalana",
+          "Vermut on a Sunday",
+          "Calçots (Jan-Mar, calçotada)"
+        ],
+        "cheap_eats": [
+          "Carrer de Blai pintxos",
+          "Menú del día lunch (about EUR 13-18)",
+          "Sant Antoni and Santa Caterina markets"
+        ],
+        "coffee": [
+          "Nømad",
+          "Satan's Coffee Corner"
+        ],
+        "markets": [
+          "La Boqueria",
+          "Santa Caterina",
+          "Sant Antoni"
+        ],
+        "typical_prices": {
+          "coffee": 1.8,
+          "beer": 4,
+          "cheap_meal": 14,
+          "sit_down_meal": 30,
+          "currency": "EUR",
+          "verification": "estimate"
+        }
+      },
+      "nightlife": {
+        "areas": [
+          {
+            "name": "El Born & Gothic Quarter",
+            "vibe": "Cocktail bars"
+          },
+          {
+            "name": "Port Olímpic",
+            "vibe": "Beach clubs and big clubs (touristy)"
+          },
+          {
+            "name": "Gràcia",
+            "vibe": "Plaza bars, local"
+          },
+          {
+            "name": "Poble Sec / Raval",
+            "vibe": "Bars and dive bars"
+          }
+        ],
+        "venues": [
+          {
+            "name": "Razzmatazz",
+            "type": "club",
+            "note": "Five-room club and concert venue in Poblenou"
+          },
+          {
+            "name": "Bar Marsella",
+            "type": "historic bar",
+            "note": "1820 absinthe bar in Raval"
+          },
+          {
+            "name": "Paradiso",
+            "type": "cocktail bar",
+            "note": "Speakeasy behind a pastrami bar in El Born"
+          }
+        ],
+        "venues_note": "Verify each venue is open before display.",
+        "typical_hours": "Dinner 9-11pm; bars midnight-3am; clubs 1-6am.",
+        "dress_code_note": "Port Olímpic clubs refuse flip-flops and sportswear.",
+        "student_nights": "Club promoters offer free entry or drink lists for study-abroad groups; never leave a drink unattended."
+      },
+      "cannabis": {
+        "status": "decriminalized in private; fined in public",
+        "summary": "See country rules. Barcelona has hundreds of private cannabis associations in a legal gray area, many resident-only, under periodic crackdowns; the app does not list or recommend them. Public use brings fines.",
+        "verification": "verified",
+        "source": "https://www.catalannews.com/society-science/item/cannabis-clubs-in-catalonia-permitted-places-for-an-illegal-drug"
+      },
+      "alcohol_rules": {
+        "drinking_age": "18",
+        "public_drinking": "Drinking in the street is fined; street sellers of cans ('cerveza, beer') are unlicensed.",
+        "verification": "knowledge"
+      },
+      "events_by_month": {
+        "Jan": [
+          "Calçot season begins"
+        ],
+        "Apr": [
+          "Sant Jordi, books and roses (23 April)"
+        ],
+        "May": [
+          "Primavera Sound (late May/early June)"
+        ],
+        "Jun": [
+          "Sónar electronic music festival",
+          "Nit de Sant Joan beach fires and fireworks (23 June)",
+          "10 June 2026: Gaudí death centenary"
+        ],
+        "Aug": [
+          "Festa Major de Gràcia street decorations"
+        ],
+        "Sep": [
+          "La Mercè city festival, human towers and fire runs (around 24 September)"
+        ],
+        "Dec": [
+          "Fira de Santa Llúcia Christmas market"
+        ]
+      },
+      "events_verification": "knowledge (recurring; confirm yearly dates); Gaudí centenary verified",
+      "seasonality": {
+        "best_months": [
+          "May",
+          "Jun",
+          "Sep",
+          "Oct"
+        ],
+        "shoulder": [
+          "Apr",
+          "Nov"
+        ],
+        "avoid_or_caution": [
+          {
+            "month": "Jul-Aug",
+            "why": "Heat, crowds and anti-tourism tension in the center"
+          }
+        ],
+        "weather_summary": "Mediterranean; beach season June-September."
+      },
+      "costs": {
+        "hostel_bed": [
+          25,
+          60
+        ],
+        "budget_hotel": [
+          90,
+          160
+        ],
+        "mid_hotel": [
+          160,
+          260
+        ],
+        "daily_budget": 60,
+        "currency": "EUR",
+        "verification": "estimate",
+        "tourist_tax": {
+          "summary": "Doubled from 1 April 2026: a regional tax plus a EUR 5 Barcelona surcharge, totaling about EUR 6 per night in hostels, EUR 8.40 in 4-star hotels, EUR 9.50 in tourist apartments and up to EUR 12 in luxury hotels (per person per night). The surcharge rises EUR 1 a year to EUR 8 by 2029.",
+          "verification": "verified",
+          "source": "https://www.catalannews.com/society-science/item/new-tourist-tax-comes-into-force-in-barcelona"
+        }
+      },
+      "safety": {
+        "overall": "Safe for violent crime, but Europe's pickpocketing capital.",
+        "pickpocket_hotspots": [
+          "La Rambla",
+          "Metro L3 and L1",
+          "Barceloneta beach (bags stolen while swimming)",
+          "Sagrada Família area",
+          "Café terraces (phone snatching from tables)"
+        ],
+        "scams": [
+          "'Football trick' distraction",
+          "Fake plainclothes police asking for your wallet",
+          "Bird-poop distraction",
+          "Rigged shell games on La Rambla"
+        ],
+        "areas_caution_night": [
+          "Raval side streets",
+          "Lower La Rambla"
+        ],
+        "emergency": "112",
+        "verification": "knowledge"
+      },
+      "practical": {
+        "tipping": "See country rules.",
+        "cash_vs_card": "Cards everywhere.",
+        "tap_water": "Safe but tastes of minerals; many locals filter it.",
+        "plug": "Type C/F",
+        "closures": "Shops close Sundays; some close mid-afternoon.",
+        "lgbtq": "Very friendly; Gaixample district; Sitges nearby.",
+        "accessibility": "Metro is mostly accessible."
+      },
+      "etiquette": [
+        "Learn a few words of Catalan (bon dia, gràcies)",
+        "Don't walk around in swimwear off the beach (can be fined)",
+        "Late dinners are normal"
+      ],
+      "rules_and_fines_2026": [
+        "Tourist tax doubled (April 2026)",
+        "Drinking in the street fined",
+        "Swimwear in the street fined",
+        "Short-term tourist apartment licenses being phased out by 2028"
+      ],
+      "whats_new_2026": [
+        "Gaudí Year 2026; Sagrada Família Tower of Jesus completed",
+        "Tourist tax doubled from 1 April 2026"
+      ],
+      "optimizer": {
+        "min_stay_days": 2,
+        "ideal_stay_days": 4,
+        "trip_tags": [
+          "beach",
+          "architecture",
+          "nightlife",
+          "food",
+          "festivals"
+        ],
+        "budget_tier": 3,
+        "daytrip_hub": true,
+        "crowd_peaks": [
+          "Jun",
+          "Jul",
+          "Aug"
+        ],
+        "notes": "Boost June (Sónar, Sant Joan) and late September (La Mercè); include the high tourist tax in trip costs."
+      },
+      "sources": [
+        {
+          "label": "Barcelona airport transfers 2026",
+          "url": "https://www.travelguide.barcelona/airport-elprat-bcn/transfer-city-center/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Barcelona airport metro ticket",
+          "url": "https://www.barcelona.com/transportation/barcelona-airport-bcn/metro",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Barcelona tourist tax April 2026",
+          "url": "https://www.catalannews.com/society-science/item/new-tourist-tax-comes-into-force-in-barcelona",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Sagrada Família 2026 prices",
+          "url": "https://tarifs.org/en/sagrada-familia-tickets",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Sagrada Família centenary",
+          "url": "https://sagradafamilia.org/en/-/la-sagrada-familia-oferira-entrades-amb-un-50-de-descompte-als-barcelonins-durant-tot-l-any-2026",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Catalan cannabis clubs",
+          "url": "https://www.catalannews.com/society-science/item/cannabis-clubs-in-catalonia-permitted-places-for-an-illegal-drug",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "meta": {
+        "last_researched": "2026-11-25",
+        "verify_before_launch": [
+          "Aerobús price (sources conflict: EUR 7.75 vs EUR 9.75)",
+          "R2 Nord fare",
+          "Park Güell price",
+          "venue list"
+        ]
+      }
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "country_code": "NL",
+      "region": "Western Europe",
+      "lat": 52.3676,
+      "lng": 4.9041,
+      "timezone": "Europe/Amsterdam",
+      "currency": "EUR",
+      "languages": [
+        "Dutch",
+        "English widely spoken"
+      ],
+      "tagline": "Canals, bikes, Rembrandt and Van Gogh, and coffeeshops with stricter rules than you think.",
+      "study_abroad": {
+        "hub_level": "major",
+        "host_institutions": [
+          "University of Amsterdam (UvA)",
+          "Vrije Universiteit (VU)",
+          "CIEE and IES program centers"
+        ],
+        "note": "The Netherlands is a growing destination; most programs teach in English."
+      },
+      "getting_there": {
+        "airports": [
+          {
+            "iata": "AMS",
+            "name": "Schiphol",
+            "km_to_center": 15
+          },
+          {
+            "iata": "EIN",
+            "name": "Eindhoven (budget airlines)",
+            "km_to_center": 125
+          }
+        ],
+        "main_rail_stations": [
+          "Amsterdam Centraal (Eurostar to London/Brussels/Paris, ICE to Germany)",
+          "Amsterdam Zuid"
+        ],
+        "intercity_bus": "FlixBus from Sloterdijk and Duivendrecht"
+      },
+      "airport_to_center": [
+        {
+          "from_iata": "AMS",
+          "mode": "train",
+          "route": "NS Intercity / Sprinter",
+          "to": "Amsterdam Centraal",
+          "minutes": 15,
+          "price": 6,
+          "currency": "EUR",
+          "notes": "Trains every few minutes, nearly 24 hours; tap a contactless card (OVpay) at the gates.",
+          "verification": "estimate",
+          "source": "https://www.thetrainline.com/train-times/amsterdam-schiphol-airport-to-amsterdam-centraal"
+        },
+        {
+          "from_iata": "AMS",
+          "mode": "bus",
+          "route": "Bus 397 (Amsterdam Airport Express)",
+          "to": "Museumplein / Leidseplein",
+          "minutes": 30,
+          "price": null,
+          "currency": "EUR",
+          "notes": "Good for the museum quarter.",
+          "verification": "knowledge"
+        }
+      ],
+      "getting_around": {
+        "walkability": 5,
+        "transit_summary": "Bike like a local; trams, metro and ferries fill in. Tap contactless in and out (OVpay).",
+        "tickets": [
+          {
+            "name": "GVB 1-hour ticket",
+            "price": null,
+            "currency": "EUR",
+            "notes": "Contactless tap in/out also works; verify current price.",
+            "verification": "knowledge"
+          }
+        ],
+        "passes": [
+          "GVB 1-7 day tickets",
+          "Free ferries behind Centraal to Amsterdam-Noord"
+        ],
+        "pay_contactless": true,
+        "apps": [
+          "9292",
+          "NS",
+          "GVB",
+          "Google Maps"
+        ],
+        "rideshare": [
+          "Uber",
+          "Bolt"
+        ],
+        "bikes_scooters": "Rent a bike (Swapfiets monthly subscription for semester students; day rentals widely available). Lock it to something with two locks.",
+        "night_transport": "Night buses; trams stop around 12:30am."
+      },
+      "neighborhoods": [
+        {
+          "name": "Jordaan",
+          "vibe": "Canals, brown cafes, markets",
+          "stay_here_if": "You want classic Amsterdam"
+        },
+        {
+          "name": "De Pijp",
+          "vibe": "Albert Cuyp market, cafes, young crowd",
+          "stay_here_if": "You want lively and local"
+        },
+        {
+          "name": "Oud-West",
+          "vibe": "Foodhallen, Vondelpark, residential",
+          "stay_here_if": "You want calmer and good value"
+        },
+        {
+          "name": "Amsterdam-Noord",
+          "vibe": "Creative docklands, NDSM wharf, festivals",
+          "stay_here_if": "You want edgy and cheaper"
+        },
+        {
+          "name": "Museum Quarter",
+          "vibe": "Rijksmuseum, Van Gogh, upscale",
+          "stay_here_if": "You want culture on the doorstep"
+        }
+      ],
+      "top_attractions": [
+        {
+          "name": "Rijksmuseum",
+          "category": "museum",
+          "why": "Rembrandt's Night Watch, Vermeer",
+          "price_note": "Paid; timed tickets",
+          "booking": "recommended"
+        },
+        {
+          "name": "Van Gogh Museum",
+          "category": "museum",
+          "why": "The largest Van Gogh collection",
+          "price_note": "Paid; timed tickets sell out",
+          "booking": "required"
+        },
+        {
+          "name": "Anne Frank House",
+          "category": "museum",
+          "why": "The secret annex",
+          "price_note": "Online only; tickets released about 6 weeks ahead",
+          "booking": "required"
+        },
+        {
+          "name": "Canal cruise",
+          "category": "experience",
+          "why": "See the UNESCO canal ring",
+          "price_note": "Paid; small open boats beat big glass ones",
+          "booking": "recommended"
+        },
+        {
+          "name": "Vondelpark",
+          "category": "outdoors",
+          "why": "Picnics, bikes, open-air theater in summer",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "A'DAM Lookout",
+          "category": "viewpoint",
+          "why": "Rooftop with Europe's highest swing",
+          "price_note": "Paid",
+          "booking": "recommended"
+        },
+        {
+          "name": "NDSM Wharf",
+          "category": "neighborhood",
+          "why": "Street art, flea market, festivals",
+          "price_note": "Free (ferry free)",
+          "booking": "none"
+        },
+        {
+          "name": "Albert Cuyp Market",
+          "category": "food",
+          "why": "Stroopwafels, herring, cheese",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Heineken Experience",
+          "category": "experience",
+          "why": "Touristy but popular brewery tour",
+          "price_note": "Paid",
+          "booking": "recommended"
+        }
+      ],
+      "free_and_cheap": [
+        "Free ferry to Noord",
+        "Begijnhof courtyard",
+        "Free lunchtime concerts at the Concertgebouw (Wednesdays, Sep-Jun)",
+        "Bloemenmarkt",
+        "Rijksmuseum gardens"
+      ],
+      "student_discounts": [
+        "CJP cultural youth pass for residents",
+        "Museumkaart (museum card) pays off after about 4-5 museums for long stays"
+      ],
+      "hidden_gems": [
+        "Brouwerij 't IJ windmill brewery",
+        "De Hallen / Foodhallen",
+        "Hortus Botanicus",
+        "Eye Film Museum",
+        "Westerpark"
+      ],
+      "day_trips": [
+        {
+          "name": "Zaanse Schans",
+          "minutes": 20,
+          "mode": "train + walk or bus",
+          "why": "Windmills"
+        },
+        {
+          "name": "Haarlem",
+          "minutes": 15,
+          "mode": "train",
+          "why": "Smaller, charming Amsterdam alternative"
+        },
+        {
+          "name": "Utrecht",
+          "minutes": 27,
+          "mode": "train",
+          "why": "Sunken canal wharfs, student city"
+        },
+        {
+          "name": "Keukenhof",
+          "minutes": 45,
+          "mode": "bus from Schiphol",
+          "why": "Tulip gardens (mid-March to mid-May only)"
+        },
+        {
+          "name": "Rotterdam",
+          "minutes": 40,
+          "mode": "train",
+          "why": "Modern architecture, Markthal"
+        },
+        {
+          "name": "The Hague & Delft",
+          "minutes": 50,
+          "mode": "train",
+          "why": "Girl with a Pearl Earring (Mauritshuis), Delft blue"
+        },
+        {
+          "name": "Giethoorn",
+          "minutes": 120,
+          "mode": "train + bus",
+          "why": "Car-free canal village"
+        }
+      ],
+      "weekend_trips_from_here": [
+        "brussels",
+        "bruges",
+        "paris",
+        "london",
+        "berlin",
+        "cologne",
+        "copenhagen"
+      ],
+      "food_drink": {
+        "must_try": [
+          "Stroopwafel (fresh at a market)",
+          "Herring with onions",
+          "Bitterballen with beer",
+          "Dutch fries with mayo",
+          "Apple pie (Winkel 43)",
+          "Indonesian rijsttafel",
+          "Poffertjes"
+        ],
+        "cheap_eats": [
+          "FEBO wall snacks (krokets)",
+          "Foodhallen",
+          "Surinamese roti and broodje",
+          "Albert Heijn supermarket meals"
+        ],
+        "coffee": [
+          "Lot Sixty One",
+          "Back to Black"
+        ],
+        "markets": [
+          "Albert Cuyp",
+          "Noordermarkt (Saturdays)",
+          "Ten Katemarkt"
+        ],
+        "typical_prices": {
+          "coffee": 3.5,
+          "beer": 6,
+          "cheap_meal": 15,
+          "sit_down_meal": 32,
+          "currency": "EUR",
+          "verification": "estimate"
+        }
+      },
+      "nightlife": {
+        "areas": [
+          {
+            "name": "Leidseplein",
+            "vibe": "Bars, clubs, touristy"
+          },
+          {
+            "name": "Rembrandtplein",
+            "vibe": "Clubs and bars"
+          },
+          {
+            "name": "Jordaan",
+            "vibe": "Brown cafes (traditional pubs)"
+          },
+          {
+            "name": "Noord",
+            "vibe": "Warehouse parties and festivals"
+          }
+        ],
+        "venues": [
+          {
+            "name": "Paradiso",
+            "type": "music venue",
+            "note": "Concerts and club nights in a former church"
+          },
+          {
+            "name": "Melkweg",
+            "type": "music venue",
+            "note": "Concerts and club nights near Leidseplein"
+          },
+          {
+            "name": "Café 't Smalle",
+            "type": "brown cafe",
+            "note": "Canalside traditional pub in the Jordaan"
+          }
+        ],
+        "venues_note": "Verify each venue is open before display.",
+        "typical_hours": "Bars to 1-3am; clubs later; earlier closing for bars in the Red Light District.",
+        "dress_code_note": "Casual.",
+        "student_nights": "Club nights are cheaper Thursdays."
+      },
+      "cannabis": {
+        "status": "tolerated in licensed coffeeshops",
+        "summary": "About 160 coffeeshops, most in the center; 18+ with passport ID; no alcohol inside. Smoking cannabis in public is banned in the Red Light District, Dam Square, Damrak and Nieuwmarkt (warning, then a EUR 100 fine); coffeeshop terraces are exempt. The city has debated banning tourists from coffeeshops but had not implemented a ban as of 2026. Edibles are strong and slow; never buy from street dealers.",
+        "verification": "verified",
+        "sources": [
+          "https://nltimes.nl/node/66199",
+          "https://www.timeout.com/amsterdam/things-to-do/smoking-weed-amsterdam-guide",
+          "https://nltimes.nl/2026/03/06/red-light-district-businesses-vexed-amsterdam-plan-ban-tourists-coffeeshops"
+        ]
+      },
+      "alcohol_rules": {
+        "drinking_age": "18",
+        "public_drinking": "Banned in the Red Light District and many central areas.",
+        "verification": "knowledge"
+      },
+      "events_by_month": {
+        "Mar": [
+          "Keukenhof opens (to mid-May)"
+        ],
+        "Apr": [
+          "King's Day, a citywide orange street party (27 April)"
+        ],
+        "May": [
+          "Liberation Day festivals (5 May)"
+        ],
+        "Aug": [
+          "Amsterdam Pride with the Canal Parade",
+          "Grachtenfestival"
+        ],
+        "Oct": [
+          "Amsterdam Dance Event (ADE)"
+        ],
+        "Dec": [
+          "Amsterdam Light Festival (Dec-Jan)"
+        ]
+      },
+      "events_verification": "knowledge (recurring; confirm yearly dates)",
+      "seasonality": {
+        "best_months": [
+          "Apr",
+          "May",
+          "Jun",
+          "Sep"
+        ],
+        "shoulder": [
+          "Mar",
+          "Oct",
+          "Dec"
+        ],
+        "avoid_or_caution": [
+          {
+            "month": "Nov-Feb",
+            "why": "Wet, windy and dark (but Light Festival in December)"
+          },
+          {
+            "month": "27 April",
+            "why": "King's Day: hotel prices triple"
+          }
+        ],
+        "weather_summary": "Mild, wet and windy year-round."
+      },
+      "costs": {
+        "hostel_bed": [
+          35,
+          80
+        ],
+        "budget_hotel": [
+          110,
+          190
+        ],
+        "mid_hotel": [
+          190,
+          320
+        ],
+        "daily_budget": 75,
+        "currency": "EUR",
+        "verification": "estimate",
+        "tourist_tax": {
+          "summary": "12.5% of the room price (excluding VAT) in 2026, Europe's highest, on top of 21% hotel VAT; rising to 16% in 2027 (approved November 2026) and planned to reach 20% by 2030-2031.",
+          "verification": "verified",
+          "sources": [
+            "https://nltimes.nl/2026/11/12/amsterdam-approves-sharp-tourist-tax-increase-despite-objections-businesses",
+            "https://www.iamexpat.nl/expat-info/dutch-news/amsterdam-raise-tourist-tax-20-2031"
+          ]
+        }
+      },
+      "safety": {
+        "overall": "Safe; the biggest risk is getting hit by a bike.",
+        "pickpocket_hotspots": [
+          "Centraal Station",
+          "Dam Square",
+          "Trams 2 and 12",
+          "Red Light District"
+        ],
+        "scams": [
+          "Street dealers selling fake or dangerous drugs",
+          "Fake ticket sellers"
+        ],
+        "areas_caution_night": [
+          "Red Light District alleys late at night",
+          "Canals edges when drunk (falls)"
+        ],
+        "emergency": "112",
+        "verification": "knowledge"
+      },
+      "practical": {
+        "tipping": "See country rules.",
+        "cash_vs_card": "Cards everywhere; some places are card-only.",
+        "tap_water": "Excellent.",
+        "plug": "Type C/F",
+        "closures": "Shops open shorter hours on Sundays.",
+        "lgbtq": "One of the world's most LGBTQ+ friendly cities.",
+        "accessibility": "Flat, but cobbles and narrow canal-house stairs."
+      },
+      "etiquette": [
+        "Never walk in bike lanes",
+        "No photos of Red Light District workers (fined)",
+        "Lock your bike to something fixed"
+      ],
+      "rules_and_fines_2026": [
+        "Public cannabis smoking ban in the Red Light District, Dam, Damrak and Nieuwmarkt (EUR 100)",
+        "Photographing sex workers prohibited",
+        "Drinking in public banned in the center"
+      ],
+      "whats_new_2026": [
+        "Hotel VAT rose to 21%",
+        "Tourist tax to rise from 12.5% to 16% in 2027",
+        "Coffeeshop tourist-ban proposal under debate"
+      ],
+      "optimizer": {
+        "min_stay_days": 2,
+        "ideal_stay_days": 3,
+        "trip_tags": [
+          "museums",
+          "canals",
+          "biking",
+          "nightlife",
+          "festivals"
+        ],
+        "budget_tier": 5,
+        "daytrip_hub": true,
+        "crowd_peaks": [
+          "Apr",
+          "May",
+          "Jul",
+          "Aug"
+        ],
+        "notes": "Expensive nights (tax + VAT); consider staying in Haarlem or Utrecht. Boost April for tulips and King's Day."
+      },
+      "sources": [
+        {
+          "label": "Amsterdam tourist tax 2027 approval",
+          "url": "https://nltimes.nl/2026/11/12/amsterdam-approves-sharp-tourist-tax-increase-despite-objections-businesses",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Amsterdam tax and VAT",
+          "url": "https://www.iamexpat.nl/expat-info/dutch-news/amsterdam-raise-tourist-tax-20-2031",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Red Light District smoking ban",
+          "url": "https://nltimes.nl/node/66199",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Coffeeshop rules (Time Out)",
+          "url": "https://www.timeout.com/amsterdam/things-to-do/smoking-weed-amsterdam-guide",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Coffeeshop tourist ban debate",
+          "url": "https://nltimes.nl/2026/03/06/red-light-district-businesses-vexed-amsterdam-plan-ban-tourists-coffeeshops",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "meta": {
+        "last_researched": "2026-11-25",
+        "verify_before_launch": [
+          "Exact NS Schiphol fare",
+          "GVB ticket prices",
+          "bus 397 fare",
+          "coffeeshop tourist-ban status",
+          "venue list"
+        ]
+      }
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "country_code": "DE",
+      "region": "Central Europe",
+      "lat": 52.52,
+      "lng": 13.405,
+      "timezone": "Europe/Berlin",
+      "currency": "EUR",
+      "languages": [
+        "German",
+        "English widely spoken"
+      ],
+      "tagline": "Cold War history, techno until Monday, and the cheapest big capital in Western Europe.",
+      "study_abroad": {
+        "hub_level": "major",
+        "host_institutions": [
+          "Freie Universität (FU Berlin)",
+          "Humboldt University",
+          "TU Berlin",
+          "CIEE, IES, NYU Berlin, Bard College Berlin"
+        ],
+        "note": "Germany is a top-10 destination for US students."
+      },
+      "getting_there": {
+        "airports": [
+          {
+            "iata": "BER",
+            "name": "Berlin Brandenburg",
+            "km_to_center": 27
+          }
+        ],
+        "main_rail_stations": [
+          "Berlin Hauptbahnhof (ICE across Germany, trains to Prague, Warsaw, Amsterdam, Copenhagen)",
+          "Ostbahnhof",
+          "Südkreuz"
+        ],
+        "intercity_bus": "FlixBus from ZOB (Messedamm), Alexanderplatz and Südkreuz"
+      },
+      "airport_to_center": [
+        {
+          "from_iata": "BER",
+          "mode": "train",
+          "route": "FEX Airport Express / RE7 / RE8",
+          "to": "Berlin Hauptbahnhof",
+          "minutes": 30,
+          "price": 5.0,
+          "currency": "EUR",
+          "notes": "Needs an ABC zone ticket (EUR 5.00 in 2026, EUR 5.20 from January 2027). Deutschlandticket also valid.",
+          "verification": "verified",
+          "source": "https://www.berlin.de/en/public-transportation/1772016-2913840-tickets-fares-and-route-maps.en.html"
+        },
+        {
+          "from_iata": "BER",
+          "mode": "train",
+          "route": "S9 / S45 S-Bahn",
+          "to": "Friedrichshain, Neukölln, center",
+          "minutes": 45,
+          "price": 5.0,
+          "currency": "EUR",
+          "notes": "Same ABC ticket.",
+          "verification": "verified",
+          "source": "https://www.vbb.de/news/neue-fahrpreise-im-vbb-zum-1-januar-2026/"
+        }
+      ],
+      "getting_around": {
+        "walkability": 3,
+        "transit_summary": "U-Bahn, S-Bahn, trams and buses; no barriers, but plainclothes inspectors fine fare-dodgers. The city is spread out.",
+        "tickets": [
+          {
+            "name": "Single AB (2 hours, one direction)",
+            "price": 4.0,
+            "currency": "EUR",
+            "notes": "Stays EUR 4.00 in 2027.",
+            "verification": "verified",
+            "source": "https://www.berlin.de/en/public-transportation/1772016-2913840-tickets-fares-and-route-maps.en.html"
+          },
+          {
+            "name": "24-hour AB",
+            "price": 11.2,
+            "currency": "EUR",
+            "notes": "EUR 11.50 from 2027.",
+            "verification": "verified",
+            "source": "https://www.berlin.de/en/public-transportation/1772016-2913840-tickets-fares-and-route-maps.en.html"
+          },
+          {
+            "name": "Deutschlandticket (monthly)",
+            "price": 63,
+            "currency": "EUR",
+            "notes": "Nationwide local and regional transport; EUR 66.80 from January 2027. By far the best deal for a semester.",
+            "verification": "verified",
+            "source": "https://www.berliner-kurier.de/article/deutschlandticket-lohnt-sich-rechner-einzelfahrschein-10532827"
+          }
+        ],
+        "passes": [
+          "Validate paper tickets in the stamping machines",
+          "Students enrolled locally get a semester ticket"
+        ],
+        "pay_contactless": true,
+        "apps": [
+          "BVG Tickets",
+          "BVG Fahrinfo",
+          "DB Navigator",
+          "Jelbi"
+        ],
+        "rideshare": [
+          "Uber",
+          "Bolt",
+          "FREENOW"
+        ],
+        "bikes_scooters": "Nextbike, Lime, Tier-Dott; very bike-friendly.",
+        "night_transport": "U-Bahn and S-Bahn run all night on Fridays and Saturdays; night buses and trams other nights."
+      },
+      "neighborhoods": [
+        {
+          "name": "Kreuzberg",
+          "vibe": "Turkish food, canals, bars, alternative",
+          "stay_here_if": "You want the classic Berlin vibe"
+        },
+        {
+          "name": "Neukölln",
+          "vibe": "Young, international, cheap, Tempelhof field",
+          "stay_here_if": "You want budget and nightlife"
+        },
+        {
+          "name": "Friedrichshain",
+          "vibe": "Clubs (Berghain), East Side Gallery",
+          "stay_here_if": "Clubbing is the plan"
+        },
+        {
+          "name": "Mitte",
+          "vibe": "Museums, landmarks, galleries",
+          "stay_here_if": "You want central sightseeing"
+        },
+        {
+          "name": "Prenzlauer Berg",
+          "vibe": "Leafy, cafes, Mauerpark Sunday karaoke",
+          "stay_here_if": "You want pretty and calm"
+        }
+      ],
+      "top_attractions": [
+        {
+          "name": "Brandenburg Gate & Reichstag dome",
+          "category": "landmark",
+          "why": "Glass dome over parliament",
+          "price_note": "Free; dome requires advance online registration",
+          "booking": "required"
+        },
+        {
+          "name": "East Side Gallery",
+          "category": "history",
+          "why": "Longest surviving stretch of the Wall, covered in murals",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Berlin Wall Memorial (Bernauer Strasse)",
+          "category": "history",
+          "why": "The best place to understand the Wall",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Memorial to the Murdered Jews of Europe",
+          "category": "history",
+          "why": "Field of concrete stelae with an underground information center",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Museum Island",
+          "category": "museum",
+          "why": "Neues Museum (Nefertiti), Altes Museum; Pergamon main hall closed for renovation for years",
+          "price_note": "Paid; combined pass",
+          "booking": "recommended"
+        },
+        {
+          "name": "Topography of Terror",
+          "category": "history",
+          "why": "On the site of the Gestapo HQ",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Tempelhofer Feld",
+          "category": "outdoors",
+          "why": "Former airport turned giant park; bike the runways",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Checkpoint Charlie & Wall Museum",
+          "category": "history",
+          "why": "Touristy but iconic",
+          "price_note": "Museum paid",
+          "booking": "none"
+        },
+        {
+          "name": "Mauerpark Sunday flea market & Bearpit Karaoke",
+          "category": "experience",
+          "why": "Sunday institution",
+          "price_note": "Free",
+          "booking": "none"
+        }
+      ],
+      "free_and_cheap": [
+        "Most memorials and the Wall sites are free",
+        "Reichstag dome (free with registration)",
+        "Tempelhofer Feld",
+        "Free walking tours",
+        "Spätis plus canal-side beers"
+      ],
+      "student_discounts": [
+        "Reduced museum tickets with a student ID",
+        "Under-18s free at many state museums"
+      ],
+      "hidden_gems": [
+        "Teufelsberg abandoned spy station",
+        "Klunkerkranich rooftop bar on a mall roof",
+        "Tränenpalast (border crossing museum, free)",
+        "Treptower Park Soviet Memorial",
+        "Spreepark views"
+      ],
+      "day_trips": [
+        {
+          "name": "Potsdam",
+          "minutes": 35,
+          "mode": "S7 or regional train (ABC ticket)",
+          "why": "Sanssouci Palace and gardens"
+        },
+        {
+          "name": "Sachsenhausen Memorial",
+          "minutes": 50,
+          "mode": "S1 or regional train to Oranienburg",
+          "why": "Concentration camp memorial"
+        },
+        {
+          "name": "Dresden",
+          "minutes": 120,
+          "mode": "EC or IC train (FlixBus cheaper)",
+          "why": "Baroque old town rebuilt after WWII"
+        },
+        {
+          "name": "Leipzig",
+          "minutes": 75,
+          "mode": "ICE",
+          "why": "Bach, music, alternative scene"
+        },
+        {
+          "name": "Spreewald",
+          "minutes": 70,
+          "mode": "regional train (Deutschlandticket valid)",
+          "why": "Canal kayaking and pickles"
+        }
+      ],
+      "weekend_trips_from_here": [
+        "prague",
+        "copenhagen",
+        "hamburg",
+        "dresden",
+        "krakow",
+        "warsaw",
+        "amsterdam",
+        "vienna"
+      ],
+      "food_drink": {
+        "must_try": [
+          "Döner kebab (Berlin's own invention)",
+          "Currywurst",
+          "Vietnamese food (huge community)",
+          "Breakfast spreads",
+          "Club-Mate",
+          "Berliner Weisse beer"
+        ],
+        "cheap_eats": [
+          "Döner (about EUR 6-8)",
+          "Markthalle Neun Street Food Thursday",
+          "Vietnamese in Prenzlauer Berg and Lichtenberg (Dong Xuan Center)"
+        ],
+        "coffee": [
+          "The Barn",
+          "Bonanza"
+        ],
+        "markets": [
+          "Markthalle Neun",
+          "Maybachufer Turkish market",
+          "Mauerpark (Sundays)"
+        ],
+        "typical_prices": {
+          "coffee": 3.2,
+          "beer": 4.5,
+          "cheap_meal": 10,
+          "sit_down_meal": 25,
+          "currency": "EUR",
+          "verification": "estimate"
+        }
+      },
+      "nightlife": {
+        "areas": [
+          {
+            "name": "Friedrichshain (RAW-Gelände, Revaler Str.)",
+            "vibe": "Clubs and bars"
+          },
+          {
+            "name": "Kreuzberg",
+            "vibe": "Bars and live music"
+          },
+          {
+            "name": "Neukölln",
+            "vibe": "Bars, international crowd"
+          }
+        ],
+        "venues": [
+          {
+            "name": "Berghain",
+            "type": "club",
+            "note": "World-famous techno club; strict, unpredictable door; no photos (stickers on phone cameras)"
+          },
+          {
+            "name": "Sisyphos",
+            "type": "club",
+            "note": "Open-air, festival-like weekend club"
+          },
+          {
+            "name": "Tresor",
+            "type": "club",
+            "note": "Historic techno club in a power station"
+          },
+          {
+            "name": "Klunkerkranich",
+            "type": "rooftop bar",
+            "note": "Neukölln rooftop garden bar"
+          }
+        ],
+        "venues_note": "Verify each venue is open before display.",
+        "typical_hours": "Clubs from midnight; peak 3-6am; many run nonstop Saturday to Monday.",
+        "dress_code_note": "Black and understated; no big groups, no loud English in line, no drunkenness at the door.",
+        "student_nights": "Weeknight bar culture; clubs are mostly weekend."
+      },
+      "cannabis": {
+        "status": "legal for adults (no shops)",
+        "summary": "See country rules: 25 g in public, no legal sales to tourists. Avoid buying in Görlitzer Park or at Warschauer Strasse, where dealing is common and policed.",
+        "verification": "verified"
+      },
+      "alcohol_rules": {
+        "drinking_age": "16 beer/wine, 18 spirits",
+        "public_drinking": "Legal in most places (street beer is a Berlin norm).",
+        "verification": "knowledge"
+      },
+      "events_by_month": {
+        "Feb": [
+          "Berlinale film festival"
+        ],
+        "May": [
+          "Karneval der Kulturen (Pentecost weekend)"
+        ],
+        "Jun": [
+          "Fête de la Musique (21 June)"
+        ],
+        "Jul": [
+          "CSD (Pride)"
+        ],
+        "Sep": [
+          "Berlin Marathon",
+          "Lollapalooza Berlin"
+        ],
+        "Oct": [
+          "Festival of Lights"
+        ],
+        "Nov": [
+          "Christmas markets open late November"
+        ],
+        "Dec": [
+          "Christmas markets (Gendarmenmarkt, Charlottenburg)",
+          "New Year's Eve at Brandenburg Gate"
+        ]
+      },
+      "events_verification": "knowledge (recurring; confirm yearly dates)",
+      "seasonality": {
+        "best_months": [
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep"
+        ],
+        "shoulder": [
+          "Apr",
+          "Oct",
+          "Dec"
+        ],
+        "avoid_or_caution": [
+          {
+            "month": "Jan-Feb",
+            "why": "Cold, grey and dark (clubs don't care)"
+          }
+        ],
+        "weather_summary": "Continental: warm summers, cold grey winters."
+      },
+      "costs": {
+        "hostel_bed": [
+          20,
+          45
+        ],
+        "budget_hotel": [
+          70,
+          120
+        ],
+        "mid_hotel": [
+          120,
+          200
+        ],
+        "daily_budget": 50,
+        "currency": "EUR",
+        "verification": "estimate",
+        "tourist_tax": {
+          "summary": "City Tax: 7.5% of the net room price for all paid overnight stays, including hostels.",
+          "verification": "verified",
+          "source": "https://www.visitberlin.de/en/node/23568"
+        }
+      },
+      "safety": {
+        "overall": "Safe for a big city.",
+        "pickpocket_hotspots": [
+          "Alexanderplatz",
+          "Warschauer Strasse",
+          "U-Bahn U8",
+          "Club queues"
+        ],
+        "scams": [
+          "Fare inspectors are real (EUR 60 fine), but always ask for ID",
+          "Shell games on Alexanderplatz"
+        ],
+        "areas_caution_night": [
+          "Görlitzer Park",
+          "Kottbusser Tor",
+          "Warschauer Brücke"
+        ],
+        "emergency": "112",
+        "verification": "knowledge"
+      },
+      "practical": {
+        "tipping": "See country rules.",
+        "cash_vs_card": "Carry cash: many bars, Spätis and clubs are cash-only.",
+        "tap_water": "Safe.",
+        "plug": "Type C/F",
+        "closures": "Shops closed Sundays (Spätis open).",
+        "lgbtq": "Legendary LGBTQ+ scene (Schöneberg, Kreuzberg).",
+        "accessibility": "Most S-Bahn and many U-Bahn stations have elevators."
+      },
+      "etiquette": [
+        "Return bottles for Pfand (deposit)",
+        "Don't cross on a red light",
+        "Quiet hours in residential buildings (Ruhezeit)"
+      ],
+      "rules_and_fines_2026": [
+        "EUR 60 fine for riding without a valid ticket",
+        "Cannabis banned near schools and playgrounds and in pedestrian zones 7am-8pm"
+      ],
+      "whats_new_2026": [
+        "Deutschlandticket EUR 63/month in 2026, EUR 66.80 from January 2027",
+        "Transit single AB EUR 4.00, ABC EUR 5.00"
+      ],
+      "optimizer": {
+        "min_stay_days": 2,
+        "ideal_stay_days": 4,
+        "trip_tags": [
+          "history",
+          "nightlife",
+          "techno",
+          "art",
+          "budget"
+        ],
+        "budget_tier": 2,
+        "daytrip_hub": true,
+        "crowd_peaks": [
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep"
+        ],
+        "notes": "Great value city; club-focused trips should cover Saturday to Sunday nights."
+      },
+      "sources": [
+        {
+          "label": "Berlin fares (berlin.de)",
+          "url": "https://www.berlin.de/en/public-transportation/1772016-2913840-tickets-fares-and-route-maps.en.html",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "VBB fares from 1 January 2026",
+          "url": "https://www.vbb.de/news/neue-fahrpreise-im-vbb-zum-1-januar-2026/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "2027 fare and Deutschlandticket changes",
+          "url": "https://www.berliner-zeitung.de/article/10446976",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Deutschlandticket price",
+          "url": "https://www.berliner-kurier.de/article/deutschlandticket-lohnt-sich-rechner-einzelfahrschein-10532827",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Berlin City Tax",
+          "url": "https://www.visitberlin.de/en/node/23568",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "meta": {
+        "last_researched": "2026-11-25",
+        "verify_before_launch": [
+          "Pergamon Museum reopening timeline",
+          "venue list (club openings change)",
+          "Reichstag registration lead time"
+        ]
+      }
+    },
+    {
+      "id": "prague",
+      "name": "Prague",
+      "country_code": "CZ",
+      "region": "Central Europe",
+      "lat": 50.0755,
+      "lng": 14.4378,
+      "timezone": "Europe/Prague",
+      "currency": "CZK",
+      "languages": [
+        "Czech"
+      ],
+      "tagline": "A fairy-tale old town, the world's best beer culture, and prices that stretch a student budget.",
+      "study_abroad": {
+        "hub_level": "major",
+        "host_institutions": [
+          "Charles University",
+          "Anglo-American University",
+          "Prague College",
+          "CIEE, CEA, AIFS, NYU Prague program centers"
+        ],
+        "note": "Popular, affordable Central European base."
+      },
+      "getting_there": {
+        "airports": [
+          {
+            "iata": "PRG",
+            "name": "Václav Havel Airport Prague",
+            "km_to_center": 17
+          }
+        ],
+        "main_rail_stations": [
+          "Praha hlavní nádraží (to Berlin, Vienna, Budapest, Kraków)"
+        ],
+        "intercity_bus": "FlixBus and RegioJet from Florenc"
+      },
+      "airport_to_center": [
+        {
+          "from_iata": "PRG",
+          "mode": "trolleybus + metro",
+          "route": "Trolleybus 59 to Nádraží Veleslavín, then metro A",
+          "to": "Old Town / Můstek",
+          "minutes": 35,
+          "price": 50,
+          "currency": "CZK",
+          "notes": "Regular 90-minute ticket; 46 CZK in the PID Lítačka app. Buy before boarding.",
+          "verification": "verified",
+          "source": "https://pid.cz/en/travel-information/how-do-i-get-from/"
+        },
+        {
+          "from_iata": "PRG",
+          "mode": "bus",
+          "route": "Airport Express (AE)",
+          "to": "Praha hlavní nádraží",
+          "minutes": 40,
+          "price": 200,
+          "currency": "CZK",
+          "notes": "Price doubled from 100 CZK in January 2026; regular tickets not valid.",
+          "verification": "verified",
+          "source": "https://www.expats.cz/czech-news/article/prague-transport-fares-increase-from-january-don-t-pay-more-than-you-have-to"
+        },
+        {
+          "from_iata": "PRG",
+          "mode": "bus + metro",
+          "route": "Bus 100 to Zličín, then metro B",
+          "to": "Center",
+          "minutes": 45,
+          "price": 50,
+          "currency": "CZK",
+          "notes": "Regular ticket.",
+          "verification": "verified",
+          "source": "https://prg.aero/en/public-transport-buses"
+        }
+      ],
+      "getting_around": {
+        "walkability": 5,
+        "transit_summary": "Excellent metro (A, B, C), trams and buses on one PID ticket. Fares rose about 30% in January 2026; buying digitally is cheaper.",
+        "tickets": [
+          {
+            "name": "90-minute ticket",
+            "price": 50,
+            "currency": "CZK",
+            "notes": "46 CZK in the app.",
+            "verification": "verified",
+            "source": "https://pid.cz/en/travel-information/how-do-i-get-from/"
+          }
+        ],
+        "passes": [
+          "24h and 72h passes",
+          "Monthly and student discounts in the Lítačka app"
+        ],
+        "pay_contactless": true,
+        "apps": [
+          "PID Lítačka",
+          "Mapy.com",
+          "IDOS",
+          "RegioJet",
+          "Bolt"
+        ],
+        "rideshare": [
+          "Uber",
+          "Bolt",
+          "Liftago"
+        ],
+        "bikes_scooters": "Rekola and Nextbike; scooters are restricted in the center.",
+        "night_transport": "Night trams every 20-30 minutes; metro stops around midnight."
+      },
+      "neighborhoods": [
+        {
+          "name": "Vinohrady",
+          "vibe": "Leafy, wine bars, expat-friendly",
+          "stay_here_if": "You want local and pretty"
+        },
+        {
+          "name": "Žižkov",
+          "vibe": "Most pubs per capita in Europe, TV tower",
+          "stay_here_if": "You want cheap beer and nightlife"
+        },
+        {
+          "name": "Malá Strana",
+          "vibe": "Baroque lanes below the castle",
+          "stay_here_if": "You want romantic and central"
+        },
+        {
+          "name": "Old Town & Josefov",
+          "vibe": "Tourist core, Jewish Quarter",
+          "stay_here_if": "You want to walk everywhere (pricier)"
+        },
+        {
+          "name": "Holešovice",
+          "vibe": "Galleries, Vnitroblock, DOX art center",
+          "stay_here_if": "You want creative and up-and-coming"
+        }
+      ],
+      "top_attractions": [
+        {
+          "name": "Charles Bridge",
+          "category": "landmark",
+          "why": "Statue-lined 14th-century bridge",
+          "price_note": "Free",
+          "booking": "none",
+          "student_tip": "Go at sunrise to beat the crowds"
+        },
+        {
+          "name": "Prague Castle & St Vitus Cathedral",
+          "category": "landmark",
+          "why": "The largest ancient castle complex in the world",
+          "price_note": "Grounds free; interiors paid",
+          "booking": "recommended"
+        },
+        {
+          "name": "Old Town Square & Astronomical Clock",
+          "category": "landmark",
+          "why": "Medieval clock show on the hour",
+          "price_note": "Free; tower climb paid",
+          "booking": "none"
+        },
+        {
+          "name": "Jewish Quarter (Josefov)",
+          "category": "history",
+          "why": "Old Jewish Cemetery and synagogues",
+          "price_note": "Paid combined ticket",
+          "booking": "recommended"
+        },
+        {
+          "name": "Petřín Hill",
+          "category": "viewpoint",
+          "why": "Mini Eiffel tower, rose gardens, funicular",
+          "price_note": "Park free; tower paid",
+          "booking": "none"
+        },
+        {
+          "name": "Vyšehrad",
+          "category": "outdoors",
+          "why": "Fortress, cemetery and river views with few tourists",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Letná Park beer garden",
+          "category": "experience",
+          "why": "Beer with a view over the bridges",
+          "price_note": "Free entry",
+          "booking": "none"
+        },
+        {
+          "name": "Lennon Wall",
+          "category": "landmark",
+          "why": "Graffiti wall of peace messages",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Strahov Monastery Library",
+          "category": "landmark",
+          "why": "Baroque library halls",
+          "price_note": "Paid",
+          "booking": "none"
+        }
+      ],
+      "free_and_cheap": [
+        "Castle grounds and gardens",
+        "Vyšehrad",
+        "Riegrovy Sady beer garden sunsets",
+        "Náplavka riverbank (farmers market on Saturdays)",
+        "Beer for about 60-80 CZK in local pubs"
+      ],
+      "student_discounts": [
+        "Student prices at most museums and the castle",
+        "ISIC discounts widely accepted in Czechia"
+      ],
+      "hidden_gems": [
+        "Vrtba Garden",
+        "Wallenstein Garden (free, peacocks)",
+        "Franz Kafka rotating head (Quadrio)",
+        "Žižkov TV Tower crawling babies",
+        "Café Louvre"
+      ],
+      "day_trips": [
+        {
+          "name": "Kutná Hora",
+          "minutes": 60,
+          "mode": "train",
+          "why": "Sedlec Ossuary (bone church), St Barbara's Cathedral"
+        },
+        {
+          "name": "Český Krumlov",
+          "minutes": 180,
+          "mode": "RegioJet bus or train",
+          "why": "Fairy-tale town in a river bend (better overnight)"
+        },
+        {
+          "name": "Karlštejn Castle",
+          "minutes": 40,
+          "mode": "train",
+          "why": "Gothic castle in the hills"
+        },
+        {
+          "name": "Bohemian Switzerland",
+          "minutes": 120,
+          "mode": "train + bus",
+          "why": "Pravčická brána sandstone arch hikes"
+        },
+        {
+          "name": "Plzeň",
+          "minutes": 75,
+          "mode": "train",
+          "why": "Pilsner Urquell brewery tour"
+        },
+        {
+          "name": "Terezín",
+          "minutes": 60,
+          "mode": "bus",
+          "why": "WWII ghetto and fortress memorial"
+        }
+      ],
+      "weekend_trips_from_here": [
+        "vienna",
+        "budapest",
+        "berlin",
+        "krakow",
+        "dresden",
+        "munich",
+        "salzburg",
+        "cesky-krumlov"
+      ],
+      "food_drink": {
+        "must_try": [
+          "Svíčková (beef in cream sauce with dumplings)",
+          "Goulash with dumplings",
+          "Smažený sýr (fried cheese)",
+          "Trdelník is a tourist invention; try a koláč instead",
+          "Pilsner Urquell from a tank (tankové pivo)",
+          "Chlebíčky open sandwiches"
+        ],
+        "cheap_eats": [
+          "Lokál pub chain for classic Czech food",
+          "Jídelna (canteen) lunch menus",
+          "Sisters Bistro chlebíčky"
+        ],
+        "coffee": [
+          "EMA Espresso Bar",
+          "Café Savoy (classic)"
+        ],
+        "markets": [
+          "Náplavka farmers market",
+          "Jiřího z Poděbrad market",
+          "Manifesto food markets"
+        ],
+        "typical_prices": {
+          "coffee": 75,
+          "beer": 70,
+          "cheap_meal": 250,
+          "sit_down_meal": 500,
+          "currency": "CZK",
+          "verification": "estimate"
+        }
+      },
+      "nightlife": {
+        "areas": [
+          {
+            "name": "Žižkov",
+            "vibe": "Dive pubs, cheap"
+          },
+          {
+            "name": "Old Town (Dlouhá Street)",
+            "vibe": "Bars and clubs, touristy"
+          },
+          {
+            "name": "Holešovice",
+            "vibe": "Alternative clubs"
+          },
+          {
+            "name": "Vinohrady",
+            "vibe": "Wine and cocktail bars"
+          }
+        ],
+        "venues": [
+          {
+            "name": "Lucerna Music Bar",
+            "type": "club",
+            "note": "Famous 80s/90s video party nights"
+          },
+          {
+            "name": "Cross Club",
+            "type": "club",
+            "note": "Steampunk industrial club in Holešovice"
+          },
+          {
+            "name": "U Fleků",
+            "type": "historic brewpub",
+            "note": "Brewing since 1499 (touristy)"
+          },
+          {
+            "name": "Hemingway Bar",
+            "type": "cocktail bar",
+            "note": "Top-rated cocktails; book ahead"
+          }
+        ],
+        "venues_note": "Verify each venue is open before display.",
+        "typical_hours": "Pubs to midnight-2am; clubs to 5am.",
+        "dress_code_note": "Casual.",
+        "student_nights": "Erasmus parties and international student nights weekly."
+      },
+      "cannabis": {
+        "status": "legal possession for adults 21+ (no sales)",
+        "summary": "See country rules: since January 2026, 21+ may possess up to 25 g in public; buying or selling is still a crime. Shops sell legal CBD/hemp products only.",
+        "verification": "verified"
+      },
+      "alcohol_rules": {
+        "drinking_age": "18",
+        "public_drinking": "Banned in much of the center (Prague 1) and near schools; fines apply.",
+        "verification": "knowledge"
+      },
+      "events_by_month": {
+        "Mar": [
+          "Easter markets in Old Town Square (Mar/Apr)"
+        ],
+        "May": [
+          "Prague Spring classical music festival (May-June)"
+        ],
+        "Sep": [
+          "Burčák (young wine) season (Sep-Oct)"
+        ],
+        "Oct": [
+          "Signal Festival of light art"
+        ],
+        "Nov": [
+          "Christmas markets open late November"
+        ],
+        "Dec": [
+          "Christmas markets at Old Town Square and Wenceslas Square"
+        ]
+      },
+      "events_verification": "knowledge (recurring; confirm yearly dates)",
+      "seasonality": {
+        "best_months": [
+          "May",
+          "Jun",
+          "Sep",
+          "Dec"
+        ],
+        "shoulder": [
+          "Apr",
+          "Oct"
+        ],
+        "avoid_or_caution": [
+          {
+            "month": "Jul-Aug",
+            "why": "Peak crowds in the old town"
+          },
+          {
+            "month": "Jan-Feb",
+            "why": "Cold and grey"
+          }
+        ],
+        "weather_summary": "Continental; snow possible in winter, warm summers."
+      },
+      "costs": {
+        "hostel_bed": [
+          15,
+          35
+        ],
+        "budget_hotel": [
+          60,
+          100
+        ],
+        "mid_hotel": [
+          100,
+          170
+        ],
+        "daily_budget": 40,
+        "currency": "EUR",
+        "verification": "estimate",
+        "tourist_tax": {
+          "summary": "CZK 50 per person per night (city fee); the city has proposed raising it, so check before launch.",
+          "verification": "verified",
+          "source": "https://www.expats.cz/czech-news/article/prague-pushes-for-new-airbnb-rules-as-residents-demand-more-control"
+        }
+      },
+      "safety": {
+        "overall": "Very safe; scams around money are the main risk.",
+        "pickpocket_hotspots": [
+          "Charles Bridge",
+          "Astronomical Clock crowd",
+          "Tram 22",
+          "Wenceslas Square"
+        ],
+        "scams": [
+          "Exchange booths advertising '0% commission' with terrible rates",
+          "Euronet ATMs and dynamic currency conversion (always choose CZK)",
+          "Taxi overcharging (use Bolt, Uber or Liftago)",
+          "Strip-club touts on Wenceslas Square with huge bills"
+        ],
+        "areas_caution_night": [
+          "Wenceslas Square and the main station park late at night"
+        ],
+        "emergency": "112",
+        "verification": "knowledge"
+      },
+      "practical": {
+        "tipping": "See country rules.",
+        "cash_vs_card": "Cards widely accepted; always pay in CZK.",
+        "tap_water": "Safe.",
+        "plug": "Type E",
+        "closures": "Most shops open daily in the center.",
+        "lgbtq": "Friendly; scene in Vinohrady.",
+        "accessibility": "Cobbles and hills; newer metro stations accessible."
+      },
+      "etiquette": [
+        "Say 'Na zdraví' with eye contact when toasting",
+        "Coasters on the table mean you want another beer in many pubs",
+        "Keep your voice down in pubs and on trams"
+      ],
+      "rules_and_fines_2026": [
+        "Organized night pub crawls banned 10pm-6am (since November 2024)",
+        "Public drinking banned across much of Prague 1",
+        "Validate paper tickets; inspectors fine on the spot"
+      ],
+      "whats_new_2026": [
+        "Cannabis possession legal for 21+ from 1 January 2026",
+        "Transit fares up about 30%; Airport Express up to 200 CZK"
+      ],
+      "optimizer": {
+        "min_stay_days": 2,
+        "ideal_stay_days": 3,
+        "trip_tags": [
+          "budget",
+          "beer",
+          "history",
+          "architecture",
+          "nightlife",
+          "christmas-markets"
+        ],
+        "budget_tier": 1,
+        "daytrip_hub": true,
+        "crowd_peaks": [
+          "Jul",
+          "Aug",
+          "Dec"
+        ],
+        "notes": "Boost December for Christmas markets; a cheap weekend that leaves room in the budget."
+      },
+      "sources": [
+        {
+          "label": "PID airport connections",
+          "url": "https://pid.cz/en/travel-information/how-do-i-get-from/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Prague fares January 2026",
+          "url": "https://www.expats.cz/czech-news/article/prague-transport-fares-increase-from-january-don-t-pay-more-than-you-have-to",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Czech cannabis law 2026",
+          "url": "https://en.wikipedia.org/wiki/Cannabis_in_the_Czech_Republic",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Prague pub crawl ban",
+          "url": "https://fortune.com/europe/2024/10/15/prague-bans-pub-crawls/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Prague accommodation fee",
+          "url": "https://www.expats.cz/czech-news/article/prague-pushes-for-new-airbnb-rules-as-residents-demand-more-control",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "meta": {
+        "last_researched": "2026-11-25",
+        "verify_before_launch": [
+          "Tourist fee change",
+          "24h/72h pass prices",
+          "venue list"
+        ]
+      }
+    },
+    {
+      "id": "lisbon",
+      "name": "Lisbon",
+      "country_code": "PT",
+      "region": "Southern Europe",
+      "lat": 38.7223,
+      "lng": -9.1393,
+      "timezone": "Europe/Lisbon",
+      "currency": "EUR",
+      "languages": [
+        "Portuguese"
+      ],
+      "tagline": "Sunny hills, tiled facades, pastéis de nata and Atlantic beaches 30 minutes away.",
+      "study_abroad": {
+        "hub_level": "moderate",
+        "host_institutions": [
+          "Universidade de Lisboa",
+          "Universidade Nova de Lisboa",
+          "ISCTE",
+          "CIEE, IES and API programs"
+        ],
+        "note": "Growing destination; strong startup and digital-nomad scene."
+      },
+      "getting_there": {
+        "airports": [
+          {
+            "iata": "LIS",
+            "name": "Humberto Delgado",
+            "km_to_center": 7
+          }
+        ],
+        "main_rail_stations": [
+          "Santa Apolónia",
+          "Oriente (to Porto and the Algarve)",
+          "Rossio (to Sintra)",
+          "Cais do Sodré (to Cascais)"
+        ],
+        "intercity_bus": "FlixBus and Rede Expressos from Sete Rios and Oriente"
+      },
+      "airport_to_center": [
+        {
+          "from_iata": "LIS",
+          "mode": "metro",
+          "route": "Red line (change to blue/green for Baixa)",
+          "to": "Baixa-Chiado / Marquês",
+          "minutes": 25,
+          "price": 1.9,
+          "currency": "EUR",
+          "notes": "Metro entrance is a short walk from Terminal 1 arrivals; needs a reloadable Navegante card (small card fee). Most tourist areas require one change.",
+          "verification": "verified",
+          "source": "https://blog.wego.com/lisbon-airport-to-city-centre/"
+        },
+        {
+          "from_iata": "LIS",
+          "mode": "taxi",
+          "route": "Official taxi rank, fixed fares since 15 Oct 2026",
+          "to": "Zone 1 / Zone 2",
+          "minutes": 20,
+          "price": 16,
+          "currency": "EUR",
+          "notes": "Zone 1 EUR 16 by day / EUR 20 at night; Zone 2 EUR 19 / EUR 23.",
+          "verification": "verified",
+          "source": "https://www.travelextra.ie/?p=155100"
+        },
+        {
+          "from_iata": "LIS",
+          "mode": "rideshare",
+          "route": "Uber / Bolt",
+          "to": "Center",
+          "minutes": 20,
+          "price": null,
+          "currency": "EUR",
+          "notes": "Typically EUR 10-15; pickup at the P2 car park.",
+          "verification": "verified",
+          "source": "https://thebettervacation.com/lisbon/lisbon-airport-to-city-centre/amp/"
+        },
+        {
+          "from_iata": "LIS",
+          "mode": "bus",
+          "route": "Aerobus",
+          "to": null,
+          "minutes": null,
+          "price": null,
+          "currency": "EUR",
+          "notes": "Permanently cancelled in 2022; older guides still list it.",
+          "verification": "verified",
+          "source": "https://lisbonlisboaportugal.com/ar/airport-to-city-ar.html"
+        }
+      ],
+      "getting_around": {
+        "walkability": 3,
+        "transit_summary": "Walkable but very hilly; metro, buses, historic trams, funiculars and ferries across the Tagus.",
+        "tickets": [
+          {
+            "name": "Metro / Carris single (Navegante)",
+            "price": 1.9,
+            "currency": "EUR",
+            "notes": "Zapping (stored-value) is cheaper per ride.",
+            "verification": "verified",
+            "source": "https://blog.wego.com/lisbon-airport-to-city-centre/"
+          }
+        ],
+        "passes": [
+          "Navegante monthly pass (very cheap for residents)",
+          "24-hour pass"
+        ],
+        "pay_contactless": true,
+        "apps": [
+          "Carris Metropolitana",
+          "Metro Lisboa",
+          "CP (trains)",
+          "Citymapper"
+        ],
+        "rideshare": [
+          "Uber",
+          "Bolt",
+          "FREENOW"
+        ],
+        "bikes_scooters": "GIRA e-bikes; plenty of rental scooters (hills and cobbles are slippery).",
+        "night_transport": "Metro to about 1am; night buses."
+      },
+      "neighborhoods": [
+        {
+          "name": "Alfama",
+          "vibe": "Oldest quarter, fado, viewpoints",
+          "stay_here_if": "You want atmosphere (expect hills)"
+        },
+        {
+          "name": "Bairro Alto",
+          "vibe": "Street-drinking nightlife",
+          "stay_here_if": "You want to party (noisy)"
+        },
+        {
+          "name": "Príncipe Real",
+          "vibe": "Boutiques, gardens, LGBTQ+ scene",
+          "stay_here_if": "You want stylish and calm"
+        },
+        {
+          "name": "Baixa / Chiado",
+          "vibe": "Central grid, shopping",
+          "stay_here_if": "You want flat and central"
+        },
+        {
+          "name": "Cais do Sodré",
+          "vibe": "Pink Street bars, Time Out Market",
+          "stay_here_if": "You want nightlife and trains to the beach"
+        },
+        {
+          "name": "Intendente / Arroios",
+          "vibe": "Multicultural, up-and-coming, cheaper",
+          "stay_here_if": "You're on a budget"
+        }
+      ],
+      "top_attractions": [
+        {
+          "name": "Belém (Jerónimos Monastery, Belém Tower)",
+          "category": "landmark",
+          "why": "Manueline architecture of the Age of Discovery",
+          "price_note": "Paid; long lines",
+          "booking": "recommended",
+          "student_tip": "Pair with the original Pastéis de Belém"
+        },
+        {
+          "name": "Alfama & São Jorge Castle",
+          "category": "landmark",
+          "why": "Castle walls and city views",
+          "price_note": "Castle paid",
+          "booking": "none"
+        },
+        {
+          "name": "Tram 28",
+          "category": "experience",
+          "why": "Historic tram through Alfama and Graça",
+          "price_note": "Single fare; very crowded and a pickpocket hotspot",
+          "booking": "none",
+          "student_tip": "Ride early morning or walk the route"
+        },
+        {
+          "name": "Miradouros (viewpoints)",
+          "category": "viewpoint",
+          "why": "Senhora do Monte, Santa Luzia, São Pedro de Alcântara",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "LX Factory",
+          "category": "neighborhood",
+          "why": "Converted factory with shops, bookstore and Sunday market",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "MAAT & Riverside",
+          "category": "museum",
+          "why": "Contemporary art and architecture",
+          "price_note": "Paid",
+          "booking": "none"
+        },
+        {
+          "name": "Oceanário de Lisboa",
+          "category": "experience",
+          "why": "One of Europe's best aquariums",
+          "price_note": "Paid",
+          "booking": "recommended"
+        },
+        {
+          "name": "Time Out Market",
+          "category": "food",
+          "why": "Food hall of top local chefs",
+          "price_note": "Free entry",
+          "booking": "none"
+        },
+        {
+          "name": "Fado show",
+          "category": "culture",
+          "why": "Melancholic Portuguese music in Alfama",
+          "price_note": "Dinner shows pricey; tasca fado nights cheaper",
+          "booking": "recommended"
+        }
+      ],
+      "free_and_cheap": [
+        "Miradouros at sunset",
+        "Ginjinha shot (about EUR 1.50) at A Ginjinha",
+        "Ferry to Cacilhas for skyline views",
+        "Some museums free on Sundays and holidays for residents",
+        "Feira da Ladra flea market (Tue/Sat)"
+      ],
+      "student_discounts": [
+        "Youth card (Cartão Jovem) for residents under 30",
+        "Student discounts at most museums"
+      ],
+      "hidden_gems": [
+        "Igreja de São Roque",
+        "Gulbenkian gardens and museum",
+        "Pink Street (Rua Nova do Carvalho)",
+        "Park Bar on a car-park rooftop",
+        "Estufa Fria greenhouse"
+      ],
+      "day_trips": [
+        {
+          "name": "Sintra",
+          "minutes": 40,
+          "mode": "train from Rossio",
+          "why": "Pena Palace, Quinta da Regaleira, Moorish Castle"
+        },
+        {
+          "name": "Cascais",
+          "minutes": 40,
+          "mode": "train from Cais do Sodré",
+          "why": "Beach town, Boca do Inferno"
+        },
+        {
+          "name": "Costa da Caparica",
+          "minutes": 40,
+          "mode": "bus",
+          "why": "Long Atlantic beaches and surf"
+        },
+        {
+          "name": "Évora",
+          "minutes": 90,
+          "mode": "train or bus",
+          "why": "Roman temple, Chapel of Bones"
+        },
+        {
+          "name": "Óbidos",
+          "minutes": 60,
+          "mode": "bus",
+          "why": "Walled village, ginjinha in chocolate cups"
+        },
+        {
+          "name": "Nazaré",
+          "minutes": 110,
+          "mode": "bus",
+          "why": "Giant waves (October-March)"
+        },
+        {
+          "name": "Arrábida & Setúbal",
+          "minutes": 60,
+          "mode": "bus or car",
+          "why": "Turquoise coves"
+        }
+      ],
+      "weekend_trips_from_here": [
+        "porto",
+        "lagos",
+        "seville",
+        "madrid",
+        "barcelona",
+        "marrakech",
+        "coimbra"
+      ],
+      "food_drink": {
+        "must_try": [
+          "Pastel de nata",
+          "Bifana pork sandwich",
+          "Bacalhau (salt cod, dozens of ways)",
+          "Grilled sardines (June)",
+          "Polvo à lagareiro",
+          "Ginjinha",
+          "Vinho verde"
+        ],
+        "cheap_eats": [
+          "Tascas with daily lunch menus",
+          "Bifanas at O Trevo",
+          "Time Out Market (pricier)"
+        ],
+        "coffee": [
+          "A bica (espresso)",
+          "Specialty spots in Santos and Príncipe Real"
+        ],
+        "markets": [
+          "Mercado da Ribeira",
+          "Mercado de Campo de Ourique"
+        ],
+        "typical_prices": {
+          "coffee": 1.0,
+          "beer": 3,
+          "cheap_meal": 12,
+          "sit_down_meal": 25,
+          "currency": "EUR",
+          "verification": "estimate"
+        }
+      },
+      "nightlife": {
+        "areas": [
+          {
+            "name": "Bairro Alto",
+            "vibe": "Street drinking, packed lanes"
+          },
+          {
+            "name": "Cais do Sodré / Pink Street",
+            "vibe": "Bars and clubs"
+          },
+          {
+            "name": "Príncipe Real",
+            "vibe": "Cocktails and LGBTQ+ bars"
+          }
+        ],
+        "venues": [
+          {
+            "name": "Pensão Amor",
+            "type": "bar",
+            "note": "Former brothel turned bar on Pink Street"
+          },
+          {
+            "name": "Park",
+            "type": "rooftop bar",
+            "note": "On top of a car park in Bairro Alto"
+          },
+          {
+            "name": "Lux Frágil",
+            "type": "club",
+            "note": "Iconic riverside club"
+          }
+        ],
+        "venues_note": "Verify each venue is open before display.",
+        "typical_hours": "Bairro Alto bars to 2am; clubs to 6am.",
+        "dress_code_note": "Casual.",
+        "student_nights": "Erasmus nights midweek."
+      },
+      "cannabis": {
+        "status": "decriminalized for personal use (no legal sales)",
+        "summary": "See country rules. Men offering 'hashish' in Baixa and Bairro Alto mostly sell fakes; buying from them is still illegal.",
+        "verification": "knowledge"
+      },
+      "alcohol_rules": {
+        "drinking_age": "18",
+        "public_drinking": "Street drinking is common in Bairro Alto, but glass and late takeaway sales are restricted in some zones.",
+        "verification": "knowledge"
+      },
+      "events_by_month": {
+        "Feb": [
+          "Carnival"
+        ],
+        "Jun": [
+          "Festas de Lisboa / Santo António street festival with sardines (night of 12-13 June)",
+          "Rock in Rio Lisboa (even years)"
+        ],
+        "Jul": [
+          "NOS Alive festival"
+        ],
+        "Oct": [
+          "Nazaré big-wave season begins"
+        ],
+        "Nov": [
+          "Web Summit"
+        ],
+        "Dec": [
+          "Christmas lights and markets"
+        ]
+      },
+      "events_verification": "knowledge (recurring; confirm yearly dates)",
+      "seasonality": {
+        "best_months": [
+          "Apr",
+          "May",
+          "Jun",
+          "Sep",
+          "Oct"
+        ],
+        "shoulder": [
+          "Mar",
+          "Nov"
+        ],
+        "avoid_or_caution": [
+          {
+            "month": "Jul-Aug",
+            "why": "Peak crowds and prices"
+          },
+          {
+            "month": "Dec-Feb",
+            "why": "Rainy (but mild)"
+          }
+        ],
+        "weather_summary": "Sunny and mild most of the year; rainy winters."
+      },
+      "costs": {
+        "hostel_bed": [
+          20,
+          45
+        ],
+        "budget_hotel": [
+          70,
+          130
+        ],
+        "mid_hotel": [
+          130,
+          220
+        ],
+        "daily_budget": 50,
+        "currency": "EUR",
+        "verification": "estimate",
+        "tourist_tax": {
+          "summary": "EUR 4 per person per night (guests over 13).",
+          "verification": "verified",
+          "source": "https://passport.news/article/2249"
+        }
+      },
+      "safety": {
+        "overall": "Very safe.",
+        "pickpocket_hotspots": [
+          "Tram 28",
+          "Tram 15 to Belém",
+          "Baixa",
+          "Santa Justa elevator lines"
+        ],
+        "scams": [
+          "Fake drug sellers",
+          "Overpriced tuk-tuks"
+        ],
+        "areas_caution_night": [
+          "Martim Moniz and Intendente late at night"
+        ],
+        "emergency": "112",
+        "verification": "knowledge"
+      },
+      "practical": {
+        "tipping": "See country rules.",
+        "cash_vs_card": "Cards widely; some tascas cash-only.",
+        "tap_water": "Safe.",
+        "plug": "Type F",
+        "closures": "Some museums close Mondays.",
+        "lgbtq": "Friendly; Príncipe Real hub.",
+        "accessibility": "Steep hills and slippery cobbles (calçada); wear grippy shoes."
+      },
+      "etiquette": [
+        "Couvert (bread, olives) brought to the table is charged if eaten; send it back if you don't want it",
+        "Lunch is the main meal"
+      ],
+      "rules_and_fines_2026": [
+        "Fixed airport taxi fares from 15 October 2026"
+      ],
+      "whats_new_2026": [
+        "Airport taxi fixed fares",
+        "Aerobus no longer runs (ignore outdated guides)"
+      ],
+      "optimizer": {
+        "min_stay_days": 2,
+        "ideal_stay_days": 4,
+        "trip_tags": [
+          "beach",
+          "food",
+          "viewpoints",
+          "nightlife",
+          "surf",
+          "day-trips"
+        ],
+        "budget_tier": 2,
+        "daytrip_hub": true,
+        "crowd_peaks": [
+          "Jun",
+          "Jul",
+          "Aug"
+        ],
+        "notes": "Boost June for Santo António; good warm option in October and early spring."
+      },
+      "sources": [
+        {
+          "label": "Lisbon airport fixed taxi fares",
+          "url": "https://www.travelextra.ie/?p=155100",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Lisbon airport transfer guide 2026",
+          "url": "https://blog.wego.com/lisbon-airport-to-city-centre/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Aerobus cancelled",
+          "url": "https://lisbonlisboaportugal.com/ar/airport-to-city-ar.html",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Lisbon tourist tax",
+          "url": "https://passport.news/article/2249",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "meta": {
+        "last_researched": "2026-11-25",
+        "verify_before_launch": [
+          "Navegante card fee and single fare",
+          "venue list",
+          "Rock in Rio schedule (even years only)"
+        ]
+      }
+    },
+    {
+      "id": "edinburgh",
+      "name": "Edinburgh",
+      "country_code": "GB",
+      "region": "Western Europe",
+      "lat": 55.9533,
+      "lng": -3.1883,
+      "timezone": "Europe/London",
+      "currency": "GBP",
+      "languages": [
+        "English"
+      ],
+      "tagline": "A castle on a volcano, the world's biggest arts festival, and the gateway to the Highlands.",
+      "study_abroad": {
+        "hub_level": "major",
+        "host_institutions": [
+          "University of Edinburgh",
+          "Edinburgh Napier",
+          "Heriot-Watt"
+        ],
+        "note": "Top UK destination for US students outside London."
+      },
+      "getting_there": {
+        "airports": [
+          {
+            "iata": "EDI",
+            "name": "Edinburgh Airport",
+            "km_to_center": 13
+          }
+        ],
+        "main_rail_stations": [
+          "Edinburgh Waverley (LNER to London in about 4h20; trains to Glasgow, the Highlands)",
+          "Haymarket"
+        ],
+        "intercity_bus": "Citylink and Megabus from Edinburgh Bus Station"
+      },
+      "airport_to_center": [
+        {
+          "from_iata": "EDI",
+          "mode": "bus",
+          "route": "Airlink 100",
+          "to": "Waverley Bridge",
+          "minutes": 30,
+          "price": 6.0,
+          "currency": "GBP",
+          "notes": "Return GBP 8.50; runs 24 hours; contactless accepted.",
+          "verification": "verified",
+          "source": "https://www.lothianbuses.com/fares-and-tickets/"
+        },
+        {
+          "from_iata": "EDI",
+          "mode": "tram",
+          "route": "Edinburgh Trams",
+          "to": "St Andrew Square / Princes Street",
+          "minutes": 35,
+          "price": 7.9,
+          "currency": "GBP",
+          "notes": "Airport single (the airport is its own fare zone); runs about 6:15am-10:45pm. One source lists GBP 8.50; confirm.",
+          "verification": "verified",
+          "source": "https://www.airporttransferportal.com/es/airport-guides/edi/cost-to-city"
+        }
+      ],
+      "getting_around": {
+        "walkability": 5,
+        "transit_summary": "Compact and walkable (with hills and steps); Lothian buses and one tram line.",
+        "tickets": [
+          {
+            "name": "Single bus/tram (city zone)",
+            "price": null,
+            "currency": "GBP",
+            "notes": "Contactless 'TapTapCap' caps daily spend; verify current single fare.",
+            "verification": "knowledge"
+          },
+          {
+            "name": "Network Day ticket (incl. airport)",
+            "price": 14.0,
+            "currency": "GBP",
+            "verification": "verified",
+            "source": "https://www.airporttransferportal.com/es/airport-guides/edi/cost-to-city"
+          }
+        ],
+        "passes": [
+          "Under-22s living in Scotland get free bus travel (residents only)"
+        ],
+        "pay_contactless": true,
+        "apps": [
+          "Transport for Edinburgh",
+          "Lothian Buses m-tickets",
+          "ScotRail",
+          "Trainline"
+        ],
+        "rideshare": [
+          "Uber",
+          "Bolt",
+          "City Cabs / Central Taxis"
+        ],
+        "bikes_scooters": "No city bike share; hilly.",
+        "night_transport": "Lothian night buses."
+      },
+      "neighborhoods": [
+        {
+          "name": "Old Town",
+          "vibe": "Royal Mile, closes and wynds, castle",
+          "stay_here_if": "You want medieval atmosphere"
+        },
+        {
+          "name": "New Town",
+          "vibe": "Georgian grid, Princes Street, bars on Rose Street",
+          "stay_here_if": "You want central and elegant"
+        },
+        {
+          "name": "Leith",
+          "vibe": "Port, food scene, tram-connected",
+          "stay_here_if": "You want local and cheaper"
+        },
+        {
+          "name": "Marchmont / Newington",
+          "vibe": "Student flats near the Meadows",
+          "stay_here_if": "You want student life"
+        },
+        {
+          "name": "Stockbridge",
+          "vibe": "Village feel, Sunday market",
+          "stay_here_if": "You want charming and calm"
+        }
+      ],
+      "top_attractions": [
+        {
+          "name": "Edinburgh Castle",
+          "category": "landmark",
+          "why": "Crown Jewels of Scotland and the One O'Clock Gun",
+          "price_note": "Paid; timed tickets",
+          "booking": "required"
+        },
+        {
+          "name": "Arthur's Seat",
+          "category": "outdoors",
+          "why": "Hike an extinct volcano in the middle of the city",
+          "price_note": "Free",
+          "booking": "none",
+          "student_tip": "Sunrise hike; windy and slippery in rain"
+        },
+        {
+          "name": "Royal Mile",
+          "category": "neighborhood",
+          "why": "Old Town spine from castle to palace",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "National Museum of Scotland",
+          "category": "museum",
+          "why": "Dolly the sheep; free rooftop terrace views",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Calton Hill",
+          "category": "viewpoint",
+          "why": "Classic sunset view",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Palace of Holyroodhouse",
+          "category": "landmark",
+          "why": "The King's official residence in Scotland",
+          "price_note": "Paid",
+          "booking": "recommended"
+        },
+        {
+          "name": "Victoria Street & Grassmarket",
+          "category": "neighborhood",
+          "why": "Colorful curved street said to inspire Diagon Alley",
+          "price_note": "Free",
+          "booking": "none"
+        },
+        {
+          "name": "Underground vaults / Mary King's Close",
+          "category": "experience",
+          "why": "Hidden streets beneath the Old Town; ghost tours",
+          "price_note": "Paid",
+          "booking": "recommended"
+        },
+        {
+          "name": "Dean Village",
+          "category": "neighborhood",
+          "why": "Mill village on the Water of Leith",
+          "price_note": "Free",
+          "booking": "none"
+        }
+      ],
+      "free_and_cheap": [
+        "National Museum, National Galleries and Portrait Gallery are free",
+        "Arthur's Seat and Calton Hill",
+        "Free Fringe shows in August",
+        "Water of Leith walkway",
+        "Ceilidh dances (cheap or free some nights)"
+      ],
+      "student_discounts": [
+        "UK student discounts and 16-25 Railcard",
+        "Fringe student tickets and 'Fringe Friday' deals"
+      ],
+      "hidden_gems": [
+        "Circus Lane",
+        "Greyfriars Kirkyard",
+        "Royal Botanic Garden (free main garden)",
+        "Portobello Beach",
+        "Cramond Island (tidal; check tide times)"
+      ],
+      "day_trips": [
+        {
+          "name": "Scottish Highlands & Loch Ness",
+          "minutes": 720,
+          "mode": "full-day coach tour",
+          "why": "Glencoe, lochs and mountains (better as a 2-3 day trip)"
+        },
+        {
+          "name": "Stirling",
+          "minutes": 50,
+          "mode": "train",
+          "why": "Stirling Castle, Wallace Monument"
+        },
+        {
+          "name": "St Andrews",
+          "minutes": 80,
+          "mode": "train to Leuchars + bus",
+          "why": "University town, golf, beaches"
+        },
+        {
+          "name": "Glasgow",
+          "minutes": 50,
+          "mode": "train",
+          "why": "Music scene, Kelvingrove Museum (free)"
+        },
+        {
+          "name": "North Berwick",
+          "minutes": 35,
+          "mode": "train",
+          "why": "Seaside town, Bass Rock gannets"
+        },
+        {
+          "name": "Rosslyn Chapel",
+          "minutes": 45,
+          "mode": "bus",
+          "why": "Ornate chapel from The Da Vinci Code"
+        }
+      ],
+      "weekend_trips_from_here": [
+        "glasgow",
+        "inverness",
+        "isle-of-skye",
+        "london",
+        "york",
+        "dublin",
+        "belfast"
+      ],
+      "food_drink": {
+        "must_try": [
+          "Haggis, neeps and tatties",
+          "Full Scottish breakfast",
+          "Cullen skink (smoked haddock soup)",
+          "Scotch whisky (try a tasting flight)",
+          "Irn-Bru",
+          "Tablet (sweet)"
+        ],
+        "cheap_eats": [
+          "Oink hog roast rolls",
+          "Mosque Kitchen",
+          "Student cafes near George Square"
+        ],
+        "coffee": [
+          "Brew Lab",
+          "Fortitude"
+        ],
+        "markets": [
+          "Stockbridge Sunday Market",
+          "Edinburgh Farmers' Market (Saturdays)"
+        ],
+        "typical_prices": {
+          "coffee": 3.5,
+          "pint": 5.5,
+          "cheap_meal": 12,
+          "sit_down_meal": 25,
+          "currency": "GBP",
+          "verification": "estimate"
+        }
+      },
+      "nightlife": {
+        "areas": [
+          {
+            "name": "Cowgate & Grassmarket",
+            "vibe": "Pubs and clubs under the bridges"
+          },
+          {
+            "name": "Rose Street",
+            "vibe": "Pub crawl street"
+          },
+          {
+            "name": "Leith",
+            "vibe": "Bars and live music"
+          }
+        ],
+        "venues": [
+          {
+            "name": "Sandy Bell's",
+            "type": "pub",
+            "note": "Nightly traditional folk music sessions"
+          },
+          {
+            "name": "The Bow Bar",
+            "type": "pub",
+            "note": "Classic whisky and real-ale pub on Victoria Street"
+          },
+          {
+            "name": "Stramash",
+            "type": "live music bar",
+            "note": "Live bands nightly in a former church"
+          }
+        ],
+        "venues_note": "Verify each venue is open before display.",
+        "typical_hours": "Pubs to 1am; clubs to 3am.",
+        "dress_code_note": "Casual.",
+        "student_nights": "Big student city; weekly university nights."
+      },
+      "cannabis": {
+        "status": "illegal",
+        "summary": "See UK country rules.",
+        "verification": "knowledge"
+      },
+      "alcohol_rules": {
+        "drinking_age": "18",
+        "public_drinking": "Banned in public places in Edinburgh (by-law), except at licensed events.",
+        "verification": "knowledge"
+      },
+      "events_by_month": {
+        "Jan": [
+          "Burns Night (25 January)",
+          "Hogmanay ends 1 January"
+        ],
+        "Apr": [
+          "Edinburgh Science Festival",
+          "Beltane Fire Festival (30 April)"
+        ],
+        "Aug": [
+          "Edinburgh Festival Fringe (7-31 Aug 2026; 6-30 Aug 2027)",
+          "Edinburgh International Festival",
+          "Royal Edinburgh Military Tattoo"
+        ],
+        "Dec": [
+          "Christmas market",
+          "Hogmanay New Year festival (29 Dec-1 Jan)"
+        ]
+      },
+      "events_verification": "Fringe 2026/2027 dates verified; others recurring",
+      "events_sources": [
+        "https://www.edfringe.com/",
+        "https://www.edfringe.com/about/what-is-the-fringe/"
+      ],
+      "seasonality": {
+        "best_months": [
+          "May",
+          "Jun",
+          "Aug",
+          "Sep"
+        ],
+        "shoulder": [
+          "Apr",
+          "Oct",
+          "Dec"
+        ],
+        "avoid_or_caution": [
+          {
+            "month": "Aug",
+            "why": "Fringe: amazing, but accommodation prices triple and sell out; book months ahead"
+          },
+          {
+            "month": "Nov-Feb",
+            "why": "Dark by 3:45pm in midwinter, cold and wet"
+          }
+        ],
+        "weather_summary": "Cool year-round; changeable; long summer evenings."
+      },
+      "costs": {
+        "hostel_bed": [
+          20,
+          50
+        ],
+        "budget_hotel": [
+          80,
+          150
+        ],
+        "mid_hotel": [
+          150,
+          250
+        ],
+        "daily_budget": 55,
+        "currency": "GBP",
+        "verification": "estimate",
+        "tourist_tax": {
+          "summary": "Visitor levy of 5% of the accommodation cost for stays from 24 July 2026 (the UK's first), capped at 5 consecutive nights, same rate year-round.",
+          "verification": "verified",
+          "source": "https://www.edinburgh.gov.uk/news/article/14452/edinburgh-visitor-levy-comes-into-effect"
+        }
+      },
+      "safety": {
+        "overall": "Very safe.",
+        "pickpocket_hotspots": [
+          "Royal Mile in August",
+          "Princes Street"
+        ],
+        "scams": [
+          "Overpriced 'Highland experience' tours sold on the street"
+        ],
+        "areas_caution_night": [
+          "Cowgate late at night (rowdy)"
+        ],
+        "emergency": "999",
+        "verification": "knowledge"
+      },
+      "practical": {
+        "tipping": "See UK rules.",
+        "cash_vs_card": "Card everywhere.",
+        "tap_water": "Excellent.",
+        "plug": "Type G",
+        "closures": "Some attractions have shorter winter hours.",
+        "lgbtq": "Friendly; 'Pink Triangle' around Broughton Street.",
+        "accessibility": "Steep closes and steps in the Old Town."
+      },
+      "etiquette": [
+        "Scottish banknotes are legal in the UK but sometimes refused in England; spend them before you leave Scotland",
+        "Don't call Scots 'English'"
+      ],
+      "rules_and_fines_2026": [
+        "Public drinking banned (city by-law)",
+        "5% visitor levy on accommodation since 24 July 2026"
+      ],
+      "whats_new_2026": [
+        "Edinburgh Visitor Levy live from 24 July 2026",
+        "UK ETA required (GBP 20)"
+      ],
+      "optimizer": {
+        "min_stay_days": 2,
+        "ideal_stay_days": 3,
+        "trip_tags": [
+          "history",
+          "hiking",
+          "festivals",
+          "whisky",
+          "highlands-gateway"
+        ],
+        "budget_tier": 3,
+        "daytrip_hub": true,
+        "crowd_peaks": [
+          "Aug",
+          "Dec"
+        ],
+        "notes": "Boost August for festival lovers but multiply lodging cost by about 2.5-3x; long daylight in June."
+      },
+      "sources": [
+        {
+          "label": "Edinburgh Visitor Levy (Council)",
+          "url": "https://www.edinburgh.gov.uk/news/article/14452/edinburgh-visitor-levy-comes-into-effect",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Lothian Buses Airlink fares",
+          "url": "https://www.lothianbuses.com/fares-and-tickets/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Edinburgh airport tram fare",
+          "url": "https://www.airporttransferportal.com/es/airport-guides/edi/cost-to-city",
+          "accessed": "2026-11-25"
+        },
+        {
+          "label": "Edinburgh Fringe dates",
+          "url": "https://www.edfringe.com/about/what-is-the-fringe/",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "meta": {
+        "last_researched": "2026-11-25",
+        "verify_before_launch": [
+          "Tram airport fare (sources: GBP 7.90 vs 8.50)",
+          "city single fare",
+          "venue list"
+        ]
+      }
+    }
+  ]
+}

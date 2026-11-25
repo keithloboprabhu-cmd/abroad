@@ -1,0 +1,258 @@
+{
+  "meta": {
+    "last_researched": "2026-11-25",
+    "scope": "Country-level rules for US citizens on short trips (under 90 days). Countries covered: the 10 sample cities. Claude Code extends this to every country in the 150-city list.",
+    "verification_legend": {
+      "verified": "Checked against a 2026 source listed in this entry's sources.",
+      "knowledge": "Stable fact from background knowledge; re-verify before launch.",
+      "estimate": "Approximate number; display with an 'approx.' label."
+    }
+  },
+  "schengen_area": {
+    "rule_90_180": "US citizens can stay up to 90 days in any 180-day period across the whole Schengen area combined. Weekend trips from a Schengen study city do not reset the clock. Students on a national long-stay student visa are exempt in their host country.",
+    "ees": {
+      "status": "Fully operational since 10 April 2026. First entry into Schengen registers fingerprints and a face photo at the border; passport stamps are replaced.",
+      "verification": "verified",
+      "sources": ["https://eiglaw.com/?p=14463", "https://traveltomorrow.com/?p=182368"]
+    },
+    "etias": {
+      "status": "Not operating as of late November 2026. The EU says it will announce the start date several months ahead. Planned fee: EUR 20, with a roughly six-month grace period after launch. Show a live banner in the app until launch.",
+      "verification": "verified",
+      "sources": [
+        "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en",
+        "https://www.which.co.uk/news/article/etias-visa-waiver-europe-aUyAH7U3Hd2p",
+        "https://www.ivisa.com/news/2026-04-29-eu-ees-live-etias-launches-in-late-2026"
+      ]
+    }
+  },
+  "countries": [
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "schengen": false,
+      "eu": false,
+      "currency": "GBP",
+      "languages": ["English"],
+      "entry_us_citizens": {
+        "summary": "Electronic Travel Authorisation (ETA) required before boarding; enforced since 25 February 2026. Costs GBP 20 since 8 April 2026, valid 2 years or until passport expiry. Allows visits up to 6 months. Apply only on GOV.UK or the official UK ETA app; third-party sites overcharge.",
+        "cost": "GBP 20",
+        "verification": "verified",
+        "sources": ["https://visasnews.com/?p=36712", "https://movingtotheuk.co.uk/us-citizen-guides/uk-eta-for-us-citizens-2026"]
+      },
+      "uk_ireland_note": "The UK and Ireland share a Common Travel Area, but US citizens still need the UK ETA to enter the UK from Ireland, including Northern Ireland.",
+      "drinking_age": "18 to buy alcohol",
+      "cannabis": {
+        "status": "illegal",
+        "summary": "Class B controlled drug. Possession can bring a warning, fine or arrest; a drug offence can affect future visas. Low-THC CBD products are sold legally.",
+        "verification": "knowledge"
+      },
+      "emergency": {"general": "999", "alt": "112 also works", "non_emergency_police": "101"},
+      "plugs": "Type G, 230V",
+      "tipping": "Restaurants: 10-12.5% service charge often added to the bill; check before tipping. Pubs: no tip at the bar. Taxis: round up.",
+      "tap_water": "Safe",
+      "payments": "Contactless card or phone almost everywhere, including all London transit. Cash rarely needed.",
+      "rideshare_apps": ["Uber", "Bolt", "FREENOW"],
+      "sim": "Most US plans roam at a daily fee; an eSIM (Airalo, Holafly, Saily) or a local SIM (giffgaff, Lebara, VOXI) is cheaper for a semester.",
+      "driving_side": "left",
+      "student_cards": "ISIC and UK student cards get discounts at many attractions and on 16-25 Railcards (a one-third discount on most train fares).",
+      "verification": "knowledge"
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "schengen": true,
+      "eu": true,
+      "currency": "EUR",
+      "languages": ["French"],
+      "entry_us_citizens": {"summary": "Schengen rules apply (see schengen_area). No visa for stays under 90 days.", "verification": "verified"},
+      "drinking_age": "18",
+      "cannabis": {
+        "status": "illegal",
+        "summary": "Recreational cannabis is illegal; police can issue an on-the-spot fixed fine for possession. CBD shops selling low-THC products are legal.",
+        "verification": "knowledge"
+      },
+      "emergency": {"general": "112", "police": "17", "medical": "15"},
+      "plugs": "Type C/E, 230V",
+      "tipping": "Service is included by law ('service compris'); leaving small change or 5% for good service is optional.",
+      "tap_water": "Safe; ask for 'une carafe d'eau' (free) in restaurants",
+      "payments": "Cards accepted widely; some small cafes have a card minimum.",
+      "rideshare_apps": ["Uber", "Bolt", "G7 (taxis)", "Heetch"],
+      "cultural_closures": "Many small shops close on Sundays and Mondays; many family businesses close for 2-4 weeks in August.",
+      "student_cards": "EU residents under 26 get free entry to permanent collections of national museums; US students with a French long-stay student visa or residence permit usually qualify, so carry it. Non-EU visitors pay higher prices at the Louvre, Versailles and Sainte-Chapelle since January 2026.",
+      "sources": ["https://abc7chicago.com/post/louvre-museum-paris-hikes-ticket-prices-most-european-tourists-what-know/18401055/"],
+      "verification": "knowledge"
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "schengen": true,
+      "eu": true,
+      "currency": "EUR",
+      "languages": ["Italian"],
+      "entry_us_citizens": {"summary": "Schengen rules apply. Hotels must register guests' passports; expect to show yours at check-in.", "verification": "knowledge"},
+      "drinking_age": "18",
+      "cannabis": {
+        "status": "illegal",
+        "summary": "Recreational cannabis is illegal; personal possession brings administrative penalties (for example suspension of a driving licence or passport). Since the 2025 security decree, 'cannabis light' (low-THC hemp flower) is also banned to sell or possess; the ban has been referred to the EU Court of Justice. CBD oils from seeds or stalks remain legal.",
+        "verification": "verified",
+        "sources": ["https://groweriq.ca/cbd-laws-italy/", "https://www.eunews.it/en/2025/11/12/eu-court-of-justice-to-rule-on-italian-ban-on-cbd-and-hemp-inflorescences/"]
+      },
+      "emergency": {"general": "112"},
+      "plugs": "Type F/L (and C), 230V",
+      "tipping": "Not expected. A 'coperto' (cover charge, typically EUR 1-4 per person) appears on many bills.",
+      "tap_water": "Safe; Rome's public fountains ('nasoni') have drinkable water",
+      "payments": "Card acceptance is required by law, but keep small cash for cafes and markets.",
+      "rideshare_apps": ["FREENOW", "itTaxi", "Uber (mostly Uber Black and taxi in Rome and Milan)"],
+      "train_tip": "Validate paper regional train tickets before boarding, or risk a fine. Digital tickets are dated and need no validation.",
+      "cultural_closures": "Many shops close for an afternoon break (roughly 1-4pm) outside big-city centers; restaurants rarely serve dinner before 7:30pm.",
+      "verification": "knowledge"
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "schengen": true,
+      "eu": true,
+      "currency": "EUR",
+      "languages": ["Spanish", "Catalan (Catalonia)", "Basque (Basque Country)", "Galician (Galicia)"],
+      "entry_us_citizens": {"summary": "Schengen rules apply.", "verification": "knowledge"},
+      "drinking_age": "18; drinking alcohol in the street is fined in many cities, including Barcelona and Madrid",
+      "cannabis": {
+        "status": "decriminalized in private; fined in public",
+        "summary": "Private consumption is not a crime, but possession or use in public brings administrative fines. Cannabis social clubs are private, members-only associations in a legal gray area, many limited to residents. The app does not list or rate clubs.",
+        "verification": "verified",
+        "sources": ["https://www.catalannews.com/society-science/item/cannabis-clubs-in-catalonia-permitted-places-for-an-illegal-drug", "https://www.cannabisregulations.ai/cannabis-and-hemp-regulations-compliance-ai-blog/is-weed-legal-in-spain-2026"]
+      },
+      "emergency": {"general": "112"},
+      "plugs": "Type C/F, 230V",
+      "tipping": "Optional; rounding up or 5-10% for good table service.",
+      "tap_water": "Safe",
+      "payments": "Cards and contactless accepted widely.",
+      "rideshare_apps": ["Uber", "Cabify", "Bolt", "FREENOW"],
+      "cultural_closures": "Lunch around 2-4pm, dinner from 9pm; nightlife starts after midnight. Some small shops close mid-afternoon.",
+      "tourist_tax_note": "Set by regions and cities, per person per night; Catalonia doubled its rates from 1 April 2026.",
+      "verification": "knowledge"
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "schengen": true,
+      "eu": true,
+      "currency": "EUR",
+      "languages": ["Dutch"],
+      "entry_us_citizens": {"summary": "Schengen rules apply.", "verification": "knowledge"},
+      "drinking_age": "18",
+      "cannabis": {
+        "status": "tolerated in licensed coffeeshops",
+        "summary": "Sale is tolerated in licensed coffeeshops to adults 18+ with ID (passport or driving licence); no alcohol is sold in coffeeshops. Some cities (for example Maastricht) restrict sales to residents. Buying from street dealers is illegal and dangerous (fake or adulterated drugs).",
+        "verification": "verified",
+        "sources": ["https://www.timeout.com/amsterdam/things-to-do/smoking-weed-amsterdam-guide"]
+      },
+      "emergency": {"general": "112"},
+      "plugs": "Type C/F, 230V",
+      "tipping": "Optional; 5-10% or rounding up for table service.",
+      "tap_water": "Excellent",
+      "payments": "Debit and credit cards widely accepted; some supermarkets historically only took Maestro/V Pay debit, but most now take Visa and Mastercard. Contactless check-in works on trains, trams and metro (OVpay).",
+      "rideshare_apps": ["Uber", "Bolt"],
+      "hotel_vat": "Hotel VAT rose from 9% to 21% in 2026.",
+      "sources_extra": ["https://www.iamexpat.nl/expat-info/dutch-news/amsterdam-raise-tourist-tax-20-2031"],
+      "verification": "knowledge"
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "schengen": true,
+      "eu": true,
+      "currency": "EUR",
+      "languages": ["German"],
+      "entry_us_citizens": {"summary": "Schengen rules apply.", "verification": "knowledge"},
+      "drinking_age": "16 for beer and wine, 18 for spirits",
+      "cannabis": {
+        "status": "legal for adults (no shops)",
+        "summary": "Since April 2024 adults 18+ may possess up to 25 g in public and grow up to 3 plants at home. There are no shops; non-profit cannabis clubs require German residency and membership. Consumption is banned near schools, playgrounds and youth facilities, and in pedestrian zones between 7am and 8pm. Buying from dealers remains illegal. The 2025 coalition left the law in place pending an evaluation in 2026.",
+        "verification": "verified",
+        "sources": ["https://www.gleisslutz.com/en/know-how/cannabis-legalisation-what-plans-does-germanys-incoming-government-have", "https://businessofcannabis.com/germanys-cannabis-future-political-posturing-vs-market-reality/"]
+      },
+      "emergency": {"general": "112", "police": "110"},
+      "plugs": "Type C/F, 230V",
+      "tipping": "Round up or add 5-10%; say the total you want to pay when handing over money instead of leaving it on the table.",
+      "tap_water": "Safe",
+      "payments": "Cards are far more accepted than they used to be, but some bars, bakeries and Spätis are still cash-only; carry EUR 20-50.",
+      "rideshare_apps": ["Uber", "Bolt", "FREENOW"],
+      "transit_pass": "Deutschlandticket: unlimited local and regional transport nationwide, EUR 63/month in 2026, rising to EUR 66.80 from January 2027; monthly subscription, cancellable. Excludes ICE/IC long-distance trains.",
+      "cultural_closures": "Almost all shops close on Sundays; Spätis (late-night convenience stores) and station shops stay open. Bottles carry a deposit ('Pfand') refunded at supermarket machines.",
+      "sources_extra": ["https://www.berliner-kurier.de/article/deutschlandticket-lohnt-sich-rechner-einzelfahrschein-10532827"],
+      "verification": "knowledge"
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "schengen": true,
+      "eu": true,
+      "currency": "CZK (Czech koruna; the euro is not legal tender)",
+      "languages": ["Czech"],
+      "entry_us_citizens": {"summary": "Schengen rules apply.", "verification": "knowledge"},
+      "drinking_age": "18",
+      "cannabis": {
+        "status": "legal possession for adults 21+ (no sales)",
+        "summary": "Since 1 January 2026 adults 21+ may possess up to 25 g in public and 100 g at home, and grow up to 3 plants. Commercial sale remains a crime.",
+        "verification": "verified",
+        "sources": ["https://en.wikipedia.org/wiki/Cannabis_in_the_Czech_Republic", "https://norml.org/news/2026/01/08/czech-republic-legislation-takes-effect-legalizing-personal-marijuana-possession/"]
+      },
+      "emergency": {"general": "112", "police": "158", "medical": "155"},
+      "plugs": "Type E, 230V",
+      "tipping": "Around 10% in restaurants; round up in pubs.",
+      "tap_water": "Safe",
+      "payments": "Cards widely accepted. Always choose to be charged in CZK, never in your home currency (dynamic currency conversion costs 5-10%). Use bank ATMs; avoid Euronet ATMs and street exchange booths.",
+      "rideshare_apps": ["Uber", "Bolt", "Liftago"],
+      "verification": "knowledge"
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "schengen": true,
+      "eu": true,
+      "currency": "EUR",
+      "languages": ["Portuguese"],
+      "entry_us_citizens": {"summary": "Schengen rules apply.", "verification": "knowledge"},
+      "drinking_age": "18",
+      "cannabis": {
+        "status": "decriminalized for personal use (no legal sales)",
+        "summary": "Possession of small personal amounts is an administrative offence, not a crime (since 2001); selling is a crime. Street sellers in central Lisbon often sell fake hashish; don't buy.",
+        "verification": "knowledge"
+      },
+      "emergency": {"general": "112"},
+      "plugs": "Type F, 230V",
+      "tipping": "Optional; rounding up or 5-10%.",
+      "tap_water": "Safe",
+      "payments": "Cards widely accepted; Multibanco ATMs everywhere.",
+      "rideshare_apps": ["Uber", "Bolt", "FREENOW"],
+      "verification": "knowledge"
+    }
+  ],
+  "global_student_travel_2026": [
+    {
+      "topic": "Rail passes",
+      "fact": "Eurail and Interrail merged into a single Interrail brand in September 2026. A youth Global Pass (ages 12-27) starts at EUR 212 for 4 travel days in one month; high-speed and night trains often need a paid seat reservation on top.",
+      "verification": "verified",
+      "sources": ["https://www.uni2study.com/articles/interrail-pass-worth-it-students-2026", "https://saily.com/blog/european-train-pass-info/"]
+    },
+    {
+      "topic": "Budget airline bags",
+      "fact": "Ryanair's free personal bag is 40 x 30 x 20 cm (must fit under the seat). A larger cabin bag costs extra. New EU rules guaranteeing a free personal item plus a small cabin bag won't apply before October 2027 at the earliest.",
+      "verification": "verified",
+      "sources": ["https://www.which.co.uk/news/article/ryanair-hand-luggage-size-set-to-increase-a1CGn5z4rcvN", "https://www.which.co.uk/news/article/hand-luggage-rules-asJod7l44izZ"]
+    },
+    {
+      "topic": "Tourist taxes",
+      "fact": "2026 brought the biggest wave of new and higher overnight taxes in Europe (Barcelona doubled, Edinburgh's first levy, Amsterdam rising to 16% in 2027). Every trip cost estimate must include the city's tax per person per night.",
+      "verification": "verified",
+      "sources": ["https://www.mappr.co/europe-tourist-taxes/"]
+    },
+    {
+      "topic": "Non-EU pricing",
+      "fact": "Major sites are introducing higher prices for visitors from outside the EU (Louvre EUR 32 vs EUR 22 since January 2026; Versailles and Sainte-Chapelle similar). Show both prices and the residence-permit exception.",
+      "verification": "verified",
+      "sources": ["https://abc7chicago.com/post/louvre-museum-paris-hikes-ticket-prices-most-european-tourists-what-know/18401055/"]
+    }
+  ]
+}

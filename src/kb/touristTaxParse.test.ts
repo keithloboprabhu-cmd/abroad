@@ -1,0 +1,67 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { TouristTaxRule, type CityRecord } from "@kb/schema";
+import { touristTax } from "./touristTax";
+import { parseTouristTax } from "./touristTaxParse";
+
+const city = (id: string) => JSON.parse(readFileSync(`data/cities/${id}.json`, "utf8")) as CityRecord;
+const ruleOf = (id: string) => {
+  const parsed = parseTouristTax(city(id).costs.tourist_tax.summary);
+  if (parsed.kind !== "rule") throw new Error(`${id}: ${parsed.kind}`);
+  return TouristTaxRule.parse(parsed.rule);
+};
+
+describe("parseTouristTax on the sample cities", () => {
+  it("Amsterdam: 12.5% of the room price", () => {
+    expect(ruleOf("amsterdam")).toEqual({ type: "percent_of_room", percent: 12.5 });
+    expect(touristTax(ruleOf("amsterdam"), { nights: 2, nightlyRate: 40 })).toBe(10);
+  });
+
+  it("Edinburgh: 5%, capped at 5 nights", () => {
+    expect(ruleOf("edinburgh")).toEqual({ type: "percent_capped", percent: 5, max_nights: 5 });
+    expect(touristTax(ruleOf("edinburgh"), { nights: 7, nightlyRate: 30 })).toBe(7.5);
+  });
+
+  it("Florence: hostels EUR 4, for up to 7 nights", () => {
+    const rule = ruleOf("florence");
+    expect(rule).toMatchObject({ type: "per_person_night", amount: 4, max_nights: 7 });
+    expect(rule.type === "per_person_night" && rule.by_accommodation_type).toMatchObject({ hostel: 4, hotel_1: 3.5, hotel_3: 6, hotel_5: 8, rental: 6 });
+    expect(touristTax(rule, { nights: 9, nightlyRate: 35, accommodationType: "hostel" })).toBe(28);
+  });
+
+  it("Barcelona: about EUR 6 a night in hostels", () => {
+    const rule = ruleOf("barcelona");
+    expect(rule).toMatchObject({ type: "per_person_night", amount: 6 });
+    expect(rule.type === "per_person_night" && rule.by_accommodation_type).toMatchObject({ hostel: 6, hotel_4: 8.4, rental: 9.5, hotel_5: 12 });
+  });
+
+  it("Paris: hostels and 1-star EUR 2.60", () => {
+    const rule = ruleOf("paris");
+    expect(rule).toMatchObject({ type: "per_person_night", amount: 2.6 });
+    expect(rule.type === "per_person_night" && rule.by_accommodation_type).toMatchObject({ hostel: 2.6, hotel_1: 2.6, hotel_2: 3.25, hotel_3: 5.53 });
+    expect(touristTax(rule, { nights: 2, nightlyRate: 60, accommodationType: "hotel_1" })).toBe(5.2);
+  });
+
+  it("Berlin, Prague, Lisbon, Rome and London", () => {
+    expect(ruleOf("berlin")).toEqual({ type: "percent_of_room", percent: 7.5 });
+    expect(ruleOf("prague")).toEqual({ type: "per_person_night", amount: 50 });
+    expect(parseTouristTax(city("prague").costs.tourist_tax.summary)).toMatchObject({ currency: "CZK" });
+    expect(ruleOf("lisbon")).toEqual({ type: "per_person_night", amount: 4 });
+    expect(ruleOf("rome")).toMatchObject({ type: "per_person_night", amount: 3, max_nights: 10 });
+    expect(parseTouristTax(city("london").costs.tourist_tax.summary)).toEqual({ kind: "none" });
+  });
+});
+
+describe("parseTouristTax", () => {
+  it("reads a money cap on a percentage", () => {
+    expect(parseTouristTax("5% of the room price, capped at EUR 10 per night.")).toEqual({
+      kind: "rule",
+      currency: "EUR",
+      rule: { type: "percent_capped", percent: 5, cap: 10 },
+    });
+  });
+
+  it("says so when it cannot read the sentence", () => {
+    expect(parseTouristTax("Varies by district; ask your host.")).toEqual({ kind: "unparsed" });
+  });
+});

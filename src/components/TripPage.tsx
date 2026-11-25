@@ -477,6 +477,18 @@ function Cost({ ctx, city, w, trip }: { ctx: PlanContext; city: City; w: TravelW
           <dt>Food, transit and tickets</dt>
           <dd className="mono">€{cost.daily}</dd>
         </div>
+        {cost.transfers > 0 && (
+          <div>
+            <dt>Airport transfers, both ways</dt>
+            <dd className="mono">€{cost.transfers}</dd>
+          </div>
+        )}
+        {cost.tax > 0 && (
+          <div>
+            <dt>Tourist tax</dt>
+            <dd className="mono">€{cost.tax}</dd>
+          </div>
+        )}
         <div className="cost-total">
           <dt>Estimate</dt>
           <dd className="mono">

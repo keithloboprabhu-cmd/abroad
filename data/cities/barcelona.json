@@ -1,0 +1,559 @@
+{
+  "id": "barcelona",
+  "name": "Barcelona",
+  "country_code": "ES",
+  "region": "Southern Europe",
+  "lat": 41.3874,
+  "lng": 2.1686,
+  "timezone": "Europe/Madrid",
+  "currency": "EUR",
+  "languages": [
+    "Catalan",
+    "Spanish"
+  ],
+  "tagline": "Gaudí, beaches and the latest nights in Europe; 2026 is Gaudí's centenary year.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Universitat Pompeu Fabra",
+      "Universitat de Barcelona",
+      "ESADE",
+      "CIEE, IES, API, Barcelona SAE program centers"
+    ],
+    "note": "Spain is a top-3 destination for US students; Barcelona and Madrid lead."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BCN",
+        "name": "Josep Tarradellas Barcelona-El Prat",
+        "km_to_center": 14
+      },
+      {
+        "iata": "GRO",
+        "name": "Girona (some Ryanair)",
+        "km_to_center": 100
+      },
+      {
+        "iata": "REU",
+        "name": "Reus (some Ryanair)",
+        "km_to_center": 105
+      }
+    ],
+    "main_rail_stations": [
+      "Barcelona Sants (high-speed AVE/Ouigo/Iryo to Madrid, TGV to France)",
+      "Estació de França"
+    ],
+    "intercity_bus": "FlixBus and Alsa from Barcelona Nord"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BCN",
+      "mode": "bus",
+      "route": "Aerobús A1 (T1) / A2 (T2)",
+      "to": "Plaça de Catalunya",
+      "minutes": 35,
+      "price": 7.75,
+      "currency": "EUR",
+      "notes": "Direct, 24/7-ish, every 5-10 minutes. One 2026 source lists a higher price; confirm before display.",
+      "verification": "verified",
+      "source": "https://www.travelguide.barcelona/airport-elprat-bcn/transfer-city-center/"
+    },
+    {
+      "from_iata": "BCN",
+      "mode": "metro",
+      "route": "L9 Sud",
+      "to": "City network (change for the center)",
+      "minutes": 50,
+      "price": 5.9,
+      "currency": "EUR",
+      "notes": "Requires the Airport ticket; T-casual and single tickets are not valid at the airport stations. Hola Barcelona card covers it.",
+      "verification": "verified",
+      "source": "https://www.barcelona.com/transportation/barcelona-airport-bcn/metro"
+    },
+    {
+      "from_iata": "BCN",
+      "mode": "train",
+      "route": "R2 Nord (from T2 only)",
+      "to": "Barcelona Sants / Passeig de Gràcia",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Cheapest fast option from T2; T-casual is valid. T1 passengers take the free shuttle bus to T2.",
+      "verification": "verified",
+      "source": "https://luggit.app/blog/how-to-go-from-barcelona-airport-to-the-city-center"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Excellent metro, buses, trams and FGC trains.",
+    "tickets": [
+      {
+        "name": "Single ticket (zone 1)",
+        "price": 2.9,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.barcelona.com/fr/transport/aeroport-barcelone-bcn/metro"
+      },
+      {
+        "name": "T-casual (10 trips, 1 person)",
+        "price": 13,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.barcelona.com/fr/transport/aeroport-barcelone-bcn/metro"
+      }
+    ],
+    "passes": [
+      "T-usual monthly pass",
+      "T-jove (90-day youth pass under 30) for long stays",
+      "Hola Barcelona (2-5 days, includes airport metro)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "TMB App",
+      "Citymapper",
+      "Renfe",
+      "Cabify"
+    ],
+    "rideshare": [
+      "Uber (licensed VTC and taxis)",
+      "Cabify",
+      "Bolt",
+      "FREENOW"
+    ],
+    "bikes_scooters": "Bicing is for residents; private e-bike rentals are common. Rental e-scooters are restricted.",
+    "night_transport": "Metro runs all night on Saturdays and until 2am on Fridays; NitBus night buses."
+  },
+  "neighborhoods": [
+    {
+      "name": "Gràcia",
+      "vibe": "Village squares, local bars, young creatives",
+      "stay_here_if": "You want local life and plazas"
+    },
+    {
+      "name": "El Born",
+      "vibe": "Medieval lanes, cocktail bars, Picasso Museum",
+      "stay_here_if": "You want central and atmospheric"
+    },
+    {
+      "name": "Gothic Quarter (Barri Gòtic)",
+      "vibe": "Old town core",
+      "stay_here_if": "You want to be in the thick of it"
+    },
+    {
+      "name": "Eixample",
+      "vibe": "Grid of modernista buildings, Passeig de Gràcia",
+      "stay_here_if": "You want safe, central and elegant"
+    },
+    {
+      "name": "Poble Sec",
+      "vibe": "Tapas street (Carrer de Blai), under Montjuïc",
+      "stay_here_if": "You want budget eats and bars"
+    },
+    {
+      "name": "Barceloneta",
+      "vibe": "Beach neighborhood",
+      "stay_here_if": "The beach is the point (watch belongings)"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Sagrada Família",
+      "category": "landmark",
+      "why": "Gaudí's basilica; the Tower of Jesus was topped out on 20 Feb 2026, making it the world's tallest church",
+      "price_note": "EUR 26 basic, EUR 36 with tower; under 30 or students EUR 24 basic. Online booking mandatory.",
+      "booking": "required",
+      "student_tip": "Book days ahead in Gaudí Year 2026; the new 9-10am quiet hour is calmer",
+      "verification": "verified",
+      "source": "https://tarifs.org/en/sagrada-familia-tickets"
+    },
+    {
+      "name": "Park Güell",
+      "category": "landmark",
+      "why": "Gaudí's mosaic park and city views",
+      "price_note": "Paid monumental zone; timed entry",
+      "booking": "required"
+    },
+    {
+      "name": "Casa Batlló & Casa Milà (La Pedrera)",
+      "category": "landmark",
+      "why": "Gaudí houses on Passeig de Gràcia",
+      "price_note": "Paid; night shows available",
+      "booking": "recommended"
+    },
+    {
+      "name": "Gothic Quarter & Cathedral",
+      "category": "neighborhood",
+      "why": "Roman walls, medieval lanes",
+      "price_note": "Free to wander",
+      "booking": "none"
+    },
+    {
+      "name": "Picasso Museum",
+      "category": "museum",
+      "why": "Picasso's early work",
+      "price_note": "Paid; free some Thursday evenings and first Sundays",
+      "booking": "recommended"
+    },
+    {
+      "name": "Montjuïc",
+      "category": "outdoors",
+      "why": "Castle, MNAC art museum, Magic Fountain shows",
+      "price_note": "Mostly free",
+      "booking": "none"
+    },
+    {
+      "name": "Bunkers del Carmel",
+      "category": "viewpoint",
+      "why": "360° sunset views",
+      "price_note": "Free; access restricted at night",
+      "booking": "none"
+    },
+    {
+      "name": "La Boqueria market",
+      "category": "food",
+      "why": "Famous market off La Rambla",
+      "price_note": "Free entry; go early",
+      "booking": "none"
+    },
+    {
+      "name": "Beaches (Barceloneta, Bogatell)",
+      "category": "outdoors",
+      "why": "City beaches; Bogatell is less touristy",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Camp Nou / Spotify Camp Nou",
+      "category": "sports",
+      "why": "FC Barcelona's stadium",
+      "price_note": "Paid tours and matches",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "Many museums are free on the first Sunday of the month and Sunday afternoons",
+    "Magic Fountain of Montjuïc shows (seasonal schedule)",
+    "Carrer de Blai pintxos (about EUR 1-2.50 each)",
+    "Ciutadella Park",
+    "Sunset at Bunkers del Carmel"
+  ],
+  "student_discounts": [
+    "Under-30/student Sagrada Família tickets",
+    "T-jove youth transit pass",
+    "Carnet Jove (Catalan youth card) for long-stay residents"
+  ],
+  "hidden_gems": [
+    "Hospital de Sant Pau modernista complex",
+    "Labyrinth Park of Horta",
+    "Carmel bunkers at sunrise",
+    "El Born Centre de Cultura (excavated 1714 city)",
+    "Sant Antoni market"
+  ],
+  "day_trips": [
+    {
+      "name": "Montserrat",
+      "minutes": 75,
+      "mode": "FGC train + rack railway or cable car",
+      "why": "Monastery in jagged mountains; hikes"
+    },
+    {
+      "name": "Sitges",
+      "minutes": 40,
+      "mode": "Rodalies R2 Sud",
+      "why": "Beach town, nightlife, LGBTQ+ hub"
+    },
+    {
+      "name": "Girona",
+      "minutes": 40,
+      "mode": "high-speed train",
+      "why": "Medieval old town, Game of Thrones filming"
+    },
+    {
+      "name": "Costa Brava (Tossa de Mar, Calella de Palafrugell)",
+      "minutes": 90,
+      "mode": "bus",
+      "why": "Coves and beaches"
+    },
+    {
+      "name": "Figueres",
+      "minutes": 55,
+      "mode": "high-speed train",
+      "why": "Dalí Theatre-Museum"
+    },
+    {
+      "name": "Tarragona",
+      "minutes": 35,
+      "mode": "train",
+      "why": "Roman amphitheater by the sea"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "madrid",
+    "valencia",
+    "palma",
+    "ibiza",
+    "san-sebastian",
+    "lisbon",
+    "nice",
+    "seville"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pan con tomate",
+      "Patatas bravas",
+      "Paella or arròs negre (lunch, by the sea)",
+      "Pintxos",
+      "Crema catalana",
+      "Vermut on a Sunday",
+      "Calçots (Jan-Mar, calçotada)"
+    ],
+    "cheap_eats": [
+      "Carrer de Blai pintxos",
+      "Menú del día lunch (about EUR 13-18)",
+      "Sant Antoni and Santa Caterina markets"
+    ],
+    "coffee": [
+      "Nømad",
+      "Satan's Coffee Corner"
+    ],
+    "markets": [
+      "La Boqueria",
+      "Santa Caterina",
+      "Sant Antoni"
+    ],
+    "typical_prices": {
+      "coffee": 1.8,
+      "beer": 4,
+      "cheap_meal": 14,
+      "sit_down_meal": 30,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "El Born & Gothic Quarter",
+        "vibe": "Cocktail bars"
+      },
+      {
+        "name": "Port Olímpic",
+        "vibe": "Beach clubs and big clubs (touristy)"
+      },
+      {
+        "name": "Gràcia",
+        "vibe": "Plaza bars, local"
+      },
+      {
+        "name": "Poble Sec / Raval",
+        "vibe": "Bars and dive bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Razzmatazz",
+        "type": "club",
+        "note": "Five-room club and concert venue in Poblenou"
+      },
+      {
+        "name": "Bar Marsella",
+        "type": "historic bar",
+        "note": "1820 absinthe bar in Raval"
+      },
+      {
+        "name": "Paradiso",
+        "type": "cocktail bar",
+        "note": "Speakeasy behind a pastrami bar in El Born"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Dinner 9-11pm; bars midnight-3am; clubs 1-6am.",
+    "dress_code_note": "Port Olímpic clubs refuse flip-flops and sportswear.",
+    "student_nights": "Club promoters offer free entry or drink lists for study-abroad groups; never leave a drink unattended."
+  },
+  "cannabis": {
+    "status": "decriminalized in private; fined in public",
+    "summary": "See country rules. Barcelona has hundreds of private cannabis associations in a legal gray area, many resident-only, under periodic crackdowns; the app does not list or recommend them. Public use brings fines.",
+    "verification": "verified",
+    "source": "https://www.catalannews.com/society-science/item/cannabis-clubs-in-catalonia-permitted-places-for-an-illegal-drug"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in the street is fined; street sellers of cans ('cerveza, beer') are unlicensed.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Calçot season begins"
+    ],
+    "Apr": [
+      "Sant Jordi, books and roses (23 April)"
+    ],
+    "May": [
+      "Primavera Sound (late May/early June)"
+    ],
+    "Jun": [
+      "Sónar electronic music festival",
+      "Nit de Sant Joan beach fires and fireworks (23 June)",
+      "10 June 2026: Gaudí death centenary"
+    ],
+    "Aug": [
+      "Festa Major de Gràcia street decorations"
+    ],
+    "Sep": [
+      "La Mercè city festival, human towers and fire runs (around 24 September)"
+    ],
+    "Dec": [
+      "Fira de Santa Llúcia Christmas market"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates); Gaudí centenary verified",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Heat, crowds and anti-tourism tension in the center"
+      }
+    ],
+    "weather_summary": "Mediterranean; beach season June-September."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      60
+    ],
+    "budget_hotel": [
+      90,
+      160
+    ],
+    "mid_hotel": [
+      160,
+      260
+    ],
+    "daily_budget": 60,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Doubled from 1 April 2026: a regional tax plus a EUR 5 Barcelona surcharge, totaling about EUR 6 per night in hostels, EUR 8.40 in 4-star hotels, EUR 9.50 in tourist apartments and up to EUR 12 in luxury hotels (per person per night). The surcharge rises EUR 1 a year to EUR 8 by 2029.",
+      "verification": "verified",
+      "source": "https://www.catalannews.com/society-science/item/new-tourist-tax-comes-into-force-in-barcelona"
+    }
+  },
+  "safety": {
+    "overall": "Safe for violent crime, but Europe's pickpocketing capital.",
+    "pickpocket_hotspots": [
+      "La Rambla",
+      "Metro L3 and L1",
+      "Barceloneta beach (bags stolen while swimming)",
+      "Sagrada Família area",
+      "Café terraces (phone snatching from tables)"
+    ],
+    "scams": [
+      "'Football trick' distraction",
+      "Fake plainclothes police asking for your wallet",
+      "Bird-poop distraction",
+      "Rigged shell games on La Rambla"
+    ],
+    "areas_caution_night": [
+      "Raval side streets",
+      "Lower La Rambla"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards everywhere.",
+    "tap_water": "Safe but tastes of minerals; many locals filter it.",
+    "plug": "Type C/F",
+    "closures": "Shops close Sundays; some close mid-afternoon.",
+    "lgbtq": "Very friendly; Gaixample district; Sitges nearby.",
+    "accessibility": "Metro is mostly accessible."
+  },
+  "etiquette": [
+    "Learn a few words of Catalan (bon dia, gràcies)",
+    "Don't walk around in swimwear off the beach (can be fined)",
+    "Late dinners are normal"
+  ],
+  "rules_and_fines_2026": [
+    "Tourist tax doubled (April 2026)",
+    "Drinking in the street fined",
+    "Swimwear in the street fined",
+    "Short-term tourist apartment licenses being phased out by 2028"
+  ],
+  "whats_new_2026": [
+    "Gaudí Year 2026; Sagrada Família Tower of Jesus completed",
+    "Tourist tax doubled from 1 April 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "beach",
+      "architecture",
+      "nightlife",
+      "food",
+      "festivals"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Boost June (Sónar, Sant Joan) and late September (La Mercè); include the high tourist tax in trip costs."
+  },
+  "sources": [
+    {
+      "label": "Barcelona airport transfers 2026",
+      "url": "https://www.travelguide.barcelona/airport-elprat-bcn/transfer-city-center/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Barcelona airport metro ticket",
+      "url": "https://www.barcelona.com/transportation/barcelona-airport-bcn/metro",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Barcelona tourist tax April 2026",
+      "url": "https://www.catalannews.com/society-science/item/new-tourist-tax-comes-into-force-in-barcelona",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Sagrada Família 2026 prices",
+      "url": "https://tarifs.org/en/sagrada-familia-tickets",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Sagrada Família centenary",
+      "url": "https://sagradafamilia.org/en/-/la-sagrada-familia-oferira-entrades-amb-un-50-de-descompte-als-barcelonins-durant-tot-l-any-2026",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Catalan cannabis clubs",
+      "url": "https://www.catalannews.com/society-science/item/cannabis-clubs-in-catalonia-permitted-places-for-an-illegal-drug",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Aerobús price (sources conflict: EUR 7.75 vs EUR 9.75)",
+      "R2 Nord fare",
+      "Park Güell price",
+      "venue list"
+    ]
+  }
+}

@@ -4,6 +4,8 @@
  * this hand-picked list is the whole catalog. Lodging prices are typical
  * nightly bands, not live quotes.
  */
+import { RATES } from "@/data/rates";
+import { convert } from "@/lib/budget";
 import type { City, LodgingBand, Place, PlaceCategory } from "@/lib/model";
 
 type PlaceRow = [name: string, category: PlaceCategory, lat: number, lon: number, minutes: number];
@@ -161,8 +163,20 @@ export function hasSeededLodging(city: City): boolean {
   return Boolean(BANDS[city.id]);
 }
 
+/** With no hand-picked neighborhoods, the guide's hostel range gives two bands. */
+function guideBands(city: City): BandRow[] | null {
+  const kb = city.kb;
+  if (!kb) return null;
+  const eur = (n: number) => Math.round(convert(n, kb.costsCurrency, "EUR", RATES));
+  const [low, high] = kb.hostelBed;
+  return [
+    ["A cheaper hostel", "The low end of the city's usual range", eur(low), eur(low * 2.6)],
+    ["A central hostel", "Closer in, or a busier week", eur((low + high) / 2), eur(high * 2.2)],
+  ];
+}
+
 export function lodgingFor(city: City): LodgingBand[] {
-  const rows = BANDS[city.id] ?? GENERIC[city.costLevel];
+  const rows = BANDS[city.id] ?? guideBands(city) ?? GENERIC[city.costLevel];
   return rows.map(([name, note, hostel, privateRoom]) => ({
     id: `${city.id}:${slug(name)}`,
     cityId: city.id,

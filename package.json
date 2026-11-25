@@ -9,15 +9,18 @@
     "lint": "eslint",
     "tokens": "node scripts/build-tokens.mjs",
     "heightmap": "node --max-old-space-size=4096 scripts/build-heightmap.mjs",
-    "predev": "npm run tokens",
-    "prebuild": "npm run tokens",
+    "predev": "npm run tokens && npm run kb:index",
+    "prebuild": "npm run tokens && npm run kb:index",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
     "icons": "node scripts/build-icons.mjs",
     "test:e2e": "next build && playwright test",
     "kb:climate": "node scripts/kb/fetch-climate.mjs",
-    "kb:index": "node scripts/kb/build-index.ts"
+    "kb:index": "node --no-warnings scripts/kb/build-index.ts",
+    "kb:validate": "node --no-warnings scripts/kb/validate.ts",
+    "kb:coverage": "node --no-warnings scripts/kb/coverage.ts",
+    "kb:seed": "node --no-warnings scripts/kb/seed.ts"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",

@@ -1,0 +1,519 @@
+{
+  "id": "berlin",
+  "name": "Berlin",
+  "country_code": "DE",
+  "region": "Central Europe",
+  "lat": 52.52,
+  "lng": 13.405,
+  "timezone": "Europe/Berlin",
+  "currency": "EUR",
+  "languages": [
+    "German",
+    "English widely spoken"
+  ],
+  "tagline": "Cold War history, techno until Monday, and the cheapest big capital in Western Europe.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Freie Universität (FU Berlin)",
+      "Humboldt University",
+      "TU Berlin",
+      "CIEE, IES, NYU Berlin, Bard College Berlin"
+    ],
+    "note": "Germany is a top-10 destination for US students."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BER",
+        "name": "Berlin Brandenburg",
+        "km_to_center": 27
+      }
+    ],
+    "main_rail_stations": [
+      "Berlin Hauptbahnhof (ICE across Germany, trains to Prague, Warsaw, Amsterdam, Copenhagen)",
+      "Ostbahnhof",
+      "Südkreuz"
+    ],
+    "intercity_bus": "FlixBus from ZOB (Messedamm), Alexanderplatz and Südkreuz"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BER",
+      "mode": "train",
+      "route": "FEX Airport Express / RE7 / RE8",
+      "to": "Berlin Hauptbahnhof",
+      "minutes": 30,
+      "price": 5,
+      "currency": "EUR",
+      "notes": "Needs an ABC zone ticket (EUR 5.00 in 2026, EUR 5.20 from January 2027). Deutschlandticket also valid.",
+      "verification": "verified",
+      "source": "https://www.berlin.de/en/public-transportation/1772016-2913840-tickets-fares-and-route-maps.en.html"
+    },
+    {
+      "from_iata": "BER",
+      "mode": "train",
+      "route": "S9 / S45 S-Bahn",
+      "to": "Friedrichshain, Neukölln, center",
+      "minutes": 45,
+      "price": 5,
+      "currency": "EUR",
+      "notes": "Same ABC ticket.",
+      "verification": "verified",
+      "source": "https://www.vbb.de/news/neue-fahrpreise-im-vbb-zum-1-januar-2026/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "U-Bahn, S-Bahn, trams and buses; no barriers, but plainclothes inspectors fine fare-dodgers. The city is spread out.",
+    "tickets": [
+      {
+        "name": "Single AB (2 hours, one direction)",
+        "price": 4,
+        "currency": "EUR",
+        "notes": "Stays EUR 4.00 in 2027.",
+        "verification": "verified",
+        "source": "https://www.berlin.de/en/public-transportation/1772016-2913840-tickets-fares-and-route-maps.en.html"
+      },
+      {
+        "name": "24-hour AB",
+        "price": 11.2,
+        "currency": "EUR",
+        "notes": "EUR 11.50 from 2027.",
+        "verification": "verified",
+        "source": "https://www.berlin.de/en/public-transportation/1772016-2913840-tickets-fares-and-route-maps.en.html"
+      },
+      {
+        "name": "Deutschlandticket (monthly)",
+        "price": 63,
+        "currency": "EUR",
+        "notes": "Nationwide local and regional transport; EUR 66.80 from January 2027. By far the best deal for a semester.",
+        "verification": "verified",
+        "source": "https://www.berliner-kurier.de/article/deutschlandticket-lohnt-sich-rechner-einzelfahrschein-10532827"
+      }
+    ],
+    "passes": [
+      "Validate paper tickets in the stamping machines",
+      "Students enrolled locally get a semester ticket"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "BVG Tickets",
+      "BVG Fahrinfo",
+      "DB Navigator",
+      "Jelbi"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW"
+    ],
+    "bikes_scooters": "Nextbike, Lime, Tier-Dott; very bike-friendly.",
+    "night_transport": "U-Bahn and S-Bahn run all night on Fridays and Saturdays; night buses and trams other nights."
+  },
+  "neighborhoods": [
+    {
+      "name": "Kreuzberg",
+      "vibe": "Turkish food, canals, bars, alternative",
+      "stay_here_if": "You want the classic Berlin vibe"
+    },
+    {
+      "name": "Neukölln",
+      "vibe": "Young, international, cheap, Tempelhof field",
+      "stay_here_if": "You want budget and nightlife"
+    },
+    {
+      "name": "Friedrichshain",
+      "vibe": "Clubs (Berghain), East Side Gallery",
+      "stay_here_if": "Clubbing is the plan"
+    },
+    {
+      "name": "Mitte",
+      "vibe": "Museums, landmarks, galleries",
+      "stay_here_if": "You want central sightseeing"
+    },
+    {
+      "name": "Prenzlauer Berg",
+      "vibe": "Leafy, cafes, Mauerpark Sunday karaoke",
+      "stay_here_if": "You want pretty and calm"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Brandenburg Gate & Reichstag dome",
+      "category": "landmark",
+      "why": "Glass dome over parliament",
+      "price_note": "Free; dome requires advance online registration",
+      "booking": "required"
+    },
+    {
+      "name": "East Side Gallery",
+      "category": "history",
+      "why": "Longest surviving stretch of the Wall, covered in murals",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Berlin Wall Memorial (Bernauer Strasse)",
+      "category": "history",
+      "why": "The best place to understand the Wall",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Memorial to the Murdered Jews of Europe",
+      "category": "history",
+      "why": "Field of concrete stelae with an underground information center",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Museum Island",
+      "category": "museum",
+      "why": "Neues Museum (Nefertiti), Altes Museum; Pergamon main hall closed for renovation for years",
+      "price_note": "Paid; combined pass",
+      "booking": "recommended"
+    },
+    {
+      "name": "Topography of Terror",
+      "category": "history",
+      "why": "On the site of the Gestapo HQ",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Tempelhofer Feld",
+      "category": "outdoors",
+      "why": "Former airport turned giant park; bike the runways",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Checkpoint Charlie & Wall Museum",
+      "category": "history",
+      "why": "Touristy but iconic",
+      "price_note": "Museum paid",
+      "booking": "none"
+    },
+    {
+      "name": "Mauerpark Sunday flea market & Bearpit Karaoke",
+      "category": "experience",
+      "why": "Sunday institution",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Most memorials and the Wall sites are free",
+    "Reichstag dome (free with registration)",
+    "Tempelhofer Feld",
+    "Free walking tours",
+    "Spätis plus canal-side beers"
+  ],
+  "student_discounts": [
+    "Reduced museum tickets with a student ID",
+    "Under-18s free at many state museums"
+  ],
+  "hidden_gems": [
+    "Teufelsberg abandoned spy station",
+    "Klunkerkranich rooftop bar on a mall roof",
+    "Tränenpalast (border crossing museum, free)",
+    "Treptower Park Soviet Memorial",
+    "Spreepark views"
+  ],
+  "day_trips": [
+    {
+      "name": "Potsdam",
+      "minutes": 35,
+      "mode": "S7 or regional train (ABC ticket)",
+      "why": "Sanssouci Palace and gardens"
+    },
+    {
+      "name": "Sachsenhausen Memorial",
+      "minutes": 50,
+      "mode": "S1 or regional train to Oranienburg",
+      "why": "Concentration camp memorial"
+    },
+    {
+      "name": "Dresden",
+      "minutes": 120,
+      "mode": "EC or IC train (FlixBus cheaper)",
+      "why": "Baroque old town rebuilt after WWII"
+    },
+    {
+      "name": "Leipzig",
+      "minutes": 75,
+      "mode": "ICE",
+      "why": "Bach, music, alternative scene"
+    },
+    {
+      "name": "Spreewald",
+      "minutes": 70,
+      "mode": "regional train (Deutschlandticket valid)",
+      "why": "Canal kayaking and pickles"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "prague",
+    "copenhagen",
+    "hamburg",
+    "dresden",
+    "krakow",
+    "warsaw",
+    "amsterdam",
+    "vienna"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Döner kebab (Berlin's own invention)",
+      "Currywurst",
+      "Vietnamese food (huge community)",
+      "Breakfast spreads",
+      "Club-Mate",
+      "Berliner Weisse beer"
+    ],
+    "cheap_eats": [
+      "Döner (about EUR 6-8)",
+      "Markthalle Neun Street Food Thursday",
+      "Vietnamese in Prenzlauer Berg and Lichtenberg (Dong Xuan Center)"
+    ],
+    "coffee": [
+      "The Barn",
+      "Bonanza"
+    ],
+    "markets": [
+      "Markthalle Neun",
+      "Maybachufer Turkish market",
+      "Mauerpark (Sundays)"
+    ],
+    "typical_prices": {
+      "coffee": 3.2,
+      "beer": 4.5,
+      "cheap_meal": 10,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Friedrichshain (RAW-Gelände, Revaler Str.)",
+        "vibe": "Clubs and bars"
+      },
+      {
+        "name": "Kreuzberg",
+        "vibe": "Bars and live music"
+      },
+      {
+        "name": "Neukölln",
+        "vibe": "Bars, international crowd"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Berghain",
+        "type": "club",
+        "note": "World-famous techno club; strict, unpredictable door; no photos (stickers on phone cameras)"
+      },
+      {
+        "name": "Sisyphos",
+        "type": "club",
+        "note": "Open-air, festival-like weekend club"
+      },
+      {
+        "name": "Tresor",
+        "type": "club",
+        "note": "Historic techno club in a power station"
+      },
+      {
+        "name": "Klunkerkranich",
+        "type": "rooftop bar",
+        "note": "Neukölln rooftop garden bar"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Clubs from midnight; peak 3-6am; many run nonstop Saturday to Monday.",
+    "dress_code_note": "Black and understated; no big groups, no loud English in line, no drunkenness at the door.",
+    "student_nights": "Weeknight bar culture; clubs are mostly weekend."
+  },
+  "cannabis": {
+    "status": "legal for adults (no shops)",
+    "summary": "See country rules: 25 g in public, no legal sales to tourists. Avoid buying in Görlitzer Park or at Warschauer Strasse, where dealing is common and policed.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Legal in most places (street beer is a Berlin norm).",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Berlinale film festival"
+    ],
+    "May": [
+      "Karneval der Kulturen (Pentecost weekend)"
+    ],
+    "Jun": [
+      "Fête de la Musique (21 June)"
+    ],
+    "Jul": [
+      "CSD (Pride)"
+    ],
+    "Sep": [
+      "Berlin Marathon",
+      "Lollapalooza Berlin"
+    ],
+    "Oct": [
+      "Festival of Lights"
+    ],
+    "Nov": [
+      "Christmas markets open late November"
+    ],
+    "Dec": [
+      "Christmas markets (Gendarmenmarkt, Charlottenburg)",
+      "New Year's Eve at Brandenburg Gate"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, grey and dark (clubs don't care)"
+      }
+    ],
+    "weather_summary": "Continental: warm summers, cold grey winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      45
+    ],
+    "budget_hotel": [
+      70,
+      120
+    ],
+    "mid_hotel": [
+      120,
+      200
+    ],
+    "daily_budget": 50,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "City Tax: 7.5% of the net room price for all paid overnight stays, including hostels.",
+      "verification": "verified",
+      "source": "https://www.visitberlin.de/en/node/23568"
+    }
+  },
+  "safety": {
+    "overall": "Safe for a big city.",
+    "pickpocket_hotspots": [
+      "Alexanderplatz",
+      "Warschauer Strasse",
+      "U-Bahn U8",
+      "Club queues"
+    ],
+    "scams": [
+      "Fare inspectors are real (EUR 60 fine), but always ask for ID",
+      "Shell games on Alexanderplatz"
+    ],
+    "areas_caution_night": [
+      "Görlitzer Park",
+      "Kottbusser Tor",
+      "Warschauer Brücke"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Carry cash: many bars, Spätis and clubs are cash-only.",
+    "tap_water": "Safe.",
+    "plug": "Type C/F",
+    "closures": "Shops closed Sundays (Spätis open).",
+    "lgbtq": "Legendary LGBTQ+ scene (Schöneberg, Kreuzberg).",
+    "accessibility": "Most S-Bahn and many U-Bahn stations have elevators."
+  },
+  "etiquette": [
+    "Return bottles for Pfand (deposit)",
+    "Don't cross on a red light",
+    "Quiet hours in residential buildings (Ruhezeit)"
+  ],
+  "rules_and_fines_2026": [
+    "EUR 60 fine for riding without a valid ticket",
+    "Cannabis banned near schools and playgrounds and in pedestrian zones 7am-8pm"
+  ],
+  "whats_new_2026": [
+    "Deutschlandticket EUR 63/month in 2026, EUR 66.80 from January 2027",
+    "Transit single AB EUR 4.00, ABC EUR 5.00"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "history",
+      "nightlife",
+      "techno",
+      "art",
+      "budget"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Great value city; club-focused trips should cover Saturday to Sunday nights."
+  },
+  "sources": [
+    {
+      "label": "Berlin fares (berlin.de)",
+      "url": "https://www.berlin.de/en/public-transportation/1772016-2913840-tickets-fares-and-route-maps.en.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "VBB fares from 1 January 2026",
+      "url": "https://www.vbb.de/news/neue-fahrpreise-im-vbb-zum-1-januar-2026/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "2027 fare and Deutschlandticket changes",
+      "url": "https://www.berliner-zeitung.de/article/10446976",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Deutschlandticket price",
+      "url": "https://www.berliner-kurier.de/article/deutschlandticket-lohnt-sich-rechner-einzelfahrschein-10532827",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Berlin City Tax",
+      "url": "https://www.visitberlin.de/en/node/23568",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Pergamon Museum reopening timeline",
+      "venue list (club openings change)",
+      "Reichstag registration lead time"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "cinque-terre",
+    "name": "Cinque Terre",
+    "lat": 44.1349,
+    "lng": 9.6849,
+    "tagline": "Five cliffside fishing villages joined by a coastal trail and a local train.",
+    "top_3": ["Walk a stretch of the Sentiero Azzurro between villages", "Sunset in Manarola", "Swim off the rocks at Riomaggiore or the beach at Monterosso"],
+    "how_to_get_there": "Train to La Spezia Centrale, then the Cinque Terre Express local train, which stops at all five villages.",
+    "nearest_city_id": "pisa"
+  },
+  {
+    "id": "cesky-krumlov",
+    "name": "Český Krumlov",
+    "lat": 48.8127,
+    "lng": 14.3175,
+    "tagline": "A small medieval town wrapped in a bend of the Vltava, under a huge castle.",
+    "top_3": ["Castle complex and its tower", "Wander the old town lanes", "Raft or canoe the Vltava in summer"],
+    "how_to_get_there": "Direct bus from Prague, about 3 hours; book ahead on weekends.",
+    "nearest_city_id": "prague"
+  },
+  {
+    "id": "coimbra",
+    "name": "Coimbra",
+    "lat": 40.2033,
+    "lng": -8.4103,
+    "tagline": "Portugal's old university town, on a hill above the Mondego river.",
+    "top_3": ["University of Coimbra and the Joanina Library", "Old Cathedral and the steep upper town", "Coimbra-style fado in the evening"],
+    "how_to_get_there": "Train from Lisbon or Porto to Coimbra-B, then a short local train or taxi to the center.",
+    "nearest_city_id": "porto"
+  },
+  {
+    "id": "inverness",
+    "name": "Inverness",
+    "lat": 57.4778,
+    "lng": -4.2247,
+    "tagline": "The small capital of the Scottish Highlands and the jumping-off point for Loch Ness.",
+    "top_3": ["Loch Ness and Urquhart Castle", "Culloden Battlefield", "River Ness islands walk"],
+    "how_to_get_there": "Train or coach from Edinburgh or Glasgow, about 3.5 hours.",
+    "nearest_city_id": "edinburgh"
+  },
+  {
+    "id": "isle-of-skye",
+    "name": "Isle of Skye",
+    "lat": 57.4129,
+    "lng": -6.196,
+    "tagline": "Scotland's most dramatic island: sea cliffs, jagged ridges and tiny harbor towns.",
+    "top_3": ["Old Man of Storr hike", "The Quiraing", "Fairy Pools"],
+    "how_to_get_there": "Coach from Inverness or Glasgow to Portree, or a guided tour from Edinburgh; a car or tour is the practical way around the island.",
+    "nearest_city_id": "glasgow"
+  }
+]
