@@ -1,0 +1,50 @@
+/**
+ * Applies a parsed tourist-tax rule (kb_tourist_tax_rules) to a stay.
+ * Everything is in the city's own currency.
+ */
+import type { TouristTaxRule } from "@kb/schema";
+
+export interface Stay {
+  nights: number;
+  people?: number;
+  /** Price of one person's bed or share of the room per night, before tax. */
+  nightlyRate: number;
+  /** "hostel", "hotel_3", "rental", ... Matches keys in `by_accommodation_type`. */
+  accommodationType?: string;
+}
+
+type PerNightRule = Extract<TouristTaxRule, { type: "per_person_night" }>;
+
+/** The rate for this kind of stay, or the base amount when it has none of its own. */
+function rateFor(rule: PerNightRule, accommodationType?: string): number {
+  const own = accommodationType ? rule.by_accommodation_type?.[accommodationType] : undefined;
+  return own ?? rule.amount;
+}
+
+const round2 = (x: number) => Math.round(x * 100) / 100;
+
+/** Total tourist tax for the stay. */
+export function touristTax(rule: TouristTaxRule | null | undefined, stay: Stay): number {
+  if (!rule || stay.nights <= 0) return 0;
+  const people = stay.people ?? 1;
+  const nights = Math.min(stay.nights, rule.max_nights ?? stay.nights);
+
+  if (rule.type === "per_person_night") {
+    const rate = rateFor(rule, stay.accommodationType);
+    return round2(rate * nights * people);
+  }
+  const perNight = (stay.nightlyRate * rule.percent) / 100;
+  const capped = rule.type === "percent_capped" && rule.cap !== undefined ? Math.min(perNight, rule.cap) : perNight;
+  return round2(capped * nights * people);
+}
+
+/** "12.5% of the room price", "€4 a night, for up to 7 nights". */
+export function describeTax(rule: TouristTaxRule, currencySymbol: string, accommodationType?: string): string {
+  const limit = rule.max_nights ? `, for up to ${rule.max_nights} nights` : "";
+  if (rule.type === "per_person_night") {
+    const rate = rateFor(rule, accommodationType);
+    return `${currencySymbol}${rate.toFixed(2).replace(/\.00$/, "")} a person a night${limit}`;
+  }
+  const cap = rule.type === "percent_capped" && rule.cap !== undefined ? `, at most ${currencySymbol}${rule.cap} a night` : "";
+  return `${rule.percent}% of the room price${cap}${limit}`;
+}

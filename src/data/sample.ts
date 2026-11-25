@@ -8,6 +8,7 @@ import { CITY_LIST } from "@/data/cities";
 import { addDays, month, weekday } from "@/lib/dates";
 import { distanceKm } from "@/lib/draftPlan";
 import { FareIndex } from "@/lib/fares";
+import { rainComfort, temperatureComfort } from "@/kb/climate";
 import type { City, FareQuote, ISODate, TravelWindow } from "@/lib/model";
 
 /** When the sample fares were "fetched". Every price shows this date. */
@@ -67,4 +68,16 @@ export function sampleFareIndex(home: City, from: ISODate, to: ISODate): FareInd
 /** Average high in °C for the window's month. */
 export function sampleHigh(city: City, w: Pick<TravelWindow, "start">): number {
   return city.highs[month(w.start)];
+}
+
+/**
+ * Weather comfort for the window's month, 0 to 1: temperature and rainy days,
+ * nudged by the months the knowledge base marks best or to avoid.
+ */
+export function weatherComfort(city: City, w: Pick<TravelWindow, "start">): number {
+  const m = month(w.start);
+  const base = temperatureComfort(city.highs[m]) * (city.rainDays ? rainComfort(city.rainDays[m]) : 1);
+  if (city.avoidMonths?.includes(m + 1)) return base * 0.8;
+  if (city.bestMonths?.includes(m + 1)) return Math.min(1, base * 1.1);
+  return base;
 }

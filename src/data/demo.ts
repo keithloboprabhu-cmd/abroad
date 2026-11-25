@@ -75,7 +75,7 @@ export function demoSemester(): SemesterData {
   }));
 
   const wishlist: WishlistItem[] = ["rome", "lisbon", "barcelona", "paris", "amsterdam", "dublin", "edinburgh"].map(
-    (cityId, i) => ({ cityId, rank: i + 1 }),
+    (cityId, i) => ({ cityId, rank: i + 1, tier: i < 3 ? "must" : i < 6 ? "want" : "maybe" }),
   );
 
   const trips: Trip[] = [

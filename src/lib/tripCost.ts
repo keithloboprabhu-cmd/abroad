@@ -7,6 +7,9 @@ import type { City, LodgingBand } from "./model";
 /** Food, transit and tickets per day, by how expensive the city is. */
 export const DAILY_SPEND: Record<1 | 2 | 3, number> = { 1: 35, 2: 50, 3: 65 };
 
+/** The same, by the knowledge base's five budget tiers. */
+export const DAILY_SPEND_BY_TIER: Record<number, number> = { 1: 28, 2: 38, 3: 50, 4: 62, 5: 78 };
+
 /** Fare to assume when none is cached. */
 export const UNKNOWN_FARE = 120;
 
@@ -23,7 +26,7 @@ export function estimateTripCost(city: City, days: number, fare: number | null, 
   const nights = Math.max(1, days - 1);
   const flights = fare ?? UNKNOWN_FARE;
   const stay = nights * nightly;
-  const daily = days * DAILY_SPEND[city.costLevel];
+  const daily = days * (DAILY_SPEND_BY_TIER[city.budgetTier ?? 0] ?? DAILY_SPEND[city.costLevel]);
   return { flights, stay, daily, total: Math.round(flights + stay + daily), nights };
 }
 

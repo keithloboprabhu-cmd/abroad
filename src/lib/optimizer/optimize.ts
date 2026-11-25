@@ -8,15 +8,15 @@
  * else is re-planned around it.
  */
 import { isFar } from "../draftPlan";
-import type { City, ISODate, TravelWindow, Trip, WishlistItem } from "../model";
+import { tierOf, type City, type ISODate, type TravelWindow, type Trip, type WishlistItem } from "../model";
 import { sortWindows, windowDays } from "../windows";
 import { assignMax } from "./hungarian";
 import {
   budgetScore,
   fitScore,
   priceScore,
-  rankScore,
-  totalScore,
+  featureScore,
+  rankValue,
   weatherScore,
   type ScoreParts,
   type Weights,
@@ -36,6 +36,11 @@ export interface OptimizeInput {
   fareFor: (city: City, w: TravelWindow) => number | null;
   /** Average high for a city on a window. */
   highFor: (city: City, w: TravelWindow) => number;
+  /**
+   * Weather comfort, 0 to 1, when there is more to go on than the high:
+   * rainy days, and the months the knowledge base marks best or to avoid.
+   */
+  weatherFor?: (city: City, w: TravelWindow) => number;
   /** Rough all-in cost of the trip, in the same currency as `safeSpend`. */
   costFor: (city: City, w: TravelWindow, fare: number | null) => number;
   /** Safe spend per window, or null when no budget is set. */
@@ -49,8 +54,31 @@ export interface OptimizeResult {
   trips: Trip[];
   /** Score breakdown per window that has a trip. */
   parts: Record<string, ScoreParts>;
-  /** Wishlist cities that no window could take. */
+  /** Wishlist cities that no window could take, best-ranked first. */
   unplaced: string[];
+  /** The same cities with the reason each one is waiting. */
+  bench: BenchEntry[];
+}
+
+export type BenchReason = "no-windows" | "too-short" | "outranked";
+
+export interface BenchEntry {
+  cityId: string;
+  reason: BenchReason;
+  /** Days the city needs, for "too-short". */
+  needs?: number;
+}
+
+/** Shortest window the city can take from this home base. */
+export function daysNeeded(home: City, city: City): number {
+  return Math.max(isFar(home, city) ? 4 : 2, city.minStay ?? 1);
+}
+
+/** "Needs 4 days, and no free window is that long." */
+export function benchText(entry: BenchEntry): string {
+  if (entry.reason === "no-windows") return "No free window is left.";
+  if (entry.reason === "too-short") return `Needs ${entry.needs} days, and no free window is that long.`;
+  return "Cities higher on your list took every window it fits.";
 }
 
 /** Is this trip fixed in place as far as the optimizer is concerned? */
@@ -63,7 +91,8 @@ export function optimize(input: OptimizeInput): OptimizeResult {
   const windows = sortWindows(input.windows);
   const windowById = new Map(windows.map((w) => [w.id, w]));
   const ranked = input.wishlist.filter((w) => cities[w.cityId]).sort((a, b) => a.rank - b.rank);
-  const rankOf = new Map(ranked.map((w) => [w.cityId, w.rank]));
+  // Rank by position in the sorted list, so gaps in saved ranks cannot skew it.
+  const valueOf = new Map(ranked.map((w, i) => [w.cityId, rankValue(i + 1, tierOf(w))]));
 
   const isPast = (w: TravelWindow) => Boolean(input.today && w.end < input.today);
 
@@ -95,7 +124,7 @@ export function optimize(input: OptimizeInput): OptimizeResult {
 
   const fares = freeCities.map((c) => freeWindows.map((w) => input.fareFor(c, w)));
   const partsFor = (city: City, w: TravelWindow, fare: number | null, cityFares: (number | null)[]): ScoreParts | null => {
-    const fit = fitScore(windowDays(w), isFar(home, city));
+    const fit = fitScore(windowDays(w), isFar(home, city), city.minStay);
     if (fit === null) return null;
     const known = cityFares.filter((f): f is number => f !== null);
     const min = known.length ? Math.min(...known) : 0;
@@ -104,12 +133,14 @@ export function optimize(input: OptimizeInput): OptimizeResult {
     const cost = input.costFor(city, w, fare);
     const parts = {
       price: priceScore(fare, min, max),
-      weather: weatherScore(high),
+      weather: input.weatherFor ? input.weatherFor(city, w) : weatherScore(high),
       fit,
       budget: budgetScore(cost, safeSpend),
-      rank: rankScore(rankOf.get(city.id) ?? ranked.length, ranked.length),
+      // A city placed by hand that is not on the wishlist is scored as a Want at the end.
+      rank: valueOf.get(city.id) ?? rankValue(ranked.length + 1, "want"),
     };
-    return { ...parts, total: totalScore(parts, weights), fare, high, cost };
+    const feature = featureScore(parts, weights);
+    return { ...parts, feature, total: feature * parts.rank, fare, high, cost };
   };
 
   const grid = freeWindows.map((w, wi) => freeCities.map((c, ci) => partsFor(c, w, fares[ci][wi], fares[ci])));
@@ -148,5 +179,14 @@ export function optimize(input: OptimizeInput): OptimizeResult {
 
   const order = new Map(windows.map((w, i) => [w.id, i]));
   trips.sort((a, b) => (order.get(a.windowId) ?? 0) - (order.get(b.windowId) ?? 0));
-  return { trips, parts, unplaced: ranked.filter((w) => !placedCities.has(w.cityId)).map((w) => w.cityId) };
+  const bench: BenchEntry[] = ranked
+    .filter((w) => !placedCities.has(w.cityId))
+    .map((w) => {
+      const city = cities[w.cityId];
+      const ci = freeCities.indexOf(city);
+      if (freeWindows.length === 0) return { cityId: city.id, reason: "no-windows" };
+      const fits = ci >= 0 && grid.some((row) => row[ci] !== null);
+      return fits ? { cityId: city.id, reason: "outranked" } : { cityId: city.id, reason: "too-short", needs: daysNeeded(home, city) };
+    });
+  return { trips, parts, unplaced: bench.map((b) => b.cityId), bench };
 }

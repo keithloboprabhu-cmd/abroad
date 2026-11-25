@@ -15,7 +15,9 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "icons": "node scripts/build-icons.mjs",
-    "test:e2e": "next build && playwright test"
+    "test:e2e": "next build && playwright test",
+    "kb:climate": "node scripts/kb/fetch-climate.mjs",
+    "kb:index": "node scripts/kb/build-index.ts"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",
@@ -24,6 +26,7 @@
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "three": "^0.187.0",
+    "zod": "^4.6.7",
     "zustand": "^5.1.0"
   },
   "devDependencies": {

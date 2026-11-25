@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { City, TravelWindow, Trip, WishlistItem } from "../model";
-import { optimize, type OptimizeInput } from "./optimize";
+import { benchText, daysNeeded, optimize, type OptimizeInput } from "./optimize";
 import { DEFAULT_WEIGHTS, budgetScore, explain, fitScore, priceScore, totalScore, weatherScore } from "./score";
 
 const city = (id: string, lat: number, lon: number): City => ({
@@ -87,16 +87,19 @@ describe("score parts", () => {
 
   it("lets the sliders shift the balance between price and weather", () => {
     const cheapButCold = { price: 1, weather: 0, fit: 1, budget: 1, rank: 1 };
+    // Rank scales the whole score: half the rank value, half the total.
+    const even = { price: 50, weather: 50 };
+    expect(totalScore({ ...cheapButCold, rank: 0.5 }, even)).toBeCloseTo(0.5 * totalScore(cheapButCold, even), 10);
     const warmButPricey = { price: 0, weather: 1, fit: 1, budget: 1, rank: 1 };
     expect(totalScore(cheapButCold, { price: 90, weather: 10 })).toBeGreaterThan(totalScore(warmButPricey, { price: 90, weather: 10 }));
     expect(totalScore(cheapButCold, { price: 10, weather: 90 })).toBeLessThan(totalScore(warmButPricey, { price: 10, weather: 90 }));
   });
 
   it("explains a pick in plain words", () => {
-    expect(explain({ price: 0.9, weather: 0.9, fit: 1, budget: 1, rank: 1, total: 1, fare: 40, high: 20, cost: 200 })).toBe(
+    expect(explain({ price: 0.9, weather: 0.9, fit: 1, budget: 1, rank: 1, feature: 1, total: 1, fare: 40, high: 20, cost: 200 })).toBe(
       "Cheap that weekend, good weather",
     );
-    expect(explain({ price: 0.5, weather: 0.5, fit: 1, budget: 0.2, rank: 1, total: 1, fare: 90, high: 12, cost: 700 })).toBe(
+    expect(explain({ price: 0.5, weather: 0.5, fit: 1, budget: 0.2, rank: 1, feature: 1, total: 1, fare: 90, high: 12, cost: 700 })).toBe(
       "Over your safe spend",
     );
   });
@@ -194,5 +197,66 @@ describe("optimize", () => {
   it("returns nothing to place when the wishlist or the windows are empty", () => {
     expect(optimize(base({ wishlist: [] })).trips).toEqual([]);
     expect(optimize(base({ windows: [] })).unplaced).toEqual(["rome", "paris", "lisbon", "dublin"]);
+  });
+});
+
+describe("optimize with a ranked, tiered wishlist", () => {
+  const one = [win("w1", "2027-01-22", "2027-01-24")];
+
+  it("gives a scarce window to the Must over a cheaper Maybe", () => {
+    const wishlist: WishlistItem[] = [
+      { cityId: "paris", rank: 1, tier: "must" },
+      { cityId: "dublin", rank: 2, tier: "maybe" },
+    ];
+    const fareFor: OptimizeInput["fareFor"] = (c) => (c.id === "dublin" ? 20 : 140);
+    const result = optimize(base({ windows: one, wishlist, fareFor }));
+    expect(pairs(result.trips)).toEqual(["w1:paris"]);
+    expect(result.bench).toEqual([{ cityId: "dublin", reason: "outranked" }]);
+  });
+
+  it("lets a much better deal lower down win over a near-equal rank", () => {
+    const wishlist = wish("paris", "dublin");
+    const fareFor: OptimizeInput["fareFor"] = (c) => (c.id === "dublin" ? 15 : 290);
+    const result = optimize(base({ windows: one, wishlist, fareFor, weights: { price: 100, weather: 0 } }));
+    expect(pairs(result.trips)).toEqual(["w1:dublin"]);
+  });
+
+  it("takes any number of cities and benches the rest in rank order", () => {
+    const many: Record<string, City> = {};
+    for (let i = 0; i < 60; i++) many[`c${i}`] = city(`c${i}`, 48 + (i % 6), 2 + (i % 9));
+    const wishlist = Object.keys(many).map((cityId, i): WishlistItem => ({ cityId, rank: i + 1, tier: i < 5 ? "must" : "want" }));
+    const result = optimize(base({ cities: many, wishlist }));
+    expect(result.trips).toHaveLength(4);
+    expect(result.bench).toHaveLength(56);
+    // With equal fares and weather, the four windows go to the top of the list.
+    expect(result.trips.map((t) => t.cityId).sort()).toEqual(["c0", "c1", "c2", "c3"]);
+    expect(result.bench[0].cityId).toBe("c4");
+  });
+
+  it("says why a city is on the bench", () => {
+    const short = [win("w1", "2027-01-22", "2027-01-24"), win("w3", "2027-02-19", "2027-02-21")];
+    const result = optimize(base({ windows: short, wishlist: wish("rome", "paris", "dublin", "lisbon") }));
+    const reason = Object.fromEntries(result.bench.map((b) => [b.cityId, b]));
+    expect(reason.rome).toEqual({ cityId: "rome", reason: "too-short", needs: 4 });
+    expect(reason.lisbon.reason).toBe("too-short");
+    expect(benchText(reason.rome)).toBe("Needs 4 days, and no free window is that long.");
+    expect(optimize(base({ windows: [] })).bench.every((b) => b.reason === "no-windows")).toBe(true);
+  });
+
+  it("respects a city's minimum stay from the knowledge base", () => {
+    const slow = { ...cities, paris: { ...cities.paris, minStay: 4 } };
+    const result = optimize(base({ cities: slow, wishlist: wish("paris") }));
+    expect(["w2", "w4"]).toContain(result.trips[0].windowId);
+    expect(daysNeeded(london, slow.paris)).toBe(4);
+    const none = optimize(base({ cities: slow, wishlist: wish("paris"), windows: one }));
+    expect(none.bench).toEqual([{ cityId: "paris", reason: "too-short", needs: 4 }]);
+  });
+
+  it("uses weather comfort when it is given", () => {
+    const weatherFor: OptimizeInput["weatherFor"] = (c, w) => (c.id === "paris" && w.id === "w3" ? 1 : 0.1);
+    const { trips, parts } = optimize(base({ wishlist: wish("paris"), weatherFor, weights: { price: 0, weather: 100 } }));
+    expect(pairs(trips)).toEqual(["w3:paris"]);
+    expect(parts.w3.weather).toBe(1);
+    expect(parts.w3.total).toBeCloseTo(parts.w3.feature * parts.w3.rank, 10);
   });
 });

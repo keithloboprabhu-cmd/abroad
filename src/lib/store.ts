@@ -5,6 +5,7 @@
  * shapes match the Postgres tables so swapping in Supabase later only changes
  * where it loads from and saves to.
  */
+import { addWish, moveWithinTier, orderWishlist, removeWish, reorderTier, setTier } from "./wishlist";
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { CITIES } from "@/data/cities";
@@ -25,6 +26,7 @@ import type {
   Trip,
   TripStatus,
   WishlistItem,
+  WishTier,
 } from "./model";
 import { fitScore, DEFAULT_WEIGHTS, type Weights } from "./optimizer/score";
 import { replan } from "./plan";
@@ -84,8 +86,15 @@ interface Actions {
   removeWindow: (id: string) => void;
   acceptSuggestion: (s: Suggestion) => void;
 
+  /** Adds the city as a Want, or removes it if it is already listed. */
   toggleWish: (cityId: string) => void;
+  addWish: (cityId: string, tier?: WishTier) => void;
+  removeWish: (cityId: string) => void;
+  /** Moves a city one place within its tier. */
   moveWish: (cityId: string, direction: -1 | 1) => void;
+  setWishTier: (cityId: string, tier: WishTier) => void;
+  /** Sets a tier's order after a drag. */
+  reorderWishTier: (tier: WishTier, cityIds: string[]) => void;
 
   /** Runs the optimizer: re-plans every unlocked idea around what is locked, planned or booked. */
   replan: () => void;
@@ -149,7 +158,7 @@ const dropOrphans = (trips: Trip[], windows: TravelWindow[]) => {
   return trips.filter((t) => ids.has(t.windowId));
 };
 
-const rerank = (list: WishlistItem[]) => list.map((w, i) => ({ ...w, rank: i + 1 }));
+const rerank = orderWishlist;
 
 export const useSemester = create<State & Actions>()(
   persist(
@@ -251,28 +260,20 @@ export const useSemester = create<State & Actions>()(
           return { windows: retype(windows, s.events) };
         }),
 
-      toggleWish: (cityId) =>
-        set((s) => {
-          const has = s.wishlist.some((w) => w.cityId === cityId);
-          if (has) {
-            return {
-              wishlist: rerank(s.wishlist.filter((w) => w.cityId !== cityId)),
-              trips: s.trips.filter((t) => t.cityId !== cityId || t.status !== "idea"),
-            };
-          }
-          if (!CITIES[cityId] || cityId === s.semester?.cityId) return s;
-          return { wishlist: rerank([...s.wishlist, { cityId, rank: 0 }]) };
-        }),
+      toggleWish: (cityId) => (get().wishlist.some((w) => w.cityId === cityId) ? get().removeWish(cityId) : get().addWish(cityId)),
 
-      moveWish: (cityId, direction) =>
-        set((s) => {
-          const list = [...s.wishlist].sort((a, b) => a.rank - b.rank);
-          const i = list.findIndex((w) => w.cityId === cityId);
-          const j = i + direction;
-          if (i < 0 || j < 0 || j >= list.length) return s;
-          [list[i], list[j]] = [list[j], list[i]];
-          return { wishlist: rerank(list) };
-        }),
+      addWish: (cityId, tier = "want") =>
+        set((s) => (!CITIES[cityId] || cityId === s.semester?.cityId ? s : { wishlist: addWish(s.wishlist, cityId, tier) })),
+
+      removeWish: (cityId) =>
+        set((s) => ({
+          wishlist: removeWish(s.wishlist, cityId),
+          trips: s.trips.filter((t) => t.cityId !== cityId || t.status !== "idea"),
+        })),
+
+      moveWish: (cityId, direction) => set((s) => ({ wishlist: moveWithinTier(s.wishlist, cityId, direction) })),
+      setWishTier: (cityId, tier) => set((s) => ({ wishlist: setTier(s.wishlist, cityId, tier) })),
+      reorderWishTier: (tier, cityIds) => set((s) => ({ wishlist: reorderTier(s.wishlist, tier, cityIds) })),
 
       replan: () =>
         set((s) => {
@@ -323,7 +324,7 @@ export const useSemester = create<State & Actions>()(
           // The city can only be in one place: drop any other draft of it.
           const trips = s.trips.filter((t) => t.windowId !== windowId && !(t.cityId === cityId && t.status === "idea"));
           trips.push({ id: `${windowId}:${cityId}`, windowId, cityId, status: current?.status ?? "idea", locked: true });
-          const wishlist = s.wishlist.some((w) => w.cityId === cityId) ? s.wishlist : rerank([...s.wishlist, { cityId, rank: 0 }]);
+          const wishlist = s.wishlist.some((w) => w.cityId === cityId) ? s.wishlist : addWish(s.wishlist, cityId, "want");
           return { trips, wishlist, skipped: s.skipped.filter((id) => id !== windowId) };
         }),
 

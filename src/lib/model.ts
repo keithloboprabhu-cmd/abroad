@@ -24,6 +24,22 @@ export interface City {
   costLevel: 1 | 2 | 3;
   /** Average daily high in °C for each month, January first. */
   highs: number[];
+  /** Rainy days (1 mm or more) for each month, when climate data is in. */
+  rainDays?: number[];
+  /** Grouping used when browsing the catalog, e.g. "Italy" or "Asia". */
+  region?: string;
+  /** Other names people search by: "Firenze", "Praha". */
+  aliases?: string[];
+  /** Where the city's guide stands in the knowledge base. */
+  kbStatus?: "stub" | "auto_researched" | "verified" | "needs_review";
+  /** 1 (cheapest) to 5, from the knowledge base. */
+  budgetTier?: number;
+  /** Fewest days worth giving the city. */
+  minStay?: number;
+  /** Months 1 to 12 that are best, and ones to avoid or take care in. */
+  bestMonths?: number[];
+  avoidMonths?: number[];
+  tags?: string[];
 }
 
 export interface Semester {
@@ -68,13 +84,22 @@ export interface TravelWindow {
   source: "user" | "suggested";
 }
 
+/** How much you want to go. Rank runs through Must, then Want, then Maybe. */
+export type WishTier = "must" | "want" | "maybe";
+
+export const WISH_TIERS: WishTier[] = ["must", "want", "maybe"];
+
 export interface WishlistItem {
   cityId: string;
-  /** 1 = most wanted. */
+  /** 1 = most wanted, counted across all tiers. */
   rank: number;
+  /** Saves from before tiers existed have none and count as Must. */
+  tier?: WishTier;
   /** Optional pin: a fixed window and/or the reason for it. */
   pin?: { windowId?: string; reason?: string };
 }
+
+export const tierOf = (w: Pick<WishlistItem, "tier">): WishTier => w.tier ?? "must";
 
 export type TripStatus = "idea" | "planned" | "booked" | "done";
 

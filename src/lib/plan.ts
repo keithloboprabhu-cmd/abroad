@@ -6,7 +6,7 @@
 import { CITIES } from "@/data/cities";
 import { lodgingFor } from "@/data/places";
 import { RATES } from "@/data/rates";
-import { sampleFareIndex, sampleHigh } from "@/data/sample";
+import { sampleFareIndex, sampleHigh, weatherComfort } from "@/data/sample";
 import { convert, summarize, type BudgetSummary } from "./budget";
 import type { FareIndex } from "./fares";
 import type { Budget, City, Expense, FareQuote, ISODate, Semester, TravelWindow, Trip, WishlistItem } from "./model";
@@ -102,6 +102,7 @@ function optimizeInput(s: PlanState, ctx: PlanContext, trips: Trip[]) {
     weights: s.weights,
     fareFor: ctx.fareFor,
     highFor: ctx.highFor,
+    weatherFor: weatherComfort,
     costFor: (city: City, w: TravelWindow) => ctx.costFor(city, w).total,
     safeSpend: ctx.safeSpendEur,
     today: ctx.today,

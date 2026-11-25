@@ -29,7 +29,7 @@ export function isFar(home: City, city: City): boolean {
 
 /** Shortest window a city should get from this home base. */
 export function minDaysFor(home: City, city: City): number {
-  return isFar(home, city) ? 4 : 2;
+  return Math.max(isFar(home, city) ? 4 : 2, city.minStay ?? 1);
 }
 
 /**
