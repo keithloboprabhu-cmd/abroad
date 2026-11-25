@@ -167,3 +167,27 @@ export interface Budget {
   currency: string;
   fixed: FixedCost[];
 }
+
+/**
+ * A friend abroad. A "ghost" friend is one you typed in yourself; linked
+ * accounts come later. Only cities are ever stored, never a live location.
+ */
+export interface Friend {
+  id: string;
+  name: string;
+  /** Where they are studying this semester. */
+  programCityId: string;
+  /** They have said you can stay with them in their program city. */
+  canHost: boolean;
+}
+
+/** A stretch when a friend is somewhere other than their program city. */
+export interface FriendPresence {
+  id: string;
+  friendId: string;
+  cityId: string;
+  start: ISODate;
+  end: ISODate;
+  /** They can put you up there (a rented flat with a spare couch, say). */
+  canHost: boolean;
+}
