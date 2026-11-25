@@ -19,6 +19,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Deno code, checked by Supabase's own tooling.
+    "supabase/functions/**",
   ]),
 ]);
 
