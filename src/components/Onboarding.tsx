@@ -158,7 +158,7 @@ function Flow() {
           .filter((c) => c.length === 3),
       });
     }
-    if (step === 2) store.buildDraft();
+    if (step === 2) store.replan();
     if (step === 3) {
       router.push("/");
       return;

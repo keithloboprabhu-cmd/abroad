@@ -46,7 +46,8 @@ test("onboarding takes a new student from home base to a drafted map", async ({ 
   await expect(page.getByRole("heading", { name: "Your first draft" })).toBeVisible();
   const draft = page.getByRole("list", { name: "Draft plan by window" }).getByRole("listitem");
   await expect(draft.filter({ hasText: "Mar 12–15" })).toContainText("Rome");
-  await expect(draft.filter({ hasText: "Jan 15–17" })).toContainText("Paris");
+  await expect(draft.filter({ hasText: "Paris" })).toHaveCount(1);
+  await expect(draft.filter({ hasText: "Dublin" })).toHaveCount(1);
   await page.getByRole("button", { name: "Open my map" }).click();
 
   // The map shows the plan on the departure board, and it survives a reload.
@@ -56,25 +57,120 @@ test("onboarding takes a new student from home base to a drafted map", async ({ 
   await expect(page.getByRole("button", { name: /Rome, \d+ euros.*Idea$/ })).toBeVisible();
 });
 
-test("the demo semester can be explored and a trip moved along", async ({ page }) => {
+test("the demo board can be explored, locked and re-planned", async ({ page }) => {
   await page.goto("/onboarding");
   await page.getByRole("button", { name: "Try the demo" }).click();
   await expect(page).toHaveURL(/\/$/);
 
-  const rows = page.getByRole("button", { name: /euros, high of/ });
-  await expect(rows).toHaveCount(7);
+  // Seven windows, each with a trip.
+  await expect(page.getByRole("button", { name: /euros, high of/ })).toHaveCount(7);
 
-  await page.getByRole("button", { name: /Rome, \d+ euros/ }).click();
-  await expect(page.getByText(/Rome's €\d+ on March 12\. Plan it\?/)).toBeVisible();
-  await page.getByRole("button", { name: "Plan it" }).click();
-  await expect(page.getByRole("button", { name: /Rome, \d+ euros.*Planned$/ })).toBeVisible();
-  await expect(page.getByText("Rome's planned for March 12. Booked yet?")).toBeVisible();
+  // Selecting a row explains the pick and offers the trip.
+  const paris = page.getByRole("button", { name: /Paris, \d+ euros/ });
+  await paris.click();
+  await expect(page.getByText(/^Paris, Apr 16–18, €\d+$/)).toBeVisible();
+  await expect(page.getByRole("link", { name: "Open trip" })).toBeVisible();
+
+  // A locked idea stays put when the semester is re-planned.
+  await page.getByRole("button", { name: "Lock this pick" }).click();
+  await expect(page.getByRole("button", { name: /Paris, \d+ euros.*Idea, locked$/ })).toBeVisible();
+  await page.getByRole("button", { name: "Re-plan" }).click();
+  await expect(page.getByRole("button", { name: /^April 16 to 18, Paris, .*locked$/ })).toBeVisible();
+  // Booked and planned trips never move either.
+  await expect(page.getByRole("button", { name: /^February 5 to 7, Dublin, .*Booked/ })).toBeVisible();
+  await expect(page.getByRole("button", { name: /^February 19 to 22, Amsterdam, .*Planned/ })).toBeVisible();
+
+  // Removing an idea leaves the window open.
+  await page.getByRole("button", { name: /^April 9 to 12, / }).click();
+  await page.getByRole("button", { name: /^Remove .* from this window$/ }).click();
+  await expect(page.getByRole("button", { name: "April 9 to 12, open window" })).toBeVisible();
 
   // The timeline hops between windows from the keyboard.
   const timeline = page.getByRole("slider", { name: "Semester timeline" });
   await timeline.press("Home");
   await timeline.press("ArrowRight");
   await expect(timeline).toHaveAttribute("aria-valuetext", "Jan 22–24, Edinburgh");
+});
+
+test("one trip can be planned end to end", async ({ page }) => {
+  await page.goto("/onboarding");
+  await page.getByRole("button", { name: "Try the demo" }).click();
+  await page.getByRole("button", { name: /^March 12 to 15, / }).click();
+  await page.getByRole("link", { name: "Open trip" }).click();
+  await expect(page).toHaveURL(/\/trip\?w=w4$/);
+
+  // Change the destination to Rome from the list (it may already be Rome).
+  await page.getByRole("button", { name: "Change city" }).click();
+  await page.locator(".picker-list").getByRole("button", { name: /^Rome/ }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Rome, Mar 12–15");
+  const ticket = page.getByRole("region", { name: "Trip to Rome" });
+  await expect(ticket).toContainText("LON");
+  await expect(ticket).toContainText("ROM");
+  await expect(ticket).toContainText(/€\d+/);
+
+  // Flights: a price calendar with dated fares, and deep links carrying the route and dates.
+  const flights = page.getByRole("region", { name: "Flights" });
+  await expect(flights.getByRole("list", { name: "Cheapest fare by departure day" }).getByRole("listitem")).toHaveCount(7);
+  await expect(flights.getByText(/fetched Nov 22/)).toBeVisible();
+  await expect(flights.getByRole("link", { name: /Google Flights/ })).toHaveAttribute("href", /London.*Rome.*2027-03-12.*2027-03-15/);
+  await expect(flights.getByRole("link", { name: /Aviasales/ })).toHaveAttribute("href", /LON1203ROM1503/);
+
+  // Stay: pick a neighborhood; the cost follows it.
+  const stay = page.getByRole("region", { name: "Where to stay" });
+  const cost = page.getByRole("region", { name: "What it costs" });
+  await stay.getByRole("radio", { name: /Termini/ }).click();
+  await expect(cost.getByText("€78")).toBeVisible(); // 3 nights at €26
+  await stay.getByRole("radio", { name: /Monti/ }).click();
+  await expect(cost.getByText("€102")).toBeVisible(); // 3 nights at €34
+  await expect(stay.getByRole("link", { name: /Booking/ })).toHaveAttribute("href", /checkin=2027-03-12&checkout=2027-03-15/);
+
+  // Itinerary: a first pass across the days, with travel times between stops.
+  const days = page.getByRole("region", { name: "Day by day" });
+  await days.getByRole("button", { name: "Plan my days" }).click();
+  await expect(days.getByText("Colosseum", { exact: true })).toBeVisible();
+  await expect(days.getByText(/min (walk|by transit)/).first()).toBeVisible();
+  await days.getByRole("button", { name: "Remove Trevi Fountain" }).click();
+  await expect(days.getByRole("button", { name: "Add Trevi Fountain" })).toBeVisible();
+
+  // The budget check, then book it.
+  await expect(cost.getByText(/safe spend of \$[\d,]+ per weekend/)).toBeVisible();
+  await page.getByRole("radio", { name: "Booked" }).click();
+  await expect(ticket).toContainText("Booked");
+
+  // Back on the map the board shows Rome booked, and the plan survives a reload.
+  await page.getByRole("navigation", { name: "Screens" }).getByRole("link", { name: "Map" }).click();
+  await expect(page.getByRole("button", { name: /^March 12 to 15, Rome, .*Booked/ })).toBeVisible();
+  await page.goto("/trip?w=w4");
+  await expect(page.getByRole("region", { name: "Day by day" }).getByText("Colosseum", { exact: true })).toBeVisible();
+});
+
+test("the budget turns spending into a safe spend per weekend", async ({ page }) => {
+  await page.goto("/onboarding");
+  await page.getByRole("button", { name: "Try the demo" }).click();
+  await page.getByRole("link", { name: "Budget" }).click();
+  await expect(page.getByRole("heading", { name: "Budget", level: 1 })).toBeVisible();
+
+  const safe = page.locator(".tile-hero dd");
+  const before = await safe.innerText();
+  expect(before).toMatch(/^\$[\d,]+$/);
+
+  // Logging an expense in another currency lowers what is left.
+  const expenses = page.getByRole("region", { name: "Expenses" });
+  await expenses.getByLabel("Amount").fill("200");
+  await expenses.getByLabel("Currency").selectOption("EUR");
+  await expenses.getByRole("radio", { name: "Fun" }).click();
+  await expenses.getByLabel("Note (optional)").fill("Concert");
+  await expenses.getByRole("button", { name: "Log expense" }).click();
+  await expect(expenses.getByText("Concert")).toBeVisible();
+  await expect(expenses.getByText("$216")).toBeVisible(); // €200 at the sample rate
+  await expect(safe).not.toHaveText(before);
+
+  // An empty amount is refused with a plain instruction.
+  await expenses.getByRole("button", { name: "Log expense" }).click();
+  await expect(expenses.getByText("Add an amount above zero.")).toBeVisible();
+
+  // The chart has a text alternative.
+  await expect(page.getByRole("img", { name: /Money left over the semester/ })).toBeVisible();
 });
 
 test("the schedule suggests long weekends and flags exam clashes", async ({ page }) => {

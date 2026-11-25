@@ -157,6 +157,17 @@
   color: var(--ink);
 }
 
+/* A fare beside the name while comparing prices. */
+.globe-label-price {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-weight: var(--fw-strong);
+  color: var(--ink);
+}
+
+.globe-label[data-selected] .globe-label-price {
+  color: var(--paper);
+}
+
 /* What the selected trip is: "Idea", "Planned", "Booked" or "Done". */
 .globe-label-status {
   padding-left: 7px;

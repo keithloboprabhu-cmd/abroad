@@ -60,21 +60,25 @@ function ThemeToggle() {
 interface Props {
   /** Home city for the clock. Leave out before a home base is chosen. */
   clock?: { city: string; timeZone: string };
-  /** One optional link, e.g. to the schedule or back to the map. */
-  link?: { href: string; label: string };
+  /** Links to the other screens. */
+  links?: { href: string; label: string }[];
 }
 
-export const TopBar = forwardRef<HTMLElement, Props>(function TopBar({ clock, link }, ref) {
+export const TopBar = forwardRef<HTMLElement, Props>(function TopBar({ clock, links = [] }, ref) {
   return (
-    <header ref={ref} className="topbar">
+    <header ref={ref} className="topbar" data-links={links.length}>
       <Link href="/" className="logo-link" aria-label="Abroad! home">
         <Logo />
       </Link>
       <div className="topbar-side">
-        {link && (
-          <Link href={link.href} className="topbar-link">
-            {link.label}
-          </Link>
+        {links.length > 0 && (
+          <nav className="topbar-nav" aria-label="Screens">
+            {links.map((l) => (
+              <Link key={l.href} href={l.href} className="topbar-link">
+                {l.label}
+              </Link>
+            ))}
+          </nav>
         )}
         {clock && <HomeClock city={clock.city} timeZone={clock.timeZone} />}
         <ThemeToggle />

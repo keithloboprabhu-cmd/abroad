@@ -6,10 +6,12 @@ import { useRouter } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { motion as motionTokens } from "@/design/tokens";
 import { CITIES } from "@/data/cities";
-import { faresFetchedAt, sampleFare, sampleHigh } from "@/data/sample";
+import { faresFetchedAt } from "@/data/sample";
 import { midpoint } from "@/globe/geo";
-import { addDays, boardDate, dayOfMonth, diffDays, formatLong } from "@/lib/dates";
-import type { City, Trip, TripStatus } from "@/lib/model";
+import { addDays, boardDate, dayOfMonth, diffDays, formatLong, formatRange } from "@/lib/dates";
+import type { City } from "@/lib/model";
+import { explain } from "@/lib/optimizer/score";
+import type { PlanContext } from "@/lib/plan";
 import { useSemester } from "@/lib/store";
 import { useTheme } from "@/lib/theme";
 import { sortWindows } from "@/lib/windows";
@@ -20,52 +22,31 @@ import { Scrubber, type ScrubStop } from "./Scrubber";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { useInsets } from "./useInsets";
+import { usePlan } from "./usePlan";
 import "./app.css";
 import "./ui.css";
 
-const NEXT_STATUS: Record<TripStatus, TripStatus | null> = {
-  idea: "planned",
-  planned: "booked",
-  booked: "done",
-  done: null,
-};
+const LINKS = [
+  { href: "/schedule", label: "Schedule" },
+  { href: "/budget", label: "Budget" },
+];
 
-const ACTION_LABEL: Record<TripStatus, string | null> = {
-  idea: "Plan it",
-  planned: "Mark booked",
-  booked: "Add sticker",
-  done: null,
-};
-
-function nudgeText(trip: Trip, city: City, fare: number, start: string): string {
-  const when = formatLong(start);
-  switch (trip.status) {
-    case "idea":
-      return `${city.name}'s €${fare} on ${when}. Plan it?`;
-    case "planned":
-      return `${city.name}'s planned for ${when}. Booked yet?`;
-    case "booked":
-      return `${city.name}'s booked for ${when}. Been and back?`;
-    case "done":
-      return `${city.name}'s in your sticker book.`;
-  }
-}
-
-function SemesterMap({ home }: { home: City }) {
+function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
   const reducedMotion = useReducedMotion() ?? false;
   const theme = useTheme((s) => s.theme);
-  const semester = useSemester((s) => s.semester)!;
-  const windows = useSemester((s) => s.windows);
-  const trips = useSemester((s) => s.trips);
-  const wishlist = useSemester((s) => s.wishlist);
-  const setTripStatus = useSemester((s) => s.setTripStatus);
-  const shuffleIdeas = useSemester((s) => s.shuffleIdeas);
+  const { state, parts } = usePlan();
+  const { windows, trips, wishlist, skipped, weights } = state;
+  const semester = state.semester!;
+  const store = useSemester();
 
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [focus, setFocus] = useState<{ lat: number; lon: number; key: number } | null>(null);
   const [live, setLive] = useState(false);
   const [boardOpen, setBoardOpen] = useState(false);
   const [scrubDay, setScrubDay] = useState(semester.start);
+  /** Set while choosing where to move a trip: the window it is leaving. */
+  const [movingFrom, setMovingFrom] = useState<string | null>(null);
+  const [notice, setNotice] = useState<string | null>(null);
 
   const bar = useRef<HTMLElement>(null);
   const dock = useRef<HTMLDivElement>(null);
@@ -77,23 +58,21 @@ function SemesterMap({ home }: { home: City }) {
 
   const rows: BoardRow[] = useMemo(
     () =>
-      sorted.flatMap((w) => {
+      sorted.map((w) => {
         const t = tripByWindow.get(w.id);
-        const city = t && CITIES[t.cityId];
-        if (!t || !city) return [];
-        return [
-          {
-            windowId: w.id,
-            date: boardDate(w.start, w.end),
-            dateSpoken: `${formatLong(w.start)} to ${dayOfMonth(w.end)}`,
-            city: city.name,
-            fare: sampleFare(home, city, w),
-            high: sampleHigh(city, w),
-            status: t.status,
-          },
-        ];
+        const city = t ? CITIES[t.cityId] : null;
+        return {
+          windowId: w.id,
+          date: boardDate(w.start, w.end),
+          dateSpoken: `${formatLong(w.start)} to ${dayOfMonth(w.end)}`,
+          city: city?.name ?? null,
+          fare: city ? ctx.fareFor(city, w) : null,
+          high: city ? ctx.highFor(city, w) : null,
+          status: t && city ? t.status : "open",
+          locked: Boolean(t && (t.locked || t.status === "planned" || t.status === "booked")),
+        };
       }),
-    [sorted, tripByWindow, home],
+    [sorted, tripByWindow, ctx],
   );
 
   const stops: ScrubStop[] = useMemo(
@@ -101,21 +80,31 @@ function SemesterMap({ home }: { home: City }) {
     [sorted, tripByWindow],
   );
 
+  const selectedWindow = sorted.find((w) => w.id === selectedId) ?? null;
+  const selected = selectedId ? (tripByWindow.get(selectedId) ?? null) : null;
+  const selectedCity = selected ? CITIES[selected.cityId] : null;
+  const openSelected = Boolean(selectedWindow && !selected);
+
+  // An open window lights up the wishlist by price, so the cheap picks stand out.
   const globe = useMemo(
-    () => buildGlobe({ home, trips, selectedWindowId: selectedId }),
-    [home, trips, selectedId],
+    () =>
+      buildGlobe({
+        home,
+        trips,
+        wishlist: openSelected ? wishlist : [],
+        selectedWindowId: selectedId,
+        fareOf: openSelected && selectedWindow ? (c) => ctx.fareFor(c, selectedWindow) : undefined,
+      }),
+    [home, trips, wishlist, selectedId, openSelected, selectedWindow, ctx],
   );
   // Frame on the trips, not on which one is selected, so selecting never re-zooms.
   const overview = useMemo(() => buildGlobe({ home, trips }).overview, [home, trips]);
 
-  const selected = trips.find((t) => t.windowId === selectedId) ?? null;
-  const selectedWindow = sorted.find((w) => w.id === selectedId) ?? null;
-  const selectedCity = selected ? CITIES[selected.cityId] : null;
-
-  /** Point the globe at a trip (or back at everything) without touching the scrubber. */
+  /** Point the globe at a window's trip (or back at everything) without touching the scrubber. */
   const show = useCallback(
     (windowId: string | null) => {
       setSelectedId(windowId);
+      setNotice(null);
       const trip = trips.find((t) => t.windowId === windowId);
       const city = trip && CITIES[trip.cityId];
       const target = city ? midpoint(home.lat, home.lon, city.lat, city.lon) : { lat: overview.lat, lon: overview.lon };
@@ -134,10 +123,26 @@ function SemesterMap({ home }: { home: City }) {
     [show, sorted],
   );
 
+  const onRow = (windowId: string) => {
+    if (movingFrom) {
+      if (windowId !== movingFrom) {
+        const city = CITIES[tripByWindow.get(movingFrom)?.cityId ?? ""];
+        const ok = store.moveTrip(movingFrom, windowId);
+        setMovingFrom(null);
+        if (ok) select(windowId);
+        else setNotice(`That swap does not fit. ${city?.name ?? "A far city"} or the trip it would swap with needs 4 days or more.`);
+      } else {
+        setMovingFrom(null);
+      }
+      return;
+    }
+    select(windowId === selectedId ? null : windowId);
+  };
+
   const onScrub = (day: string) => {
     setScrubDay(day);
     const w = sorted.find((x) => x.start <= day && day <= x.end);
-    const target = w && tripByWindow.has(w.id) ? w.id : null;
+    const target = w?.id ?? null;
     if (target !== selectedId) {
       show(target);
       navigator.vibrate?.(6);
@@ -146,15 +151,14 @@ function SemesterMap({ home }: { home: City }) {
 
   const selectCity = (cityId: string) => {
     if (cityId === home.id) return select(null);
+    // With an open window selected, tapping a city puts it there.
+    if (openSelected && selectedWindow) {
+      store.setDestination(selectedWindow.id, cityId);
+      navigator.vibrate?.(10);
+      return;
+    }
     const trip = trips.find((t) => t.cityId === cityId);
     if (trip) select(trip.windowId === selectedId ? null : trip.windowId);
-  };
-
-  const advance = () => {
-    const next = selected && NEXT_STATUS[selected.status];
-    if (!selected || !next) return;
-    setTripStatus(selected.windowId, next);
-    navigator.vibrate?.(next === "done" ? [10, 40, 18] : 10);
   };
 
   // Let the globe arrive first, then flip the board in.
@@ -166,16 +170,31 @@ function SemesterMap({ home }: { home: City }) {
     new Date(`${faresFetchedAt}T00:00:00Z`),
   );
   const spring = reducedMotion ? motionTokens.fade : motionTokens.spring.bouncy;
-  const action = selected ? ACTION_LABEL[selected.status] : null;
 
-  let nudge: string;
-  if (selected && selectedCity && selectedWindow) {
-    nudge = nudgeText(selected, selectedCity, sampleFare(home, selectedCity, selectedWindow), selectedWindow.start);
+  // What the card above the board says about the current selection.
+  let text: string;
+  let detail: string | null = null;
+  if (movingFrom) {
+    text = `Tap the window to move ${CITIES[tripByWindow.get(movingFrom)?.cityId ?? ""]?.name ?? "this trip"} to.`;
+  } else if (notice) {
+    text = notice;
+  } else if (selected && selectedCity && selectedWindow) {
+    const fare = ctx.fareFor(selectedCity, selectedWindow);
+    text = `${selectedCity.name}, ${formatRange(selectedWindow.start, selectedWindow.end)}${fare !== null ? `, €${fare}` : ""}`;
+    detail = parts[selectedWindow.id] ? `${explain(parts[selectedWindow.id])}.` : null;
+  } else if (selectedWindow) {
+    text = `${formatRange(selectedWindow.start, selectedWindow.end)} is open.`;
+    detail = skipped.includes(selectedWindow.id)
+      ? "You are keeping it free. Tap a city to fill it."
+      : "Tap a glowing city to go there. Brighter is cheaper.";
+  } else if (windows.length === 0) {
+    text = "No free windows yet.";
   } else if (trips.length === 0) {
-    nudge = windows.length === 0 ? "No free windows yet." : wishlist.length === 0 ? "No wishlist yet." : "No trips drafted yet.";
+    text = wishlist.length === 0 ? "No wishlist yet." : "Nothing planned yet. Press Re-plan.";
   } else {
-    nudge = "Tap a departure, or drag the timeline.";
+    text = "Tap a departure, or drag the timeline.";
   }
+  const tripStarted = selected?.status === "idea";
 
   return (
     <main className="app">
@@ -194,32 +213,93 @@ function SemesterMap({ home }: { home: City }) {
         onReady={onReady}
       />
 
-      <TopBar ref={bar} clock={{ city: home.name, timeZone: home.tz }} link={{ href: "/schedule", label: "Schedule" }} />
+      <TopBar ref={bar} clock={{ city: home.name, timeZone: home.tz }} links={LINKS} />
 
       <div ref={dock} className="dock">
         <div className="nudge-slot" aria-live="polite">
           <AnimatePresence mode="popLayout" initial={false}>
             <motion.div
-              key={selected ? `${selected.windowId}-${selected.cityId}-${selected.status}` : "hint"}
+              key={`${movingFrom ?? ""}|${notice ?? ""}|${selectedId ?? "hint"}|${selected?.cityId ?? ""}|${selected?.locked ? "l" : ""}`}
               className="nudge"
+              data-tall={Boolean(selectedWindow && !movingFrom) || undefined}
               initial={reducedMotion ? { opacity: 0 } : { opacity: 0, y: 14, scale: 0.96 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, transition: { duration: 0.1 } }}
               transition={spring}
             >
-              <p className="nudge-text">{nudge}</p>
-              {action && (
-                <motion.button
-                  type="button"
-                  className="nudge-action"
-                  whileTap={reducedMotion ? undefined : { scale: 0.94 }}
-                  transition={motionTokens.spring.snappy}
-                  onClick={advance}
-                >
-                  {action}
-                </motion.button>
+              <div className="nudge-main">
+                <p className="nudge-text">{text}</p>
+                {detail && <p className="nudge-detail">{detail}</p>}
+              </div>
+
+              {movingFrom && (
+                <button type="button" className="btn btn-quiet btn-small" onClick={() => setMovingFrom(null)}>
+                  Cancel
+                </button>
               )}
-              {trips.length === 0 && (
+
+              {!movingFrom && selectedWindow && (
+                <div className="nudge-actions">
+                  {selected && (
+                    <>
+                      {tripStarted && (
+                        <button
+                          type="button"
+                          className="icon-btn"
+                          aria-pressed={Boolean(selected.locked)}
+                          aria-label={selected.locked ? "Unlock this pick" : "Lock this pick"}
+                          title={selected.locked ? "Unlock: let the planner move it" : "Lock: keep it here when re-planning"}
+                          onClick={() => store.toggleLock(selectedWindow.id)}
+                        >
+                          <svg viewBox="0 0 12 14" width="14" height="16" aria-hidden="true">
+                            <path
+                              d={selected.locked ? "M3.4 6V4.2a2.6 2.6 0 0 1 5.2 0V6" : "M3.4 6V4.2a2.6 2.6 0 0 1 5-1"}
+                              fill="none"
+                              stroke="currentColor"
+                              strokeWidth="1.8"
+                              strokeLinecap="round"
+                            />
+                            <rect x="1.5" y="6" width="9" height="7" rx="2" fill="currentColor" />
+                          </svg>
+                        </button>
+                      )}
+                      <button type="button" className="icon-btn" aria-label="Move to another window" title="Move to another window" onClick={() => setMovingFrom(selectedWindow.id)}>
+                        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+                          <path d="M8 2v12M4.5 5.5 8 2l3.5 3.5M4.5 10.5 8 14l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
+                      </button>
+                      {selected.status === "idea" && (
+                        <button
+                          type="button"
+                          className="icon-btn"
+                          aria-label={`Remove ${selectedCity?.name} from this window`}
+                          title="Remove and keep the window open"
+                          onClick={() => store.removeTrip(selectedWindow.id)}
+                        >
+                          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+                            <path d="m4 4 8 8M12 4l-8 8" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+                          </svg>
+                        </button>
+                      )}
+                    </>
+                  )}
+                  {!selected && skipped.includes(selectedWindow.id) && (
+                    <button type="button" className="btn btn-quiet btn-small" onClick={() => store.reopenWindow(selectedWindow.id)}>
+                      Let the planner fill it
+                    </button>
+                  )}
+                  <Link href={`/trip?w=${selectedWindow.id}`} className="nudge-action">
+                    {selected ? "Open trip" : "Pick a city"}
+                  </Link>
+                </div>
+              )}
+
+              {!selectedWindow && !movingFrom && windows.length === 0 && (
+                <Link href="/schedule" className="nudge-action">
+                  Add windows
+                </Link>
+              )}
+              {!selectedWindow && !movingFrom && windows.length > 0 && wishlist.length === 0 && (
                 <Link href="/onboarding" className="nudge-action">
                   Set up
                 </Link>
@@ -235,15 +315,17 @@ function SemesterMap({ home }: { home: City }) {
         <DepartureBoard
           rows={rows}
           from={home.name}
-          selectedId={selectedId}
+          selectedId={movingFrom ?? selectedId}
           live={live}
           fetchedLabel={fetched}
-          canShuffle={trips.filter((t) => t.status === "idea").length > 1}
-          open={boardOpen}
+          weights={weights}
+          open={boardOpen || Boolean(movingFrom)}
           onToggle={() => setBoardOpen((o) => !o)}
-          onSelect={(id) => select(id === selectedId ? null : id)}
-          onShuffle={() => {
-            shuffleIdeas();
+          onSelect={onRow}
+          onWeights={store.setWeights}
+          onReplan={() => {
+            store.replan();
+            setMovingFrom(null);
             show(null);
             navigator.vibrate?.(8);
           }}
@@ -257,12 +339,11 @@ function SemesterMap({ home }: { home: City }) {
 export function MapScreen() {
   const ready = useAppReady();
   const router = useRouter();
-  const semester = useSemester((s) => s.semester);
-  const home = semester ? CITIES[semester.cityId] : null;
+  const { ctx } = usePlan();
 
   useEffect(() => {
-    if (ready && !home) router.replace("/onboarding");
-  }, [ready, home, router]);
+    if (ready && !ctx) router.replace("/onboarding");
+  }, [ready, ctx, router]);
 
-  return ready && home ? <SemesterMap home={home} /> : <main className="app" aria-busy="true" />;
+  return ready && ctx ? <SemesterMap home={ctx.home} ctx={ctx} /> : <main className="app" aria-busy="true" />;
 }

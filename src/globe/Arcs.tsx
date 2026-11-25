@@ -24,13 +24,13 @@ const SURFACE = 1 + RELIEF + 0.003;
 
 /**
  * Tube radius per state, in globe radii at normal zoom. The more committed
- * the trip, the heavier the line: pencil dots, an inked line, a full ribbon.
+ * the trip, the heavier the line: grey dots, a blue line, a thicker red line.
  * Done trips have no arc at all; the sticker on the city says it.
  */
 const RADIUS: Record<DrawnStatus, number> = {
   idea: 0.0017,
-  planned: 0.0026,
-  booked: 0.0044,
+  planned: 0.0024,
+  booked: 0.004,
 };
 
 /** A great-circle path that lifts off the surface in the middle. */
@@ -80,9 +80,7 @@ function Arc({
     const geometry = new TubeGeometry(curve, segments, radius, 8, false);
     const material = makeMatte({
       color: airmail.blue,
-      colorB: airmail.blue,
-      colorC: airmail.white,
-      mode: RIBBON_MODE[status],
+      mode: status === "idea" ? RIBBON_MODE.idea : RIBBON_MODE.planned,
       baseRadius: radius,
       length: curve.getLength(),
     });
@@ -117,12 +115,7 @@ function Arc({
   useEffect(() => {
     const u = built.material.uniforms;
     const t = arcTokens[theme];
-    if (status === "booked") {
-      u.uColorA.value = vec3FromHex(airmail.red);
-      u.uColorB.value = vec3FromHex(t.line);
-    } else {
-      u.uColorA.value = vec3FromHex(status === "idea" ? t.idea : t.line);
-    }
+    u.uColorA.value = vec3FromHex(status === "idea" ? t.idea : status === "booked" ? t.booked : t.line);
     u.uFade.value = vec3FromHex(t.fade);
     if (built.shadow) {
       built.shadow.material.uniforms.uColorA.value = vec3FromHex(t.shadow);

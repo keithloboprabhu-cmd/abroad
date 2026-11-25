@@ -1,0 +1,444 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import { CITIES } from "@/data/cities";
+import { CURRENCIES, RATES, money, ratesDate } from "@/data/rates";
+import { burnDown, convert, type BurnPoint } from "@/lib/budget";
+import { addDays, dayOfMonth, diffDays, formatLong, formatRange, formatShort, isISODate, month } from "@/lib/dates";
+import type { ExpenseCategory, ISODate } from "@/lib/model";
+import type { PlanContext, PlanState } from "@/lib/plan";
+import { useSemester } from "@/lib/store";
+import { sortWindows } from "@/lib/windows";
+import { TopBar } from "./TopBar";
+import { useAppReady } from "./useAppReady";
+import { usePlan } from "./usePlan";
+import "./app.css";
+import "./ui.css";
+import "./onboarding.css";
+import "./schedule.css";
+import "./trip.css";
+import "./budget.css";
+
+const LINKS = [
+  { href: "/", label: "Map" },
+  { href: "/schedule", label: "Schedule" },
+];
+const CATEGORIES: { id: ExpenseCategory; label: string }[] = [
+  { id: "flights", label: "Flights" },
+  { id: "stay", label: "Stay" },
+  { id: "food", label: "Food" },
+  { id: "fun", label: "Fun" },
+  { id: "transport", label: "Transport" },
+  { id: "other", label: "Other" },
+];
+const CATEGORY_LABEL = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.label])) as Record<ExpenseCategory, string>;
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+function RemoveIcon() {
+  return (
+    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+      <path d="m4 4 8 8M12 4l-8 8" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+/**
+ * Money left over the semester: a stepped line that drops on each day with
+ * spending, against a dashed even-pace line to zero. One series, so no legend;
+ * the pace line and the latest value are labeled directly.
+ */
+function BurnChart({ points, start, end, today, total, currency }: { points: BurnPoint[]; start: ISODate; end: ISODate; today: ISODate; total: number; currency: string }) {
+  const wrap = useRef<HTMLDivElement>(null);
+  const [width, setWidth] = useState(560);
+  const [hover, setHover] = useState<number | null>(null);
+
+  useEffect(() => {
+    const el = wrap.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => setWidth(Math.max(280, el.clientWidth)));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  const H = 220;
+  const pad = { top: 18, right: 14, bottom: 26, left: 52 };
+  const span = Math.max(1, diffDays(start, end));
+  const lows = points.map((p) => p.left);
+  const yMax = Math.max(total, ...lows, 1);
+  const yMin = Math.min(0, ...lows);
+  const x = (d: ISODate) => pad.left + (Math.min(span, Math.max(0, diffDays(start, d))) / span) * (width - pad.left - pad.right);
+  const y = (v: number) => pad.top + ((yMax - v) / (yMax - yMin)) * (H - pad.top - pad.bottom);
+
+  // Stepped path: money stays level until the next day with spending.
+  let path = `M${x(points[0].date)} ${y(total)}V${y(points[0].left)}`;
+  for (let i = 1; i < points.length; i++) path += `H${x(points[i].date)}V${y(points[i].left)}`;
+
+  const last = points[points.length - 1];
+  const months: { day: ISODate; label: string }[] = [];
+  for (let d = start; d <= end; d = addDays(d, 1)) if (dayOfMonth(d) === 1) months.push({ day: d, label: MONTHS[month(d)] });
+  const ticks = [yMax, yMax / 2, 0];
+  const shown = hover !== null ? points[hover] : null;
+  const todayInRange = today >= start && today <= end;
+
+  const nearest = (clientX: number) => {
+    const r = wrap.current!.getBoundingClientRect();
+    const px = clientX - r.left;
+    // The value at a day is the last point on or before it.
+    let best = 0;
+    for (let i = 0; i < points.length; i++) if (x(points[i].date) <= px + 4) best = i;
+    setHover(best);
+  };
+
+  return (
+    <div ref={wrap} className="burn" onPointerMove={(e) => nearest(e.clientX)} onPointerLeave={() => setHover(null)}>
+      <svg width={width} height={H} role="img" aria-label={`Money left over the semester. ${money(last.left, currency)} left as of ${formatLong(last.date)}.`}>
+        {ticks.map((t) => (
+          <g key={t}>
+            <line x1={pad.left} x2={width - pad.right} y1={y(t)} y2={y(t)} className="burn-grid" />
+            <text x={pad.left - 8} y={y(t)} dy="0.32em" textAnchor="end" className="burn-tick">
+              {money(t, currency)}
+            </text>
+          </g>
+        ))}
+        {months.map((m) => (
+          <text key={m.day} x={x(m.day)} y={H - 6} className="burn-tick">
+            {m.label}
+          </text>
+        ))}
+
+        {/* Even pace: spend the same every day and land on zero. */}
+        <line x1={x(start)} y1={y(total)} x2={x(end)} y2={y(0)} className="burn-pace" />
+        <text x={x(end) - 4} y={y(0) - 8} textAnchor="end" className="burn-note">
+          Even pace
+        </text>
+
+        {todayInRange && (
+          <>
+            <line x1={x(today)} x2={x(today)} y1={pad.top - 6} y2={H - pad.bottom} className="burn-today" />
+            <text x={x(today) + 5} y={pad.top + 2} className="burn-note">
+              Today
+            </text>
+          </>
+        )}
+
+        <path d={path} className="burn-line" />
+        <circle cx={x(last.date)} cy={y(last.left)} r="5" className="burn-dot" />
+        {!shown && (
+          <text x={Math.min(x(last.date) + 10, width - pad.right)} y={y(last.left) - 10} textAnchor={x(last.date) > width * 0.7 ? "end" : "start"} className="burn-value">
+            {money(last.left, currency)} left
+          </text>
+        )}
+
+        {shown && (
+          <>
+            <line x1={x(shown.date)} x2={x(shown.date)} y1={pad.top} y2={H - pad.bottom} className="burn-cross" />
+            <circle cx={x(shown.date)} cy={y(shown.left)} r="5" className="burn-dot" />
+          </>
+        )}
+      </svg>
+      {shown && (
+        <div className="burn-tip" style={{ left: Math.min(Math.max(x(shown.date), 70), width - 70), top: y(shown.left) }}>
+          <strong>{money(shown.left, currency)} left</strong>
+          <span className="mono">{formatShort(shown.date)}</span>
+        </div>
+      )}
+      <table className="sr-only">
+        <caption>Money left by day</caption>
+        <tbody>
+          {points.map((p) => (
+            <tr key={p.date}>
+              <th scope="row">{formatLong(p.date)}</th>
+              <td>{money(p.left, currency)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+function Budget({ ctx, state }: { ctx: PlanContext; state: PlanState }) {
+  const store = useSemester();
+  const { budget, expenses, trips } = state;
+  const semester = state.semester!;
+  const s = ctx.summary;
+  const currency = budget.currency;
+
+  const points = useMemo(
+    () => burnDown(s.discretionary, expenses, currency, RATES, semester.start, ctx.today < semester.start ? semester.start : ctx.today > semester.end ? semester.end : ctx.today),
+    [s.discretionary, expenses, currency, semester, ctx.today],
+  );
+  const tripOptions = useMemo(() => {
+    const byWindow = new Map(trips.map((t) => [t.windowId, t]));
+    return sortWindows(state.windows).flatMap((w) => {
+      const t = byWindow.get(w.id);
+      const city = t && CITIES[t.cityId];
+      return city ? [{ id: w.id, label: `${city.name}, ${formatRange(w.start, w.end)}` }] : [];
+    });
+  }, [trips, state.windows]);
+  const tripLabel = Object.fromEntries(tripOptions.map((o) => [o.id, o.label]));
+
+  // Fixed-cost form
+  const [fixedName, setFixedName] = useState("");
+  const [fixedAmount, setFixedAmount] = useState("");
+  const [fixedCurrency, setFixedCurrency] = useState(currency);
+
+  // Expense form
+  const [amount, setAmount] = useState("");
+  const [expCurrency, setExpCurrency] = useState("EUR");
+  const [category, setCategory] = useState<ExpenseCategory>("food");
+  const [date, setDate] = useState(ctx.today);
+  const [windowId, setWindowId] = useState("");
+  const [note, setNote] = useState("");
+  const [error, setError] = useState("");
+
+  const addExpense = (e: React.FormEvent) => {
+    e.preventDefault();
+    const n = Number(amount);
+    if (!amount || !Number.isFinite(n) || n <= 0) return setError("Add an amount above zero.");
+    if (!isISODate(date)) return setError("Add the date you paid.");
+    store.addExpense({ amount: n, currency: expCurrency, category, date, windowId: windowId || undefined, note: note.trim() });
+    setAmount("");
+    setNote("");
+    setError("");
+  };
+
+  return (
+    <main className="page">
+      <TopBar clock={{ city: ctx.home.name, timeZone: ctx.home.tz }} links={LINKS} />
+      <div className="page-body">
+        <header className="page-head">
+          <h1 className="sheet-title">Budget</h1>
+          <p className="sheet-lede">
+            What you have, what is spoken for, and what you can spend on each free weekend.
+            {state.clock && ` The demo treats ${formatLong(state.clock)} as today.`}
+          </p>
+        </header>
+
+        {!ctx.hasBudget ? (
+          <p className="empty budget-empty">No budget yet. Enter your total for the semester below and the numbers fill in.</p>
+        ) : (
+          <>
+            <dl className="tiles">
+              <div className="tile tile-hero">
+                <dt>Safe spend per weekend</dt>
+                <dd className="mono">{s.safeSpend === null ? "–" : money(s.safeSpend, currency)}</dd>
+                <p>
+                  {s.safeSpend === null
+                    ? "No free windows left."
+                    : `${money(Math.max(0, s.left), currency)} left across ${s.freeWindowsLeft} free ${s.freeWindowsLeft === 1 ? "window" : "windows"}.`}
+                </p>
+              </div>
+              <div className="tile">
+                <dt>Yours to spend</dt>
+                <dd className="mono">{money(s.discretionary, currency)}</dd>
+                <p>
+                  {money(s.total, currency)} minus {money(s.fixed, currency)} fixed
+                </p>
+              </div>
+              <div className="tile">
+                <dt>Spent</dt>
+                <dd className="mono">{money(s.spent, currency)}</dd>
+                <p>
+                  {expenses.length} {expenses.length === 1 ? "expense" : "expenses"} logged
+                </p>
+              </div>
+              <div className="tile">
+                <dt>Set aside for trips</dt>
+                <dd className="mono">{money(s.planned, currency)}</dd>
+                <p>Still to pay on planned and booked trips</p>
+              </div>
+            </dl>
+            {s.left < 0 && (
+              <p className="flag">
+                You are {money(-s.left, currency)} over. Trim a planned trip or raise the budget.
+              </p>
+            )}
+
+            <section className="sheet panel" aria-labelledby="burn-title">
+              <h2 id="burn-title" className="panel-title">
+                Money left
+              </h2>
+              <BurnChart points={points} start={semester.start} end={semester.end} today={ctx.today} total={s.discretionary} currency={currency} />
+              <p className="panel-note">Above the dashed line means you are spending slower than an even pace.</p>
+            </section>
+          </>
+        )}
+
+        <div className="schedule-grid">
+          <div className="schedule-col">
+            <section className="sheet panel" aria-labelledby="setup-title">
+              <h2 id="setup-title" className="panel-title">
+                Your budget
+              </h2>
+              <label className="field">
+                <span>Total for the semester, in {currency}</span>
+                <input
+                  type="number"
+                  inputMode="decimal"
+                  min={0}
+                  step={50}
+                  value={budget.total || ""}
+                  placeholder="5000"
+                  onChange={(e) => store.setBudgetTotal(Number(e.target.value) || 0)}
+                />
+              </label>
+
+              <h3 className="day-title">Fixed costs</h3>
+              {budget.fixed.length === 0 ? (
+                <p className="empty">Nothing fixed yet. Add things you will pay no matter what, like a phone plan or a transit pass.</p>
+              ) : (
+                <ul className="rows">
+                  {budget.fixed.map((f) => (
+                    <li className="row" key={f.id}>
+                      <div className="row-main">
+                        <div className="row-title">{f.name}</div>
+                        {f.currency !== currency && <div className="row-sub">about {money(convert(f.amount, f.currency, currency, RATES), currency)}</div>}
+                      </div>
+                      <span className="mono row-price">{money(f.amount, f.currency)}</span>
+                      <button type="button" className="icon-btn" onClick={() => store.removeFixedCost(f.id)} aria-label={`Remove ${f.name}`}>
+                        <RemoveIcon />
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <form
+                className="add-form"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  const n = Number(fixedAmount);
+                  if (!fixedName.trim() || !Number.isFinite(n) || n <= 0) return;
+                  store.addFixedCost({ name: fixedName.trim(), amount: n, currency: fixedCurrency });
+                  setFixedName("");
+                  setFixedAmount("");
+                }}
+              >
+                <label className="field">
+                  <span>Fixed cost</span>
+                  <input type="text" value={fixedName} onChange={(e) => setFixedName(e.target.value)} placeholder="Phone plan" />
+                </label>
+                <div className="field-row">
+                  <label className="field">
+                    <span>Amount</span>
+                    <input type="number" inputMode="decimal" min={0} value={fixedAmount} onChange={(e) => setFixedAmount(e.target.value)} />
+                  </label>
+                  <label className="field">
+                    <span>Currency</span>
+                    <select value={fixedCurrency} onChange={(e) => setFixedCurrency(e.target.value)}>
+                      {CURRENCIES.map((c) => (
+                        <option key={c}>{c}</option>
+                      ))}
+                    </select>
+                  </label>
+                </div>
+                <button type="submit" className="btn btn-quiet">
+                  Add fixed cost
+                </button>
+              </form>
+            </section>
+          </div>
+
+          <div className="schedule-col">
+            <section className="sheet panel" aria-labelledby="expenses-title">
+              <h2 id="expenses-title" className="panel-title">
+                Expenses
+              </h2>
+              <form className="expense-form" onSubmit={addExpense} noValidate>
+                <div className="field-row">
+                  <label className="field">
+                    <span>Amount</span>
+                    <input type="number" inputMode="decimal" min={0} step="0.01" value={amount} onChange={(e) => setAmount(e.target.value)} />
+                  </label>
+                  <label className="field">
+                    <span>Currency</span>
+                    <select value={expCurrency} onChange={(e) => setExpCurrency(e.target.value)}>
+                      {CURRENCIES.map((c) => (
+                        <option key={c}>{c}</option>
+                      ))}
+                    </select>
+                  </label>
+                </div>
+                <div className="field">
+                  <span id="cat-label">What for</span>
+                  <div className="chips" role="radiogroup" aria-labelledby="cat-label">
+                    {CATEGORIES.map((c) => (
+                      <button key={c.id} type="button" role="radio" className="chip" aria-checked={category === c.id} onClick={() => setCategory(c.id)}>
+                        {c.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+                <div className="field-row">
+                  <label className="field">
+                    <span>Date paid</span>
+                    <input type="date" value={date} onChange={(e) => setDate(e.target.value)} />
+                  </label>
+                  <label className="field">
+                    <span>Trip (optional)</span>
+                    <select value={windowId} onChange={(e) => setWindowId(e.target.value)}>
+                      <option value="">Not a trip</option>
+                      {tripOptions.map((o) => (
+                        <option key={o.id} value={o.id}>
+                          {o.label}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                </div>
+                <label className="field">
+                  <span>Note (optional)</span>
+                  <input type="text" value={note} onChange={(e) => setNote(e.target.value)} />
+                </label>
+                {error && <p className="field-error">{error}</p>}
+                <button type="submit" className="btn btn-primary">
+                  Log expense
+                </button>
+              </form>
+
+              {expenses.length === 0 ? (
+                <p className="empty">Nothing logged yet. Log what you pay and it replaces the estimate for that trip.</p>
+              ) : (
+                <ul className="rows">
+                  {expenses.map((e) => (
+                    <li className="row" key={e.id}>
+                      <div className="row-main">
+                        <div className="row-title">{e.note || CATEGORY_LABEL[e.category]}</div>
+                        <div className="row-sub">
+                          <span className="mono">{formatShort(e.date)}</span>, {CATEGORY_LABEL[e.category]}
+                          {e.windowId && tripLabel[e.windowId] ? `, ${tripLabel[e.windowId]}` : ""}
+                        </div>
+                      </div>
+                      <div className="band-prices mono">
+                        <span>{money(e.amount, e.currency)}</span>
+                        {e.currency !== currency && <span>{money(convert(e.amount, e.currency, currency, RATES), currency)}</span>}
+                      </div>
+                      <button type="button" className="icon-btn" onClick={() => store.removeExpense(e.id)} aria-label={`Remove ${e.note || CATEGORY_LABEL[e.category]}, ${money(e.amount, e.currency)}`}>
+                        <RemoveIcon />
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <p className="panel-note">Converted at sample rates from {formatLong(ratesDate)}.</p>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+  );
+}
+
+/** Total budget, fixed costs, expenses, and the safe spend per weekend they leave. */
+export function BudgetPage() {
+  const ready = useAppReady();
+  const router = useRouter();
+  const { state, ctx } = usePlan();
+
+  useEffect(() => {
+    if (ready && !ctx) router.replace("/onboarding");
+  }, [ready, ctx, router]);
+
+  return ready && ctx ? <Budget ctx={ctx} state={state} /> : <main className="page" aria-busy="true" />;
+}

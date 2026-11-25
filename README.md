@@ -16,7 +16,7 @@ What works today:
 - **Onboarding** (`/onboarding`): home base, a wishlist you rank by tapping cities on the globe, free weekends on a semester calendar, and a first draft plan. Or load the seeded "Spring in London" demo.
 - **Map** (`/`): the globe with your trips, a timeline you drag to see where you are each weekend, and a split-flap departure board.
 - **Class schedule** (`/schedule`): classes, exams, excursions and breaks. It suggests the long weekends your timetable allows and flags windows that clash with an exam.
-- **Trips in four states**: grey dots (idea), blue line (planned), airmail ribbon (booked), city sticker (done).
+- **Trips in four states**: grey dots (idea), blue line (planned), heavier red line (booked), city sticker (done).
 - **Sticker book** (`/stickers`): one sticker per city. Eight have landmark art so far; the rest use a star.
 - Day and night themes, reduced-motion mode, keyboard control, phone layout, installable as a home-screen app.
 

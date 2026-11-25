@@ -9,24 +9,21 @@ export const STATUS_LABEL: Record<TripStatus, string> = {
 
 /**
  * A swatch of exactly what the trip looks like on the globe, so state never
- * relies on color alone: grey dots = idea, blue line = planned, airmail
- * ribbon = booked, sticker = done.
+ * relies on color alone: grey dots = idea, thin blue line = planned, heavy
+ * red line = booked, sticker = done. An open window is a hollow ring.
  */
-export function StatusGlyph({ status }: { status: TripStatus }) {
+export function StatusGlyph({ status }: { status: TripStatus | "open" }) {
   return (
     <svg className="status-glyph" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true">
+      {status === "open" && <circle cx="12" cy="6" r="3.6" fill="none" stroke="var(--board-soft)" strokeWidth="1.8" />}
       {status === "idea" && (
         <path d="M3 6h18" fill="none" stroke="var(--board-soft)" strokeWidth="3" strokeLinecap="round" strokeDasharray="0.01 6" />
       )}
       {status === "planned" && (
-        <path d="M2.5 6h19" fill="none" stroke="var(--board-line)" strokeWidth="3" strokeLinecap="round" />
+        <path d="M2.5 6h19" fill="none" stroke="var(--board-line)" strokeWidth="2.5" strokeLinecap="round" />
       )}
       {status === "booked" && (
-        <>
-          <path d="M4 6h16" fill="none" stroke="var(--airmail-white)" strokeWidth="7" strokeLinecap="round" />
-          <path d="M4 6h16" fill="none" stroke="var(--airmail-red)" strokeWidth="7" strokeDasharray="3 9" />
-          <path d="M4 6h16" fill="none" stroke="var(--airmail-blue)" strokeWidth="7" strokeDasharray="3 9" strokeDashoffset="-6" />
-        </>
+        <path d="M3.5 6h17" fill="none" stroke="var(--board-booked)" strokeWidth="5.5" strokeLinecap="round" />
       )}
       {status === "done" && (
         <>

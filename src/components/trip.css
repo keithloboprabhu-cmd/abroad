@@ -1,0 +1,468 @@
+/* Trip planner: ticket card, destination picker, fare calendar, itinerary. */
+
+.trip {
+  display: grid;
+  gap: 14px;
+}
+
+.trip .page-head {
+  margin-bottom: 6px;
+}
+
+/* ---- Ticket: a boarding pass with a tear-off stub ---- */
+
+.ticket {
+  --notch: 11px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  max-width: 640px;
+  filter: drop-shadow(0 14px 22px rgba(23, 32, 51, 0.16));
+}
+
+.ticket-main,
+.ticket-stub {
+  background: var(--raised);
+  transition: background-color var(--dur-slow) var(--ease-out);
+}
+
+.ticket-main {
+  padding: 20px 22px 18px;
+  border-radius: var(--r-lg) 0 0 var(--r-lg);
+  /* Half-circle notches where the perforation meets the edges. */
+  -webkit-mask: radial-gradient(circle var(--notch) at 100% 0, transparent 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--notch) at 100% 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
+  mask: radial-gradient(circle var(--notch) at 100% 0, transparent 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--notch) at 100% 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
+}
+
+.ticket-stub {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 4px;
+  width: 148px;
+  padding: 16px 14px;
+  border-left: 2px dashed var(--line);
+  border-radius: 0 var(--r-lg) var(--r-lg) 0;
+  text-align: center;
+  -webkit-mask: radial-gradient(circle var(--notch) at 0 0, transparent 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--notch) at 0 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
+  mask: radial-gradient(circle var(--notch) at 0 0, transparent 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--notch) at 0 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
+  transition:
+    rotate var(--dur-slow) var(--ease-bounce),
+    translate var(--dur-slow) var(--ease-bounce),
+    background-color var(--dur-slow) var(--ease-out);
+  transform-origin: 0 100%;
+}
+
+/* Done: the stub is torn off and wears the city's sticker. */
+.ticket[data-done] .ticket-stub {
+  rotate: 5deg;
+  translate: 10px 4px;
+  border-left-color: transparent;
+}
+
+.ticket-stub canvas {
+  width: 104px;
+  height: 104px;
+}
+
+.ticket-route {
+  display: grid;
+  grid-template-columns: auto minmax(40px, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.ticket-to {
+  text-align: right;
+}
+
+.ticket-code {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-strong);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.ticket-city {
+  margin-top: 4px;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.ticket-arc {
+  width: 100%;
+  max-width: 120px;
+  height: 24px;
+  justify-self: center;
+  color: var(--airmail-blue);
+}
+
+.ticket-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin: 16px 0 0;
+}
+
+.ticket-facts dt {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+
+.ticket-facts dd {
+  margin: 0;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+}
+
+.ticket-fare {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-strong);
+  line-height: 1;
+}
+
+.ticket-seen {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  line-height: 1.25;
+}
+
+.status-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  max-width: 640px;
+}
+
+/* ---- Destination picker ---- */
+
+.picker-globe {
+  position: relative;
+  height: min(46dvh, 380px);
+  overflow: hidden;
+  border-radius: var(--r-md);
+  background: var(--paper);
+}
+
+.picker-key {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  line-height: 1.3;
+}
+
+.picker-key i {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border-radius: var(--r-pill);
+  background: radial-gradient(circle, var(--sunflower) 30%, transparent 72%);
+}
+
+.picker-list {
+  max-height: 340px;
+  overflow-y: auto;
+}
+
+.row-button {
+  width: 100%;
+  border: 2px solid transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.row-button:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 1px;
+}
+
+.row-button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* Chosen: outlined, and the dot or tick fills in. */
+.row-button[aria-pressed="true"],
+.row-button[aria-checked="true"] {
+  border-color: var(--ink);
+}
+
+.row-price {
+  flex: none;
+  padding-right: 8px;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+}
+
+.tag {
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-regular);
+  vertical-align: 1px;
+}
+
+.radio-dot {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-pill);
+}
+
+[aria-checked="true"] > .radio-dot {
+  border-width: 6px;
+}
+
+.band-prices {
+  display: grid;
+  flex: none;
+  justify-items: end;
+  padding-right: 8px;
+  font-size: var(--fs-xs);
+  line-height: 1.35;
+}
+
+/* ---- Fare calendar ---- */
+
+.fare-cal {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+  height: 172px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fare-cal li {
+  display: grid;
+  grid-template-rows: 18px 1fr auto auto;
+  justify-items: center;
+  align-items: end;
+  gap: 3px;
+  min-width: 0;
+  font-size: var(--fs-xs);
+}
+
+.fare-flag {
+  align-self: start;
+  font-weight: var(--fw-strong);
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.fare-bar {
+  width: 100%;
+  min-height: 0;
+  border-radius: var(--r-sm) var(--r-sm) 3px 3px;
+  background: var(--line);
+}
+
+/* Your day is solid ink; the lowest day is outlined, so they differ by more than hue. */
+.fare-cal li[data-mine] .fare-bar {
+  background: var(--ink);
+}
+
+.fare-cal li[data-lowest]:not([data-mine]) .fare-bar {
+  background: var(--mint);
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+
+.fare-price {
+  font-weight: var(--fw-strong);
+}
+
+.fare-day {
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.panel-note {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  line-height: 1.35;
+}
+
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* ---- Itinerary ---- */
+
+.days,
+.stops {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.days {
+  gap: 16px;
+}
+
+.day-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 6px;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-heavy);
+}
+
+.day-title .mono {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-regular);
+}
+
+.day-total {
+  margin-left: auto;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-regular);
+}
+
+.day-free {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+}
+
+/* The hop between two stops: dotted for a walk, solid for transit. */
+.leg {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 6px 22px;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+
+.leg::before {
+  content: "";
+  height: 18px;
+  border-left: 3px dotted var(--ink-soft);
+}
+
+.leg[data-mode="transit"]::before {
+  border-left-style: solid;
+}
+
+/* ---- Cost ---- */
+
+.cost {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+}
+
+.cost > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: var(--fs-sm);
+}
+
+.cost dd {
+  margin: 0;
+  font-weight: var(--fw-strong);
+}
+
+.cost-total {
+  margin-top: 4px;
+  padding-top: 10px;
+  border-top: 2px solid var(--line);
+  font-weight: var(--fw-heavy);
+}
+
+.cost-total span {
+  color: var(--ink-soft);
+  font-family: var(--font-bricolage), system-ui, sans-serif;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-regular);
+}
+
+/* Good news: a tick, not just a color. */
+.ok {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--mint) 22%, var(--raised));
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  line-height: 1.3;
+}
+
+.ok::before {
+  content: "";
+  flex: none;
+  width: 11px;
+  height: 6px;
+  margin: -3px 2px 0;
+  border-left: 3px solid var(--ink);
+  border-bottom: 3px solid var(--ink);
+  rotate: -45deg;
+}
+
+@media (max-width: 520px) {
+  .ticket {
+    grid-template-columns: 1fr;
+  }
+
+  .ticket-main {
+    border-radius: var(--r-lg) var(--r-lg) 0 0;
+    -webkit-mask: none;
+    mask: none;
+  }
+
+  .ticket-stub {
+    grid-auto-flow: column;
+    justify-content: space-between;
+    width: auto;
+    border-top: 2px dashed var(--line);
+    border-left: 0;
+    border-radius: 0 0 var(--r-lg) var(--r-lg);
+    -webkit-mask: none;
+    mask: none;
+    text-align: left;
+  }
+
+  .ticket[data-done] .ticket-stub {
+    rotate: 2deg;
+    translate: 4px 8px;
+  }
+
+  .ticket-code {
+    font-size: var(--fs-lg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticket-stub {
+    transition: none;
+  }
+}

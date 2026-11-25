@@ -28,6 +28,8 @@ export interface GlobeLabel {
   statusLabel?: string;
   /** Wishlist rank, shown as a numbered badge. */
   rank?: number;
+  /** A price to show beside the name, e.g. "€43". */
+  price?: string;
 }
 
 /** Screen space covered by other UI, in px. The globe centers in what is left. */
@@ -405,7 +407,7 @@ export default function GlobeCanvas(props: Props) {
             className="globe-anchor"
             data-kind={l.kind}
             aria-pressed={l.kind === "home" ? undefined : l.selected}
-            aria-label={`${l.name}${l.kind === "home" ? ", home" : ""}${l.rank ? `, number ${l.rank} on your wishlist` : ""}${l.statusLabel ? `, ${l.statusLabel}` : ""}`}
+            aria-label={`${l.name}${l.price ? `, ${l.price}` : ""}${l.kind === "home" ? ", home" : ""}${l.rank ? `, number ${l.rank} on your wishlist` : ""}${l.statusLabel ? `, ${l.statusLabel}` : ""}`}
             onClick={() => onSelect(l.id)}
             ref={(el) => {
               if (!el) {
@@ -438,6 +440,7 @@ export default function GlobeCanvas(props: Props) {
               )}
               {l.rank !== undefined && <span className="globe-label-rank">{l.rank}</span>}
               {l.name}
+              {l.price && <span className="globe-label-price">{l.price}</span>}
               {l.selected && l.statusLabel && <span className="globe-label-status">{l.statusLabel}</span>}
             </span>
           </button>

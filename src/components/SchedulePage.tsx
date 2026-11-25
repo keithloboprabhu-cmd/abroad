@@ -167,7 +167,7 @@ function Schedule({ semester }: { semester: Semester }) {
 
   return (
     <main className="page">
-      <TopBar clock={home ? { city: home.name, timeZone: home.tz } : undefined} link={{ href: "/", label: "Map" }} />
+      <TopBar clock={home ? { city: home.name, timeZone: home.tz } : undefined} links={[{ href: "/", label: "Map" }, { href: "/budget", label: "Budget" }]} />
 
       <div className="page-body">
         <header className="page-head">
@@ -308,7 +308,7 @@ function Schedule({ semester }: { semester: Semester }) {
                 onWindow={(id) => setSelectedId((cur) => (cur === id ? null : id))}
               />
               {windows.length > 0 && (
-                <button type="button" className="btn btn-quiet btn-small redraft" onClick={store.buildDraft}>
+                <button type="button" className="btn btn-quiet btn-small redraft" onClick={store.replan}>
                   Fill open windows from my wishlist
                 </button>
               )}

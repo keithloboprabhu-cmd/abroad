@@ -11,6 +11,7 @@ import {
   Matrix4,
   MeshBasicMaterial,
   PlaneGeometry,
+  ShaderMaterial,
   Quaternion,
   SphereGeometry,
   SRGBColorSpace,
@@ -20,7 +21,7 @@ import { accent, airmail, arc, type AccentName } from "@/design/tokens";
 import { RELIEF } from "./ClayGlobe";
 import type { GlobeController } from "./controller";
 import { latLonToVec3 } from "./geo";
-import { makeMatte } from "./materials";
+import { makeMatte, vec3FromHex } from "./materials";
 import { drawSticker } from "./stickerArt";
 
 export interface PinSpec {
@@ -33,12 +34,40 @@ export interface PinSpec {
   /** Done cities wear their sticker instead of a pin. */
   sticker: boolean;
   selected: boolean;
+  /** Price glow, 0 to 1: the cheaper the city is for the chosen window, the brighter. */
+  glow?: number;
 }
 
 const bead = new SphereGeometry(1, 24, 16);
 const collar = new CircleGeometry(1, 32);
 const stickerPlane = new PlaneGeometry(2, 2);
 const UP = new Vector3(0, 1, 0);
+
+/** A soft sunflower halo under a pin. Brighter and wider means cheaper. */
+function makeGlow(): ShaderMaterial {
+  return new ShaderMaterial({
+    transparent: true,
+    depthWrite: false,
+    uniforms: { uColor: { value: vec3FromHex(accent.sunflower) }, uStrength: { value: 0 } },
+    vertexShader: /* glsl */ `
+      varying vec2 vUv;
+      void main() {
+        vUv = uv;
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+      }`,
+    fragmentShader: /* glsl */ `
+      precision highp float;
+      uniform vec3 uColor;
+      uniform float uStrength;
+      varying vec2 vUv;
+      void main() {
+        float d = length(vUv - 0.5) * 2.0;
+        float a = (1.0 - smoothstep(0.35, 1.0, d)) * uStrength;
+        if (a < 0.01) discard;
+        gl_FragColor = vec4(uColor, a);
+      }`,
+  });
+}
 
 /** Position and orientation for something lying flat on the globe, north up. */
 function surfaceFrame(lat: number, lon: number, height: number) {
@@ -80,15 +109,18 @@ function Bead({ spec, controller, reducedMotion }: { spec: PinSpec; controller: 
     [spec.accent, candidate],
   );
   const collarMaterial = useMemo(() => makeMatte({ color: airmail.white }), []);
+  const glowMaterial = useMemo(() => makeGlow(), []);
   useEffect(
     () => () => {
       material.dispose();
       collarMaterial.dispose();
+      glowMaterial.dispose();
     },
-    [material, collarMaterial],
+    [material, collarMaterial, glowMaterial],
   );
 
   const spring = useRef(new Spring(1, 1, 320, 15));
+  const glow = useRef(new Spring(0, 0, 90, 16));
   const size = spec.kind === "home" ? 0.0098 : candidate ? 0.0046 : 0.0072;
 
   useFrame((state, delta) => {
@@ -97,10 +129,20 @@ function Bead({ spec, controller, reducedMotion }: { spec: PinSpec; controller: 
     if (reducedMotion) s.x = s.target;
     else if (s.step(delta)) state.invalidate();
     group.current?.scale.setScalar(size * controller.zoomScale * s.x);
+
+    const g = glow.current;
+    g.target = spec.glow ?? 0;
+    if (reducedMotion) g.x = g.target;
+    else if (g.step(delta)) state.invalidate();
+    glowMaterial.uniforms.uStrength.value = Math.max(0, g.x) * 0.9;
   });
+
+  // Sized in world units so cheap cities read as bigger halos whatever the pin size.
+  const glowScale = (0.012 + 0.03 * (spec.glow ?? 0)) / size;
 
   return (
     <group ref={group} position={frame.position} quaternion={frame.quaternion}>
+      <mesh geometry={stickerPlane} material={glowMaterial} scale={glowScale} position={[0, 0, -0.05]} renderOrder={1} />
       <mesh geometry={collar} material={collarMaterial} scale={spec.kind === "home" ? 1.75 : 1.55} />
       <mesh geometry={bead} material={material} position={[0, 0, 0.42]} />
       {spec.kind === "home" && (

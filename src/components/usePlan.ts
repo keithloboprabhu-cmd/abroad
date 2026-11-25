@@ -1,0 +1,27 @@
+"use client";
+
+import { useMemo } from "react";
+import { useShallow } from "zustand/react/shallow";
+import { planContext, scorePlan, type PlanContext, type PlanState } from "@/lib/plan";
+import type { ScoreParts } from "@/lib/optimizer/score";
+import { useSemester } from "@/lib/store";
+
+/** The saved semester joined with fares, costs and the budget. Null before a home base exists. */
+export function usePlan(): { state: PlanState; ctx: PlanContext | null; parts: Record<string, ScoreParts> } {
+  const state: PlanState = useSemester(
+    useShallow((s) => ({
+      semester: s.semester,
+      windows: s.windows,
+      wishlist: s.wishlist,
+      trips: s.trips,
+      skipped: s.skipped,
+      weights: s.weights,
+      budget: s.budget,
+      expenses: s.expenses,
+      clock: s.clock,
+    })),
+  );
+  const ctx = useMemo(() => planContext(state), [state]);
+  const parts = useMemo(() => scorePlan(state), [state]);
+  return { state, ctx, parts };
+}

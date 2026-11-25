@@ -4,12 +4,11 @@ import { matteFragment, matteVertex } from "./shaders/matte";
 
 export const vec3FromHex = (hex: string) => new Vector3(...hexToRgb(hex));
 
-export const RIBBON_MODE = { idea: 0, planned: 1, booked: 2 } as const;
+/** Dotted for ideas, solid for everything committed. */
+export const RIBBON_MODE = { idea: 0, planned: 1 } as const;
 
 interface MatteOptions {
   color: string;
-  colorB?: string;
-  colorC?: string;
   mode?: number;
   baseRadius?: number;
   length?: number;
@@ -26,8 +25,6 @@ export function makeMatte(o: MatteOptions): ShaderMaterial {
     depthWrite: alpha >= 1,
     uniforms: {
       uColorA: { value: vec3FromHex(o.color) },
-      uColorB: { value: vec3FromHex(o.colorB ?? o.color) },
-      uColorC: { value: vec3FromHex(o.colorC ?? o.color) },
       uMode: { value: o.mode ?? 1 },
       uBaseRadius: { value: o.baseRadius ?? 0 },
       uThick: { value: 1 },

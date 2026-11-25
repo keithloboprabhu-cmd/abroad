@@ -23,6 +23,7 @@ export const surface = {
     flapText: "#FBF7EE",
     flapSeam: "rgba(8, 12, 24, 0.55)",
     boardLine: "#86A8FF",
+    boardBooked: "#FF6A5C",
   },
   night: {
     paper: "#0D1630",
@@ -36,6 +37,7 @@ export const surface = {
     flapText: "#F6F1E6",
     flapSeam: "rgba(0, 0, 0, 0.6)",
     boardLine: "#86A8FF",
+    boardBooked: "#FF6A5C",
   },
 } as const;
 
@@ -58,13 +60,14 @@ export const airmail = {
 } as const;
 
 /**
- * Trip-arc colors on the globe. Commitment reads as color: ideas are pencil
- * grey, planned trips are inked in blue, booked trips get the full airmail ribbon.
- * `fade` is what unselected arcs sink toward when one trip is in focus.
+ * Trip-arc colors on the globe. Commitment reads as color and weight: ideas
+ * are pencil-grey dots, planned trips are a blue line, booked trips are a
+ * heavier red line. `fade` is what unselected arcs sink toward when one trip
+ * is in focus.
  */
 export const arc = {
-  day: { idea: "#6F7A94", line: "#1F4FD1", fade: "#CDE8F6", shadow: "#172033" },
-  night: { idea: "#8E9AC0", line: "#86A8FF", fade: "#111D42", shadow: "#050914" },
+  day: { idea: "#6F7A94", line: "#1F4FD1", booked: "#E2372B", fade: "#CDE8F6", shadow: "#172033" },
+  night: { idea: "#8E9AC0", line: "#86A8FF", booked: "#FF6A5C", fade: "#111D42", shadow: "#050914" },
 } as const;
 
 /** Globe materials: flat, crisp land sitting a layer above the water. */

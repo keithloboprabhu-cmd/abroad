@@ -18,6 +18,11 @@ interface Options {
   showCandidates?: boolean;
   /** Number the wishlist cities. */
   showRanks?: boolean;
+  /**
+   * Price glow: a fare per city for one window. Cities brighten the cheaper
+   * they are, and their labels show the fare.
+   */
+  fareOf?: (city: City) => number | null;
 }
 
 /** Turns semester data into what the globe draws: pins, name labels, arcs and a camera framing. */
@@ -29,6 +34,7 @@ export function buildGlobe({
   selectedCityId = null,
   showCandidates = false,
   showRanks = false,
+  fareOf,
 }: Options) {
   const pins: PinSpec[] = [];
   const labels: GlobeLabel[] = [];
@@ -90,6 +96,26 @@ export function buildGlobe({
       const selected = c.id === selectedCityId;
       pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "candidate", sticker: false, selected });
       labels.push({ id: c.id, name: c.name, lat: c.lat, lon: c.lon, kind: "candidate", side: labelSideFor(anchor, c), selected });
+    }
+  }
+
+  // Price glow: spread the fares across 0 to 1, cheapest brightest.
+  if (fareOf) {
+    const fares = new Map<string, number>();
+    for (const p of pins) {
+      const fare = p.kind === "home" ? null : fareOf(CITIES[p.id]);
+      if (fare !== null) fares.set(p.id, fare);
+    }
+    const values = [...fares.values()];
+    const min = Math.min(...values);
+    const max = Math.max(...values);
+    for (const p of pins) {
+      const fare = fares.get(p.id);
+      if (fare !== undefined) p.glow = max > min ? 0.12 + 0.88 * ((max - fare) / (max - min)) ** 1.6 : 0.6;
+    }
+    for (const l of labels) {
+      const fare = fares.get(l.id);
+      if (fare !== undefined) l.price = `€${fare}`;
     }
   }
 
