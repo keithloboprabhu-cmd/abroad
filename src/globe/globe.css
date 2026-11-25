@@ -50,8 +50,7 @@
   will-change: transform;
 }
 
-.globe-anchor[data-kind="candidate"],
-.globe-anchor[data-kind="friend"] {
+.globe-anchor[data-kind="candidate"] {
   --hit: 28px;
 }
 
@@ -64,8 +63,9 @@
   --offset: 14px;
   position: absolute;
   display: inline-flex;
-  align-items: center;
-  gap: 5px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
   padding: 4px 10px 5px;
   border-radius: var(--r-pill);
   background: var(--raised);
@@ -81,6 +81,55 @@
     color var(--dur-quick) var(--ease-out),
     opacity var(--dur-quick) linear,
     scale var(--dur-base) var(--ease-bounce);
+}
+
+.globe-label-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* With friends in town the label becomes a small card: city on top, names under it. */
+.globe-label[data-friends] {
+  padding: 5px 5px 5px;
+  border-radius: var(--r-md);
+}
+
+.globe-label[data-friends] .globe-label-row {
+  padding: 0 6px;
+}
+
+.globe-label-friends {
+  align-self: stretch;
+  padding: 2px 8px 3px;
+  border-radius: var(--r-pill);
+  background: var(--lilac);
+  color: var(--board);
+  font-weight: var(--fw-strong);
+}
+
+/* Home base: a house standing on the city, in place of a pin. */
+.globe-home {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 34px;
+  height: 34px;
+  translate: -50% -58%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.globe-home path {
+  fill: var(--ink);
+  stroke: var(--raised);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+
+.globe-label[data-kind="home"] {
+  --offset: 22px;
 }
 
 .globe-label[data-hidden="true"] {
@@ -102,22 +151,10 @@
   font-weight: var(--fw-regular);
 }
 
-/* Friends in a city: a lilac chip with a two-person mark. */
-.globe-label[data-kind="friend"] {
-  --offset: 12px;
-  padding: 3px 9px 4px 7px;
-  background: var(--lilac);
-  color: var(--board);
+.globe-label[data-kind="candidate"][data-friends] {
+  padding: 4px 4px 4px;
+  background: var(--raised);
   box-shadow: var(--shadow-pill);
-}
-
-.globe-label[data-kind="friend"]::before {
-  content: "";
-  width: 15px;
-  height: 9px;
-  background:
-    radial-gradient(circle at 4.5px 4.5px, currentColor 4px, transparent 4.5px),
-    radial-gradient(circle at 10.5px 4.5px, currentColor 4px, transparent 4.5px);
 }
 
 .globe-label[data-side="right"] {

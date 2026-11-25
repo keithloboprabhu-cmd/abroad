@@ -3,7 +3,6 @@ import type { ArcSpec } from "@/globe/Arcs";
 import { frameFor, labelSideFor } from "@/globe/geo";
 import type { GlobeLabel, Overview } from "@/globe/GlobeCanvas";
 import type { PinSpec } from "@/globe/Pins";
-import { nameList } from "@/lib/friends";
 import type { City, Trip, WishlistItem } from "@/lib/model";
 import { STATUS_LABEL } from "./StatusGlyph";
 
@@ -123,26 +122,20 @@ export function buildGlobe({
     }
   }
 
-  // Friends: one chip per city, naming who is there.
+  // Friends: their names go under the name of the city they are in. A city
+  // with no label yet (nobody's trip, not on the wishlist) gets a quiet one.
   if (friendsByCity) {
     for (const [cityId, names] of friendsByCity) {
       const c = CITIES[cityId];
       if (!c || names.length === 0) continue;
-      if (!seen.has(c.id)) {
+      let label = labels.find((l) => l.id === c.id);
+      if (!label) {
         seen.add(c.id);
         pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "candidate", sticker: false, selected: false });
+        label = { id: c.id, name: c.name, lat: c.lat, lon: c.lon, kind: "candidate", side: labelSideFor(anchor, c), selected: false };
+        labels.push(label);
       }
-      const short = names.length <= 2 ? names.join(", ") : `${names[0]} +${names.length - 1}`;
-      labels.push({
-        id: `friends@${c.id}`,
-        name: short,
-        lat: c.lat,
-        lon: c.lon,
-        kind: "friend",
-        side: "top",
-        selected: false,
-        ariaLabel: `${nameList(names)}, in ${c.name}`,
-      });
+      label.friends = names;
     }
   }
 

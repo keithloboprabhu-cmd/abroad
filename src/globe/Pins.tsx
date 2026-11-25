@@ -121,7 +121,7 @@ function Bead({ spec, controller, reducedMotion }: { spec: PinSpec; controller: 
 
   const spring = useRef(new Spring(1, 1, 320, 15));
   const glow = useRef(new Spring(0, 0, 90, 16));
-  const size = spec.kind === "home" ? 0.0098 : candidate ? 0.0046 : 0.0072;
+  const size = candidate ? 0.0046 : 0.0072;
 
   useFrame((state, delta) => {
     const s = spring.current;
@@ -143,11 +143,8 @@ function Bead({ spec, controller, reducedMotion }: { spec: PinSpec; controller: 
   return (
     <group ref={group} position={frame.position} quaternion={frame.quaternion}>
       <mesh geometry={stickerPlane} material={glowMaterial} scale={glowScale} position={[0, 0, -0.05]} renderOrder={1} />
-      <mesh geometry={collar} material={collarMaterial} scale={spec.kind === "home" ? 1.75 : 1.55} />
+      <mesh geometry={collar} material={collarMaterial} scale={1.55} />
       <mesh geometry={bead} material={material} position={[0, 0, 0.42]} />
-      {spec.kind === "home" && (
-        <mesh geometry={bead} material={collarMaterial} position={[0, 0, 1.08]} scale={0.36} />
-      )}
     </group>
   );
 }
@@ -222,7 +219,8 @@ export function Pins({
   return (
     <>
       {pins.map((p) =>
-        p.sticker ? (
+        // Home base is drawn as a house in the label layer, so it gets no pin here.
+        p.kind === "home" ? null : p.sticker ? (
           <Sticker key={`${p.id}-sticker`} spec={p} controller={controller} reducedMotion={reducedMotion} />
         ) : (
           <Bead key={p.id} spec={p} controller={controller} reducedMotion={reducedMotion} />

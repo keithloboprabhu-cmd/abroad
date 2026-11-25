@@ -90,7 +90,7 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
   const selectedCity = selected ? CITIES[selected.cityId] : null;
   const openSelected = Boolean(selectedWindow && !selected);
 
-  // Where friends are on the day the timeline is on. Friends in your own home city are left off the globe.
+  // Where friends are on the day the timeline is on.
   const friendSpots = useMemo(() => friendsOn(scrubDay, friends, presences), [scrubDay, friends, presences]);
   const friendsByCity = useMemo(() => {
     const out = new Map<string, string[]>();
@@ -168,7 +168,6 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
   };
 
   const selectCity = (cityId: string) => {
-    if (cityId.startsWith("friends@")) return router.push("/friends");
     if (cityId === home.id) return select(null);
     // With an open window selected, tapping a city puts it there.
     const trip = trips.find((t) => t.cityId === cityId);

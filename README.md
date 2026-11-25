@@ -19,7 +19,7 @@ What works today:
 - **Semester optimizer**: the board's Re-plan button assigns wishlist cities to free windows, scored on fare, weather, fit, budget and wishlist rank. Lock a pick, move it to another window (it swaps if that one is taken), remove it, or shift the price and weather priorities; everything unlocked is re-planned around what is fixed.
 - **Trip planner** (`/trip`): pick a destination (cheaper cities glow brighter on the globe), compare fares by departure day, choose a neighborhood, build a day-by-day itinerary, check the cost against your safe spend, and book through deep links.
 - **Budget** (`/budget`): total, fixed costs and expenses in several currencies, and the safe spend per weekend they leave.
-- **Friends** (`/friends`): add friends at other programs with the city they study in and any trips they are taking, and see who is where each weekend. Friends also show on the globe for whichever day the timeline is on.
+- **Friends** (`/friends`): add friends at other programs with the city they study in and any trips they are taking, and see who is where each weekend. Their names sit under the city they are in on the globe, for whichever day the timeline is on.
 - **Nudges**: the card on the map offers suggestions you can act on, skip or dismiss. Three kinds: a cheaper weekend for a city, a friend who is somewhere when you are free, and a trip that runs over your safe spend.
 - **Class schedule** (`/schedule`): classes, exams, excursions and breaks. It suggests the long weekends your timetable allows and flags windows that clash with an exam.
 - **Trips in four states**: grey dots (idea), blue line (planned), heavier red line (booked), city sticker (done).
