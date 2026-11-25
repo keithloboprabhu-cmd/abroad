@@ -2,15 +2,21 @@
 
 Your whole semester abroad, on one living map.
 
+![The globe sweeps in to Europe, trip arcs draw from London, and dragging the timeline moves through the semester](docs/hero.gif)
+
 A study-abroad planner built around an interactive globe: schedule, free
-weekends, trips, budget and friends in one place.
+weekends, trips, budget and friends in one place. Installable on a phone, and
+it works with no signal.
+
+**Live demo:** not deployed yet. Run it locally (below) and press "Try the
+demo" for a seeded Spring in London semester, no sign-up needed.
 
 ## Status
 
-Phases 1 to 3 of 4 are built: the globe and home base, trips and budget, then
-friends and nudges. Everything saves on your device; there is no backend or
-sign-in yet. Fares, lodging prices and exchange rates are sample data, and the
-app says so wherever a number appears.
+All four build phases are in: the globe and home base, trips and budget,
+friends and nudges, then polish. Everything saves on your device; there is no
+backend or sign-in yet. Fares, lodging prices and exchange rates are sample
+data, and the app says so wherever a number appears.
 
 What works today:
 
@@ -23,14 +29,18 @@ What works today:
 - **Nudges**: the card on the map offers suggestions you can act on, skip or dismiss. Three kinds: a cheaper weekend for a city, a friend who is somewhere when you are free, and a trip that runs over your safe spend.
 - **Class schedule** (`/schedule`): classes, exams, excursions and breaks. It suggests the long weekends your timetable allows and flags windows that clash with an exam.
 - **Trips in four states**: grey dots (idea), blue line (planned), heavier red line (booked), city sticker (done).
-- **Sticker book** (`/stickers`): one sticker per city. Eight have landmark art so far; the rest use a star.
+- **Sticker book** (`/stickers`): your profile. Every city has its own landmark sticker; you earn one by finishing the trip.
+- **Abroad Wrapped** (`/wrapped`): your semester added up, for finished trips or as a preview of the whole plan, with a line to share.
+- **Home summary**: the next trip, money left, free windows left and countries visited, along the top of the map.
+- **Works offline**: a service worker caches the app, and your data is already on the device.
 - Day and night themes, reduced-motion mode, keyboard control, phone layout, installable as a home-screen app.
 
-Not built yet: city-zoom maps and Abroad Wrapped (Phase 4), real friend
-accounts, and saving to Supabase. Friends are "ghosts" you type in yourself.
-The fare cache schema and nightly refresh function are written but have never
-run against the live Travelpayouts API, and nudge copy comes from templates,
-not a language model.
+Not built yet:
+
+- **Saving to Supabase and sign-in.** The schema, row level security and the nightly fare job are written, but no project is connected, so the fare job has never run against the live Travelpayouts API.
+- **Street-level city maps.** The trip planner draws each day to scale without streets. MapLibre takes over once a tile source is chosen.
+- **Real friend accounts.** Friends are "ghosts" you type in yourself.
+- **Nudge copy from a language model.** It comes from templates today.
 
 ## Run it
 
@@ -54,6 +64,7 @@ Open http://localhost:3000. Add `?perf=1` to see frame times while the globe mov
 | `npm run tokens` | Regenerate `src/design/tokens.css` from `tokens.ts` |
 | `npm run heightmap` | Re-bake the globe's land and border texture from Natural Earth data |
 | `npm run icons` | Regenerate the app icons |
+| `node scripts/record-hero.mjs` | Re-record the hero GIF (needs a production server on port 3100 and ffmpeg) |
 
 ## Layout
 
@@ -67,7 +78,45 @@ supabase/migrations/  Postgres schema with row level security (not connected yet
 supabase/functions/   Nightly fare refresh (Deno Edge Function)
 scripts/              Token, texture and icon build steps
 e2e/                  End-to-end tests
+docs/                 The hero GIF
 ```
+
+## Architecture
+
+```mermaid
+flowchart LR
+  subgraph Device["Phone or laptop (PWA)"]
+    UI["Next.js screens<br/>map, trip, budget, friends"]
+    Globe["Globe<br/>react-three-fiber + custom shaders"]
+    Logic["Pure logic<br/>windows, optimizer, nudges, budget"]
+    Store["Saved semester<br/>(on the device today)"]
+    SW["Service worker<br/>offline cache"]
+    UI --> Globe
+    UI --> Logic
+    Logic --> Store
+  end
+
+  subgraph Supabase["Supabase (schema written, not connected yet)"]
+    DB[("Postgres + PostGIS<br/>row level security on every table")]
+    Cache[("fare_cache, exchange_rates, places<br/>shared, read-only to the app")]
+    Fn["Edge Function<br/>refresh-fares"]
+  end
+
+  Cron["Nightly schedule<br/>GitHub Actions"] --> Fn
+  Fn --> TP["Travelpayouts<br/>cached fares"]
+  Fn --> Cache
+  Store -. "sync, later" .-> DB
+  Logic -. "reads, later" .-> Cache
+```
+
+Solid lines work today; dotted lines are the planned connection. The rule the
+whole design follows: the app on your device never calls an outside API. Fares,
+rates and places are fetched by a server-side job, stored in Postgres, and the
+app only ever reads those tables.
+
+The logic in `src/lib/` is plain TypeScript with no React or network code in
+it, which is why it can be unit-tested directly and could run on the server
+unchanged.
 
 ## How travel windows work
 

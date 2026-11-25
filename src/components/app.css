@@ -400,7 +400,8 @@ a.nudge-action {
     width: min(540px, 44vw);
     align-content: center;
     gap: 12px;
-    padding: 96px 28px 28px 0;
+    /* Clear of the top bar and the home summary under it. */
+    padding: 128px 28px 28px 0;
   }
 
   .nudge-text {
@@ -420,5 +421,16 @@ a.nudge-action {
   .theme-toggle,
   .clock {
     transition: none;
+  }
+}
+
+/* Short, wide windows: keep the board column under the top bar by letting its rows scroll sooner. */
+@media (min-width: 900px) and (max-height: 820px) {
+  .dock {
+    align-content: end;
+  }
+
+  .dock .board-rows {
+    max-height: max(96px, calc(100dvh - 560px));
   }
 }

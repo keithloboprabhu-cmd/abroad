@@ -263,32 +263,36 @@ test("friends appear by weekend, and nudges can be dismissed or acted on", async
   await expect(page).toHaveURL(/\/budget$/);
 });
 
-test("the app still opens with no connection", async ({ page, context }) => {
-  await page.goto("/onboarding");
-  await page.getByRole("button", { name: "Try the demo" }).click();
-  await expect(page.getByRole("button", { name: /^February 5 to 7, Dublin/ })).toBeVisible();
+test.describe("offline", () => {
+  test.use({ serviceWorkers: "allow" });
 
-  // Wait for the service worker to finish caching and take control, then reload
-  // once online so every request for this page has passed through it.
-  await page.evaluate(async () => {
-    await navigator.serviceWorker.ready;
-    if (!navigator.serviceWorker.controller) {
-      await new Promise<void>((resolve) => navigator.serviceWorker.addEventListener("controllerchange", () => resolve(), { once: true }));
-    }
+  test("the app still opens with no connection", async ({ page, context }) => {
+    await page.goto("/onboarding");
+    await page.getByRole("button", { name: "Try the demo" }).click();
+    await expect(page.getByRole("button", { name: /^February 5 to 7, Dublin/ })).toBeVisible();
+
+    // Wait for the service worker to finish caching and take control, then reload
+    // once online so every request for this page has passed through it.
+    await page.evaluate(async () => {
+      await navigator.serviceWorker.ready;
+      if (!navigator.serviceWorker.controller) {
+        await new Promise<void>((resolve) => navigator.serviceWorker.addEventListener("controllerchange", () => resolve(), { once: true }));
+      }
+    });
+    await page.reload();
+    await expect(page.getByRole("button", { name: /^February 5 to 7, Dublin/ })).toBeVisible();
+
+    await context.setOffline(true);
+    await page.reload();
+    // The saved semester and the whole screen come back from the device.
+    await expect(page.getByRole("button", { name: /^February 5 to 7, Dublin/ })).toBeVisible();
+    await expect(page.getByRole("slider", { name: "Semester timeline" })).toBeVisible();
+
+    // Another screen that was never opened also works offline.
+    await page.goto("/budget");
+    await expect(page.getByRole("heading", { name: "Budget", level: 1 })).toBeVisible();
+    await expect(page.locator(".tile-hero dd")).toHaveText(/^\$[\d,]+$/);
   });
-  await page.reload();
-  await expect(page.getByRole("button", { name: /^February 5 to 7, Dublin/ })).toBeVisible();
-
-  await context.setOffline(true);
-  await page.reload();
-  // The saved semester and the whole screen come back from the device.
-  await expect(page.getByRole("button", { name: /^February 5 to 7, Dublin/ })).toBeVisible();
-  await expect(page.getByRole("slider", { name: "Semester timeline" })).toBeVisible();
-
-  // Another screen that was never opened also works offline.
-  await page.goto("/budget");
-  await expect(page.getByRole("heading", { name: "Budget", level: 1 })).toBeVisible();
-  await expect(page.locator(".tile-hero dd")).toHaveText(/^\$[\d,]+$/);
 });
 
 test("stickers, Wrapped and the home summary reflect the semester", async ({ page }) => {

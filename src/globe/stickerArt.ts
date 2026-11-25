@@ -366,7 +366,7 @@ const ICONS: Record<string, (c: Ctx, second: string) => void> = {
   },
 
   // Seville: the Giralda tower between orange trees
-  seville(c) {
+  seville(c, second) {
     c.fillStyle = WHITE;
     c.fillRect(41, 38, 18, 47);
     c.fillRect(44.5, 25, 11, 14);
@@ -376,7 +376,7 @@ const ICONS: Record<string, (c: Ctx, second: string) => void> = {
     arch(c, 50, 37, 2.2, 7);
     c.fillRect(25, 72, 2.4, 13);
     c.fillRect(72.6, 72, 2.4, 13);
-    c.fillStyle = accent.coral;
+    c.fillStyle = second;
     disc(c, 26.2, 66, 8);
     disc(c, 73.8, 66, 8);
   },

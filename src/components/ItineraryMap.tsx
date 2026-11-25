@@ -93,7 +93,8 @@ export function ItineraryMap({ plans, places, cityName }: Props) {
             <text className="imap-num" dy="0.36em" textAnchor="middle">
               {i + 1}
             </text>
-            <text className="imap-name" x={x(it.place) > W * 0.62 ? -18 : 18} dy="0.34em" textAnchor={x(it.place) > W * 0.62 ? "end" : "start"}>
+            {/* Names go under the marker (above it near the bottom edge), clear of the lines between stops. */}
+            <text className="imap-name" y={y(it.place) > H - 56 ? -22 : 28} textAnchor={x(it.place) < 70 ? "start" : x(it.place) > W - 70 ? "end" : "middle"}>
               {it.place.name}
             </text>
           </g>

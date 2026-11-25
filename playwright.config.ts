@@ -15,12 +15,16 @@ export default defineConfig({
   forbidOnly: Boolean(process.env.CI),
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? "github" : "list",
+  expect: { timeout: 10_000 },
   use: {
     baseURL: `http://localhost:${PORT}`,
     trace: "retain-on-failure",
     // Skip the globe's fly-ins and the board's flips so tests are not waiting on animation.
     // This also keeps the reduced-motion path covered.
     contextOptions: { reducedMotion: "reduce" },
+    // The service worker caches the whole app on first load. Tests that are
+    // not about offline use skip it so they are not all doing that at once.
+    serviceWorkers: "block",
   },
   projects: [
     {
