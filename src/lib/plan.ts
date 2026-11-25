@@ -10,9 +10,10 @@ import { sampleFareIndex, sampleHigh, weatherComfort } from "@/data/sample";
 import { convert, summarize, type BudgetSummary } from "./budget";
 import type { FareIndex } from "./fares";
 import type { Budget, City, Expense, FareQuote, ISODate, Semester, TravelWindow, Trip, WishlistItem } from "./model";
-import { optimize, type OptimizeResult } from "./optimizer/optimize";
+import { daysNeeded, optimize, type BenchEntry, type OptimizeResult } from "./optimizer/optimize";
 import type { ScoreParts, Weights } from "./optimizer/score";
 import { cheapestBed, estimateTripCost, type CostBreakdown } from "./tripCost";
+import { orderWishlist } from "./wishlist";
 import { windowDays } from "./windows";
 
 /** Today as a calendar day in the device's own time zone. */
@@ -121,4 +122,25 @@ export function scorePlan(s: PlanState): Record<string, ScoreParts> {
   if (!ctx) return {};
   const frozen = s.trips.map((t) => ({ ...t, locked: true }));
   return optimize({ ...optimizeInput(s, ctx, frozen), wishlist: [] }).parts;
+}
+
+/**
+ * The bench as the plan stands: wishlist cities with no trip, best-ranked
+ * first, each with the reason it is waiting. Nothing is moved.
+ */
+export function currentBench(s: PlanState): BenchEntry[] {
+  const ctx = planContext(s);
+  if (!ctx) return [];
+  const placed = new Set(s.trips.map((t) => t.cityId));
+  const taken = new Set(s.trips.map((t) => t.windowId));
+  const skipped = new Set(s.skipped);
+  const open = s.windows.filter((w) => !taken.has(w.id) && !skipped.has(w.id) && w.end >= ctx.today);
+  return orderWishlist(s.wishlist)
+    .filter((w) => CITIES[w.cityId] && !placed.has(w.cityId))
+    .map((w): BenchEntry => {
+      const needs = daysNeeded(ctx.home, CITIES[w.cityId]);
+      if (open.length === 0) return { cityId: w.cityId, reason: "no-windows" };
+      if (!open.some((o) => windowDays(o) >= needs)) return { cityId: w.cityId, reason: "too-short", needs };
+      return { cityId: w.cityId, reason: "can-fit" };
+    });
 }

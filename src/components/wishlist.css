@@ -1,0 +1,176 @@
+/* Ranked wishlist: search, Must / Want / Maybe tiers, drag to rank. */
+
+.wl {
+  display: grid;
+  gap: 14px;
+}
+
+.wl-search {
+  margin: 0;
+}
+
+.wl-results,
+.wl-rows {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wl-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 10px 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-md);
+}
+
+.wl-result .row-main {
+  flex: 1 1 140px;
+}
+
+.wl-listed {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.wl-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+/* ---- Tier buttons: a three-way switch. On = filled, with a tick. ---- */
+
+.wl-tiers {
+  display: inline-flex;
+  border: 2px solid var(--line);
+  border-radius: var(--r-pill);
+}
+
+.wl-row .wl-tiers {
+  margin-top: 6px;
+}
+
+.wl-tier {
+  min-height: 32px;
+  padding: 0 11px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  cursor: pointer;
+}
+
+.wl-tier:hover {
+  background: var(--raised);
+}
+
+.wl-tier[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.wl-tier[aria-pressed="true"]::before {
+  content: "✓ ";
+}
+
+.wl-tier:focus-visible,
+.wl-handle:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}
+
+/* ---- Tier groups ---- */
+
+.wl-group-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin: 4px 0 8px;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-heavy);
+}
+
+.wl-count {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.wl-hint {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-regular);
+}
+
+/* Must = solid, Want = ring, Maybe = dashed ring: told apart by shape. */
+.wl-mark {
+  align-self: center;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-pill);
+}
+
+.wl-mark[data-tier="must"] {
+  background: var(--ink);
+}
+
+.wl-mark[data-tier="maybe"] {
+  border-style: dashed;
+}
+
+.wl-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px 8px 4px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--paper);
+}
+
+.wl-row .row-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.wl-row .rank[data-tier="want"],
+.wl-row .rank[data-tier="maybe"] {
+  border: 2px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+}
+
+.wl-row .rank[data-tier="maybe"] {
+  border-style: dashed;
+}
+
+.wl-handle {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: grab;
+  touch-action: none;
+}
+
+.wl-handle:active {
+  cursor: grabbing;
+  color: var(--ink);
+}

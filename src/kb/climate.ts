@@ -31,7 +31,7 @@ export interface Seasons {
 }
 
 /**
- * Best months score within 0.1 of the city's best month (and at least 0.6);
+ * Best months score within 0.1 of the city's best month (and at least 0.75);
  * avoid months score under 0.35; the rest are shoulder. A city that is never
  * comfortable still gets its three best months, so there is always an answer.
  */
@@ -40,7 +40,7 @@ export function seasons(climate: Climate): Seasons {
   const top = Math.max(...scores);
   const out: Seasons = { best: [], shoulder: [], avoid: [] };
   scores.forEach((s, m) => {
-    if (s >= Math.max(0.6, top - 0.1)) out.best.push(m + 1);
+    if (s >= Math.max(0.75, top - 0.1)) out.best.push(m + 1);
     else if (s < 0.35) out.avoid.push(m + 1);
     else out.shoulder.push(m + 1);
   });

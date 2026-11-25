@@ -120,12 +120,19 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
         city: c,
         fare: ctx.fareFor(c, w),
         high: ctx.highFor(c, w),
-        fits: fitScore(days, isFar(ctx.home, c)) !== null,
+        fits: fitScore(days, isFar(ctx.home, c), c.minStay) !== null,
         rank: rank.get(c.id) ?? null,
         taken: taken.has(c.id),
       }))
       .sort((a, b) => Number(b.fits && !b.taken) - Number(a.fits && !a.taken) || (a.fare ?? 9999) - (b.fare ?? 9999));
   }, [ctx, w, wishlist, days, taken]);
+  // The catalog is long: lead with your wishlist and the cheapest fits, the rest on request.
+  const [showAll, setShowAll] = useState(false);
+  const shortlist = useMemo(() => {
+    const cheapest = new Set(options.filter((o) => o.fits && !o.taken).slice(0, 16).map((o) => o.city.id));
+    return options.filter((o) => o.rank !== null || cheapest.has(o.city.id) || o.city.id === currentId);
+  }, [options, currentId]);
+  const listed = showAll ? options : shortlist;
 
   const globe = useMemo(
     () =>
@@ -163,7 +170,7 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
         <i /> Brighter is cheaper for {formatRange(w.start, w.end)}. Tap a city, or pick from the list.
       </p>
       <ul className="rows picker-list">
-        {options.map((o) => (
+        {listed.map((o) => (
           <li key={o.city.id}>
             <button
               type="button"
@@ -186,6 +193,11 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
           </li>
         ))}
       </ul>
+      {options.length > shortlist.length && (
+        <button type="button" className="btn btn-quiet btn-small picker-more" onClick={() => setShowAll((v) => !v)} aria-expanded={showAll}>
+          {showAll ? "Show fewer" : `Show all ${options.length} cities`}
+        </button>
+      )}
     </div>
   );
 }

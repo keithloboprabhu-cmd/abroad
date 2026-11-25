@@ -14,7 +14,7 @@ test("onboarding takes a new student from home base to a drafted map", async ({ 
   await expect(page.getByText("Pick the city you'll live in.")).toBeVisible();
   await expect(page.getByText("Add your university or program.")).toBeVisible();
 
-  await page.getByLabel("City").selectOption("london");
+  await page.locator("#home-form select").selectOption("london");
   await page.getByLabel("University or program").fill("University College London");
   await page.getByLabel("Semester starts").fill("2027-01-11");
   await page.getByLabel("Semester ends").fill("2027-04-23");
@@ -25,11 +25,19 @@ test("onboarding takes a new student from home base to a drafted map", async ({ 
   await expect(page.getByRole("heading", { name: "Where do you want to go?" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Next" })).toBeDisabled();
   for (const city of ["Paris", "Rome", "Dublin"]) await tapCity(page, city);
-  const wishlist = page.getByRole("list", { name: /Your wishlist/ }).getByRole("listitem");
+  const wishlist = page.locator(".wl-rows > li");
   await expect(wishlist).toHaveText([/Paris/, /Rome/, /Dublin/]);
-  await page.getByRole("button", { name: "Move Rome up" }).click();
+  await page.getByRole("button", { name: /^Reorder Rome/ }).press("ArrowUp");
   await expect(wishlist).toHaveText([/Rome/, /Paris/, /Dublin/]);
   await expect(wishlist.first()).toContainText("needs 4 days or more");
+  // Search by a local name and add it as a Must: it goes ahead of every Want.
+  await page.getByLabel("Find a city").fill("Praha");
+  await page.getByRole("group", { name: "Add Prague as" }).getByRole("button", { name: "Must" }).click();
+  await expect(wishlist).toHaveText([/Prague/, /Rome/, /Paris/, /Dublin/]);
+  await page.getByRole("group", { name: "How much you want to go to Prague" }).getByRole("button", { name: "Maybe" }).click();
+  await expect(wishlist).toHaveText([/Rome/, /Paris/, /Dublin/, /Prague/]);
+  await page.getByRole("button", { name: "Remove Prague" }).click();
+  await expect(wishlist).toHaveText([/Rome/, /Paris/, /Dublin/]);
   await page.getByRole("button", { name: "Next" }).click();
 
   // Step 3: free windows. Mark every weekend, then stretch one so Rome fits.

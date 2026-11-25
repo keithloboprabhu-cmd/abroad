@@ -3,8 +3,13 @@ import type { ArcSpec } from "@/globe/Arcs";
 import { frameFor, labelSideFor } from "@/globe/geo";
 import type { GlobeLabel, Overview } from "@/globe/GlobeCanvas";
 import type { PinSpec } from "@/globe/Pins";
+import { distanceKm } from "@/lib/draftPlan";
 import type { City, Trip, WishlistItem } from "@/lib/model";
 import { STATUS_LABEL } from "./StatusGlyph";
+
+/** How far "the neighborhood" reaches when framing the globe around home. */
+const REGION_KM = 2200;
+const EUROPE = ["lisbon", "dublin", "stockholm", "athens", "rome"];
 
 interface Options {
   home: City | null;
@@ -142,10 +147,11 @@ export function buildGlobe({
   // Frame what matters: home and the places in play. While picking from the
   // whole catalog, keep most of Europe in view.
   const focusPoints = labels.filter((l) => l.kind === "home" || l.kind === "city");
-  const overview: Overview =
-    showCandidates || focusPoints.length < 2
-      ? frameFor(home ? [home, ...CITY_LIST] : CITY_LIST, 30)
-      : frameFor(focusPoints);
+  // The catalog spans the world, so the wide view is the home region: cities
+  // within a short flight, or western Europe before a home is picked.
+  const region = home ? CITY_LIST.filter((c) => distanceKm(home, c) < REGION_KM) : EUROPE.map((id) => CITIES[id]);
+  const wide = home ? [home, ...region, ...focusPoints.filter((l) => distanceKm(home, l) < REGION_KM * 2)] : region;
+  const overview: Overview = showCandidates || focusPoints.length < 2 ? frameFor(wide, 30) : frameFor(focusPoints);
 
   return { pins, labels, arcs, overview };
 }

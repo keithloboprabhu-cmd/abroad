@@ -4,10 +4,11 @@ import { useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useReducedMotion } from "motion/react";
-import { CITIES, CITY_LIST } from "@/data/cities";
+import { CITIES, CITY_LIST, REGIONS } from "@/data/cities";
 import { diffDays, formatRange, isISODate } from "@/lib/dates";
-import { isFar } from "@/lib/draftPlan";
 import type { Semester } from "@/lib/model";
+import { benchText } from "@/lib/optimizer/optimize";
+import { replan } from "@/lib/plan";
 import { useSemester, type WeekendLength } from "@/lib/store";
 import { useTheme } from "@/lib/theme";
 import { sortWindows, windowDays } from "@/lib/windows";
@@ -18,6 +19,7 @@ import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { useInsets } from "./useInsets";
 import { WindowEditor } from "./WindowEditor";
+import { WishlistEditor } from "./WishlistEditor";
 import "./app.css";
 import "./ui.css";
 import "./onboarding.css";
@@ -78,21 +80,6 @@ function validate(f: Form): Partial<Record<keyof Form, string>> {
   return e;
 }
 
-function Arrow({ up }: { up?: boolean }) {
-  return (
-    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-      <path
-        d={up ? "M8 13V3M3.5 7.5 8 3l4.5 4.5" : "M8 3v10M3.5 8.5 8 13l4.5-4.5"}
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2.2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
 function Flow() {
   const router = useRouter();
   const reducedMotion = useReducedMotion() ?? false;
@@ -111,7 +98,6 @@ function Flow() {
   const insets = useInsets(bar, dock);
 
   const home = step === 0 ? (CITIES[form.cityId] ?? null) : semester ? CITIES[semester.cityId] : null;
-  const ranked = useMemo(() => [...wishlist].sort((a, b) => a.rank - b.rank), [wishlist]);
   const sorted = useMemo(() => sortWindows(windows), [windows]);
   const selectedWindow = windows.find((w) => w.id === selectedWindowId) ?? null;
   const tripByWindow = useMemo(() => new Map(trips.map((t) => [t.windowId, t])), [trips]);
@@ -168,7 +154,11 @@ function Flow() {
   };
 
   const canNext = step === 1 ? wishlist.length > 0 : step === 2 ? windows.length > 0 : true;
-  const unplaced = step === 3 ? ranked.filter((w) => !trips.some((t) => t.cityId === w.cityId)) : [];
+  // The draft is the optimizer's own output, so running it again gives the same plan plus the bench.
+  const bench = useMemo(
+    () => (step === 3 ? (replan({ ...useSemester.getState(), trips, wishlist, windows })?.bench ?? []) : []),
+    [step, trips, wishlist, windows],
+  );
 
   return (
     <main className="app">
@@ -211,7 +201,9 @@ function Flow() {
                 <h1 id="step-title" className="sheet-title">
                   Where do you want to go?
                 </h1>
-                <p className="sheet-lede">Tap cities on the globe. The top of your list gets first pick of your weekends.</p>
+                <p className="sheet-lede">
+                  Add as many cities as you like and rank them. The higher a city sits, the harder the planner works to fit it in.
+                </p>
               </>
             )}
             {step === 2 && (
@@ -248,10 +240,14 @@ function Flow() {
                   <span>City</span>
                   <select value={form.cityId} onChange={(e) => set("cityId", e.target.value)} aria-invalid={Boolean(errors.cityId)}>
                     <option value="">Pick a city</option>
-                    {CITY_LIST.map((c) => (
-                      <option key={c.id} value={c.id}>
-                        {c.name}, {c.country}
-                      </option>
+                    {REGIONS.map((region) => (
+                      <optgroup key={region} label={region}>
+                        {CITY_LIST.filter((c) => c.region === region).map((c) => (
+                          <option key={c.id} value={c.id}>
+                            {c.name}, {c.country}
+                          </option>
+                        ))}
+                      </optgroup>
                     ))}
                   </select>
                 </label>
@@ -307,45 +303,7 @@ function Flow() {
               </form>
             )}
 
-            {step === 1 &&
-              (ranked.length === 0 ? (
-                <p className="empty">No cities yet. Tap one on the globe to start your list.</p>
-              ) : (
-                <ol className="rows" aria-label="Your wishlist, most wanted first">
-                  {ranked.map((w, i) => {
-                    const c = CITIES[w.cityId];
-                    return (
-                      <li className="row" key={w.cityId}>
-                        <span className="rank mono">{w.rank}</span>
-                        <div className="row-main">
-                          <div className="row-title">{c.name}</div>
-                          <div className="row-sub">
-                            {c.country}
-                            {home && isFar(home, c) ? ", needs 4 days or more" : ""}
-                          </div>
-                        </div>
-                        <button type="button" className="icon-btn" disabled={i === 0} onClick={() => store.moveWish(w.cityId, -1)} aria-label={`Move ${c.name} up`}>
-                          <Arrow up />
-                        </button>
-                        <button
-                          type="button"
-                          className="icon-btn"
-                          disabled={i === ranked.length - 1}
-                          onClick={() => store.moveWish(w.cityId, 1)}
-                          aria-label={`Move ${c.name} down`}
-                        >
-                          <Arrow />
-                        </button>
-                        <button type="button" className="icon-btn" onClick={() => store.toggleWish(w.cityId)} aria-label={`Remove ${c.name}`}>
-                          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                            <path d="m4 4 8 8M12 4l-8 8" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
-                          </svg>
-                        </button>
-                      </li>
-                    );
-                  })}
-                </ol>
-              ))}
+            {step === 1 && <WishlistEditor home={home} />}
 
             {step === 2 && semester && (
               <>
@@ -429,10 +387,21 @@ function Flow() {
                     );
                   })}
                 </ol>
-                {unplaced.length > 0 && (
-                  <p className="flag draft-note">
-                    No window fits {unplaced.map((w) => CITIES[w.cityId].name).join(", ")} yet. Far cities need 4 days or more, so stretch a window or add one.
-                  </p>
+                {bench.length > 0 && (
+                  <section className="bench" aria-labelledby="bench-title">
+                    <h2 id="bench-title" className="bench-title">
+                      On the bench <span className="mono">{bench.length}</span>
+                    </h2>
+                    <p className="row-sub">These have no window yet. Free up a weekend or move them up your list.</p>
+                    <ul className="bench-rows">
+                      {bench.slice(0, 6).map((b) => (
+                        <li key={b.cityId}>
+                          <strong>{CITIES[b.cityId].name}</strong> <span>{benchText(b)}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    {bench.length > 6 && <p className="row-sub">And {bench.length - 6} more.</p>}
+                  </section>
                 )}
                 <p className="sheet-lede draft-next">
                   Next, <Link href="/schedule">add your class schedule</Link> to find long weekends you might be missing.

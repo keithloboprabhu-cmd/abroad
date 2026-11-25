@@ -44,7 +44,10 @@ export function StickerBook() {
 
   const stats = homeStats(ctx.home, windows, state.trips, CITIES, ctx.today);
   const mine = CITY_LIST.filter((c) => earned.has(c.id));
-  const rest = CITY_LIST.filter((c) => !earned.has(c.id) && c.id !== ctx.home.id);
+  // With 150 cities in the catalog, only the ones in play are shown as still to earn.
+  const inPlay = new Set([...state.wishlist.map((w) => w.cityId), ...state.trips.map((t) => t.cityId)]);
+  const rest = CITY_LIST.filter((c) => inPlay.has(c.id) && !earned.has(c.id) && c.id !== ctx.home.id);
+  const beyond = CITY_LIST.length - 1 - mine.length - rest.length;
 
   return (
     <main className="page">
@@ -100,6 +103,8 @@ export function StickerBook() {
               </li>
             ))}
           </ul>
+          {rest.length === 0 && <p className="empty">Cities on your wishlist show up here until you earn them.</p>}
+          {beyond > 0 && <p className="sheet-lede sticker-beyond">Plus {beyond} more cities in the catalog, each with a sticker to earn.</p>}
         </section>
       </div>
     </main>

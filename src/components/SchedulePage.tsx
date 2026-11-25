@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import { CITIES } from "@/data/cities";
 import { WEEKDAYS_SHORT, formatRange, formatWithWeekday, isISODate } from "@/lib/dates";
 import type { EventKind, Semester } from "@/lib/model";
+import { benchText } from "@/lib/optimizer/optimize";
+import { currentBench } from "@/lib/plan";
 import { useSemester } from "@/lib/store";
 import { findConflicts, suggestWindows, windowDays } from "@/lib/windows";
 import { SemesterCalendar } from "./SemesterCalendar";
@@ -12,6 +14,7 @@ import { navFrom } from "./nav";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { WindowEditor } from "./WindowEditor";
+import { WishlistEditor } from "./WishlistEditor";
 import "./app.css";
 import "./ui.css";
 import "./onboarding.css";
@@ -153,6 +156,7 @@ function Schedule({ semester }: { semester: Semester }) {
   const trips = useSemester((s) => s.trips);
   const store = useSemester();
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const bench = useMemo(() => currentBench(store), [store]);
 
   const suggestions = useMemo(() => suggestWindows(semester, classes, events, windows), [semester, classes, events, windows]);
   const conflictIds = useMemo(
@@ -312,6 +316,28 @@ function Schedule({ semester }: { semester: Semester }) {
                 <button type="button" className="btn btn-quiet btn-small redraft" onClick={store.replan}>
                   Fill open windows from my wishlist
                 </button>
+              )}
+            </section>
+
+            <section className="sheet panel" aria-labelledby="wishlist-title">
+              <h2 id="wishlist-title" className="panel-title">
+                Wishlist
+              </h2>
+              <p className="panel-note">Rank as many cities as you like. Must comes first, then Want, then Maybe.</p>
+              <WishlistEditor home={CITIES[semester.cityId] ?? null} />
+              {bench.length > 0 && (
+                <section className="bench" aria-labelledby="bench-title">
+                  <h3 id="bench-title" className="bench-title">
+                    On the bench <span className="mono">{bench.length}</span>
+                  </h3>
+                  <ul className="bench-rows">
+                    {bench.map((b) => (
+                      <li key={b.cityId}>
+                        <strong>{CITIES[b.cityId].name}</strong> <span>{benchText(b)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
               )}
             </section>
           </div>

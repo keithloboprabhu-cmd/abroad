@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { WishlistItem } from "./model";
 import { rankValue } from "./optimizer/score";
+import { currentBench, type PlanState } from "./plan";
 import { addWish, inTier, moveWithinTier, orderWishlist, removeWish, reorderTier, setTier } from "./wishlist";
 
 const ids = (list: WishlistItem[]) => list.map((w) => `${w.rank}:${w.cityId}:${w.tier}`);
@@ -71,5 +72,35 @@ describe("rankValue", () => {
   it("never reaches zero, however long the list", () => {
     expect(rankValue(150, "maybe")).toBeGreaterThan(0);
     expect(rankValue(150)).toBeLessThan(rankValue(149));
+  });
+});
+
+describe("currentBench", () => {
+  const state = (over: Partial<PlanState> = {}): PlanState => ({
+    semester: { cityId: "london", university: "UCL", housingAddress: "", start: "2027-01-11", end: "2027-04-23", homeAirports: [] },
+    windows: [
+      { id: "w1", start: "2027-02-05", end: "2027-02-07", type: "weekend", source: "user" },
+      { id: "w2", start: "2027-03-05", end: "2027-03-07", type: "weekend", source: "user" },
+    ],
+    wishlist: addWish(addWish(addWish([], "paris", "must"), "rome", "must"), "bruges", "want"),
+    trips: [{ id: "w1:paris", windowId: "w1", cityId: "paris", status: "idea" }],
+    skipped: [],
+    weights: { price: 60, weather: 40 },
+    budget: { total: 0, currency: "USD", fixed: [] },
+    expenses: [],
+    clock: "2027-01-15",
+    ...over,
+  });
+
+  it("lists wishlist cities with no trip, with the reason for each", () => {
+    expect(currentBench(state())).toEqual([
+      { cityId: "rome", reason: "too-short", needs: 4 },
+      { cityId: "bruges", reason: "can-fit" },
+    ]);
+  });
+
+  it("says so when every window is taken", () => {
+    const trips = [...state().trips, { id: "w2:bruges", windowId: "w2", cityId: "bruges", status: "idea" as const }];
+    expect(currentBench(state({ trips }))).toEqual([{ cityId: "rome", reason: "no-windows" }]);
   });
 });

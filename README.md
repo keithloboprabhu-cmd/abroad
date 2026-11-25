@@ -20,7 +20,8 @@ data, and the app says so wherever a number appears.
 
 What works today:
 
-- **Onboarding** (`/onboarding`): home base, a wishlist you rank by tapping cities on the globe, free weekends on a semester calendar, and a first plan. Or load the seeded "Spring in London" demo.
+- **Onboarding** (`/onboarding`): home base, a wishlist of as many cities as you like, free weekends on a semester calendar, and a first plan. Or load the seeded "Spring in London" demo.
+- **Ranked wishlist**: search 150 cities by name or local name ("Praha", "Firenze"), add each as a Must, Want or Maybe, and drag to rank within a tier. Cities the plan cannot place go to a bench with the reason. Edit it any time on the schedule screen.
 - **Map** (`/`): the globe with your trips, a timeline you drag to see where you are each weekend, and the departure board.
 - **Semester optimizer**: the board's Re-plan button assigns wishlist cities to free windows, scored on fare, weather, fit, budget and wishlist rank. Lock a pick, move it to another window (it swaps if that one is taken), remove it, or shift the price and weather priorities; everything unlocked is re-planned around what is fixed.
 - **Trip planner** (`/trip`): pick a destination (cheaper cities glow brighter on the globe), compare fares by departure day, choose a neighborhood, build a day-by-day itinerary, check the cost against your safe spend, and book through deep links.
@@ -37,6 +38,7 @@ What works today:
 
 Not built yet:
 
+- **City guides.** The knowledge base has its tables, schema core, search and a 150-city catalog with real climate data, but every city is still a stub: the researched guides, the guide screen, the on-demand research engine and the review queue are not built. See `docs/DECISIONS.md`.
 - **Saving to Supabase and sign-in.** The schema, row level security and the nightly fare job are written, but no project is connected, so the fare job has never run against the live Travelpayouts API.
 - **Street-level city maps.** The trip planner draws each day to scale without streets. MapLibre takes over once a tile source is chosen.
 - **Real friend accounts.** Friends are "ghosts" you type in yourself.
@@ -64,6 +66,8 @@ Open http://localhost:3000. Add `?perf=1` to see frame times while the globe mov
 | `npm run tokens` | Regenerate `src/design/tokens.css` from `tokens.ts` |
 | `npm run heightmap` | Re-bake the globe's land and border texture from Natural Earth data |
 | `npm run icons` | Regenerate the app icons |
+| `npm run kb:climate` | Fetch five-year monthly climate for every catalog city from Open-Meteo (resumable) |
+| `npm run kb:index` | Rebuild the bundled city index from the catalog, climate and guides |
 | `node scripts/record-hero.mjs` | Re-record the hero GIF (needs a production server on port 3100 and ffmpeg) |
 
 ## Layout
@@ -131,23 +135,30 @@ with tests beside them.
 ## How the optimizer works
 
 Planning a semester is an assignment problem: each free window gets at most one
-city and each city at most one window. Every possible pairing gets a score from
-0 to 1, built from five parts:
+city and each city at most one window. Every possible pairing gets a feature
+score from 0 to 1, built from four parts:
 
 | Part | What scores well |
 | --- | --- |
 | Price | A cheap date for that city, and cheap in absolute terms |
-| Weather | An average high between 18 and 26°C |
-| Fit | Far cities in 4 to 5 day windows; near cities in 2 to 3 |
+| Weather | A comfortable high and few rainy days, in a month the city is at its best |
+| Fit | Far cities in 4 to 5 day windows; near cities in 2 to 3; never under a city's minimum stay |
 | Budget | A trip cost at or under your safe spend per weekend |
-| Rank | Higher on your wishlist |
 
-Price and weather share 55% of the score in the proportion you set with the
-sliders; fit takes 20%, rank 15% and budget 10%. Pairings that cannot work (a
-far city in a 3-day window) are ruled out, and the Hungarian algorithm then
-finds the set of pairings with the highest total. That is the best plan
-overall, which a first-come greedy pass can miss. Anything locked, pinned,
-planned or booked is taken out of the problem first and left where it is.
+Price and weather share 65% of the feature score in the proportion you set
+with the sliders; fit takes 23% and budget 12%.
+
+The feature score is then multiplied by the city's rank value:
+`1 / (1 + 0.15 × (rank − 1))`, times 1.0 for a Must, 0.6 for a Want and 0.3 for
+a Maybe. Your top city counts in full, the eighth counts half, and a Maybe has
+to be a far better deal than a Must to take a window from it.
+
+Pairings that cannot work (a far city in a 3-day window) are ruled out, and the
+Hungarian algorithm then finds the set of pairings with the highest total.
+That is the best plan overall, which a first-come greedy pass can miss.
+Anything locked, pinned, planned or booked is taken out of the problem first
+and left where it is. Cities left without a window go to the bench, each with
+its reason: no window left, none long enough, or outranked.
 
 The code is in `src/lib/optimizer/`, with tests that check it against brute
 force on small cases.

@@ -60,7 +60,7 @@ export interface OptimizeResult {
   bench: BenchEntry[];
 }
 
-export type BenchReason = "no-windows" | "too-short" | "outranked";
+export type BenchReason = "no-windows" | "too-short" | "outranked" | "can-fit";
 
 export interface BenchEntry {
   cityId: string;
@@ -78,6 +78,7 @@ export function daysNeeded(home: City, city: City): number {
 export function benchText(entry: BenchEntry): string {
   if (entry.reason === "no-windows") return "No free window is left.";
   if (entry.reason === "too-short") return `Needs ${entry.needs} days, and no free window is that long.`;
+  if (entry.reason === "can-fit") return "A free window fits it. Fill your open windows to place it.";
   return "Cities higher on your list took every window it fits.";
 }
 
