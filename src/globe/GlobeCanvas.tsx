@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useEffect, useMemo, useRef, useState } from "react";
+import { Component, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Canvas, invalidate, useFrame, useThree } from "@react-three/fiber";
 import { Group, PerspectiveCamera, Vector3 } from "three";
 import type { ThemeName } from "@/design/tokens";
@@ -269,6 +269,23 @@ function PerfMeter({ target }: { target: React.RefObject<HTMLDivElement | null> 
   return null;
 }
 
+/**
+ * If WebGL is missing or the graphics context dies, drop the globe rather
+ * than the whole screen. City buttons, the board and the forms keep working.
+ */
+class GlobeBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+  componentDidCatch(error: unknown) {
+    console.warn("Globe could not render:", error);
+  }
+  render() {
+    return this.state.failed ? null : this.props.children;
+  }
+}
+
 export default function GlobeCanvas(props: Props) {
   const { focus, onSelect, labels, reducedMotion } = props;
   const [controller] = useState(() => new GlobeController());
@@ -368,6 +385,7 @@ export default function GlobeCanvas(props: Props) {
         invalidate();
       }}
     >
+      <GlobeBoundary>
       <Canvas
         frameloop="demand"
         dpr={[1, 2]}
@@ -377,6 +395,7 @@ export default function GlobeCanvas(props: Props) {
         <Scene {...props} controller={controller} labelEls={labelEls} />
         {showPerf && <PerfMeter target={perf} />}
       </Canvas>
+      </GlobeBoundary>
 
       <div className="globe-labels">
         {labels.map((l) => (

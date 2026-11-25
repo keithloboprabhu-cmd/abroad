@@ -29,17 +29,20 @@
 }
 
 /*
- * A zero-size button glued to the city. Its tap target is a circle over the
- * pin, so a city stays tappable even when its name is hidden to avoid clutter.
+ * A round button centered on the city. It is the tap target, so a city stays
+ * tappable even when its name is hidden to avoid clutter.
  */
 .globe-anchor {
+  --hit: 40px;
   position: absolute;
   left: 0;
   top: 0;
-  width: 0;
-  height: 0;
+  width: var(--hit);
+  height: var(--hit);
+  margin: calc(var(--hit) / -2) 0 0 calc(var(--hit) / -2);
   padding: 0;
   border: 0;
+  border-radius: var(--r-pill);
   background: none;
   opacity: 0;
   cursor: pointer;
@@ -47,28 +50,11 @@
   will-change: transform;
 }
 
-.globe-anchor::before {
-  content: "";
-  position: absolute;
-  left: -20px;
-  top: -20px;
-  width: 40px;
-  height: 40px;
-  border-radius: var(--r-pill);
-}
-
-.globe-anchor[data-kind="candidate"]::before {
-  left: -14px;
-  top: -14px;
-  width: 28px;
-  height: 28px;
+.globe-anchor[data-kind="candidate"] {
+  --hit: 28px;
 }
 
 .globe-anchor:focus-visible {
-  outline: none;
-}
-
-.globe-anchor:focus-visible::before {
   outline: 3px solid var(--airmail-blue);
   outline-offset: -4px;
 }
@@ -116,26 +102,26 @@
 }
 
 .globe-label[data-side="right"] {
-  left: var(--offset);
-  top: 0;
+  left: calc(50% + var(--offset));
+  top: 50%;
   translate: 0 -50%;
 }
 
 .globe-label[data-side="left"] {
-  right: var(--offset);
-  top: 0;
+  right: calc(50% + var(--offset));
+  top: 50%;
   translate: 0 -50%;
 }
 
 .globe-label[data-side="top"] {
-  left: 0;
-  bottom: var(--offset);
+  left: 50%;
+  bottom: calc(50% + var(--offset));
   translate: -50% 0;
 }
 
 .globe-label[data-side="bottom"] {
-  left: 0;
-  top: var(--offset);
+  left: 50%;
+  top: calc(50% + var(--offset));
   translate: -50% 0;
 }
 
