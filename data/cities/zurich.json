@@ -1,0 +1,607 @@
+{
+  "id": "zurich",
+  "name": "Zurich",
+  "country_code": "CH",
+  "region": "Central Europe",
+  "lat": 47.3769,
+  "lng": 8.5417,
+  "timezone": "Europe/Zurich",
+  "currency": "CHF",
+  "languages": [
+    "German (Swiss German spoken, standard German written)",
+    "English widely spoken"
+  ],
+  "tagline": "Lake swims, river bars and a creative west end in one of the world's most expensive cities; the main gateway to the Alps.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "ETH Zurich",
+      "University of Zurich (UZH)",
+      "Zurich University of the Arts (ZHdK)",
+      "ZHAW Zurich University of Applied Sciences"
+    ],
+    "note": "ETH and UZH take US exchange students mainly in engineering, sciences and economics through university partnerships rather than big program centers. Expect very high living costs and a tight housing market."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "ZRH",
+        "name": "Zurich Airport (Kloten)",
+        "km_to_center": 10
+      },
+      {
+        "iata": "BSL",
+        "name": "EuroAirport Basel-Mulhouse-Freiburg (easyJet and Wizz Air base; about 1 hour 15 minutes away by bus and train)",
+        "km_to_center": 85
+      }
+    ],
+    "main_rail_stations": [
+      "Zürich HB (Hauptbahnhof): trains every half hour to Bern, Basel and Lucerne, plus direct trains to Milan, Munich, Stuttgart, Paris (TGV Lyria) and Vienna",
+      "Zürich Oerlikon",
+      "Zürich Stadelhofen"
+    ],
+    "intercity_bus": "FlixBus leaves from the Carpark Sihlquai coach terminal next to Zürich HB; useful for cheap rides to Munich, Milan and Lyon, but trains are faster inside Switzerland."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "ZRH",
+      "mode": "train",
+      "route": "S-Bahn, IR or IC train from the station under the airport",
+      "to": "Zürich HB",
+      "minutes": 12,
+      "price": 7.2,
+      "currency": "CHF",
+      "notes": "ZVV single ticket for 3 zones (the airport zone plus city zone 110, which counts double), valid 1 hour, on the price list valid from 14 December 2025. Trains leave every few minutes from early morning to after midnight. ZVV fares rise on 13 December 2026 (the city single goes up 10 rappen), so expect a little more after that. Buy in the ZVV or SBB app or at a machine before boarding; there are no barriers but inspectors fine fare dodgers. Older guides quote CHF 6.80.",
+      "verification": "verified",
+      "sources": [
+        "https://www.zvv.ch/content/dam/zvv/publikationen/info/tickets/tickets-und-preise-en.pdf",
+        "https://www.iamexpat.ch/lifestyle/lifestyle-news/what-you-should-know-about-zurich-transport-fares-rising-december"
+      ]
+    },
+    {
+      "from_iata": "ZRH",
+      "mode": "tram",
+      "route": "Tram 10 via Oerlikon",
+      "to": "Zürich HB (Bahnhofplatz)",
+      "minutes": 35,
+      "price": 7.2,
+      "currency": "CHF",
+      "notes": "Same 3-zone ticket as the train. Slower, but handy if you are staying around Oerlikon, Irchel or ETH Zentrum.",
+      "verification": "verified",
+      "source": "https://www.zvv.ch/content/dam/zvv/publikationen/info/tickets/tickets-und-preise-en.pdf"
+    },
+    {
+      "from_iata": "ZRH",
+      "mode": "taxi",
+      "route": "Metered taxi or Uber",
+      "to": "City center",
+      "minutes": 20,
+      "price": null,
+      "currency": "CHF",
+      "notes": "Expensive (very roughly CHF 60-70); the train is faster in traffic.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "BSL",
+      "mode": "bus + train",
+      "route": "Bus 50 to Basel SBB, then IC/IR train",
+      "to": "Zürich HB",
+      "minutes": 80,
+      "price": null,
+      "currency": "CHF",
+      "notes": "Leave the airport by the Swiss exit. The Basel-Zurich train runs every half hour; Supersaver fares bought early in the SBB app are much cheaper than the full fare.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Trams do most of the work, backed by buses, S-Bahn trains, lake boats and two funiculars, all on one ZVV ticket. The whole city is zone 110 (it counts as two zones). The old town and lakefront are compact and walkable; hills rise on both sides.",
+    "tickets": [
+      {
+        "name": "Single ticket, 1-2 zones (covers all of zone 110, Zurich city), valid 1 hour",
+        "price": 4.7,
+        "currency": "CHF",
+        "notes": "Rises to CHF 4.80 on 13 December 2026. Half-fare card holders pay CHF 3.30.",
+        "verification": "verified",
+        "sources": [
+          "https://www.zvv.ch/en/travelcards-and-tickets/tickets/single-tickets.html",
+          "https://www.iamexpat.ch/lifestyle/lifestyle-news/what-you-should-know-about-zurich-transport-fares-rising-december"
+        ]
+      },
+      {
+        "name": "Short distance (Kurzstrecke), valid 30 minutes",
+        "price": 2.8,
+        "currency": "CHF",
+        "notes": "Only a few stops; the machine shows which stops count. Unchanged in December 2026.",
+        "verification": "verified",
+        "sources": [
+          "https://www.zvv.ch/en/travelcards-and-tickets/tickets/single-tickets.html",
+          "https://www.iamexpat.ch/lifestyle/lifestyle-news/what-you-should-know-about-zurich-transport-fares-rising-december"
+        ]
+      },
+      {
+        "name": "24-hour ticket, 1-2 zones (city)",
+        "price": 9.4,
+        "currency": "CHF",
+        "notes": "Costs the same as two singles; the 3-zone version that includes the airport costs CHF 14.40. Prices from the list valid from 14 December 2025.",
+        "verification": "verified",
+        "source": "https://www.zvv.ch/content/dam/zvv/publikationen/info/tickets/tickets-und-preise-en.pdf"
+      }
+    ],
+    "passes": [
+      "Half Fare Travelcard (see country rules): halves ZVV and national tickets; worth it for a semester",
+      "ZVV monthly NetworkPass for students staying a semester; the 9 O'Clock monthly pass (CHF 174 from 13 December 2026) is valid after 9am on weekdays",
+      "Zürich Card (24 or 72 hours): transport including the airport plus museum discounts; only worth it with several museums"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "ZVV app (check-in feature charges the right fare automatically)",
+      "SBB Mobile",
+      "Uber",
+      "PubliBike"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt (limited)"
+    ],
+    "bikes_scooters": "PubliBike bike share and Lime, Voi and Tier e-scooters; separated bike lanes are patchy in the center and tram rails catch wheels.",
+    "night_transport": "Trams stop around 12:30am. On Friday and Saturday nights the ZVV night network (night S-Bahn and night buses) runs until about 4am; a regular ticket for the zones you travel is enough, with no night supplement."
+  },
+  "neighborhoods": [
+    {
+      "name": "Kreis 4 (Langstrasse)",
+      "vibe": "Bars, kebab shops, live music and the red-light strip; the liveliest and cheapest-feeling part of town",
+      "stay_here_if": "You want nightlife on the doorstep and do not mind noise"
+    },
+    {
+      "name": "Kreis 5 (Zürich-West)",
+      "vibe": "Converted industrial quarter: Im Viadukt arches, Frau Gerolds Garten, clubs and the Prime Tower",
+      "stay_here_if": "You want design hotels, clubs and a short ride to the station"
+    },
+    {
+      "name": "Niederdorf (Altstadt)",
+      "vibe": "Car-free old town lanes on the east bank with pubs, fondue restaurants and the Grossmünster",
+      "stay_here_if": "You have one or two nights and want everything on foot"
+    },
+    {
+      "name": "Wiedikon (Kreis 3)",
+      "vibe": "Residential, with good cafes and bars around Idaplatz and easy trams",
+      "stay_here_if": "You want a local feel at slightly lower prices"
+    },
+    {
+      "name": "Oerlikon",
+      "vibe": "Northern business district with cheaper chain hotels, 6 minutes by train from HB and on the airport line",
+      "stay_here_if": "You want the cheapest beds near the airport"
+    },
+    {
+      "name": "Seefeld",
+      "vibe": "Leafy and upmarket on the lake's east shore, with swimming spots and lakeside walks",
+      "stay_here_if": "The lake is the point and your budget is bigger"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Altstadt, Grossmünster and Lindenhof",
+      "category": "neighborhood",
+      "why": "Medieval lanes on both banks of the Limmat; climb the Grossmünster's tower and look over the river from the Lindenhof terrace",
+      "price_note": "Free to wander; small fee for the Grossmünster tower climb",
+      "booking": "none"
+    },
+    {
+      "name": "Fraumünster",
+      "category": "landmark",
+      "why": "Five stained-glass windows by Marc Chagall in the choir",
+      "price_note": "Small entry fee; audio guide included",
+      "booking": "none"
+    },
+    {
+      "name": "Kunsthaus Zürich",
+      "category": "museum",
+      "why": "Switzerland's biggest art museum: Giacometti, Munch, Monet and the Bührle collection in the new Chipperfield wing",
+      "price_note": "Paid; reduced price for students; the collection is free on some weekday evenings (check the current free day)",
+      "booking": "none"
+    },
+    {
+      "name": "Swiss National Museum (Landesmuseum)",
+      "category": "history",
+      "why": "Castle-like building behind the station telling Swiss history from the Middle Ages to now",
+      "price_note": "Paid; reduced for students; under-16s free",
+      "booking": "none"
+    },
+    {
+      "name": "Lake Zurich and the lakefront",
+      "category": "outdoors",
+      "why": "Promenades at Bürkliplatz and Zürichhorn, summer swimming at the lake baths, and ZSG boats that are part of the ZVV network",
+      "price_note": "Promenade free; short lake boat trips covered by ZVV tickets for the right zones; lake baths charge a small entry in summer",
+      "booking": "none",
+      "student_tip": "On a hot evening join locals at the lake or river baths; many turn into bars after sunset"
+    },
+    {
+      "name": "Uetliberg",
+      "category": "viewpoint",
+      "why": "Zurich's house mountain: view over the city, lake and Alps, with a ridge walk to Felsenegg",
+      "price_note": "S10 train from HB on a ZVV ticket; walking is free",
+      "booking": "none"
+    },
+    {
+      "name": "ETH Polyterrasse via the Polybahn",
+      "category": "viewpoint",
+      "why": "Ride the little red funicular from Central to the ETH main building terrace for a free view over the old town",
+      "price_note": "Terrace free; Polybahn on a ZVV ticket",
+      "booking": "none"
+    },
+    {
+      "name": "Lindt Home of Chocolate (Kilchberg)",
+      "category": "experience",
+      "why": "Chocolate museum and the world's tallest chocolate fountain beside the Lindt factory",
+      "price_note": "Paid; timed tickets; reduced for students",
+      "booking": "recommended"
+    },
+    {
+      "name": "Im Viadukt and Frau Gerolds Garten",
+      "category": "neighborhood",
+      "why": "Shops and a market hall under railway arches, and a container-built garden bar that serves fondue in winter",
+      "price_note": "Free to browse",
+      "booking": "none"
+    },
+    {
+      "name": "Rhine Falls (day trip)",
+      "category": "outdoors",
+      "why": "Europe's most powerful waterfall, 50 minutes by train",
+      "price_note": "Viewing paths partly free; boat to the rock and the Laufen castle path are paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Swim in the Limmat at the free Oberer Letten river pool in summer",
+    "Sunset from the Lindenhof or the ETH Polyterrasse",
+    "Walk the Uetliberg-Felsenegg ridge and take the cable car down to Adliswil",
+    "Lake promenade from Bürkliplatz to Zürichhorn and the Chinese Garden area",
+    "Public drinking fountains everywhere: refill instead of buying water",
+    "Fill up at Migros and Coop takeaway counters instead of restaurants"
+  ],
+  "student_discounts": [
+    "Most museums give a reduced rate with a student ID; ISIC helps where a US card is not recognized",
+    "ETH and UZH cafeterias (Mensa) are open to visitors; prices are lowest with a Swiss student card",
+    "Under-25s get discounted Supersaver and youth offers on SBB",
+    "Kunsthaus and Landesmuseum reduced tickets for students"
+  ],
+  "hidden_gems": [
+    "Oberer Letten: river swimming and a summer bar under the railway viaduct",
+    "Rietberg Museum and its park villas (non-European art)",
+    "Rote Fabrik, a lakeside cultural center in an old factory",
+    "Frauenbadi and Männerbad, 19th-century river baths that become the Barfussbar in summer",
+    "Thermalbad & Spa in the old Hürlimann brewery vaults",
+    "Bürkliplatz flea market on Saturdays in summer"
+  ],
+  "day_trips": [
+    {
+      "name": "Rhine Falls (Neuhausen) and Schaffhausen",
+      "minutes": 50,
+      "mode": "train",
+      "why": "The waterfall plus a well-kept old town with painted oriel windows"
+    },
+    {
+      "name": "Lucerne",
+      "minutes": 45,
+      "mode": "IR/IC train",
+      "why": "Chapel Bridge, the lake, and Pilatus or Rigi"
+    },
+    {
+      "name": "Stein am Rhein",
+      "minutes": 60,
+      "mode": "train",
+      "why": "Tiny painted medieval town on the Rhine"
+    },
+    {
+      "name": "Rapperswil",
+      "minutes": 35,
+      "mode": "S-Bahn (or a lake boat in summer)",
+      "why": "Rose town with a castle and a long wooden bridge across the lake"
+    },
+    {
+      "name": "St. Gallen",
+      "minutes": 65,
+      "mode": "IC train",
+      "why": "The Abbey Library, a UNESCO baroque hall"
+    },
+    {
+      "name": "Mount Rigi",
+      "minutes": 90,
+      "mode": "train to Arth-Goldau, then cogwheel railway",
+      "why": "Classic Alpine panorama without going to the high Alps"
+    },
+    {
+      "name": "Baden",
+      "minutes": 20,
+      "mode": "train",
+      "why": "Old town and the new thermal baths"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "lucerne",
+    "interlaken",
+    "geneva",
+    "munich",
+    "milan",
+    "como",
+    "strasbourg",
+    "freiburg",
+    "innsbruck"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Zürcher Geschnetzeltes (veal in cream sauce) with Rösti",
+      "Cheese fondue or raclette in winter",
+      "Bratwurst from a street grill with a bürli roll",
+      "Luxemburgerli (mini macarons) from Confiserie Sprüngli",
+      "Birchermüesli (invented in Zurich)",
+      "Swiss chocolate from a confiserie, not the airport",
+      "A local lager or a glass of white wine from the lake shores"
+    ],
+    "cheap_eats": [
+      "Migros and Coop restaurants and takeaway counters (the student standby)",
+      "Bratwurst and kebab stands along Langstrasse",
+      "Hiltl, the world's oldest vegetarian restaurant (since 1898), with a pay-by-weight buffet",
+      "ETH and UZH Mensas for a hot lunch"
+    ],
+    "coffee": [
+      "Confiserie Sprüngli on Paradeplatz (historic, pricey)",
+      "Specialty roasters and cafes in Kreis 4 and Kreis 5"
+    ],
+    "markets": [
+      "Bürkliplatz market (Tuesday and Friday mornings)",
+      "Helvetiaplatz market (Tuesday and Friday)",
+      "Markthalle Im Viadukt",
+      "Christmas market inside Zürich HB (late November to 24 December)"
+    ],
+    "typical_prices": {
+      "coffee": 5.5,
+      "beer": 9,
+      "cheap_meal": 20,
+      "sit_down_meal": 45,
+      "currency": "CHF",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Langstrasse (Kreis 4)",
+        "vibe": "Dense strip of bars, dives and small clubs; busy every night"
+      },
+      {
+        "name": "Zürich-West (Kreis 5)",
+        "vibe": "Techno clubs, garden bars and venues in old industrial buildings around Geroldstrasse"
+      },
+      {
+        "name": "Niederdorf",
+        "vibe": "Pubs and wine bars in the old town; more tourists and students"
+      },
+      {
+        "name": "River and lake baths (summer)",
+        "vibe": "Barfussbar, Oberer Letten and lakeside bars after sunset"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Hive",
+        "type": "club",
+        "note": "Long-running techno club at Geroldstrasse 5 in Zürich-West; open Thursday to Saturday nights, Saturday sessions run into the morning; 18+ nights"
+      },
+      {
+        "name": "Kaufleuten",
+        "type": "club and event venue",
+        "note": "Central club, concert and talk venue near Paradeplatz; weekend party nights with cheap or free entry on some nights"
+      },
+      {
+        "name": "Frau Gerolds Garten",
+        "type": "garden bar",
+        "note": "Container-built garden bar and restaurant at Geroldstrasse 23; summer terrace, then a winter fondue garden and fireside room from October to early March"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; all three showed current programs or hours in November 2026.",
+    "typical_hours": "Bars to midnight-2am on weeknights; clubs open around 11pm and run to 4am or much later on weekends (Hive's Saturday nights go to about 9am).",
+    "dress_code_note": "Relaxed; techno clubs prefer dark, casual clothes and may refuse large groups. Bring ID: many club nights are 18+ and some 20+ or 21+.",
+    "student_nights": "ETH and UZH student associations throw big parties during the semester (watch VSETH and VSUZH listings); otherwise it's Langstrasse bar-hopping or summer evenings at the river baths. Drinks are very expensive, so locals often start at home."
+  },
+  "cannabis": {
+    "status": "illegal (small-amount possession not punished; use fined)",
+    "summary": "See country rules. Zurich runs the Züri Can scientific pilot of legal cannabis sales through social clubs, pharmacies and a drug-checking site, but it is open only to registered adult residents of the city; visitors cannot buy legally.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Legal in parks, on the lakefront and by the river, which is how many people drink in summer. Keep glass off the lawns, use the bins and keep noise down after 10pm.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Fasnacht (carnival) parades and Guggenmusik bands, smaller than Basel's"
+    ],
+    "Apr": [
+      "Sechseläuten: guild parade and the burning of the Böögg snowman on Sechseläutenplatz (usually the third Monday of April)"
+    ],
+    "Jun": [
+      "Zurich Pride Festival",
+      "Lake and river swimming season opens"
+    ],
+    "Aug": [
+      "Street Parade, one of the world's biggest techno parades, around the lake (a Saturday in August)",
+      "Zürcher Theater Spektakel on the lakeside Landiwiese"
+    ],
+    "Sep": [
+      "Knabenschiessen shooting festival and funfair",
+      "Zurich Film Festival starts late September"
+    ],
+    "Oct": [
+      "Zurich Film Festival into early October"
+    ],
+    "Nov": [
+      "Expovina wine fair on boats moored at Bürkliplatz",
+      "Christmas markets open late November"
+    ],
+    "Dec": [
+      "Christmas markets at Zürich HB, Niederdorf and the Wienachtsdorf on Sechseläutenplatz",
+      "New Year's fireworks over the lake"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "May",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Grey, foggy and cold in the city (the mountains are often sunnier); short days"
+      }
+    ],
+    "weather_summary": "Mild continental: warm summers good for swimming in the lake, cold grey winters with fog over the lake and occasional snow."
+  },
+  "costs": {
+    "hostel_bed": [
+      45,
+      80
+    ],
+    "budget_hotel": [
+      130,
+      200
+    ],
+    "mid_hotel": [
+      200,
+      320
+    ],
+    "daily_budget": 125,
+    "currency": "CHF",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "CHF 3.50 per person per night (city tax for stays of up to 30 nights).",
+      "verification": "verified",
+      "source": "https://www.airbnb.com/help/article/2291"
+    }
+  },
+  "safety": {
+    "overall": "Very safe. Petty theft around the station and in nightlife areas is the main risk, plus fines for riding without a ticket.",
+    "pickpocket_hotspots": [
+      "Zürich HB and its underground shopping level",
+      "Bahnhofstrasse and the Christmas markets",
+      "Langstrasse late at night",
+      "Crowded trams to and from the airport with luggage",
+      "Street Parade crowds"
+    ],
+    "scams": [
+      "Riding without a valid ticket: plainclothes inspectors check often and the on-the-spot surcharge is steep; buy before boarding",
+      "Overpriced currency exchange and euro payments at a poor rate; pay in francs by card",
+      "Drinks that are not on the menu price list at some bars in the red-light area"
+    ],
+    "areas_caution_night": [
+      "Langstrasse and the side streets off it late at night (drunk crowds, drug dealing nearby)",
+      "Bäckeranlage park after dark"
+    ],
+    "emergency": "112 (police 117, ambulance 144)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and phone payments almost everywhere; TWINT is common. A few francs in coins help for lockers and small kiosks.",
+    "tap_water": "Excellent; the 1,200 public fountains are drinking water.",
+    "plug": "Type J (Type C fits)",
+    "sim_esim": "Switzerland is outside EU roaming; buy an eSIM that names Switzerland or a Swiss prepaid SIM.",
+    "closures": "Shops close on Sundays and public holidays except at Zürich HB, the airport and Stadelhofen station; many museums close on Mondays.",
+    "lgbtq": "Very friendly; Zurich Pride in June and an established scene around Kreis 4.",
+    "accessibility": "Low-floor trams and step-free stations are common; the old town is hilly and cobbled in places."
+  },
+  "etiquette": [
+    "Be on time; trains and people are",
+    "Greet shop staff with 'Grüezi' and say 'Merci' or 'Danke'",
+    "Keep quiet after 10pm and on Sundays in residential buildings",
+    "Sort recycling properly in shared housing; it is taken seriously"
+  ],
+  "rules_and_fines_2026": [
+    "Riding public transport without a valid ticket brings a surcharge on the spot; check in on the app or buy before boarding",
+    "Littering and leaving bottles on the lakefront can be fined",
+    "E-scooters must use bike lanes or the road, never the sidewalk"
+  ],
+  "whats_new_2026": [
+    "ZVV fares rise on 13 December 2026: a 1-2 zone single goes from CHF 4.70 to CHF 4.80, the 9 O'Clock monthly pass from CHF 162 to CHF 174, and multi-ride cards lose their discount",
+    "The Züri Can cannabis pilot for residents was extended into 2028"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "lake",
+      "swimming",
+      "nightlife",
+      "museums",
+      "day-trips",
+      "mountains"
+    ],
+    "budget_tier": 5,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "One of Europe's most expensive cities: weight daily costs heavily. Excellent rail base for Lucerne, the Rhine Falls and the Alps; boost August for the Street Parade and summer swimming."
+  },
+  "sources": [
+    {
+      "label": "ZVV tickets and prices (valid from 14 December 2025)",
+      "url": "https://www.zvv.ch/content/dam/zvv/publikationen/info/tickets/tickets-und-preise-en.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ZVV single tickets",
+      "url": "https://www.zvv.ch/en/travelcards-and-tickets/tickets/single-tickets.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "IamExpat: Zurich fares rising in December 2026",
+      "url": "https://www.iamexpat.ch/lifestyle/lifestyle-news/what-you-should-know-about-zurich-transport-fares-rising-december",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Airbnb: accommodation taxes in Switzerland",
+      "url": "https://www.airbnb.com/help/article/2291",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hive Club program",
+      "url": "https://www.hiveclub.ch/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Kaufleuten program",
+      "url": "https://www.kaufleuten.ch/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Frau Gerolds Garten winter season",
+      "url": "https://www.fraugerold.ch/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport train and city fares after the 13 December 2026 ZVV fare change (only the 1-2 zone single, CHF 4.80, is confirmed)",
+      "City tax: Airbnb and a September 2026 tour-operator list give CHF 3.50; older guides say CHF 2.50",
+      "Züri Can pilot extension to 2028 (seen in search results, not opened)",
+      "Kunsthaus free-entry day",
+      "Taxi fare from the airport",
+      "BSL transfer fares",
+      "Night network hours and venue list"
+    ]
+  }
+}

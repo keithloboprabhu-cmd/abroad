@@ -1,0 +1,54 @@
+{
+  "code": "AT",
+  "name": "Austria",
+  "schengen": true,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "German (Austrian German; Bavarian dialects in the west)",
+    "English widely spoken in cities"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply.",
+    "verification": "knowledge"
+  },
+  "drinking_age": "16 for beer, wine and sparkling wine; 18 for spirits and any drink containing distilled alcohol, including alcopops and spritz-style mixed drinks. Youth protection is set by each state, but these two limits are the same everywhere.",
+  "drinking_age_source": "https://www.oesterreich.gv.at/themen/reisen_und_freizeit/vorschriften-fuer-jugendliche/verhaltensregeln-im-alltag-und-auf-reisen/Seite.1740250.html",
+  "cannabis": {
+    "status": "illegal",
+    "summary": "Buying, possessing, growing and transporting cannabis are offences under the Narcotic Substances Act; Germany's 2024 legalisation does not apply here, and Austrian police have stepped up checks near the German border. People caught with a small amount for personal use (usually a few grams) who have no recent drug record are normally not prosecuted but referred to health authorities; larger amounts are treated as dealing. A drug record can affect future visas. Low-THC CBD flower is legal but, after a 2025 court ruling, falls under the tobacco monopoly and is moving into licensed tobacconists (Trafik).",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Austria"
+    ]
+  },
+  "cannabis_note": "Wikipedia gives about 5 g as the usual personal-use threshold; commercial guides quote 5 to 20 g, so no threshold is stated as fact. The border-checks and CBD-tobacco-monopoly points come from search results (BMF press releases, news) and are background knowledge here.",
+  "emergency": {
+    "general": "112",
+    "police": "133",
+    "ambulance": "144",
+    "fire": "122",
+    "mountain_rescue": "140"
+  },
+  "plugs": "Type C/F, 230V",
+  "tipping": "Round up or add about 5-10% in restaurants and cafes; tell the server the total you want to pay as you hand over the money rather than leaving coins on the table. Round up taxi fares.",
+  "tap_water": "Safe and excellent; Vienna's water is piped from Alpine springs. Ask for 'Leitungswasser' with coffee or a meal (it often comes free with coffee).",
+  "payments": "Cards and phone payments are accepted in most places now, but some traditional cafes, Würstelstands, Heurigen wine taverns and mountain huts are cash-only or have card minimums; carry EUR 20-40.",
+  "rideshare_apps": [
+    "Uber",
+    "Bolt",
+    "FREENOW (taxis)"
+  ],
+  "rideshare_note": "Uber and Bolt work in Vienna and, with fewer cars, in Salzburg and Innsbruck. Since a 2021 law, ride-hailing in Vienna uses taxi-licensed drivers, so prices sit close to taxi fares.",
+  "transit_pass": "KlimaTicket Ö covers almost all public transport in Austria for a year (cheaper for under-26s); regional KlimaTickets cover single states. For a semester, compare it with city semester tickets, which are far cheaper if you mainly stay in one city.",
+  "cultural_closures": "Most shops close by 6pm on Saturdays and stay shut on Sundays and public holidays; supermarkets at big stations and airports are the exception. Many museums close one day a week (often Monday).",
+  "alcohol_sales": "No national ban on drinking in public, but cities set local bans: Vienna bans alcohol around Praterstern and on parts of its public transport, and Salzburg and Innsbruck have bans in some central squares and parks. (Background knowledge; check local signs.)",
+  "sim": "EU roaming rules apply, so an EU eSIM or SIM works across the Schengen trips you will take. Local prepaid brands (HoT, spusu, Yesss!) are cheap for a semester.",
+  "driving_side": "right",
+  "student_cards": "ISIC or a university card gets reduced entry at most museums and palaces; many state museums are free or cheap for under-19s, and some offer an under-26 or student rate. Students enrolled at an Austrian university can buy cheap semester transit tickets.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "travel_advisory_note": "Not required for an EU country. For reference, the State Department lists Austria at Level 1: Exercise Normal Precautions (published 20 August 2026; read from its advisory data feed on 2026-11-26).",
+  "verification": "knowledge"
+}

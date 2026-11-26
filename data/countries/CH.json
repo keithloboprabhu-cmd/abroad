@@ -1,0 +1,64 @@
+{
+  "code": "CH",
+  "name": "Switzerland",
+  "schengen": true,
+  "eu": false,
+  "currency": "CHF (Swiss franc)",
+  "languages": [
+    "German (Swiss German dialects)",
+    "French",
+    "Italian",
+    "Romansh",
+    "English widely spoken in cities and resorts"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Switzerland is not in the EU but is a full Schengen member, so days in Switzerland count toward the same 90-in-180-day limit as days in France, Italy or Austria, with no border checks on most crossings. The Swiss authorities ask that your passport be valid for at least three months after you plan to leave the Schengen area and was issued within the last 10 years. The EES biometric registration applies at Swiss airports as elsewhere in Schengen; ETIAS is not running yet.",
+    "cost": "No fee",
+    "verification": "verified",
+    "sources": [
+      "https://www.sem.admin.ch/en/faq-entry"
+    ]
+  },
+  "drinking_age": "16 for beer and wine, 18 for spirits, alcopops and spirit-based mixed drinks (Ticino sets 18 for all alcohol)",
+  "cannabis": {
+    "status": "illegal (small-amount possession not punished; use fined)",
+    "summary": "Recreational cannabis is illegal. Adults caught using it can be given an on-the-spot fixed fine of CHF 100 if they carry no more than 10 g; simply possessing up to 10 g for your own use is not punished. Above 10 g the fixed fine no longer applies and police report you to the prosecutor. CBD products with under 1% THC are sold legally, but Swiss roadside limits are so low that even legal CBD can cost a driver their licence. Several cities, including Zurich, Basel and Geneva, run scientific pilot trials of legal sales; these are for registered local residents only, not visitors. A federal bill to regulate cannabis went back to a parliamentary subcommittee for revision in May 2026 and is not law.",
+    "verification": "verified",
+    "sources": [
+      "https://www.beobachter.ch/gesetze-recht/cannabis-wie-wird-kiffen-in-der-schweiz-bestraft-282808",
+      "https://www.cansativa.de/en/2026/07/30/from-pilot-projects-to-legislation-switzerland-as-a-cannabis-policy-lab/"
+    ]
+  },
+  "cannabis_note": "The CHF 100 fine and 10 g rule are from a Swiss consumer-law guide (2023) and match the federal ch.ch summary seen in search results; the ch.ch page itself could not be opened. Pilot trials being resident-only is background knowledge.",
+  "emergency": {
+    "general": "112",
+    "police": "117",
+    "ambulance": "144",
+    "fire": "118",
+    "mountain_rescue": "1414 (Rega air rescue)"
+  },
+  "plugs": "Type J, 230V. Swiss sockets are recessed and take the slim two-pin European (Type C) plug, but not the fat round German Schuko (Type F) plug; bring a Swiss adapter or a Type C plug.",
+  "tipping": "Service is included in prices by law, so tipping is optional. Rounding up or adding 5-10% for good table service is common; nothing is expected at a bar counter.",
+  "tap_water": "Safe and excellent; public fountains are drinkable unless marked 'Kein Trinkwasser' or 'Eau non potable'.",
+  "payments": "Cards and phone payments work almost everywhere. TWINT is the local payment app (needs a Swiss bank account or a prepaid top-up). Euros are often accepted near borders and at stations, but change comes in francs at a poor rate. Keep a few francs in coins for mountain huts and some small shops.",
+  "rideshare_apps": [
+    "Uber (Zurich, Geneva, Basel, Lausanne)",
+    "Bolt (limited)"
+  ],
+  "rideshare_note": "Uber works in the big cities; in smaller places like Interlaken and Lucerne you will mostly use taxis, which are among the most expensive in Europe. Public transport is so good that most visitors never need a car or a ride.",
+  "transit_note": "The rail, bus and boat network runs on one integrated timetable (SBB Mobile app). Full fares are high: the Half Fare Travelcard halves almost every ticket for a year, Saver Day Passes and Supersaver tickets bought early are much cheaper, and the Swiss Travel Pass suits short, intense trips. Under-25s get extra discounts on some passes. Many Swiss cities and resorts give hotel and hostel guests a free local transport card paid from the tourist tax.",
+  "health_notes": "No special vaccinations are needed beyond routine ones. Healthcare is excellent but very expensive and you pay first, so carry travel or student health insurance that covers Switzerland, including mountain rescue and helicopter transport if you plan to hike or ski. Ticks carrying tick-borne encephalitis and Lyme disease are common in forests and meadows below about 1,500 m from spring to autumn; check yourself after hikes. At high-altitude stops like the Jungfraujoch (3,454 m) mild altitude sickness and strong UV are common; drink water and use sunscreen even in winter. Pharmacies (Apotheke/pharmacie) give advice on minor problems; dial 144 for an ambulance.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.che.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 13 August 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches.",
+  "sim": "Switzerland is not covered by EU roaming rules, so EU SIMs and many EU eSIM plans charge extra or do not work. Buy an eSIM that names Switzerland, or a prepaid Swiss SIM (Salt, Sunrise, Swisscom or their budget brands) for a semester.",
+  "driving_side": "right",
+  "student_cards": "ISIC and university cards get student prices at most museums. Ask for the 'Schüler/Studenten' or 'étudiant' rate. Rail discounts depend on age (under 25) more than student status.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "verification": "knowledge"
+}

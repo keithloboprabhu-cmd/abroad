@@ -1,0 +1,637 @@
+{
+  "id": "vienna",
+  "name": "Vienna",
+  "country_code": "AT",
+  "region": "Central Europe",
+  "lat": 48.2082,
+  "lng": 16.3738,
+  "timezone": "Europe/Vienna",
+  "currency": "EUR",
+  "languages": [
+    "German (Viennese dialect)",
+    "English widely spoken"
+  ],
+  "tagline": "Imperial palaces, coffeehouses and cheap standing-room opera, with wine taverns inside the city limits; one of the world's most livable cities.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Vienna",
+      "Vienna University of Economics and Business (WU)",
+      "IES Abroad Vienna",
+      "CEA CAPA and other program centers",
+      "Webster Vienna Private University"
+    ],
+    "note": "A well-established US study-abroad base for music, international relations, economics and German; the university is huge and central, and student life is cheap by Western European standards."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "VIE",
+        "name": "Vienna International Airport (Schwechat)",
+        "km_to_center": 18
+      },
+      {
+        "iata": "BTS",
+        "name": "Bratislava M. R. Štefánik (Ryanair and Wizz Air; about an hour by bus)",
+        "km_to_center": 55
+      }
+    ],
+    "main_rail_stations": [
+      "Wien Hauptbahnhof (Railjets to Salzburg, Innsbruck, Munich, Zurich, Budapest, Prague, Graz and Venice; Nightjet sleepers)",
+      "Wien Meidling",
+      "Wien Westbahnhof (WESTbahn to Salzburg)",
+      "Wien Mitte (CAT airport bus during the rail closure)"
+    ],
+    "intercity_bus": "FlixBus and other coaches use the Vienna International Bus Terminal (VIB) at Erdberg (U3); frequent cheap buses to Bratislava, Budapest and Prague."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "VIE",
+      "mode": "train",
+      "route": "REX7 regional train (S7 cut back during works)",
+      "to": "Wien Hauptbahnhof",
+      "minutes": 20,
+      "price": 5.5,
+      "currency": "EUR",
+      "notes": "From 7 September 2026 to the end of October 2027 the central rail line between Praterstern and Hauptbahnhof is closed for rebuilding, so the S7 ends at St. Marx (change to tram 18 or 71, or bus 74A to the U3/U4) and the REX7 runs to Hauptbahnhof. The EUR 5.50 adult ticket is EUR 2.30 for the airport-to-city-boundary section plus EUR 3.20 for Vienna; holders of a Vienna City Card or a multi-day Vienna ticket only need the EUR 2.30 part. Validate before boarding.",
+      "verification": "verified",
+      "source": "https://www.wien.info/en/travel-info/to-and-around/airport-to-center/express-train-s7-345644"
+    },
+    {
+      "from_iata": "VIE",
+      "mode": "train",
+      "route": "ÖBB Railjet or Intercity (non-stop)",
+      "to": "Wien Hauptbahnhof",
+      "minutes": 15,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Every half hour from about 6:30am to 11pm, plus a train just after midnight. Usually sold at the same price as the S7/REX7 ticket for this trip; check the ÖBB app.",
+      "verification": "verified",
+      "source": "https://www.oebb.at/en/regionale-angebote/ueberregionale-angebote/anreise-zum-flughafen/anreise-wien"
+    },
+    {
+      "from_iata": "VIE",
+      "mode": "bus",
+      "route": "City Airport Train 'CAT by bus' (premium coach during the rail closure)",
+      "to": "Wien Mitte / Landstrasse (Marxergasse 1b)",
+      "minutes": 21,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Non-stop every 12 minutes from 7am to 7pm and every 15 minutes otherwise; last bus from the airport about 11:37pm. Discount fares start at EUR 7 (with an ÖBB Vorteilscard or partner card); the regular fare is much higher than the train, so only worth it with a discount.",
+      "verification": "verified",
+      "sources": [
+        "https://www.cityairporttrain.com/en",
+        "https://www.oebb.at/en/regionale-angebote/ueberregionale-angebote/anreise-zum-flughafen/anreise-wien"
+      ]
+    },
+    {
+      "from_iata": "BTS",
+      "mode": "bus",
+      "route": "FlixBus or Slovak Lines direct coach",
+      "to": "Vienna Airport, Erdberg or Hauptbahnhof",
+      "minutes": 60,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Cheap if booked ahead; buses are timed loosely to flights.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Five U-Bahn lines, a dense tram network and buses, all on one ticket. The old center inside the Ring is walkable; trams along the Ring double as a cheap sightseeing ride. No barriers, but plainclothes inspectors check often.",
+    "tickets": [
+      {
+        "name": "Single ticket (valid 80 minutes once validated)",
+        "price": 3.2,
+        "currency": "EUR",
+        "notes": "EUR 3.40 if bought on the tram. From 1 January 2027: EUR 3.30 on paper, EUR 3.10 digital.",
+        "verification": "verified",
+        "sources": [
+          "https://www.wien.info/en/travel-info/transport/tickets-361360?set_language=en",
+          "https://www.vienna.at/vienna-public-transport-2027-the-new-ticket-prices-are-now-set/10583666"
+        ]
+      },
+      {
+        "name": "24-hour Vienna ticket",
+        "price": 10.2,
+        "currency": "EUR",
+        "notes": "The 48- and 72-hour tickets were withdrawn at the start of 2026; for longer stays the 7-day ticket is better value.",
+        "verification": "verified",
+        "source": "https://www.wien.info/en/travel-info/transport/tickets-361360?set_language=en"
+      },
+      {
+        "name": "7-day VIENNA ticket",
+        "price": 28.9,
+        "currency": "EUR",
+        "notes": "Paper and transferable; EUR 25.20 as a personal digital ticket in the WienMobil app.",
+        "verification": "verified",
+        "source": "https://www.wien.info/en/travel-info/transport/tickets-361360?set_language=en"
+      }
+    ],
+    "passes": [
+      "Semester ticket for students enrolled at a Viennese university (main residence rules apply)",
+      "Annual pass (EUR 483.10 from 2027) and a reduced annual pass for under-26s (EUR 310.40 from 2027)",
+      "Vienna City Card (from EUR 19 for 24 hours) adds discounts to transport; only worth it with several paid sights"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "WienMobil (Wiener Linien tickets and routing)",
+      "ÖBB",
+      "Citymapper",
+      "Uber",
+      "Bolt"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW (taxis)"
+    ],
+    "bikes_scooters": "WienMobil Rad bike share across the city, plus Lime, Bolt and Tier e-scooters; the Ring and Danube Canal have good bike paths.",
+    "night_transport": "The U-Bahn runs all night on Friday and Saturday nights and the nights before public holidays; NightLine buses cover the city every night from about 12:30am to 5am."
+  },
+  "neighborhoods": [
+    {
+      "name": "Neubau (7th)",
+      "vibe": "Design shops, cafes, vintage stores and the Spittelberg lanes next to the MuseumsQuartier",
+      "stay_here_if": "You want the creative heart of the city"
+    },
+    {
+      "name": "Mariahilf (6th)",
+      "vibe": "Mariahilfer Strasse shopping street, budget hostels and the Naschmarkt",
+      "stay_here_if": "You want cheap beds close to everything"
+    },
+    {
+      "name": "Wieden (4th)",
+      "vibe": "Freihausviertel bars and restaurants by the Naschmarkt, close to Karlsplatz and the TU",
+      "stay_here_if": "You want central, lively and student-friendly"
+    },
+    {
+      "name": "Leopoldstadt (2nd)",
+      "vibe": "Karmelitermarkt cafes, the Prater park and the Danube Canal bars",
+      "stay_here_if": "You want green space and a local feel"
+    },
+    {
+      "name": "Josefstadt and Alsergrund (8th/9th)",
+      "vibe": "Student quarter around the University of Vienna, with old cafes and cheap lunch spots",
+      "stay_here_if": "You are studying at the university or want a quieter base"
+    },
+    {
+      "name": "Innere Stadt (1st)",
+      "vibe": "The imperial center inside the Ring; beautiful and expensive",
+      "stay_here_if": "You have one or two nights and want everything on foot"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Schönbrunn Palace",
+      "category": "landmark",
+      "why": "The Habsburgs' summer palace, with gardens, the Gloriette and the world's oldest zoo",
+      "price_note": "Palace paid with timed entry (reduced for students); main gardens free",
+      "booking": "recommended",
+      "student_tip": "Walk up to the Gloriette for the view, then skip the paid extras"
+    },
+    {
+      "name": "Hofburg, Sisi Museum and Imperial Apartments",
+      "category": "history",
+      "why": "The winter palace complex in the center: Empress Elisabeth's world and the imperial treasury nearby",
+      "price_note": "Paid; reduced for students",
+      "booking": "recommended"
+    },
+    {
+      "name": "Kunsthistorisches Museum",
+      "category": "museum",
+      "why": "Bruegel, Vermeer, Rembrandt and one of the world's grandest museum buildings",
+      "price_note": "Paid; reduced for students; free for under-19s",
+      "booking": "none"
+    },
+    {
+      "name": "Upper Belvedere",
+      "category": "museum",
+      "why": "Klimt's The Kiss in a baroque palace with formal gardens",
+      "price_note": "Paid with timed tickets; reduced for students; gardens free",
+      "booking": "recommended"
+    },
+    {
+      "name": "St. Stephen's Cathedral (Stephansdom)",
+      "category": "landmark",
+      "why": "Gothic cathedral with a tiled roof; climb the south tower or ride up the north tower",
+      "price_note": "Entry to the back of the nave free; towers, catacombs and full access paid",
+      "booking": "none"
+    },
+    {
+      "name": "Vienna State Opera",
+      "category": "culture",
+      "why": "World-class opera and ballet almost every night from September to June",
+      "price_note": "Standing-room tickets cost a few euros, sold online and at the standing-room entrance before each performance",
+      "booking": "recommended",
+      "student_tip": "Standing room is the best culture deal in Europe; bring a scarf to mark your spot on the rail"
+    },
+    {
+      "name": "MuseumsQuartier and the Leopold Museum",
+      "category": "museum",
+      "why": "Egon Schiele and Vienna 1900 at the Leopold, the mumok next door, and a courtyard that turns into a hangout on summer evenings",
+      "price_note": "Courtyard free; museums paid, reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Prater and the Giant Ferris Wheel (Riesenrad)",
+      "category": "experience",
+      "why": "Huge park with an old-school amusement park and the 1897 Ferris wheel",
+      "price_note": "Park free; Ferris wheel and rides paid",
+      "booking": "none"
+    },
+    {
+      "name": "Naschmarkt",
+      "category": "food",
+      "why": "Vienna's biggest market: food stalls, cafes and a Saturday flea market",
+      "price_note": "Free entry; closed Sundays",
+      "booking": "none"
+    },
+    {
+      "name": "Albertina",
+      "category": "museum",
+      "why": "Dürer's Hare and a big modern collection from Monet to Picasso in a Habsburg palace",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Heuriger evening in Grinzing, Nussdorf or Stammersdorf",
+      "category": "experience",
+      "why": "Wine taverns in the vineyards inside the city limits, serving their own young wine with a cold buffet",
+      "price_note": "Cheap wine by the quarter-liter; tram or bus from the center",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Opera standing room for a few euros",
+    "Schönbrunn and Belvedere gardens are free",
+    "Film Festival on Rathausplatz in July and August: free open-air screenings and cheap food stalls",
+    "Donauinsel (Danube Island) for swimming and cycling in summer",
+    "Ride tram 1 or 2 around the Ring on a normal ticket",
+    "Federal museums are free for under-19s; the Wien Museum's permanent collection is free"
+  ],
+  "student_discounts": [
+    "Student and under-26 rates at almost every museum (bring an ISIC or university card)",
+    "Semester ticket for students enrolled in Vienna",
+    "Cheap standing room and student rush tickets at the State Opera, Volksoper and Burgtheater",
+    "University Mensa cafeterias with cheap lunches"
+  ],
+  "hidden_gems": [
+    "Zentralfriedhof, the huge central cemetery with the graves of Beethoven, Schubert and Brahms",
+    "Hundertwasserhaus and the Kunst Haus Wien",
+    "Augarten park and the porcelain manufactory",
+    "Kahlenberg hill for a view over the city and the Danube",
+    "Donaukanal summer bars and street-art walls",
+    "Karmelitermarkt on a Saturday morning"
+  ],
+  "day_trips": [
+    {
+      "name": "Bratislava",
+      "minutes": 60,
+      "mode": "regional train, bus, or Twin City Liner boat",
+      "why": "Slovakia's compact capital and castle, cheaper drinks"
+    },
+    {
+      "name": "Wachau Valley (Melk and Dürnstein)",
+      "minutes": 75,
+      "mode": "train to Melk, then a Danube boat or bike",
+      "why": "Baroque abbey, vineyards and apricot orchards"
+    },
+    {
+      "name": "Budapest",
+      "minutes": 160,
+      "mode": "Railjet",
+      "why": "Thermal baths and ruin bars (better as a weekend)"
+    },
+    {
+      "name": "Graz",
+      "minutes": 150,
+      "mode": "Railjet",
+      "why": "Austria's second city and student town"
+    },
+    {
+      "name": "Lake Neusiedl",
+      "minutes": 60,
+      "mode": "regional train",
+      "why": "Steppe lake for cycling, swimming and wine"
+    },
+    {
+      "name": "Wienerwald and Baden bei Wien",
+      "minutes": 40,
+      "mode": "Badner Bahn tram-train",
+      "why": "Spa town and Vienna Woods hikes"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "budapest",
+    "prague",
+    "bratislava",
+    "salzburg",
+    "krakow",
+    "ljubljana",
+    "munich",
+    "zagreb",
+    "cesky-krumlov"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Wiener Schnitzel (veal; pork 'Wiener Art' is cheaper)",
+      "Sachertorte and Apfelstrudel in a coffeehouse",
+      "Melange coffee",
+      "Käsekrainer (cheese-filled sausage) at a Würstelstand",
+      "Tafelspitz (boiled beef with apple-horseradish)",
+      "Gulasch",
+      "Grüner Veltliner or a Gespritzter (wine spritzer) at a Heuriger",
+      "Kaiserschmarrn"
+    ],
+    "cheap_eats": [
+      "Würstelstands (sausage stands), open late",
+      "Falafel and kebab at the Naschmarkt and Brunnenmarkt",
+      "University Mensas",
+      "Heuriger buffets with house wine",
+      "Weekday lunch menus (Mittagsmenü), much cheaper than dinner"
+    ],
+    "coffee": [
+      "Café Sperl (1880, billiards and newspapers)",
+      "Café Central (grand and touristy)",
+      "Café Hawelka (smoky-looking bohemian classic)",
+      "Specialty roasters in Neubau"
+    ],
+    "markets": [
+      "Naschmarkt (Monday to Saturday; flea market on Saturday)",
+      "Karmelitermarkt (Leopoldstadt)",
+      "Brunnenmarkt (Ottakring, the cheapest)",
+      "Christmas markets at Rathausplatz, Spittelberg, Schönbrunn and Karlsplatz"
+    ],
+    "typical_prices": {
+      "coffee": 4,
+      "beer": 5.5,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Gürtel",
+        "vibe": "Bars and small clubs in the arches under the U6 viaduct between Josefstädter Strasse and Nussdorfer Strasse"
+      },
+      {
+        "name": "Donaukanal",
+        "vibe": "Summer beach bars and clubs along the canal, including Flex"
+      },
+      {
+        "name": "Bermuda Triangle (1st district)",
+        "vibe": "Pubs and bars around Ruprechtsplatz; touristy but central"
+      },
+      {
+        "name": "MuseumsQuartier and Spittelberg",
+        "vibe": "Courtyard drinks in summer and wine bars in the old lanes"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Flex",
+        "type": "club and concert venue",
+        "note": "Vienna's best-known club on the Danube Canal, running since the 1990s; gigs, hip-hop and electronic nights"
+      },
+      {
+        "name": "Loos American Bar",
+        "type": "cocktail bar",
+        "note": "Tiny 1908 bar designed by Adolf Loos off Kärntner Strasse; open daily from noon to 4am"
+      },
+      {
+        "name": "Café Leopold",
+        "type": "cafe-bar",
+        "note": "MuseumsQuartier cafe-bar with the Libelle rooftop; open daily to midnight"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; all three showed current events or hours in November 2026.",
+    "typical_hours": "Bars to 2-4am; clubs from midnight to 6am at weekends. The U-Bahn runs all night on Friday and Saturday.",
+    "dress_code_note": "Casual at Gürtel and canal venues; cocktail bars and the few upscale clubs expect smart-casual. Formal wear only for the ball season.",
+    "student_nights": "University faculty parties ('Fakultätsfeste') and ÖH student-union events through the semester; ball season (January to February) has student balls with cheap tickets."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Generally legal, but banned around Praterstern and at some other transport hubs and parks marked with signs; no drinking on parts of the public transport network.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Ball season: hundreds of balls, from student balls to the Philharmonic Ball",
+      "New Year's Concert of the Vienna Philharmonic (1 January)"
+    ],
+    "Feb": [
+      "Vienna Opera Ball (the Thursday before Ash Wednesday)"
+    ],
+    "Apr": [
+      "Vienna City Marathon",
+      "Easter markets at Schönbrunn and Freyung"
+    ],
+    "May": [
+      "Wiener Festwochen arts festival (May to June)"
+    ],
+    "Jun": [
+      "Donauinselfest, Europe's biggest free open-air music festival (late June)",
+      "Vienna Pride and the Rainbow Parade on the Ring"
+    ],
+    "Jul": [
+      "Film Festival on Rathausplatz (July to August)",
+      "ImPulsTanz dance festival"
+    ],
+    "Oct": [
+      "Long Night of Museums (early October)",
+      "Viennale film festival"
+    ],
+    "Nov": [
+      "Christmas markets open in mid-November"
+    ],
+    "Dec": [
+      "Christmas markets across the city until 24-26 December",
+      "New Year's Eve trail (Silvesterpfad) through the old town"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct",
+      "Dec"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jul",
+      "Aug",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, grey and windy, though the ball season and cheap hotel rates make up for it"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Heat waves and the State Opera's summer break"
+      }
+    ],
+    "weather_summary": "Continental: hot summers with storms, cold windy winters with occasional snow; spring and autumn are ideal."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      50
+    ],
+    "budget_hotel": [
+      80,
+      140
+    ],
+    "mid_hotel": [
+      140,
+      230
+    ],
+    "daily_budget": 70,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "5% of the net room price (excluding VAT and breakfast) since 1 July 2026, for all paid overnight stays; the rate rises to 8% on 1 July 2027. Students at Viennese universities and guests staying more than three consecutive months are exempt.",
+      "verification": "verified",
+      "source": "https://www.wien.gv.at/english/e-government/financial/tax/local-tax.html"
+    }
+  },
+  "safety": {
+    "overall": "Very safe for a capital. Pickpockets work the tourist center and transport hubs; violent crime against visitors is rare.",
+    "pickpocket_hotspots": [
+      "Stephansplatz and Kärntner Strasse",
+      "Christmas markets, especially Rathausplatz",
+      "U1 and U3 at rush hour",
+      "Schönbrunn and Hofburg queues",
+      "Westbahnhof and Hauptbahnhof"
+    ],
+    "scams": [
+      "Costumed 'Mozart' sellers pushing overpriced concert tickets around Stephansplatz; buy from the venue",
+      "Unofficial taxis at the airport; use the rank, Uber or the train",
+      "Riding without a validated ticket: inspectors fine on the spot, and tourists get no leniency"
+    ],
+    "areas_caution_night": [
+      "Praterstern station late at night",
+      "The Karlsplatz underground passages after midnight"
+    ],
+    "emergency": "112 (police 133, ambulance 144)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards accepted almost everywhere now; some Würstelstands, Heurigen and old cafes are cash-only.",
+    "tap_water": "Excellent Alpine spring water; drinking fountains everywhere in summer.",
+    "plug": "Type C/F",
+    "closures": "Shops close on Sundays and public holidays (station shops excepted); Naschmarkt closed on Sundays; the State Opera breaks in July and August.",
+    "lgbtq": "Very friendly; big Pride in June and an established scene around the Naschmarkt and Mariahilf.",
+    "accessibility": "U-Bahn stations have lifts and most trams are low-floor; old buildings and some museums have steps."
+  },
+  "etiquette": [
+    "Greet with 'Grüss Gott' or 'Servus' and say 'Danke'",
+    "Coffeehouses let you sit for hours over one coffee; don't rush or wave for the bill, ask for it ('Zahlen, bitte')",
+    "Stand on the right on escalators",
+    "Keep quiet on public transport"
+  ],
+  "rules_and_fines_2026": [
+    "Ortstaxe rose from 3.2% to 5% on 1 July 2026 and rises to 8% on 1 July 2027",
+    "Fare evasion is fined on the spot; validate paper tickets before boarding trains",
+    "Alcohol ban at Praterstern and some other hubs, marked by signs"
+  ],
+  "whats_new_2026": [
+    "Tourist tax (Ortstaxe) up from 3.2% to 5% on 1 July 2026, with 8% due from 1 July 2027",
+    "The central rail line through the city is closed from 7 September 2026 to the end of October 2027: the S7 airport train stops at St. Marx and the CAT runs as a bus to Wien Mitte",
+    "Public transport fares rise on 1 January 2027 (single EUR 3.30 on paper, EUR 3.10 digital; annual pass EUR 483.10)",
+    "48- and 72-hour tickets were withdrawn at the start of 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "culture",
+      "music",
+      "museums",
+      "coffee",
+      "history",
+      "christmas-markets"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "May",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "notes": "Great value for culture (standing-room opera, free gardens). Boost December for the Christmas markets and late June for the Donauinselfest; add the 5% Ortstaxe to stays. Strong rail hub for Bratislava, Budapest, Prague and Salzburg."
+  },
+  "sources": [
+    {
+      "label": "City of Vienna: local tax (Ortstaxe)",
+      "url": "https://www.wien.gv.at/english/e-government/financial/tax/local-tax.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Vienna Tourist Board: S7 and REX7 airport trains",
+      "url": "https://www.wien.info/en/travel-info/to-and-around/airport-to-center/express-train-s7-345644",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Vienna Tourist Board: tickets",
+      "url": "https://www.wien.info/en/travel-info/transport/tickets-361360?set_language=en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ÖBB: getting to Vienna Airport",
+      "url": "https://www.oebb.at/en/regionale-angebote/ueberregionale-angebote/anreise-zum-flughafen/anreise-wien",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "City Airport Train",
+      "url": "https://www.cityairporttrain.com/en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Vienna.at: 2027 public transport prices",
+      "url": "https://www.vienna.at/vienna-public-transport-2027-the-new-ticket-prices-are-now-set/10583666",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Flex program",
+      "url": "https://www.flex.at/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Loos American Bar",
+      "url": "https://www.loosbar.at/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Café Leopold",
+      "url": "https://www.cafeleopold.wien/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Railjet fare from the airport and the CAT regular fare",
+      "Bratislava airport bus fares",
+      "Withdrawal of the 48- and 72-hour tickets (seen in search results; the tickets page lists only 24-hour and 7-day tickets)",
+      "Semester ticket price and rules",
+      "Event dates",
+      "Alcohol-ban zones"
+    ]
+  }
+}

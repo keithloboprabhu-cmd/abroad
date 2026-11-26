@@ -1,0 +1,576 @@
+{
+  "id": "geneva",
+  "name": "Geneva",
+  "country_code": "CH",
+  "region": "Central Europe",
+  "lat": 46.2044,
+  "lng": 6.1432,
+  "timezone": "Europe/Zurich",
+  "currency": "CHF",
+  "languages": [
+    "French",
+    "English widely spoken (large international community)"
+  ],
+  "tagline": "Lake Geneva, the UN and CERN, with France on three sides; every hotel guest rides public transport free.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Geneva (UNIGE)",
+      "Geneva Graduate Institute (IHEID)",
+      "Webster University Geneva",
+      "SIT Switzerland: Global Health and Development Policy; international-relations and UN internship programs"
+    ],
+    "note": "A small but steady US study-abroad base built around international relations, human rights and global health, with the UN, the Red Cross and hundreds of NGOs on the doorstep. Many students live across the border in France to save on rent."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "GVA",
+        "name": "Geneva Airport (Cointrin; big easyJet base)",
+        "km_to_center": 4
+      },
+      {
+        "iata": "LYS",
+        "name": "Lyon-Saint Exupéry (alternative for long-haul and low-cost deals, about 2 hours by coach)",
+        "km_to_center": 150
+      }
+    ],
+    "main_rail_stations": [
+      "Genève-Cornavin: trains every 15-30 minutes to Lausanne, plus Bern, Zurich, Basel, the Valais, Milan, and TGV Lyria to Paris (about 3h15)",
+      "Genève-Eaux-Vives (Léman Express to Annemasse and Haute-Savoie)"
+    ],
+    "intercity_bus": "FlixBus and BlaBlaCar Bus leave from the Gare Routière at Place Dorcière in Pâquis; useful for Lyon, Annecy, Chamonix and Milan."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "GVA",
+      "mode": "train",
+      "route": "Any train from Genève-Aéroport station (up to seven an hour at peak)",
+      "to": "Genève-Cornavin",
+      "minutes": 7,
+      "price": 3,
+      "currency": "CHF",
+      "notes": "A unireso zone 10 ticket (CHF 3) covers it; machines are in the baggage hall and the station. If you are staying in a hotel, hostel or other registered accommodation, the free Geneva Transport Card your host emails before arrival already covers this ride. The airport also offers CHF 10 off train tickets to or from the airport through its website. Trains run from about 6am to late evening.",
+      "verification": "verified",
+      "sources": [
+        "https://www.gva.ch/en/passengers/access-and-transport/trains/train-access",
+        "https://www.geneve.com/en/plan-stay/getting-around/free-geneva-transport-card"
+      ]
+    },
+    {
+      "from_iata": "GVA",
+      "mode": "bus",
+      "route": "TPG bus 5 or 10",
+      "to": "Cornavin and the city center",
+      "minutes": 20,
+      "price": 3,
+      "currency": "CHF",
+      "notes": "Same CHF 3 zone 10 ticket or Geneva Transport Card; useful at night or for Servette and Pâquis. Older guides mention a free ticket machine in the baggage hall; it is not mentioned on the airport's current pages.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "GVA",
+      "mode": "taxi",
+      "route": "Taxi rank or Uber",
+      "to": "City center",
+      "minutes": 15,
+      "price": null,
+      "currency": "CHF",
+      "notes": "Short but expensive (very roughly CHF 35-50).",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "LYS",
+      "mode": "bus",
+      "route": "Coach (FlixBus or airport shuttle) to Geneva",
+      "to": "Gare Routière or Geneva Airport",
+      "minutes": 120,
+      "price": null,
+      "currency": "CHF",
+      "notes": "Only worth it for a much cheaper flight; book a coach that matches your arrival time.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Trams, buses, the Léman Express trains and the yellow Mouettes shuttle boats across the harbor all run on one unireso ticket. Zone 10 ('Tout Genève') covers the whole canton. The center around the lake is easy on foot; the Old Town sits on a hill.",
+    "tickets": [
+      {
+        "name": "Zone 10 'Tout Genève' single ticket (unireso)",
+        "price": 3,
+        "currency": "CHF",
+        "notes": "Covers buses, trams, trains and Mouettes boats within the canton for a limited time. Hotel and hostel guests ride free with the Geneva Transport Card.",
+        "verification": "verified",
+        "source": "https://www.gva.ch/en/passengers/access-and-transport/trains/train-access"
+      },
+      {
+        "name": "Geneva Transport Card (free for guests in registered accommodation)",
+        "price": 0,
+        "currency": "CHF",
+        "notes": "Unlimited zone 10 travel (buses, trams, CFF trains and Mouettes boats) for your whole stay, issued digitally by your host up to three days before arrival; usable from the airport. Personal and non-transferable. Funded from the tourist tax.",
+        "verification": "verified",
+        "source": "https://www.geneve.com/en/plan-stay/getting-around/free-geneva-transport-card"
+      }
+    ],
+    "passes": [
+      "Geneva Transport Card: free for hotel, hostel and campsite guests; ask your host if the email does not arrive",
+      "Day pass for zone 10 if you are not staying overnight",
+      "Léman Pass and Léman Express tickets for the French side (Annemasse, Haute-Savoie)",
+      "Half Fare Travelcard (see country rules) for trips beyond the canton"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "TPG+ (tickets and live departures)",
+      "SBB Mobile",
+      "Hello Geneva (official city app; holds the transport card)",
+      "Uber"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt (limited)"
+    ],
+    "bikes_scooters": "Donkey Republic bikes and shared e-scooters; the lakefront paths are flat and pleasant, the Old Town is steep.",
+    "night_transport": "Trams and buses run to about midnight-12:30am; on Friday and Saturday nights Noctambus night buses cover the canton until about 4am on a regular ticket. The Léman Express runs late at weekends."
+  },
+  "neighborhoods": [
+    {
+      "name": "Pâquis",
+      "vibe": "Multicultural, cheap eats and bars between Cornavin and the lake; also the small red-light district",
+      "stay_here_if": "You want budget beds, the Bains des Pâquis and a short walk to the station"
+    },
+    {
+      "name": "Plainpalais",
+      "vibe": "University quarter around the big diamond-shaped square with its flea market",
+      "stay_here_if": "You want student bars and cheap lunches"
+    },
+    {
+      "name": "Carouge",
+      "vibe": "Italian-style 18th-century town with artisan shops, terraces and bars, a tram ride south",
+      "stay_here_if": "You want a village feel and good evenings"
+    },
+    {
+      "name": "Eaux-Vives",
+      "vibe": "Lively residential quarter on the left bank with bars, restaurants and the lake promenade",
+      "stay_here_if": "You want lakeside and nightlife without the station area"
+    },
+    {
+      "name": "Vieille Ville (Old Town)",
+      "vibe": "Cobbled hilltop around St. Pierre Cathedral; quiet and pricey",
+      "stay_here_if": "You want the historic center on foot"
+    },
+    {
+      "name": "Jonction",
+      "vibe": "Alternative quarter where the Rhône meets the Arve, near L'Usine and the river swimming spots",
+      "stay_here_if": "You want an edgier, local scene"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Jet d'Eau and the lakefront",
+      "category": "landmark",
+      "why": "The 140-meter fountain is the city's symbol; walk the pier to its base and the quays around the harbor",
+      "price_note": "Free; the fountain is switched off in strong wind, frost and some winter periods",
+      "booking": "none"
+    },
+    {
+      "name": "St. Pierre Cathedral and the Old Town",
+      "category": "landmark",
+      "why": "Calvin's church with towers to climb and an archaeological site underneath, in the middle of the cobbled old town",
+      "price_note": "Cathedral free; towers and archaeological site paid, reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Palais des Nations (United Nations Office)",
+      "category": "history",
+      "why": "Guided tours of the UN's European headquarters, including the Assembly Hall and Human Rights room; Broken Chair sculpture outside",
+      "price_note": "Paid guided tours; book online and bring your passport",
+      "booking": "required",
+      "student_tip": "Student price available; tours fill up in summer"
+    },
+    {
+      "name": "International Red Cross and Red Crescent Museum",
+      "category": "museum",
+      "why": "Moving, interactive museum on humanitarian work, opposite the UN",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "CERN Science Gateway",
+      "category": "museum",
+      "why": "Free exhibitions on particle physics at the home of the Large Hadron Collider; tram 18 from Cornavin",
+      "price_note": "Free; some guided tours and labs need online booking",
+      "booking": "recommended"
+    },
+    {
+      "name": "Bains des Pâquis",
+      "category": "experience",
+      "why": "Art deco lake baths on a jetty: swimming in summer, sauna and cheap fondue in winter, sunrise yoga and a buvette all year",
+      "price_note": "Small entry fee for the bathing area; the buvette is free to enter",
+      "booking": "none"
+    },
+    {
+      "name": "Musée d'Art et d'Histoire (MAH)",
+      "category": "museum",
+      "why": "The city's big museum: Konrad Witz's altarpiece showing Lake Geneva, plus archaeology and decorative arts",
+      "price_note": "Permanent collection free; some temporary shows paid",
+      "booking": "none"
+    },
+    {
+      "name": "Parc des Bastions and the Reformation Wall",
+      "category": "history",
+      "why": "Giant statues of Calvin and the reformers, giant chessboards and the old university",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Jardin Anglais and the Flower Clock",
+      "category": "outdoors",
+      "why": "Lakeside garden with the famous clock made of flowers",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Patek Philippe Museum",
+      "category": "museum",
+      "why": "Five centuries of watchmaking in Plainpalais; even non-fans find it impressive",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Ride everything free with the Geneva Transport Card if you are staying overnight",
+    "CERN Science Gateway and the MAH permanent collection are free",
+    "Swim in the lake from the Bains des Pâquis or at the free Baby-Plage and Plage des Eaux-Vives in summer",
+    "Plainpalais flea market on Wednesday and Saturday",
+    "Sunset along the quays and the Jet d'Eau pier",
+    "Walk across the border to French supermarkets and cafes from the Léman Express or tram 17"
+  ],
+  "student_discounts": [
+    "Most museums and the UN tour have a student rate (ISIC helps)",
+    "UNIGE cafeterias are open to visitors at low prices",
+    "Under-25s get youth fares on SBB and discounted Léman Express tickets",
+    "Free public transport for overnight guests with the Geneva Transport Card"
+  ],
+  "hidden_gems": [
+    "The Mouettes Genevoises shuttle boats across the harbor (covered by transport tickets)",
+    "Bains des Pâquis winter fondue and sauna",
+    "Carouge's Saturday market and artisan workshops",
+    "The confluence of the Rhône and the Arve, where blue and grey water meet, at Pointe de la Jonction",
+    "Parc La Grange rose garden and Parc des Eaux-Vives",
+    "Salève cable car (on the French side) for a view over the city and Mont Blanc"
+  ],
+  "day_trips": [
+    {
+      "name": "Lausanne",
+      "minutes": 40,
+      "mode": "train",
+      "why": "Hilly student city with a Gothic cathedral and the Olympic Museum"
+    },
+    {
+      "name": "Montreux and Château de Chillon",
+      "minutes": 70,
+      "mode": "train (or a CGN paddle steamer in summer)",
+      "why": "Lakeside castle on the water, Freddie Mercury statue, Lavaux vineyards on the way"
+    },
+    {
+      "name": "Annecy (France)",
+      "minutes": 60,
+      "mode": "bus or BlaBlaCar",
+      "why": "Canals, a turquoise lake and a pretty old town"
+    },
+    {
+      "name": "Chamonix and Mont Blanc (France)",
+      "minutes": 90,
+      "mode": "bus",
+      "why": "Aiguille du Midi cable car and serious Alpine scenery"
+    },
+    {
+      "name": "Gruyères",
+      "minutes": 120,
+      "mode": "train via Bulle",
+      "why": "Hilltop castle town, cheese dairy and the H.R. Giger museum"
+    },
+    {
+      "name": "Yvoire (France)",
+      "minutes": 80,
+      "mode": "CGN boat in summer",
+      "why": "Flower-covered medieval village on the lake"
+    },
+    {
+      "name": "Lavaux vineyard terraces",
+      "minutes": 50,
+      "mode": "train to Cully or Lutry",
+      "why": "UNESCO terraced vineyards with wine-tasting walks"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "annecy",
+    "lyon",
+    "zurich",
+    "interlaken",
+    "lucerne",
+    "milan",
+    "turin",
+    "paris",
+    "avignon"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Fondue moitié-moitié (Gruyère and Vacherin)",
+      "Raclette",
+      "Filets de perche (lake perch fillets) with fries",
+      "Longeole, Geneva's fennel-spiced pork sausage",
+      "Chocolate marmite at the Escalade festival in December",
+      "Local Chasselas and Gamay wines from Geneva's vineyards"
+    ],
+    "cheap_eats": [
+      "Migros and Coop restaurants and takeaway counters",
+      "Kebab, Ethiopian, Portuguese and Lebanese places in Pâquis",
+      "The Bains des Pâquis buvette's daily dish and winter fondue",
+      "University cafeterias around Uni Mail and Uni Bastions",
+      "A grocery run across the border in France"
+    ],
+    "coffee": [
+      "Boréal Coffee Shop (local chain of specialty cafes)",
+      "Independent cafes in Plainpalais, Carouge and Eaux-Vives"
+    ],
+    "markets": [
+      "Plainpalais (food on Tuesday and Friday, flea market on Wednesday and Saturday)",
+      "Marché de Rive (Wednesday and Saturday)",
+      "Carouge market (Wednesday and Saturday)",
+      "Christmas market on the Jardin Anglais quays in December"
+    ],
+    "typical_prices": {
+      "coffee": 4.5,
+      "beer": 8,
+      "cheap_meal": 20,
+      "sit_down_meal": 42,
+      "currency": "CHF",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Pâquis",
+        "vibe": "Cheap bars and late kebabs between the station and the lake"
+      },
+      {
+        "name": "Carouge",
+        "vibe": "Terraces, wine bars and pubs popular with students"
+      },
+      {
+        "name": "Eaux-Vives",
+        "vibe": "Cocktail bars and restaurants on the left bank"
+      },
+      {
+        "name": "Jonction and L'Usine",
+        "vibe": "Alternative concerts, club nights and squats-turned-venues by the Rhône"
+      }
+    ],
+    "venues": [
+      {
+        "name": "L'Usine",
+        "type": "self-run cultural center and club",
+        "note": "Former factory by the Rhône housing about twenty collectives: concerts, the Zoo club nights, cinema and the Rez bar; cheap entry"
+      },
+      {
+        "name": "Bains des Pâquis buvette",
+        "type": "lakeside cafe-bar",
+        "note": "The baths' buvette on the jetty, open every day; summer drinks at sunset and winter fondue"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; both showed current programs in November 2026.",
+    "typical_hours": "Bars to about midnight on weeknights and 2am at weekends; clubs from 11pm to 5am on Friday and Saturday.",
+    "dress_code_note": "Casual in Pâquis, Carouge and L'Usine; the few upscale lounges near the lake expect smart-casual. Bring ID.",
+    "student_nights": "UNIGE student associations run parties during the semester, and Carouge bars fill with students on Thursdays. Many young locals drink more cheaply in Annemasse across the border."
+  },
+  "cannabis": {
+    "status": "illegal (small-amount possession not punished; use fined)",
+    "summary": "See country rules. Geneva runs a scientific pilot of regulated cannabis sales for registered adult residents of the canton only; visitors cannot buy legally. Do not carry cannabis across the French border: France treats it far more strictly.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Allowed in parks and on the quays; summer evenings by the lake are a local habit. Shops stop selling takeaway alcohol late in the evening under cantonal rules, so buy early.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Watches and Wonders, the big watchmaking fair at Palexpo (spring)"
+    ],
+    "Jun": [
+      "Fête de la Musique, free concerts across the city (around 21 June)",
+      "Lake swimming season opens"
+    ],
+    "Aug": [
+      "Swiss National Day fireworks over the lake (1 August)",
+      "Summer lakeside events and open-air cinema"
+    ],
+    "Sep": [
+      "Jeûne genevois public holiday (Thursday after the first Sunday of September)"
+    ],
+    "Dec": [
+      "L'Escalade, Geneva's biggest festival: costumed parade, bonfire and chocolate marmites (weekend nearest 11-12 December)",
+      "Course de l'Escalade fun run through the Old Town",
+      "Christmas market on the quays and the Coupe de Noël swim in the lake"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Grey and cold, with the bitter 'bise' wind off the lake; the Jet d'Eau is often switched off"
+      }
+    ],
+    "weather_summary": "Mild by Swiss standards: warm summers for lake swimming, cold grey winters with the bise wind; the mountains are close for snow."
+  },
+  "costs": {
+    "hostel_bed": [
+      45,
+      75
+    ],
+    "budget_hotel": [
+      130,
+      200
+    ],
+    "mid_hotel": [
+      200,
+      320
+    ],
+    "daily_budget": 115,
+    "currency": "CHF",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "CHF 4.25 per person per night in hotels, hostels and other paid accommodation (CHF 2.50 at campsites); the free Geneva Transport Card comes with it.",
+      "verification": "verified",
+      "sources": [
+        "https://www.ge.ch/taxes-touristiques/taxe-sejour",
+        "https://www.airbnb.com/help/article/2291"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe overall, but Geneva has more pickpocketing and bag theft than other Swiss cities, especially around the station.",
+    "pickpocket_hotspots": [
+      "Genève-Cornavin station and its underpasses",
+      "Pâquis streets near the station",
+      "Plainpalais market crowds",
+      "Trams 12, 15 and 18 at rush hour",
+      "Lakeside bathing areas (bags left on the jetty)"
+    ],
+    "scams": [
+      "Distraction thefts (someone asks for directions or the time while an accomplice takes a bag)",
+      "Fake petition or charity clipboards",
+      "Paying in euros at a poor exchange rate; pay in francs by card"
+    ],
+    "areas_caution_night": [
+      "The streets between Cornavin and Pâquis late at night",
+      "Parc des Cropettes and the station underpasses after dark"
+    ],
+    "emergency": "112 (police 117, ambulance 144)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere; some market stalls and small bars prefer cash. Euros are often accepted, change comes in francs.",
+    "tap_water": "Excellent; public fountains are drinkable.",
+    "plug": "Type J (Type C fits)",
+    "sim_esim": "Switzerland is outside EU roaming; French networks may connect near the border, so watch for roaming charges.",
+    "closures": "Shops close on Sundays and public holidays (Cornavin station and the airport shops stay open); Geneva has extra holidays such as Jeûne genevois and Restoration Day (31 December).",
+    "lgbtq": "Friendly; Geneva Pride in June and a small, relaxed scene.",
+    "accessibility": "Low-floor trams and buses; the Old Town hill is steep and cobbled."
+  },
+  "etiquette": [
+    "Greet with 'Bonjour' when entering shops and say 'Merci, au revoir' when leaving",
+    "Keep noise down in residential streets after 10pm",
+    "Be punctual for UN tours and appointments; security checks take time"
+  ],
+  "rules_and_fines_2026": [
+    "Riding without a valid ticket or transport card brings a surcharge; the free Geneva Transport Card must be on your phone and is personal",
+    "Bring your passport for the UN tour and for any trip into France, even though border checks are rare",
+    "Duty-free limits apply when bringing food, meat and alcohol back from French supermarkets"
+  ],
+  "whats_new_2026": [
+    "Geneva Airport gives CHF 10 off any train ticket to or from the airport through its website",
+    "The canton's tourist tax page (updated May 2026) sets CHF 4.25 per person per night for every category except campsites"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "lake",
+      "international",
+      "museums",
+      "day-trips",
+      "mountains",
+      "swimming"
+    ],
+    "budget_tier": 5,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Very expensive, but free transport for overnight guests and cheap France across the border help. Strong base for Lausanne, Montreux, Annecy and Chamonix; boost mid-December for the Escalade."
+  },
+  "sources": [
+    {
+      "label": "Geneva Airport: train access",
+      "url": "https://www.gva.ch/en/passengers/access-and-transport/trains/train-access",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Geneva Tourism: free Geneva Transport Card",
+      "url": "https://www.geneve.com/en/plan-stay/getting-around/free-geneva-transport-card",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Canton of Geneva: taxe de séjour",
+      "url": "https://www.ge.ch/taxes-touristiques/taxe-sejour",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Airbnb: accommodation taxes in Switzerland",
+      "url": "https://www.airbnb.com/help/article/2291",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "L'Usine program",
+      "url": "https://www.usine.ch/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bains des Pâquis",
+      "url": "https://aubp.ch/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Whether a free arrival ticket is still dispensed in the airport baggage hall",
+      "Validity time of the zone 10 ticket and day-pass price",
+      "Taxi fare from the airport",
+      "Geneva cannabis pilot details",
+      "Escalade and summer festival dates",
+      "Venue list",
+      "Airport bus line numbers"
+    ]
+  }
+}
