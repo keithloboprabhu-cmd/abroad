@@ -1,0 +1,564 @@
+{
+  "id": "innsbruck",
+  "name": "Innsbruck",
+  "country_code": "AT",
+  "region": "Central Europe",
+  "lat": 47.2692,
+  "lng": 11.4041,
+  "timezone": "Europe/Vienna",
+  "currency": "EUR",
+  "languages": [
+    "German (Tyrolean dialect)",
+    "English widely spoken"
+  ],
+  "tagline": "A student city where a funicular from the old town takes you to 2,000 m in under half an hour; skiing, hiking and the Golden Roof in one place.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Innsbruck",
+      "MCI Management Center Innsbruck",
+      "University of New Orleans Innsbruck summer school and other US exchange partners"
+    ],
+    "note": "A large student population keeps the city young and relatively cheap for the Alps. MCI and the university teach many courses in English and host exchange semesters; skiing is a 20-minute ride away."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "INN",
+        "name": "Innsbruck Airport (Kranebitten; small, with winter charter flights)",
+        "km_to_center": 4
+      },
+      {
+        "iata": "MUC",
+        "name": "Munich Airport (main long-haul gateway; about 2h15 by coach or train)",
+        "km_to_center": 170
+      }
+    ],
+    "main_rail_stations": [
+      "Innsbruck Hauptbahnhof (Railjets to Vienna, Salzburg, Zurich and Munich; trains over the Brenner to Verona, Bologna and Venice; Nightjets)"
+    ],
+    "intercity_bus": "FlixBus stops at the Hauptbahnhof bus terminal; useful for Munich Airport, Verona and Milan."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "INN",
+      "mode": "bus",
+      "route": "IVB bus F",
+      "to": "Maria-Theresien-Strasse and Hauptbahnhof",
+      "minutes": 20,
+      "price": 3.3,
+      "currency": "EUR",
+      "notes": "A standard Innsbruck single ticket (EUR 3.30 printed, valid 45 minutes) should cover the ride; buses run about every 15-20 minutes from early morning to around 11pm. On winter weekends IVB also runs a faster Airport Express. Guests with the Welcome Card ride free.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "MUC",
+      "mode": "bus",
+      "route": "Direct coach (FlixBus or airport shuttles)",
+      "to": "Innsbruck Hauptbahnhof",
+      "minutes": 135,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Often cheaper and simpler than the train, which needs a change in Munich; book ahead in ski season.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "MUC",
+      "mode": "train",
+      "route": "S-Bahn to München Hbf, then Railjet or EC via Kufstein",
+      "to": "Innsbruck Hauptbahnhof",
+      "minutes": 160,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Saver fares bought early in the ÖBB or DB app are cheap; the Deutschlandticket covers only the German regional part.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The center is compact and walkable. IVB trams and buses cover the city and the Hungerburg funicular climbs from the old town to the Nordkette cable cars; regional buses and trains run to the ski areas.",
+    "tickets": [
+      {
+        "name": "Single ticket, Innsbruck",
+        "price": 3.3,
+        "currency": "EUR",
+        "notes": "Printed tickets are valid 45 minutes from validation on board; online tickets 90 minutes but must be validated before boarding. Reduced EUR 2.20 for students and young people up to 20.",
+        "verification": "verified",
+        "source": "https://www.ivb.at/en/passenger/tickets/overview-of-tickets/"
+      },
+      {
+        "name": "24-hour ticket, Innsbruck",
+        "price": 7.3,
+        "currency": "EUR",
+        "notes": "Reduced EUR 5.10.",
+        "verification": "verified",
+        "source": "https://www.ivb.at/en/passenger/tickets/overview-of-tickets/"
+      },
+      {
+        "name": "Weekly ticket",
+        "price": 28.4,
+        "currency": "EUR",
+        "notes": "Valid one week from the chosen start date.",
+        "verification": "verified",
+        "source": "https://www.ivb.at/en/passenger/tickets/overview-of-tickets/"
+      },
+      {
+        "name": "Semester ticket (students under 27 enrolled at an Austrian university)",
+        "price": 176.7,
+        "currency": "EUR",
+        "notes": "Covers September to February or March to August.",
+        "verification": "verified",
+        "source": "https://www.ivb.at/en/passenger/tickets/overview-of-tickets/"
+      }
+    ],
+    "passes": [
+      "Welcome Card: free from partner accommodation for stays of two nights or more; covers public transport in the Innsbruck region, including ski buses in winter",
+      "Innsbruck Card (24, 48 or 72 hours): sights, cable cars and city transport",
+      "Semester ticket for enrolled students; KlimaTicket Tirol for wider travel",
+      "Freizeitticket Tirol / SKI plus CITY Pass for ski-heavy semesters"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "IVB app (tickets and live departures)",
+      "ÖBB / VVT SmartRide",
+      "Uber (few cars)"
+    ],
+    "rideshare": [
+      "Local taxis",
+      "Uber (limited)"
+    ],
+    "bikes_scooters": "Stadtrad bike share and bike paths along the Inn; e-scooters are limited. Mountain-bike rentals for the Nordkette trails.",
+    "night_transport": "Trams and buses run until about midnight; NightLiner buses run on Friday and Saturday nights. The center is walkable."
+  },
+  "neighborhoods": [
+    {
+      "name": "Altstadt (Old Town)",
+      "vibe": "Medieval arcades, the Golden Roof and views of the Nordkette; touristy and pricey",
+      "stay_here_if": "You want the postcard center on your doorstep"
+    },
+    {
+      "name": "Wilten",
+      "vibe": "Residential quarter south of the station with cafes, a basilica and the Bergisel ski jump",
+      "stay_here_if": "You want a local base near the station"
+    },
+    {
+      "name": "St. Nikolaus and Mariahilf",
+      "vibe": "Colorful old houses across the Inn with bars and small restaurants",
+      "stay_here_if": "You want character and nightlife within walking distance"
+    },
+    {
+      "name": "Pradl",
+      "vibe": "Lived-in district east of the center with cheaper hotels and the university's sports campus nearby",
+      "stay_here_if": "You want lower prices and easy trams"
+    },
+    {
+      "name": "Around the Hauptbahnhof and Bogen",
+      "vibe": "Hostels and budget hotels next to the railway viaduct arches full of bars",
+      "stay_here_if": "You want cheap beds and the nightlife strip"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Nordkette (Hungerburg funicular and cable cars)",
+      "category": "outdoors",
+      "why": "From the Congress station in town to Hafelekar at 2,256 m in about 25 minutes: views, hikes, and skiing on the steep Nordkette slopes in winter",
+      "price_note": "Paid; Welcome Card and Innsbruck Card discounts or inclusions",
+      "booking": "none",
+      "student_tip": "Zaha Hadid designed the funicular stations; ride at sunset in summer"
+    },
+    {
+      "name": "Golden Roof and the Old Town",
+      "category": "landmark",
+      "why": "The 2,657 gilded copper tiles of Emperor Maximilian's balcony, at the heart of the arcaded old town",
+      "price_note": "Free to see; small museum paid",
+      "booking": "none"
+    },
+    {
+      "name": "Imperial Palace (Hofburg)",
+      "category": "history",
+      "why": "Habsburg palace with Maria Theresa's rococo Giant Hall",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Court Church (Hofkirche)",
+      "category": "history",
+      "why": "Maximilian's empty tomb guarded by 28 larger-than-life bronze statues",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Ambras Castle",
+      "category": "museum",
+      "why": "Renaissance castle with a cabinet of curiosities, armor and a Habsburg portrait gallery",
+      "price_note": "Paid; reduced for students; free for under-19s",
+      "booking": "none"
+    },
+    {
+      "name": "Bergisel Ski Jump",
+      "category": "viewpoint",
+      "why": "Zaha Hadid's ski jump tower with a view over the city; site of the New Year's Four Hills Tournament",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Swarovski Crystal Worlds (Wattens)",
+      "category": "unique",
+      "why": "André Heller's crystal art chambers inside a giant head, 20 km east",
+      "price_note": "Paid; shuttle bus from the city",
+      "booking": "none"
+    },
+    {
+      "name": "Alpine Zoo",
+      "category": "outdoors",
+      "why": "Alpine animals on the slope by the Hungerburg funicular",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Tirol Panorama",
+      "category": "museum",
+      "why": "A 1,000 m² 360-degree painting of the 1809 Tyrolean uprising",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Skiing in the Innsbruck region",
+      "category": "sports",
+      "why": "Several ski areas (Nordkette, Patscherkofel, Axamer Lizum, Stubai Glacier) reachable by free ski buses with the Welcome Card",
+      "price_note": "Lift passes paid; student and youth discounts",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walk the old town and the Inn riverbank with the Nordkette view",
+    "Hike up from Hungerburg instead of riding all the way",
+    "Hofgarten park and the Rapoldi park",
+    "Free regional transport with the Welcome Card for stays of two nights or more",
+    "Christmas markets in the old town and on Marktplatz",
+    "Swim in the Baggersee lake in summer (small fee)"
+  ],
+  "student_discounts": [
+    "Reduced IVB fares for students (EUR 2.20 single) and a cheap semester ticket",
+    "Student rates at most museums",
+    "Student and under-26 ski passes and the SKI plus CITY Pass",
+    "University Mensa lunches"
+  ],
+  "hidden_gems": [
+    "Viaduktbögen: bars and clubs in the railway arches",
+    "Wilten Basilica's rococo interior",
+    "Sill gorge walk up to Bergisel",
+    "Seegrube terrace on the Nordkette at sunset",
+    "Markthalle by the Inn for cheap Tyrolean snacks",
+    "The colorful houses of Mariahilf seen from the Inn bridge"
+  ],
+  "day_trips": [
+    {
+      "name": "Hall in Tirol",
+      "minutes": 10,
+      "mode": "train or bus",
+      "why": "Medieval mint town with a well-kept old center"
+    },
+    {
+      "name": "Stubai Glacier",
+      "minutes": 75,
+      "mode": "bus",
+      "why": "Skiing from autumn to early summer, glacier views"
+    },
+    {
+      "name": "Seefeld",
+      "minutes": 40,
+      "mode": "train on the Karwendel line",
+      "why": "Cross-country skiing and lakes on a plateau"
+    },
+    {
+      "name": "Achensee",
+      "minutes": 60,
+      "mode": "train to Jenbach, then steam cog railway",
+      "why": "Tyrol's biggest lake, turquoise and fjord-like"
+    },
+    {
+      "name": "Hallstatt",
+      "minutes": 240,
+      "mode": "train (better from Salzburg)",
+      "why": "Lakeside village; long but possible"
+    },
+    {
+      "name": "Neuschwanstein Castle (Germany)",
+      "minutes": 120,
+      "mode": "bus or car via Reutte",
+      "why": "The fairy-tale castle; easier from Munich"
+    },
+    {
+      "name": "Bolzano / South Tyrol (Italy)",
+      "minutes": 120,
+      "mode": "train over the Brenner",
+      "why": "Ötzi the iceman museum and the Dolomites"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "munich",
+    "salzburg",
+    "verona",
+    "venice",
+    "zurich",
+    "vienna",
+    "milan"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Tiroler Gröstl (fried potatoes, bacon and onions with an egg)",
+      "Speckknödel (bacon dumplings) in broth",
+      "Kaspressknödel (cheese dumplings)",
+      "Käsespätzle",
+      "Kaiserschmarrn at a mountain hut",
+      "Tyrolean speck and schnapps"
+    ],
+    "cheap_eats": [
+      "University Mensa and student cafes around the main campus",
+      "Kebab and pizza by the Hauptbahnhof",
+      "Bakeries for Leberkäs rolls",
+      "Markthalle snack stalls"
+    ],
+    "coffee": [
+      "Café Central (1878 Viennese-style coffeehouse)",
+      "Cafes along Maria-Theresien-Strasse and in the old town arcades"
+    ],
+    "markets": [
+      "Markthalle Innsbruck (Monday to Saturday)",
+      "Christmas markets in the old town, on Marktplatz, Maria-Theresien-Strasse and at Hungerburg"
+    ],
+    "typical_prices": {
+      "coffee": 3.8,
+      "beer": 5,
+      "cheap_meal": 12,
+      "sit_down_meal": 26,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Viaduktbögen (the Bogen)",
+        "vibe": "Bars and clubs in the railway viaduct arches east of the station; the main student strip"
+      },
+      {
+        "name": "Old Town and St. Nikolaus",
+        "vibe": "Pubs, après-ski style bars and beer halls"
+      },
+      {
+        "name": "Around the university (Innrain)",
+        "vibe": "Student pubs and cheap drinks"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Treibhaus",
+        "type": "cultural venue and bar",
+        "note": "Long-running concert venue, bar and restaurant at Angerzellgasse 8 by the Volksgarten; open daily from 4pm"
+      },
+      {
+        "name": "PMK",
+        "type": "concert venue",
+        "note": "Grassroots venue run by local cultural collectives: punk, metal, electronic and film nights with cheap entry"
+      },
+      {
+        "name": "Stiftskeller",
+        "type": "beer hall",
+        "note": "Old-town beer hall and restaurant on Stiftgasse serving Augustiner beer and Tyrolean food, open daily 10am-11pm"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; all three showed current programs or hours in November 2026.",
+    "typical_hours": "Bars to 2am; clubs in the Bogen to 4-5am at weekends. Après-ski starts at 4pm in winter.",
+    "dress_code_note": "Casual; ski gear is normal in winter bars.",
+    "student_nights": "Weekly student parties in the Bogen clubs during term; the ÖH student union and international student network host Erasmus nights."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Generally legal, but Innsbruck has signed alcohol-ban zones in parts of the center at night; watch for signs.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Four Hills Tournament ski jump at Bergisel (early January)"
+    ],
+    "Feb": [
+      "Carnival (Fasching) parades in Tyrolean villages"
+    ],
+    "Jun": [
+      "Summer solstice mountain bonfires (Sonnwendfeuer) on the peaks around the city"
+    ],
+    "Jul": [
+      "Innsbruck Promenade Concerts in the Hofburg courtyard",
+      "Festival of Early Music (Festwochen der Alten Musik, July to August)"
+    ],
+    "Sep": [
+      "Almabtrieb cattle drives in the surrounding valleys"
+    ],
+    "Nov": [
+      "Christmas markets open in mid-November"
+    ],
+    "Dec": [
+      "Christmas markets across the city",
+      "New Year's Eve fireworks and the Bergsilvester"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Jan",
+      "Feb",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Mar",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Apr-May",
+        "why": "Between ski and hiking seasons: lifts close and high trails are still snowy"
+      },
+      {
+        "month": "Nov",
+        "why": "Many cable cars close for maintenance before the ski season"
+      }
+    ],
+    "weather_summary": "Alpine valley climate: warm, sunny summers with storms; cold, snowy winters. The warm Föhn wind can bring sudden mild days."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      55
+    ],
+    "budget_hotel": [
+      85,
+      140
+    ],
+    "mid_hotel": [
+      140,
+      220
+    ],
+    "daily_budget": 70,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hotels about EUR 3.50 (the upper end of the range Tyrol's tourism associations charge); Innsbruck's exact 2026 rate was not confirmed in this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Very safe. Mountain risks (avalanches, weather, steep trails) matter more than crime.",
+    "pickpocket_hotspots": [
+      "Old town around the Golden Roof",
+      "Christmas markets",
+      "Hauptbahnhof"
+    ],
+    "scams": [
+      "Off-piste skiing or hiking without checking avalanche reports; use the official Tyrol avalanche service",
+      "Overpriced currency exchange in tourist shops; pay by card"
+    ],
+    "areas_caution_night": [
+      "Around the Hauptbahnhof and the Rapoldi park late at night"
+    ],
+    "emergency": "112 (police 133, ambulance 144, mountain rescue 140)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted; mountain huts may be cash-only.",
+    "tap_water": "Excellent Alpine spring water.",
+    "plug": "Type C/F",
+    "closures": "Shops close Saturday evening and Sundays; many lifts close in spring and November.",
+    "lgbtq": "Tolerant; small scene and a Pride in June.",
+    "accessibility": "Low-floor trams and an accessible funicular; the old town is cobbled."
+  },
+  "etiquette": [
+    "Greet with 'Grüss Gott' or 'Servus'",
+    "On mountain trails, greet passers-by and stay on marked paths",
+    "Follow ski-slope rules and never ski closed runs"
+  ],
+  "rules_and_fines_2026": [
+    "Fare evasion on IVB is fined; validate printed tickets on board",
+    "Off-piste skiing and closed trails are at your own risk and rescue costs can be charged",
+    "Alcohol-ban zones in parts of the center, marked by signs"
+  ],
+  "whats_new_2026": [
+    "IVB fares for 2026: single EUR 3.30 (EUR 2.20 reduced for students), 24-hour EUR 7.30, semester ticket EUR 176.70"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "mountains",
+      "skiing",
+      "hiking",
+      "students",
+      "old-town",
+      "christmas-markets"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jan",
+      "Feb",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Stay two nights to get the free Welcome Card. Rail hub over the Brenner to Italy; boost ski season and summer hiking."
+  },
+  "sources": [
+    {
+      "label": "IVB: overview of tickets",
+      "url": "https://www.ivb.at/en/passenger/tickets/overview-of-tickets/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "IVB: pre-purchasing tickets",
+      "url": "https://www.ivb.at/en/passenger/tickets/pre-purchasing-tickets",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Treibhaus program",
+      "url": "https://www.treibhaus.at/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "PMK program",
+      "url": "https://www.pmk.or.at/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Stiftskeller Innsbruck",
+      "url": "https://www.stiftskeller.eu/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wikipedia: Ortstaxe (Tyrol range)",
+      "url": "https://de.wikipedia.org/wiki/Ortstaxe",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Innsbruck tourist tax (Aufenthaltsabgabe) rate: not found; EUR 3.50 is a placeholder from an older statewide range",
+      "Welcome Card terms (official page blocked automated fetches; seen in search results)",
+      "Airport bus F fare and hours",
+      "Munich Airport transfer fares",
+      "Event dates",
+      "Alcohol-ban zones"
+    ]
+  }
+}

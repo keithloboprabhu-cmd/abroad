@@ -1,0 +1,514 @@
+{
+  "id": "lucerne",
+  "name": "Lucerne",
+  "country_code": "CH",
+  "region": "Central Europe",
+  "lat": 47.0502,
+  "lng": 8.3093,
+  "timezone": "Europe/Zurich",
+  "currency": "CHF",
+  "languages": [
+    "German (Swiss German spoken)",
+    "English widely spoken in tourism"
+  ],
+  "tagline": "Covered wooden bridges, a postcard lake and two mountains on the doorstep; Switzerland's easiest taste of the Alps.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Lucerne",
+      "Lucerne University of Applied Sciences and Arts (HSLU)"
+    ],
+    "note": "A handful of exchange students study at the university and HSLU; for most US students Lucerne is a weekend trip from Zurich, Munich or Milan, easily combined with Pilatus or Rigi."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "ZRH",
+        "name": "Zurich Airport (direct trains about every hour, otherwise change at Zürich HB)",
+        "km_to_center": 65
+      },
+      {
+        "iata": "BSL",
+        "name": "EuroAirport Basel-Mulhouse (easyJet; bus to Basel SBB, then train)",
+        "km_to_center": 100
+      }
+    ],
+    "main_rail_stations": [
+      "Luzern (trains every half hour to Zurich and hourly to Bern and Basel; Zentralbahn to Interlaken and Engelberg; boat piers right outside)"
+    ],
+    "intercity_bus": "FlixBus stops at the Inseli coach parking next to the station; trains are almost always the better choice."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "ZRH",
+      "mode": "train",
+      "route": "Direct IR (about hourly) or via Zürich HB",
+      "to": "Luzern station",
+      "minutes": 70,
+      "price": null,
+      "currency": "CHF",
+      "notes": "Full fares are high; Supersaver tickets in the SBB app, a Half Fare Travelcard or a Swiss Travel Pass cut the cost a lot. The station sits on the lakefront, a five-minute walk from the Chapel Bridge.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "BSL",
+      "mode": "bus + train",
+      "route": "Bus 50 to Basel SBB, then IR train",
+      "to": "Luzern station",
+      "minutes": 105,
+      "price": null,
+      "currency": "CHF",
+      "notes": "Use the Swiss exit at the airport. Trains Basel-Lucerne run every half hour.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The old town, lakefront and station are all within a 15-minute walk. VBL buses (some trolleybuses) cover the suburbs and Kriens for the Pilatus cable car; lake boats and mountain railways cost extra.",
+    "tickets": [
+      {
+        "name": "Visitor Card Lucerne (free for overnight guests)",
+        "price": 0,
+        "currency": "CHF",
+        "notes": "Guests in participating accommodation in the city get free 2nd-class bus and train travel in zone 10 (not boats) for their stay, plus discounts on museums, cable cars and excursions. Ask your host for it at check-in.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "Visitor Card Lucerne: free zone 10 transport for overnight guests",
+      "Half Fare Travelcard (see country rules): halves boats, Pilatus and Rigi too",
+      "Swiss Travel Pass: covers lake boats and Rigi, discounts Pilatus",
+      "Tell Pass: regional pass for Central Switzerland's boats and mountains"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "SBB Mobile",
+      "VBL app / Passepartout tickets",
+      "SGV (Lake Lucerne boats)",
+      "MeteoSwiss"
+    ],
+    "rideshare": [
+      "Uber (few cars)",
+      "Local taxis"
+    ],
+    "bikes_scooters": "Nextbike and shared e-scooters; flat lakeside paths toward Verkehrshaus and Tribschen.",
+    "night_transport": "Buses run to about 12:30am, with night buses on Friday and Saturday nights to the suburbs. The center is easily walkable."
+  },
+  "neighborhoods": [
+    {
+      "name": "Altstadt (Old Town)",
+      "vibe": "Painted squares, the Reuss bridges and riverside bars; pricey",
+      "stay_here_if": "You want to step out onto the Chapel Bridge"
+    },
+    {
+      "name": "Neustadt / Hirschmatt",
+      "vibe": "Grid of streets behind the station with cafes, cheaper hotels and everyday shops",
+      "stay_here_if": "You want convenience and slightly lower prices"
+    },
+    {
+      "name": "Tribschen and Alpenquai",
+      "vibe": "Lakeside residential area with a backpacker hostel and swimming spots",
+      "stay_here_if": "You want lake access on a budget"
+    },
+    {
+      "name": "Bruch and Baselstrasse",
+      "vibe": "Multicultural, slightly scruffy strip below the Musegg wall with cheap food and alternative bars",
+      "stay_here_if": "You want the most local and least touristy evenings"
+    },
+    {
+      "name": "Kriens",
+      "vibe": "Suburb at the foot of Pilatus with a modern hostel and the cable car base",
+      "stay_here_if": "You want cheaper beds and an early start up Pilatus"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Chapel Bridge (Kapellbrücke) and Water Tower",
+      "category": "landmark",
+      "why": "Europe's oldest covered wooden bridge (rebuilt after a 1993 fire) with painted gable panels",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Go early morning; by 10am it is shoulder to shoulder"
+    },
+    {
+      "name": "Lion Monument",
+      "category": "landmark",
+      "why": "The dying lion carved into the rock in memory of the Swiss Guards killed in Paris in 1792",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Musegg Wall",
+      "category": "history",
+      "why": "Medieval city wall with towers you can climb for views over the roofs and lake",
+      "price_note": "Free; towers open roughly April to November",
+      "booking": "none"
+    },
+    {
+      "name": "Mount Pilatus",
+      "category": "outdoors",
+      "why": "The world's steepest cogwheel railway up one side, gondolas down the other: the 'Golden Round Trip' with a lake boat",
+      "price_note": "Expensive; Half Fare and Swiss Travel Pass discounts; the cogwheel railway runs roughly May to November, the Kriens gondola all year",
+      "booking": "recommended"
+    },
+    {
+      "name": "Mount Rigi",
+      "category": "outdoors",
+      "why": "'Queen of the Mountains': Europe's first mountain railway and a 360-degree Alpine panorama",
+      "price_note": "Paid; covered by the Swiss Travel Pass",
+      "booking": "none"
+    },
+    {
+      "name": "Swiss Museum of Transport (Verkehrshaus)",
+      "category": "museum",
+      "why": "Trains, planes, boats and a planetarium; Switzerland's most visited museum",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Lake Lucerne boat cruise",
+      "category": "experience",
+      "why": "Paddle steamers and motor ships to Vitznau, Weggis and the fjord-like Urnersee",
+      "price_note": "Paid; covered by the Swiss Travel Pass, half price with the Half Fare card",
+      "booking": "none"
+    },
+    {
+      "name": "KKL Luzern",
+      "category": "culture",
+      "why": "Jean Nouvel's lakeside concert hall, home of the Lucerne Festival, with a huge cantilevered roof",
+      "price_note": "Free to see from outside; concert tickets vary",
+      "booking": "none"
+    },
+    {
+      "name": "Rosengart Collection",
+      "category": "museum",
+      "why": "Big collection of Picasso and Paul Klee in a former bank",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Spreuer Bridge and the old town squares",
+      "category": "neighborhood",
+      "why": "The second covered bridge with its Dance of Death paintings, and the frescoed Weinmarkt and Kornmarkt",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Chapel Bridge, Spreuer Bridge and the Lion Monument are free",
+    "Climb the Musegg Wall towers for free",
+    "Swim in the lake at Lido, Ufschötti or Seebad in summer",
+    "Walk the lakeside promenade to the Verkehrshaus or Tribschen",
+    "Free zone 10 buses with the Visitor Card if you stay overnight",
+    "Supermarket picnic on the KKL steps"
+  ],
+  "student_discounts": [
+    "Visitor Card discounts on museums and cable cars",
+    "Student rates at the Verkehrshaus, Rosengart and most museums",
+    "Youth (under 26) discounts on some mountain railways",
+    "Half Fare Travelcard for anyone staying a semester"
+  ],
+  "hidden_gems": [
+    "Ufschötti, a sandy lake beach near the station",
+    "Gütsch funicular to a view over the old town",
+    "Richard Wagner Museum villa in Tribschen",
+    "Baselstrasse's cheap international food and bars",
+    "Glacier Garden potholes and mirror maze",
+    "Stoos, the world's steepest funicular, an hour away"
+  ],
+  "day_trips": [
+    {
+      "name": "Mount Pilatus",
+      "minutes": 30,
+      "mode": "bus to Kriens gondola or boat/train to Alpnachstad",
+      "why": "Steepest cogwheel railway and big views"
+    },
+    {
+      "name": "Mount Rigi",
+      "minutes": 45,
+      "mode": "boat to Vitznau, then cogwheel railway",
+      "why": "Panorama over a dozen lakes"
+    },
+    {
+      "name": "Titlis (Engelberg)",
+      "minutes": 45,
+      "mode": "Zentralbahn train, then rotating Rotair gondola",
+      "why": "Glacier, snow all year and the Cliff Walk suspension bridge"
+    },
+    {
+      "name": "Zurich",
+      "minutes": 45,
+      "mode": "IR/IC train",
+      "why": "Big-city day with lake swimming and museums"
+    },
+    {
+      "name": "Bern",
+      "minutes": 60,
+      "mode": "IR train",
+      "why": "UNESCO arcaded capital and the Aare river"
+    },
+    {
+      "name": "Interlaken",
+      "minutes": 110,
+      "mode": "Luzern-Interlaken Express",
+      "why": "Scenic ride over the Brünig Pass to the Jungfrau region"
+    },
+    {
+      "name": "Stoos",
+      "minutes": 60,
+      "mode": "train to Schwyz, then bus and funicular",
+      "why": "Steepest funicular and a ridge hike above the lakes"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "zurich",
+    "interlaken",
+    "geneva",
+    "milan",
+    "como",
+    "munich"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Luzerner Chügelipastete (puff pastry filled with veal and mushrooms in cream)",
+      "Cheese fondue or raclette",
+      "Rösti",
+      "Lake fish (perch or whitefish)",
+      "Kirsch and Kafi Luz (coffee with schnapps) in winter",
+      "Swiss chocolate from a local confiserie"
+    ],
+    "cheap_eats": [
+      "Migros and Coop at the station (open daily)",
+      "Kebab, Thai and Turkish places along Baselstrasse",
+      "Bratwurst stands at the weekly market"
+    ],
+    "coffee": [
+      "Confiserie Bachmann (Lucerne confectioner since 1897)",
+      "Cafes around the Neustadt and the station"
+    ],
+    "markets": [
+      "Weekly market along the Reuss (Tuesday and Saturday mornings)",
+      "Christmas markets on Franziskanerplatz and at the station in December"
+    ],
+    "typical_prices": {
+      "coffee": 5,
+      "beer": 8,
+      "cheap_meal": 20,
+      "sit_down_meal": 40,
+      "currency": "CHF",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Old Town along the Reuss",
+        "vibe": "Riverside bars and terraces under the arcades"
+      },
+      {
+        "name": "Bruch and Baselstrasse",
+        "vibe": "Alternative bars and cheap drinks"
+      },
+      {
+        "name": "Around the station (Neustadt)",
+        "vibe": "Concert halls and club nights"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Konzerthaus Schüür",
+        "type": "concert hall and club",
+        "note": "Non-profit concert and party venue near the station with a club stage, main hall and year-round garden; several gigs and DJ nights a week"
+      },
+      {
+        "name": "Rathaus Brauerei",
+        "type": "brewpub",
+        "note": "House-brewed beer under the arcades of the old town hall on the Reuss (Unter der Egg 2)"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; Schüür showed a current program in November 2026, the brewpub's hours were not listed online.",
+    "typical_hours": "Bars to about 12:30am on weeknights and 2-3am at weekends; clubs to 4am on Friday and Saturday.",
+    "dress_code_note": "Casual.",
+    "student_nights": "University and HSLU student parties during term; Schüür and the Baselstrasse bars draw the young local crowd. During Fasnacht the whole town parties for six days."
+  },
+  "cannabis": {
+    "status": "illegal (small-amount possession not punished; use fined)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Legal; summer evenings on the lakefront and riverbanks are normal. Carnival brings extra glass bans in the old town.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Lilu light festival in the old town (January)"
+    ],
+    "Feb": [
+      "Lucerne Fasnacht: six days of masks, Guggenmusik brass bands and parades, starting at 5am on the Thursday before Ash Wednesday (some years in March)"
+    ],
+    "Jul": [
+      "Blue Balls Festival (music by the lake)"
+    ],
+    "Aug": [
+      "Lucerne Festival summer season of classical concerts at the KKL (mid-August to mid-September)",
+      "Swiss National Day fireworks over the lake (1 August)"
+    ],
+    "Oct": [
+      "Lucerne Marathon",
+      "Lucerne autumn fair (Määs) on the Inseli"
+    ],
+    "Dec": [
+      "Christmas markets on Franziskanerplatz and in the station hall"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Feb",
+      "Apr",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov",
+        "why": "Grey and foggy, the Pilatus cogwheel railway is closed and lake boats run a reduced timetable"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Tour groups pack the Chapel Bridge and old town at midday"
+      }
+    ],
+    "weather_summary": "Mild in summer with frequent rain; cold, often foggy winters in town while the mountain tops sit in sunshine above the clouds."
+  },
+  "costs": {
+    "hostel_bed": [
+      40,
+      70
+    ],
+    "budget_hotel": [
+      120,
+      180
+    ],
+    "mid_hotel": [
+      180,
+      290
+    ],
+    "daily_budget": 115,
+    "currency": "CHF",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: 3-star hotels and hostels about CHF 2.80, 4-star and 5-star hotels about CHF 3.30 (city tourist tax including the cantonal accommodation levy, older published rates; the cantonal part was planned to rise in 2026, so expect slightly more).",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Very safe; watch bags in tourist crowds.",
+    "pickpocket_hotspots": [
+      "Chapel Bridge and the Lion Monument at tour-group times",
+      "Luzern station and the boat piers",
+      "Fasnacht crowds"
+    ],
+    "scams": [
+      "Overpriced watch and souvenir shops pushed by tour guides on commission",
+      "Paying in euros at a poor rate; pay in francs by card"
+    ],
+    "areas_caution_night": [
+      "The area around the Inseli park and station underpasses late at night"
+    ],
+    "emergency": "112 (police 117, ambulance 144)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere; some francs for market stalls and mountain huts.",
+    "tap_water": "Excellent; fountains are drinkable.",
+    "plug": "Type J (Type C fits)",
+    "sim_esim": "Switzerland is outside EU roaming; buy an eSIM that names Switzerland.",
+    "closures": "Shops close on Sundays except at the station; tourist shops in the old town often open anyway.",
+    "lgbtq": "Tolerant; small scene.",
+    "accessibility": "Flat lakefront and step-free station; old town lanes are cobbled, Musegg towers have steep stairs."
+  },
+  "etiquette": [
+    "Do not block the Chapel Bridge for photos; keep moving",
+    "Greet shop staff with 'Grüezi'",
+    "Quiet after 10pm in residential streets"
+  ],
+  "rules_and_fines_2026": [
+    "Riding buses without a valid ticket or Visitor Card brings a surcharge",
+    "The city now regulates short-term rentals; book registered accommodation (which also gets you the Visitor Card)",
+    "Drones are banned over the old town and near the mountain railways without permission"
+  ],
+  "whats_new_2026": [
+    "The canton planned to roughly double its accommodation levy (from CHF 0.50 to about CHF 1.10 per person per night) from 2026",
+    "The city published its first figures on short-term rental registration in spring 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "lake",
+      "mountains",
+      "old-town",
+      "day-trips",
+      "scenery"
+    ],
+    "budget_tier": 5,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Easy as a day trip from Zurich, but stay a night to get the free Visitor Card and an early start up Pilatus or Rigi. Boost carnival week (February or March)."
+  },
+  "sources": [
+    {
+      "label": "Blick: Lucerne canton to raise accommodation levy (June 2025)",
+      "url": "https://www.blick.ch/wirtschaft/kanton-erhoeht-kurtaxe-touristen-in-luzern-muessen-doppelt-so-viel-bezahlen-id20989620.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Stadt Luzern: short-term rentals, first figures (March 2026)",
+      "url": "https://www.stadtluzern.ch/_doc/6902626",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Airbnb: accommodation taxes in Switzerland",
+      "url": "https://www.airbnb.com/help/article/2291",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Konzerthaus Schüür program",
+      "url": "https://www.schuur.ch/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rathaus Brauerei",
+      "url": "https://www.rathausbrauerei.ch/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax by category in 2026 (Airbnb lists CHF 1.10-4.40 across the canton; city rates shown are older)",
+      "Visitor Card free zone 10 transport (official page blocked automated fetches; seen in search results)",
+      "Train fares from Zurich and Basel airports",
+      "Pilatus and Rigi prices",
+      "Fasnacht and festival dates",
+      "Rathaus Brauerei hours",
+      "Short-term rental rules and drone rules"
+    ]
+  }
+}

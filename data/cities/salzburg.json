@@ -1,0 +1,561 @@
+{
+  "id": "salzburg",
+  "name": "Salzburg",
+  "country_code": "AT",
+  "region": "Central Europe",
+  "lat": 47.8095,
+  "lng": 13.055,
+  "timezone": "Europe/Vienna",
+  "currency": "EUR",
+  "languages": [
+    "German (Austrian/Bavarian dialect)",
+    "English widely spoken in tourism"
+  ],
+  "tagline": "Mozart's baroque old town under a clifftop fortress, with the Alps and lakes a bus ride away; overnight guests ride public transport free across the whole state.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Salzburg (Paris Lodron Universität)",
+      "Mozarteum University (music)",
+      "AIFS and several US university programs (summer and semester)"
+    ],
+    "note": "A small but long-running base for US music, German-language and summer programs; most students elsewhere in Europe come for a weekend, often from Munich or Vienna."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SZG",
+        "name": "Salzburg W. A. Mozart Airport",
+        "km_to_center": 4
+      },
+      {
+        "iata": "MUC",
+        "name": "Munich Airport (far more flights; about 2 hours by train or coach)",
+        "km_to_center": 160
+      }
+    ],
+    "main_rail_stations": [
+      "Salzburg Hauptbahnhof (Railjets to Vienna in about 2h30, Innsbruck, Munich and Zurich; WESTbahn to Vienna; regional trains to Bavaria)"
+    ],
+    "intercity_bus": "FlixBus stops at the Hauptbahnhof bus terminal (Südtiroler Platz); regional Postbus lines to the Salzkammergut lakes also leave from there."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SZG",
+      "mode": "bus",
+      "route": "Trolleybus 2 to Hauptbahnhof or bus 10 to the old town",
+      "to": "Hauptbahnhof or the old town",
+      "minutes": 20,
+      "price": 2.5,
+      "currency": "EUR",
+      "notes": "A Kernzone (city) single costs EUR 2.50 in a pre-sale 5-pack or EUR 3.00 bought on board on the lines that sell tickets (2026 prices); the airport machines sell tickets for immediate use. If you have an overnight booking in the state of Salzburg, the free Guest Mobility Ticket covers your arrival; carry your booking confirmation or the ticket your host emails.",
+      "verification": "verified",
+      "sources": [
+        "https://www.salzburg-verkehr.at/tickets/einzelfahrt/",
+        "https://salzburg.info/de/reiseinfos/anreise-verkehr/guest_mobility_ticket"
+      ]
+    },
+    {
+      "from_iata": "SZG",
+      "mode": "taxi",
+      "route": "Taxi rank or Uber",
+      "to": "Old town",
+      "minutes": 15,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Short ride; worth it only with heavy luggage late at night.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "MUC",
+      "mode": "train",
+      "route": "S-Bahn to München Hbf or Ostbahnhof, then Railjet or regional train (or a direct coach)",
+      "to": "Salzburg Hauptbahnhof",
+      "minutes": 140,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The Bayern-Ticket or a Deutschlandticket covers German regional trains as far as Salzburg Hbf, which makes this cheap for pass holders. Direct airport coaches exist and can be quicker.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The old town on both banks of the Salzach is compact and largely car-free; trolleybuses and buses cover the rest. Overnight guests in registered accommodation get the free Guest Mobility Ticket for all buses and trains in the state of Salzburg.",
+    "tickets": [
+      {
+        "name": "Single ticket, Kernzone (city of Salzburg)",
+        "price": 2.5,
+        "currency": "EUR",
+        "notes": "Price per ticket in a pre-sale 5-pack (EUR 12.50); EUR 3.00 bought on board where on-board sales exist. Valid for one trip with changes. Prices from 1 January 2026.",
+        "verification": "verified",
+        "source": "https://www.salzburg-verkehr.at/tickets/einzelfahrt/"
+      },
+      {
+        "name": "24-hour ticket, Kernzone",
+        "price": 5.2,
+        "currency": "EUR",
+        "notes": "Bought in advance, from a machine or in the app; more on board. Prices from 1 January 2026.",
+        "verification": "verified",
+        "source": "https://www.salzburg-verkehr.at/tickets/tageskarte/"
+      },
+      {
+        "name": "Guest Mobility Ticket (free for overnight guests)",
+        "price": 0,
+        "currency": "EUR",
+        "notes": "Free use of city buses, regional buses, S-Bahn, regional and long-distance trains across the whole state of Salzburg for your entire stay, including public-transport arrival and departure within the state. Issued at check-in or emailed by your host. Funded by the mobility levy added to the tourist tax.",
+        "verification": "verified",
+        "source": "https://salzburg.info/de/reiseinfos/anreise-verkehr/guest_mobility_ticket"
+      }
+    ],
+    "passes": [
+      "Guest Mobility Ticket: free state-wide transport for overnight guests",
+      "Salzburg Card (24, 48 or 72 hours): entry to most sights plus the fortress funicular and Untersberg cable car; worth it on a busy sightseeing day",
+      "KlimaTicket (see country rules) for long stays"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Salzburg Verkehr (tickets and timetable)",
+      "ÖBB",
+      "Uber"
+    ],
+    "rideshare": [
+      "Uber (limited)",
+      "Local taxis"
+    ],
+    "bikes_scooters": "Very bike-friendly: flat paths along both banks of the Salzach; bike rental near the station and the old town.",
+    "night_transport": "Buses run until about 11pm-midnight; on Friday and Saturday nights a few BusTaxi and night lines serve the outskirts. The center is walkable."
+  },
+  "neighborhoods": [
+    {
+      "name": "Altstadt (left bank)",
+      "vibe": "Baroque squares, Getreidegasse and the cathedral under the fortress; touristy by day, quiet at night",
+      "stay_here_if": "You want to wake up among the sights"
+    },
+    {
+      "name": "Right-bank old town (Linzer Gasse, Steingasse)",
+      "vibe": "Mirabell Gardens, Mozart's residence and narrow Steingasse with small bars",
+      "stay_here_if": "You want central but a little more local"
+    },
+    {
+      "name": "Around the Hauptbahnhof (Elisabeth-Vorstadt)",
+      "vibe": "Hostels and budget hotels, kebab shops, 15 minutes' walk from the old town",
+      "stay_here_if": "You want the cheapest beds and easy trains"
+    },
+    {
+      "name": "Mülln",
+      "vibe": "Old riverside quarter under the Mönchsberg with the Augustiner beer hall",
+      "stay_here_if": "You want character and the best beer garden in town"
+    },
+    {
+      "name": "Nonntal",
+      "vibe": "Quiet quarter behind the fortress, near the university's Unipark",
+      "stay_here_if": "You want calm and green space"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Hohensalzburg Fortress",
+      "category": "landmark",
+      "why": "One of Europe's largest medieval castles, with views over the city and the Alps",
+      "price_note": "Paid; funicular included in some tickets; walking up is free and takes 20 minutes",
+      "booking": "none",
+      "student_tip": "Walk up through the Mönchsberg paths and buy the cheaper walk-up ticket"
+    },
+    {
+      "name": "Getreidegasse and Mozart's Birthplace",
+      "category": "history",
+      "why": "The narrow shopping street of wrought-iron signs and the house where Mozart was born in 1756",
+      "price_note": "Street free; Birthplace museum paid, reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Salzburg Cathedral and DomQuartier",
+      "category": "landmark",
+      "why": "Baroque cathedral where Mozart was baptized, and a museum route through the prince-archbishops' Residenz",
+      "price_note": "Cathedral by donation; DomQuartier paid",
+      "booking": "none"
+    },
+    {
+      "name": "Mirabell Palace and Gardens",
+      "category": "outdoors",
+      "why": "Formal gardens with the classic fortress view and Sound of Music steps",
+      "price_note": "Gardens free",
+      "booking": "none"
+    },
+    {
+      "name": "Mönchsberg and the Museum der Moderne",
+      "category": "viewpoint",
+      "why": "Cliff-top walking paths with views and a modern art museum reached by the MönchsbergAufzug lift",
+      "price_note": "Paths free; lift and museum paid",
+      "booking": "none"
+    },
+    {
+      "name": "Hellbrunn Palace and trick fountains",
+      "category": "unique",
+      "why": "17th-century pleasure palace where hidden fountains soak visitors; bus 25 from the center",
+      "price_note": "Paid guided tour (April to early November); park free",
+      "booking": "none"
+    },
+    {
+      "name": "St. Peter's Abbey and cemetery",
+      "category": "history",
+      "why": "Monastery founded in the 7th century with a cliffside cemetery and catacombs",
+      "price_note": "Cemetery free; catacombs small fee",
+      "booking": "none"
+    },
+    {
+      "name": "Untersberg cable car",
+      "category": "outdoors",
+      "why": "Ride to 1,800 m for a view across the Alps and hikes on the summit plateau",
+      "price_note": "Paid; closed for maintenance in parts of spring and autumn",
+      "booking": "none"
+    },
+    {
+      "name": "Augustiner Bräu Kloster Mülln",
+      "category": "food",
+      "why": "Austria's largest beer hall: monk-brewed beer from wooden casks in stone mugs, food stalls and a 1,400-seat chestnut garden",
+      "price_note": "Free entry; pay per drink",
+      "booking": "none"
+    },
+    {
+      "name": "Sound of Music sites",
+      "category": "experience",
+      "why": "Mirabell steps, Nonnberg Abbey and Leopoldskron; tours are big business, but most sites are free to see yourself",
+      "price_note": "Self-guided free; bus tours paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Free buses and trains across the state with the Guest Mobility Ticket if you stay overnight",
+    "Mirabell Gardens and the Mönchsberg cliff walk",
+    "Walk up to the fortress instead of taking the funicular",
+    "St. Peter's cemetery and the Salzach riverside paths",
+    "Free open-air screenings on Kapitelplatz during the Salzburg Festival (Siemens Fest>Spiel>Nächte)",
+    "Salzburg's Christmas markets on Domplatz and Residenzplatz"
+  ],
+  "student_discounts": [
+    "Reduced student tickets at most museums and the fortress",
+    "Last-minute and youth tickets for some Salzburg Festival and Mozarteum concerts",
+    "Free state-wide transport for overnight guests",
+    "University Mensa lunches open to visitors"
+  ],
+  "hidden_gems": [
+    "Steingasse, a medieval lane on the right bank with tiny bars",
+    "Kapuzinerberg hill for a view back at the fortress",
+    "Stiegl brewery tour and beer garden",
+    "Hangar-7 at the airport: Red Bull's free aircraft museum",
+    "Leopoldskron palace pond walk at sunset",
+    "Grünmarkt at Universitätsplatz on weekday mornings"
+  ],
+  "day_trips": [
+    {
+      "name": "Hallstatt",
+      "minutes": 140,
+      "mode": "train via Attnang-Puchheim and ferry, or bus via Bad Ischl",
+      "why": "Lakeside village under steep mountains; go early to beat the crowds"
+    },
+    {
+      "name": "Wolfgangsee (St. Gilgen and St. Wolfgang)",
+      "minutes": 50,
+      "mode": "Postbus 150",
+      "why": "Lake swims, boats and the Schafberg cog railway"
+    },
+    {
+      "name": "Berchtesgaden and Königssee (Germany)",
+      "minutes": 50,
+      "mode": "bus 840",
+      "why": "Fjord-like lake, electric boats and the Eagle's Nest"
+    },
+    {
+      "name": "Eisriesenwelt ice caves (Werfen)",
+      "minutes": 40,
+      "mode": "train to Werfen, then shuttle bus",
+      "why": "The world's largest ice caves (May to October), plus Hohenwerfen castle"
+    },
+    {
+      "name": "Hallein Salt Mine (Bad Dürrnberg)",
+      "minutes": 30,
+      "mode": "S-Bahn and bus",
+      "why": "Slide down miners' chutes inside the mountain"
+    },
+    {
+      "name": "Munich",
+      "minutes": 90,
+      "mode": "Railjet or regional train",
+      "why": "Beer halls and museums across the border"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "vienna",
+    "munich",
+    "innsbruck",
+    "prague",
+    "cesky-krumlov",
+    "ljubljana",
+    "venice"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Salzburger Nockerl (baked soufflé dessert)",
+      "Mozartkugel chocolates (the original from Café Konditorei Fürst)",
+      "Wiener Schnitzel and Kaiserschmarrn",
+      "Bosna, Salzburg's spiced sausage hot dog",
+      "Kasnocken (cheese dumplings)",
+      "Augustiner or Stiegl beer"
+    ],
+    "cheap_eats": [
+      "Bosna from Balkan Grill in the Getreidegasse passage",
+      "Food stalls in the Augustiner Bräu Schmankerlgang",
+      "Kebab and pizza around the Hauptbahnhof",
+      "Grünmarkt sausage stands"
+    ],
+    "coffee": [
+      "Café Tomaselli (one of Austria's oldest coffeehouses, on Alter Markt)",
+      "Café Bazar on the Salzach",
+      "Café Konditorei Fürst"
+    ],
+    "markets": [
+      "Grünmarkt on Universitätsplatz (Monday to Saturday)",
+      "Schrannenmarkt at the Mirabellplatz church (Thursday mornings)",
+      "Christkindlmarkt on Domplatz and Residenzplatz (late November to 26 December)"
+    ],
+    "typical_prices": {
+      "coffee": 4,
+      "beer": 5,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Rudolfskai and Kaigasse",
+        "vibe": "Student bars and pubs along the old town riverbank"
+      },
+      {
+        "name": "Steingasse and Linzer Gasse",
+        "vibe": "Small cocktail and wine bars on the right bank"
+      },
+      {
+        "name": "Mülln",
+        "vibe": "The Augustiner beer hall and garden"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Augustiner Bräu Kloster Mülln",
+        "type": "beer hall",
+        "note": "Monastery brewery beer hall open from mid-afternoon to 11pm daily (closed 24, 25 and 31 December and 1 January); Advent market on weekends"
+      },
+      {
+        "name": "Rockhouse",
+        "type": "concert venue and club",
+        "note": "Salzburg's main live-music club, with concerts in its hall most weeks and a bar open daily from 6pm"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; both showed current hours or programs in November 2026.",
+    "typical_hours": "Beer halls close at 11pm; bars run to 2-4am at weekends; the city is much quieter than Vienna or Munich.",
+    "dress_code_note": "Casual. Smart clothes only for festival performances; Tracht (dirndl, lederhosen) is common at local events.",
+    "student_nights": "University and Mozarteum students fill the Rudolfskai bars on Thursdays; the ÖH student union runs semester parties."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Salzburg sits on the German border and Austrian police have stepped up checks near it; cannabis bought legally in Germany is still illegal here.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Generally legal, but the city bans alcohol in some areas such as around the Hauptbahnhof; watch for signs.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Mozart Week (Mozartwoche) around Mozart's birthday, 27 January"
+    ],
+    "Mar": [
+      "Easter Festival (Osterfestspiele) begins around Easter"
+    ],
+    "May": [
+      "Whitsun Festival (Pfingstfestspiele)"
+    ],
+    "Jul": [
+      "Salzburg Festival begins (late July to the end of August)",
+      "Free festival screenings on Kapitelplatz"
+    ],
+    "Aug": [
+      "Salzburg Festival continues to the end of August"
+    ],
+    "Sep": [
+      "Rupertikirtag, the city's folk fair around 24 September",
+      "Herbstdult fair (late September/early October)"
+    ],
+    "Dec": [
+      "Christkindlmarkt on Domplatz and Residenzplatz",
+      "Krampus runs in early December",
+      "'Silent Night' commemorations in nearby Oberndorf (24 December)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Salzburg Festival season: hotel prices jump and the old town is packed"
+      },
+      {
+        "month": "Nov",
+        "why": "'Schnürlregen' drizzle season; many excursions and cable cars close before Advent"
+      }
+    ],
+    "weather_summary": "One of Austria's wettest cities: warm summers with frequent rain, cold winters with snow nearby; Advent is atmospheric but cold."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      55
+    ],
+    "budget_hotel": [
+      90,
+      150
+    ],
+    "mid_hotel": [
+      150,
+      240
+    ],
+    "daily_budget": 70,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 3 per person per night since 1 May 2025, plus a EUR 0.50 mobility levy for guests 15 and over that pays for the free Guest Mobility Ticket. The city rate rises to EUR 3.50 on 1 January 2027 and the levy to EUR 1.10 on 1 May 2027.",
+      "verification": "verified",
+      "sources": [
+        "https://stadt-salzburg.at/fileadmin/user_upload/04013/152._verordnung_naechtigungsabgaben.pdf",
+        "https://stadt-salzburg.at/fileadmin/landingpages/kundmachungen_rechtsgrundlage/kundmachungen_2026/046._naechtigungsabgabe.pdf",
+        "https://salzburg.info/de/reiseinfos/anreise-verkehr/guest_mobility_ticket"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; the main risks are pickpockets in festival and Christmas market crowds.",
+    "pickpocket_hotspots": [
+      "Getreidegasse at midday",
+      "Christmas markets on Domplatz",
+      "Hauptbahnhof",
+      "Festival crowds in July and August"
+    ],
+    "scams": [
+      "Overpriced Sound of Music and concert packages sold on the street; book directly",
+      "Unofficial 'Mozart dinner' upsells; compare prices before booking"
+    ],
+    "areas_caution_night": [
+      "The area around the Hauptbahnhof late at night"
+    ],
+    "emergency": "112 (police 133, ambulance 144)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted; Augustiner Bräu and market stalls are easier with cash.",
+    "tap_water": "Excellent; spring water from the Untersberg.",
+    "plug": "Type C/F",
+    "closures": "Shops close Saturday evening and on Sundays; many museums close on Mondays outside summer.",
+    "lgbtq": "Tolerant; a small scene and a Pride parade in June.",
+    "accessibility": "Flat old town with cobbles; the fortress has a funicular, but many historic sites have stairs."
+  },
+  "etiquette": [
+    "Greet with 'Grüss Gott' and say 'Danke'",
+    "Dress smartly for festival performances",
+    "At Augustiner Bräu, take a mug from the shelf, rinse it and pay at the counter before it is filled"
+  ],
+  "rules_and_fines_2026": [
+    "Tourist tax rose to EUR 3 per night in May 2025 and rises to EUR 3.50 in January 2027",
+    "Mobility levy of EUR 0.50 per night (guests 15 and over) since 1 May 2025, rising to EUR 1.10 on 1 May 2027",
+    "Fare evasion on buses is fined; validate pre-sale tickets when boarding"
+  ],
+  "whats_new_2026": [
+    "The city set its tourist tax at EUR 3.50 per night from 1 January 2027 (ordinance published 29 May 2026)",
+    "Bus fares changed on 1 January 2026: a city single is EUR 2.50 in a 5-pack and the 24-hour ticket EUR 5.20",
+    "The free state-wide Guest Mobility Ticket for overnight guests continues; its levy rises on 1 May 2027"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "music",
+      "old-town",
+      "mountains",
+      "lakes",
+      "christmas-markets",
+      "beer"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Stay at least one night: it unlocks free transport across the state for lake and mountain day trips. Penalize festival season prices; boost Advent for the markets."
+  },
+  "sources": [
+    {
+      "label": "Salzburg Verkehr: single tickets (2026)",
+      "url": "https://www.salzburg-verkehr.at/tickets/einzelfahrt/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Salzburg Verkehr: day tickets (2026)",
+      "url": "https://www.salzburg-verkehr.at/tickets/tageskarte/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Salzburg Tourism: Guest Mobility Ticket",
+      "url": "https://salzburg.info/de/reiseinfos/anreise-verkehr/guest_mobility_ticket",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "City of Salzburg: Nächtigungsabgabe ordinance (October 2024)",
+      "url": "https://stadt-salzburg.at/fileadmin/user_upload/04013/152._verordnung_naechtigungsabgaben.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "City of Salzburg: Nächtigungsabgabe ordinance (May 2026)",
+      "url": "https://stadt-salzburg.at/fileadmin/landingpages/kundmachungen_rechtsgrundlage/kundmachungen_2026/046._naechtigungsabgabe.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Augustiner Bräu Kloster Mülln",
+      "url": "https://www.augustinerbier.at/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rockhouse program",
+      "url": "https://www.rockhouse.at/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport bus lines (2 and 10) and whether city buses sell tickets on board",
+      "Munich Airport transfer options and fares",
+      "Salzburg Card prices",
+      "Festival dates",
+      "Alcohol-ban zones"
+    ]
+  }
+}

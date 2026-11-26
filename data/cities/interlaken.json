@@ -1,0 +1,538 @@
+{
+  "id": "interlaken",
+  "name": "Interlaken",
+  "country_code": "CH",
+  "region": "Central Europe",
+  "lat": 46.6863,
+  "lng": 7.8632,
+  "timezone": "Europe/Zurich",
+  "currency": "CHF",
+  "languages": [
+    "German (Bernese Swiss German)",
+    "English everywhere in tourism"
+  ],
+  "tagline": "Adventure-sports capital between two lakes, at the foot of the Eiger, Mönch and Jungfrau; the classic backpacker base for the Swiss Alps.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "No study-abroad institutions; a weekend and break destination for students based in Europe"
+    ],
+    "note": "One of the most popular weekend trips for US students studying anywhere in Europe, especially for paragliding, canyoning and the Jungfrau region. It is small: most people stay two to four nights."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "ZRH",
+        "name": "Zurich Airport (direct trains to Interlaken Ost every couple of hours, otherwise change in Bern)",
+        "km_to_center": 125
+      },
+      {
+        "iata": "BSL",
+        "name": "EuroAirport Basel-Mulhouse (easyJet; bus to Basel SBB, then train via Bern)",
+        "km_to_center": 130
+      },
+      {
+        "iata": "GVA",
+        "name": "Geneva Airport (train via Bern or Lausanne and the GoldenPass line)",
+        "km_to_center": 160
+      }
+    ],
+    "main_rail_stations": [
+      "Interlaken Ost (trains to Bern, Zurich and Basel; Bernese Oberland Railway to Lauterbrunnen and Grindelwald; Zentralbahn to Lucerne)",
+      "Interlaken West (closer to the Höheweg hotels and the Lake Thun boat pier)"
+    ],
+    "intercity_bus": "Almost everyone arrives by train; FlixBus has a few stops, but the rail network is far better."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "ZRH",
+      "mode": "train",
+      "route": "Direct IC every two hours, or hourly via Bern",
+      "to": "Interlaken West and Interlaken Ost",
+      "minutes": 130,
+      "price": null,
+      "currency": "CHF",
+      "notes": "Full fares are high; Supersaver tickets in the SBB app, a Half Fare Travelcard or a Swiss Travel Pass cut the cost a lot. Book a saver fare a few days ahead.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "BSL",
+      "mode": "bus + train",
+      "route": "Bus 50 to Basel SBB, then train via Bern",
+      "to": "Interlaken Ost",
+      "minutes": 150,
+      "price": null,
+      "currency": "CHF",
+      "notes": "Leave the airport through the Swiss exit; often the cheapest flight in for easyJet routes.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "GVA",
+      "mode": "train",
+      "route": "Train via Bern (or the scenic GoldenPass via Montreux and Zweisimmen)",
+      "to": "Interlaken Ost",
+      "minutes": 170,
+      "price": null,
+      "currency": "CHF",
+      "notes": "The Bern route is fastest; the GoldenPass route is slower but spectacular.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The town is flat and walkable between its two stations. Local buses and the trains between Interlaken West, Interlaken Ost and Wilderswil serve the area; mountain railways, cable cars and lake boats take you up into the Jungfrau region and onto Lakes Thun and Brienz, and those cost extra.",
+    "tickets": [
+      {
+        "name": "Interlaken guest card (free with an overnight stay; free local public transport until the end of 2026)",
+        "price": 0,
+        "currency": "CHF",
+        "notes": "Your host gives it to you after one night. Through 31 December 2026 it covers scheduled public transport within its area of validity (Interlaken and the surrounding Libero zone 750, including Iseltwald and Beatenbucht), but not boats. It also gives 20% off the Lake Thun and Brienz boat day pass and the Schynige Platte railway, and 15% off the Harder funicular. It cannot be combined with a Swiss Travel Pass or GA. From 1 January 2027 public transport is no longer included and guests must buy tickets; the discounts remain.",
+        "verification": "verified",
+        "sources": [
+          "https://www.interlaken.swiss/en/info-service/gaestekarten/interlaken-guest-card",
+          "https://www.interlaken.swiss/fileadmin/pdf/Gaestekarte/faq-informationen-gaestekarte-2027-gastgeber-einheimische.pdf"
+        ]
+      }
+    ],
+    "passes": [
+      "Half Fare Travelcard (see country rules): halves most mountain railways and boats too",
+      "Swiss Travel Pass: covers trains to Interlaken and the boats, and gives discounts on most Jungfrau railways",
+      "Jungfrau Travel Pass: unlimited regional mountain railways for several days (excludes the top section to the Jungfraujoch)",
+      "Berner Oberland Regional Pass for the wider region"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "SBB Mobile",
+      "Interlaken Guide / Interlaken Pass (official app holding the digital guest card)",
+      "Jungfrau app (live lift status and webcams)",
+      "MeteoSwiss (mountain weather)"
+    ],
+    "rideshare": [
+      "Local taxis only; Uber is not a practical option here"
+    ],
+    "bikes_scooters": "Bike and e-bike rental shops near both stations; flat cycling along the Aare and around Lake Brienz, serious climbs in the valleys.",
+    "night_transport": "No night network: the last trains and buses run around 11pm-midnight. The town is small enough to walk; book a taxi in advance if you are out in Lauterbrunnen or Grindelwald late."
+  },
+  "neighborhoods": [
+    {
+      "name": "Höheweg / Interlaken center",
+      "vibe": "Main street along the Höhematte meadow with hotels, shops and most restaurants, between the two stations",
+      "stay_here_if": "You want everything on foot"
+    },
+    {
+      "name": "Matten",
+      "vibe": "Quiet village side south of the center with big backpacker hostels and the Rugenbräu brewery",
+      "stay_here_if": "You want the classic hostel scene and lower prices"
+    },
+    {
+      "name": "Interlaken Ost area",
+      "vibe": "Next to the station for the Jungfrau railways and Lake Brienz boats",
+      "stay_here_if": "You plan early mountain trains every day"
+    },
+    {
+      "name": "Unterseen",
+      "vibe": "Small old town across the Aare river, calmer and a little cheaper",
+      "stay_here_if": "You want quiet and a short walk to Interlaken West"
+    },
+    {
+      "name": "Lauterbrunnen",
+      "vibe": "Waterfall valley 20 minutes up the line, with hostels and campsites under huge cliffs",
+      "stay_here_if": "You care more about hiking than nightlife"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Jungfraujoch, Top of Europe",
+      "category": "outdoors",
+      "why": "Europe's highest railway station at 3,454 m: glacier views, the Ice Palace and the Sphinx observatory",
+      "price_note": "Very expensive: tickets from CHF 100.60 (cheaper with Half Fare or Swiss Travel Pass discounts); 15% Good Morning discount on early trains from May to October 2026; optional CHF 10 seat reservation on busy days. About 1h30 from Interlaken Ost via the Eiger Express",
+      "booking": "recommended",
+      "student_tip": "Check the webcams before you buy: in cloud you will see nothing",
+      "verification": "verified",
+      "source": "https://www.jungfrau.ch/en-gb/jungfraujoch-top-of-europe/"
+    },
+    {
+      "name": "Harder Kulm",
+      "category": "viewpoint",
+      "why": "Funicular from town to a platform over both lakes and the Eiger, Mönch and Jungfrau",
+      "price_note": "Paid funicular; 15% off with the guest card; free to hike up (steep, about 2 hours)",
+      "booking": "none"
+    },
+    {
+      "name": "Lauterbrunnen valley and Staubbach Falls",
+      "category": "outdoors",
+      "why": "Sheer cliff valley with 72 waterfalls; Staubbach drops almost 300 m next to the village",
+      "price_note": "Free to walk; train fare to Lauterbrunnen",
+      "booking": "none"
+    },
+    {
+      "name": "Trümmelbach Falls",
+      "category": "outdoors",
+      "why": "Glacier meltwater thundering through corkscrew gorges inside the mountain, reached by a tunnel lift",
+      "price_note": "Paid; open spring to autumn only",
+      "booking": "none"
+    },
+    {
+      "name": "Grindelwald First",
+      "category": "outdoors",
+      "why": "Gondola to the Cliff Walk, the Bachalpsee lake hike, and First Flyer, mountain carts and trottibikes down",
+      "price_note": "Paid gondola and activities",
+      "booking": "none"
+    },
+    {
+      "name": "Schynige Platte",
+      "category": "outdoors",
+      "why": "Vintage cogwheel railway to an Alpine garden and one of the best panoramic ridge walks",
+      "price_note": "Paid; 20% off with the guest card; summer season only",
+      "booking": "none"
+    },
+    {
+      "name": "Lake Brienz and Iseltwald",
+      "category": "outdoors",
+      "why": "Turquoise lake with boat trips and a tiny lakeside village (with a paid entry for its famous K-drama pier)",
+      "price_note": "Boats paid (20% off the day pass with the guest card); bus to Iseltwald",
+      "booking": "none"
+    },
+    {
+      "name": "Paragliding over Interlaken",
+      "category": "experience",
+      "why": "Tandem flights from Beatenberg landing on the Höhematte meadow in the middle of town",
+      "price_note": "Expensive; book with an established operator, flights depend on weather",
+      "booking": "recommended"
+    },
+    {
+      "name": "Mürren and the Schilthorn",
+      "category": "viewpoint",
+      "why": "Car-free cliff village and the revolving Piz Gloria summit restaurant from the James Bond film",
+      "price_note": "Paid cable cars; Mürren itself is reachable more cheaply via Grütschalp",
+      "booking": "none"
+    },
+    {
+      "name": "St. Beatus Caves",
+      "category": "unique",
+      "why": "Caves and waterfalls above Lake Thun linked to a dragon legend",
+      "price_note": "Paid; seasonal",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Free local buses and trains with the guest card through the end of 2026",
+    "Watch paragliders land on the Höhematte meadow",
+    "Walk the Lauterbrunnen valley floor to the waterfalls",
+    "Swim at Lake Brienz beaches in summer (cold!)",
+    "Hike up Harder Kulm instead of taking the funicular",
+    "Supermarket picnics with a view; restaurants are very expensive"
+  ],
+  "student_discounts": [
+    "Guest card discounts on boats, Schynige Platte and Harder Kulm",
+    "Youth (under 26) and Half Fare discounts on many Jungfrau railways",
+    "Swiss Travel Pass Youth for under-25s",
+    "Early-morning discount tickets on some mountain railways"
+  ],
+  "hidden_gems": [
+    "Iseltwald and the Giessbach Falls funicular across Lake Brienz",
+    "Unterseen old town",
+    "Sunrise from Harder Kulm on clear summer mornings",
+    "Grütschalp to Mürren panorama walk",
+    "Aare river paths between the two lakes",
+    "Rugenbräu brewery, Interlaken's own beer"
+  ],
+  "day_trips": [
+    {
+      "name": "Lauterbrunnen, Wengen and Mürren",
+      "minutes": 20,
+      "mode": "Bernese Oberland Railway, then cogwheel train or cable car",
+      "why": "Waterfall valley and car-free cliff villages"
+    },
+    {
+      "name": "Grindelwald and First",
+      "minutes": 35,
+      "mode": "Bernese Oberland Railway",
+      "why": "Eiger north face, Cliff Walk and lake hikes"
+    },
+    {
+      "name": "Jungfraujoch",
+      "minutes": 90,
+      "mode": "train and Eiger Express gondola",
+      "why": "Europe's highest railway station"
+    },
+    {
+      "name": "Bern",
+      "minutes": 50,
+      "mode": "train",
+      "why": "The arcaded UNESCO capital with river swimming in summer"
+    },
+    {
+      "name": "Thun",
+      "minutes": 25,
+      "mode": "train or Lake Thun boat",
+      "why": "Castle town on the lake"
+    },
+    {
+      "name": "Lucerne",
+      "minutes": 110,
+      "mode": "Luzern-Interlaken Express (scenic)",
+      "why": "Chapel Bridge and the lake; the train ride over the Brünig Pass is half the fun"
+    },
+    {
+      "name": "Iseltwald and Giessbach Falls",
+      "minutes": 20,
+      "mode": "bus or boat",
+      "why": "Lakeside village and a waterfall with a historic funicular"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "lucerne",
+    "zurich",
+    "geneva",
+    "milan",
+    "como"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Cheese fondue or raclette",
+      "Rösti, often topped with a fried egg or cheese",
+      "Älplermagronen (Alpine macaroni with potatoes, cheese and applesauce)",
+      "Meringues with double cream from the Bernese Oberland",
+      "Rugenbräu beer, brewed in Matten",
+      "Swiss chocolate"
+    ],
+    "cheap_eats": [
+      "Coop and Migros supermarkets near both stations (hot food counters and sandwiches)",
+      "Hostel dinners and happy-hour meals in Matten",
+      "Kebab and pizza takeaways along the Höheweg and Postgasse"
+    ],
+    "coffee": [
+      "Bakery cafes along the Höheweg and around both stations"
+    ],
+    "markets": [
+      "Coop and Migros supermarkets (the real budget lifeline)",
+      "Christmas market on the Höhematte in Advent"
+    ],
+    "typical_prices": {
+      "coffee": 5,
+      "beer": 8,
+      "cheap_meal": 20,
+      "sit_down_meal": 40,
+      "currency": "CHF",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Matten hostels",
+        "vibe": "Backpacker bars and parties in and around the big hostels"
+      },
+      {
+        "name": "Höheweg and Jungfraustrasse",
+        "vibe": "Pubs and a few late bars aimed at travelers"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Balmers Hostel",
+        "type": "hostel bar",
+        "note": "Interlaken's famous backpacker hostel in Matten; its bar is the social hub, with parties mostly in high season"
+      },
+      {
+        "name": "Hüsi Bierhaus",
+        "type": "beer bar",
+        "note": "Long-running craft beer pub, now a brewpub collaboration with Barrel Brewing"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; opening hours are seasonal and some bars close between seasons.",
+    "typical_hours": "Pubs to midnight-1am; a couple of bars and clubs stay open to 3am at weekends in peak season. Quiet in April-May and November.",
+    "dress_code_note": "Completely casual; hiking clothes are normal everywhere.",
+    "student_nights": "The hostels are the scene: pub crawls, games nights and happy hours organized for guests, especially in summer and on spring-break weekends."
+  },
+  "cannabis": {
+    "status": "illegal (small-amount possession not punished; use fined)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Legal in public, but do not mix alcohol with paragliding, canyoning or mountain hiking; operators refuse anyone who has been drinking.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Lauberhorn World Cup ski races in Wengen (mid-January)"
+    ],
+    "Jun": [
+      "Greenfield Festival, a big rock festival on the Interlaken airfield"
+    ],
+    "Aug": [
+      "Swiss National Day celebrations and fireworks (1 August)"
+    ],
+    "Sep": [
+      "Jungfrau Marathon from Interlaken up to Kleine Scheidegg (early September)",
+      "Alpabzug: cows decorated with flowers and bells come down from the high pastures (late September)"
+    ],
+    "Dec": [
+      "Christmas market on the Höhematte",
+      "Ski season opens in Grindelwald, Wengen and Mürren"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Apr-May",
+        "why": "Between seasons: high trails still under snow, some lifts and the Schynige Platte closed, and many hostels quiet"
+      },
+      {
+        "month": "Nov",
+        "why": "Many mountain lifts close for maintenance before the ski season; grey weather"
+      }
+    ],
+    "weather_summary": "Alpine: warm summer days with afternoon thunderstorms, snowy winters in the mountains; it is always much colder at the Jungfraujoch, where snow lies all year."
+  },
+  "costs": {
+    "hostel_bed": [
+      40,
+      75
+    ],
+    "budget_hotel": [
+      120,
+      190
+    ],
+    "mid_hotel": [
+      190,
+      300
+    ],
+    "daily_budget": 130,
+    "currency": "CHF",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "CHF 1 per person per night cantonal accommodation tax (guests 16 and over), collected together with the municipal visitor's tax (Kurtaxe), whose rate was not confirmed in this research.",
+      "verification": "knowledge",
+      "source": "https://www.interlaken.swiss/info-service/informationen-fuer-beherbergende"
+    }
+  },
+  "safety": {
+    "overall": "Very safe for crime. The real risks are outdoors: weather changes fast, and adventure sports should only be booked with established, licensed operators.",
+    "pickpocket_hotspots": [
+      "Interlaken Ost platforms and crowded trains to Grindelwald and Lauterbrunnen",
+      "Queues for the Jungfrau railways and the Harder funicular",
+      "Hostel dorms (use the lockers)"
+    ],
+    "scams": [
+      "Overpriced currency exchange and euro payments; pay in francs by card",
+      "Cheap adventure trips sold by unknown agents; book directly with operators recommended by Interlaken Tourism or your hostel",
+      "Buying an expensive Jungfraujoch ticket on a cloudy day: check the webcams first"
+    ],
+    "areas_caution_night": [
+      "Unlit river and lakeside paths after dark (drop-offs and cold water rather than crime)"
+    ],
+    "emergency": "112 (police 117, ambulance 144, Rega air rescue 1414)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere; carry some francs for mountain huts and small kiosks.",
+    "tap_water": "Excellent; fill bottles from fountains and taps before hikes.",
+    "plug": "Type J (Type C fits)",
+    "sim_esim": "Switzerland is outside EU roaming; coverage is good in the valleys and on the main mountain routes.",
+    "closures": "Shops close on Sundays (the station shops stay open); many mountain lifts and restaurants close in April-May and November.",
+    "lgbtq": "Tolerant and international, though there is no particular scene.",
+    "accessibility": "The town and the main trains are accessible; mountain paths, some cogwheel trains and Trümmelbach Falls are not."
+  },
+  "etiquette": [
+    "Stay on marked trails and close farm gates",
+    "Respect the 'respect zones' marked in residential areas and nature reserves; do not climb fences for photos",
+    "Keep noise down at night in residential streets; many hotels sit among homes"
+  ],
+  "rules_and_fines_2026": [
+    "Drones are restricted near the Jungfrau railways, paragliding zones and nature reserves; check the rules before flying",
+    "Iseltwald charges an entry fee to the famous lakeside pier",
+    "From 1 January 2027 the guest card no longer covers public transport, so buy a ticket before boarding"
+  ],
+  "whats_new_2026": [
+    "The Interlaken guest card stops including free public transport on 1 January 2027 because the contract with the Libero fare network was not renewed; it stays a discount card",
+    "The six Interlaken municipalities plan a visitor's tax increase from 1 January 2029",
+    "Jungfrau Railways sells a 15% Good Morning discount on early trains to the Jungfraujoch (May to October 2026)"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "mountains",
+      "hiking",
+      "adventure",
+      "lakes",
+      "skiing",
+      "backpackers"
+    ],
+    "budget_tier": 5,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Weather-dependent: keep a flexible day for the Jungfraujoch or paragliding. Mountain activities dominate the budget. From 2027 add local transport costs, since the guest card no longer covers them."
+  },
+  "sources": [
+    {
+      "label": "Interlaken Tourism: guest card",
+      "url": "https://www.interlaken.swiss/en/info-service/gaestekarten/interlaken-guest-card",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Interlaken Tourism: guest card FAQ from 2027 (hosts)",
+      "url": "https://www.interlaken.swiss/fileadmin/pdf/Gaestekarte/faq-informationen-gaestekarte-2027-gastgeber-einheimische.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Interlaken Tourism: information for hosts (accommodation tax)",
+      "url": "https://www.interlaken.swiss/info-service/informationen-fuer-beherbergende",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Plattform J: Kurtaxe increase planned for 2029",
+      "url": "https://www.plattformj.ch/artikel/246978/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Jungfrau Railways: Jungfraujoch",
+      "url": "https://www.jungfrau.ch/en-gb/jungfraujoch-top-of-europe/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Balmers Hostel",
+      "url": "https://www.balmers.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hüsi Bierhaus",
+      "url": "https://huesi-bierhaus.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Municipal Kurtaxe rate per night (only the CHF 1 cantonal tax is confirmed; a hotel listing seen in search showed CHF 1.80 plus CHF 1)",
+      "Train fares from Zurich, Basel and Geneva airports",
+      "Iseltwald pier fee",
+      "Event dates (Greenfield, Jungfrau Marathon, Lauberhorn)",
+      "Venue hours"
+    ]
+  }
+}
