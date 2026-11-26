@@ -264,15 +264,7 @@
       "why": "Rice terraces and trekking (weekend, not a day trip)"
     }
   ],
-  "weekend_trips_from_here": [
-    "ho-chi-minh-city",
-    "bangkok",
-    "hong-kong",
-    "singapore",
-    "kuala-lumpur",
-    "chiang-mai",
-    "taipei"
-  ],
+  "weekend_trips_from_here": ["ha-long-bay", "ninh-binh", "sapa", "ho-chi-minh-city", "bangkok", "hong-kong", "singapore", "kuala-lumpur", "chiang-mai", "taipei"],
   "food_drink": {
     "must_try": [
       "Pho bo (Hanoi-style beef noodle soup)",

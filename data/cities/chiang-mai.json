@@ -267,14 +267,7 @@
       "why": "Hippie valley town, canyon and hot springs (stay a few nights)"
     }
   ],
-  "weekend_trips_from_here": [
-    "bangkok",
-    "singapore",
-    "kuala-lumpur",
-    "hong-kong",
-    "hanoi",
-    "ho-chi-minh-city"
-  ],
+  "weekend_trips_from_here": ["pai", "chiang-rai", "luang-prabang", "bangkok", "singapore", "kuala-lumpur", "hong-kong", "hanoi", "ho-chi-minh-city"],
   "food_drink": {
     "must_try": [
       "Khao soi (curry noodle soup with crispy noodles)",

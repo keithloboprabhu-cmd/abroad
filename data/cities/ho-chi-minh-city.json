@@ -255,15 +255,7 @@
       "why": "Mangrove biosphere reserve and monkey island"
     }
   ],
-  "weekend_trips_from_here": [
-    "hanoi",
-    "bangkok",
-    "singapore",
-    "kuala-lumpur",
-    "bali",
-    "hong-kong",
-    "chiang-mai"
-  ],
+  "weekend_trips_from_here": ["mekong-delta", "phu-quoc", "hoi-an", "hanoi", "bangkok", "singapore", "kuala-lumpur", "bali", "hong-kong", "chiang-mai"],
   "food_drink": {
     "must_try": [
       "Com tam (broken rice with grilled pork)",

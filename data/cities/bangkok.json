@@ -322,15 +322,7 @@
       "why": "Car-free Mon pottery island on the river"
     }
   ],
-  "weekend_trips_from_here": [
-    "chiang-mai",
-    "singapore",
-    "kuala-lumpur",
-    "ho-chi-minh-city",
-    "hanoi",
-    "bali",
-    "hong-kong"
-  ],
+  "weekend_trips_from_here": ["krabi", "siem-reap", "koh-samui", "chiang-mai", "singapore", "kuala-lumpur", "ho-chi-minh-city", "hanoi", "bali", "hong-kong"],
   "food_drink": {
     "must_try": [
       "Pad kra pao (holy basil stir-fry with a fried egg)",
