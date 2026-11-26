@@ -325,16 +325,7 @@
       "why": "China's tech city and markets; you need a Chinese visa, since a round trip from Hong Kong does not qualify for visa-free transit"
     }
   ],
-  "weekend_trips_from_here": [
-    "taipei",
-    "shanghai",
-    "beijing",
-    "bangkok",
-    "singapore",
-    "hanoi",
-    "seoul",
-    "tokyo"
-  ],
+  "weekend_trips_from_here": ["guilin-yangshuo", "taipei", "shanghai", "beijing", "bangkok", "singapore", "hanoi", "seoul", "tokyo"],
   "food_drink": {
     "must_try": [
       "Dim sum (har gow, siu mai, char siu bao)",

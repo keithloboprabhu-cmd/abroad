@@ -287,15 +287,7 @@
       "why": "The prettiest canal town; stay the night to see it lit up"
     }
   ],
-  "weekend_trips_from_here": [
-    "beijing",
-    "hong-kong",
-    "taipei",
-    "seoul",
-    "tokyo",
-    "osaka",
-    "kyoto"
-  ],
+  "weekend_trips_from_here": ["hangzhou", "suzhou", "beijing", "hong-kong", "taipei", "seoul", "tokyo", "osaka", "kyoto"],
   "food_drink": {
     "must_try": [
       "Xiaolongbao (soup dumplings)",

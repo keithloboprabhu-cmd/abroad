@@ -293,14 +293,7 @@
       "why": "Imperial burial valley with the Sacred Way"
     }
   ],
-  "weekend_trips_from_here": [
-    "shanghai",
-    "hong-kong",
-    "seoul",
-    "tokyo",
-    "taipei",
-    "osaka"
-  ],
+  "weekend_trips_from_here": ["xian", "shanghai", "hong-kong", "seoul", "tokyo", "taipei", "osaka"],
   "food_drink": {
     "must_try": [
       "Peking duck",

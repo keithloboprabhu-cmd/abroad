@@ -305,15 +305,7 @@
       "why": "Rainbow Village, Fengjia night market and the opera house"
     }
   ],
-  "weekend_trips_from_here": [
-    "tokyo",
-    "osaka",
-    "kyoto",
-    "seoul",
-    "hong-kong",
-    "shanghai",
-    "bangkok"
-  ],
+  "weekend_trips_from_here": ["tainan", "hualien-taroko", "tokyo", "osaka", "kyoto", "seoul", "hong-kong", "shanghai", "bangkok"],
   "food_drink": {
     "must_try": [
       "Beef noodle soup",
