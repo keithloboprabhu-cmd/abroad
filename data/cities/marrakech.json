@@ -1,0 +1,560 @@
+{
+  "id": "marrakech",
+  "name": "Marrakech",
+  "country_code": "MA",
+  "region": "North Africa",
+  "lat": 31.6295,
+  "lng": -7.9811,
+  "timezone": "Africa/Casablanca",
+  "currency": "MAD",
+  "languages": [
+    "Arabic (Darija)",
+    "Amazigh (Berber)",
+    "French",
+    "English in tourist areas"
+  ],
+  "tagline": "Souks, riads and the nightly circus of Jemaa el-Fnaa, with the High Atlas and the desert edge an hour away.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Cadi Ayyad University",
+      "Short-term faculty-led and language programs"
+    ],
+    "note": "Few semester programs are based here; most students come for a long weekend or a program excursion from Rabat or Fez."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "RAK",
+        "name": "Marrakech Menara",
+        "km_to_center": 6
+      }
+    ],
+    "main_rail_stations": [
+      "Marrakech (ONCF) in Gueliz"
+    ],
+    "intercity_bus": "CTM and Supratours coaches leave from their own stations near the train station in Gueliz (Supratours sits beside the railway station)."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "RAK",
+      "mode": "bus",
+      "route": "Airport bus 19 (loop)",
+      "to": "Jemaa el-Fnaa / Koutoubia, then Gueliz and the train station",
+      "minutes": 30,
+      "price": 30,
+      "currency": "MAD",
+      "notes": "About MAD 30 one way and about MAD 50 return, cash to the driver, as of mid 2026. Runs about every 20-30 minutes from around 06:00 to 23:00-23:30, with no fixed timetable, so allow for a wait. The stop is in the car park opposite the terminal. A blog source names ALSA as operator, but Marrakech's urban buses were being handed to Supratours from December 2025, so the operator and fare may change; check at the stop.",
+      "verification": "verified",
+      "source": "https://www.thetraveler.org/marrakech-airport-bus-19-guide-route-price-mistakes/"
+    },
+    {
+      "from_iata": "RAK",
+      "mode": "taxi",
+      "route": "Petit taxi, zone fare from the airport rank",
+      "to": "Medina gates or Gueliz",
+      "minutes": 20,
+      "price": 80,
+      "currency": "MAD",
+      "notes": "Zone-based airport fares were introduced in January 2024: petit taxi zone 1 MAD 80 by day and MAD 120 at night; grand taxis start at MAD 100 for under 3 km and rise by distance (MAD 120 for 5-7 km). Fares are posted at the rank; agree the zone before you get in and carry small notes. Many riads offer pickups, which help because taxis can only drop you at the nearest medina gate.",
+      "verification": "verified",
+      "source": "https://en.bladi.net/marrakech-airport-taxi-fares-increase-zone-based-pricing-implemented,105935.html"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The medina is a maze best done on foot; petit taxis link the medina gates, Gueliz, Hivernage and the station. City buses are cheap but slow. Motorbikes and carts share the souk lanes with you.",
+    "tickets": [
+      {
+        "name": "Airport bus 19 single (also usable between the medina, Gueliz and the station)",
+        "price": 30,
+        "currency": "MAD",
+        "notes": "About MAD 50 return, cash on board, as of mid 2026.",
+        "verification": "verified",
+        "source": "https://www.thetraveler.org/marrakech-airport-bus-19-guide-route-price-mistakes/"
+      },
+      {
+        "name": "City bus single ticket",
+        "price": null,
+        "currency": "MAD",
+        "notes": "Long reported as about MAD 4, paid on board. A one-dirham rise was announced in December 2025 as Supratours took over the city network, but the new fare was not stated in the source, so confirm on board.",
+        "verification": "knowledge",
+        "source": "https://en.bladi.net/buses-marrakech-fare-increase-provokes-anger-users,118406.html"
+      }
+    ],
+    "passes": [],
+    "pay_contactless": false,
+    "apps": [
+      "ONCF Trafic (trains)",
+      "CTM",
+      "Supratours",
+      "inDrive",
+      "Careem",
+      "Maps.me or Google Maps offline for the medina"
+    ],
+    "rideshare": [
+      "inDrive (gray area)",
+      "Careem (licensed taxis)",
+      "Uber (relaunched late 2025)"
+    ],
+    "bikes_scooters": "Bike rental shops and guided bike tours operate in Gueliz and the Palmeraie; riding inside the medina is stressful. No reliable public bike or e-scooter share.",
+    "night_transport": "No night buses. Petit taxis run all night with a night surcharge; ask your riad to call one or use Careem."
+  },
+  "neighborhoods": [
+    {
+      "name": "Medina (Mouassine / Kasbah / Riad Zitoun)",
+      "vibe": "Riads, souks and the main sights; noisy, atmospheric",
+      "stay_here_if": "You want the classic riad experience and to walk everywhere"
+    },
+    {
+      "name": "Bab Doukkala",
+      "vibe": "Local market streets on the medina's west edge, near Gueliz",
+      "stay_here_if": "You want a quieter medina base with easy taxi access"
+    },
+    {
+      "name": "Gueliz",
+      "vibe": "French-era new town of cafés, bars, galleries and supermarkets",
+      "stay_here_if": "You want modern hostels, bars and the train station nearby"
+    },
+    {
+      "name": "Hivernage",
+      "vibe": "Hotels, clubs and wide avenues between the medina and Gueliz",
+      "stay_here_if": "You want nightlife and do not mind higher prices"
+    },
+    {
+      "name": "Mellah (old Jewish quarter)",
+      "vibe": "Spice market, El Badi Palace, cheaper riads",
+      "stay_here_if": "You want lower riad prices close to the palaces"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Jemaa el-Fnaa",
+      "category": "experience",
+      "why": "The main square fills with food stalls, musicians, storytellers and henna artists every evening",
+      "price_note": "Free; performers expect a tip if you watch or photograph them",
+      "booking": "none",
+      "student_tip": "Eat at the numbered food stalls that are packed with locals and agree prices before you sit"
+    },
+    {
+      "name": "Jardin Majorelle and the Musée Yves Saint Laurent",
+      "category": "outdoors",
+      "why": "Cobalt-blue villa, cactus garden, Berber arts museum and the YSL museum next door",
+      "price_note": "Paid; one of the city's most expensive tickets. Tickets are sold online only (tickets.jardinmajorelle.com) as a QR code; tickets from other sites may be refused",
+      "booking": "required",
+      "student_tip": "Book the first slot at 8:00 to beat the tour groups",
+      "verification": "verified",
+      "source": "https://www.jardinmajorelle.com/"
+    },
+    {
+      "name": "Bahia Palace",
+      "category": "history",
+      "why": "19th-century vizier's palace of painted cedar ceilings, zellige and courtyards",
+      "price_note": "Paid; low fee at the gate",
+      "booking": "none"
+    },
+    {
+      "name": "Ben Youssef Madrasa",
+      "category": "history",
+      "why": "Former Quranic school with one of Morocco's finest carved courtyards",
+      "price_note": "Paid at the gate",
+      "booking": "none"
+    },
+    {
+      "name": "El Badi Palace",
+      "category": "history",
+      "why": "Vast 16th-century palace ruins with storks on the walls and rooftop views",
+      "price_note": "Paid; low fee",
+      "booking": "none"
+    },
+    {
+      "name": "Saadian Tombs",
+      "category": "history",
+      "why": "Ornate royal tombs rediscovered in 1917",
+      "price_note": "Paid; low fee; small site with queues at midday",
+      "booking": "none"
+    },
+    {
+      "name": "Koutoubia Mosque",
+      "category": "landmark",
+      "why": "The 12th-century minaret that orients the whole city",
+      "price_note": "Free to see from outside; non-Muslims cannot enter",
+      "booking": "none"
+    },
+    {
+      "name": "The souks",
+      "category": "neighborhood",
+      "why": "Lanes of leather, lamps, spices and dyers north of the square",
+      "price_note": "Free to wander; bargain for everything",
+      "booking": "none",
+      "student_tip": "Start at a third of the first price, smile, and be ready to walk away"
+    },
+    {
+      "name": "Le Jardin Secret",
+      "category": "outdoors",
+      "why": "Restored riad gardens with a tower view over the medina",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "A traditional hammam",
+      "category": "experience",
+      "why": "Steam, black soap and a kessa scrub: a weekly ritual for Moroccans",
+      "price_note": "Neighbourhood public hammams are very cheap (bring your own soap, glove and towel, or pay for a scrub); spa hammams cost many times more",
+      "booking": "recommended",
+      "student_tip": "Men and women use separate hammams or separate hours; keep underwear on in a public hammam"
+    }
+  ],
+  "free_and_cheap": [
+    "Evening at Jemaa el-Fnaa with a glass of fresh orange juice from the stalls",
+    "Cyber Park (Arsat Moulay Abdeslam) gardens near Koutoubia",
+    "Koutoubia gardens at sunset",
+    "Menara Gardens pavilion and olive groves",
+    "Window-shopping the souks and the dyers' street (Souk Sebbaghine)"
+  ],
+  "student_discounts": [
+    "Some museums and monuments give student or resident reductions; ask at the gate with a university card",
+    "A neighbourhood hammam and a food-stall dinner cost a fraction of the tourist versions"
+  ],
+  "hidden_gems": [
+    "Maison de la Photographie rooftop café",
+    "Le Jardin Secret tower",
+    "Dar el Bacha (Musée des Confluences)",
+    "Rahba Kedima spice square in the late afternoon",
+    "Mellah spice market and Lazama Synagogue"
+  ],
+  "day_trips": [
+    {
+      "name": "Ourika Valley",
+      "minutes": 60,
+      "mode": "grand taxi or tour",
+      "why": "River villages and waterfalls in the Atlas foothills"
+    },
+    {
+      "name": "Imlil and Toubkal National Park",
+      "minutes": 90,
+      "mode": "grand taxi via Asni or tour",
+      "why": "Mule-track hikes under North Africa's highest peak"
+    },
+    {
+      "name": "Agafay Desert",
+      "minutes": 45,
+      "mode": "tour",
+      "why": "Stony desert, camel rides and sunset dinners close to the city"
+    },
+    {
+      "name": "Essaouira",
+      "minutes": 180,
+      "mode": "Supratours or CTM coach",
+      "why": "Windy Atlantic port, ramparts and grilled fish (better overnight)"
+    },
+    {
+      "name": "Ouzoud Waterfalls",
+      "minutes": 150,
+      "mode": "tour or grand taxi",
+      "why": "Morocco's tallest falls, with Barbary macaques"
+    },
+    {
+      "name": "Aït Benhaddou",
+      "minutes": 240,
+      "mode": "tour over the Tizi n'Tichka pass",
+      "why": "Mud-brick ksar seen in many films; long day, better on a desert trip"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "fez",
+    "rabat",
+    "seville",
+    "malaga",
+    "lisbon"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Tanjia (slow-cooked beef or lamb urn, a Marrakech specialty)",
+      "Tagine",
+      "Couscous (traditionally on Fridays)",
+      "Harira soup",
+      "Msemen and baghrir pancakes for breakfast",
+      "Mechoui (slow-roast lamb) near the spice market",
+      "Mint tea"
+    ],
+    "cheap_eats": [
+      "Jemaa el-Fnaa food stalls",
+      "Tanjia and mechoui stalls by the souk entrance",
+      "Snack bars in Gueliz",
+      "Bissara (fava soup) for breakfast"
+    ],
+    "coffee": [
+      "Café des Épices (Rahba Kedima rooftop)",
+      "Bacha Coffee (Dar el Bacha; pricey and long queues)"
+    ],
+    "markets": [
+      "The souks",
+      "Rahba Kedima spice square",
+      "Marché Central in Gueliz"
+    ],
+    "typical_prices": {
+      "coffee": 15,
+      "beer": 60,
+      "cheap_meal": 50,
+      "sit_down_meal": 180,
+      "currency": "MAD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Jemaa el-Fnaa",
+        "vibe": "The night is the square: music, food smoke and crowds, alcohol-free"
+      },
+      {
+        "name": "Medina rooftops",
+        "vibe": "Licensed rooftop bars and restaurants for sunset drinks"
+      },
+      {
+        "name": "Gueliz and Hivernage",
+        "vibe": "Bars, lounges and big clubs; dearer and more international"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Café Arabe",
+        "type": "rooftop bar and restaurant",
+        "note": "Licensed rooftop on Rue Mouassine, running for over 20 years"
+      },
+      {
+        "name": "Kosybar",
+        "type": "rooftop bar",
+        "note": "Long-running rooftop on Place des Ferblantiers facing the El Badi Palace storks"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Rooftop bars to about midnight; clubs in Hivernage to 3am or later.",
+    "dress_code_note": "Smart-casual for rooftops and clubs; cover shoulders and knees walking there through the medina.",
+    "student_nights": "No regular student nights; budget drinkers go for sunset at a rooftop, then the square."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Hash is offered openly around the square and in the souks; buying it is illegal, and fake-police shakedowns after a sale are a known scam.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Morocco",
+      "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security"
+    ]
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Illegal in the street or anywhere other than licensed bars, restaurants and hotels. Most medina restaurants are dry; supermarkets in Gueliz sell alcohol, except during Ramadan and religious holidays.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Marrakech Marathon (usually late January)"
+    ],
+    "Feb": [
+      "Ramadan 2027 begins in February: daytime closures, lively evenings"
+    ],
+    "Mar": [
+      "Eid al-Fitr at the end of Ramadan (date set by the moon)"
+    ],
+    "Jun": [
+      "Marrakech du Rire comedy festival"
+    ],
+    "Jul": [
+      "National Festival of Popular Arts (folk music and dance)"
+    ],
+    "Nov": [
+      "Marrakech International Film Festival (late November to early December)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates; Islamic holidays move about 11 days earlier each year)",
+  "seasonality": {
+    "best_months": [
+      "Mar",
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Feb",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Midday heat often passes 40°C; sights empty out after 11am"
+      },
+      {
+        "month": "Feb-Mar",
+        "why": "Ramadan 2027: shorter hours, few bars open, slower daytime"
+      }
+    ],
+    "weather_summary": "Hot, dry summers; sunny, mild winter days with cold nights; snow on the Atlas from December to March."
+  },
+  "costs": {
+    "hostel_bed": [
+      100,
+      250
+    ],
+    "budget_hotel": [
+      300,
+      650
+    ],
+    "mid_hotel": [
+      700,
+      1500
+    ],
+    "daily_budget": 450,
+    "currency": "MAD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night (national tourism promotion tax plus municipal tax, guests 12 and over): hostels MAD 3-6, 1-star MAD 4-7, 2-star MAD 6-9, 4-star MAD 13-18, 5-star MAD 21-36, luxury hotels MAD 30-45; classified guesthouses and riads MAD 23-41.",
+      "verification": "knowledge",
+      "sources": [
+        "https://upsilon-consulting.com/quelle-fiscalite-des-hotels/",
+        "https://wise.com/gb/blog/morocco-tourist-tax"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe and busy; the main problems are hustling, overcharging and petty theft in crowds.",
+    "pickpocket_hotspots": [
+      "Jemaa el-Fnaa in the evening crowds",
+      "Souk lanes north of the square",
+      "Around the bus 19 stop and the train station"
+    ],
+    "scams": [
+      "Unofficial 'guides' who say a street is closed or the square is 'that way', then lead you to a shop or ask for money; official guides carry a badge",
+      "'The tanneries are open today only' detours ending in a sales pitch and a demand for payment",
+      "Henna artists who grab your hand and then demand a high price",
+      "Snake charmers and monkey handlers who charge for photos (and the animals are often mistreated)",
+      "Taxis without a meter: insist on the compteur or agree the fare first",
+      "Shops refusing to give change for big notes"
+    ],
+    "areas_caution_night": [
+      "Unlit outer medina lanes late at night; take a taxi to the nearest gate and have your riad meet you"
+    ],
+    "emergency": "Police 190, ambulance 150",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cash for the medina, taxis, food stalls and most riads; cards in Gueliz, malls and bigger hotels. Carry small notes.",
+    "tap_water": "Treated, but most visitors drink bottled or filtered water.",
+    "plug": "Type C/E",
+    "closures": "Many sights close one day a week or for Friday midday prayers; shops shut early on Fridays and during Ramadan afternoons.",
+    "lgbtq": "Same-sex relations are illegal; discretion is strongly advised (see country rules).",
+    "accessibility": "Hard: uneven lanes, steps, motorbikes and few ramps in the medina; Gueliz is flatter."
+  },
+  "etiquette": [
+    "Ask before photographing people",
+    "Bargain with good humour and do not start haggling for something you will not buy",
+    "Cover shoulders and knees in the medina",
+    "Use your right hand to eat and to pass things",
+    "A firm, polite 'la, shukran' (no, thank you) ends most hustles"
+  ],
+  "rules_and_fines_2026": [
+    "Drinking alcohol in public places is illegal and can lead to arrest",
+    "Drone flying needs prior permission from the civil aviation authority; equipment can be confiscated",
+    "Airport taxis charge posted zone fares, higher at night"
+  ],
+  "whats_new_2026": [
+    "Supratours was set to take over Marrakech's urban bus network in December 2025, with a one-dirham fare rise announced",
+    "Press reports say Uber relaunched in Marrakech and Casablanca from late 2025, while private-car apps remain unregulated",
+    "Kenitra-Marrakech high-speed rail line about 35% built (October 2026), with progressive opening targeted by 2030"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "souks",
+      "culture",
+      "food",
+      "history",
+      "day-trips",
+      "hiking"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Apr",
+      "Oct",
+      "Dec"
+    ],
+    "notes": "Base for the Atlas, Agafay and Essaouira; desert trips to Merzouga need 3 days. Penalize July-August heat and note Ramadan dates."
+  },
+  "sources": [
+    {
+      "label": "Marrakech airport bus 19 guide (2026)",
+      "url": "https://www.thetraveler.org/marrakech-airport-bus-19-guide-route-price-mistakes/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bladi: Marrakech airport taxi zone fares",
+      "url": "https://en.bladi.net/marrakech-airport-taxi-fares-increase-zone-based-pricing-implemented,105935.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bladi: Marrakech bus fare rise and Supratours takeover",
+      "url": "https://en.bladi.net/buses-marrakech-fare-increase-provokes-anger-users,118406.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Jardin Majorelle official site",
+      "url": "https://www.jardinmajorelle.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Upsilon Consulting: Moroccan hotel taxes",
+      "url": "https://upsilon-consulting.com/quelle-fiscalite-des-hotels/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wise: Morocco tourist tax",
+      "url": "https://wise.com/gb/blog/morocco-tourist-tax",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wikipedia: Cannabis in Morocco",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_Morocco",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK FCDO: Morocco safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Le360: 2027 rail roadmap",
+      "url": "https://fr.le360.ma/economie/plf-2027-les-details-de-la-feuille-de-route-ferroviaire_7FKR4AIPA5DOVNFKBJN24AJKRI/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Marrakech: Café Arabe",
+      "url": "https://visitmarrakech.com/en/listing/cafe-arabe/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Sandbeds: Kosybar (updated August 2026)",
+      "url": "https://sandbeds.com/rooftops/kosybar-marrakech/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: the combined ranges add the national promotion tax (fixed by category) to the legal band for the municipal tax; Marrakech's own municipal rate, the hostel and 3-star municipal rate and the under-12 exemption come from non-official sources",
+      "Bus 19 fare and operator after the Supratours takeover",
+      "City bus single fare after the December 2025 rise",
+      "Drinking age and supermarket alcohol rules",
+      "Venue list (Café Arabe, Kosybar)",
+      "Event dates, Ramadan 2027 and Eid dates",
+      "Uber availability in Marrakech"
+    ]
+  }
+}

@@ -1,0 +1,566 @@
+{
+  "id": "rabat",
+  "name": "Rabat",
+  "country_code": "MA",
+  "region": "North Africa",
+  "lat": 34.0209,
+  "lng": -6.8416,
+  "timezone": "Africa/Casablanca",
+  "currency": "MAD",
+  "languages": [
+    "Arabic (Darija)",
+    "Amazigh (Berber)",
+    "French",
+    "English among students and younger people"
+  ],
+  "tagline": "Morocco's calm, green capital on the Atlantic: an easy medina, a clifftop kasbah, trams and the country's biggest study-abroad scene.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "SIT Study Abroad Morocco",
+      "CIEE Rabat",
+      "AMIDEAST Education Abroad Rabat",
+      "IES Abroad Rabat",
+      "Qalam wa Lawh Center for Arabic Studies",
+      "Mohammed V University"
+    ],
+    "note": "Morocco's main base for US semester programs, usually with Arabic study and homestays in the medina or Agdal."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "RBA",
+        "name": "Rabat-Salé",
+        "km_to_center": 10
+      },
+      {
+        "iata": "CMN",
+        "name": "Casablanca Mohammed V (main international hub)",
+        "km_to_center": 115
+      }
+    ],
+    "main_rail_stations": [
+      "Rabat Ville (central, on Avenue Mohammed V)",
+      "Rabat Agdal (Al Boraq high-speed stop)"
+    ],
+    "intercity_bus": "CTM and other coaches use the Kamra bus station on the south-western edge of the city; Supratours connects with trains."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "RBA",
+      "mode": "taxi",
+      "route": "Grand taxi from the airport rank, posted fare",
+      "to": "Rabat city centre",
+      "minutes": 20,
+      "price": 150,
+      "currency": "MAD",
+      "notes": "Search results quote the airport operator's posted list as MAD 150 by day and MAD 200 at night to downtown Rabat, with fares displayed in the arrivals hall and at the rank; the ONDA page itself blocked automated access, so confirm on arrival.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "RBA",
+      "mode": "bus",
+      "route": "ALSA airport shuttle",
+      "to": "Rabat Agdal station (other services to Rabat Ville)",
+      "minutes": 15,
+      "price": null,
+      "currency": "MAD",
+      "notes": "Journey planners list an ALSA shuttle about every 30 minutes to Rabat-Agdal station; no fare was confirmed on an official page.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "CMN",
+      "mode": "train",
+      "route": "ONCF airport shuttle to Casablanca, change for Rabat",
+      "to": "Rabat Ville or Rabat Agdal",
+      "minutes": null,
+      "price": null,
+      "currency": "MAD",
+      "notes": "Trains run from the station under Mohammed V airport into Casablanca, where you change for Rabat; allow about two hours or more door to door. Fares and times were not confirmed (oncf-voyages.ma could not be opened). A better rail link to the airport is planned in the 2027 rail budget.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Two tram lines link Rabat and Salé across the Bou Regreg river, passing Rabat Ville station, the medina edge, Agdal and the universities. ALSA city buses fill the gaps; blue petit taxis are cheap and plentiful.",
+    "tickets": [
+      {
+        "name": "Tram single ticket (60 minutes, changes between tram lines)",
+        "price": 7,
+        "currency": "MAD",
+        "notes": "Up from MAD 6 on 1 July 2025; the electronic ticket costs the same. Tram plus bus 30 to Témara is MAD 10.",
+        "verification": "verified",
+        "source": "https://lematin.ma/regions/hausse-des-tarifs-du-tramway-rabat-sale-a-partir-du-1er-juillet/287876"
+      },
+      {
+        "name": "Monthly student pass (Irtiah Étudiants, under 26)",
+        "price": 160,
+        "currency": "MAD",
+        "notes": "Quarterly MAD 450, semi-annual MAD 860, annual MAD 1,600. General monthly pass MAD 270.",
+        "verification": "verified",
+        "source": "https://lematin.ma/regions/hausse-des-tarifs-du-tramway-rabat-sale-a-partir-du-1er-juillet/287876"
+      }
+    ],
+    "passes": [
+      "Tram student pass for under-26s: MAD 160 a month, MAD 1,600 a year (from July 2025)"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "ONCF Trafic (trains)",
+      "CTM",
+      "inDrive",
+      "Careem",
+      "Heetch"
+    ],
+    "rideshare": [
+      "inDrive (gray area)",
+      "Careem (licensed taxis)",
+      "Heetch",
+      "Uber (press reports of service in Rabat in 2026)"
+    ],
+    "bikes_scooters": "Cycling is pleasant along the Corniche and the Bou Regreg riverside; no reliable bike or e-scooter share was confirmed.",
+    "night_transport": "Trams stop in the late evening; after that use blue petit taxis (night surcharge) or Careem."
+  },
+  "neighborhoods": [
+    {
+      "name": "Medina",
+      "vibe": "Compact, relaxed old town with homestays, food stalls and the Rue des Consuls craft street",
+      "stay_here_if": "You want the cheapest beds and a local feel by the kasbah"
+    },
+    {
+      "name": "Agdal",
+      "vibe": "Student district of cafés, gyms, shops and the Al Boraq station",
+      "stay_here_if": "You want an easy, modern base near the universities"
+    },
+    {
+      "name": "Hassan / Centre-ville",
+      "vibe": "Art-deco boulevards, Rabat Ville station, bars and the parliament",
+      "stay_here_if": "You want to walk to the sights, trains and nightlife"
+    },
+    {
+      "name": "Océan",
+      "vibe": "Old residential quarter by the beach and the Corniche",
+      "stay_here_if": "You want sea air and surf close by"
+    },
+    {
+      "name": "Salé",
+      "vibe": "Separate city across the river with its own medina and the marina",
+      "stay_here_if": "You want lower prices and a tram ride into Rabat"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Kasbah des Oudayas and the Andalusian Gardens",
+      "category": "history",
+      "why": "Blue-and-white lanes inside a 12th-century fortress above the river mouth",
+      "price_note": "Free; ignore unofficial 'guides' at the gate",
+      "booking": "none",
+      "student_tip": "Mint tea at Café Maure on the terrace over the river"
+    },
+    {
+      "name": "Hassan Tower and Mausoleum of Mohammed V",
+      "category": "landmark",
+      "why": "Unfinished 12th-century minaret and the royal mausoleum with mounted guards",
+      "price_note": "Free; modest dress for the mausoleum",
+      "booking": "none"
+    },
+    {
+      "name": "Chellah",
+      "category": "history",
+      "why": "Roman and Marinid ruins in a walled garden full of storks",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Mohammed VI Museum of Modern and Contemporary Art",
+      "category": "museum",
+      "why": "Morocco's leading modern art museum, the first in Africa to run on solar energy",
+      "price_note": "Paid; low fee",
+      "booking": "none"
+    },
+    {
+      "name": "Rabat Medina and Rue des Consuls",
+      "category": "neighborhood",
+      "why": "An unhurried medina for shopping without the Marrakech hard sell",
+      "price_note": "Free to wander",
+      "booking": "none"
+    },
+    {
+      "name": "Grand Theatre of Rabat",
+      "category": "culture",
+      "why": "Zaha Hadid's flowing white theatre on the Bou Regreg, one of Africa's largest performing-arts spaces",
+      "price_note": "Free to see outside; paid performances",
+      "booking": "recommended"
+    },
+    {
+      "name": "Mohammed VI Tower (Salé)",
+      "category": "viewpoint",
+      "why": "Africa's tallest skyscraper, with an observation deck about 250 m up",
+      "price_note": "Check access and price before going",
+      "booking": "recommended"
+    },
+    {
+      "name": "Bou Regreg river and Salé crossing",
+      "category": "experience",
+      "why": "Rowing-boat ferries cross between Rabat's kasbah and Salé's marina",
+      "price_note": "Cheap boat fare",
+      "booking": "none"
+    },
+    {
+      "name": "Rabat beach and the Corniche",
+      "category": "outdoors",
+      "why": "City beach below the kasbah with surf schools and a seafront promenade",
+      "price_note": "Free; surf lessons paid",
+      "booking": "none"
+    },
+    {
+      "name": "Royal Palace (Dar al-Makhzen) grounds",
+      "category": "landmark",
+      "why": "The king's official residence behind grand gates and lawns",
+      "price_note": "Free to view from outside; no entry",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset from the Oudayas walls over the river mouth",
+    "The Andalusian Gardens",
+    "Hassan Tower esplanade",
+    "Walking the Corniche",
+    "Salé medina by tram"
+  ],
+  "student_discounts": [
+    "Tram student pass for under-26s at MAD 160 a month",
+    "Some museums give student or resident reductions; ask with a university card"
+  ],
+  "hidden_gems": [
+    "Café Maure in the Oudayas",
+    "Jardin d'Essais Botaniques",
+    "Salé's old medina and Grand Mosque area",
+    "Jidar street-art murals around the city",
+    "Villa des Arts gallery"
+  ],
+  "day_trips": [
+    {
+      "name": "Casablanca",
+      "minutes": 60,
+      "mode": "train",
+      "why": "Hassan II Mosque (open to non-Muslims on tours) and art-deco downtown"
+    },
+    {
+      "name": "Tangier",
+      "minutes": 80,
+      "mode": "Al Boraq high-speed train",
+      "why": "Kasbah, cafés over the Strait of Gibraltar (better as an overnight)"
+    },
+    {
+      "name": "Meknes",
+      "minutes": 120,
+      "mode": "train",
+      "why": "Imperial city and gateway to Volubilis"
+    },
+    {
+      "name": "Moulay Bousselham",
+      "minutes": 120,
+      "mode": "train to Kenitra or Souk el Arbaa, then grand taxi",
+      "why": "Lagoon, birdlife and wild Atlantic beach"
+    },
+    {
+      "name": "Asilah",
+      "minutes": 150,
+      "mode": "train",
+      "why": "Whitewashed seaside town with murals"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "fez",
+    "marrakech",
+    "seville",
+    "malaga",
+    "granada"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Couscous on Fridays",
+      "Grilled sardines and seafood",
+      "Harira and chebakia during Ramadan",
+      "Msemen with honey",
+      "Rfissa (chicken, lentils and shredded msemen)",
+      "Mint tea with almond pastries"
+    ],
+    "cheap_eats": [
+      "Sandwich and grill stalls in the medina",
+      "Snack bars in Agdal",
+      "Fish stalls near the Salé side of the river"
+    ],
+    "coffee": [
+      "Café Maure (Oudayas)",
+      "Agdal pavement cafés"
+    ],
+    "markets": [
+      "Marché Central (medina edge)",
+      "Rue des Consuls",
+      "Salé medina markets"
+    ],
+    "typical_prices": {
+      "coffee": 12,
+      "beer": 50,
+      "cheap_meal": 45,
+      "sit_down_meal": 160,
+      "currency": "MAD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Bou Regreg riverside and marina",
+        "vibe": "Restaurant-lounges and late bars by the water"
+      },
+      {
+        "name": "Hassan / Centre-ville",
+        "vibe": "Hotel bars and local bars around Avenue Mohammed V"
+      },
+      {
+        "name": "Agdal",
+        "vibe": "Student cafés and shisha lounges, mostly alcohol-free"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Le Dhow",
+        "type": "restaurant-lounge on a boat",
+        "note": "Long-running converted wooden boat on the Bou Regreg quay below the Oudayas, with a sunset deck and a club downstairs (La Cale); listed open 11am-2am weekdays and to 4am at weekends"
+      },
+      {
+        "name": "Café Maure (now also signed Café des Oudayas)",
+        "type": "café",
+        "note": "Historic terrace café in the Oudayas gardens for mint tea and almond pastries over the river; alcohol-free, listed open about 10am-10pm"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to about 1am; riverside lounges and clubs to 3-4am at weekends.",
+    "dress_code_note": "Smart-casual; lounges may refuse sportswear.",
+    "student_nights": "No formal student nights; program students mix in Agdal cafés and riverside lounges."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Morocco",
+      "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security"
+    ]
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Illegal outside licensed bars, restaurants and hotels. Supermarkets in Agdal and the centre sell alcohol except during Ramadan and religious holidays.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Ramadan 2027 begins in February: daytime closures, busy evenings"
+    ],
+    "Mar": [
+      "Eid al-Fitr at the end of Ramadan (date set by the moon)"
+    ],
+    "Apr": [
+      "UNESCO World Book Capital 2026 year of events continues into spring 2027"
+    ],
+    "May": [
+      "Jidar street-art festival (usually spring)",
+      "International Book and Publishing Fair (SIEL)"
+    ],
+    "Jun": [
+      "Mawazine music festival, one of Africa's biggest"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates; Islamic holidays move about 11 days earlier each year)",
+  "events_sources": [
+    "https://www.nationalgeographic.com/travel/best-of-the-world-2026/article/rabat-morocco"
+  ],
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jul",
+      "Aug",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec-Feb",
+        "why": "Rainy spells and cold, damp nights in unheated homes and riads"
+      },
+      {
+        "month": "Feb-Mar",
+        "why": "Ramadan 2027: shorter hours and few bars open"
+      }
+    ],
+    "weather_summary": "Mild Atlantic climate: summer highs around 28°C, winter highs around 17°C, wetter from November to March."
+  },
+  "costs": {
+    "hostel_bed": [
+      120,
+      250
+    ],
+    "budget_hotel": [
+      350,
+      700
+    ],
+    "mid_hotel": [
+      800,
+      1500
+    ],
+    "daily_budget": 400,
+    "currency": "MAD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night (national tourism promotion tax plus municipal tax, guests 12 and over): hostels MAD 3-6, 1-star MAD 4-7, 2-star MAD 6-9, 4-star MAD 13-18, 5-star MAD 21-36, luxury hotels MAD 30-45; classified guesthouses and riads MAD 23-41.",
+      "verification": "knowledge",
+      "sources": [
+        "https://upsilon-consulting.com/quelle-fiscalite-des-hotels/",
+        "https://wise.com/gb/blog/morocco-tourist-tax"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "One of Morocco's safest and least hassled cities; normal big-city care with phones and bags.",
+    "pickpocket_hotspots": [
+      "Trams at rush hour",
+      "Medina market streets",
+      "Rabat Ville station"
+    ],
+    "scams": [
+      "Unofficial guides at the Oudayas gate who demand payment",
+      "Taxis without a meter: insist on the compteur",
+      "Motorbike snatch theft of phones held at the kerb"
+    ],
+    "areas_caution_night": [
+      "Quiet medina lanes and the beach after dark; take a taxi late at night"
+    ],
+    "emergency": "Police 190, ambulance 150",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work more widely than in Fez or the Marrakech medina, especially in Agdal and the centre; carry cash for the medina, taxis and small cafés.",
+    "tap_water": "Treated, but most visitors drink bottled or filtered water.",
+    "plug": "Type C/E",
+    "closures": "Many shops close on Friday afternoons; government offices keep short hours during Ramadan.",
+    "lgbtq": "Same-sex relations are illegal; discretion is strongly advised (see country rules).",
+    "accessibility": "Better than most Moroccan cities: trams are step-free and the new town is flat; the medina and kasbah have steps."
+  },
+  "etiquette": [
+    "Dress modestly in the medina and at the mausoleum",
+    "Do not photograph the royal palace guards, police or government buildings",
+    "Homestay families expect you home for dinner; tell them if you will be late",
+    "Ask before photographing people"
+  ],
+  "rules_and_fines_2026": [
+    "Tram fare dodging is fined MAD 50 for a first-category offence",
+    "Drinking alcohol in public places is illegal and can lead to arrest",
+    "Photographing sensitive political or military sites is illegal"
+  ],
+  "whats_new_2026": [
+    "Rabat is UNESCO World Book Capital for 2026",
+    "Zaha Hadid's Grand Theatre of Rabat and the Mohammed VI Tower in Salé are new landmarks on the river",
+    "Tram single fare rose to MAD 7 and the student monthly pass to MAD 160 from July 2025",
+    "Kenitra-Marrakech high-speed line under construction; the 2027 budget funds work and a rail link to Casablanca's Mohammed V airport"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "history",
+      "beach",
+      "surf",
+      "culture",
+      "language-study",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Rail hub: Al Boraq to Tangier in 1h20, trains to Casablanca, Fez and Marrakech. A low-hassle first stop for students new to Morocco; note Ramadan dates."
+  },
+  "sources": [
+    {
+      "label": "Le Matin: Rabat-Salé tram fares from 1 July 2025",
+      "url": "https://lematin.ma/regions/hausse-des-tarifs-du-tramway-rabat-sale-a-partir-du-1er-juillet/287876",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "National Geographic: Rabat, Best of the World 2026",
+      "url": "https://www.nationalgeographic.com/travel/best-of-the-world-2026/article/rabat-morocco",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Rabat: Le Dhow",
+      "url": "https://www.visitrabat.com/?p=3054",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wanderlog: Café Maure / Café des Oudayas",
+      "url": "https://wanderlog.com/place/details/1336975/caf-maure",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Seat61: Train travel in Morocco",
+      "url": "https://www.seat61.com/train-travel-in-morocco.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Le360: 2027 rail roadmap",
+      "url": "https://fr.le360.ma/economie/plf-2027-les-details-de-la-feuille-de-route-ferroviaire_7FKR4AIPA5DOVNFKBJN24AJKRI/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rome2rio: Rabat-Salé airport to Rabat Ville",
+      "url": "https://www.rome2rio.com/s/Aeroport-Rabat-Sale/Gare-Rabat-Ville",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Upsilon Consulting: Moroccan hotel taxes",
+      "url": "https://upsilon-consulting.com/quelle-fiscalite-des-hotels/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wise: Morocco tourist tax",
+      "url": "https://wise.com/gb/blog/morocco-tourist-tax",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wikipedia: Cannabis in Morocco",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_Morocco",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK FCDO: Morocco safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Rabat-Salé airport taxi fare (MAD 150 day / 200 night seen only in search snippets of the ONDA page)",
+      "ALSA airport shuttle fare and route",
+      "Casablanca airport to Rabat train times and fares",
+      "Tourist tax: Rabat's own municipal rate; the combined ranges are built from non-official sources",
+      "Drinking age and alcohol sales rules",
+      "Venue list (Le Dhow, Café Maure)",
+      "Mohammed VI Tower observation deck access",
+      "Festival dates (Jidar, SIEL, Mawazine), Ramadan 2027 and Eid dates"
+    ]
+  }
+}

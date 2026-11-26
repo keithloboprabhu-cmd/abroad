@@ -1,0 +1,534 @@
+{
+  "id": "fez",
+  "name": "Fez",
+  "country_code": "MA",
+  "region": "North Africa",
+  "lat": 34.0181,
+  "lng": -5.0078,
+  "timezone": "Africa/Casablanca",
+  "currency": "MAD",
+  "languages": [
+    "Arabic (Darija)",
+    "Amazigh (Berber)",
+    "French",
+    "English in tourist areas"
+  ],
+  "tagline": "The world's largest car-free medieval medina: tanneries, madrasas and 9,000 lanes, at a fraction of Marrakech prices.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Arabic Language Institute in Fez (ALIF)",
+      "Sidi Mohamed Ben Abdellah University",
+      "Al Akhawayn University (Ifrane, about an hour away)"
+    ],
+    "note": "A long-standing base for Arabic-language programs and homestays; Fes el-Bali is a UNESCO World Heritage site."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "FEZ",
+        "name": "Fès-Saïss",
+        "km_to_center": 15
+      }
+    ],
+    "main_rail_stations": [
+      "Fès (ONCF) in the Ville Nouvelle"
+    ],
+    "intercity_bus": "CTM station in the Ville Nouvelle; Supratours next to the train station; the main gare routière is near Bab Mahrouk, outside the medina walls."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "FEZ",
+      "mode": "bus",
+      "route": "City bus 16",
+      "to": "Fès train station (Ville Nouvelle), then petit taxi to the medina",
+      "minutes": 40,
+      "price": 4,
+      "currency": "MAD",
+      "notes": "About MAD 4 cash to the driver, roughly every 30 minutes by day and thinning out in the evening (guide updated November 2026). Another guide gives MAD 5-6 and service to about 9:30pm; no official timetable was found, and the city's bus fleet was replaced in December 2025, so ask at the stop for the last bus.",
+      "verification": "verified",
+      "source": "https://appsavvytraveller.com/fes-airport-transfers/"
+    },
+    {
+      "from_iata": "FEZ",
+      "mode": "grand taxi",
+      "route": "Whole car from the airport rank",
+      "to": "Medina gate (Bab Boujloud) or Ville Nouvelle",
+      "minutes": 25,
+      "price": 150,
+      "currency": "MAD",
+      "notes": "About MAD 150 per car (up to 3-4 people) to the Ville Nouvelle or a medina gate; drivers may ask about MAD 200 at night. Fares are typical, not posted, so agree the whole-car price before loading bags. Another guide reports MAD 150-300 by day and MAD 250-300 after about 10pm, and says petit taxis may not carry passengers from the airport. Riads often arrange pickups that walk you to the door.",
+      "verification": "verified",
+      "sources": [
+        "https://appsavvytraveller.com/fes-airport-transfers/",
+        "https://unchartedlens.com/routes/morocco/fes-airport-to-medina-transport/"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The medina (Fes el-Bali) is entirely on foot, steep and disorienting; petit taxis (red in Fez) link its gates with Fes el-Jdid, the Ville Nouvelle and the station. City buses are cheap but crowded.",
+    "tickets": [
+      {
+        "name": "City bus single ticket",
+        "price": 4,
+        "currency": "MAD",
+        "notes": "Numbeo average of about MAD 4.1 (November 2026), not an operator fare. The city took the network back from its private operator and added 154 new buses in December 2025, with remote ticket purchase promised.",
+        "verification": "estimate",
+        "source": "https://www.combien-coute.net/ticket-bus/maroc/fes/"
+      }
+    ],
+    "passes": [],
+    "pay_contactless": false,
+    "apps": [
+      "ONCF Trafic (trains)",
+      "CTM",
+      "inDrive",
+      "Careem",
+      "Maps.me or Google Maps offline (GPS drifts in the narrow lanes)"
+    ],
+    "rideshare": [
+      "inDrive (gray area)",
+      "Careem (licensed taxis)"
+    ],
+    "bikes_scooters": "None useful: the medina is pedestrian and hilly, and traffic outside it is chaotic.",
+    "night_transport": "No night buses; petit taxis run late from the main gates (Bab Boujloud, Bab Rcif) with a night surcharge."
+  },
+  "neighborhoods": [
+    {
+      "name": "Bab Boujloud (Talaa Kebira end)",
+      "vibe": "The blue gate, cheap cafés, hostels and the medina's main entrance",
+      "stay_here_if": "You want budget beds and easy taxi access"
+    },
+    {
+      "name": "Fes el-Bali (central medina near Seffarine and the tanneries)",
+      "vibe": "Deep medina riads, crafts squares and the call to prayer all around",
+      "stay_here_if": "You want the full riad experience and do not mind getting lost"
+    },
+    {
+      "name": "Batha",
+      "vibe": "Edge of the medina by the Batha museum and Jnan Sbil gardens",
+      "stay_here_if": "You want medina atmosphere with an easy exit to taxis"
+    },
+    {
+      "name": "Fes el-Jdid and the Mellah",
+      "vibe": "Royal palace gates, the old Jewish quarter, local markets",
+      "stay_here_if": "You want quieter, cheaper streets between the medina and the new town"
+    },
+    {
+      "name": "Ville Nouvelle",
+      "vibe": "Boulevards, cafés, supermarkets and the few bars, near the station",
+      "stay_here_if": "You want modern hotels, alcohol nearby and the train at the door"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Chouara Tannery",
+      "category": "unique",
+      "why": "Honeycomb of dye vats seen from leather-shop terraces, unchanged for centuries",
+      "price_note": "Viewing from a shop terrace is usually free but comes with a sales pitch and an expected tip; mornings have the best colours",
+      "booking": "none",
+      "student_tip": "Take the sprig of mint offered for the smell, and decide on a small tip before you climb up"
+    },
+    {
+      "name": "Medersa Bou Inania",
+      "category": "history",
+      "why": "14th-century madrasa with carved cedar, stucco and a working minaret",
+      "price_note": "Paid; low fee",
+      "booking": "none"
+    },
+    {
+      "name": "Al-Attarine Madrasa",
+      "category": "history",
+      "why": "Small, exquisite Marinid madrasa next to the Qarawiyyin",
+      "price_note": "Paid; low fee",
+      "booking": "none"
+    },
+    {
+      "name": "Al-Qarawiyyin Mosque and University",
+      "category": "landmark",
+      "why": "Founded in 859 and often called the oldest continuously operating university",
+      "price_note": "Non-Muslims cannot enter; look through the open doorways",
+      "booking": "none"
+    },
+    {
+      "name": "Bab Boujloud",
+      "category": "landmark",
+      "why": "The blue-and-green tiled gate that frames the medina",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Dar Batha Museum",
+      "category": "museum",
+      "why": "Andalusian-style palace with Fez ceramics and a shady garden",
+      "price_note": "Paid; low fee",
+      "booking": "none"
+    },
+    {
+      "name": "Nejjarine Museum of Wooden Arts",
+      "category": "museum",
+      "why": "Restored caravanserai with carved wood and a rooftop café",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Jnan Sbil Gardens",
+      "category": "outdoors",
+      "why": "Big royal gardens between the medina and Fes el-Jdid, a calm break",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Marinid Tombs viewpoint",
+      "category": "viewpoint",
+      "why": "Hilltop ruins with the whole medina below at sunset",
+      "price_note": "Free; go in a group and come down before dark",
+      "booking": "none"
+    },
+    {
+      "name": "Royal Palace gates (Dar al-Makhzen) and the Mellah",
+      "category": "history",
+      "why": "Huge brass doors and the old Jewish quarter's balconied houses",
+      "price_note": "Free from outside; small fee for the synagogue and cemetery",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Getting lost on Talaa Kebira and Talaa Seghira, the two main medina streets",
+    "Place Seffarine, where coppersmiths hammer pots in the open",
+    "Jnan Sbil Gardens",
+    "Sunset from the Marinid Tombs or Borj Nord",
+    "A neighbourhood hammam"
+  ],
+  "student_discounts": [
+    "Some museums give student or resident reductions; ask with a university card",
+    "Arabic-language institutes often arrange cheap homestays and cultural activities"
+  ],
+  "hidden_gems": [
+    "Café Clock's rooftop and its cultural evenings",
+    "Bab Rcif square and the riverside lanes",
+    "Dar Batha garden",
+    "The Mellah's Ibn Danan Synagogue",
+    "Andalusian Quarter across the river, with fewer visitors"
+  ],
+  "day_trips": [
+    {
+      "name": "Meknes",
+      "minutes": 45,
+      "mode": "train",
+      "why": "Imperial city of Moulay Ismail, with the Bab Mansour gate"
+    },
+    {
+      "name": "Volubilis and Moulay Idriss",
+      "minutes": 75,
+      "mode": "grand taxi or tour (or train to Meknes, then taxi)",
+      "why": "Roman ruins with mosaics, beside a holy hill town"
+    },
+    {
+      "name": "Ifrane and the Azrou cedar forest",
+      "minutes": 75,
+      "mode": "bus or grand taxi",
+      "why": "Alpine-style town and Barbary macaques in the cedars"
+    },
+    {
+      "name": "Sefrou",
+      "minutes": 40,
+      "mode": "grand taxi",
+      "why": "Small walled town, waterfall and cherry festival in June"
+    },
+    {
+      "name": "Chefchaouen",
+      "minutes": 240,
+      "mode": "CTM coach",
+      "why": "The blue mountain town (better as an overnight)"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "marrakech",
+    "rabat",
+    "malaga",
+    "seville",
+    "madrid"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pastilla (pigeon or chicken pie with sugar and cinnamon), a Fez specialty",
+      "Kefta and tagine",
+      "Harira and dates",
+      "Bissara (fava bean soup) for breakfast",
+      "Snail broth from street carts (try it once)",
+      "Mint tea and Fassi pastries"
+    ],
+    "cheap_eats": [
+      "Sandwich and grill stalls around Bab Boujloud",
+      "Bissara stalls in the medina mornings",
+      "Snack bars in the Ville Nouvelle"
+    ],
+    "coffee": [
+      "Café Clock (medina)",
+      "Ville Nouvelle pavement cafés along Avenue Hassan II"
+    ],
+    "markets": [
+      "Souk el-Henna",
+      "Medina food lanes off Talaa Kebira",
+      "Marché Central in the Ville Nouvelle"
+    ],
+    "typical_prices": {
+      "coffee": 12,
+      "beer": 50,
+      "cheap_meal": 40,
+      "sit_down_meal": 150,
+      "currency": "MAD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Bab Boujloud",
+        "vibe": "Café terraces and street food until late; alcohol-free"
+      },
+      {
+        "name": "Riad rooftops",
+        "vibe": "A few licensed riad and hotel bars for sunset drinks"
+      },
+      {
+        "name": "Ville Nouvelle",
+        "vibe": "Hotel bars and a handful of local bars; quiet compared with Marrakech"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Café Clock",
+        "type": "café and cultural venue",
+        "note": "Medina rooftop café on Derb el Magana (Talaa Kebira) with concerts and workshops; open to about 11pm"
+      },
+      {
+        "name": "Riad Fès rooftop bar",
+        "type": "rooftop bar",
+        "note": "Licensed bar in a long-established medina hotel, popular for sunset"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Cafés to about 11pm; hotel bars to about midnight. Very little after that.",
+    "dress_code_note": "Modest dress in the medina; smart-casual for hotel bars.",
+    "student_nights": "No student nights; evenings are cafés, cultural events and riad rooftops."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Hash is offered to visitors in the medina; buying it is illegal and setups by fake police or 'guides' are a known scam.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Morocco",
+      "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security"
+    ]
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Illegal outside licensed premises. The medina is almost entirely dry; alcohol is sold in a few hotel and riad bars and at supermarkets in the Ville Nouvelle, except during Ramadan.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Ramadan 2027 begins in February: daytime closures, busy nights"
+    ],
+    "Mar": [
+      "Eid al-Fitr at the end of Ramadan (date set by the moon)"
+    ],
+    "May": [
+      "Fes Festival of World Sacred Music (usually late May or June)"
+    ],
+    "Jun": [
+      "Sefrou Cherry Festival nearby"
+    ],
+    "Oct": [
+      "Fes Festival of Sufi Culture (autumn)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates; Islamic holidays move about 11 days earlier each year)",
+  "seasonality": {
+    "best_months": [
+      "Mar",
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Feb",
+      "Jun",
+      "Sep"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Inland heat regularly near or above 40°C"
+      },
+      {
+        "month": "Dec-Jan",
+        "why": "Cold, damp nights in unheated riads; pack layers"
+      }
+    ],
+    "weather_summary": "Hot, dry summers; cool, sometimes rainy winters with chilly nights."
+  },
+  "costs": {
+    "hostel_bed": [
+      80,
+      200
+    ],
+    "budget_hotel": [
+      250,
+      550
+    ],
+    "mid_hotel": [
+      600,
+      1200
+    ],
+    "daily_budget": 380,
+    "currency": "MAD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night (national tourism promotion tax plus municipal tax, guests 12 and over): hostels MAD 3-6, 1-star MAD 4-7, 2-star MAD 6-9, 4-star MAD 13-18, 5-star MAD 21-36, luxury hotels MAD 30-45; classified guesthouses and riads MAD 23-41.",
+      "verification": "knowledge",
+      "sources": [
+        "https://upsilon-consulting.com/quelle-fiscalite-des-hotels/",
+        "https://wise.com/gb/blog/morocco-tourist-tax"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe by day; the challenge is persistent touts, false guides and getting lost.",
+    "pickpocket_hotspots": [
+      "Talaa Kebira and Talaa Seghira at busy times",
+      "Bab Boujloud square",
+      "Around the tanneries"
+    ],
+    "scams": [
+      "Unofficial guides (often young men) who insist the tannery or your riad is 'closed' or 'this way', then demand money or steer you into shops; hire an official guide with a badge through your riad or the tourist office",
+      "'Free' tannery visits that end in a hard sell and a demand for payment",
+      "Rug and leather 'cooperatives' with inflated prices",
+      "Taxis refusing the meter, especially from the station"
+    ],
+    "areas_caution_night": [
+      "Empty outer medina lanes after the shops close; walk with others or have your riad collect you",
+      "Marinid Tombs hill after dark"
+    ],
+    "emergency": "Police 190, ambulance 150",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cash for almost everything in the medina; cards in Ville Nouvelle hotels and supermarkets.",
+    "tap_water": "Treated, but most visitors drink bottled or filtered water.",
+    "plug": "Type C/E",
+    "closures": "Many medina shops close on Friday afternoons; hours shorten during Ramadan.",
+    "lgbtq": "Same-sex relations are illegal; discretion is strongly advised (see country rules).",
+    "accessibility": "Very hard: steep, stepped, narrow lanes with donkeys and carts; the Ville Nouvelle is easier."
+  },
+  "etiquette": [
+    "Shout 'balak' means 'watch out': step aside for donkeys and handcarts",
+    "Dress modestly in the medina, more so than in Marrakech",
+    "Ask before photographing artisans and people",
+    "Do not try to enter mosques or zawiyas as a non-Muslim"
+  ],
+  "rules_and_fines_2026": [
+    "Drinking alcohol in public places is illegal and can lead to arrest",
+    "Drone flying needs prior permission from the civil aviation authority",
+    "Only badge-holding official guides may guide in the medina"
+  ],
+  "whats_new_2026": [
+    "154 new city buses entered service in December 2025 as the commune took the network back from its private operator",
+    "Fez to Tangier takes about 3h25 by changing to Al Boraq at Kenitra (12 daily connections), against about 4h13 on the direct Al Atlas train"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "medina",
+      "history",
+      "crafts",
+      "food",
+      "language-study",
+      "day-trips"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Apr",
+      "May",
+      "Oct"
+    ],
+    "notes": "Pairs with Meknes and Volubilis; Chefchaouen is best as an overnight. Train to Rabat about 2.5-3 hours. Penalize July-August heat and note Ramadan dates."
+  },
+  "sources": [
+    {
+      "label": "Combien-coute: Fez bus ticket (Numbeo data)",
+      "url": "https://www.combien-coute.net/ticket-bus/maroc/fes/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Le Matin: 154 new buses in Fez",
+      "url": "https://lematin.ma/regions/fes-modernise-son-reseau-de-transport-avec-154-nouveaux-bus/319760",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "App Savvy Traveller: Fes airport transfers (Nov 2026)",
+      "url": "https://appsavvytraveller.com/fes-airport-transfers/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Uncharted Lens: Fes airport to medina",
+      "url": "https://unchartedlens.com/routes/morocco/fes-airport-to-medina-transport/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Seat61: Train travel in Morocco",
+      "url": "https://www.seat61.com/train-travel-in-morocco.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Pixidia: Café Clock Fez",
+      "url": "https://pixidia.com/restauration/cafe-clock/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "En Primeur Club: Riad Fès rooftop bar listing (reviewed July 2026)",
+      "url": "https://www.enprimeurclub.com/restaurants/roof-top-bar-f-s-relaischateaux-2026-restaurant",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Upsilon Consulting: Moroccan hotel taxes",
+      "url": "https://upsilon-consulting.com/quelle-fiscalite-des-hotels/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wise: Morocco tourist tax",
+      "url": "https://wise.com/gb/blog/morocco-tourist-tax",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wikipedia: Cannabis in Morocco",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_Morocco",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK FCDO: Morocco safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport bus 16 fare and hours, and the airport grand taxi fare (travel guides only; no official source found)",
+      "City bus fare (Numbeo estimate only) under the new municipal network",
+      "Tourist tax: Fez's own municipal rate; the combined ranges are built from non-official sources",
+      "Drinking age and alcohol sales rules",
+      "Riad Fès rooftop bar open status",
+      "Festival dates (Sacred Music, Sufi Culture), Ramadan 2027 and Eid dates",
+      "Train journey times to Rabat and Meknes"
+    ]
+  }
+}

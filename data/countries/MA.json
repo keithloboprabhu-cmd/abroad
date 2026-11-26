@@ -1,0 +1,77 @@
+{
+  "code": "MA",
+  "name": "Morocco",
+  "schengen": false,
+  "eu": false,
+  "currency": "MAD (Moroccan dirham; a closed currency, so you get it only inside Morocco)",
+  "languages": [
+    "Arabic (Moroccan Darija is the everyday spoken form)",
+    "Amazigh (Berber), co-official",
+    "French widely used in business, menus, signs and universities",
+    "English increasingly spoken by younger people and in tourist areas; Spanish common in the north"
+  ],
+  "entry_us_citizens": {
+    "summary": "Morocco is outside the EU and Schengen, so Schengen rules do not apply. US citizens need no visa for tourist visits of up to 90 days. To stay longer than 90 days you must ask for an extension at a Moroccan police station before the 90 days run out; semester students should follow their program's residence-permit instructions. Days in Morocco do not count toward the Schengen 90/180 limit, but flying out of Schengen to Morocco and back creates EES exit and entry records each time.",
+    "cost": "No fee",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Visa_policy_of_Morocco",
+      "https://www.gov.uk/foreign-travel-advice/morocco/entry-requirements"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed on a page opened during this research (travel.state.gov and consulat.ma block automated fetches): the State Department asks for at least six months' passport validity on entry and a blank page for the stamp (the UK asks only for three months, so plan around six). Search snippets of the State Department page say that overstaying 90 days without an extension means appearing before a judge and possibly paying a fine before you can leave. Morocco's own visa-exempt list on consulat.ma could not be opened.",
+  "currency_rules": "The dirham cannot legally be taken out of or brought into Morocco in quantity, so change money or use ATMs on arrival and spend or re-exchange dirhams before you leave (keep exchange receipts). Foreign currency worth MAD 100,000 or more must be declared on entry or exit (UK government advice).",
+  "drinking_age": "18 (background knowledge). Alcohol is legal for visitors but sold only in licensed bars, hotels, restaurants and the alcohol sections of some supermarkets; selling alcohol to Moroccan Muslims is illegal in principle.",
+  "alcohol_rules": "Drinking in the street, in parks or anywhere other than a licensed bar, restaurant or hotel is illegal and can lead to arrest (UK government advice). Most medina cafés and many restaurants serve no alcohol at all; licensed bars cluster in hotels and the new towns (Gueliz in Marrakech, the Ville Nouvelle in Fez, Agdal and Hassan in Rabat). Supermarket alcohol sections often close during Ramadan and on religious holidays (background knowledge). Methanol-contaminated drinks have killed people in Morocco: drink only sealed, branded alcohol from licensed places and never buy from street sellers.",
+  "cannabis": {
+    "status": "illegal (2021 law covers licensed medical and industrial cultivation only)",
+    "summary": "Recreational cannabis, including hashish (kif), is illegal to use, possess, buy or carry, for Moroccans and visitors alike. Law 13-21 of 2021 created a state-licensed system for growing cannabis for medical, pharmaceutical and industrial use only, run by a national agency (ANRAC); it does not allow personal use, private sales or tourist purchases. Morocco treats drugs with zero tolerance: possession and use bring prison sentences and heavy fines, and trafficking (including carrying any amount through an airport) brings long prison terms. Being offered hash openly in the medinas, in Chefchaouen or in the Rif does not make it legal. Common scams: a seller sells to you and a partner then poses as police to 'fine' you on the spot, or a guide steers you into a purchase and then threatens to report you. Foreign students have no immunity, and a drug conviction can end a study-abroad program and affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Morocco",
+      "https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security"
+    ]
+  },
+  "cannabis_note": "The ban on recreational use, the 2021 law's medical and industrial scope and ANRAC are from Wikipedia; zero tolerance and severe penalties are from UK government advice, which gives no figures. Several secondary sources say the 1974 narcotics law punishes use with two months to one year in prison and a fine, but fine amounts conflict between sources, so no figure is given here. The fake-police scam is background knowledge.",
+  "emergency": {
+    "general": "190 (police from a mobile)",
+    "police": "190 (19 from a landline)",
+    "ambulance": "150 (15 from a landline)",
+    "fire": "150 (15 from a landline)",
+    "gendarmerie": "177 (rural areas and highways)"
+  },
+  "emergency_note": "UK government advice lists 190 for police, 150 for ambulance and fire and 177 for the gendarmerie. Older guides list the landline short forms 19 and 15. Some sites say 112 works from mobiles, but this was not confirmed on an official page, so do not rely on it. The guide pages should show 190 and 150.",
+  "plugs": "Type C/E, 220V (the same two-pin round plug as France)",
+  "tipping": "Expected for most services, in small cash amounts. Round up or leave about 10% in sit-down restaurants; a few dirhams for café service, porters, hammam attendants and anyone who gives directions or carries bags; tip official guides at the end of a tour (background knowledge).",
+  "tap_water": "Treated in the big cities, but most visitors drink bottled or filtered water and avoid ice from unknown sources to protect their stomachs (CDC recommends safe food and water habits).",
+  "payments": "Cash is king. Medinas, souks, petit taxis, street food, hammams and most riads expect dirhams; cards work in bigger hotels, chain restaurants, supermarkets and the new towns. Use bank ATMs (many have a daily cap), decline 'conversion' into dollars, and carry small notes and coins: change for a MAD 200 note is often 'unavailable'. Tourist taxes are usually paid in cash at checkout.",
+  "rideshare_apps": [
+    "inDrive (most used; legal gray area)",
+    "Careem (books licensed taxis)",
+    "Heetch",
+    "Uber (relaunched in some cities from late 2025)"
+  ],
+  "rideshare_note": "Morocco's transport law does not yet recognise private-car ride-hailing, so inDrive and Heetch drivers work in a legal gray area and police can stop the ride; Careem partners with licensed taxis. Uber left in 2018 and began relaunching in Casablanca and Marrakech in late 2025, adding Agadir and Tangier in July 2026 (press reports seen in search results, not opened). Licensed petit taxis are cheap; insist on the meter (compteur) or agree the fare first.",
+  "transit_note": "ONCF runs the national railway: the Al Boraq high-speed train links Tangier, Kenitra, Rabat and Casablanca, and Al Atlas intercity trains continue to Fez, Meknes and Marrakech. A high-speed extension from Kenitra to Marrakech is under construction, with progressive opening targeted by 2030. CTM and Supratours run reliable long-distance buses. Inside cities, petit taxis (small, colour-coded by city, max three passengers, metered) go anywhere in town; grand taxis (big shared cars) run fixed routes between towns and to airports, leaving when full or for a whole-car fare.",
+  "ramadan": "Ramadan next starts in February 2027 (UK government advice; exact dates follow the moon sighting). During daylight hours many Moroccans fast from food, water and cigarettes. Visitors are not expected to fast, but avoid eating, drinking, smoking or chewing gum openly in the street in daytime; tourist restaurants stay open, sometimes behind screens. Many cafés and shops close in the afternoon and open after sunset (iftar), streets come alive at night, and opening hours of sights, banks and offices shorten. Alcohol sales are restricted and many bars close for the month. Accepting an invitation to break the fast is a real privilege.",
+  "dress_and_conduct": "Morocco is a Muslim country with relaxed tourist areas but conservative streets. Shoulders and knees covered is a good default for everyone in the medinas and villages; loose clothing that covers arms, legs and chest draws less attention for women, especially during Ramadan (UK government advice). Shorts and swimwear are for beaches and pools. Avoid public displays of affection. Non-Muslims cannot enter most mosques (Hassan II Mosque in Casablanca is the main exception). Ask before photographing people, never photograph police, military or government buildings, and drones need advance permission from civil aviation authorities.",
+  "street_harassment": "Unwanted comments, following and persistent 'friendly' approaches are common, especially for women and for anyone walking alone in the medinas. Practical tactics: walk with purpose, keep earbuds out but answer with a calm 'la, shukran' (no, thank you) and keep moving; do not engage in arguments; step into a shop, café or hotel if someone will not leave you alone; and ask shopkeepers or the tourist police (Brigade Touristique, often posted near main squares) for help. Groups and daytime walking make a big difference; at night use a taxi called by your riad. Harassment is not your fault, and most Moroccans are welcoming and will help if you ask.",
+  "lgbtq_note": "Same-sex sexual relations are illegal and public affection can lead to prosecution (UK government advice). Dating apps carry legal and safety risks, including entrapment and extortion. Discretion is strongly advised; hotels rarely question two travellers sharing a room.",
+  "health_notes": "CDC recommends routine vaccines plus typhoid for most travellers and hepatitis A and B for the unvaccinated; yellow fever vaccination is not required. Rabid dogs are common: do not touch or feed stray dogs or cats and get medical care the same day after any bite or scratch, and consider rabies pre-exposure vaccine if you will hike or work with animals. Avoid swimming or wading in fresh, unchlorinated water (schistosomiasis). Traveller's stomach upsets are the most common problem: drink bottled or filtered water, choose busy food stalls, peel fruit and carry oral rehydration salts. Summer heat in Marrakech and Fez often passes 40°C, so plan midday breaks and drink plenty. Private clinics in Marrakech, Rabat and Fez are good but expect payment up front; carry travel or student health insurance that covers Morocco. Pharmacies (green cross) are everywhere and pharmacists give advice on minor problems.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mar.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution due to the risk of terrorism, published 3 September 2026. Read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches.",
+  "sim": "Morocco is outside EU roaming, so EU SIMs and most EU eSIMs charge heavily or do not work. Buy a prepaid SIM from Maroc Telecom, Orange or inwi at the airport or any phone shop (bring your passport), or an eSIM that names Morocco.",
+  "driving_side": "right",
+  "student_cards": "Many state museums and monuments offer reduced prices for students, but ISIC is not always accepted; a university card or a Moroccan student card works better for semester students (background knowledge). Entry fees are low anyway.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://www.gov.uk/foreign-travel-advice/morocco/getting-help",
+    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/morocco",
+    "https://fr.le360.ma/economie/plf-2027-les-details-de-la-feuille-de-route-ferroviaire_7FKR4AIPA5DOVNFKBJN24AJKRI/"
+  ],
+  "verification": "knowledge"
+}
