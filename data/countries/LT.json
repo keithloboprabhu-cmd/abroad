@@ -1,0 +1,57 @@
+{
+  "code": "LT",
+  "name": "Lithuania",
+  "schengen": true,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "Lithuanian",
+    "Russian and Polish spoken by many older people in Vilnius",
+    "English widely spoken by younger people"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Lithuania borders Belarus and Russia's Kaliningrad region. Only two crossings with Belarus are open (Medininkai and Šalčininkai); Lithuania shut them from 30 October to 20 November 2025 after smuggling balloons from Belarus forced repeated closures of Vilnius Airport, and the government said it could close them again. The other four Belarus crossings have been shut since 2023 (Šumskas, Tverečius) and 2024 (Lavoriškės, Raigardas). Do not plan any overland trip into Belarus or Russia from Lithuania.",
+    "verification": "verified",
+    "sources": [
+      "https://www.lrt.lt/en/news-in-english/19/2750234/lithuanian-government-reopens-border-with-belarus-earlier-than-planned",
+      "https://www.osw.waw.pl/en/publikacje/analyses/2025-10-30/lithuania-closes-its-border-belarus-a-month",
+      "https://www.lrt.lt/en/news-in-english/19/2765069/vilnius-airport-resumes-operations-after-3-overnight-halts-delays-possible"
+    ]
+  },
+  "entry_notes_unverified": "From background knowledge: the 90/180-day Schengen rule and EES registration on first entry apply as in the rest of Schengen. Trains between Vilnius and Kaliningrad cross Belarus and need Russian transit documents, so they are not an option for US students. The US State Department has long rated Russia and Belarus 'Level 4: Do Not Travel' (not re-checked, travel.state.gov blocked automated fetches).",
+  "drinking_age": "20 (one of the highest in Europe; ID is checked in shops and bars)",
+  "cannabis": {
+    "status": "illegal (possession of any amount is a criminal offence)",
+    "summary": "Cannabis is illegal and possession of any amount is a crime. For a small amount for personal use the penalty is a fine, community service, restriction of liberty or short detention rather than prison, but it still leaves a criminal record; larger amounts can mean prison. Parliament voted in December 2022 to add administrative fines for small amounts but failed to remove the criminal offence, and a court challenge was still pending in September 2026. CBD food products cannot legally be sold. A drug record can affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://cannigma.com/regulation/cannabis-laws-in-lithuania/",
+      "https://www.lrt.lt/en/news-in-english/19/1846058/lithuanian-parliament-takes-half-step-toward-cannabis-decriminalisation",
+      "https://en.wikipedia.org/wiki/Cannabis_in_Lithuania"
+    ]
+  },
+  "cannabis_note": "The penalty tiers come from a specialist legal-information site reviewed in September 2026, not from the Criminal Code itself (e-tar.lt was not checked).",
+  "emergency": {
+    "general": "112"
+  },
+  "plugs": "Type C/F, 230V",
+  "tipping": "Not obligatory. About 10% in sit-down restaurants for good service is normal; round up in cafes and taxis. (Background knowledge.)",
+  "tap_water": "Safe to drink in Vilnius.",
+  "payments": "Cards and phone payments are accepted almost everywhere in Vilnius, and a tap of a contactless bank card buys a 60-minute ticket on city buses and trolleybuses. Keep some cash for Halės market stalls and small cafes. Always choose to pay in EUR.",
+  "rideshare_apps": [
+    "Bolt",
+    "eTaxi"
+  ],
+  "rideshare_note": "From background knowledge: Bolt is the main ride-hailing app in Vilnius and Kaunas and is much cheaper than a hailed taxi. Check whether Uber is operating before relying on it. Vilnius Airport taxis at the official rank have capped metered rates.",
+  "transit_note": "JUDU runs Vilnius city buses and trolleybuses. LTG Link runs trains, including Vilnius-Kaunas, the Vilnius-Airport shuttle and the cross-border Vilnius-Riga train, which connects at Valga for Tallinn.",
+  "transit_sources": "https://judu.lt/en/contactless-payment-on-public-transport/ https://www.seat61.com/trains-and-routes/vilnius-riga-tallinn-by-train.htm",
+  "alcohol_sales": "Shops may sell alcohol only from 10:00 to 20:00 Monday to Saturday and 10:00 to 15:00 on Sunday (airports and onboard sales excepted); bars keep their own hours. The minimum age to buy and drink is 20 since 2018, and proposals to lower it or lengthen Sunday hours have been rejected. Alcohol advertising is banned.",
+  "alcohol_sales_sources": "https://nordicalcohol.org/lithuania",
+  "accommodation_levy": "Each municipality sets its own tourist tax; Vilnius, Kaunas and Palanga charge EUR 2 per person per night. See each city record.",
+  "accommodation_levy_sources": "https://www.govilnius.lt/city-tax https://news.err.ee/1610077159/parnu-and-local-governments-support-tourist-tax-but-tallinn-against",
+  "cultural_closures": "Shops open seven days a week, though alcohol sales stop at 15:00 on Sundays. 16 February and 11 March (independence days), 24 June (Joninės, midsummer) and Christmas close many businesses. (Background knowledge.)",
+  "sim": "EU roaming rules apply. Telia, Bitė and Tele2 sell prepaid SIMs (Labas, Pildyk, Ežys brands) at kiosks such as Narvesen. (Background knowledge.)",
+  "driving_side": "right",
+  "student_cards": "ISIC and university cards get student prices at most museums. Large Vilnius transport discounts are for students enrolled in Lithuania. (Background knowledge.)",
+  "verification": "knowledge"
+}

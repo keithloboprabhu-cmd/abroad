@@ -1,0 +1,592 @@
+{
+  "id": "riga",
+  "name": "Riga",
+  "country_code": "LV",
+  "region": "Northern Europe",
+  "lat": 56.9496,
+  "lng": 24.1052,
+  "timezone": "Europe/Riga",
+  "currency": "EUR",
+  "languages": [
+    "Latvian",
+    "Russian",
+    "English widely spoken by younger people"
+  ],
+  "tagline": "The Baltics' biggest city: a medieval core, whole streets of Art Nouveau, a market in zeppelin hangars and low prices.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Latvia",
+      "Riga Technical University",
+      "Stockholm School of Economics in Riga",
+      "Riga Stradiņš University",
+      "RISEBA University"
+    ],
+    "note": "Few US program centers, but a large Erasmus scene and several English-taught degree programs; cheap living compared with Western Europe."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "RIX",
+        "name": "Riga International Airport (airBaltic hub; Ryanair and Wizz Air)",
+        "km_to_center": 10
+      },
+      {
+        "iata": "VNO",
+        "name": "Vilnius (Lithuania; then coach or the LTG Link train north)",
+        "km_to_center": 260
+      },
+      {
+        "iata": "TLL",
+        "name": "Tallinn (Estonia; then coach or the direct Elron train south)",
+        "km_to_center": 280
+      }
+    ],
+    "main_rail_stations": [
+      "Rīgas Centrālā stacija (Vivi trains to Jūrmala, Sigulda and Cēsis; direct Elron train to Tartu and Tallinn since January 2026; LTG Link train to Vilnius)"
+    ],
+    "intercity_bus": "Riga International Coach Terminal (Autoosta), beside the Central Market: Lux Express, FlixBus and Ecolines run to Tallinn in about 4-4.5 hours and to Vilnius in about 4 hours several times a day, and on to Warsaw."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "RIX",
+      "mode": "bus",
+      "route": "Rīgas satiksme bus 22",
+      "to": "Grēcinieku iela (Old Town) or Autoosta (coach terminal, near the central station)",
+      "minutes": 40,
+      "price": 1.5,
+      "currency": "EUR",
+      "notes": "EUR 1.50 with a ticket bought in advance (Narvesen, airport ticket machines, Mobilly or Timey apps); EUR 1.81 paid to the driver by bank card. About 40 minutes depending on traffic. Night bus N22 runs hourly, leaving the airport at 00:30-04:30 and the centre (Stacijas laukums) at 00:00-04:00.",
+      "verification": "verified",
+      "sources": [
+        "https://www.liveriga.com/en/13353-how-to-get-from-riga-airport-to-city-center",
+        "https://www.liveriga.com/en/17-public-transportation"
+      ]
+    },
+    {
+      "from_iata": "RIX",
+      "mode": "taxi or ride-hailing",
+      "route": "Licensed airport taxis (Red Cab, X-Taxi) or Bolt and Forus",
+      "to": "City center",
+      "minutes": 20,
+      "price": 10,
+      "currency": "EUR",
+      "notes": "Riga's tourism office quotes about EUR 10-25 and 15-25 minutes depending on traffic. Use the app or the official rank, not drivers who approach you in the hall.",
+      "verification": "verified",
+      "source": "https://www.liveriga.com/en/13353-how-to-get-from-riga-airport-to-city-center"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The Old Town and the Art Nouveau center are walkable. Rīgas satiksme runs trams, trolleybuses and buses; buy tickets in advance (Mobilly app, Narvesen kiosks, machines) because they are cheaper than paying the driver, and register the ticket every time you board.",
+    "tickets": [
+      {
+        "name": "90-minute ticket",
+        "price": 1.5,
+        "currency": "EUR",
+        "notes": "Bought in advance on an e-ticket or in the Mobilly app; register it on each new vehicle. Buying from the driver costs more (EUR 1.81 by bank card on airport bus 22).",
+        "verification": "verified",
+        "sources": [
+          "https://www.liveriga.com/en/17-public-transportation",
+          "https://mobilly.lv/?p=14911"
+        ]
+      },
+      {
+        "name": "24-hour ticket",
+        "price": 5,
+        "currency": "EUR",
+        "notes": "3-day EUR 8, 5-day EUR 10, one month EUR 30.",
+        "verification": "verified",
+        "sources": [
+          "https://www.liveriga.com/en/17-public-transportation",
+          "https://mobilly.lv/?p=14911"
+        ]
+      }
+    ],
+    "passes": [
+      "24-hour EUR 5, 3-day EUR 8, 5-day EUR 10, one month EUR 30",
+      "Riga unified ticket: a Vivi train ride plus 90 minutes on city transport, valid in all five train zones since 26 August 2026 (digital only, via the Vivi app or vivi.lv)",
+      "Riga Pass for museums and transport"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Mobilly (city transport, Vivi train and parking tickets)",
+      "Vivi Latvija (trains)",
+      "Bolt",
+      "Elron and LTG Link (international trains)",
+      "Lux Express"
+    ],
+    "rideshare": [
+      "Bolt",
+      "Forus"
+    ],
+    "bikes_scooters": "Bolt e-scooters and e-bikes are everywhere in the warmer months; the center is flat but Old Town cobbles are rough.",
+    "night_transport": "Public transport runs roughly 5:30am to 11:30pm. Night routes (including N22 to the airport) run hourly-ish from midnight to 4am, mainly at weekends and on holidays; otherwise use Bolt."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town (Vecrīga)",
+      "vibe": "Medieval lanes, church spires, bars and hostels",
+      "stay_here_if": "You want sights and nightlife on the doorstep (noisy at weekends)"
+    },
+    {
+      "name": "Quiet Center and Art Nouveau district",
+      "vibe": "Grand Art Nouveau facades, parks, wine and cocktail bars",
+      "stay_here_if": "You want a calmer, elegant base a short walk from the Old Town"
+    },
+    {
+      "name": "Centrs around Tallinas iela and Briāna iela",
+      "vibe": "Courtyard bars, Tallinn Street Quarter, craft breweries",
+      "stay_here_if": "You want the young local scene and cheaper rents"
+    },
+    {
+      "name": "Maskavas Forštate and Spīķeri",
+      "vibe": "Warehouse creative quarter by the Central Market, old wooden suburb beyond",
+      "stay_here_if": "You want to be near the market and the coach and train stations"
+    },
+    {
+      "name": "Āgenskalns and Ķīpsala (Pārdaugava)",
+      "vibe": "Across the river: wooden houses, Āgenskalns market, skyline views",
+      "stay_here_if": "You want quiet, local and cheap, one tram stop from the Old Town"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Old Town and the House of the Blackheads",
+      "category": "landmark",
+      "why": "UNESCO-listed medieval center around Town Hall Square and a rebuilt guild house with a lavish facade",
+      "price_note": "Free to wander; Blackheads interior paid",
+      "booking": "none",
+      "student_tip": "Join a free walking tour from the Old Town to get the history in two hours"
+    },
+    {
+      "name": "St Peter's Church tower",
+      "category": "viewpoint",
+      "why": "Lift to a viewing gallery over the roofs and the Daugava",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Art Nouveau district (Alberta iela and Elizabetes iela)",
+      "category": "neighborhood",
+      "why": "Around a third of central Riga's buildings are Art Nouveau; Alberta iela is the showpiece street",
+      "price_note": "Free to walk; Riga Art Nouveau Museum paid",
+      "booking": "none"
+    },
+    {
+      "name": "Riga Central Market",
+      "category": "food",
+      "why": "One of Europe's biggest markets, in five former German zeppelin hangars",
+      "price_note": "Free entry",
+      "booking": "none",
+      "student_tip": "Cheapest fresh food and smoked fish in town; the pavilions close earlier on Sundays and Mondays"
+    },
+    {
+      "name": "Freedom Monument and Bastejkalns park",
+      "category": "landmark",
+      "why": "Symbol of Latvian independence, with a canal-side park and the changing of the guard",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Museum of the Occupation of Latvia",
+      "category": "history",
+      "why": "Soviet and Nazi occupations of Latvia, 1940-1991",
+      "price_note": "Check current entry terms; long donation-based",
+      "booking": "none"
+    },
+    {
+      "name": "Corner House (former KGB headquarters)",
+      "category": "history",
+      "why": "Cells and interrogation rooms of the Soviet secret police",
+      "price_note": "Paid guided tours",
+      "booking": "recommended"
+    },
+    {
+      "name": "Latvian National Museum of Art",
+      "category": "museum",
+      "why": "Latvian and Baltic art in a restored 1905 palace",
+      "price_note": "Paid; student reductions",
+      "booking": "none"
+    },
+    {
+      "name": "Riga Cathedral (Doms)",
+      "category": "culture",
+      "why": "The Baltics' largest medieval church, with a famous organ and regular concerts",
+      "price_note": "Paid entry; concerts extra",
+      "booking": "none"
+    },
+    {
+      "name": "Latvian Ethnographic Open-Air Museum",
+      "category": "outdoors",
+      "why": "Historic farmsteads, windmills and churches in pine forest by Lake Jugla",
+      "price_note": "Paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Old Town and Art Nouveau walks",
+    "Free walking tours from the Old Town",
+    "Central Market and Spīķeri quarter",
+    "Bastejkalns and Esplanāde parks",
+    "Sunset over the Old Town from the Vanšu bridge or Ķīpsala riverbank",
+    "Lido buffet lunches"
+  ],
+  "student_discounts": [
+    "ISIC or a university card gets student prices at most museums",
+    "The Riga unified ticket saves a euro when you combine a train with city transport"
+  ],
+  "hidden_gems": [
+    "Kalnciema Quarter wooden courtyards and Saturday market",
+    "Academy of Sciences viewing platform (the 'Stalin's birthday cake')",
+    "Āgenskalns Market",
+    "Miera iela cafes and the Laima chocolate museum",
+    "Mežaparks garden district and the Song Festival stage"
+  ],
+  "day_trips": [
+    {
+      "name": "Jūrmala",
+      "minutes": 30,
+      "mode": "train",
+      "why": "Long sandy Baltic beach and wooden spa villas"
+    },
+    {
+      "name": "Sigulda and the Gauja National Park",
+      "minutes": 75,
+      "mode": "train",
+      "why": "Castles, sandstone caves, a cable car and autumn colours"
+    },
+    {
+      "name": "Cēsis",
+      "minutes": 90,
+      "mode": "train",
+      "why": "Medieval castle ruins and a pretty old town"
+    },
+    {
+      "name": "Ķemeri National Park bog boardwalk",
+      "minutes": 50,
+      "mode": "train",
+      "why": "Raised-bog trail with an observation tower"
+    },
+    {
+      "name": "Rundāle Palace",
+      "minutes": 80,
+      "mode": "car or bus via Bauska",
+      "why": "Baroque palace by the architect of St Petersburg's Winter Palace"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "tallinn",
+    "vilnius",
+    "helsinki",
+    "stockholm",
+    "warsaw",
+    "copenhagen"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pelēkie zirņi (grey peas with bacon)",
+      "Rupjmaize (dark rye bread) and rye-bread dessert (maizes zupa)",
+      "Aukstā zupa (cold pink beetroot soup, summer)",
+      "Smoked fish from the Central Market",
+      "Sklandrausis (carrot and potato tart)",
+      "Riga Black Balsam herbal liqueur",
+      "Kvass and Latvian craft beer"
+    ],
+    "cheap_eats": [
+      "Lido buffet canteens",
+      "Weekday business-lunch menus (pusdienas)",
+      "Central Market food stalls",
+      "Pelmeņi (dumpling) bars"
+    ],
+    "coffee": [
+      "Specialty cafes around Miera iela and the Quiet Center",
+      "Old Town cafes"
+    ],
+    "markets": [
+      "Riga Central Market",
+      "Kalnciema Quarter Saturday market",
+      "Āgenskalns Market",
+      "Christmas market on Dom Square (December)"
+    ],
+    "typical_prices": {
+      "coffee": 3,
+      "beer": 4.5,
+      "cheap_meal": 10,
+      "sit_down_meal": 22,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Old Town",
+        "vibe": "Pubs, cocktail bars and clubs within a few streets; busiest with tourists and stag groups"
+      },
+      {
+        "name": "Tallinn Street Quarter and Briāna Quarter",
+        "vibe": "Courtyard bars, food trucks, a brewery and alternative clubs"
+      },
+      {
+        "name": "Quiet Center",
+        "vibe": "Wine bars and cocktail lounges"
+      },
+      {
+        "name": "Avotu and Vagonu streets",
+        "vibe": "Craft breweries and creative-quarter bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Folkklubs Ala Pagrabs",
+        "type": "folk club and beer cellar",
+        "note": "Old Town cellar with Latvian beers, food and live folk music and dancing"
+      },
+      {
+        "name": "Skyline Bar",
+        "type": "cocktail bar",
+        "note": "26th-floor hotel bar with the classic view over Riga"
+      },
+      {
+        "name": "Labietis",
+        "type": "craft brewery bar",
+        "note": "Brewery tap room in the Briāna Quarter known for unusual Latvian-style beers"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. All three were listed on Riga's official tourism site (liveriga.com) in 2026.",
+    "typical_hours": "Bars to 2-3am at weekends; clubs from about 11pm to 5-6am Friday and Saturday.",
+    "dress_code_note": "Casual in pubs and courtyard bars; smart-casual at Old Town clubs and Skyline Bar. Some clubs refuse large groups of men.",
+    "student_nights": "ESN Riga (Erasmus Student Network) runs parties and trips during term."
+  },
+  "cannabis": {
+    "status": "illegal (first small-amount offence is an administrative fine)",
+    "summary": "See country rules.",
+    "verification": "verified",
+    "source": "https://en.wikipedia.org/wiki/Cannabis_in_Latvia"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18 (shops must check ID for buyers aged 18-25)",
+    "public_drinking": "Shops sell alcohol only 10:00-20:00 Monday to Saturday and 10:00-18:00 on Sunday (since 1 August 2025). Drinking in streets and parks is banned outside licensed terraces and events (background knowledge); police fine offenders.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "May": [
+      "Riga Marathon",
+      "Museum Night (mid-May)"
+    ],
+    "Jun": [
+      "Līgo and Jāņi midsummer festival (23-24 June)"
+    ],
+    "Aug": [
+      "Riga City Festival (Rīgas svētki)"
+    ],
+    "Nov": [
+      "Lāčplēsis Day candles along the castle wall (11 November)",
+      "Staro Rīga light festival",
+      "Independence Day (18 November)"
+    ],
+    "Dec": [
+      "Christmas market on Dom Square",
+      "Christmas tree trail (Riga claims the first decorated tree, 1510)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Aug",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Sep",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "23-24 June",
+        "why": "Midsummer: the city empties to the countryside and many places close"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Cold, grey and very short days"
+      }
+    ],
+    "weather_summary": "Cool Baltic climate: mild summers with long evenings, cold winters with snow and slush."
+  },
+  "costs": {
+    "hostel_bed": [
+      12,
+      28
+    ],
+    "budget_hotel": [
+      45,
+      80
+    ],
+    "mid_hotel": [
+      80,
+      140
+    ],
+    "daily_budget": 45,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 1 per person per night including VAT (EUR 0.89 plus VAT) in tourist accommodation, charged for up to 10 consecutive nights; guests under 18 are exempt. The fee doubles to EUR 2 per night on 1 January 2027 (capped at EUR 17.80 per stay before VAT).",
+      "verification": "verified",
+      "sources": [
+        "https://pip.riga.lv/turisma-nodeva/",
+        "https://www.riga.lv/en/article/riga-municipality-and-tourism-industry-reach-agreement-increasing-tourism-tax-eu2"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe. Bar-bill scams in the Old Town and pickpocketing in crowds are the main risks.",
+    "pickpocket_hotspots": [
+      "Central Market",
+      "Old Town squares and bars",
+      "Central station and coach terminal",
+      "Crowded trams"
+    ],
+    "scams": [
+      "Friendly strangers (often women approaching men) who steer you to a bar or club that charges hundreds of euros for drinks",
+      "Unlicensed taxis at the airport and stations (use Bolt, Forus or the official rank)",
+      "Dynamic currency conversion on card terminals (always pay in EUR)"
+    ],
+    "areas_caution_night": [
+      "Old Town club streets late at weekends, where stag groups gather"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere; carry a little cash for the market.",
+    "tap_water": "Safe; some people filter it for taste.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming applies; prepaid SIMs from LMT, Tele2 and Bite in kiosks.",
+    "closures": "Shops open daily. Many museums close on Mondays; Midsummer (23-24 June) shuts much of the city.",
+    "lgbtq": "Riga is the most open city in Latvia and has a small scene and an annual Pride; the country is more conservative than Western Europe, so public affection can draw stares.",
+    "accessibility": "Old Town cobbles are rough; newer trams are low-floor."
+  },
+  "etiquette": [
+    "Greet with 'Labdien' (good day) when entering shops",
+    "Say 'Priekā' when toasting, with eye contact",
+    "Bring an odd number of flowers as a gift; even numbers are for funerals",
+    "Keep your voice down on public transport"
+  ],
+  "rules_and_fines_2026": [
+    "Register your ticket every time you board a tram, trolleybus or bus; inspectors fine riders without a valid ticket",
+    "Shops sell alcohol only 10:00-20:00 Monday to Saturday and 10:00-18:00 on Sunday since 1 August 2025",
+    "Land crossings into Russia and Belarus are restricted; do not plan overland trips east",
+    "EES biometric registration on first entry to Schengen"
+  ],
+  "whats_new_2026": [
+    "Direct Riga-Tartu-Tallinn train since 12 January 2026",
+    "Riga unified ticket extended to all five Vivi train zones on 26 August 2026",
+    "Tourist fee doubles from EUR 1 to EUR 2 per night on 1 January 2027 (approved in 2026)",
+    "Alcohol excise duty raised in March 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "budget",
+      "architecture",
+      "art-nouveau",
+      "old-town",
+      "christmas-markets",
+      "nightlife"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Central stop on a Tallinn-Riga-Vilnius loop, with coaches and trains both ways. Jūrmala and Sigulda make easy day trips. Tourist fee rises to EUR 2 a night in 2027."
+  },
+  "sources": [
+    {
+      "label": "Live Riga: airport to city center",
+      "url": "https://www.liveriga.com/en/13353-how-to-get-from-riga-airport-to-city-center",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Live Riga: public transport",
+      "url": "https://www.liveriga.com/en/17-public-transportation",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Mobilly: Rīgas satiksme ticket prices",
+      "url": "https://mobilly.lv/?p=14911",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Riga municipal tourist fee",
+      "url": "https://pip.riga.lv/turisma-nodeva/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Riga.lv: tourist fee rising to EUR 2",
+      "url": "https://www.riga.lv/en/article/riga-municipality-and-tourism-industry-reach-agreement-increasing-tourism-tax-eu2",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cannabis in Latvia",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_Latvia",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NordAN: Latvia alcohol policy",
+      "url": "https://www.nordicalcohol.org/latvia",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Live Riga: nightlife in Riga",
+      "url": "https://liveriga.com/en/12557-nightlife-in-riga",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "LV Portāls: Riga unified ticket in all train zones",
+      "url": "https://lvportals.lv/dienaskartiba/393686-rigas-vienota-bilete-ir-pieejamas-visas-piecas-vilcienu-marsrutu-zonas-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ERR News: Elron's Riga rail link",
+      "url": "https://news.err.ee/1610100877/new-riga-rail-link-boosts-elron-s-baltic-passenger-numbers",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Seat 61: Vilnius-Riga-Tallinn by train",
+      "url": "https://www.seat61.com/trains-and-routes/vilnius-riga-tallinn-by-train.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rome2rio: Riga to Vilnius",
+      "url": "https://www.rome2rio.com/s/Riga/Vilnius",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rome2rio: Tallinn to Riga",
+      "url": "https://www.rome2rio.com/s/Tallinn/Riga",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist fee: the estimate charges EUR 1; trips from 1 January 2027 pay EUR 2",
+      "Public-drinking ban and fine",
+      "Occupation Museum entry terms",
+      "Whether Uber operates in Riga",
+      "Night-route schedule outside summer",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "code": "LV",
+  "name": "Latvia",
+  "schengen": true,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "Latvian",
+    "Russian widely spoken in Riga",
+    "English widely spoken by younger people"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Latvia borders Russia and Belarus: since 19 March 2025 its crossings at Terehova and Grebņeva (Russia) and Pāternieki (Belarus) take motor vehicles only, with no pedestrians or bikes. In August 2026 the interior ministry proposed suspending Pāternieki, the only road crossing into Belarus, after its border systems failed. Do not plan any overland trip into Russia or Belarus from Latvia.",
+    "verification": "verified",
+    "sources": [
+      "https://www.themoscowtimes.com/2025/06/10/latvia-restricts-border-crossings-with-russia-and-belarus",
+      "https://www.lrt.lt/en/news-in-english/19/3011074/latvia-proposes-closing-the-belarus-border-to-the-general-public-and-freight-transport"
+    ]
+  },
+  "entry_notes_unverified": "From background knowledge: the 90/180-day Schengen rule and EES registration on first entry apply as in the rest of Schengen. Whether the cabinet approved the August 2026 proposal to suspend Pāternieki, and the current status of the Terehova and Grebņeva crossings with Russia, were not confirmed; check lvrobeza.lv before launch. The US State Department has long rated Russia and Belarus 'Level 4: Do Not Travel' (not re-checked, travel.state.gov blocked automated fetches).",
+  "drinking_age": "18 (buyers aged 18-25 must show ID with every purchase in shops)",
+  "cannabis": {
+    "status": "illegal (first small-amount offence is an administrative fine)",
+    "summary": "Cannabis is illegal for recreational and medical use. Being caught with up to 1 g is an administrative offence punished with a warning or a fine of up to EUR 280; a second offence within a year, larger amounts, growing and selling are crimes, with prison terms of up to 15 years at the top end. A drug record can affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Latvia"
+    ]
+  },
+  "cannabis_note": "Wikipedia's material on Latvia is mostly from around 2016; the 1 g threshold and the EUR 280 maximum fine were not re-checked against the current Administrative Violations Code on likumi.lv.",
+  "emergency": {
+    "general": "112",
+    "police": "110",
+    "ambulance": "113"
+  },
+  "emergency_note": "Police 110 and ambulance 113 are background knowledge; 112 reaches every service.",
+  "plugs": "Type C/F, 230V",
+  "tipping": "Not obligatory. Leave about 10% in sit-down restaurants for good service if no service charge is on the bill; round up in cafes and taxis. (Background knowledge.)",
+  "tap_water": "Safe to drink in Riga, though it can taste of minerals and many locals filter it.",
+  "payments": "Cards and phone payments are accepted almost everywhere in Riga. Riga Airport's bus 22 sells tickets to bank-card payers on board. Keep some cash for the Central Market and small kiosks. Always choose to pay in EUR.",
+  "rideshare_apps": [
+    "Bolt",
+    "Forus"
+  ],
+  "rideshare_note": "From background knowledge: Bolt is the main ride-hailing app in Riga and usually far cheaper than a hailed street taxi. Check whether Uber is operating before relying on it.",
+  "transit_note": "Rīgas satiksme runs Riga's trams, trolleybuses and buses. Vivi runs Latvian trains, and since 26 August 2026 a unified ticket covers Riga public transport and all Vivi train zones. A direct Elron train links Riga with Tartu and Tallinn since January 2026, and an LTG Link train runs Vilnius-Riga.",
+  "transit_sources": "https://lvportals.lv/dienaskartiba/393686-rigas-vienota-bilete-ir-pieejamas-visas-piecas-vilcienu-marsrutu-zonas-2026 https://www.seat61.com/trains-and-routes/vilnius-riga-tallinn-by-train.htm https://www.liveriga.com/en/17-public-transportation",
+  "alcohol_sales": "Since 1 August 2025 shops may sell alcohol only from 10:00 to 20:00 Monday to Saturday and 10:00 to 18:00 on Sunday; bars serving for consumption on the premises are not bound by these hours. Online alcohol orders cannot be delivered or collected until six hours after ordering, and only within the same hours. Excise duty rose in March 2026, with more rises set for 2027 and 2028.",
+  "alcohol_sales_sources": "https://www.nordicalcohol.org/latvia",
+  "accommodation_levy": "Riga charges a municipal tourist fee per person per night (EUR 1 including VAT in 2026, doubling to EUR 2 from 1 January 2027). Other towns, including Jūrmala, set their own fees. See each city record.",
+  "accommodation_levy_sources": "https://pip.riga.lv/turisma-nodeva/ https://www.riga.lv/en/article/riga-municipality-and-tourism-industry-reach-agreement-increasing-tourism-tax-eu2",
+  "cultural_closures": "23-24 June (Līgo and Jāņi, the midsummer festival) is the biggest holiday of the year: Riga empties to the countryside and many shops and restaurants close. 18 November (Independence Day) and Christmas also close much of the country. (Background knowledge.)",
+  "sim": "EU roaming rules apply. LMT, Tele2 and Bite sell prepaid SIMs in kiosks and supermarkets. (Background knowledge.)",
+  "driving_side": "right",
+  "student_cards": "ISIC and university cards get student prices at most museums. Student transport discounts in Riga are for students enrolled in Latvia. (Background knowledge.)",
+  "verification": "knowledge"
+}

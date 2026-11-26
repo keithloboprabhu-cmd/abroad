@@ -1,0 +1,623 @@
+{
+  "id": "vilnius",
+  "name": "Vilnius",
+  "country_code": "LT",
+  "region": "Northern Europe",
+  "lat": 54.6872,
+  "lng": 25.2797,
+  "timezone": "Europe/Vilnius",
+  "currency": "EUR",
+  "languages": [
+    "Lithuanian",
+    "English widely spoken by younger people",
+    "Russian and Polish"
+  ],
+  "tagline": "A baroque old town of church spires and courtyards, a self-declared artists' republic, and some of the lowest prices in the eurozone.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Vilnius University",
+      "Vilnius Gediminas Technical University (VILNIUS TECH)",
+      "ISM University of Management and Economics",
+      "Vilnius Academy of Arts",
+      "Mykolas Romeris University"
+    ],
+    "note": "Few US program centers, but a lively Erasmus scene and English-taught programs; one of the cheapest EU capitals for a semester."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "VNO",
+        "name": "Vilnius International Airport",
+        "km_to_center": 6
+      },
+      {
+        "iata": "KUN",
+        "name": "Kaunas (Ryanair base; about 100 km away, then bus or train)",
+        "km_to_center": 100
+      },
+      {
+        "iata": "RIX",
+        "name": "Riga (Latvia; airBaltic hub, then coach or the LTG Link train)",
+        "km_to_center": 260
+      }
+    ],
+    "main_rail_stations": [
+      "Vilnius railway station (Geležinkelio stotis): LTG Link trains to Kaunas, Trakai, the airport and Riga, with a connection at Valga for Tallinn"
+    ],
+    "intercity_bus": "Vilnius bus station (Autobusų stotis), opposite the railway station: Lux Express, FlixBus and Ecolines run to Riga in about 4 hours several times a day, on to Tallinn, and to Warsaw."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "VNO",
+      "mode": "bus",
+      "route": "Express bus 3G or bus 88 (also 1 to the railway station, 2 to the bus station; night bus 88N 22:30-05:30)",
+      "to": "City center / Europa Square",
+      "minutes": 20,
+      "price": 1.25,
+      "currency": "EUR",
+      "notes": "Tap a contactless bank card on the validator for a 60-minute ticket (EUR 1.25 at full fare since July 2025), or use the m.Ticket app or a JUDU card. 3G runs about every 10 minutes, 88 every 20-30. The tourism office still quotes EUR 1 from the driver, which predates the fare rise.",
+      "verification": "verified",
+      "sources": [
+        "https://judu.lt/en/for-public-transport-passengers/vilnius-airport-by-public-transport/",
+        "https://judu.lt/en/for-public-transport-passengers/bilietu-rusys-ir-kainos",
+        "https://www.lrt.lt/en/news-in-english/19/2504588/vilnius-council-approves-increase-in-public-transport-fares"
+      ]
+    },
+    {
+      "from_iata": "VNO",
+      "mode": "train",
+      "route": "LTG Link airport shuttle train",
+      "to": "Vilnius railway station",
+      "minutes": 7,
+      "price": 0.7,
+      "currency": "EUR",
+      "notes": "About 16 trips a day, so check the timetable at ltglink.lt; tickets online, at the station or on board. Fare as quoted by the city's tourism office; it may have changed.",
+      "verification": "verified",
+      "source": "https://govilnius.lt/planes"
+    },
+    {
+      "from_iata": "VNO",
+      "mode": "taxi",
+      "route": "Official airport taxi rank in front of arrivals (or Bolt)",
+      "to": "Old Town (Cathedral Square)",
+      "minutes": 15,
+      "price": 10,
+      "currency": "EUR",
+      "notes": "About EUR 10 to Cathedral Square at capped metered rates (EUR 1.45 start plus EUR 1.01 per km by day); cards accepted.",
+      "verification": "verified",
+      "source": "https://govilnius.lt/planes"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The Old Town is compact and walkable. JUDU runs buses and trolleybuses (no metro or tram). Tap a contactless bank card on the validator for a 60-minute ticket, or buy 30-minute and day tickets in the m.Ticket app or on a JUDU card.",
+    "tickets": [
+      {
+        "name": "60-minute ticket",
+        "price": 1.25,
+        "currency": "EUR",
+        "notes": "Full fare since 1 July 2025; the only ticket sold by tapping a contactless bank card (one ticket per card per tap). JUDU's own FAQ still shows the old EUR 0.90.",
+        "verification": "verified",
+        "sources": [
+          "https://judu.lt/en/for-public-transport-passengers/bilietu-rusys-ir-kainos",
+          "https://judu.lt/en/contactless-payment-on-public-transport/",
+          "https://www.lrt.lt/en/news-in-english/19/2504588/vilnius-council-approves-increase-in-public-transport-fares"
+        ]
+      },
+      {
+        "name": "30-minute ticket",
+        "price": 1,
+        "currency": "EUR",
+        "notes": "Listed on JUDU's price page; buy in m.Ticket (Lithuanian phone number needed) or on a JUDU card. The council's 2025 fare plan said this ticket would be dropped, so check it still exists.",
+        "verification": "verified",
+        "source": "https://judu.lt/en/for-public-transport-passengers/bilietu-rusys-ir-kainos"
+      },
+      {
+        "name": "1-day ticket (24 hours)",
+        "price": 7.5,
+        "currency": "EUR",
+        "notes": "3-day (72 hours) EUR 13.50; 30-day EUR 38.",
+        "verification": "verified",
+        "sources": [
+          "https://judu.lt/en/for-public-transport-passengers/bilietu-rusys-ir-kainos",
+          "https://www.lrt.lt/en/news-in-english/19/2504588/vilnius-council-approves-increase-in-public-transport-fares"
+        ]
+      }
+    ],
+    "passes": [
+      "1-day EUR 7.50, 3-day EUR 13.50, 30-day EUR 38 on a JUDU card (EUR 1.50) or in the app",
+      "Vilnius Pass for museums (includes free entry to sights such as the Museum of Occupations and Freedom Fights)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "m.Ticket",
+      "JUDU",
+      "Trafi",
+      "Bolt",
+      "LTG Link (trains)"
+    ],
+    "rideshare": [
+      "Bolt",
+      "eTaxi"
+    ],
+    "bikes_scooters": "Bolt and other e-scooters and bikes in the warmer months; regular and electric scooters may be taken on all buses and trolleybuses, and bikes on buses with a bike sticker.",
+    "night_transport": "Night bus 88N links the airport and the center 22:30-05:30; JUDU listed its other night routes (102N, 103N) as suspended. Bolt is the usual way home."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town (Senamiestis)",
+      "vibe": "Baroque churches, courtyards, bars and hostels; one of Europe's largest old towns",
+      "stay_here_if": "You want everything on foot"
+    },
+    {
+      "name": "Užupis",
+      "vibe": "Bohemian 'republic' across the river, galleries and cafes",
+      "stay_here_if": "You want artsy and quiet, five minutes from the Old Town"
+    },
+    {
+      "name": "Naujamiestis",
+      "vibe": "Converted factories, Halės market, station-area bars",
+      "stay_here_if": "You want cheaper rooms near the bus and train stations and the nightlife around Peronas"
+    },
+    {
+      "name": "Paupys",
+      "vibe": "New riverside quarter with a food market in a former factory",
+      "stay_here_if": "You want modern apartments next to Užupis"
+    },
+    {
+      "name": "Žvėrynas",
+      "vibe": "Leafy district of wooden villas by the Neris river and Vingis Park",
+      "stay_here_if": "You want green and residential for a longer stay"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Old Town",
+      "category": "landmark",
+      "why": "UNESCO-listed baroque old town of churches, courtyards and crooked lanes",
+      "price_note": "Free to wander",
+      "booking": "none",
+      "student_tip": "Free walking tours leave from the Town Hall; Literatų Street's plaques are worth a slow look"
+    },
+    {
+      "name": "Cathedral Square and Vilnius Cathedral",
+      "category": "landmark",
+      "why": "Neoclassical cathedral with a freestanding bell tower at the heart of the city",
+      "price_note": "Cathedral free; bell tower and crypts paid",
+      "booking": "none"
+    },
+    {
+      "name": "Gediminas Castle Tower",
+      "category": "viewpoint",
+      "why": "Brick tower on the castle hill with the classic view over the Old Town",
+      "price_note": "Paid; funicular extra",
+      "booking": "none"
+    },
+    {
+      "name": "Palace of the Grand Dukes of Lithuania",
+      "category": "museum",
+      "why": "Reconstructed royal palace with the medieval foundations underneath",
+      "price_note": "Paid; student reductions",
+      "booking": "none"
+    },
+    {
+      "name": "Užupis",
+      "category": "neighborhood",
+      "why": "Self-declared artists' republic with its own constitution posted on a wall in many languages",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "On 1 April the 'republic' stamps passports at its border bridge for Independence Day"
+    },
+    {
+      "name": "Gates of Dawn",
+      "category": "landmark",
+      "why": "The last surviving city gate, with a chapel and revered icon of the Virgin Mary",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Museum of Occupations and Freedom Fights",
+      "category": "history",
+      "why": "Former KGB headquarters with prison cells and the execution chamber",
+      "price_note": "EUR 6; students EUR 3; free with the Vilnius Pass and on some national memorial days. Closed Monday and Tuesday.",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.govilnius.lt/museum-of-occupations-and-freedom-fights"
+    },
+    {
+      "name": "Three Crosses Hill",
+      "category": "viewpoint",
+      "why": "Hilltop monument in Kalnai Park with a sunset view over the Old Town",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "St Anne's Church and the Bernardine Garden",
+      "category": "landmark",
+      "why": "Flamboyant brick Gothic church beside a riverside park",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "MO Museum",
+      "category": "museum",
+      "why": "Modern and contemporary Lithuanian art in a building by Daniel Libeskind",
+      "price_note": "Paid; student reductions",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Old Town and Užupis walks",
+    "Free walking tours from the Town Hall",
+    "Three Crosses Hill and Bernardine Garden",
+    "Street art in Naujamiestis and along Vilniaus street",
+    "Vingis Park and the Neris riverbank",
+    "Weekday lunch deals (dienos pietūs) from about the price of a beer elsewhere"
+  ],
+  "student_discounts": [
+    "ISIC or a university card halves entry at many museums, including the Museum of Occupations and Freedom Fights (EUR 3)",
+    "Vilnius Pass bundles museum entry"
+  ],
+  "hidden_gems": [
+    "Literatų Street's wall of plaques to writers",
+    "Paupys Market food hall",
+    "Bastion of the city wall and its tunnel",
+    "Tymo Market on Thursdays in Užupis",
+    "Pavilniai Regional Park cliffs and trails"
+  ],
+  "day_trips": [
+    {
+      "name": "Trakai",
+      "minutes": 40,
+      "mode": "train or bus",
+      "why": "Island castle on a lake and Karaim kibinai pastries"
+    },
+    {
+      "name": "Kaunas",
+      "minutes": 75,
+      "mode": "train",
+      "why": "Lithuania's second city: interwar modernist architecture and a student scene"
+    },
+    {
+      "name": "Europos Parkas",
+      "minutes": 30,
+      "mode": "car or bus",
+      "why": "Open-air sculpture park near the geographical center of Europe"
+    },
+    {
+      "name": "Kernavė",
+      "minutes": 45,
+      "mode": "car or bus",
+      "why": "UNESCO-listed hill forts above the Neris valley"
+    },
+    {
+      "name": "Hill of Crosses (via Šiauliai)",
+      "minutes": 150,
+      "mode": "train + bus",
+      "why": "Hillside covered in more than 100,000 crosses"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "riga",
+    "tallinn",
+    "warsaw",
+    "krakow",
+    "gdansk",
+    "helsinki"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Cepelinai (potato dumplings with meat and sour cream)",
+      "Šaltibarščiai (cold pink beetroot soup)",
+      "Kibinai (Karaim pastries, best in Trakai)",
+      "Kepta duona (fried garlic rye bread, the classic beer snack)",
+      "Šakotis (spit-baked 'tree cake')",
+      "Lithuanian farmhouse beers (kaimiškas alus)"
+    ],
+    "cheap_eats": [
+      "Weekday lunch menus (dienos pietūs) in cafes and canteens",
+      "Halės Market and Paupys Market food stalls",
+      "Kibinai and cepelinai counters in the Old Town"
+    ],
+    "coffee": [
+      "Specialty roasters in the Old Town and Užupis",
+      "Cafes along Pilies and Vilniaus streets"
+    ],
+    "markets": [
+      "Halės Market (Halės turgus)",
+      "Paupys Market",
+      "Kaziuko Fair (St Casimir's Fair) crafts market in early March",
+      "Christmas market on Cathedral Square (December)"
+    ],
+    "typical_prices": {
+      "coffee": 3,
+      "beer": 4.5,
+      "cheap_meal": 10,
+      "sit_down_meal": 22,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Vilniaus Street",
+        "vibe": "Pubs and budget bars popular with students"
+      },
+      {
+        "name": "Islandijos Street",
+        "vibe": "Cocktail bars and electronic-music nights"
+      },
+      {
+        "name": "Around Vokiečių Street",
+        "vibe": "Beer bars and courtyard venues in the Old Town"
+      },
+      {
+        "name": "Naujamiestis and the station area",
+        "vibe": "Factory venues and the railway-platform bar"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Peronas",
+        "type": "bar and party venue",
+        "note": "On the first platform of Vilnius railway station; regular DJ nights"
+      },
+      {
+        "name": "Šnekutis",
+        "type": "beer bar",
+        "note": "Small local chain known for Lithuanian farmhouse beers; the Šv. Mikalojaus Street bar is in the Old Town"
+      },
+      {
+        "name": "Alchemikas",
+        "type": "cocktail bar",
+        "note": "One of the city's oldest cocktail bars, on Islandijos Street"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. All three are listed in Go Vilnius nightlife guides. Opium, the best-known techno club, announced its closure in January 2026.",
+    "typical_hours": "Bars to 2-3am at weekends; clubs from about 11pm to 5-6am Friday and Saturday.",
+    "dress_code_note": "Casual in bars; smart-casual at clubs. You must be 20 to buy alcohol, so carry your passport or ID.",
+    "student_nights": "ESN Vilnius (Erasmus Student Network) runs parties and trips during term; Vilniaus Street bars run student deals."
+  },
+  "cannabis": {
+    "status": "illegal (possession of any amount is a criminal offence)",
+    "summary": "See country rules.",
+    "verification": "verified",
+    "source": "https://cannigma.com/regulation/cannabis-laws-in-lithuania/"
+  },
+  "alcohol_rules": {
+    "drinking_age": "20",
+    "public_drinking": "Shops sell alcohol only 10:00-20:00 Monday to Saturday and 10:00-15:00 on Sunday. Drinking in streets and parks is banned outside licensed terraces and events (background knowledge); police fine offenders.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Kaziuko Fair (St Casimir's Fair) crafts market (early March)",
+      "Kino Pavasaris film festival (Mar-Apr)"
+    ],
+    "Apr": [
+      "Užupis Independence Day (1 April)"
+    ],
+    "May": [
+      "Street Music Day"
+    ],
+    "Jun": [
+      "Joninės midsummer (24 June)"
+    ],
+    "Sep": [
+      "Vilnius Marathon",
+      "Capital Days city festival"
+    ],
+    "Dec": [
+      "Christmas tree and market on Cathedral Square"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Aug",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Cold, dark and grey; snow and ice on the cobbles"
+      }
+    ],
+    "weather_summary": "Continental: warm summers, cold snowy winters, more extreme than the coast."
+  },
+  "costs": {
+    "hostel_bed": [
+      12,
+      28
+    ],
+    "budget_hotel": [
+      45,
+      80
+    ],
+    "mid_hotel": [
+      80,
+      140
+    ],
+    "daily_budget": 45,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 2 per person per night (guests under 18, pupils and stays of 30 days or more are exempt; charged by the city, not subject to VAT).",
+      "verification": "verified",
+      "sources": [
+        "https://www.govilnius.lt/city-tax",
+        "https://news.err.ee/1610077159/parnu-and-local-governments-support-tourist-tax-but-tallinn-against"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe. Petty theft and nightlife overcharging are the main risks; flights can be disrupted by balloon incursions from Belarus.",
+    "pickpocket_hotspots": [
+      "Old Town main streets (Pilies, Didžioji)",
+      "Halės Market",
+      "Railway and bus stations",
+      "Crowded buses"
+    ],
+    "scams": [
+      "Bar or strip-club invitations from strangers that end with an inflated bill",
+      "Unlicensed taxis (use Bolt or the official airport rank)",
+      "Dynamic currency conversion on card terminals (always pay in EUR)"
+    ],
+    "areas_caution_night": [
+      "Station area late at night; stay on lit streets"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere; contactless works on buses.",
+    "tap_water": "Safe.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming applies; prepaid SIMs (Labas, Pildyk, Ežys) at Narvesen kiosks, including at the airport.",
+    "closures": "Shops open daily but alcohol sales stop at 15:00 on Sundays; many museums close on Mondays (some also Tuesdays).",
+    "lgbtq": "Vilnius is the most open city in Lithuania, with Baltic Pride held here in rotation; same-sex unions had no full legal recognition as of this research (background knowledge), and the country is more conservative than Western Europe.",
+    "accessibility": "Old Town cobbles and hills; newer buses are low-floor."
+  },
+  "etiquette": [
+    "Greet with 'Laba diena' when entering shops",
+    "Say 'Į sveikatą' when toasting, with eye contact",
+    "Bring an odd number of flowers as a gift; even numbers are for funerals",
+    "Basketball is close to a religion; a game night in a bar is a good way to meet locals"
+  ],
+  "rules_and_fines_2026": [
+    "Minimum age to buy or drink alcohol is 20; shops stop selling at 20:00 (15:00 on Sundays)",
+    "Validate a ticket or tap your card on every bus; inspectors fine riders without a valid ticket",
+    "Land crossings into Belarus and Russia are restricted; do not plan overland trips east",
+    "EES biometric registration on first entry to Schengen"
+  ],
+  "whats_new_2026": [
+    "Booking.com collects the Vilnius city tax itself on bookings made since 15 June 2026",
+    "Opium, the city's best-known club for 16 years, announced its closure in January 2026",
+    "Smuggling balloons from Belarus forced repeated night closures of Vilnius Airport in October-December 2025; check flight status if travel is disrupted",
+    "Public transport fares rose on 1 July 2025 (60-minute ticket EUR 1.25)"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "budget",
+      "old-town",
+      "baroque",
+      "history",
+      "street-art",
+      "christmas-markets"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Southern end of a Vilnius-Riga-Tallinn loop; easy add-on to Warsaw by coach. Trakai is the must-do day trip. Cheapest of the three Baltic capitals."
+  },
+  "sources": [
+    {
+      "label": "JUDU: ticket types and prices",
+      "url": "https://judu.lt/en/for-public-transport-passengers/bilietu-rusys-ir-kainos",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "JUDU: contactless payment",
+      "url": "https://judu.lt/en/contactless-payment-on-public-transport/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "JUDU: Vilnius Airport by public transport",
+      "url": "https://judu.lt/en/for-public-transport-passengers/vilnius-airport-by-public-transport/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "LRT: Vilnius council approves fare increase (March 2025)",
+      "url": "https://www.lrt.lt/en/news-in-english/19/2504588/vilnius-council-approves-increase-in-public-transport-fares",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Go Vilnius: arriving by plane",
+      "url": "https://govilnius.lt/planes",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Go Vilnius: city tax",
+      "url": "https://www.govilnius.lt/city-tax",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ERR News: Baltic tourist taxes (July 2026)",
+      "url": "https://news.err.ee/1610077159/parnu-and-local-governments-support-tourist-tax-but-tallinn-against",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Go Vilnius: Museum of Occupations and Freedom Fights",
+      "url": "https://www.govilnius.lt/museum-of-occupations-and-freedom-fights",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cannigma: cannabis laws in Lithuania (reviewed September 2026)",
+      "url": "https://cannigma.com/regulation/cannabis-laws-in-lithuania/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NordAN: Lithuania alcohol policy",
+      "url": "https://nordicalcohol.org/lithuania",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Go Vilnius: the nightlife triangle",
+      "url": "https://www.govilnius.lt/the-nightlife-triangle-of-vilnius",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Go Vilnius: Naujamiestis and Stotis nightlife",
+      "url": "https://www.govilnius.lt/naujamiestis-stotis-nightlife",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "LRT: Opium club closing (January 2026)",
+      "url": "https://www.lrt.lt/naujienos/verslas/4/2804377/uzdaromas-legendinis-vilniaus-klubas-opium",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "LRT: Vilnius Airport closures over balloons (December 2025)",
+      "url": "https://www.lrt.lt/en/news-in-english/19/2765069/vilnius-airport-resumes-operations-after-3-overnight-halts-delays-possible",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Seat 61: Vilnius-Riga-Tallinn by train",
+      "url": "https://www.seat61.com/trains-and-routes/vilnius-riga-tallinn-by-train.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rome2rio: Riga to Vilnius",
+      "url": "https://www.rome2rio.com/s/Riga/Vilnius",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Whether the 30-minute ticket still exists (JUDU price page lists EUR 1; the 2025 fare plan dropped it)",
+      "Airport train fare (tourism-office figure may predate fare changes)",
+      "Public-drinking ban and fine",
+      "Same-sex partnership law status",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

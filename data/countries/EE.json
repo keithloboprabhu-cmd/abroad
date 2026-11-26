@@ -1,0 +1,58 @@
+{
+  "code": "EE",
+  "name": "Estonia",
+  "schengen": true,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "Estonian",
+    "Russian widely spoken in Tallinn and the north-east",
+    "English widely spoken by younger people"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Estonia is on the EU's external border with Russia: the government announced in November 2026 that it would close its three road crossings (Narva, Koidula and Luhamaa) from 1 December 2026, after a sabotage plot it blamed on Russian military intelligence. Since 24 February 2026 Koidula and Luhamaa had already been shut at night (open 07:00-19:00 only). Do not plan any overland trip into Russia from Estonia.",
+    "verification": "verified",
+    "sources": [
+      "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker",
+      "https://meduza.io/en/feature/2026/11/16/estonia-is-closing-its-border-with-russia-after-an-alleged-sabotage-attempt-and-preparing-to-move-government-services-to-the-cloud-in-case-of-invasion",
+      "https://www.emta.ee/en/news/estonia-closes-night-time-traffic-luhamaa-and-koidula-road-border-crossings-three-months"
+    ]
+  },
+  "entry_notes_unverified": "From background knowledge: the 90/180-day Schengen rule and EES registration on first entry apply as in the rest of Schengen. At the time of the November 2026 reports the cabinet still had to confirm the 1 December closure and had not decided whether it would be temporary or indefinite; re-check before launch. The US State Department has long rated Russia and Belarus 'Level 4: Do Not Travel' (not re-checked, travel.state.gov blocked automated fetches).",
+  "drinking_age": "18 (buying and being served; shops may ask anyone who looks young for ID)",
+  "cannabis": {
+    "status": "illegal (small personal amounts are a misdemeanour)",
+    "summary": "Recreational cannabis is illegal. Holding up to 7.5 g for personal use is treated as a misdemeanour and punished with a fine; larger amounts, growing and any selling or sharing are crimes carrying prison sentences of up to 5 years. CBD products with no psychoactive effect are sold legally to adults. A drug record can affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Estonia"
+    ]
+  },
+  "cannabis_note": "Wikipedia gives the 7.5 g threshold but no fine amount; the size of the misdemeanour fine was not confirmed against the Narcotic Drugs and Psychotropic Substances Act.",
+  "emergency": {
+    "general": "112",
+    "police": "112",
+    "ambulance_and_fire": "112"
+  },
+  "plugs": "Type C/F, 230V",
+  "tipping": "Not obligatory. About 10% for good table service in restaurants is common; nothing is expected at bar counters or in cafes where you order at the till.",
+  "tap_water": "Safe to drink in Tallinn.",
+  "payments": "One of Europe's most digital countries: cards and phone payments work almost everywhere, including market stalls and every bus and tram in Tallinn. Carry a little cash only for small rural kiosks. Always choose to pay in EUR when a terminal offers dollars.",
+  "rideshare_apps": [
+    "Bolt",
+    "Uber",
+    "Forus Taxi"
+  ],
+  "rideshare_note": "Bolt was founded in Tallinn and is the default ride-hailing app; Bolt, Uber and Forus are Tallinn Airport's official taxi partners. Taxi fares are not regulated by law in Estonia, so check the price in the app or agree it before you get into a street taxi.",
+  "rideshare_sources": "https://airport.ee/taxi/",
+  "transit_note": "Tallinn residents ride city public transport free; visitors pay by tapping a contactless bank card or with a Ühiskaart. Trains are run by Elron; Lux Express and other coaches link Tallinn with Tartu, Riga and Vilnius. A direct Elron train between Tallinn, Tartu and Riga has run since 12 January 2026.",
+  "alcohol_sales": "Shops may sell alcohol only from 10:00 to 22:00 nationwide; bars and restaurants keep their own hours. Local councils can add restrictions in defined places. Excise duty on alcohol rose by 10% in January 2026, with further 5% rises legislated for 2027 and 2028.",
+  "alcohol_sales_sources": "https://nordicalcohol.org/estonia https://www.nordicalcohol.org/estonia-availability",
+  "accommodation_levy": "No overnight tourist tax in Estonia as of November 2026. Local councils cannot levy one without a change to national law; Pärnu and the association of municipalities want the right, but Tallinn's city government opposed it in July 2026 and the economy ministry said a tourist tax was not on its agenda.",
+  "accommodation_levy_sources": "https://news.err.ee/1610077159/parnu-and-local-governments-support-tourist-tax-but-tallinn-against",
+  "cultural_closures": "Shops open seven days a week. 23-24 June (Midsummer: Võidupüha and Jaanipäev) is the biggest holiday of the year and many businesses close; 24 February (Independence Day) and Christmas also shut much of the country. (Background knowledge.)",
+  "sim": "EU roaming rules apply, so an Estonian SIM or EU eSIM works across Schengen trips. Telia, Elisa and Tele2 sell prepaid SIMs (Smart, Diil and Simpel brands) in supermarkets and kiosks.",
+  "driving_side": "right",
+  "student_cards": "ISIC and university cards get student prices at most museums. Tallinn's city transport discounts apply to students enrolled in Estonia, not to visiting ISIC holders. (Background knowledge.)",
+  "verification": "knowledge"
+}

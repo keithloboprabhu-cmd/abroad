@@ -1,0 +1,598 @@
+{
+  "id": "tallinn",
+  "name": "Tallinn",
+  "country_code": "EE",
+  "region": "Northern Europe",
+  "lat": 59.437,
+  "lng": 24.7536,
+  "timezone": "Europe/Tallinn",
+  "currency": "EUR",
+  "languages": [
+    "Estonian",
+    "Russian",
+    "English widely spoken"
+  ],
+  "tagline": "A walled medieval old town, a start-up capital's creative quarters, and Helsinki two hours away by ferry.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Tallinn University",
+      "Tallinn University of Technology (TalTech)",
+      "Estonian Academy of Arts",
+      "Estonian Academy of Music and Theatre"
+    ],
+    "note": "Few US program centers, but a growing Erasmus and tech-focused exchange scene; the digital-government angle attracts business and computer-science students."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "TLL",
+        "name": "Tallinn Lennart Meri Airport",
+        "km_to_center": 4
+      },
+      {
+        "iata": "HEL",
+        "name": "Helsinki-Vantaa (Finland; far more long-haul routes, then the ferry across the Gulf of Finland)",
+        "km_to_center": 100
+      },
+      {
+        "iata": "RIX",
+        "name": "Riga International (Latvia; airBaltic hub, then coach or train north)",
+        "km_to_center": 280
+      }
+    ],
+    "main_rail_stations": [
+      "Balti jaam (Elron trains to Tartu, Narva and Pärnu; direct Tallinn-Tartu-Riga train since January 2026, and Valga connections for Riga and Vilnius)"
+    ],
+    "intercity_bus": "Tallinn Bus Station (Autobussijaam) on Lastekodu: Lux Express, FlixBus and Ecolines run to Riga in roughly 4-4.5 hours several times a day, and on to Vilnius. Ferries to Helsinki (Tallink, Viking Line, Eckerö Line) leave from the Old Harbour (Vanasadam) and D-Terminal; Tallink also sails overnight to Stockholm."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "TLL",
+      "mode": "tram",
+      "route": "Tram T4 (to Tondi via the center) or tram T2 (to the Old Harbour and Kopli)",
+      "to": "Hobujaama / Viru Keskus, or Vanasadam for the Helsinki ferries",
+      "minutes": 20,
+      "price": 2,
+      "currency": "EUR",
+      "notes": "Tap a contactless bank card on the validator for a 1-hour ticket; no cash. Trams leave from the public transport center under the terminal. Journey time is from travel guides, not the operator's page (roughly 15-20 minutes to the center). Bus 2 to the center also stops on Tartu maantee by the parking house.",
+      "verification": "verified",
+      "sources": [
+        "https://airport.ee/public-transport/",
+        "https://www.visittallinn.ee/eng/visitor/plan/transport/public-transport"
+      ]
+    },
+    {
+      "from_iata": "TLL",
+      "mode": "taxi or ride-hailing",
+      "route": "Bolt, Uber or Forus from the rank in front of the terminal",
+      "to": "Old Town or your address",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The airport is only about 4 km from the center, so app rides are short. Taxi fares are not regulated in Estonia: use the airport's partner companies (Bolt, Uber, Forus) or agree the price before setting off. No official fare is published.",
+      "verification": "verified",
+      "source": "https://airport.ee/taxi/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The Old Town and most sights are walkable. Trams, buses and trolleybuses run by TLT share one ticket system; residents ride free, visitors pay. Tap a contactless bank card on the validator each time you board: each tap is a 1-hour ticket, and taps in one day stop at the price of a day ticket.",
+    "tickets": [
+      {
+        "name": "1-hour ticket (contactless bank card, QR or Ühiskaart)",
+        "price": 2,
+        "currency": "EUR",
+        "notes": "Unlimited transfers for 60 minutes; validate on every boarding, including transfers. Enough taps in one day turn into a 1-day ticket (EUR 5.50).",
+        "verification": "verified",
+        "source": "https://www.visittallinn.ee/eng/visitor/plan/transport/public-transport"
+      },
+      {
+        "name": "1-day ticket",
+        "price": 5.5,
+        "currency": "EUR",
+        "notes": "3-day EUR 9, 5-day EUR 11, 30-day EUR 30. Day tickets need a Ühiskaart (sold at R-Kiosk, including in airport arrivals).",
+        "verification": "verified",
+        "sources": [
+          "https://www.visittallinn.ee/eng/visitor/plan/transport/public-transport",
+          "https://airport.ee/public-transport/"
+        ]
+      }
+    ],
+    "passes": [
+      "1-day EUR 5.50, 3-day EUR 9, 5-day EUR 11 and 30-day EUR 30 on a Ühiskaart",
+      "Tallinn Card (free transport plus museum entry) for a sightseeing-heavy stay"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Bolt",
+      "Tallinn public transport timetables (transport.tallinn.ee)",
+      "Elron",
+      "Lux Express",
+      "Tallink and Viking Line (Helsinki ferries)"
+    ],
+    "rideshare": [
+      "Bolt",
+      "Uber",
+      "Forus Taxi"
+    ],
+    "bikes_scooters": "Bolt runs e-scooters and e-bikes across the city in the warmer months; the Old Town's cobbles make walking easier than riding there.",
+    "night_transport": "Night buses on Friday and Saturday nights only, every 30 minutes from about 00:30 to 03:30. On other nights Bolt is the fallback after the last trams."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town (Vanalinn)",
+      "vibe": "Medieval walls, towers and cobbled lanes; pubs and restaurants",
+      "stay_here_if": "You want to walk out into the postcard (busy with cruise groups in summer)"
+    },
+    {
+      "name": "Kalamaja",
+      "vibe": "Wooden houses, cafes, Balti Jaam market, seaside promenade",
+      "stay_here_if": "You want a local, laid-back base ten minutes from the Old Town"
+    },
+    {
+      "name": "Telliskivi and Põhja-Tallinn",
+      "vibe": "Former factories turned bars, street food, galleries and Fotografiska",
+      "stay_here_if": "You want nightlife and the creative scene on your doorstep"
+    },
+    {
+      "name": "City Center and Rotermann Quarter",
+      "vibe": "Modern blocks, restored industrial buildings, the ferry terminals and malls",
+      "stay_here_if": "You want easy tram links, the harbour and budget hotels"
+    },
+    {
+      "name": "Kadriorg",
+      "vibe": "Leafy park, palace, KUMU and the seafront",
+      "stay_here_if": "You want quiet and green, a short tram ride from the center"
+    },
+    {
+      "name": "Uus Maailm",
+      "vibe": "Small residential district of wooden houses south of the center",
+      "stay_here_if": "You want cheaper apartments within walking distance of everything"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Old Town and Town Hall Square",
+      "category": "landmark",
+      "why": "One of Europe's best-preserved medieval walled towns (UNESCO World Heritage), with a Gothic town hall",
+      "price_note": "Free to wander; town hall tower paid and seasonal",
+      "booking": "none",
+      "student_tip": "Go early morning or after 6pm to dodge cruise-ship crowds in summer"
+    },
+    {
+      "name": "Toompea Hill and its viewing platforms",
+      "category": "viewpoint",
+      "why": "Upper town with the Kohtuotsa and Patkuli platforms looking over red roofs to the sea",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Patkuli has the quieter view; come at sunset"
+    },
+    {
+      "name": "Alexander Nevsky Cathedral",
+      "category": "landmark",
+      "why": "Onion-domed Russian Orthodox cathedral facing the Estonian parliament",
+      "price_note": "Free; dress modestly and no photos inside",
+      "booking": "none"
+    },
+    {
+      "name": "St Olaf's Church tower",
+      "category": "viewpoint",
+      "why": "Narrow climb up a church once among the tallest buildings in the world",
+      "price_note": "Paid; tower open in the warmer months only",
+      "booking": "none"
+    },
+    {
+      "name": "Kadriorg Park, Palace and KUMU",
+      "category": "museum",
+      "why": "Peter the Great's baroque palace in a seaside park, plus KUMU, Estonia's national art museum",
+      "price_note": "Park free; palace and KUMU paid with student reductions",
+      "booking": "none"
+    },
+    {
+      "name": "Seaplane Harbour (Lennusadam)",
+      "category": "museum",
+      "why": "Maritime museum in vast concrete seaplane hangars, with a walk-through submarine and an icebreaker",
+      "price_note": "Paid; student reductions",
+      "booking": "none"
+    },
+    {
+      "name": "Telliskivi Creative City and Fotografiska Tallinn",
+      "category": "neighborhood",
+      "why": "Factory complex of studios, bars, street art and a photography museum with a rooftop restaurant",
+      "price_note": "Free to wander; Fotografiska paid",
+      "booking": "none"
+    },
+    {
+      "name": "Kalamaja and Balti Jaam Market",
+      "category": "food",
+      "why": "Wooden-house district and a market hall with food stalls, vintage and Soviet-era bric-a-brac",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Kiek in de Kök and the Bastion Tunnels",
+      "category": "history",
+      "why": "Artillery tower museum and tunnels under the old fortifications",
+      "price_note": "Paid; tunnels by timed tour",
+      "booking": "recommended"
+    },
+    {
+      "name": "Estonian Open Air Museum (Rocca al Mare)",
+      "category": "culture",
+      "why": "Forest park of historic farmhouses, windmills and a village tavern by the sea",
+      "price_note": "Paid; cheaper in winter",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Old Town walls and lanes, Toompea viewing platforms",
+    "Free walking tours from the Old Town",
+    "Kalamaja seaside promenade to the Seaplane Harbour",
+    "Telliskivi street art and weekend flea market",
+    "Kadriorg Park and Pirita beach",
+    "Linnahall, the Soviet-era concert hall, for a free harbour view from its roof"
+  ],
+  "student_discounts": [
+    "ISIC or a university card gets student prices at KUMU, the Seaplane Harbour and most museums",
+    "Tallinn Card can pay off on a museum-heavy day (includes public transport)"
+  ],
+  "hidden_gems": [
+    "Patkuli viewing platform at dusk",
+    "Kadriorg's Japanese Garden",
+    "Nõmme's pine-forest villas and market",
+    "Pirita Convent ruins",
+    "Noblessner harbour district"
+  ],
+  "day_trips": [
+    {
+      "name": "Helsinki",
+      "minutes": 120,
+      "mode": "ferry",
+      "why": "Another capital for the day; frequent sailings from the Old Harbour"
+    },
+    {
+      "name": "Lahemaa National Park",
+      "minutes": 60,
+      "mode": "car or guided tour",
+      "why": "Bog boardwalks, manor houses and fishing villages on the north coast"
+    },
+    {
+      "name": "Tartu",
+      "minutes": 120,
+      "mode": "train",
+      "why": "Estonia's university town, 2024 European Capital of Culture"
+    },
+    {
+      "name": "Pärnu",
+      "minutes": 120,
+      "mode": "bus",
+      "why": "Estonia's summer beach resort"
+    },
+    {
+      "name": "Haapsalu",
+      "minutes": 100,
+      "mode": "bus",
+      "why": "Seaside town with a bishop's castle and wooden villas"
+    },
+    {
+      "name": "Keila-Joa waterfall",
+      "minutes": 45,
+      "mode": "bus",
+      "why": "Waterfall and manor park, plus nearby limestone cliffs"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "helsinki",
+    "riga",
+    "stockholm",
+    "vilnius",
+    "copenhagen"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Black rye bread (leib)",
+      "Kiluvõileib (sprat sandwich on rye)",
+      "Verivorst and mulgikapsad (blood sausage and sauerkraut, a Christmas classic)",
+      "Seljanka soup",
+      "Kama (roasted-grain flour mixed into kefir)",
+      "Vana Tallinn liqueur",
+      "Estonian craft beer (Põhjala and others)"
+    ],
+    "cheap_eats": [
+      "Weekday lunch deals (päevapakkumine) in cafes and canteens",
+      "Balti Jaam Market food stalls",
+      "Telliskivi street food",
+      "Kompressor pancakes in the Old Town"
+    ],
+    "coffee": [
+      "Specialty cafes in Kalamaja and Telliskivi",
+      "Old Town historic cafes such as Maiasmokk"
+    ],
+    "markets": [
+      "Balti Jaam Market (Balti jaama turg)",
+      "Telliskivi weekend flea market",
+      "Christmas market on Town Hall Square (late November to early January)"
+    ],
+    "typical_prices": {
+      "coffee": 3.5,
+      "beer": 6,
+      "cheap_meal": 12,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Old Town",
+        "vibe": "Pubs, cocktail bars and most of the clubs; busiest with stag groups and tourists"
+      },
+      {
+        "name": "Telliskivi",
+        "vibe": "Craft beer, alternative bars and DJ nights in former factories"
+      },
+      {
+        "name": "Kalamaja and Noblessner",
+        "vibe": "Brewery taprooms and neighbourhood bars"
+      },
+      {
+        "name": "Rotermann Quarter",
+        "vibe": "Cocktail bars in restored industrial buildings"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Hell Hunt",
+        "type": "pub",
+        "note": "Old Town pub running since the 1990s; cheap house beers and pub food"
+      },
+      {
+        "name": "Club Hollywood",
+        "type": "club",
+        "note": "Long-running mainstream club on the edge of the Old Town"
+      },
+      {
+        "name": "Philly Joe's Jazz Club",
+        "type": "jazz club",
+        "note": "Live jazz most nights"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. All three were listed by Visit Estonia's nightlife page (updated 22 October 2026).",
+    "typical_hours": "Bars to 1-2am on weekdays; clubs open on Friday and Saturday from about 11pm to 4-5am.",
+    "dress_code_note": "Casual in pubs and Telliskivi; smarter at Old Town clubs, which may turn away big groups of men.",
+    "student_nights": "ESN Tallinn (Erasmus Student Network) runs parties and trips during term."
+  },
+  "cannabis": {
+    "status": "illegal (small personal amounts are a misdemeanour)",
+    "summary": "See country rules.",
+    "verification": "verified",
+    "source": "https://en.wikipedia.org/wiki/Cannabis_in_Estonia"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Shops sell alcohol only from 10:00 to 22:00. Drinking in streets, parks and other public places is banned except at licensed outdoor events and terraces (background knowledge); police fine offenders.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Independence Day (24 February) parade and celebrations"
+    ],
+    "Apr": [
+      "Tallinn Music Week showcase festival (spring; check dates)"
+    ],
+    "Jun": [
+      "Old Town Days",
+      "Midsummer (Jaanipäev, 23-24 June) bonfires"
+    ],
+    "Jul": [
+      "Õllesummer beer and music festival"
+    ],
+    "Aug": [
+      "Birgitta Festival at Pirita Convent"
+    ],
+    "Nov": [
+      "Black Nights Film Festival (PÖFF)",
+      "Christmas market opens on Town Hall Square (late November)"
+    ],
+    "Dec": [
+      "Christmas market on Town Hall Square"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Aug",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Sep"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Aug",
+        "why": "Cruise ships fill the Old Town by day (go early or late); prices peak"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "About six hours of daylight in midwinter, cold and often slushy"
+      }
+    ],
+    "weather_summary": "Cool Baltic climate: mild summers with long white nights, cold dark winters with snow and ice."
+  },
+  "costs": {
+    "hostel_bed": [
+      18,
+      35
+    ],
+    "budget_hotel": [
+      55,
+      95
+    ],
+    "mid_hotel": [
+      95,
+      160
+    ],
+    "daily_budget": 55,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Tallinn as of this research. Estonian law does not let councils charge one, and in July 2026 Tallinn's city government said it opposed the idea.",
+      "verification": "verified",
+      "source": "https://news.err.ee/1610077159/parnu-and-local-governments-support-tourist-tax-but-tallinn-against"
+    }
+  },
+  "safety": {
+    "overall": "Very safe. Petty theft in tourist crowds and bar-bill scams are the main risks.",
+    "pickpocket_hotspots": [
+      "Town Hall Square and Viru Street",
+      "Old Harbour ferry terminals",
+      "Trams to and from the airport and harbour"
+    ],
+    "scams": [
+      "Strangers who invite you to a bar or strip club that then presents a huge bill",
+      "Unlicensed street taxis with inflated fares (fares are unregulated; use Bolt, Uber or Forus)",
+      "Dynamic currency conversion on card terminals (always pay in EUR)"
+    ],
+    "areas_caution_night": [
+      "Old Town club streets late at weekends, where drunk stag groups gather"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and phones work almost everywhere, including trams; cash is rarely needed.",
+    "tap_water": "Safe.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming applies; prepaid SIMs from Telia, Elisa and Tele2 brands in kiosks.",
+    "closures": "Shops open daily. Many museums close on Mondays; Midsummer (23-24 June) shuts much of the city.",
+    "lgbtq": "Generally friendly in Tallinn; Estonia legalised same-sex marriage from 1 January 2024. Baltic Pride rotates between Tallinn, Riga and Vilnius.",
+    "accessibility": "Old Town cobbles and steep Toompea streets are hard going; newer trams are low-floor."
+  },
+  "etiquette": [
+    "Estonians value personal space and quiet; small talk with strangers is rare",
+    "Say 'Terviseks' with eye contact when toasting",
+    "Take shoes off when entering someone's home",
+    "Sauna is a social ritual: follow the host's lead on towels and cold plunges"
+  ],
+  "rules_and_fines_2026": [
+    "Validate a ticket (or tap your card) every time you board, including on transfers; inspectors check and fine on the spot",
+    "Shops sell alcohol only 10:00-22:00 nationwide",
+    "Estonia's road crossings with Russia close from 1 December 2026; do not plan overland trips east",
+    "EES biometric registration on first entry to Schengen"
+  ],
+  "whats_new_2026": [
+    "Direct Tallinn-Tartu-Riga train since 12 January 2026 (about six hours), alongside the Valga connections",
+    "Koidula and Luhamaa border crossings with Russia shut at night from 24 February 2026; government announced all three road crossings close from 1 December 2026",
+    "Alcohol excise duty up 10% in January 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "medieval",
+      "old-town",
+      "christmas-markets",
+      "ferry",
+      "craft-beer",
+      "digital-nomad"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Pair with Helsinki by ferry, or run a Tallinn-Riga-Vilnius loop by coach or train. December Christmas market boosts appeal; very short days Nov-Feb."
+  },
+  "sources": [
+    {
+      "label": "Tallinn Airport: public transport",
+      "url": "https://airport.ee/public-transport/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Tallinn Airport: taxi",
+      "url": "https://airport.ee/taxi/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Tallinn: public transport tickets",
+      "url": "https://www.visittallinn.ee/eng/visitor/plan/transport/public-transport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ERR News: Tallinn against tourist tax (July 2026)",
+      "url": "https://news.err.ee/1610077159/parnu-and-local-governments-support-tourist-tax-but-tallinn-against",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cannabis in Estonia",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_Estonia",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NordAN: Estonia alcohol availability",
+      "url": "https://nordicalcohol.org/estonia",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Estonia: Tallinn nightlife",
+      "url": "https://visitestonia.com/en/what-to-do/top-spots-for-enjoying-tallinns-nightlife",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hell Hunt pub",
+      "url": "https://www.hellhunt.ee/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ERR News: Elron's Riga rail link passenger numbers",
+      "url": "https://news.err.ee/1610100877/new-riga-rail-link-boosts-elron-s-baltic-passenger-numbers",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Seat 61: Vilnius-Riga-Tallinn by train",
+      "url": "https://www.seat61.com/trains-and-routes/vilnius-riga-tallinn-by-train.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rome2rio: Tallinn to Riga buses and trains",
+      "url": "https://www.rome2rio.com/s/Tallinn/Riga",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Estonian Tax and Customs Board: night closure of Luhamaa and Koidula",
+      "url": "https://www.emta.ee/en/news/estonia-closes-night-time-traffic-luhamaa-and-koidula-road-border-crossings-three-months",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Al Jazeera: Estonia to close Russia border crossings",
+      "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Meduza: Estonia closing border from 1 December",
+      "url": "https://meduza.io/en/feature/2026/11/16/estonia-is-closing-its-border-with-russia-after-an-alleged-sabotage-attempt-and-preparing-to-move-government-services-to-the-cloud-in-case-of-invasion",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport tram journey time (from travel guides, not the operator)",
+      "Public-drinking ban and fine",
+      "Cabinet confirmation and duration of the 1 December 2026 Russia border closure",
+      "Event dates (Tallinn Music Week, Õllesummer, Black Nights)",
+      "venue list"
+    ]
+  }
+}
