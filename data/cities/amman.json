@@ -1,0 +1,597 @@
+{
+  "id": "amman",
+  "name": "Amman",
+  "country_code": "JO",
+  "region": "Middle East",
+  "lat": 31.9454,
+  "lng": 35.9284,
+  "timezone": "Asia/Amman",
+  "currency": "JOD",
+  "languages": [
+    "Arabic",
+    "English widely spoken in west Amman and at tourist sites"
+  ],
+  "tagline": "A hilly, easygoing Arab capital of Roman ruins, falafel and rooftop sunsets, and the base for Petra, Wadi Rum and the Dead Sea.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Jordan",
+      "CIEE Amman",
+      "SIT Jordan",
+      "Qasid Arabic Institute",
+      "AMIDEAST Amman"
+    ],
+    "note": "One of the main places for US students to study Arabic and Middle East politics. Many universities restrict study in countries at US advisory Level 3, as Jordan is from October 2026, so check your home school's policy first."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "AMM",
+        "name": "Queen Alia International (Royal Jordanian hub; budget airlines too)",
+        "km_to_center": 35
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "No passenger trains. JETT coaches leave from their own terminals at Abdali and the 7th Circle (both open 6am to 9pm) and Tabarbour; minibuses north (Jerash, Irbid) use the North Bus Station at Tabarbour, and south (Madaba, Karak, Petra) the South Bus Station at Wehdat."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "AMM",
+      "mode": "airport bus",
+      "route": "Sariyah Airport Express",
+      "to": "Tabarbour (North Bus Station), with stops along the circles on some runs",
+      "minutes": 50,
+      "price": 3.5,
+      "currency": "JOD",
+      "notes": "Every 30 minutes, reported to run around the clock, less often on Fridays. Sources disagree: other 2026 guides give JOD 3.30 and one older page JOD 2.50, and they differ on whether the bus ends at the 7th Circle or Tabarbour; you will still need a taxi or Careem from the drop-off.",
+      "verification": "verified",
+      "source": "https://airconnect.live/en/airports/amman-airport-transport-guide"
+    },
+    {
+      "from_iata": "AMM",
+      "mode": "taxi",
+      "route": "Airport taxi at a fixed fare",
+      "to": "Central Amman",
+      "minutes": 40,
+      "price": 22,
+      "currency": "JOD",
+      "notes": "JOD 22 by day and JOD 24 at night per a July 2026 guide; take the official rank and confirm the price first.",
+      "verification": "verified",
+      "source": "https://airconnect.live/en/airports/amman-airport-transport-guide"
+    },
+    {
+      "from_iata": "AMM",
+      "mode": "ride-hailing",
+      "route": "Careem or Uber",
+      "to": "Anywhere in Amman",
+      "minutes": 40,
+      "price": null,
+      "currency": "JOD",
+      "notes": "Usually cheaper than the airport taxi; a July 2026 guide put it at about JOD 15 to 20, depending on demand. Pickup is from the designated ride-hailing area.",
+      "verification": "knowledge",
+      "source": "https://airconnect.live/en/airports/amman-airport-transport-guide"
+    }
+  ],
+  "getting_around": {
+    "walkability": 2,
+    "transit_summary": "Amman sprawls over steep hills (jabals) and is built for cars. Downtown, Jabal Amman and Weibdeh are walkable with stairs; otherwise use Careem or Uber, yellow taxis, white shared 'servees' taxis on fixed routes, city buses, or the BRT rapid buses on their own lanes.",
+    "tickets": [
+      {
+        "name": "BRT ride within Amman (e.g. Sweileh to the Museum)",
+        "price": 0.65,
+        "currency": "JOD",
+        "notes": "Shorter BRT routes cost JOD 0.35 to 0.40 (2021 fare table); the March 2026 report of the new Salt line confirms JOD 0.65 to Amman stations and JOD 1 to other governorates. Payment is electronic; ask locally which card or app to use.",
+        "verification": "verified",
+        "sources": [
+          "https://www.jordannews.jo/Section-109/News/Normal-BRT-fares-go-into-effect-5735",
+          "https://en.royanews.tv/news/68334"
+        ]
+      }
+    ],
+    "passes": [
+      "Jordan Pass (JOD 70 to 80, bought before arrival) covers sight entry, not transport",
+      "JETT sells subscription cards on its Amman-Irbid and Amman-Zarqa routes for commuters"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Careem",
+      "Uber",
+      "JETT (coach tickets)",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Careem",
+      "Uber"
+    ],
+    "bikes_scooters": "Not practical: steep hills, heavy traffic and few cycle lanes. Walk the old jabals, ride-hail the rest.",
+    "night_transport": "Buses and servees taxis thin out in the evening; after dark use Careem, Uber or a metered yellow taxi."
+  },
+  "neighborhoods": [
+    {
+      "name": "Jabal Amman (Rainbow Street, First and Second Circles)",
+      "vibe": "Cafes, rooftop bars, old stone villas, the most visitor-friendly area",
+      "stay_here_if": "You want evenings out and an easy walk down to downtown"
+    },
+    {
+      "name": "Jabal al-Weibdeh",
+      "vibe": "Artsy and residential, Paris Circle, galleries, small cafes",
+      "stay_here_if": "You want a calm, local base near downtown"
+    },
+    {
+      "name": "Downtown (Al-Balad)",
+      "vibe": "Souks, Roman Theatre, cheap hotels, loud and busy by day",
+      "stay_here_if": "You want the cheapest beds and the sights on your doorstep"
+    },
+    {
+      "name": "Abdoun and Sweifieh",
+      "vibe": "Upscale west Amman: malls, bars, international restaurants",
+      "stay_here_if": "You want modern comforts and nightlife over old-city atmosphere"
+    },
+    {
+      "name": "Jubeiha and the University of Jordan area",
+      "vibe": "Student district in the north with cheap eats",
+      "stay_here_if": "You are studying at the University of Jordan"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Amman Citadel (Jabal al-Qala'a)",
+      "category": "history",
+      "why": "Temple of Hercules, an Umayyad palace and the best view over downtown",
+      "price_note": "JOD 3 for foreigners; included in the Jordan Pass",
+      "booking": "none",
+      "student_tip": "Come in the late afternoon and stay for sunset and the calls to prayer echoing across the hills",
+      "verification": "verified",
+      "sources": [
+        "https://international.visitjordan.com/page/17/visa-requirements",
+        "https://www.jordanpass.jo/Contents/Jordan_Attractions.aspx"
+      ]
+    },
+    {
+      "name": "Roman Theatre",
+      "category": "history",
+      "why": "6,000-seat second-century theatre carved into the hillside downtown",
+      "price_note": "JOD 2 for foreigners, including the small folklore and costume museums; included in the Jordan Pass",
+      "booking": "none",
+      "verification": "verified",
+      "sources": [
+        "https://international.visitjordan.com/page/17/visa-requirements",
+        "https://www.jordanpass.jo/Contents/Jordan_Attractions.aspx"
+      ]
+    },
+    {
+      "name": "The Jordan Museum",
+      "category": "museum",
+      "why": "The country's history in one place, including the Ain Ghazal statues (some of the oldest human figures ever made) and Dead Sea Scrolls fragments",
+      "price_note": "JOD 5 for foreigners; not in the Jordan Pass",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://international.visitjordan.com/page/17/visa-requirements"
+    },
+    {
+      "name": "Downtown souks (Al-Balad)",
+      "category": "culture",
+      "why": "Gold souk, spice and vegetable markets, and the King Hussein (Grand Husseini) Mosque",
+      "price_note": "Free to wander",
+      "booking": "none"
+    },
+    {
+      "name": "King Abdullah I Mosque",
+      "category": "landmark",
+      "why": "Blue-domed modern mosque that welcomes non-Muslim visitors outside prayer times",
+      "price_note": "Small entry fee for non-Muslims (not confirmed); robes lent to women",
+      "booking": "none"
+    },
+    {
+      "name": "Rainbow Street",
+      "category": "neighborhood",
+      "why": "Jabal Amman's cafe and rooftop strip, busiest after dark",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Darat al Funun",
+      "category": "culture",
+      "why": "Contemporary Arab art in restored villas in Weibdeh, with gardens and Byzantine church ruins",
+      "price_note": "Free (background knowledge)",
+      "booking": "none"
+    },
+    {
+      "name": "Downtown food crawl: Hashem and Habibah",
+      "category": "food",
+      "why": "Falafel and hummus in the alley at Hashem, then hot kunafa from Habibah, open in downtown since 1951",
+      "price_note": "Cheap; a full meal for a few dinars",
+      "booking": "none"
+    },
+    {
+      "name": "Jerash",
+      "category": "history",
+      "why": "One of the best-preserved Roman cities anywhere, an hour north of Amman",
+      "price_note": "JOD 10 for foreigners, including the museum; included in the Jordan Pass",
+      "booking": "none",
+      "student_tip": "Go early by minibus from the North Bus Station (Tabarbour) and combine with Ajloun Castle",
+      "verification": "verified",
+      "source": "https://international.visitjordan.com/page/17/visa-requirements"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset from the Citadel hill (or free views from the lanes around it)",
+    "Wandering the downtown souks and the vegetable market",
+    "Rainbow Street and Paris Circle people-watching",
+    "Darat al Funun art spaces in Weibdeh",
+    "The Roman Nymphaeum ruins downtown, viewable from the street",
+    "Falafel sandwiches and sweet tea for about a dinar"
+  ],
+  "student_discounts": [
+    "The Jordan Pass is the big saving: Petra alone is JOD 50 for one day, and the pass (JOD 70 to 80) includes the visa fee and more than 40 sites",
+    "Students on Jordanian residence permits sometimes pay local rates at sites; ask with your residence card",
+    "Books@Cafe advertises a 50% student discount (check what it covers)"
+  ],
+  "hidden_gems": [
+    "Rainbow Street side stairs down to downtown",
+    "Jabal al-Weibdeh's quiet streets and small galleries",
+    "The view from the 'Wild Jordan' area of Jabal Amman over the Citadel",
+    "Iraq al-Amir and Qasr al-Abd, a Hellenistic palace 30 minutes west",
+    "Desert castles east of Amman on a half-day loop"
+  ],
+  "day_trips": [
+    {
+      "name": "Jerash (and Ajloun Castle)",
+      "minutes": 60,
+      "mode": "minibus from the North Bus Station, or taxi",
+      "why": "Colonnaded Roman streets, theatres and a hippodrome"
+    },
+    {
+      "name": "Dead Sea",
+      "minutes": 60,
+      "mode": "hired driver, tour or resort shuttle",
+      "why": "Float in the lowest place on Earth; public beaches or a resort day pass"
+    },
+    {
+      "name": "Madaba and Mount Nebo",
+      "minutes": 45,
+      "mode": "minibus from the South Bus Station, or taxi",
+      "why": "Byzantine mosaic map of the Holy Land and the view Moses is said to have seen"
+    },
+    {
+      "name": "Petra",
+      "minutes": 225,
+      "mode": "JETT coach (6:30am from Abdali, 7am from the 7th Circle; back 5pm)",
+      "why": "The rose-red Nabataean city; better with a night in Wadi Musa (day-visitor tickets cost more)"
+    },
+    {
+      "name": "Wadi Rum",
+      "minutes": 240,
+      "mode": "JETT coach toward Aqaba then taxi, or a tour",
+      "why": "Red desert, jeep tours and a night at a Bedouin camp (a weekend, not a day)"
+    },
+    {
+      "name": "Desert castles (Qusayr Amra, Kharana, Azraq)",
+      "minutes": 75,
+      "mode": "hired driver or tour",
+      "why": "Umayyad hunting lodges with frescoes, in the eastern desert"
+    }
+  ],
+  "weekend_trips_from_here": ["petra", "wadi-rum", "aqaba", "dead-sea", "istanbul"],
+  "food_drink": {
+    "must_try": [
+      "Mansaf (lamb in fermented yoghurt sauce over rice), the national dish",
+      "Falafel and hummus with fresh bread",
+      "Kunafa (hot cheese pastry in syrup)",
+      "Maqluba (upside-down rice and chicken or aubergine)",
+      "Shawarma",
+      "Manakish (flatbread with za'atar or cheese)",
+      "Lemon-mint juice",
+      "Cardamom Arabic coffee and sweet sage tea"
+    ],
+    "cheap_eats": [
+      "Downtown falafel and hummus joints",
+      "Shawarma stands around the circles",
+      "Manakish bakeries in the morning",
+      "Kunafa from the downtown sweet shops"
+    ],
+    "coffee": [
+      "Arabic coffee from street carts with cardamom",
+      "Third-wave cafes in Weibdeh and Jabal Amman",
+      "Books@Cafe (cafe and bookshop on Jabal Amman)"
+    ],
+    "markets": [
+      "Downtown vegetable market (Souk al-Khodra)",
+      "Gold souk, downtown",
+      "Souk Jara, a summer Friday market on Jabal Amman (background knowledge)"
+    ],
+    "typical_prices": {
+      "coffee": 2.5,
+      "beer": 6,
+      "cheap_meal": 3,
+      "sit_down_meal": 12,
+      "currency": "JOD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Rainbow Street and Jabal Amman",
+        "vibe": "Rooftop bars, cafes and shisha with hill views"
+      },
+      {
+        "name": "Abdoun and Sweifieh",
+        "vibe": "Pricier bars, lounges and the few clubs, a west-Amman crowd"
+      },
+      {
+        "name": "Jabal al-Weibdeh",
+        "vibe": "Quiet cafes, galleries and late-night coffee"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Books@Cafe",
+        "type": "cafe-bar",
+        "note": "Bookshop, cafe and bar on Jabal Amman since the 1990s, open to midnight daily, with happy hours and a relaxed, gay-friendly reputation; a second branch in Abdoun"
+      },
+      {
+        "name": "Habibah Sweets",
+        "type": "dessert shop",
+        "note": "Kunafa institution, open in downtown since 1951; a late-evening stop rather than a bar"
+      }
+    ],
+    "venues_note": "Books@Cafe's hours and Habibah's history were checked on their own websites on 2026-11-26; verify each venue is open before display.",
+    "typical_hours": "Cafes and shisha places to midnight or later; bars to about 1am. Thursday and Friday nights are the weekend.",
+    "dress_code_note": "Smart-casual in west-Amman bars; some doors refuse groups of men without women. Dress modestly getting there, especially downtown.",
+    "student_nights": "Little formal student-night culture; nights out mean cafes, shisha and rooftops. Happy hours help with expensive drinks. Most bars outside big hotels close or stop serving alcohol during Ramadan."
+  },
+  "cannabis": {
+    "status": "illegal (strictly enforced)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in the street or public places is illegal; drink in licensed bars, restaurants, hotels or private homes. Alcohol is sold in licensed liquor shops, which close during Ramadan.",
+    "verification": "verified",
+    "source": "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Ramadan expected to begin in mid-February 2027: shorter opening hours, festive nights after iftar"
+    ],
+    "Mar": [
+      "Eid al-Fitr holiday expected in March 2027"
+    ],
+    "Apr": [
+      "Spring wildflowers in the north; best hiking season"
+    ],
+    "May": [
+      "Independence Day on 25 May",
+      "Eid al-Adha holiday expected in May 2027",
+      "Souk Jara Friday market season begins on Jabal Amman"
+    ],
+    "Jul": [
+      "Jerash Festival of Culture and Arts (usually July or August)"
+    ],
+    "Sep": [
+      "Amman International Book Fair (usually autumn)"
+    ],
+    "Nov": [
+      "Mild, clear weather for Petra and Wadi Rum; flash-flood season starts"
+    ],
+    "Dec": [
+      "Christmas markets and lights in Christian areas and Madaba; occasional snow on Amman's hills"
+    ]
+  },
+  "events_verification": "knowledge (recurring; Ramadan and Eid follow the lunar calendar and move about 11 days earlier each year; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Mar",
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Feb",
+      "Sep"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Aug",
+        "why": "Amman is pleasant but Petra, Wadi Rum and the Dead Sea are extremely hot; start at dawn"
+      },
+      {
+        "month": "Nov-Mar",
+        "why": "Flash-flood risk in wadis, including Petra; stay out of wadis for a day after heavy rain"
+      },
+      {
+        "month": "Dec-Feb",
+        "why": "Cold, rainy and sometimes snowy in Amman; many buildings are poorly heated"
+      }
+    ],
+    "weather_summary": "Amman sits at 700 to 1,100 m: hot, dry summers with cool nights, cold wet winters with the odd snowfall, and short mild springs and autumns. The Jordan Valley and Dead Sea are far hotter."
+  },
+  "costs": {
+    "hostel_bed": [
+      10,
+      20
+    ],
+    "budget_hotel": [
+      30,
+      55
+    ],
+    "mid_hotel": [
+      60,
+      110
+    ],
+    "daily_budget": 40,
+    "currency": "JOD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Amman as of this research.",
+      "verification": "knowledge",
+      "source": "https://taxsummaries.pwc.com/jordan/corporate/other-taxes"
+    }
+  },
+  "safety": {
+    "overall": "Day-to-day street crime is low and Jordanians are famously hospitable, but the US advisory is Level 3 (Reconsider Travel) for terrorism and regional conflict, and there were violent incidents in late 2026. Stay alert in crowds and avoid protests.",
+    "pickpocket_hotspots": [
+      "Downtown souks and King Talal Street",
+      "The square by the Roman Theatre",
+      "Crowded minibuses and bus stations"
+    ],
+    "scams": [
+      "Yellow taxis that will not use the meter or 'forget' change; use Careem or Uber, or agree the fare first",
+      "Unofficial drivers at the airport and bus stations",
+      "Shops or 'guides' who attach themselves to you downtown and at Petra, then expect payment",
+      "Hotels quoting prices that exclude tax and service charge"
+    ],
+    "areas_caution_night": [
+      "Avoid demonstrations, which happen in central Amman, especially near embassies and after Friday prayers",
+      "US advisory: do not travel to Rusayfah city or the Baqa'a neighbourhood of Ayn Basha, both just outside Amman; heightened risk in Zarqa city"
+    ],
+    "emergency": "911",
+    "verification": "verified",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security",
+      "https://cadataapi.state.gov/api/TravelAdvisories"
+    ]
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards in west Amman restaurants, malls and hotels; cash dinars downtown, in taxis and for small purchases.",
+    "tap_water": "Drink bottled or filtered water.",
+    "plug": "Mixed Type C, D, F, G and J, 230V; bring a universal adapter",
+    "sim_esim": "Zain, Orange and Umniah prepaid SIMs at the airport and in town with your passport.",
+    "closures": "The weekend is Friday and Saturday; much of downtown is shut on Friday morning and around midday prayers. Government offices close Friday and Saturday. Ramadan brings short hours by day.",
+    "lgbtq": "Same-sex relations are not illegal, but public affection can cause offence and people have been arrested under other laws. A few west-Amman cafes are known as relaxed; be discreet.",
+    "accessibility": "Difficult: steep hills, stairs, high kerbs and patchy pavements. Taxis and ride-hailing are the practical option; many historic sites are uneven."
+  },
+  "etiquette": [
+    "Dress modestly downtown and at religious sites: shoulders and knees covered",
+    "Do not eat, drink or smoke in public by day during Ramadan",
+    "Accept offered tea or coffee when you can; refusing everything can seem cold",
+    "Use your right hand for eating and passing things",
+    "Ask before photographing people, especially women",
+    "Never criticise the king or the royal family"
+  ],
+  "rules_and_fines_2026": [
+    "Carry your passport or ID: police make random checks",
+    "Drinking alcohol in the street is illegal",
+    "Being inside Petra outside its opening hours risks arrest and prosecution",
+    "Foreigners staying over 14 days on non-tourist statuses must register at a police residency office or pay a JOD 200 fine when leaving (arrivals since 1 October 2025)",
+    "The Jordan Pass visa waiver only applies if you stay at least two consecutive nights; otherwise the JOD 40 visa fee is charged on departure"
+  ],
+  "whats_new_2026": [
+    "US travel advisory for Jordan at Level 3 (Reconsider Travel) in the 22 October 2026 update",
+    "BRT route 107 from Sweileh in Amman to Salt opened in March 2026 (JOD 0.65 to Amman stations, JOD 1 beyond)",
+    "Petra prices for 2026: JOD 50 for one day, JOD 55 for two, JOD 60 for three, JOD 90 for visitors not staying overnight in Jordan"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "history",
+      "food",
+      "desert",
+      "ruins",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "notes": "Plan Amman as the hub for a week in Jordan: buy the Jordan Pass before arrival and stay at least two nights so the visa fee is waived. Petra and Wadi Rum are weekend trips, not day trips, but are not yet in the catalog; the listed weekend trips are short flights (Istanbul and Athens about two hours), and routes to Rome, Budapest and Bucharest vary by season, so check current schedules. Flag the Level 3 advisory and university travel restrictions prominently."
+  },
+  "sources": [
+    {
+      "label": "Jordan Pass FAQs",
+      "url": "https://www.jordanpass.jo/Contents/FAQs.aspx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Jordan Pass included attractions",
+      "url": "https://www.jordanpass.jo/Contents/Jordan_Attractions.aspx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Jordan Tourism Board: entrance fees",
+      "url": "https://international.visitjordan.com/page/17/visa-requirements",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Jordan Tourism Board: how to get to Petra",
+      "url": "https://international.visitjordan.com/blog/external/7644/petra-jordan-how-to-get-there",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Jordan Tourism Board: Petra prices 2026",
+      "url": "https://international.visitjordan.com/blog/external/7626/how-much-does-it-cost-to-go-to-petra-jordan/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "JETT terminals",
+      "url": "https://jett.com.jo/en/terminals",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "AirConnect: Queen Alia Airport transport guide (July 2026)",
+      "url": "https://airconnect.live/en/airports/amman-airport-transport-guide",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Jordan News: BRT fares (2021)",
+      "url": "https://www.jordannews.jo/Section-109/News/Normal-BRT-fares-go-into-effect-5735",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Roya News: Amman-Salt BRT route launched (March 2026)",
+      "url": "https://en.royanews.tv/news/68334",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK government travel advice: Jordan safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department travel advisory feed",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "PwC tax summaries: Jordan other taxes",
+      "url": "https://taxsummaries.pwc.com/jordan/corporate/other-taxes",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Books@Cafe",
+      "url": "https://booksatcafe.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Habibah Sweets: our story",
+      "url": "https://habibahsweets.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Sariyah airport bus fare and terminus (sources give JOD 2.50 to 3.50; 7th Circle vs Tabarbour)",
+      "Airport taxi fixed fare (from a third-party guide)",
+      "Careem/Uber airport price",
+      "That no per-night tourist or accommodation levy applies (only sales tax and service charge were found)",
+      "BRT payment method for visitors",
+      "JETT Amman-Petra fare (official site shows times, not fares)",
+      "King Abdullah I Mosque entry fee",
+      "Darat al Funun entry (free)",
+      "Ramadan and Eid dates for 2027",
+      "Event months (Jerash Festival, Book Fair, Souk Jara)",
+      "Typical prices",
+      "venue list"
+    ]
+  }
+}

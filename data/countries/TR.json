@@ -1,0 +1,68 @@
+{
+  "code": "TR",
+  "name": "Türkiye",
+  "schengen": false,
+  "eu": false,
+  "currency": "TRY (Turkish lira; prices rise several times a year, and big tourist sites and some hotels quote euros but card payment is in lira)",
+  "languages": [
+    "Turkish",
+    "English spoken in hotels, hostels and tourist areas and by many younger people in Istanbul; much less elsewhere",
+    "Kurdish and Arabic are also widely spoken in parts of the country"
+  ],
+  "entry_us_citizens": {
+    "summary": "Türkiye is outside both the EU and Schengen, so Schengen rules do not apply and days here do not count toward the Schengen 90/180 limit. US citizens with an ordinary passport are exempt from a visa for visits of up to 90 days in any 180-day period; the old e-visa is no longer needed, so ignore sites still selling one. Türkiye's foreign ministry advises a passport valid for at least six months from arrival, and the law requires it to run at least 60 days beyond the end of your permitted stay. Visa-free entry covers tourism and short business trips only: a semester of study or any stay past 90 days needs a student visa or a residence permit arranged through your host university.",
+    "cost": "No fee",
+    "verification": "verified",
+    "sources": [
+      "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+    ]
+  },
+  "entry_note": "The 90-in-180 exemption and both passport-validity rules are on the Turkish foreign ministry page (opened 2026-11-26). The end of the e-visa for US citizens in early 2025 comes from travel press (Afar, Travel Weekly) seen in search results; the ministry page itself shows only the exemption. It is illegal not to carry photo ID: keep your passport or residence permit on you (UK government travel advice, opened 2026-11-26).",
+  "drinking_age": "18 to buy or be served alcohol",
+  "alcohol_note": "Alcohol is legal and easy to find in Istanbul, Izmir and the coastal resorts, with rakı, local beer (Efes) and Turkish wine everywhere, but heavy taxes make it expensive by local standards. Background knowledge, not confirmed on an official page: shops and markets may not sell alcohol between 10pm and 6am (bars and restaurants with a licence can keep serving), alcohol advertising is banned, and drinking in the street can be fined, especially near mosques. In conservative towns and neighbourhoods many places serve no alcohol at all. The UK government warns of deaths from methanol in illegally made spirits and fake branded bottles, including in Istanbul: buy sealed bottles from proper shops and be wary of very cheap spirits.",
+  "cannabis": {
+    "status": "illegal (strictly enforced)",
+    "summary": "Cannabis is illegal for all purposes, with no tourist exemption and no small-amount threshold. Under Article 191 of the Turkish Penal Code, buying, accepting or possessing drugs for personal use carries 2 to 5 years in prison. A first offender with no previous drug record normally has the prosecution postponed for five years under at least a year of probation, which can include drug tests and treatment; breaking the conditions brings the prosecution back. Selling, sharing or carrying larger amounts is treated as trafficking, with far longer sentences, and the UK government warns of 4 to 24 years and heavy fines for possession, use or smuggling. Airports scan luggage, including in transit. A drug arrest can also mean detention, deportation and an entry ban. Do not bring CBD products or a US medical card: they give no protection.",
+    "verification": "verified",
+    "sources": [
+      "https://www.legal500.com/intelligence/turkey/cannabis-hemp/drug-possession-and-criminal-penalties-in-turkey",
+      "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security"
+    ]
+  },
+  "cannabis_note": "The 2-to-5-year range and the mandatory five-year postponement for first offenders come from a Turkish law firm's summary of Article 191 (Legal 500). The UK government's 4-to-24-year figure covers drug offences generally, including smuggling. Deportation and entry bans after drug cases are background knowledge.",
+  "emergency": {
+    "general": "112",
+    "police": "112",
+    "ambulance": "112",
+    "fire": "112"
+  },
+  "emergency_note": "Türkiye merged its old emergency numbers (155 police, 110 fire, 156 gendarmerie) into 112; the old numbers redirect. This is background knowledge. Tourist police (Turizm Polisi) have an office in Sultanahmet.",
+  "plugs": "Type C/F, 230V (same two round pins as most of Europe)",
+  "tipping": "About 10% in sit-down restaurants if service is not already on the bill; round up for taxis; leave small change in cafes. At hamams and on guided tours a tip is expected.",
+  "tap_water": "Istanbul's mains water is treated and officially drinkable, but old building pipes vary and almost everyone drinks bottled or filtered water. Cheap 5-litre bottles and refill machines are everywhere. Tea and coffee made with tap water are fine.",
+  "payments": "Cards and phone payments work in most shops, cafes and restaurants in Istanbul; cash in lira is still needed for street food, small bakeries, markets, dolmuş minibuses and tips. Use bank ATMs (Ziraat, İş Bankası, Garanti) and decline the 'conversion' to dollars. The UK government notes that banks and exchange offices may refuse 50 and 100 US dollar notes because of forgeries. Always check a bill is in lira, not euros, before paying.",
+  "rideshare_apps": [
+    "BiTaksi (licensed taxis)",
+    "Uber (books licensed yellow, turquoise and black taxis in Istanbul)"
+  ],
+  "rideshare_note": "Background knowledge: private-car ride-hailing like UberX is not allowed, so apps in Istanbul hail ordinary licensed taxis at the meter rate, which still helps with routes and receipts. Outside Istanbul use metered taxis or ask your hotel.",
+  "transit_note": "Istanbul, Ankara and Izmir have metros, trams and ferries; each city has its own transit card. Intercity travel is by long-distance coach (comfortable and cheap, with many companies at the otogar), high-speed YHT trains between Istanbul, Ankara, Eskişehir and Konya, and very cheap domestic flights on Pegasus, AJet and Turkish Airlines.",
+  "ramadan_note": "Ramadan moves about 11 days earlier each year; the UK government expects the next one to start between early February and early March 2027 and to last 29 or 30 days. In Istanbul most restaurants stay open by day and life goes on, but avoid eating, drinking or smoking in front of fasting people in conservative areas, and expect crowds, traffic and festive iftar meals at sunset. The Eid holidays that follow (Ramazan Bayramı, then Kurban Bayramı about ten weeks later) close offices and some sights and fill buses and flights.",
+  "etiquette_note": "Insulting the Turkish nation, flag, president or Atatürk, or defacing banknotes, is a crime with 6 months to 3 years in prison, and it covers social media posts (UK government advice). Do not photograph military or official sites. Dress modestly in mosques: shoulders and knees covered, and women cover their hair (scarves are lent at big mosques). Take shoes off on carpets and in homes. Public displays of affection draw stares outside central Istanbul.",
+  "health_notes": "No special vaccinations are required; the CDC recommends routine shots plus hepatitis A and B for most travellers, and rabies vaccination for people who will be around animals. Istanbul has many street dogs and cats: do not touch or feed strays, and get any bite or scratch treated the same day. Drink bottled or filtered water if your stomach is sensitive. Private hospitals in Istanbul (Acıbadem, Memorial, American Hospital) are good and used to foreigners but expect payment or an insurance guarantee up front, so carry student or travel health insurance that covers Türkiye. Pharmacies (eczane) are everywhere and one in each area stays open overnight (nöbetçi eczane, posted in windows). Istanbul sits on an active fault line: learn the earthquake guidance for your building. Summer heat on the coast and in Cappadocia is intense; carry water.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tur.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution due to terrorism, armed conflict and arbitrary detentions, dated 8 June 2026 in the feed. Do not travel to the border region with Syria and Iraq. The advisory warns that Americans have been detained on scant evidence and given exit bans, and that unapproved protests and criticising the government, including on social media, can lead to arrest. Read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches.",
+  "sim": "Türkiye is outside EU roaming, so EU SIMs and many EU eSIM plans charge heavily. Tourist SIMs from Turkcell, Vodafone TR and Türk Telekom are sold at the airports and their shops with your passport; prices at airport kiosks are much higher than in town. Background knowledge: a foreign phone used with a Turkish SIM must be registered (a fee) after about 120 days, which matters for semester students. The UK government notes that some eSIM services are restricted, so check before relying on one.",
+  "driving_side": "right",
+  "student_cards": "State museums and national palaces give few discounts to foreign students. National Palaces (Topkapı, Dolmabahçe) let foreign students aged 12 to 25 in at twice the reduced price, well below the full foreign fare, if they show a physical ISIC card. Students enrolled at a Turkish university can get a discounted Istanbulkart and other local rates.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
+    "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Palace"
+  ],
+  "verification": "knowledge"
+}

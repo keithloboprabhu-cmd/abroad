@@ -1,0 +1,70 @@
+{
+  "code": "JO",
+  "name": "Jordan",
+  "schengen": false,
+  "eu": false,
+  "currency": "JOD (Jordanian dinar, pegged to the US dollar; 1 dinar = 1,000 fils = 100 piasters, and prices are often written as JD)",
+  "languages": [
+    "Arabic",
+    "English widely spoken in Amman, at tourist sites and by younger and educated Jordanians"
+  ],
+  "entry_us_citizens": {
+    "summary": "Jordan is outside the EU and Schengen. US citizens can buy a single-entry tourist visa on arrival at Queen Alia Airport and at most land crossings for JOD 40; the UK government lists the visa as valid for three months. The better deal is the Jordan Pass, bought online before you fly (JOD 70, 75 or 80 for one, two or three days at Petra): it waives the visa fee and covers more than 40 sites, but only if you stay at least two consecutive nights (three days) in Jordan, which immigration checks when you leave; otherwise you pay the fee then. Show the pass at the airport visa desk. Your passport should be valid for six months from arrival. Immigration may ask for an onward ticket. A semester of study needs a student residence permit arranged with your programme.",
+    "cost": "JOD 40 visa on arrival, waived with a Jordan Pass and a stay of at least two nights",
+    "verification": "verified",
+    "sources": [
+      "https://www.jordanpass.jo/Contents/FAQs.aspx",
+      "https://www.jordanpass.jo/Contents/Prices.aspx",
+      "https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements"
+    ]
+  },
+  "entry_note": "The JOD 40 fee, the pass prices and the two-night rule are from jordanpass.jo (opened 2026-11-26); the UK government page says 'at least 3 nights', so the official Jordan Pass wording is used and students should keep a margin. That US citizens get the visa on arrival is from the State Department country page as shown in search results, not opened. The UK page adds that foreigners staying more than 14 days on most non-tourist statuses must register with a police residency office or face a JOD 200 fine on leaving (arrivals after 1 October 2025); semester students should ask their programme. Aqaba (a special economic zone) has its own visa rules for arrivals at Aqaba airport.",
+  "drinking_age": "18 (background knowledge; bars and shops rarely check, but the law applies)",
+  "alcohol_note": "Alcohol is legal but low-key: hotels, licensed bars and restaurants in west Amman, Madaba and Aqaba serve it, and licensed liquor shops sell it, but many restaurants serve none and it is expensive. Drinking in the street or in public places is illegal (UK government advice). Background knowledge, not confirmed: during Ramadan most bars outside big hotels close or stop serving and liquor shops shut, and some places stop serving alcohol to Muslims year-round. The UK government warns of methanol poisoning from illicit alcohol.",
+  "cannabis": {
+    "status": "illegal (strictly enforced)",
+    "summary": "Cannabis and all other drugs are illegal for every purpose under Jordan's 2016 narcotics law. The UK government warns that possessing, using or trafficking drugs can bring a lengthy prison sentence and a heavy fine. Since amendments in 2015 and 2021, a first conviction for personal use can be dealt with by treatment and does not leave a criminal record, but you are still arrested, detained and prosecuted. Dealing carries long sentences, and collaborating with international drug gangs can carry the death penalty. There is no medical-cannabis access for visitors and a US medical card gives no protection. Foreigners convicted of drug offences can also expect deportation.",
+    "verification": "verified",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security",
+      "https://en.wikipedia.org/wiki/Cannabis_in_Jordan",
+      "https://jordannews.jo/Section-109/News/Parliament-amendment-drops-criminal-intent-for-1st-time-drug-offenders-6610"
+    ]
+  },
+  "cannabis_note": "No source confirmed the enacted prison and fine ranges for personal use: figures of 1 to 3 years plus JOD 1,000 to 3,000 that circulate online come from a 2021 draft and may not apply to cannabis, so no number is stated. The first-offence change is from Jordan News (September 2021) and the death-penalty clause from Wikipedia. Deportation after drug convictions is background knowledge.",
+  "emergency": {
+    "general": "911",
+    "police": "911",
+    "ambulance": "911",
+    "fire": "911"
+  },
+  "emergency_note": "911 is Jordan's unified emergency number; the UK government page names it for Civil Defence in flash floods. Tourist police patrol Petra, Wadi Rum and downtown Amman.",
+  "plugs": "Mixed: Type C, D, F, G and J sockets all appear, 230V. Bring a universal adapter (background knowledge).",
+  "tipping": "Many restaurant and hotel bills already add a 10% service charge plus tax; if not, leave about 10%. Round up taxi fares. Guides, drivers and Bedouin camp staff at Wadi Rum expect tips.",
+  "tap_water": "Mains water is treated but stored in rooftop tanks; visitors should drink bottled or filtered water. Water is scarce in Jordan, so keep showers short.",
+  "payments": "Cards work in hotels, malls, supermarkets and many restaurants in west Amman; cash dinars are needed downtown, for taxis, street food, small shops, entry tickets at some sites and tips. ATMs are common. US dollars are not normally accepted for everyday purchases.",
+  "rideshare_apps": [
+    "Careem",
+    "Uber"
+  ],
+  "rideshare_note": "The UK government calls Uber and Careem safer than hailing yellow taxis. Yellow taxis have meters but drivers often do not use them with foreigners; agree the fare or ask for the meter before you set off. Shared white 'servees' taxis run fixed routes cheaply.",
+  "transit_note": "JETT runs comfortable coaches from Amman to Petra, Aqaba and other cities, bookable online; cheaper minibuses leave from Amman's bus stations when full. Amman has a growing BRT bus network. Many sites (Wadi Rum, the Dead Sea, the desert castles) are easiest by tour or hired driver.",
+  "ramadan_note": "Ramadan moves about 11 days earlier each year; in 2027 it is expected to start in mid-February (background knowledge). Eating, drinking or smoking in public by day is illegal for Muslims and offensive from anyone, so eat indoors or in hotels. Offices, sites and shops work shorter hours, the city wakes up after sunset (iftar), and traffic is wild just before it.",
+  "etiquette_note": "Dress modestly in Amman outside the trendy west-Amman cafes: shoulders and knees covered for everyone, looser clothes for women; women cover their hair in mosques (King Abdullah I Mosque lends robes). Greet with 'as-salaam alaikum'. Use your right hand to eat and pass things. Unmarried couples living together is socially unacceptable and same-sex affection in public can cause offence or arrest under other laws (UK government advice). Never criticise the royal family; it is a crime. Ask before photographing people, especially women.",
+  "health_notes": "No special vaccinations are required; the CDC recommends routine shots plus hepatitis A and B for most travellers, and typhoid for those eating outside hotels. Drink bottled water. Heat and sun are serious at Petra, Wadi Rum and the Dead Sea from May to September: start early, carry several litres of water and cover up. Flash floods are a risk from November to March in Jordan's wadis, including Petra; the UK government advises staying out of wadis for at least a day after heavy rain. At the Dead Sea, keep the water out of your eyes and mouth and do not swim alone. Private hospitals in Amman are good and many doctors trained abroad, but they expect payment, so carry student or travel health insurance that covers Jordan. Pharmacies are everywhere.",
+  "travel_advisory": {
+    "level": 3,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jor.html"
+  },
+  "travel_advisory_note": "Level 3: Reconsider Travel due to terrorism and armed conflict, dated 22 October 2026 in the feed. US government employees need special authorisation to travel to Jordan. Do not travel to Mansheyat al Ghayyath, Ruwayshid and the borders with Syria and Iraq, the Syrian refugee camps, Rusayfah city, or the Baqa'a neighbourhood of Ayn Basha. There is heightened risk of terrorism and crime in Zarqa city, Ma'an city, and parts of Ma'an Governorate east of the Desert Highway (Highway 15) or within 2 km west of it, where official US travel is limited to daylight except for direct transit on major highways; Petra lies well west of that strip. The UK government also reports a fatal stabbing of a security officer in central Amman on 5 November 2026 and a shooting at a church in Karak governorate on 23 October 2026. Read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. Check your university's travel policy: many restrict study abroad in Level 3 countries.",
+  "sim": "Prepaid SIMs and data packages from Zain, Orange and Umniah are sold at the airport and in town with your passport (background knowledge). Jordan is outside EU roaming deals; check your eSIM names Jordan.",
+  "driving_side": "right",
+  "student_cards": "Few sites give foreign student discounts; the Jordan Pass is the real saving, since Petra alone costs JOD 50 for one day. ISIC may get small discounts at some private museums.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security",
+    "https://international.visitjordan.com/page/17/visa-requirements"
+  ],
+  "verification": "knowledge"
+}

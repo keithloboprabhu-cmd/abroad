@@ -1,0 +1,743 @@
+{
+  "id": "istanbul",
+  "name": "Istanbul",
+  "country_code": "TR",
+  "region": "Southeastern Europe",
+  "lat": 41.0082,
+  "lng": 28.9784,
+  "timezone": "Europe/Istanbul",
+  "currency": "TRY",
+  "languages": [
+    "Turkish",
+    "English in hotels, hostels and tourist areas"
+  ],
+  "tagline": "Two continents, three empires and a ferry ride between them for the price of a bus ticket; huge, hilly, cheap by European standards and endlessly hungry.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Koç University",
+      "Sabancı University",
+      "Boğaziçi University",
+      "Özyeğin University",
+      "Istanbul Bilgi University"
+    ],
+    "note": "The main US exchange destination in Türkiye; several top private universities teach fully in English. Semester students need a student visa or residence permit, not the 90-day visa-free stay."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "IST",
+        "name": "Istanbul Airport (European side, main hub for Turkish Airlines)",
+        "km_to_center": 40
+      },
+      {
+        "iata": "SAW",
+        "name": "Sabiha Gökçen (Asian side, Pegasus and most budget flights)",
+        "km_to_center": 45
+      }
+    ],
+    "main_rail_stations": [
+      "Sirkeci (Marmaray, historic peninsula)",
+      "Söğütlüçeşme (YHT high-speed trains, Asian side)",
+      "Halkalı (YHT and Marmaray, European side)"
+    ],
+    "intercity_bus": "Long-distance coaches use the Esenler Otogar (European side, M1B metro) and Alibeyköy; many companies also stop at Ataşehir/Dudullu on the Asian side. Buy at the otogar, on company sites or via the obilet app."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "IST",
+      "mode": "metro",
+      "route": "M11 to Gayrettepe, change to M2 for Taksim (or continue on other lines for the old city)",
+      "to": "Gayrettepe (then Taksim or Sultanahmet by metro and tram)",
+      "minutes": 35,
+      "price": null,
+      "currency": "TRY",
+      "notes": "Cheapest way in. The M11 is run by the state railways and charges by distance rather than the flat city fare; pay with an Istanbulkart (cards sold from machines at the station) or a contactless bank card. Allow about 75 to 90 minutes to Sultanahmet with the changes. The line was extended from the airport south to Halkalı on 20 June 2026. No confirmed 2026 fare was found.",
+      "verification": "knowledge",
+      "source": "https://www.istairport.com/havalimani/havalimani-ulasim/sehirler-arasi/toplu-tasima-ile-ulasim"
+    },
+    {
+      "from_iata": "IST",
+      "mode": "airport bus",
+      "route": "Havaist HVIST-16 to Taksim (other lines to Beşiktaş, Kadıköy, Aksaray and more)",
+      "to": "Taksim Square",
+      "minutes": 75,
+      "price": null,
+      "currency": "TRY",
+      "notes": "Direct, with luggage space; departs from floor -2 of arrivals. Fares are shown only in the hava.ist ticket widget and change often; 2026 travel guides report roughly 355 to 470 TL to central stops, which could not be confirmed. Pay by card or Istanbulkart, not cash. Allow far longer at rush hour.",
+      "verification": "knowledge",
+      "sources": [
+        "https://www.istairport.com/havalimani/havalimani-ulasim/sehirler-arasi/toplu-tasima-ile-ulasim",
+        "https://blog.wego.com/istanbul-airport-transfer/"
+      ]
+    },
+    {
+      "from_iata": "IST",
+      "mode": "airport bus",
+      "route": "Havaist Sultanahmet line (via Eminönü pier and Şişhane)",
+      "to": "Çatladıkapı, Sultanahmet",
+      "minutes": 90,
+      "price": null,
+      "currency": "TRY",
+      "notes": "Havaist restored this line in July 2026 and priced it at EUR 8, charged on board by credit card; the lira amount depends on the exchange rate, so the price is left null here.",
+      "verification": "verified",
+      "source": "https://blog.hava.ist/?p=9121"
+    },
+    {
+      "from_iata": "IST",
+      "mode": "taxi",
+      "route": "Metered taxi from the official rank",
+      "to": "Sultanahmet or Taksim",
+      "minutes": 60,
+      "price": null,
+      "currency": "TRY",
+      "notes": "Use the rank or BiTaksi/Uber, never a driver who approaches you inside the terminal. Insist on the meter; motorway tolls are added. A mid-2026 guide estimated about 2,400 TL to Sultanahmet in a standard taxi; not confirmed against the city tariff.",
+      "verification": "knowledge",
+      "source": "https://blog.wego.com/istanbul-airport-transfer/"
+    },
+    {
+      "from_iata": "SAW",
+      "mode": "metro",
+      "route": "M4 from the airport station to Kadıköy",
+      "to": "Kadıköy (ferry to Eminönü or Karaköy for the European side)",
+      "minutes": 60,
+      "price": 46.2,
+      "currency": "TRY",
+      "notes": "Standard Istanbulkart full fare from 20 July 2026 (was 42 TL). Buy an Istanbulkart from the machines in the station. From Kadıköy the ferry across the Bosphorus is the nicest way to reach the old city.",
+      "verification": "verified",
+      "sources": [
+        "https://www.istanbulkart.istanbul/ucretler-limitler",
+        "https://www.haberturk.com/tam-ve-ogrenci-akbil-ne-kadar-oldu-aylik-abonman-ucreti-kac-tl-2026-istanbul-da-tam-ve-ogrenci-akbil-ne-kadar-oldu-3899253"
+      ]
+    },
+    {
+      "from_iata": "SAW",
+      "mode": "airport bus",
+      "route": "Havabus to Taksim (also to Kadıköy and Yenisahra)",
+      "to": "Taksim Square",
+      "minutes": 90,
+      "price": null,
+      "currency": "TRY",
+      "notes": "From the airport to Taksim every 30 minutes from 6:30am to 1:30am, with extra runs for delayed flights between 1am and 4am. The website lists times but no fare; reported 2026 prices vary widely, so check at the desk.",
+      "verification": "verified",
+      "source": "https://www.havabus.com/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Huge and hilly, but well connected: metro lines, the T1 tram through the old city, the Marmaray rail tunnel under the Bosphorus, the Metrobüs on its own lanes, buses, funiculars and, best of all, ferries between Europe and Asia. One Istanbulkart pays for all of it.",
+    "tickets": [
+      {
+        "name": "Istanbulkart full fare (bus, metro, tram, ferry, Marmaray)",
+        "price": 46.2,
+        "currency": "TRY",
+        "notes": "From 20 July 2026 (was 42 TL). Cheaper transfer fares apply when you change within a set time (amounts not confirmed). One card can pay for friends by tapping once per person.",
+        "verification": "verified",
+        "sources": [
+          "https://www.istanbulkart.istanbul/ucretler-limitler",
+          "https://www.haberturk.com/tam-ve-ogrenci-akbil-ne-kadar-oldu-aylik-abonman-ucreti-kac-tl-2026-istanbul-da-tam-ve-ogrenci-akbil-ne-kadar-oldu-3899253"
+        ]
+      },
+      {
+        "name": "Istanbulkart card (one-off purchase)",
+        "price": 165,
+        "currency": "TRY",
+        "notes": "Card price only; top it up at machines (cash or card) or in the Istanbulkart app. Worth it for any stay over a day.",
+        "verification": "verified",
+        "source": "https://www.istanbulkart.istanbul/ucretler-limitler"
+      },
+      {
+        "name": "Single-ride disposable card (BİRgeç)",
+        "price": 65,
+        "currency": "TRY",
+        "notes": "Multi-ride disposables also exist: 2 rides 120 TL, 5 rides 275 TL, 10 rides 530 TL. Dearer per ride than a loaded Istanbulkart.",
+        "verification": "verified",
+        "source": "https://www.istanbulkart.istanbul/ucretler-limitler"
+      },
+      {
+        "name": "Istanbul City Card, 1-day unlimited",
+        "price": 855,
+        "currency": "TRY",
+        "notes": "Unlimited rides; 3 days 1,660 TL, 5 days 3,390 TL, 7 days 4,345 TL, 15 days 6,540 TL. Only worth it if you ride more than about 18 times a day on the 1-day card; most visitors save with a plain Istanbulkart.",
+        "verification": "verified",
+        "source": "https://www.istanbulkart.istanbul/ucretler-limitler"
+      }
+    ],
+    "passes": [
+      "Istanbul City Card unlimited passes: 1, 3, 5, 7 and 15 days (855 to 6,540 TL)",
+      "Mavi Kart monthly pass 3,628 TL from 20 July 2026, for semester residents (personalised card)",
+      "Student Istanbulkart (22.55 TL a ride) for students enrolled at a Turkish university, applied for online",
+      "MuseumPass Istanbul EUR 105, five days, 13 state museums (not Hagia Sophia, the Basilica Cistern or the national palaces)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Istanbulkart (top-ups, balance)",
+      "Metro İstanbul",
+      "Moovit",
+      "Google Maps (good transit directions)",
+      "BiTaksi",
+      "Uber",
+      "obilet (intercity buses)"
+    ],
+    "rideshare": [
+      "BiTaksi (licensed taxis)",
+      "Uber (licensed taxis)"
+    ],
+    "bikes_scooters": "The flat shore paths (Kadıköy-Moda, the Bosphorus north of Beşiktaş, the Golden Horn) suit İsbike city bikes and app e-scooters; the hills and traffic elsewhere do not. Background knowledge: rental scooters cannot be ridden on pavements and have age limits.",
+    "night_transport": "Most metro, tram and ferry lines stop around midnight. After that use night buses, a taxi via BiTaksi or Uber, or plan to be on the right continent: the last ferries cross well before midnight. Background knowledge: some lines have run all night at weekends in past years; check the Metro İstanbul app."
+  },
+  "neighborhoods": [
+    {
+      "name": "Sultanahmet",
+      "vibe": "The old city: Hagia Sophia, Blue Mosque, Topkapı; quiet at night",
+      "stay_here_if": "You have two or three days and want every big sight on foot"
+    },
+    {
+      "name": "Beyoğlu (Galata, Cihangir, Taksim side streets)",
+      "vibe": "Bars, rooftops, live music, İstiklal Avenue, steep cobbled streets",
+      "stay_here_if": "You want nightlife and a central metro and funicular link"
+    },
+    {
+      "name": "Karaköy",
+      "vibe": "Waterfront cafes, galleries, ferry piers, below Galata",
+      "stay_here_if": "You want to be between the old city and Beyoğlu with ferries at the door"
+    },
+    {
+      "name": "Kadıköy and Moda",
+      "vibe": "Asian side, student and local, food market, cheap bars, seafront park",
+      "stay_here_if": "You want a lived-in Istanbul, lower prices and the SAW metro"
+    },
+    {
+      "name": "Beşiktaş",
+      "vibe": "University crowd, busy çarşı bars, Bosphorus ferries, football",
+      "stay_here_if": "You want a lively local base near Dolmabahçe and the Bosphorus"
+    },
+    {
+      "name": "Balat and Fener",
+      "vibe": "Colourful old houses on the Golden Horn, cafes, churches and synagogues",
+      "stay_here_if": "You want character and quiet over convenience"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Hagia Sophia",
+      "category": "landmark",
+      "why": "Sixth-century Byzantine church, then mosque, then museum, and a mosque again since 2020; mosaics and the vast dome",
+      "price_note": "EUR 25 for foreign visitors since 15 January 2024, through a separate tourist entrance and route along the upper galleries; the ground floor is for worshippers. Not on the MuseumPass.",
+      "booking": "recommended",
+      "student_tip": "Go at opening; tourist visits pause around Friday midday prayers. Women need a headscarf and everyone needs covered shoulders and knees",
+      "verification": "verified",
+      "source": "https://www.cnnturk.com/turkiye/ayasofyaya-giris-yabanci-turiste-25-euro-oldu"
+    },
+    {
+      "name": "Topkapı Palace",
+      "category": "museum",
+      "why": "The Ottoman sultans' palace: courtyards, treasury, sacred relics and Bosphorus views",
+      "price_note": "Combined ticket (palace, Harem and Hagia Irene) 2,750 TL for foreign visitors; Harem alone 1,050 TL. Closed Tuesdays; ticket office 9am to 5pm. Foreign students aged 12 to 25 pay twice the reduced price (reduced combined ticket 250 TL) with a physical ISIC card.",
+      "booking": "recommended",
+      "student_tip": "Bring a physical ISIC card: it cuts the combined ticket by more than three-quarters",
+      "verification": "verified",
+      "source": "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Palace"
+    },
+    {
+      "name": "Blue Mosque (Sultan Ahmed Mosque)",
+      "category": "landmark",
+      "why": "Six minarets and 20,000 blue İznik tiles, facing Hagia Sophia",
+      "price_note": "Free; closed to tourists during the five daily prayers",
+      "booking": "none",
+      "student_tip": "Check prayer times on a phone app and arrive between them"
+    },
+    {
+      "name": "Galata Tower",
+      "category": "viewpoint",
+      "why": "Genoese tower with a 360-degree view over the Golden Horn and Bosphorus",
+      "price_note": "EUR 30, open daily 8:30am to 6:30pm (last entry about 6:14pm); evening opening to 10pm. Included in MuseumPass Istanbul.",
+      "booking": "recommended",
+      "student_tip": "The queue is long and the view from free rooftop cafes nearby is nearly as good",
+      "verification": "verified",
+      "source": "https://muze.gov.tr/muze-detay?SectionId=GLT04&DistId=MRK"
+    },
+    {
+      "name": "Bosphorus by public ferry",
+      "category": "experience",
+      "why": "The best cheap thing in the city: cross between Europe and Asia with gulls, tea and skyline",
+      "price_note": "One Istanbulkart fare per crossing (46.20 TL from July 2026); longer Bosphorus tours cost more",
+      "booking": "none",
+      "student_tip": "Eminönü or Karaköy to Kadıköy, sunset, outside deck"
+    },
+    {
+      "name": "Grand Bazaar",
+      "category": "culture",
+      "why": "One of the world's oldest covered markets: 60-odd lanes of carpets, lamps, gold and tea",
+      "price_note": "Free; closed Sundays",
+      "booking": "none",
+      "student_tip": "Haggle with a smile and walk away if pushed; prices start high"
+    },
+    {
+      "name": "Süleymaniye Mosque",
+      "category": "landmark",
+      "why": "Sinan's masterpiece on the Third Hill, calmer than the Blue Mosque, with Golden Horn views from the gardens",
+      "price_note": "Free; closed to tourists during prayers",
+      "booking": "none"
+    },
+    {
+      "name": "Basilica Cistern",
+      "category": "history",
+      "why": "Underground Byzantine reservoir of 336 columns and two Medusa heads",
+      "price_note": "Paid, separate ticket, not on the MuseumPass; run by the city's culture company. No 2026 price was confirmed.",
+      "booking": "recommended"
+    },
+    {
+      "name": "Dolmabahçe Palace",
+      "category": "museum",
+      "why": "Gilded 19th-century palace on the Bosphorus where Atatürk died",
+      "price_note": "Selamlık, Harem and Painting Museum together 2,000 TL for foreign visitors; closed Mondays; ticket office 9am to 5pm",
+      "booking": "recommended",
+      "verification": "verified",
+      "source": "https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Palace"
+    },
+    {
+      "name": "Istanbul Archaeological Museums",
+      "category": "museum",
+      "why": "Turkey's first museum: the Alexander Sarcophagus, the Tiled Pavilion and ancient Near Eastern finds",
+      "price_note": "EUR 15; open daily 9am to 6:30pm (box office closes 5:30pm). Included in MuseumPass Istanbul.",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://muze.gov.tr/muze-detay?SectionId=IAR01&DistId=IAR"
+    },
+    {
+      "name": "Kadıköy market streets and Moda",
+      "category": "neighborhood",
+      "why": "Fish stalls, pickle shops, meyhanes and a seafront park on the Asian side",
+      "price_note": "Free to wander",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Ferries across the Bosphorus for one transit fare",
+    "Mosques are free: Blue Mosque, Süleymaniye, Rüstem Pasha, New Mosque",
+    "Sunset on the Moda seafront or at Çamlıca Hill on the Asian side",
+    "Gülhane Park, below Topkapı, with tulips in April",
+    "Walking the Galata Bridge, with fishermen above and fish restaurants below",
+    "Tarık Zafer Tunaya Cultural Centre on İstiklal, free to visit",
+    "Balat and Fener streets on the Golden Horn",
+    "Kadıköy's Tuesday market (Salı Pazarı) for produce and clothes"
+  ],
+  "student_discounts": [
+    "National palaces (Topkapı, Dolmabahçe and others): foreign students aged 12 to 25 pay twice the reduced price with a physical ISIC card, far below the full foreign fare",
+    "Students enrolled at a Turkish university can get a Student Istanbulkart (22.55 TL a ride, monthly pass 653 TL)",
+    "Many concert venues and cinemas give student prices with a Turkish student card"
+  ],
+  "hidden_gems": [
+    "Rüstem Pasha Mosque, small and covered in İznik tiles, above the Spice Bazaar",
+    "Kuzguncuk, a wooden-house village on the Asian shore",
+    "Rumeli Hisarı fortress on the Bosphorus",
+    "Yeldeğirmeni street art behind Kadıköy",
+    "Çukurcuma antique shops below Cihangir",
+    "Pierre Loti hill above Eyüp by cable car"
+  ],
+  "day_trips": [
+    {
+      "name": "Princes' Islands (Büyükada)",
+      "minutes": 90,
+      "mode": "public ferry from Kabataş or Kadıköy",
+      "why": "Car-free islands, pine woods, old wooden mansions, bikes and swimming"
+    },
+    {
+      "name": "Bursa",
+      "minutes": 150,
+      "mode": "fast ferry to Mudanya or Güzelyalı plus bus",
+      "why": "First Ottoman capital, İskender kebab, silk market, Uludağ cable car"
+    },
+    {
+      "name": "Edirne",
+      "minutes": 150,
+      "mode": "coach",
+      "why": "Sinan's Selimiye Mosque and the Kırkpınar oil-wrestling town"
+    },
+    {
+      "name": "Şile and the Black Sea coast",
+      "minutes": 100,
+      "mode": "bus",
+      "why": "Beaches, cliffs and a lighthouse on the Black Sea"
+    },
+    {
+      "name": "Belgrad Forest",
+      "minutes": 60,
+      "mode": "bus or taxi",
+      "why": "Walking trails, Ottoman reservoirs and aqueducts"
+    }
+  ],
+  "weekend_trips_from_here": ["cappadocia", "ephesus-selcuk", "athens", "thessaloniki", "sofia", "bucharest", "chania", "santorini"],
+  "food_drink": {
+    "must_try": [
+      "Simit (sesame bread ring) with tea for breakfast",
+      "Full Turkish breakfast (serpme kahvaltı), best on a weekend",
+      "Balık ekmek (fish sandwich) at Eminönü",
+      "Döner, lahmacun and pide",
+      "Midye dolma (stuffed mussels) from street sellers",
+      "Meze and rakı at a meyhane",
+      "Baklava and künefe",
+      "Turkish coffee and endless çay"
+    ],
+    "cheap_eats": [
+      "Esnaf lokantası (tradesmen's canteens) with steam-tray stews",
+      "Döner and dürüm shops",
+      "Kadıköy market lunch counters",
+      "Börek bakeries in the morning",
+      "Balık ekmek boats and stalls at Eminönü"
+    ],
+    "coffee": [
+      "Mandabatmaz (classic Turkish coffee in a Beyoğlu alley)",
+      "Fazıl Bey (Turkish coffee roaster in Kadıköy)",
+      "Third-wave cafes cluster in Karaköy, Cihangir and Moda"
+    ],
+    "markets": [
+      "Spice Bazaar (Mısır Çarşısı), Eminönü",
+      "Kadıköy market streets",
+      "Kadıköy Tuesday market (Salı Pazarı)",
+      "Fatih Wednesday market (Çarşamba Pazarı)"
+    ],
+    "typical_prices": {
+      "coffee": 150,
+      "beer": 300,
+      "cheap_meal": 300,
+      "sit_down_meal": 1000,
+      "currency": "TRY",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Beyoğlu (Asmalımescit, Nevizade, side streets off İstiklal)",
+        "vibe": "Meyhanes, rooftop bars, live music and clubs"
+      },
+      {
+        "name": "Karaköy",
+        "vibe": "Cocktail bars and waterfront terraces"
+      },
+      {
+        "name": "Kadıköy (Kadife Sokak, the 'bar street', and Moda)",
+        "vibe": "Cheap student bars, rock pubs, mixed local crowd"
+      },
+      {
+        "name": "Beşiktaş çarşı",
+        "vibe": "Packed beer bars full of students and football fans"
+      },
+      {
+        "name": "Bomonti",
+        "vibe": "Converted brewery with concert halls and bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Nardis Jazz Club",
+        "type": "jazz club",
+        "note": "Live jazz most nights beside the Galata Tower for 24 years; concerts from 9:30pm, tickets about 1,000 TL (November 2026)"
+      },
+      {
+        "name": "Babylon",
+        "type": "concert venue and club",
+        "note": "Istanbul's best-known live music venue, now in the Bomontiada complex; world, electronic and indie acts with a full programme into December 2026"
+      },
+      {
+        "name": "360 Istanbul",
+        "type": "rooftop bar, restaurant and club",
+        "note": "Long-running rooftop off İstiklal with a 360-degree view; dressier and pricier"
+      }
+    ],
+    "venues_note": "Programmes for Nardis and Babylon and the 360 Istanbul site were seen live on 2026-11-26; verify each venue is open before display.",
+    "typical_hours": "Meyhanes from about 8pm; bars to about 2am; clubs and late bars later on weekends. Shops stop selling alcohol at night (see country rules), so buy early.",
+    "dress_code_note": "Casual in Kadıköy and Beşiktaş; smart-casual for rooftops and clubs, where doors can refuse sportswear or groups of men.",
+    "student_nights": "Kadıköy and Beşiktaş bars are where Istanbul's students go; happy-hour beer deals are common early in the evening. Expect drinks to cost more than food because of alcohol taxes."
+  },
+  "cannabis": {
+    "status": "illegal (strictly enforced)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking on the street, in parks or near mosques can be fined and draws disapproval, though beers on the Kadıköy and Moda seafront are common. Shops and kiosks may not sell alcohol from 10pm to 6am; licensed bars and restaurants keep serving. Buy spirits only in sealed bottles from real shops: the UK government reports methanol deaths from fake spirits in Istanbul.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Winter sales; occasional snow on the hills"
+    ],
+    "Feb": [
+      "Ramadan expected to begin around early-to-mid February 2027: iftar crowds at sunset in Sultanahmet"
+    ],
+    "Mar": [
+      "Ramazan Bayramı (Eid) holiday, expected around early-to-mid March 2027: offices close, coaches and flights fill up"
+    ],
+    "Apr": [
+      "Tulip Festival in Emirgan Park and Gülhane",
+      "Istanbul Film Festival"
+    ],
+    "May": [
+      "Kurban Bayramı (Eid al-Adha) holiday expected in mid-to-late May 2027",
+      "Conquest anniversary events on 29 May"
+    ],
+    "Jun": [
+      "Istanbul Music Festival (classical)"
+    ],
+    "Jul": [
+      "Istanbul Jazz Festival"
+    ],
+    "Sep": [
+      "Contemporary Istanbul art fair and gallery season"
+    ],
+    "Oct": [
+      "Republic Day on 29 October: flags and fireworks"
+    ],
+    "Nov": [
+      "Istanbul Marathon, the only one that crosses continents (Bosphorus bridge)"
+    ],
+    "Dec": [
+      "New Year's Eve crowds in Taksim and on the Bosphorus shore"
+    ]
+  },
+  "events_verification": "knowledge (recurring; Ramadan and Eid dates follow the lunar calendar and shift about 11 days earlier each year; confirm yearly dates)",
+  "events_sources": [
+    "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security"
+  ],
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot, humid and at peak crowds; long queues at Hagia Sophia and Topkapı"
+      },
+      {
+        "month": "Dec-Feb",
+        "why": "Cold, wet and grey with occasional snow; ferries can be cancelled in storms, but sights are quiet"
+      }
+    ],
+    "weather_summary": "Hot humid summers, mild springs and autumns, and chilly, rainy winters with the odd snowfall; the wind off the Bosphorus makes it feel colder."
+  },
+  "costs": {
+    "hostel_bed": [
+      12,
+      30
+    ],
+    "budget_hotel": [
+      40,
+      80
+    ],
+    "mid_hotel": [
+      80,
+      150
+    ],
+    "daily_budget": 50,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "1% of the room price for all paid overnight stays (national accommodation tax, cut from 2% for stays between 1 May and 31 December 2026; due to return to 2% on 1 January 2027 unless extended).",
+      "verification": "verified",
+      "sources": [
+        "https://kpmg.com/us/en/taxnewsflash/news/2026/07/tnf-turkiye-expansion-of-electronic-tax-notification-system-and-extension-of-temporary-earthquake-zone-vat-relief-guidance-on-accommodation-tax.html",
+        "https://www.alomaliye.com/2026/05/01/konaklama-vergisi-orani-2026-sonuna-kadar-yuzde-1-olarak-uygulanacak/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe for visitors, with street crime and scams in the tourist core. The US advisory is Level 2 for terrorism and arbitrary detention; avoid demonstrations and political posts.",
+    "pickpocket_hotspots": [
+      "İstiklal Avenue and Taksim Square",
+      "Sultanahmet square and the T1 tram",
+      "Grand Bazaar and Spice Bazaar",
+      "Eminönü piers and the Galata Bridge",
+      "The Metrobüs at rush hour"
+    ],
+    "scams": [
+      "The friendly-stranger bar scam around Taksim and Sultanahmet: a new 'friend' suggests a bar, then a huge bill arrives with bouncers; pick your own bars",
+      "Taxi tricks: no meter, long routes, or swapping a 200 TL note for a 20 and claiming you underpaid; count notes aloud and use BiTaksi or Uber",
+      "Shoe-shiner drops a brush, you hand it back, he polishes your shoes and demands money",
+      "Menus without prices or bills quoted in euros at inflated rates",
+      "Carpet-shop 'tours' and touts offering to guide you"
+    ],
+    "areas_caution_night": [
+      "Side streets off İstiklal and around Taksim when bars empty late (pickpocketing and bar scams)",
+      "Demonstration sites, especially Taksim Square on 1 May and protest days, when police close the area"
+    ],
+    "emergency": "112",
+    "verification": "knowledge",
+    "source": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere in central districts; carry lira cash for street food, markets, small cafes and tips. Check bills are in lira.",
+    "tap_water": "Treated and officially safe, but most people drink bottled or filtered water because of old pipes.",
+    "plug": "Type C/F, 230V",
+    "sim_esim": "Tourist SIMs from Turkcell, Vodafone or Türk Telekom need your passport; airport kiosks charge much more than town shops. Some eSIM services are restricted in Türkiye.",
+    "closures": "Topkapı closed Tuesdays, Dolmabahçe Mondays, Grand Bazaar Sundays. Mosques close to tourists during prayers and Hagia Sophia pauses tourist visits around Friday midday prayers. The first day of each Eid closes many sights.",
+    "lgbtq": "Same-sex relationships are legal but not recognised; Pride marches have been banned or broken up since 2015. Cihangir, Beyoğlu and Kadıköy are the most relaxed areas; be discreet elsewhere.",
+    "accessibility": "Hard going: steep hills, broken pavements, cobbles and stairs. Newer metro lines and the Marmaray have lifts; trams and ferries are partly step-free."
+  },
+  "etiquette": [
+    "In mosques: shoes off, shoulders and knees covered, women cover their hair, no visits during prayers, quiet voices",
+    "Never insult Atatürk, the flag or the state, online or off; it is a crime",
+    "Accept tea when it is offered in shops; it does not oblige you to buy",
+    "Do not blow your nose at the table or point the soles of your feet at people",
+    "Ask before photographing people, and never photograph military or police sites",
+    "Haggle in bazaars, not in shops with price tags"
+  ],
+  "rules_and_fines_2026": [
+    "Carrying photo ID is required by law; police check IDs in Istanbul",
+    "Misusing a discounted or someone else's Istanbulkart is charged at the full monthly-pass price plus the card price on first offence, and ten times the monthly-pass price after that",
+    "Smoking is banned on public transport and in all indoor public places",
+    "Insulting the nation, flag, president or Atatürk (including on social media) carries 6 months to 3 years in prison",
+    "Hagia Sophia charges foreign visitors EUR 25 and routes them through the upper galleries only"
+  ],
+  "whats_new_2026": [
+    "Istanbulkart fares up 10% on 20 July 2026: full fare 46.20 TL",
+    "M11 airport metro extended to Halkalı on 20 June 2026, linking the airport with the Marmaray and high-speed trains",
+    "Accommodation tax cut from 2% to 1% for stays from 1 May to 31 December 2026",
+    "Havaist restored its direct Sultanahmet airport line in July 2026 (EUR 8)"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "history",
+      "food",
+      "architecture",
+      "markets",
+      "nightlife",
+      "ferries"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Cheap day-to-day, but sight tickets for foreigners are priced in euros and add up (Hagia Sophia, Galata Tower, Topkapı). Two airports far apart: match the airport to the side of the city you stay on. Watch the Eid holiday dates for transport crunches. Good hub for cheap Pegasus and AJet flights to the Balkans, Greece and the Middle East."
+  },
+  "sources": [
+    {
+      "label": "Istanbulkart fees and fares (official)",
+      "url": "https://www.istanbulkart.istanbul/ucretler-limitler",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Habertürk: Istanbul fares rise 10% from 20 July 2026",
+      "url": "https://www.haberturk.com/tam-ve-ogrenci-akbil-ne-kadar-oldu-aylik-abonman-ucreti-kac-tl-2026-istanbul-da-tam-ve-ogrenci-akbil-ne-kadar-oldu-3899253",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Istanbul Airport: public transport, Havaist and M11 metro",
+      "url": "https://www.istairport.com/havalimani/havalimani-ulasim/sehirler-arasi/toplu-tasima-ile-ulasim",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Havaist blog: Sultanahmet line back in service (EUR 8)",
+      "url": "https://blog.hava.ist/?p=9121",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wego: Istanbul airport transfer guide (July 2026)",
+      "url": "https://blog.wego.com/istanbul-airport-transfer/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Havabus Sabiha Gökçen timetable",
+      "url": "https://www.havabus.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "CNN Türk: Hagia Sophia EUR 25 for foreign tourists",
+      "url": "https://www.cnnturk.com/turkiye/ayasofyaya-giris-yabanci-turiste-25-euro-oldu",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "National Palaces: Topkapı Palace tickets and hours",
+      "url": "https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Palace",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "National Palaces: Dolmabahçe Palace tickets and hours",
+      "url": "https://www.millisaraylar.gov.tr/Lokasyon/3/Dolmabahce-Palace",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ministry of Culture: Galata Tower",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=GLT04&DistId=MRK",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ministry of Culture: Istanbul Archaeological Museums",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=IAR01&DistId=IAR",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ministry of Culture: MuseumPass Istanbul",
+      "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-05-009",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "KPMG: Türkiye accommodation tax cut to 1% (May-December 2026)",
+      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/07/tnf-turkiye-expansion-of-electronic-tax-notification-system-and-extension-of-temporary-earthquake-zone-vat-relief-guidance-on-accommodation-tax.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Alomaliye: accommodation tax 1% until end of 2026",
+      "url": "https://www.alomaliye.com/2026/05/01/konaklama-vergisi-orani-2026-sonuna-kadar-yuzde-1-olarak-uygulanacak/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK government travel advice: Türkiye safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Nardis Jazz Club programme",
+      "url": "https://www.nardisjazz.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Babylon programme",
+      "url": "https://babylon.com.tr/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "360 Istanbul",
+      "url": "https://360istanbul.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Whether the 1% accommodation tax is extended past 31 December 2026 (if not, change the summary to 2%)",
+      "M11 airport metro fare (distance-based; not found)",
+      "Havaist fares to Taksim and other lines (2026 reports range 355-470 TL)",
+      "Havabus fares from Sabiha Gökçen",
+      "Airport taxi fare and the 2026 city taxi tariff",
+      "Basilica Cistern 2026 ticket price",
+      "Hagia Sophia EUR 25 still current (source is January 2024 launch report)",
+      "Istanbulkart transfer-fare amounts and contactless bank-card acceptance on all lines",
+      "Night-time shop alcohol sales ban hours",
+      "Whether any metro lines run all night at weekends",
+      "Ramadan and Eid dates for 2027",
+      "Typical prices (lira inflation)",
+      "venue list"
+    ]
+  }
+}
