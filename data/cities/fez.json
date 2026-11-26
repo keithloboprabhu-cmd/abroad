@@ -244,13 +244,7 @@
       "why": "The blue mountain town (better as an overnight)"
     }
   ],
-  "weekend_trips_from_here": [
-    "marrakech",
-    "rabat",
-    "malaga",
-    "seville",
-    "madrid"
-  ],
+  "weekend_trips_from_here": ["chefchaouen", "merzouga", "marrakech", "rabat", "malaga", "seville", "madrid"],
   "food_drink": {
     "must_try": [
       "Pastilla (pigeon or chicken pie with sugar and cinnamon), a Fez specialty",

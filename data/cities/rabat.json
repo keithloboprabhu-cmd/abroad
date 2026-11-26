@@ -271,13 +271,7 @@
       "why": "Whitewashed seaside town with murals"
     }
   ],
-  "weekend_trips_from_here": [
-    "fez",
-    "marrakech",
-    "seville",
-    "malaga",
-    "granada"
-  ],
+  "weekend_trips_from_here": ["tangier", "casablanca", "fez", "marrakech", "seville", "malaga", "granada"],
   "food_drink": {
     "must_try": [
       "Couscous on Fridays",

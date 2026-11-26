@@ -261,13 +261,7 @@
       "why": "Mud-brick ksar seen in many films; long day, better on a desert trip"
     }
   ],
-  "weekend_trips_from_here": [
-    "fez",
-    "rabat",
-    "seville",
-    "malaga",
-    "lisbon"
-  ],
+  "weekend_trips_from_here": ["essaouira", "ait-benhaddou", "merzouga", "fez", "rabat", "seville", "malaga", "lisbon"],
   "food_drink": {
     "must_try": [
       "Tanjia (slow-cooked beef or lamb urn, a Marrakech specialty)",
