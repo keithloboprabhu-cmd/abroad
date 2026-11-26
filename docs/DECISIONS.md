@@ -5,6 +5,21 @@ picking this up would otherwise have to rediscover. Newest first.
 
 ## Knowledge base (KB)
 
+**2026-11-26 · Tourist taxes carry announced changes and per-room grids.**
+Spring 2027 semesters fall after several announced rises (Riga doubles on
+1 January 2027, Vienna goes to 8% on 1 July 2027, Amsterdam to 16% in 2027).
+A rule now has an optional `changes` list, parsed from "rises to X on <date>",
+and the estimate uses the rate in force on the trip's first night. A new
+`per_room_night` type covers charges per room (Manchester, Liverpool, Brussels,
+Reykjavík) and per-room star grids (Greece). Plans that are not yet law stay in
+the prose only.
+
+**2026-11-26 · Research agents could not read some official sites.**
+travel.state.gov, several railways (SNCB, NS) and some tourism boards refuse
+automated fetches. Advisory levels were read from the State Department's
+public data feed (cadataapi.state.gov) instead and dated. Fares the agents could
+not open are `knowledge` and listed in each guide's `verify_before_launch`.
+
 **2026-11-25 · The samples are the standard, so the validator was fitted to them.**
 The seed files arrived and `packages/kb-schema/src/city.ts` mirrors them with
 strict objects. Three checks from the prompt had to bend, because the gold

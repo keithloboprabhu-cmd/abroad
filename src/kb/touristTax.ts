@@ -25,12 +25,27 @@ function rateFor(rule: PerNightRule, accommodationType?: string): number {
   return own ?? rule.amount;
 }
 
+/** The rule as it stands on `date`, with any announced change from on or before that day applied. */
+export function inForceOn(rule: TouristTaxRule, date?: string): TouristTaxRule {
+  if (!date || !rule.changes?.length) return rule;
+  const change = rule.changes.filter((c) => c.from <= date).sort((a, b) => a.from.localeCompare(b.from)).pop();
+  if (!change) return rule;
+  if ("percent" in rule && change.percent !== undefined) return { ...rule, percent: change.percent };
+  if ("amount" in rule && change.amount !== undefined) {
+    // A new flat rate replaces the whole grid: the guide gives one figure, not one per kind of stay.
+    const { by_accommodation_type: _grid, ...rest } = rule;
+    return { ...rest, amount: change.amount } as TouristTaxRule;
+  }
+  return rule;
+}
+
 const round2 = (x: number) => Math.round(x * 100) / 100;
 
 /** Total tourist tax for the stay. */
 export function touristTax(rule: TouristTaxRule | null | undefined, stay: Stay): number {
   if (!rule || stay.nights <= 0) return 0;
   if (rule.starts_on && stay.date && stay.date < rule.starts_on) return 0;
+  rule = inForceOn(rule, stay.date);
   const people = stay.people ?? 1;
   const nights = Math.min(stay.nights, rule.max_nights ?? stay.nights);
 

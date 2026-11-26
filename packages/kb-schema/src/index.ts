@@ -52,11 +52,16 @@ const accommodationRates = z.record(z.string(), z.number().nonnegative());
  */
 /** The day a tax comes into force, when the guide gives one. Stays before it pay nothing. */
 const starts_on = isoDate.optional();
+/** Rate changes already announced: from that day the amount or percent below applies instead. */
+const changes = z
+  .array(z.strictObject({ from: isoDate, amount: z.number().nonnegative().optional(), percent: z.number().positive().max(100).optional() }))
+  .optional();
 
 export const TouristTaxRule = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("per_person_night"),
     starts_on,
+    changes,
     amount: z.number().nonnegative(),
     /** The tax stops after this many nights. */
     max_nights: z.number().int().positive().optional(),
@@ -67,6 +72,7 @@ export const TouristTaxRule = z.discriminatedUnion("type", [
     /** A flat charge per occupied room or unit, however many share it. */
     type: z.literal("per_room_night"),
     starts_on,
+    changes,
     amount: z.number().nonnegative(),
     max_nights: z.number().int().positive().optional(),
     by_accommodation_type: accommodationRates.optional(),
@@ -74,6 +80,7 @@ export const TouristTaxRule = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("percent_of_room"),
     starts_on,
+    changes,
     /** Percent of the room price before tax, e.g. 12.5. */
     percent: z.number().positive().max(100),
     max_nights: z.number().int().positive().optional(),
@@ -81,6 +88,7 @@ export const TouristTaxRule = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("percent_capped"),
     starts_on,
+    changes,
     percent: z.number().positive().max(100),
     /** The most the tax can come to per person per night. */
     cap: z.number().positive().optional(),

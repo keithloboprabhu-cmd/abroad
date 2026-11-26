@@ -48,17 +48,51 @@ const MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "ju
 
 /** "from 25 January 2027", "since 1 April 2026", "starting 24 July 2026" -> "2027-01-25". */
 export function startDate(text: string): string | undefined {
-  const m = text.match(/\b(?:from|since|starting|starts on|as of)\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/i);
-  if (!m) return undefined;
-  const month = MONTH_NAMES.indexOf(m[2].toLowerCase());
-  if (month < 0) return undefined;
-  return `${m[3]}-${String(month + 1).padStart(2, "0")}-${m[1].padStart(2, "0")}`;
+  for (const m of text.matchAll(/\b(?:from|since|starting|starts on|as of)\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/gi)) {
+    // "The legal maximum rises to PLN 5 from 1 January 2027" is a change, not the start of this tax.
+    const sentence = text.slice(0, m.index).split(/[.;]/).pop() ?? "";
+    if (/\b(?:maximum|cap|ceiling|ris(?:es|ing|e)|increas\w*|doubl\w*|goes up|going up)\b/i.test(sentence)) continue;
+    const month = MONTH_NAMES.indexOf(m[2].toLowerCase());
+    if (month < 0) continue;
+    return `${m[3]}-${String(month + 1).padStart(2, "0")}-${m[1].padStart(2, "0")}`;
+  }
+  return undefined;
+}
+
+/**
+ * Announced rises: "rises to 8% on 1 July 2027", "doubles to EUR 2 per night on 1 January 2027",
+ * "rising to 16% in 2027". Only "on <date>" or "in <year>" count; "from <date>" is a start date,
+ * and a sentence about a legal maximum is not the city's own rate.
+ */
+export function rateChanges(text: string): { from: string; amount?: number; percent?: number }[] {
+  const out: { from: string; amount?: number; percent?: number }[] = [];
+  const re = new RegExp(
+    String.raw`(?:rises?|rising|doubles?|doubling|increases?|increasing|goes up|going up)\s+to\s+(?:(?:[A-Z]{3})\s+(\d+(?:\.\d+)?)|(\d+(?:\.\d+)?)%)(?:\s+(?:per|a)\s+(?:person\s+)?(?:per\s+)?night)?(?:\s+\([^)]*\))?\s+(?:on\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})|in\s+(\d{4}))`,
+    "gi",
+  );
+  for (const m of text.matchAll(re)) {
+    const before = text.slice(Math.max(0, m.index - 40), m.index).toLowerCase();
+    if (/maximum|cap|ceiling|levy/.test(before)) continue;
+    let from: string;
+    if (m[6]) from = `${m[6]}-01-01`;
+    else {
+      const month = MONTH_NAMES.indexOf(m[4].toLowerCase());
+      if (month < 0) continue;
+      from = `${m[5]}-${String(month + 1).padStart(2, "0")}-${m[3].padStart(2, "0")}`;
+    }
+    out.push(m[1] !== undefined ? { from, amount: Number(m[1]) } : { from, percent: Number(m[2]) });
+  }
+  return out;
 }
 
 export function parseTouristTax(summary: string): ParsedTax {
   const parsed = parseRule(summary);
+  if (parsed.kind !== "rule") return parsed;
   const starts = startDate(summary);
-  if (parsed.kind === "rule" && starts) parsed.rule = { ...parsed.rule, starts_on: starts };
+  if (starts) parsed.rule = { ...parsed.rule, starts_on: starts };
+  const isPercent = parsed.rule.type === "percent_of_room" || parsed.rule.type === "percent_capped";
+  const changes = rateChanges(summary.replace(/\s+/g, " ")).filter((c) => (isPercent ? c.percent !== undefined : c.amount !== undefined));
+  if (changes.length) parsed.rule = { ...parsed.rule, changes };
   return parsed;
 }
 

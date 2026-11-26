@@ -13,7 +13,7 @@ const ruleOf = (id: string) => {
 
 describe("parseTouristTax on the sample cities", () => {
   it("Amsterdam: 12.5% of the room price", () => {
-    expect(ruleOf("amsterdam")).toEqual({ type: "percent_of_room", percent: 12.5 });
+    expect(ruleOf("amsterdam")).toMatchObject({ type: "percent_of_room", percent: 12.5 });
     expect(touristTax(ruleOf("amsterdam"), { nights: 2, nightlyRate: 40 })).toBe(10);
   });
 
@@ -104,5 +104,27 @@ describe("a grid charged by the room (Greece)", () => {
     const rule = ruleOf("athens");
     expect(rule).toMatchObject({ type: "per_room_night", amount: 2, by_accommodation_type: { hotel_3: 5, rental: 8 } });
     expect(touristTax(rule, { nights: 2, people: 3, nightlyRate: 30, accommodationType: "rental" })).toBe(16);
+  });
+});
+
+describe("announced rate changes", () => {
+  it("applies Riga's doubling from 1 January 2027", () => {
+    const rule = ruleOf("riga");
+    expect(rule.changes).toEqual([{ from: "2027-01-01", amount: 2 }]);
+    expect(touristTax(rule, { nights: 3, nightlyRate: 20, date: "2026-12-10" })).toBe(3);
+    expect(touristTax(rule, { nights: 3, nightlyRate: 20, date: "2027-02-10" })).toBe(6);
+  });
+
+  it("applies Vienna's 8% from 1 July 2027 and Amsterdam's 16% in 2027", () => {
+    expect(touristTax(ruleOf("vienna"), { nights: 2, nightlyRate: 50, date: "2027-03-01" })).toBe(5);
+    expect(touristTax(ruleOf("vienna"), { nights: 2, nightlyRate: 50, date: "2027-08-01" })).toBe(8);
+    expect(ruleOf("amsterdam").changes).toEqual([{ from: "2027-01-01", percent: 16 }]);
+  });
+
+  it("does not read a change to a legal maximum as the tax's start (Gdańsk)", () => {
+    const rule = ruleOf("gdansk");
+    expect(rule.starts_on).toBeUndefined();
+    expect(rule.changes).toBeUndefined();
+    expect(touristTax(rule, { nights: 2, nightlyRate: 60, date: "2026-12-01" })).toBe(6.92);
   });
 });

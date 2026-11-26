@@ -91,6 +91,12 @@ patterns. Use the three-letter currency code before the amount.
 | Percentage, night cap | `5% of the accommodation cost, capped at 5 consecutive nights.` |
 | Percentage, money cap | `5% of the room price, capped at EUR 10 per night.` |
 
+A start date ("from 25 January 2027", "since 1 July 2026") means stays before
+it pay nothing. An announced rise is applied from its day when written as
+"rises to EUR 2 on 1 January 2027" or "rising to 16% in 2027". Write changes to a
+legal maximum or plans that are not yet law so they do not match (say "may",
+"is proposed", or "the legal maximum").
+
 Labels the parser knows: hostels, 1-star to 5-star, luxury hotels, hotels,
 short-term rentals, tourist apartments, campsites. `npm run kb:validate` fails
 if the sentence cannot be parsed.
