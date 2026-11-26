@@ -1,0 +1,79 @@
+{
+  "code": "JP",
+  "name": "Japan",
+  "schengen": false,
+  "eu": false,
+  "currency": "JPY (Japanese yen)",
+  "languages": [
+    "Japanese",
+    "English signs on trains and in big stations; spoken English is limited outside hotels and tourist sites"
+  ],
+  "entry_us_citizens": {
+    "summary": "Japan is outside Schengen, so Schengen rules do not apply. US citizens need no visa for tourist or business stays of up to 90 days. Your passport must be valid for your whole stay, you should carry proof of an onward or return ticket, and officers can refuse entry if you cannot show how you will support yourself. Fingerprints and a photo are taken on arrival. You cannot work, and you cannot switch to a student or work visa inside Japan: a semester program longer than 90 days needs a student visa arranged before you fly. Japan has passed a law (promulgated 5 June 2026) creating JESTA, an online pre-travel authorisation for visa-free visitors, but it is not running yet: the government targets a launch in fiscal year 2028 and the law sets 31 March 2029 as the latest start, with no fee announced. Departing travellers pay a JPY 3,000 international tourist tax (up from JPY 1,000 on 1 July 2026), normally added to the air ticket.",
+    "cost": "No visa fee; JPY 3,000 departure tax built into your ticket",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://www.timeout.com/tokyo/news/japan-moves-to-implement-new-pre-travel-jesta-authorisation-system-from-2028-031726",
+      "https://www.legit.ng/world/1732691-japan-signs-jesta-law-2026-travel-authorization-required-entry/",
+      "https://www.japan.travel/en/ca/news/japans-international-tourist-tax-is-increasing/"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed on an official page in this research (mofa.go.jp, moj.go.jp and the Japanese embassy sites block automated fetches): Visit Japan Web is a free, optional online form that turns immigration and customs declarations into QR codes for faster airport lanes. JESTA's launch date, fee and validity must be re-checked before any 2028 trip. The 5 June 2026 promulgation date and the 31 March 2029 outer limit come from a secondary news report (legit.ng) citing the Immigration Services Agency, which could not be opened; Time Out Tokyo (March 2026) confirms the fiscal-2028 target.",
+  "drinking_age": "20 (Japan lowered the age of adulthood to 18 in April 2022, but drinking, smoking and gambling stay at 20; bars and clubs check passports)",
+  "cannabis": {
+    "status": "illegal (use, possession and import are crimes; no medical exemption for visitors)",
+    "summary": "Cannabis is completely illegal in Japan, and Japan treats medical and recreational cannabis the same: a US prescription or a state medical card protects you from nothing. Since 12 December 2024 using cannabis is itself a crime, punishable by up to 7 years in prison; possession, growing, import and sale were already crimes with long prison terms. Most arrests of US citizens in Japan are for drugs, police use blood tests, sniffer dogs and street stops, and customs screens incoming parcels, so having cannabis mailed to you is treated as smuggling. CBD is legal only if its THC residue stays under Japan's limits in force since December 2024 (10 ppm for oils and powders, 0.1 ppm for liquids and 1 ppm for other products); many CBD oils, vapes and gummies sold legally in the US exceed them and count as narcotics. Do not bring any CBD or hemp product. A drug arrest usually means weeks of detention without bail during the investigation, then deportation and a re-entry ban that can be indefinite for drug offenders.",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://www.thestar.com.my/aseanplus/aseanplus-news/2024/12/12/japan-criminalises-cannabis-use-as-revised-laws-come-into-effect",
+      "https://globalforum.diaglobal.org/issue/february-2025/cannabis-derived-drugs-in-japan-new-legislation-and-outlook/",
+      "https://metropolisjapan.com/japan-tourist-rules-fines-2026/"
+    ]
+  },
+  "cannabis_note": "The 7-year maximum for use and the 12 December 2024 start date are from The Star and the DIA Global Forum. The THC residue limits are from Metropolis's 2026 rules guide; search summaries of Forbes Japan and Euromonitor gave the same tiers but labelled the drink and edible categories differently, so confirm against the Ministry of Health's notice before launch. The State Department page says CBD may be illegal depending on its THC content.",
+  "medicines_note": "Some common US medicines are banned in Japan, including Adderall and other amphetamine-based ADHD drugs, and some cold medicines containing pseudoephedrine are restricted. Carry medicines in original packaging with your prescription and check the Ministry of Health's import rules before you fly; bringing more than about a month's supply needs advance paperwork (background knowledge on the one-month rule).",
+  "emergency": {
+    "general": "110 (police)",
+    "ambulance_fire": "119",
+    "us_embassy_tokyo": "03-3224-5000"
+  },
+  "emergency_note": "Japan does not use 112. Few police officers speak English, so be ready to give your location; the Japan Visitor Hotline run by the national tourism board answers in English around the clock (background knowledge).",
+  "plugs": "Type A (two flat pins, the same as US plugs without the ground pin), 100V. US chargers work without an adapter; three-prong US plugs need a cheap adapter.",
+  "tipping": "Do not tip. Tipping is not part of Japanese culture and can cause confusion; staff may chase you to return the money. Good service is included in the price. Some upscale restaurants and hotels add a 10-15% service charge to the bill, and izakaya often charge a small cover (otoshi) that comes with a little starter dish.",
+  "tap_water": "Safe to drink everywhere.",
+  "payments": "Cards and phone payments are now accepted in most chains, convenience stores, department stores, taxis and hotels, but many small restaurants, ramen shops with ticket machines, temples, shrines and market stalls are cash-only. Carry JPY 10,000-20,000 in cash. 7-Eleven (Seven Bank) and Japan Post ATMs take US cards reliably. An IC transit card (Suica, PASMO or ICOCA) doubles as a payment card in convenience stores and vending machines.",
+  "rideshare_apps": [
+    "GO (taxi app)",
+    "Uber (books licensed taxis in big cities)",
+    "S.RIDE (Tokyo taxis)"
+  ],
+  "rideshare_note": "Private-car ride-hailing as in the US is still very limited in Japan; apps like GO and Uber mostly summon licensed taxis at the meter rate. Taxis are clean and safe but expensive, and rear doors open automatically. Trains stop running around midnight, so plan the last train or budget for a taxi (background knowledge).",
+  "transit_note": "Rechargeable IC cards (Suica, PASMO, ICOCA and others) work on almost all trains, subways and buses in every major city and can be added to an iPhone or Apple Watch wallet. Welcome Suica and Welcome PASMO are visitor versions with no deposit. The nationwide Japan Rail Pass rose on 1 October 2026 to JPY 53,000 for 7 days (ordinary class) when bought from overseas agents; the official online site still sold it at JPY 50,000 for a limited time. Because regional JR fares rose in 2023-2026, a 7-day pass pays off only for a long-distance loop such as Tokyo-Kyoto-Hiroshima and back. JR East raised its fares by about 7.1% on 14 March 2026.",
+  "transit_sources": [
+    "https://japanrailpass.net/en/purchase/price/",
+    "https://www.japan.travel/en/ca/news/price-increases-are-coming-to-the-nationwide-japan-rail-pass-2026/",
+    "https://www.timeout.com/tokyo/news/jr-east-is-raising-its-prices-starting-in-march-2026-080425"
+  ],
+  "smoking_note": "Smoking is banned inside most restaurants and bars, and smoking while walking is banned on the streets of central Tokyo wards and many other cities; use the marked smoking areas. Fines vary by ward (background knowledge).",
+  "carry_id_note": "Foreign visitors must carry their passport at all times; police can ask to see it and can detain you if you cannot show it. Knives with a locking blade or a folding blade over 5.5 cm are illegal to carry.",
+  "health_notes": "No special vaccinations are needed beyond routine ones. Healthcare is excellent, but Japan's national insurance covers only long-term residents, hospitals may ask for payment or proof of funds before treating you, and unpaid medical bills can stop you leaving the country; carry travel or student health insurance that includes medical evacuation. Some medicines legal in the US are banned (including Adderall); check before you fly and carry prescriptions in original packaging. Summers (July-August) bring dangerous heat and humidity, so drink water and watch for heatstroke; June-July is the rainy season and August-October is typhoon season. Japan has frequent earthquakes: learn your accommodation's evacuation route and turn on emergency alerts on your phone. Dial 119 for an ambulance. English-speaking mental-health care is hard to find outside the biggest cities.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 14 May 2025 and still current, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. The State Department's country page warns of spiked drinks, inflated bar bills and robberies in nightlife districts, naming Roppongi, Kabukicho, Shibuya and Ikebukuro.",
+  "sim": "Japan is not covered by US or EU roaming bundles at local rates. An eSIM that names Japan (data-only) is the easiest choice for a short trip; a semester student with a residence card can get a local plan from docomo, au, SoftBank or budget brands such as Rakuten Mobile, IIJmio or LINEMO. Data-only eSIMs do not give you a Japanese phone number, which some restaurant booking and taxi apps want.",
+  "driving_side": "left",
+  "student_cards": "Student prices at museums usually need a student ID from a Japanese school or a recognised card; ask for the 'gakusei' (student) rate. Many temples and museums have separate university-student prices. ISIC is accepted at some sights but not everywhere.",
+  "etiquette_note": "Bow lightly when greeting; take shoes off where you see a raised entry step or slippers; queue in lines marked on train platforms; keep phone calls off trains and keep voices low; do not eat while walking in busy streets; carry your rubbish home because public bins are rare. At shrines and temples, rinse your hands at the water basin, bow before entering gates and do not photograph where signs forbid it.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://cadataapi.state.gov/api/CountryTravelInformation",
+    "https://www.nippon.com/en/japan-data/h01285/",
+    "https://www.japan.travel/en/plan/international-tourist-tax/"
+  ],
+  "verification": "knowledge"
+}

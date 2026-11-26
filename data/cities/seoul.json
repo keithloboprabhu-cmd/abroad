@@ -1,0 +1,630 @@
+{
+  "id": "seoul",
+  "name": "Seoul",
+  "country_code": "KR",
+  "region": "East Asia",
+  "lat": 37.5665,
+  "lng": 126.978,
+  "timezone": "Asia/Seoul",
+  "currency": "KRW",
+  "languages": [
+    "Korean"
+  ],
+  "tagline": "Palaces and mountain trails beside K-pop, all-night barbecue and 24-hour cafes: a fast, safe, card-only megacity with superb, cheap transit.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Yonsei University",
+      "Korea University",
+      "Seoul National University",
+      "Ewha Womans University",
+      "Sogang University",
+      "Hanyang University"
+    ],
+    "note": "Korea's big universities run large international summer schools and exchange semesters taught in English; Sinchon (Yonsei, Ewha, Sogang) and Anam (Korea University) are the student hubs. Semester stays need a D-2 student visa."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "ICN",
+        "name": "Incheon International (main international airport, Terminals 1 and 2)",
+        "km_to_center": 50
+      },
+      {
+        "iata": "GMP",
+        "name": "Gimpo (domestic flights plus short-haul to Tokyo Haneda, Osaka, Shanghai and Taipei Songshan)",
+        "km_to_center": 17
+      }
+    ],
+    "main_rail_stations": [
+      "Seoul Station (KTX to Busan, AREX to the airports, City Airport Terminal check-in)",
+      "Yongsan (KTX to Gwangju and Mokpo, ITX)",
+      "Suseo (SRT high-speed trains to Busan, in Gangnam)",
+      "Cheongnyangni (KTX-Eum to Gangneung and the east coast)"
+    ],
+    "intercity_bus": "Express buses leave from Seoul Express Bus Terminal (Gangnam, also called Gosok Terminal) and Dong Seoul Terminal; cheap and frequent to every Korean city."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "ICN",
+      "mode": "train",
+      "route": "AREX all-stop train",
+      "to": "Seoul Station, via Hongik University (Hongdae), Gongdeok and Gimpo Airport",
+      "minutes": 60,
+      "price": 4750,
+      "currency": "KRW",
+      "notes": "Fare from Terminal 1 with a T-money or other transit card; KRW 5,350 from Terminal 2, and KRW 4,650 from Terminal 1 to Hongdae. A single-use card adds KRW 100 plus a KRW 500 deposit you get back at the exit. About an hour from T1 (longer from T2). Do not board the express by mistake.",
+      "verification": "verified",
+      "source": "https://www.airportrailroad.com/train/normal/fare"
+    },
+    {
+      "from_iata": "ICN",
+      "mode": "train",
+      "route": "AREX Express (non-stop, reserved seats)",
+      "to": "Seoul Station (City Airport Terminal)",
+      "minutes": 43,
+      "price": 13000,
+      "currency": "KRW",
+      "notes": "43 minutes from Terminal 1, 51 from Terminal 2. KRW 13,000 is the standard discounted adult fare (the regulated full fare is KRW 18,500 from T1 and KRW 19,100 from T2). Buy a ticket before boarding. Departing passengers on some airlines can check in and clear immigration at Seoul Station.",
+      "verification": "verified",
+      "source": "https://www.airportrailroad.com/train/express/introduce"
+    },
+    {
+      "from_iata": "ICN",
+      "mode": "bus",
+      "route": "Airport limousine buses (numbered routes to Myeongdong, Gangnam, Hongdae, Jamsil and hotels)",
+      "to": "Most districts, including late at night",
+      "minutes": null,
+      "price": null,
+      "currency": "KRW",
+      "notes": "Easiest with luggage and the only public option after the last train; fares not confirmed on an official page. Pay by card or T-money.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "GMP",
+      "mode": "subway or train",
+      "route": "Subway Line 5 or Line 9, or AREX",
+      "to": "Gwanghwamun and Jongno (Line 5), Yeouido and Gangnam (Line 9), Seoul Station or Hongdae (AREX)",
+      "minutes": 25,
+      "price": null,
+      "currency": "KRW",
+      "notes": "Normal subway fares from the KRW 1,550 base; exact fare depends on distance.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "A huge, clean subway network (Lines 1-9 plus regional lines) with English signs and announcements, backed by color-coded buses. Fares are distance-based with free transfers between subway and bus when you tap in and out with the same card. Neighborhoods are walkable but hilly.",
+    "tickets": [
+      {
+        "name": "Subway base fare (first 10 km, transit card)",
+        "price": 1550,
+        "currency": "KRW",
+        "notes": "Up from KRW 1,400 on 28 June 2025 across all greater-Seoul subway lines; longer trips add distance charges. An early-morning discount applies to the first trains.",
+        "verification": "verified",
+        "source": "https://www.koreajoongangdaily.com/korea/seoul-subway-prices-rising-to-1550-won-on-june-28/11965075"
+      },
+      {
+        "name": "City bus (blue and green, transit card)",
+        "price": 1500,
+        "currency": "KRW",
+        "notes": "Since 12 August 2023. Red express buses to the suburbs cost KRW 3,000 and late-night N (owl) buses KRW 2,500. Tap when you get off too, or you lose the free transfer (up to four transfers within 30 minutes, 60 minutes from 9pm to 7am).",
+        "verification": "verified",
+        "sources": [
+          "https://www.asiae.co.kr/en/article/2023081015571730934",
+          "https://www.seoultourism.org/seoul-bus-guide/"
+        ]
+      },
+      {
+        "name": "Climate Card short-term pass, 7 days (Seoul subway, buses and Ddareungi bikes)",
+        "price": 20000,
+        "currency": "KRW",
+        "notes": "Short-term Climate Card passes for 1, 2, 3, 5 and 7 days continue after the 30-day card ended on 1 October 2026, and work only within Seoul (not on AREX to the airport or trains outside the city). Prices for the shorter passes were not confirmed on an official page.",
+        "verification": "verified",
+        "source": "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-stop"
+      }
+    ],
+    "passes": [
+      "T-money card (from convenience stores and subway machines; top up with cash) for subway, buses and taxis nationwide",
+      "Climate Card short-term passes (1, 2, 3, 5 or 7 days; 7 days KRW 20,000), Seoul only",
+      "K-Pass (Modu-ui Card) monthly refund scheme replaced the 30-day Climate Card on 1 October 2026; it needs Korean registration, so it suits semester students with an Alien Registration Card, not tourists"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Naver Map (best for transit and walking directions)",
+      "KakaoMap",
+      "Kakao T (taxis)",
+      "Subway Korea or KakaoMetro",
+      "Papago (translation)"
+    ],
+    "rideshare": [
+      "Kakao T (taxis)",
+      "Uber (licensed taxis)",
+      "TADA"
+    ],
+    "bikes_scooters": "Ddareungi (Seoul Bike) public bike share across the city, with a foreigner-friendly app and day passes; great along the Han River paths. E-scooter rentals are common but riders need a driving licence and helmets are required by law.",
+    "night_transport": "Subway stops around midnight to 1am. Late-night N buses run the main corridors overnight (KRW 2,500). Taxis are cheap by US standards; a late-night surcharge applies and drivers at peak times (Friday and Saturday 11pm-2am in Gangnam, Hongdae and Itaewon) can be hard to get, so book with Kakao T."
+  },
+  "neighborhoods": [
+    {
+      "name": "Hongdae / Yeonnam-dong",
+      "vibe": "Student nightlife, buskers, indie music, cheap food, many hostels",
+      "stay_here_if": "You want nightlife and the direct AREX line from the airport"
+    },
+    {
+      "name": "Sinchon / Ewha",
+      "vibe": "University district: cheap eats, bars, noraebang (karaoke)",
+      "stay_here_if": "You want a student base near Yonsei, Ewha and Sogang"
+    },
+    {
+      "name": "Myeongdong / Jung-gu",
+      "vibe": "Shopping and street food, central, very touristy",
+      "stay_here_if": "You want to walk to palaces and markets"
+    },
+    {
+      "name": "Jongno / Insadong / Ikseon-dong",
+      "vibe": "Palaces, hanok alleys, tea houses, old Seoul",
+      "stay_here_if": "You want history and traditional guesthouses"
+    },
+    {
+      "name": "Itaewon / Haebangchon",
+      "vibe": "International food and bars, LGBTQ-friendly, hilly",
+      "stay_here_if": "You want an English-friendly, global scene"
+    },
+    {
+      "name": "Seongsu-dong",
+      "vibe": "Warehouse cafes, pop-up stores, design brands",
+      "stay_here_if": "You want Seoul's trendiest cafe district"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Gyeongbokgung Palace and the National Folk Museum",
+      "category": "history",
+      "why": "The grandest Joseon palace; changing of the guard at Gwanghwamun",
+      "price_note": "Small fee; free entry if you wear hanbok (rentals nearby); closed Tuesdays",
+      "booking": "none",
+      "student_tip": "Changdeokgung's Secret Garden needs a separate timed tour ticket: book ahead"
+    },
+    {
+      "name": "Bukchon Hanok Village",
+      "category": "neighborhood",
+      "why": "Hillside lanes of traditional tiled-roof homes between two palaces",
+      "price_note": "Free; residents live here, so visiting hours apply in the core area and noise is policed",
+      "booking": "none"
+    },
+    {
+      "name": "N Seoul Tower and Namsan",
+      "category": "viewpoint",
+      "why": "City panorama from the mountain in the middle of Seoul",
+      "price_note": "Walking up Namsan is free; cable car and observatory paid",
+      "booking": "none"
+    },
+    {
+      "name": "Changdeokgung Palace and Huwon (Secret Garden)",
+      "category": "history",
+      "why": "UNESCO-listed palace with a wooded royal garden",
+      "price_note": "Palace small fee; Secret Garden by guided tour with limited places",
+      "booking": "recommended"
+    },
+    {
+      "name": "War Memorial of Korea",
+      "category": "museum",
+      "why": "The Korean War told in depth, with outdoor aircraft and tanks",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "National Museum of Korea",
+      "category": "museum",
+      "why": "Korea's treasures from prehistory to the Joseon era, in a park in Yongsan",
+      "price_note": "Free (some special exhibitions paid)",
+      "booking": "none"
+    },
+    {
+      "name": "Gwangjang Market",
+      "category": "food",
+      "why": "Historic market for bindaetteok mung-bean pancakes, mayak gimbap and yukhoe",
+      "price_note": "Free entry; agree prices before ordering at food stalls",
+      "booking": "none"
+    },
+    {
+      "name": "DMZ and Panmunjom area tours",
+      "category": "history",
+      "why": "The border with North Korea: observatories, infiltration tunnels, Dorasan station",
+      "price_note": "Paid tours only; bring your passport. Joint Security Area access is often suspended, so check what the tour includes",
+      "booking": "required"
+    },
+    {
+      "name": "Han River parks (Yeouido, Banpo)",
+      "category": "outdoors",
+      "why": "Picnics, chimaek (fried chicken and beer), bike paths, the Banpo rainbow fountain",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Lotte World Tower Seoul Sky",
+      "category": "viewpoint",
+      "why": "Observation deck at the top of Korea's tallest building",
+      "price_note": "Paid; cheaper online",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "National Museum of Korea and the War Memorial, both free",
+    "Hiking Bukhansan, Inwangsan or Namsan (free, reachable by subway)",
+    "Han River parks for picnics and sunset",
+    "Cheonggyecheon stream walk downtown",
+    "Busking and street performances in Hongdae on weekend evenings",
+    "Free palace entry when wearing hanbok"
+  ],
+  "student_discounts": [
+    "Most palaces and museums are cheap or free already",
+    "Some attractions and performances give ISIC or university-ID discounts",
+    "Semester students with an Alien Registration Card can join the K-Pass fare-refund scheme"
+  ],
+  "hidden_gems": [
+    "Seochon village west of Gyeongbokgung: old shops and cafes",
+    "Ihwa Mural Village and the Seoul City Wall trail at Naksan Park",
+    "Mangwon Market and Mangwon Han River Park",
+    "Seoullo 7017 elevated park above Seoul Station",
+    "Haneul Park on a former landfill, famous for silver grass in October"
+  ],
+  "day_trips": [
+    {
+      "name": "Suwon Hwaseong Fortress",
+      "minutes": 60,
+      "mode": "subway Line 1 or Suin-Bundang Line",
+      "why": "UNESCO-listed fortress walls and Suwon's famous fried chicken street"
+    },
+    {
+      "name": "DMZ",
+      "minutes": 90,
+      "mode": "organised tour bus",
+      "why": "Observatories and tunnels at the North Korean border"
+    },
+    {
+      "name": "Nami Island and Chuncheon",
+      "minutes": 90,
+      "mode": "ITX-Cheongchun train or Gyeongchun Line",
+      "why": "Tree-lined island and dakgalbi (spicy stir-fried chicken)"
+    },
+    {
+      "name": "Incheon Chinatown and Songdo",
+      "minutes": 60,
+      "mode": "subway Line 1",
+      "why": "Jjajangmyeon's birthplace and a futuristic waterfront"
+    },
+    {
+      "name": "Bukhansan National Park",
+      "minutes": 45,
+      "mode": "subway and bus",
+      "why": "Granite peaks with city views; one of the world's most visited parks"
+    },
+    {
+      "name": "Jeonju Hanok Village",
+      "minutes": 100,
+      "mode": "KTX from Yongsan",
+      "why": "Hundreds of hanok houses and Korea's best bibimbap (better overnight)"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "tokyo",
+    "osaka",
+    "kyoto",
+    "taipei",
+    "shanghai",
+    "beijing",
+    "hong-kong"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Korean barbecue (samgyeopsal pork belly, galbi)",
+      "Korean fried chicken with beer (chimaek)",
+      "Tteokbokki and street snacks",
+      "Bibimbap and kimchi jjigae",
+      "Naengmyeon cold noodles in summer",
+      "Soju and makgeolli (rice wine) with jeon pancakes",
+      "Bingsu shaved-ice dessert"
+    ],
+    "cheap_eats": [
+      "Gimbap chains (Gimbap Cheonguk) for meals under KRW 10,000",
+      "Convenience-store ramyeon and triangle gimbap",
+      "University-area set meals in Sinchon and Anam",
+      "Market stalls at Gwangjang and Mangwon"
+    ],
+    "coffee": [
+      "Seongsu-dong and Yeonnam-dong warehouse cafes",
+      "Chain cafes (Ediya, Mega Coffee, Compose) for cheap iced americanos",
+      "24-hour study cafes near universities"
+    ],
+    "markets": [
+      "Gwangjang Market",
+      "Namdaemun Market",
+      "Mangwon Market",
+      "Noryangjin Fish Market",
+      "Myeongdong street-food stalls (evenings)"
+    ],
+    "typical_prices": {
+      "coffee": 5000,
+      "beer": 5000,
+      "cheap_meal": 9000,
+      "sit_down_meal": 25000,
+      "currency": "KRW",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Hongdae",
+        "vibe": "Student clubs, live houses, street drinking and buskers; busiest Friday and Saturday"
+      },
+      {
+        "name": "Itaewon",
+        "vibe": "International bars and clubs, underground electronic music, LGBTQ-friendly Homo Hill"
+      },
+      {
+        "name": "Gangnam / Sinsa",
+        "vibe": "Bigger, pricier clubs and lounges with strict door policies"
+      },
+      {
+        "name": "Euljiro",
+        "vibe": "Hidden bars and old beer halls (Nogari Alley) among printing workshops"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Cakeshop",
+        "type": "club",
+        "note": "Basement underground electronic club in Itaewon, opened in 2012 and one of Seoul's longest-running; toured Korea in summer 2026 and has shows listed for December 2026"
+      },
+      {
+        "name": "KT&G Sangsangmadang Hongdae live hall",
+        "type": "live music venue",
+        "note": "Arts complex in Hongdae open since September 2007 with a concert hall for indie and pop acts; concerts listed for December 2026"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Cakeshop and Sangsangmadang both had shows listed for December 2026.",
+    "typical_hours": "Bars and pojangmacha (tent bars) run late, often to 2am-5am; clubs from about 10pm until 5am or 6am.",
+    "dress_code_note": "Casual in Hongdae and Itaewon; Gangnam clubs enforce smart dress and can refuse foreigners or groups without explanation. Always carry your passport: ID is checked and the age is 19 by birth year.",
+    "student_nights": "Hongdae clubs have cheaper weekday entry and sometimes free entry before midnight; university festivals in May and September host free K-pop concerts."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "19 (counted by birth year: from 1 January of the year you turn 19)",
+    "public_drinking": "Drinking in public is generally legal and common, including in Han River parks and Hongdae's streets, and convenience stores sell alcohol around the clock. Local governments can designate alcohol-free zones in some parks and playgrounds, with fines; look for signs (background knowledge on the zones).",
+    "verification": "verified",
+    "source": "https://www.koreaherald.com/view.php?ud=20230627000530"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Seollal (Lunar New Year) holiday in late January or February: many shops close and trains sell out"
+    ],
+    "Apr": [
+      "Cherry blossoms at Yeouido Yunjung-ro and Seokchon Lake (early April)"
+    ],
+    "May": [
+      "Lotus Lantern Festival parade before Buddha's Birthday",
+      "University festivals with free K-pop concerts",
+      "Seoul Jazz Festival"
+    ],
+    "Jun": [
+      "Seoul Queer Culture Festival (early summer)"
+    ],
+    "Sep": [
+      "Chuseok harvest holiday (September or early October): palaces are busy, many restaurants close"
+    ],
+    "Oct": [
+      "Seoul International Fireworks Festival over the Han River at Yeouido",
+      "Silver-grass season at Haneul Park"
+    ],
+    "Nov": [
+      "Seoul Lantern Festival on Cheonggyecheon stream",
+      "Autumn leaves in palace gardens and Namsan"
+    ],
+    "Dec": [
+      "Christmas lights in Myeongdong and Gwanghwamun; Bosingak bell-ringing on New Year's Eve"
+    ]
+  },
+  "events_verification": "knowledge (recurring; Seollal and Chuseok follow the lunar calendar, so confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Monsoon rain, flooding and hot, humid weather"
+      },
+      {
+        "month": "Dec-Feb",
+        "why": "Bitterly cold, dry winters, often well below freezing"
+      },
+      {
+        "month": "Mar-May",
+        "why": "Fine dust and yellow dust days: check air quality and carry masks"
+      }
+    ],
+    "weather_summary": "Four sharp seasons: hot, wet summers with a July-August monsoon; freezing, dry winters; short, beautiful springs and autumns."
+  },
+  "costs": {
+    "hostel_bed": [
+      20000,
+      40000
+    ],
+    "budget_hotel": [
+      60000,
+      110000
+    ],
+    "mid_hotel": [
+      120000,
+      220000
+    ],
+    "daily_budget": 85000,
+    "currency": "KRW",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Seoul as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Very safe for most visitors, with low violent crime. The State Department reports regular sexual assaults on US citizens, mostly young women and acquaintances met through social media or dating apps, often after drinking. Large demonstrations happen with little notice around Gwanghwamun, City Hall and the US Embassy.",
+    "pickpocket_hotspots": [
+      "Myeongdong and Namdaemun market crowds",
+      "Hongdae on weekend nights",
+      "Crowded subway lines at rush hour"
+    ],
+    "scams": [
+      "Unlicensed taxis and touts at the airport arrivals hall: use the official taxi rank, AREX or Kakao T",
+      "Friendly strangers inviting you to a 'cultural ceremony' or survey, often religious-group recruiting",
+      "Overcharging at some Myeongdong and market food stalls: check the price first"
+    ],
+    "areas_caution_night": [
+      "Crowded entertainment and nightlife districts (Itaewon, Hongdae, Gangnam) late at night, where the State Department advises going in groups and using licensed taxis",
+      "Very dense Halloween and festival crowds in narrow alleys (the 2022 Itaewon crowd crush); leave if crowds stop moving"
+    ],
+    "emergency": "112 police, 119 ambulance and fire; 1330 tourist helpline",
+    "verification": "verified",
+    "source": "https://cadataapi.state.gov/api/CountryTravelInformation"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards everywhere, even for small amounts and in taxis; keep some cash for T-money top-ups and traditional market stalls. Global ATMs at convenience stores take US cards.",
+    "tap_water": "Officially safe (Arisu), though locals drink filtered water; restaurants serve free filtered water.",
+    "plug": "Type C/F, 220V (US devices need an adapter)",
+    "sim_esim": "Buy a tourist SIM or eSIM at Incheon; a Korean number makes Kakao T, delivery apps and identity checks easier.",
+    "closures": "Many palaces close Mondays or Tuesdays (Gyeongbokgung closes Tuesdays); Seollal and Chuseok holidays close many family-run businesses for several days.",
+    "lgbtq": "Same-sex relations are legal but society is conservative and same-sex marriage is not recognised. Itaewon's Homo Hill and Jongno 3-ga are the main gay areas; the Seoul Queer Culture Festival runs in early summer.",
+    "accessibility": "Subway stations have elevators, tactile paving and Braille; older neighborhoods and hiking-style hills are steep. Seoul runs accessible call taxis."
+  },
+  "etiquette": [
+    "Leave the pink seats on the subway for pregnant women and priority seats for the elderly, even when the train is packed",
+    "Pour drinks for others and turn away from elders when you drink",
+    "Hand and receive things, including cards and money, with both hands",
+    "Keep your voice down on public transport",
+    "In Bukchon, keep quiet and respect residents' visiting hours"
+  ],
+  "rules_and_fines_2026": [
+    "US citizens can enter without a K-ETA until 31 December 2026 but must file the free e-Arrival Card online before landing; check k-eta.go.kr for 2027 rules",
+    "Cannabis use, including in countries where it is legal, is prosecuted for Korean nationals; foreigners face prison, fines and deportation",
+    "E-scooter riders need a driving licence and a helmet",
+    "Bukchon Hanok Village restricts tourist visiting hours in its core residential area"
+  ],
+  "whats_new_2026": [
+    "The 30-day Climate Card unlimited pass ended on 1 October 2026, replaced by the national K-Pass (Modu-ui Card) and a Seoul 'Climate Pass' for registered residents; the 1- to 7-day Climate Card tourist passes continue (7 days KRW 20,000)",
+    "The K-ETA exemption for US citizens was extended through 31 December 2026; no 2027 extension had been announced by late November 2026",
+    "The AREX Express from Incheon to Seoul Station costs KRW 13,000 (43 minutes from Terminal 1)"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "food",
+      "nightlife",
+      "k-pop",
+      "shopping",
+      "history",
+      "hiking"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "May",
+      "Oct"
+    ],
+    "notes": "Cheap transit and food, mid-priced beds. Base for Suwon, the DMZ and Chuncheon; Busan and Jeju are weekend trips by KTX or a short flight. Penalize July-August monsoon and deep-winter cold."
+  },
+  "sources": [
+    {
+      "label": "AREX: all-stop train fares",
+      "url": "https://www.airportrailroad.com/train/normal/fare",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "AREX: Express train introduction and fares",
+      "url": "https://www.airportrailroad.com/train/express/introduce",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Korea JoongAng Daily: subway fare rises to KRW 1,550",
+      "url": "https://www.koreajoongangdaily.com/korea/seoul-subway-prices-rising-to-1550-won-on-june-28/11965075",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Asia Business Daily: Seoul city bus fare KRW 1,500",
+      "url": "https://www.asiae.co.kr/en/article/2023081015571730934",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Seoul Tourism Guide: bus fares and transfers",
+      "url": "https://www.seoultourism.org/seoul-bus-guide/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Seoul Metropolitan Government: Climate Card end FAQ",
+      "url": "https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-stop",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Korea Herald: legal age for alcohol",
+      "url": "https://www.koreaherald.com/view.php?ud=20230627000530",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information feed (South Korea)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Korean Ministry of Foreign Affairs: K-ETA exemption extended through 2026",
+      "url": "https://overseas.mofa.go.kr/us-en/brd/m_4500/view.do?seq=761106",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Mixmag Asia: Cakeshop 2026 tour",
+      "url": "https://mixmag.asia/read/cakeshop-seoul-south-korea-tour-2026-local",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Songkick: Cakeshop Seoul events",
+      "url": "https://www.songkick.com/venues/2728058-cakeshop",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "KT&G Sangsangmadang Hongdae",
+      "url": "https://www.sangsangmadang.com/main/HD",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Whether a tourist or accommodation tax exists in Seoul (none found; not confirmed on an official page)",
+      "Airport limousine bus fares",
+      "Gimpo transfer fares",
+      "Prices of the 1-, 2-, 3- and 5-day Climate Card passes",
+      "K-ETA rules for US citizens from 1 January 2027",
+      "Bukchon visiting-hour rules and fines",
+      "E-scooter licence and helmet rules",
+      "Gyeongbokgung closing day and hanbok free-entry rule",
+      "Alcohol-free zones in parks",
+      "Venue list (Cakeshop, Sangsangmadang)",
+      "Festival dates (Seollal, Chuseok, lantern and fireworks festivals)"
+    ]
+  }
+}

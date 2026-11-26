@@ -1,0 +1,696 @@
+{
+  "id": "tokyo",
+  "name": "Tokyo",
+  "country_code": "JP",
+  "region": "East Asia",
+  "lat": 35.6762,
+  "lng": 139.6503,
+  "timezone": "Asia/Tokyo",
+  "currency": "JPY",
+  "languages": [
+    "Japanese"
+  ],
+  "tagline": "A megacity of villages: neon, shrines, ramen counters and the best trains on earth, safer and cheaper day to day than most students expect.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Temple University Japan",
+      "Sophia University",
+      "Waseda University",
+      "Keio University",
+      "CIEE Tokyo",
+      "IES Abroad Tokyo"
+    ],
+    "note": "Japan's largest study-abroad destination; most programs run on the April and September Japanese academic year or on US semesters. Stays over 90 days need a student visa arranged before arrival."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "HND",
+        "name": "Tokyo Haneda (closest; most US flights now land here)",
+        "km_to_center": 15
+      },
+      {
+        "iata": "NRT",
+        "name": "Tokyo Narita (low-cost carriers and many international flights)",
+        "km_to_center": 65
+      }
+    ],
+    "main_rail_stations": [
+      "Tokyo Station (shinkansen to Kyoto, Osaka, Tohoku)",
+      "Shinagawa (shinkansen, Keikyu to Haneda)",
+      "Shinjuku (busiest station in the world; Narita Express, Odakyu to Hakone)",
+      "Ueno (Keisei Skyliner to Narita, Tohoku shinkansen)"
+    ],
+    "intercity_bus": "Highway buses and cheap overnight buses (Willer and others) leave from Busta Shinjuku and the Tokyo Station Yaesu bus terminal for Kyoto, Osaka and Mt Fuji."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "HND",
+      "mode": "train",
+      "route": "Keikyu Line",
+      "to": "Shinagawa (JR Yamanote Line); some trains run through to Asakusa and Nihombashi",
+      "minutes": 18,
+      "price": 330,
+      "currency": "JPY",
+      "notes": "Cheapest and quickest into the city; about 11-14 minutes on the fastest trains. Tap a Suica or PASMO card (slightly cheaper than a paper ticket). Last trains leave around midnight and connect to the Yamanote Line.",
+      "verification": "verified",
+      "sources": [
+        "https://www.japan-guide.com/e/e2430.html",
+        "https://www.haneda-tokyo-access.com/en/ride/fares.html"
+      ]
+    },
+    {
+      "from_iata": "HND",
+      "mode": "monorail",
+      "route": "Tokyo Monorail",
+      "to": "Hamamatsucho (JR Yamanote Line)",
+      "minutes": 18,
+      "price": 520,
+      "currency": "JPY",
+      "notes": "Covered by the Japan Rail Pass. Runs until about midnight.",
+      "verification": "verified",
+      "source": "https://www.japan-guide.com/e/e2430.html"
+    },
+    {
+      "from_iata": "HND",
+      "mode": "taxi",
+      "route": "Metered taxi",
+      "to": "Central Tokyo",
+      "minutes": 30,
+      "price": null,
+      "currency": "JPY",
+      "notes": "Roughly JPY 5,000-11,000 depending on the district, plus about 20% between 10pm and 5am. Worth it only for late arrivals after the last train.",
+      "verification": "verified",
+      "source": "https://www.japan-guide.com/e/e2430.html"
+    },
+    {
+      "from_iata": "NRT",
+      "mode": "train",
+      "route": "Keisei Skyliner",
+      "to": "Nippori and Keisei Ueno",
+      "minutes": 41,
+      "price": 2470,
+      "currency": "JPY",
+      "notes": "Fastest from Narita; JPY 2,465 with an IC card, and cheaper as an online e-ticket. Change at Nippori for the JR Yamanote Line (JPY 2,630 through-fare to Tokyo Station).",
+      "verification": "verified",
+      "sources": [
+        "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/skyliner_fares.php",
+        "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/"
+      ]
+    },
+    {
+      "from_iata": "NRT",
+      "mode": "train",
+      "route": "Keisei Access Express or Keisei Main Line rapid limited express (no surcharge)",
+      "to": "Ueno, Nippori, or through to Asakusa, Nihombashi and Shinagawa",
+      "minutes": null,
+      "price": null,
+      "currency": "JPY",
+      "notes": "The cheapest train: ordinary fare only, roughly half the Skyliner price but slower (about 60-75 minutes). Fare not confirmed on an official page.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "NRT",
+      "mode": "train",
+      "route": "JR Narita Express (N'EX)",
+      "to": "Tokyo Station, Shinagawa, Shibuya, Shinjuku",
+      "minutes": 60,
+      "price": null,
+      "currency": "JPY",
+      "notes": "Reserved seats; covered by the Japan Rail Pass. Fare roughly JPY 3,000 to Tokyo Station, not confirmed on JR East's site (it blocks automated fetches).",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Two subway operators (Tokyo Metro and Toei) plus JR lines, led by the Yamanote loop, and private railways reach everything. Trains are frequent, punctual and signposted in English; neighborhoods are walkable but the city is huge, so you ride daily.",
+    "tickets": [
+      {
+        "name": "Tokyo Metro single ticket (by distance)",
+        "price": 180,
+        "currency": "JPY",
+        "notes": "JPY 180-330 by distance (JPY 178 minimum with an IC card). Toei lines are priced separately and changing between the two operators costs extra unless you hold a pass.",
+        "verification": "verified",
+        "source": "https://www.japan-guide.com/e/e2375.html"
+      },
+      {
+        "name": "JR Yamanote Line minimum fare (paper ticket)",
+        "price": 160,
+        "currency": "JPY",
+        "notes": "Up from JPY 150 in March 2026 when JR East raised fares by about 7.1%; IC cards pay slightly less.",
+        "verification": "verified",
+        "source": "https://www.timeout.com/tokyo/news/jr-east-is-raising-its-prices-starting-in-march-2026-080425"
+      },
+      {
+        "name": "Tokyo Subway Ticket, 24 hours (all Tokyo Metro and Toei lines)",
+        "price": 1000,
+        "currency": "JPY",
+        "notes": "For visitors only (show a passport). 48 hours JPY 1,500, 72 hours JPY 2,000. Prices rose on 14 March 2026 (were JPY 800, 1,200 and 1,500). Sold at airports, some subway stations and tourist offices; a QR version started on 25 March 2026. Does not cover JR lines.",
+        "verification": "verified",
+        "sources": [
+          "https://www.gotokyo.org/en/tourists/info/profit/index.html",
+          "https://tabiris.com/?p=61034"
+        ]
+      },
+      {
+        "name": "Tokyo Metro 24-hour ticket",
+        "price": 700,
+        "currency": "JPY",
+        "notes": "Tokyo Metro lines only; good value if your day sits on Metro lines.",
+        "verification": "verified",
+        "source": "https://www.gotokyo.org/en/tourists/info/profit/index.html"
+      }
+    ],
+    "passes": [
+      "Suica or PASMO IC card (or Welcome Suica for visitors: no deposit, expires after 28 days); add Suica to an iPhone wallet",
+      "Tokyo Subway Ticket 24/48/72 hours: JPY 1,000/1,500/2,000",
+      "Tokyo Metro and Toei common one-day ticket JPY 1,100",
+      "Tokyo One-Day Ticket (JR within the 23 wards plus all subways and Toei buses) JPY 1,720",
+      "Commuter pass (teiki) between home and campus for semester students: by far the cheapest way to ride daily"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Google Maps (excellent for Tokyo transit)",
+      "Japan Transit Planner (Jorudan)",
+      "NAVITIME Japan Travel",
+      "Suica (Apple Wallet) or Welcome Suica Mobile",
+      "GO (taxi)"
+    ],
+    "rideshare": [
+      "GO (taxis)",
+      "Uber (taxis)",
+      "S.RIDE (taxis)"
+    ],
+    "bikes_scooters": "Docomo Bike Share and HELLO CYCLING bikes across central wards; LUUP e-scooters and e-bikes are everywhere (riders must follow traffic rules; no riding on sidewalks unless signed, no drinking and riding).",
+    "night_transport": "Trains stop around midnight to 12:30am and restart around 5am. There are almost no night buses, so after the last train you either take a taxi (expensive, with a late-night surcharge), stay out until the first train, or wait in a 24-hour manga cafe or karaoke box."
+  },
+  "neighborhoods": [
+    {
+      "name": "Asakusa / Ueno",
+      "vibe": "Old Tokyo: temples, street food, museums, cheapest hostels",
+      "stay_here_if": "You want budget beds and the Skyliner to Narita"
+    },
+    {
+      "name": "Shinjuku",
+      "vibe": "Neon, huge station hub, Golden Gai bars, all-night energy",
+      "stay_here_if": "You want transport links and nightlife on the doorstep"
+    },
+    {
+      "name": "Shibuya / Harajuku",
+      "vibe": "Youth fashion, the Scramble crossing, clubs, cafes",
+      "stay_here_if": "You want to be where students go out"
+    },
+    {
+      "name": "Shimokitazawa / Koenji",
+      "vibe": "Vintage shops, live houses, tiny bars, indie and local",
+      "stay_here_if": "You want a cheaper, creative, less touristy base"
+    },
+    {
+      "name": "Ikebukuro",
+      "vibe": "Big transit hub, anime shops, good-value hotels",
+      "stay_here_if": "You want lower prices with fast trains everywhere"
+    },
+    {
+      "name": "Kuramae / Kiyosumi-Shirakawa",
+      "vibe": "Riverside warehouses turned coffee roasters and design shops",
+      "stay_here_if": "You want calm and good coffee near the east-side sights"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Senso-ji and Nakamise-dori (Asakusa)",
+      "category": "landmark",
+      "why": "Tokyo's oldest temple, a huge lantern gate and a street of snack stalls",
+      "price_note": "Free; temple grounds open all night, best before 8am or after dark",
+      "booking": "none"
+    },
+    {
+      "name": "Meiji Jingu and Yoyogi Park",
+      "category": "culture",
+      "why": "A forest shrine minutes from Harajuku; Sunday buskers in the park",
+      "price_note": "Shrine free; the inner garden charges a small fee",
+      "booking": "none",
+      "student_tip": "Weekends often bring traditional weddings through the shrine courtyard"
+    },
+    {
+      "name": "Shibuya Scramble Crossing and Shibuya Sky",
+      "category": "viewpoint",
+      "why": "The world's busiest crossing, then a rooftop deck above it",
+      "price_note": "Crossing free; Shibuya Sky is paid with timed tickets that sell out at sunset",
+      "booking": "recommended"
+    },
+    {
+      "name": "Tokyo Metropolitan Government Building observatories",
+      "category": "viewpoint",
+      "why": "Free 45th-floor views over Shinjuku and, on clear winter mornings, Mt Fuji",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "teamLab Planets (Toyosu)",
+      "category": "experience",
+      "why": "Walk-through digital art installations, partly knee-deep in water",
+      "price_note": "Paid; dated tickets, prices vary by day",
+      "booking": "required"
+    },
+    {
+      "name": "Tokyo National Museum (Ueno Park)",
+      "category": "museum",
+      "why": "Japan's largest collection of samurai armour, scrolls and Buddhist art",
+      "price_note": "Paid; reduced rate for university students",
+      "booking": "none"
+    },
+    {
+      "name": "Tsukiji Outer Market",
+      "category": "food",
+      "why": "Morning street food: tamagoyaki, sushi, grilled seafood (the wholesale market moved to Toyosu)",
+      "price_note": "Free to walk; go before 11am, many stalls close by early afternoon",
+      "booking": "none"
+    },
+    {
+      "name": "Shinjuku Gyoen National Garden",
+      "category": "outdoors",
+      "why": "French, English and Japanese gardens; top cherry-blossom spot",
+      "price_note": "Small entry fee; closed most Mondays; alcohol banned",
+      "booking": "none"
+    },
+    {
+      "name": "Akihabara",
+      "category": "neighborhood",
+      "why": "Anime, retro games, arcades and electronics",
+      "price_note": "Free to wander",
+      "booking": "none"
+    },
+    {
+      "name": "Ghibli Museum (Mitaka)",
+      "category": "museum",
+      "why": "Hayao Miyazaki's whimsical museum of Studio Ghibli animation",
+      "price_note": "Paid; tickets only in advance for a set date and time, released monthly and gone within hours; none sold at the door",
+      "booking": "required"
+    }
+  ],
+  "free_and_cheap": [
+    "Free views from the Tokyo Metropolitan Government Building in Shinjuku",
+    "Shrines and temples: Senso-ji, Meiji Jingu, Nezu Shrine's tunnel of torii gates",
+    "Yoyogi Park on Sunday afternoons: rockabilly dancers, bands, picnics",
+    "Depachika (department-store food halls) for free samples and discounted bento after 7pm",
+    "Konbini (7-Eleven, Lawson, FamilyMart) meals for a few hundred yen",
+    "Cherry-blossom picnics in Ueno Park and along the Meguro River (free, late March to early April)"
+  ],
+  "student_discounts": [
+    "University-student rates at national museums and many galleries (bring your student ID)",
+    "Commuter passes (teiki) cut daily train costs for enrolled students",
+    "Many karaoke chains and cinemas have student prices (gakuwari) on weekdays"
+  ],
+  "hidden_gems": [
+    "Yanaka Ginza: an old shopping street and cemetery that survived the war",
+    "Gotokuji Temple, covered in hundreds of beckoning-cat (maneki-neko) figurines",
+    "Todoroki Valley, a short wooded ravine walk in Setagaya",
+    "Nonbei Yokocho ('Drunkard's Alley') by Shibuya Station: tiny bars of six seats",
+    "Toden Arakawa tram line through the old northern suburbs",
+    "Shimokitazawa's Reload and Bonus Track complexes for indie shops"
+  ],
+  "day_trips": [
+    {
+      "name": "Kamakura and Enoshima",
+      "minutes": 60,
+      "mode": "JR Yokosuka Line or Odakyu",
+      "why": "Giant bronze Buddha, Zen temples, beaches and hiking trails"
+    },
+    {
+      "name": "Hakone",
+      "minutes": 85,
+      "mode": "Odakyu Romancecar from Shinjuku",
+      "why": "Hot springs, the lake and ropeway, and Mt Fuji views"
+    },
+    {
+      "name": "Nikko",
+      "minutes": 120,
+      "mode": "Tobu limited express from Asakusa",
+      "why": "Ornate Toshogu shrine in cedar forest, waterfalls"
+    },
+    {
+      "name": "Yokohama",
+      "minutes": 30,
+      "mode": "JR or Tokyu train",
+      "why": "Chinatown, harbor front, ramen and cup-noodle museums"
+    },
+    {
+      "name": "Kawaguchiko (Mt Fuji Five Lakes)",
+      "minutes": 120,
+      "mode": "highway bus from Shinjuku",
+      "why": "Classic Fuji views, lakeside cycling, Chureito Pagoda"
+    },
+    {
+      "name": "Kawagoe",
+      "minutes": 45,
+      "mode": "Tobu or Seibu train",
+      "why": "'Little Edo' streets of clay-walled merchant houses"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "kyoto",
+    "osaka",
+    "seoul",
+    "taipei",
+    "hong-kong",
+    "shanghai"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Ramen (shoyu, tonkotsu, tsukemen dipping noodles)",
+      "Sushi, from conveyor belt to standing counters",
+      "Monjayaki in Tsukishima",
+      "Tonkatsu (breaded pork cutlet)",
+      "Yakitori under the train tracks in Yurakucho",
+      "Izakaya small plates with a highball or sake",
+      "Konbini egg sandwiches and onigiri"
+    ],
+    "cheap_eats": [
+      "Gyudon chains (Yoshinoya, Sukiya, Matsuya) for a bowl under JPY 600",
+      "Standing soba and udon counters in stations",
+      "Ramen ticket-machine shops",
+      "Conveyor-belt sushi (Sushiro, Kura)",
+      "Konbini meals and depachika bento after 7pm"
+    ],
+    "coffee": [
+      "Kissaten (old-style coffee houses) for hand-drip and thick toast",
+      "Specialty roasters in Kiyosumi-Shirakawa and Kuramae",
+      "Vending-machine canned coffee, hot or cold, on every corner"
+    ],
+    "markets": [
+      "Tsukiji Outer Market",
+      "Ameya-Yokocho (Ameyoko) street market in Ueno",
+      "Toyosu Market (tuna auction viewing deck)",
+      "Weekend farmers' market at the United Nations University, Aoyama"
+    ],
+    "typical_prices": {
+      "coffee": 450,
+      "beer": 600,
+      "cheap_meal": 1000,
+      "sit_down_meal": 3000,
+      "currency": "JPY",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Shibuya (Center Gai, Maruyamacho)",
+        "vibe": "Clubs, bars and karaoke for a young crowd; street drinking banned at night"
+      },
+      {
+        "name": "Shinjuku Golden Gai and Omoide Yokocho",
+        "vibe": "Some 200 tiny bars in postwar alleys; many charge a seat fee"
+      },
+      {
+        "name": "Shimokitazawa and Koenji",
+        "vibe": "Live houses, dive bars, cheap and local"
+      },
+      {
+        "name": "Roppongi",
+        "vibe": "Foreigner-heavy clubs and bars; touts and inflated bills, take care"
+      }
+    ],
+    "venues": [
+      {
+        "name": "WOMB",
+        "type": "club",
+        "note": "Shibuya's best-known techno and house club in Maruyamacho, running since 2000; events listed into December 2026"
+      },
+      {
+        "name": "Hobgoblin Roppongi",
+        "type": "pub",
+        "note": "Long-running British-owned pub with sport on TV and an international crowd; a safe meeting point in Roppongi"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. WOMB's own site listed events in late 2026; Hobgoblin Roppongi's site showed a 2026 party menu.",
+    "typical_hours": "Izakaya and bars from 5pm; clubs from about 11pm until the first train around 5am.",
+    "dress_code_note": "Smart-casual for clubs; some refuse sandals, shorts or sportswear. Bring your passport: clubs check that you are 20 or over.",
+    "student_nights": "Clubs often have cheaper entry before midnight or for women; karaoke chains offer all-night 'free time' packages that cost less than a taxi home."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "20",
+    "public_drinking": "Drinking in public is generally legal in Japan, but Shibuya bans it from 6pm to 5am every day around Center Gai, Miyashita Park, the east side of Shibuya Station and the Maruyamacho club area (since 1 October 2024). There is no legal penalty; patrols and security guards stop drinkers and can take their drinks. Extra bans, and requests to stores to stop selling alcohol, apply in Shibuya and Kabukicho around Halloween.",
+    "verification": "verified",
+    "source": "https://www.timeout.com/tokyo/news/public-drinking-is-now-banned-at-shibuya-every-day-all-year-round-100424"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Hatsumode first shrine visit of the year at Meiji Jingu and Senso-ji (1-3 January)"
+    ],
+    "Mar": [
+      "Cherry blossoms begin late March in Ueno Park, Chidorigafuchi and along the Meguro River"
+    ],
+    "Apr": [
+      "Cherry-blossom season peaks early April",
+      "Golden Week holidays start 29 April (trains and hotels fill)"
+    ],
+    "May": [
+      "Sanja Matsuri at Asakusa Shrine (third weekend of May)",
+      "Kanda Matsuri (mid-May in odd years)"
+    ],
+    "Jul": [
+      "Sumida River Fireworks (last Saturday of July)",
+      "Mitama Matsuri lantern festival at Yasukuni Shrine (mid-July)"
+    ],
+    "Aug": [
+      "Koenji Awa Odori dance festival (late August)",
+      "Comiket comic market at Tokyo Big Sight (also December)"
+    ],
+    "Oct": [
+      "Halloween crowds; Shibuya now discourages gatherings and bans street drinking"
+    ],
+    "Nov": [
+      "Autumn leaves at Rikugien and the Meiji Jingu Gaien ginkgo avenue (late November)"
+    ],
+    "Dec": [
+      "Winter illuminations in Roppongi, Marunouchi and Shibuya",
+      "Joya no Kane temple bells on New Year's Eve"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Mar",
+      "Sep",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun",
+        "why": "Rainy season (tsuyu): humid and wet for weeks"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Dangerous heat and humidity; typhoons from August"
+      },
+      {
+        "month": "29 April",
+        "why": "Start of Golden Week, Japan's busiest holiday week: book trains and beds early"
+      }
+    ],
+    "weather_summary": "Hot, humid summers with a June rainy season; mild, sunny, dry winters; spring and autumn are the most comfortable."
+  },
+  "costs": {
+    "hostel_bed": [
+      3500,
+      7000
+    ],
+    "budget_hotel": [
+      9000,
+      16000
+    ],
+    "mid_hotel": [
+      18000,
+      35000
+    ],
+    "daily_budget": 11000,
+    "currency": "JPY",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hostels JPY 0 (rooms under JPY 10,000 a person are exempt); a room rate of JPY 10,000-14,999 a person pays JPY 100 and JPY 15,000 or more pays JPY 200. On 1 April 2027 the tax-free line rises to under JPY 13,000 and dearer stays pay 3% of the per-person rate; private rentals (minpaku) are taxed for the first time.",
+      "verification": "verified",
+      "sources": [
+        "https://www.newotani.co.jp/en/tokyo/information/202704-tax/",
+        "https://soranews24.com/2026/07/07/tokyo-revises-accommodation-tax-amidst-tourism-boom-airbnb-rentals-now-included/amp/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe, with low street crime even late at night. The real risks are in nightlife districts: touts, spiked drinks and huge bar bills.",
+    "pickpocket_hotspots": [
+      "Rush-hour trains and big stations (Shinjuku, Shibuya, Tokyo)",
+      "Crowded shopping streets in Harajuku and Asakusa",
+      "Airports"
+    ],
+    "scams": [
+      "Street touts in Roppongi and Kabukicho who lead you to bars that then charge tens of thousands of yen, sometimes with drugged drinks and forced ATM withdrawals",
+      "Friendly strangers inviting you to a 'great bar nearby'",
+      "Unexplained cover or seat charges: ask before you sit down"
+    ],
+    "areas_caution_night": [
+      "Roppongi, Kabukicho (Shinjuku), Shibuya and Ikebukuro nightlife streets, which the State Department names for spiked drinks, assaults and bar-bill extortion"
+    ],
+    "emergency": "110 police, 119 ambulance and fire (112 does not work)",
+    "verification": "verified",
+    "source": "https://cadataapi.state.gov/api/CountryTravelInformation"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and IC cards work in chains, konbini, taxis and most shops; carry cash for small restaurants, ramen ticket machines, temples and Golden Gai bars. 7-Eleven ATMs take US cards.",
+    "tap_water": "Safe",
+    "plug": "Type A, 100V (US plugs fit)",
+    "sim_esim": "Data eSIMs that name Japan work well; pocket Wi-Fi rentals at the airports.",
+    "closures": "Many museums close on Mondays (or Tuesday after a Monday holiday); New Year (about 29 December to 3 January) closes many businesses and offices.",
+    "lgbtq": "Generally safe and tolerant though not very visible; Shinjuku Ni-chome is the main gay district and Tokyo Pride runs in June. Tokyo issues partnership certificates, but Japan does not recognise same-sex marriage.",
+    "accessibility": "Most stations have elevators and staff help wheelchair users board with a ramp; tactile paving everywhere. Older small restaurants and bars are often up narrow stairs."
+  },
+  "etiquette": [
+    "Stand on the left of escalators in Tokyo (the right in Osaka) and queue at the marked spots on platforms",
+    "No phone calls on trains, keep your voice down and wear your backpack on your front in crowds",
+    "Don't eat while walking on busy streets; finish your snack by the stall",
+    "Carry your rubbish: public bins are rare",
+    "Smoke only in marked smoking areas; smoking on the street is banned in central wards"
+  ],
+  "rules_and_fines_2026": [
+    "Shibuya bans street drinking around the station from 6pm to 5am every day (no fine, but guards confiscate drinks)",
+    "Japan's departure tax rose from JPY 1,000 to JPY 3,000 on 1 July 2026",
+    "Using cannabis became a crime punishable by up to 7 years in prison in December 2024",
+    "Carrying a folding knife with a blade over 5.5 cm, or any locking knife, is illegal",
+    "Foreign visitors must carry their passport at all times"
+  ],
+  "whats_new_2026": [
+    "Tokyo Subway Ticket prices rose on 14 March 2026 to JPY 1,000 (24 h), JPY 1,500 (48 h) and JPY 2,000 (72 h)",
+    "JR East raised fares by about 7.1% in March 2026, its first general rise since 1987; the Yamanote base fare went from JPY 150 to JPY 160",
+    "The Japan Rail Pass rose on 1 October 2026 (7 days ordinary: JPY 53,000 from overseas agents; JPY 50,000 still offered for a limited time on the official site)",
+    "The Edo-Tokyo Museum reopened on 31 March 2026 after renovation; MoN Takanawa opened at Takanawa Gateway City on 28 March 2026",
+    "Tokyo's accommodation tax switches on 1 April 2027 to 3% of the per-person rate for stays of JPY 13,000 or more (cheaper stays exempt)"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 6,
+    "trip_tags": [
+      "food",
+      "nightlife",
+      "culture",
+      "shopping",
+      "anime",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Apr",
+      "May",
+      "Nov"
+    ],
+    "notes": "Huge city: ideal base for Hakone, Kamakura, Nikko and Fuji. Hostels and food are cheaper than Western capitals at the 2026 exchange rate; hotels spike in cherry-blossom season and Golden Week. Penalize July-August heat and June rain."
+  },
+  "sources": [
+    {
+      "label": "Japan Guide: Haneda Airport access",
+      "url": "https://www.japan-guide.com/e/e2430.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Keikyu: Haneda Airport fares",
+      "url": "https://www.haneda-tokyo-access.com/en/ride/fares.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Keisei Skyliner fares",
+      "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/skyliner_fares.php",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Keisei Skyliner overview",
+      "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Japan Guide: Tokyo Metro fares",
+      "url": "https://www.japan-guide.com/e/e2375.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "GO TOKYO: discount tickets and Welcome Suica",
+      "url": "https://www.gotokyo.org/en/tourists/info/profit/index.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Tabiris: March 2026 Tokyo pass price rises",
+      "url": "https://tabiris.com/?p=61034",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Time Out Tokyo: JR East fare rise March 2026",
+      "url": "https://www.timeout.com/tokyo/news/jr-east-is-raising-its-prices-starting-in-march-2026-080425",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Time Out Tokyo: Shibuya year-round street drinking ban",
+      "url": "https://www.timeout.com/tokyo/news/public-drinking-is-now-banned-at-shibuya-every-day-all-year-round-100424",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Time Out Tokyo: new attractions opening in 2026",
+      "url": "https://www.timeout.com/tokyo/things-to-do/best-new-attractions-and-facilities-opening-in-tokyo-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hotel New Otani Tokyo: accommodation tax revision notice",
+      "url": "https://www.newotani.co.jp/en/tokyo/information/202704-tax/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "SoraNews24: Tokyo revises accommodation tax",
+      "url": "https://soranews24.com/2026/07/07/tokyo-revises-accommodation-tax-amidst-tourism-boom-airbnb-rentals-now-included/amp/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information feed (Japan)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Japan Rail Pass official prices",
+      "url": "https://japanrailpass.net/en/purchase/price/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "WOMB Tokyo",
+      "url": "https://www.womb.co.jp/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hobgoblin Roppongi",
+      "url": "https://www.hobgoblin.jp/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Keisei Access Express fare from Narita",
+      "Narita Express fare (JR East site blocked automated fetches)",
+      "Whether the Tokyo Metro base fare changes in 2027",
+      "Venue list (WOMB, Hobgoblin Roppongi)",
+      "Event dates (Sanja Matsuri, Sumida fireworks, Koenji Awa Odori)",
+      "Ghibli Museum ticket release rules"
+    ]
+  }
+}

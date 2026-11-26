@@ -1,0 +1,70 @@
+{
+  "code": "KR",
+  "name": "South Korea",
+  "schengen": false,
+  "eu": false,
+  "currency": "KRW (South Korean won)",
+  "languages": [
+    "Korean (Hangul script)",
+    "English on subway signs and announcements; spoken English is patchy outside Seoul's tourist areas, and younger people speak it best"
+  ],
+  "entry_us_citizens": {
+    "summary": "South Korea is outside Schengen, so Schengen rules do not apply. US citizens need no visa for tourism or business stays of up to 90 days; any other purpose, including paid work, teaching English or a stay longer than 90 days, needs a visa arranged before you fly. The K-ETA online travel authorisation is temporarily not required for US citizens: Korea's Ministry of Justice extended the exemption to 31 December 2026 (KST). No extension into 2027 had been announced when this was checked, so anyone arriving from 1 January 2027 must check k-eta.go.kr before flying. Without a K-ETA you fill in the free e-Arrival Card online at e-arrivalcard.go.kr up to three days before you land; a valid K-ETA holder is exempt from it. You can still apply for a K-ETA voluntarily for a fee, which spares you the arrival card. Overstaying leads to fines and detention.",
+    "cost": "No fee for visa-free entry or the e-Arrival Card; K-ETA (optional through 2026) charges a non-refundable fee",
+    "verification": "verified",
+    "sources": [
+      "https://overseas.mofa.go.kr/us-en/brd/m_4500/view.do?seq=761106",
+      "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=267089",
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "entry_notes_unverified": "Not confirmed on an official page in this research: the K-ETA fee (widely reported as about KRW 10,000) and whether the US exemption will be extended past 31 December 2026; the exemption has been renewed one year at a time since 2023, usually announced in late December. Some travel sites say paper arrival cards were withdrawn from 2026 so everyone without a K-ETA must use the e-Arrival Card; korea.net (February 2025) said only that paper cards stayed available during 2025. The State Department's country page still shows the old K-ETA exemption dates (to 2024), so the Korean Ministry of Foreign Affairs notice is used here. A semester program over 90 days needs a D-2 or similar student visa through the host university. Re-check all of this before launch.",
+  "drinking_age": "19, counted by birth year: you may buy and drink alcohol from 1 January of the year you turn 19, whatever your birthday. Bars and clubs check ID; carry your passport.",
+  "cannabis": {
+    "status": "illegal (strictly enforced; includes CBD and hemp products)",
+    "summary": "Cannabis is illegal in South Korea and the law is enforced hard. Using, possessing, growing, buying or transporting it can bring up to 5 years in prison or a fine of up to KRW 50 million; smuggling and dealing carry much longer terms. Korea's government warns its own citizens that they can be prosecuted at home for using cannabis abroad, even where it is legal, and dual US-Korean nationals should assume this applies to them. Korean customs also warns that bringing in cannabis edibles, vapes, CBD oils or hemp-seed products bought legally elsewhere is illegal. Foreigners convicted face prison or fines, then deportation and an entry ban. Only a few approved cannabis-derived medicines are allowed, by prescription through Korean channels; a US medical card is no defence.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_South_Korea",
+      "https://www.koreatimes.co.kr/southkorea/law-crime/20240527/south-koreans-who-smoke-weed-overseas-to-face-criminal-charges-govt-warns",
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "cannabis_note": "The 5-year and KRW 50 million maximum is from Wikipedia citing the Narcotics Control Act; the Korea Times (May 2024) confirms the 5-year figure and the Ministry of Justice warning about use abroad. The customs warning about CBD and hemp products and deportation of foreign offenders are from search results (Korea Times, January 2024) and background knowledge, not a page opened in this research.",
+  "medicines_note": "Amphetamine-based ADHD drugs such as Adderall are illegal in Korea; bringing them or other narcotic prescription drugs needs written permission in advance from the Ministry of Food and Drug Safety. Carry all medicines in original packaging with the prescription.",
+  "emergency": {
+    "general": "112 (police)",
+    "ambulance_fire": "119",
+    "tourist_helpline": "1330 (Korea Travel Hotline, English, background knowledge)",
+    "us_embassy_seoul": "02-397-4114"
+  },
+  "plugs": "Type C and F (round two-pin European plugs), 220V. US devices need an adapter; check that chargers are rated 100-240V.",
+  "tipping": "Not expected anywhere, including restaurants, bars, taxis and hotels. Prices include service; leaving money on the table is unusual and may be returned.",
+  "tap_water": "Seoul's tap water (Arisu) meets safety standards and is drinkable, but most Koreans drink filtered or bottled water and restaurants serve free filtered water. Old building pipes can affect taste.",
+  "payments": "Korea is close to cashless: cards are accepted almost everywhere, even at street stalls and in taxis, and some cafes no longer take cash. Keep some won in cash for traditional markets, small food stalls and topping up a T-money card. Foreign cards sometimes fail on Korean websites and apps that need a Korean phone number; Naver Pay and Kakao Pay now accept some foreign cards for in-store payments (background knowledge). Global ATMs at convenience stores and major banks take US cards.",
+  "rideshare_apps": [
+    "Kakao T (taxis)",
+    "Uber (books licensed taxis)",
+    "TADA"
+  ],
+  "rideshare_note": "There is no private-car ride-hailing like Uber X in Korea; apps book licensed taxis at the meter rate. Kakao T is the dominant app and can be set up with a foreign card and phone number. Google Maps gives only partial walking and driving directions in Korea because of map-data export limits, so use Naver Map or KakaoMap for directions and transit (background knowledge).",
+  "transit_note": "T-money is the rechargeable transit card for subways, buses and taxis nationwide; buy and top it up at convenience stores and subway machines with cash. Seoul's subway and bus systems give free or discounted transfers within a time window when you tap in and out with the same card.",
+  "health_notes": "No special vaccinations are needed beyond routine ones. Hospitals in Seoul are modern and many have international clinics, but staff may not speak English and hospitals usually want payment before treatment or before releasing you; carry travel or student health insurance that covers medical evacuation. Korean pharmacies need a Korean doctor's prescription for most prescription medicines, and amphetamine-based drugs are banned. Air quality is a real issue: fine dust (misemeonji) and spring yellow dust from March to May can be bad, so check an air-quality app and carry KF94 masks. June-August is hot, humid monsoon season with heavy rain and flooding, and typhoons can hit from late summer into autumn. Dial 119 for an ambulance.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kor.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 27 May 2025 and still current, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. The advisory notes that large demonstrations can happen with little notice, that tensions with North Korea remain high, and that the government runs civil emergency drills during the year. Passport services are only at the US Embassy in Seoul, not the Busan consulate. Do not try to enter North Korea: US passports are invalid for travel there (Level 4).",
+  "safety_note": "The State Department says Korea is very safe for most visitors but reports regular sexual assaults on US citizens, mostly young women assaulted by acquaintances met through social media or dating apps, often after drinking. Large rallies are common near Gwanghwamun, City Hall and the US Embassy; avoid them, since criticism of officials is fine but foreigners joining political protests can face visa trouble (background knowledge).",
+  "sim": "US plans roam at a daily fee. A tourist eSIM or prepaid SIM from KT, SK Telecom or LG U+ (sold at Incheon arrivals) is cheaper; a SIM with a Korean phone number makes Kakao T, delivery apps and identity checks much easier than a data-only eSIM.",
+  "driving_side": "right",
+  "student_cards": "Many palaces and museums are already cheap or free; national museums are free. ISIC gets discounts at some attractions. Students on a D-2 visa receive an Alien Registration Card that unlocks Korean apps, phone plans and student rates.",
+  "etiquette_note": "Bow slightly when greeting older people; hand and receive things with two hands; pour drinks for others, not yourself, and turn your head away from elders when drinking; take shoes off in homes, temples and some restaurants with floor seating; do not stick chopsticks upright in rice; keep quiet on the subway and leave the pink seats for pregnant women and the priority seats for the elderly.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://cadataapi.state.gov/api/CountryTravelInformation",
+    "https://www.koreaherald.com/view.php?ud=20230627000530"
+  ],
+  "verification": "knowledge"
+}

@@ -1,0 +1,610 @@
+{
+  "id": "osaka",
+  "name": "Osaka",
+  "country_code": "JP",
+  "region": "East Asia",
+  "lat": 34.6937,
+  "lng": 135.5023,
+  "timezone": "Asia/Tokyo",
+  "currency": "JPY",
+  "languages": [
+    "Japanese (Kansai dialect)"
+  ],
+  "tagline": "Japan's kitchen and comedy capital: neon canals, street food at every corner, friendly locals and the cheapest big-city base for Kyoto, Nara and Kobe.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Kansai Gaidai University (Hirakata)",
+      "Osaka University",
+      "Kansai University",
+      "Ritsumeikan University Osaka Ibaraki campus"
+    ],
+    "note": "Kansai Gaidai, between Osaka and Kyoto, hosts one of Japan's largest exchange programs for US students."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "KIX",
+        "name": "Kansai International (international and low-cost flights)",
+        "km_to_center": 45
+      },
+      {
+        "iata": "ITM",
+        "name": "Osaka Itami (domestic flights only)",
+        "km_to_center": 15
+      }
+    ],
+    "main_rail_stations": [
+      "Shin-Osaka (shinkansen to Tokyo, Hiroshima, Fukuoka)",
+      "Osaka / Umeda (JR, Hankyu, Hanshin and subway hub)",
+      "Namba (Nankai to the airport, Kintetsu to Nara, subway)",
+      "Tennoji (JR Haruka and Kansai Airport Rapid stop)"
+    ],
+    "intercity_bus": "Highway and overnight buses to Tokyo and around Japan leave from Osaka Station's JR bus terminal, Namba OCAT and Umeda."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "KIX",
+      "mode": "train",
+      "route": "Nankai limited express rapi:t",
+      "to": "Namba",
+      "minutes": 34,
+      "price": 1490,
+      "currency": "JPY",
+      "notes": "Fastest to Namba: base fare JPY 970 plus JPY 520 seat charge (limited express charges revised April 2026). The smartphone Rapi:t Digital Ticket is cheaper (JPY 1,300). Some rapi:t services take about 39-44 minutes.",
+      "verification": "verified",
+      "sources": [
+        "https://ekitan.com/en/article/rapit-beta-jikoku-ryoukin",
+        "https://www.nankai.co.jp/en_railway/access-timetable"
+      ]
+    },
+    {
+      "from_iata": "KIX",
+      "mode": "train",
+      "route": "Nankai Airport Express",
+      "to": "Namba",
+      "minutes": 45,
+      "price": 970,
+      "currency": "JPY",
+      "notes": "Cheapest train: ordinary fare only, no seat charge. IC cards accepted.",
+      "verification": "verified",
+      "sources": [
+        "https://ekitan.com/en/article/rapit-beta-jikoku-ryoukin",
+        "https://www.nankai.co.jp/en_railway/access-timetable"
+      ]
+    },
+    {
+      "from_iata": "KIX",
+      "mode": "train",
+      "route": "JR Kansai Airport Rapid or Haruka",
+      "to": "Tennoji, Osaka (Umeda) Station; Haruka to Shin-Osaka",
+      "minutes": null,
+      "price": null,
+      "currency": "JPY",
+      "notes": "Best for Umeda and Shin-Osaka; the Rapid takes about 70 minutes to Osaka Station. Haruka to Tennoji is JPY 1,820 unreserved. Rapid fare to Osaka Station not confirmed on an official page.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "KIX",
+      "mode": "bus",
+      "route": "Airport Limousine Bus",
+      "to": "Osaka Station (Umeda), Namba OCAT, major hotels",
+      "minutes": 60,
+      "price": null,
+      "currency": "JPY",
+      "notes": "Handy with heavy bags; fare not confirmed on an official page.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "ITM",
+      "mode": "monorail + train or bus",
+      "route": "Osaka Monorail to Hotarugaike, then Hankyu; or limousine bus",
+      "to": "Umeda",
+      "minutes": 30,
+      "price": null,
+      "currency": "JPY",
+      "notes": "Domestic flights only. Fares not confirmed.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Osaka Metro's eight lines, led by the north-south Midosuji Line (Umeda-Shinsaibashi-Namba-Tennoji), plus the JR Osaka Loop Line and private railways to Kyoto, Nara and Kobe. Umeda (north) and Namba (south) are the two hubs.",
+    "tickets": [
+      {
+        "name": "Osaka Metro single ticket (by distance)",
+        "price": 190,
+        "currency": "JPY",
+        "notes": "JPY 190-390 by distance. ICOCA, Suica and PASMO work at the gates, and Osaka Metro gates also take contactless Visa, Mastercard, JCB and Amex cards (always at the adult fare).",
+        "verification": "verified",
+        "source": "https://explore.osaka/osaka-metro-guide/"
+      },
+      {
+        "name": "Enjoy Eco Card (1-day subway and city bus pass)",
+        "price": 820,
+        "currency": "JPY",
+        "notes": "Weekdays JPY 820; Saturdays, Sundays and holidays JPY 620. Covers all Osaka Metro lines except Yumeshima Station and Osaka City Bus. Gives small discounts at some sights.",
+        "verification": "verified",
+        "source": "https://subway.osakametro.co.jp/en/guide/page/enjoy-eco.php"
+      }
+    ],
+    "passes": [
+      "ICOCA (or Suica/PASMO) IC card",
+      "Enjoy Eco Card: JPY 820 weekdays, JPY 620 weekends",
+      "Osaka Amazing Pass: transport plus free entry to dozens of sights (JPY 3,500 for one day, JPY 5,000 for two, as listed by explore.osaka)",
+      "Kansai rail passes for Kyoto, Nara and Kobe day trips"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Google Maps",
+      "Japan Transit Planner (Jorudan)",
+      "Osaka Metro app",
+      "GO (taxi)"
+    ],
+    "rideshare": [
+      "GO (taxis)",
+      "Uber (taxis)",
+      "DiDi (taxis)"
+    ],
+    "bikes_scooters": "HELLO CYCLING and Docomo bike share; LUUP e-scooters. Osaka is flat and locals cycle everywhere, but park only in bike lots.",
+    "night_transport": "Midosuji Line last trains leave Umeda and Namba around midnight; trains restart around 5am. After that, taxis, karaoke or a manga cafe until the first train."
+  },
+  "neighborhoods": [
+    {
+      "name": "Namba / Dotonbori",
+      "vibe": "Neon canal, street food, nonstop crowds",
+      "stay_here_if": "You want food and nightlife outside the door and the airport train"
+    },
+    {
+      "name": "Shinsaibashi / Amerikamura",
+      "vibe": "Shopping arcade, youth fashion, clubs and bars",
+      "stay_here_if": "You want the student nightlife scene"
+    },
+    {
+      "name": "Umeda / Kita",
+      "vibe": "Skyscrapers, department stores, transport hub",
+      "stay_here_if": "You want fast trains to Kyoto and Kobe"
+    },
+    {
+      "name": "Shinsekai / Tennoji",
+      "vibe": "Retro 1950s streets, kushikatsu, cheapest beds",
+      "stay_here_if": "You want the lowest prices and old-Osaka character"
+    },
+    {
+      "name": "Nakazakicho / Tenma",
+      "vibe": "Old wooden houses turned cafes; izakaya alleys in Tenma",
+      "stay_here_if": "You want a local, hip base north of Umeda"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Dotonbori",
+      "category": "neighborhood",
+      "why": "The Glico running man, giant crab signs and street food along the canal",
+      "price_note": "Free to wander; best after dark",
+      "booking": "none"
+    },
+    {
+      "name": "Osaka Castle and park",
+      "category": "history",
+      "why": "Reconstructed castle tower with a museum, moats and a huge plum and cherry park",
+      "price_note": "Park free; castle tower paid",
+      "booking": "none"
+    },
+    {
+      "name": "Kuromon Ichiba Market",
+      "category": "food",
+      "why": "Covered market of seafood skewers, wagyu and fruit",
+      "price_note": "Free entry; tourist prices, compare stalls",
+      "booking": "none"
+    },
+    {
+      "name": "Shinsekai and Tsutenkaku Tower",
+      "category": "neighborhood",
+      "why": "Retro district famous for kushikatsu (deep-fried skewers)",
+      "price_note": "Free to walk; tower paid",
+      "booking": "none"
+    },
+    {
+      "name": "Universal Studios Japan",
+      "category": "experience",
+      "why": "Super Nintendo World and Harry Potter",
+      "price_note": "Paid; dated tickets with prices that change by day; Express Passes extra",
+      "booking": "required"
+    },
+    {
+      "name": "Umeda Sky Building Floating Garden Observatory",
+      "category": "viewpoint",
+      "why": "Open-air rooftop ring between twin towers, best at sunset",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Osaka Aquarium Kaiyukan",
+      "category": "museum",
+      "why": "Whale sharks in a giant central tank",
+      "price_note": "Paid; book a timed ticket online on weekends",
+      "booking": "recommended"
+    },
+    {
+      "name": "Sumiyoshi Taisha",
+      "category": "culture",
+      "why": "One of Japan's oldest shrines, with a steep arched bridge and a rare pure-Japanese architectural style",
+      "price_note": "Free; open daily from 6am",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.japan-guide.com/e/e4007.html"
+    },
+    {
+      "name": "Shitenno-ji",
+      "category": "history",
+      "why": "Japan's oldest officially administered Buddhist temple; flea market on the 21st",
+      "price_note": "Outer grounds free; inner precinct and garden paid",
+      "booking": "none"
+    },
+    {
+      "name": "Abeno Harukas 300",
+      "category": "viewpoint",
+      "why": "Observation deck atop one of Japan's tallest buildings",
+      "price_note": "Paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Dotonbori and the Shinsaibashi-suji covered arcade",
+    "Osaka Castle Park and the Nishinomaru garden in cherry season",
+    "Sumiyoshi Taisha and Shitenno-ji outer grounds",
+    "Nakanoshima riverside park and its rose garden",
+    "Free night views from the Umeda HEP Five area and the Grand Front Osaka terraces",
+    "Takoyaki for a few hundred yen"
+  ],
+  "student_discounts": [
+    "University-student prices at many museums",
+    "Enjoy Eco Card gives small discounts at some attractions",
+    "Commuter passes (teiki) for enrolled students"
+  ],
+  "hidden_gems": [
+    "Hozenji Yokocho: lantern-lit stone alley with a moss-covered Fudo statue behind Dotonbori",
+    "Nakazakicho's cafes and vintage shops in prewar houses",
+    "Tenjinbashi-suji, Japan's longest shopping street",
+    "Expo '70 Commemorative Park and the Tower of the Sun",
+    "Tsuruhashi Koreatown for barbecue and street snacks"
+  ],
+  "day_trips": [
+    {
+      "name": "Kyoto",
+      "minutes": 30,
+      "mode": "JR special rapid, Hankyu or Keihan",
+      "why": "Temples, Gion and Arashiyama"
+    },
+    {
+      "name": "Nara",
+      "minutes": 40,
+      "mode": "Kintetsu from Namba",
+      "why": "Todai-ji's giant Buddha and the bowing deer"
+    },
+    {
+      "name": "Kobe",
+      "minutes": 25,
+      "mode": "JR special rapid or Hankyu/Hanshin",
+      "why": "Harbor, Chinatown, Kobe beef, Arima Onsen"
+    },
+    {
+      "name": "Himeji Castle",
+      "minutes": 60,
+      "mode": "JR special rapid or shinkansen",
+      "why": "Japan's most beautiful original castle"
+    },
+    {
+      "name": "Koyasan",
+      "minutes": 120,
+      "mode": "Nankai train and cable car from Namba",
+      "why": "Mountain monastery town; stay overnight in a temple"
+    },
+    {
+      "name": "Hiroshima and Miyajima",
+      "minutes": 90,
+      "mode": "shinkansen from Shin-Osaka",
+      "why": "Peace Memorial Park and the floating torii"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "kyoto",
+    "tokyo",
+    "seoul",
+    "taipei",
+    "hong-kong",
+    "shanghai"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Takoyaki (octopus balls)",
+      "Okonomiyaki",
+      "Kushikatsu in Shinsekai (no double-dipping in the sauce)",
+      "Kitsune udon",
+      "Negiyaki",
+      "Butaman pork buns from 551 Horai",
+      "Yakiniku in Tsuruhashi"
+    ],
+    "cheap_eats": [
+      "Takoyaki stands in Dotonbori and Amerikamura",
+      "Standing bars and kushikatsu counters in Shinsekai and Tenma",
+      "Udon and gyudon chains",
+      "Konbini and depachika bento after 7pm"
+    ],
+    "coffee": [
+      "Retro kissaten in Umeda's underground malls and Nakazakicho",
+      "Specialty roasters and riverside terrace cafes in Kitahama",
+      "Chain kissaten such as Komeda and Hoshino for cheap morning sets"
+    ],
+    "markets": [
+      "Kuromon Ichiba Market",
+      "Kizu Wholesale Market",
+      "Shitenno-ji flea market (21st and 22nd of each month)",
+      "Tenjinbashi-suji shopping street"
+    ],
+    "typical_prices": {
+      "coffee": 450,
+      "beer": 500,
+      "cheap_meal": 900,
+      "sit_down_meal": 2500,
+      "currency": "JPY",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Amerikamura / Shinsaibashi",
+        "vibe": "Clubs, foreigner-friendly bars, street hangouts in Triangle Park"
+      },
+      {
+        "name": "Namba and Dotonbori",
+        "vibe": "Izakaya, karaoke and bars around the canal; touts at night"
+      },
+      {
+        "name": "Tenma and Fukushima",
+        "vibe": "Cheap standing bars and izakaya alleys favored by locals"
+      },
+      {
+        "name": "Umeda (Kitashinchi, Ohatsutenjin-dori)",
+        "vibe": "After-work drinking; Kitashinchi hostess bars are expensive"
+      }
+    ],
+    "venues": [
+      {
+        "name": "clubJOULE",
+        "type": "club",
+        "note": "Multi-floor club near Shinsaibashi established in 1999; hip-hop, house and reggae nights listed through late December 2026"
+      },
+      {
+        "name": "Circus Osaka",
+        "type": "club",
+        "note": "Small underground techno and house club in Nishi-Shinsaibashi; photo ID checked at the door; events listed into December 2026"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Both clubs' own sites listed events in late 2026.",
+    "typical_hours": "Izakaya to midnight; bars in Amerikamura to 2am or later; clubs from about 10pm-11pm to the first train.",
+    "dress_code_note": "Casual. Photo ID required: Circus refuses under-20s at events starting 10pm or later.",
+    "student_nights": "Cheaper entry before midnight at many clubs; nomihodai (all-you-can-drink) deals at izakaya."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "20",
+    "public_drinking": "Drinking in public is legal in Osaka and common in Triangle Park and along the canal. Smoking is the stricter rule: smoking and vaping on any street or public place in Osaka City is banned outside designated smoking areas (JPY 1,000 fine).",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Toka Ebisu festival at Imamiya Ebisu Shrine (9-11 January)"
+    ],
+    "Mar": [
+      "Spring Grand Sumo Tournament (March)"
+    ],
+    "Apr": [
+      "Cherry blossoms at Osaka Castle and the Japan Mint's riverside cherry walk (mid-April, a few days only)"
+    ],
+    "Jul": [
+      "Tenjin Matsuri, with a river procession and fireworks (24-25 July)"
+    ],
+    "Aug": [
+      "Naniwa Yodogawa Fireworks (summer date varies)"
+    ],
+    "Sep": [
+      "Kishiwada Danjiri Matsuri float-pulling festival south of Osaka (mid-September)"
+    ],
+    "Nov": [
+      "Midosuji Autumn Party and ginkgo leaves along Midosuji boulevard"
+    ],
+    "Dec": [
+      "Osaka Hikari-Renaissance illuminations at Nakanoshima and Midosuji"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Mar",
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "May",
+      "Dec",
+      "Feb"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Very hot and humid; typhoons from August"
+      },
+      {
+        "month": "Jun",
+        "why": "Rainy season"
+      }
+    ],
+    "weather_summary": "Hot, humid summers; mild winters with little snow; pleasant springs and autumns."
+  },
+  "costs": {
+    "hostel_bed": [
+      2800,
+      6000
+    ],
+    "budget_hotel": [
+      7000,
+      14000
+    ],
+    "mid_hotel": [
+      15000,
+      30000
+    ],
+    "daily_budget": 9000,
+    "currency": "JPY",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hostels JPY 0 (stays under JPY 5,000 a person are exempt); stays of JPY 5,000-14,999 a person pay JPY 200, JPY 15,000-19,999 pay JPY 400 and JPY 20,000 or more pay JPY 500. These Osaka Prefecture rates apply since 1 September 2025.",
+      "verification": "verified",
+      "source": "https://osaka-info.jp/en/information/to-tourist/news-lodging-tax/"
+    }
+  },
+  "safety": {
+    "overall": "Very safe, though with a little more petty crime than Tokyo or Kyoto. Watch your drink and your bill in nightlife streets.",
+    "pickpocket_hotspots": [
+      "Dotonbori bridge (Ebisubashi) crowds",
+      "Kuromon Market",
+      "Universal Studios Japan queues",
+      "Rush-hour Midosuji Line"
+    ],
+    "scams": [
+      "Touts in Namba and Shinsaibashi steering you to bars with huge seat charges",
+      "Unlisted cover charges: ask the total before you sit down"
+    ],
+    "areas_caution_night": [
+      "Touts and hostess-bar streets around Dotonbori and Soemoncho late at night"
+    ],
+    "emergency": "110 police, 119 ambulance and fire (112 does not work)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in most shops; contactless bank cards even open Osaka Metro gates. Carry cash for street food, small bars and markets.",
+    "tap_water": "Safe",
+    "plug": "Type A, 100V (US plugs fit)",
+    "closures": "Many museums close Mondays; New Year closures from about 29 December to 3 January.",
+    "lgbtq": "Doyama-cho near Umeda is a lively gay bar district; Osaka issues partnership certificates. Japan does not recognise same-sex marriage.",
+    "accessibility": "Stations have elevators and staff help with ramps; Dotonbori and arcades are flat but crowded."
+  },
+  "etiquette": [
+    "Stand on the right of escalators in Osaka (the opposite of Tokyo)",
+    "Never double-dip in the shared kushikatsu sauce",
+    "Smoke only in designated smoking areas; the whole city bans street smoking",
+    "Keep your voice down on trains and queue at platform markings",
+    "Carry your rubbish; bins are rare"
+  ],
+  "rules_and_fines_2026": [
+    "Smoking or vaping on any street or public place in Osaka City outside designated areas: JPY 1,000 fine (citywide since 27 January 2025)",
+    "Bicycle 'blue ticket' on-the-spot fines nationwide from 1 April 2026, including JPY 12,000 for riding while using a phone",
+    "Japan's departure tax rose to JPY 3,000 on 1 July 2026",
+    "Using cannabis is a crime punishable by up to 7 years in prison"
+  ],
+  "whats_new_2026": [
+    "Nankai revised its limited express seat charges in April 2026; the rapi:t from Kansai Airport to Namba costs JPY 1,490",
+    "The Japan Rail Pass rose on 1 October 2026 (7 days ordinary JPY 53,000 from overseas agents)",
+    "Japan's departure tax tripled to JPY 3,000 on 1 July 2026",
+    "Osaka Prefecture's higher accommodation tax bands (from September 2025) now apply from JPY 5,000 a night"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "food",
+      "nightlife",
+      "theme-parks",
+      "shopping",
+      "budget",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "notes": "Cheapest Kansai base: Kyoto, Nara, Kobe and Himeji are all day trips, and hostel beds cost less than in Kyoto. Penalize July-August heat."
+  },
+  "sources": [
+    {
+      "label": "Ekitan: rapi:t timetable and fares",
+      "url": "https://ekitan.com/en/article/rapit-beta-jikoku-ryoukin",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Nankai: Kansai Airport access",
+      "url": "https://www.nankai.co.jp/en_railway/access-timetable",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Explore Osaka: Osaka Metro guide",
+      "url": "https://explore.osaka/osaka-metro-guide/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Osaka Metro: Enjoy Eco Card",
+      "url": "https://subway.osakametro.co.jp/en/guide/page/enjoy-eco.php",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Osaka Convention and Tourism Bureau: accommodation tax",
+      "url": "https://osaka-info.jp/en/information/to-tourist/news-lodging-tax/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "SoraNews24: Osaka citywide street-smoking ban",
+      "url": "https://soranews24.com/2025/01/28/osaka-bans-smoking-on-all-of-its-streets-violators-will-be-fined-by-patrols-vaping-included/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Japan Guide: Sumiyoshi Taisha",
+      "url": "https://www.japan-guide.com/e/e4007.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Metropolis: Japan tourist rules and fines 2026",
+      "url": "https://metropolisjapan.com/japan-tourist-rules-fines-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "clubJOULE",
+      "url": "https://club-joule.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Circus Osaka",
+      "url": "https://circus-osaka.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Japan Rail Pass official prices",
+      "url": "https://japanrailpass.net/en/purchase/price/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "JR Kansai Airport Rapid fare to Osaka Station",
+      "Kansai Airport limousine bus fares",
+      "Itami monorail and bus fares",
+      "Osaka Metro single fare on the official fare page (taken from explore.osaka)",
+      "Public drinking and smoking rules (smoking ban sourced; drinking from background knowledge)",
+      "Venue list (clubJOULE, Circus Osaka)",
+      "Festival dates"
+    ]
+  }
+}

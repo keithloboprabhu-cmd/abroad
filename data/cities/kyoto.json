@@ -1,0 +1,613 @@
+{
+  "id": "kyoto",
+  "name": "Kyoto",
+  "country_code": "JP",
+  "region": "East Asia",
+  "lat": 35.0116,
+  "lng": 135.7681,
+  "timezone": "Asia/Tokyo",
+  "currency": "JPY",
+  "languages": [
+    "Japanese"
+  ],
+  "tagline": "Japan's old capital: hundreds of temples, torii-lined mountain paths and wooden teahouse streets, best seen early, on foot or by bike.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Kyoto University",
+      "Doshisha University",
+      "Ritsumeikan University",
+      "Kyoto Consortium for Japanese Studies (KCJS)",
+      "Kyoto University of Foreign Studies"
+    ],
+    "note": "A classic choice for Japanese-language and culture programs; smaller and calmer than Tokyo, with Osaka 15-30 minutes away by train."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "KIX",
+        "name": "Kansai International (main international airport, on an island in Osaka Bay)",
+        "km_to_center": 100
+      },
+      {
+        "iata": "ITM",
+        "name": "Osaka Itami (domestic flights only)",
+        "km_to_center": 50
+      }
+    ],
+    "main_rail_stations": [
+      "Kyoto Station (shinkansen to Tokyo in about 2h15, JR, Kintetsu to Nara, Haruka to the airport, subway)",
+      "Kyoto-Kawaramachi and Gion-Shijo (Hankyu and Keihan lines to Osaka, cheaper than JR)"
+    ],
+    "intercity_bus": "Highway and overnight buses to Tokyo (Willer and JR buses) leave from around Kyoto Station's Hachijo and Karasuma exits."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "KIX",
+      "mode": "train",
+      "route": "JR limited express Haruka",
+      "to": "Kyoto Station",
+      "minutes": 80,
+      "price": 3060,
+      "currency": "JPY",
+      "notes": "Unreserved seat; a reserved seat is JPY 3,590 in regular season and varies by season. Booking online through JR West's e5489 is cheaper (JPY 3,390 reserved). An IC card covers only the base fare, not the express charge. Covered by the Japan Rail Pass.",
+      "verification": "verified",
+      "sources": [
+        "https://ekitan.com/en/article/haruka-jikoku-ryoukin",
+        "https://kuiso.oc.kyoto-u.ac.jp/en/resources/access/"
+      ]
+    },
+    {
+      "from_iata": "KIX",
+      "mode": "train",
+      "route": "JR Kansai Airport Rapid, change at Osaka or Tennoji",
+      "to": "Kyoto Station",
+      "minutes": null,
+      "price": 1860,
+      "currency": "JPY",
+      "notes": "Cheapest train: the base fare only, with one change; slower than the Haruka (allow about 1h45, not on the cited page).",
+      "verification": "verified",
+      "source": "https://kuiso.oc.kyoto-u.ac.jp/en/resources/access/"
+    },
+    {
+      "from_iata": "KIX",
+      "mode": "bus",
+      "route": "Airport Limousine Bus",
+      "to": "Kyoto Station (Hachijo exit)",
+      "minutes": 90,
+      "price": 2800,
+      "currency": "JPY",
+      "notes": "No changes with luggage; longer in traffic. A cheaper but slower rail route via Nankai, the Sakaisuji subway and Hankyu reaches Kyoto-Kawaramachi for about JPY 1,670 in about 1h50.",
+      "verification": "verified",
+      "sources": [
+        "https://kuiso.oc.kyoto-u.ac.jp/en/resources/access/",
+        "https://www.gltjp.com/en/article/item/20838/"
+      ]
+    },
+    {
+      "from_iata": "ITM",
+      "mode": "bus",
+      "route": "Airport Limousine Bus",
+      "to": "Kyoto Station",
+      "minutes": null,
+      "price": null,
+      "currency": "JPY",
+      "notes": "Useful only if you fly in from elsewhere in Japan; Itami has no international flights. Fare not confirmed.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Two subway lines cross the center, but buses reach most temples and are packed with tourists at peak times. Many students cycle: the city is flat and gridded. Hankyu, Keihan and JR trains run east-west and to Arashiyama, Fushimi Inari and Uji.",
+    "tickets": [
+      {
+        "name": "City bus flat fare",
+        "price": 230,
+        "currency": "JPY",
+        "notes": "Pay when you get off (rear door in, front door out); IC cards accepted. Kyoto plans to charge non-residents JPY 360 and residents JPY 200 from April 2027 if the city assembly and national government approve.",
+        "verification": "verified",
+        "source": "https://www.nationthailand.com/news/world/40071765"
+      },
+      {
+        "name": "Subway single ticket (by distance)",
+        "price": 220,
+        "currency": "JPY",
+        "notes": "JPY 220-360. IC cards (ICOCA, Suica, PASMO, PiTaPa) accepted; bank cards and the Japan Rail Pass are not.",
+        "verification": "verified",
+        "source": "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/tika/howtoride_tika.html"
+      },
+      {
+        "name": "Subway and Bus 1-Day Pass",
+        "price": 1100,
+        "currency": "JPY",
+        "notes": "All subway lines and city buses plus most Kyoto Bus and Keihan Bus routes. A subway-only day pass is JPY 800. The old bus-only day pass no longer exists.",
+        "verification": "verified",
+        "source": "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/tika/howtoride_tika.html"
+      }
+    ],
+    "passes": [
+      "ICOCA (or Suica/PASMO) IC card for buses, subway and trains",
+      "Subway and Bus 1-Day Pass JPY 1,100; subway-only 1-Day Pass JPY 800",
+      "Kansai-wide rail passes (JR Kansai Area Pass, Kansai Railway Pass) for trips to Nara, Osaka and Kobe"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Google Maps",
+      "Japan Transit Planner (Jorudan)",
+      "Kyoto City Bus and Subway navigation (Arukumachi Kyoto)",
+      "GO (taxi)"
+    ],
+    "rideshare": [
+      "GO (taxis)",
+      "Uber (taxis)",
+      "MK Taxi app"
+    ],
+    "bikes_scooters": "Rental bikes everywhere (from about a day's rate at shops near Kyoto Station) and the PiPPa bike-share. Park only in paid bike lots: bikes left on the street are towed and you pay to recover them. LUUP e-scooters operate in the center.",
+    "night_transport": "Buses and subway stop around 11pm to 11:30pm. After that, taxis, which are plentiful near Shijo-Kawaramachi and Kyoto Station. Last trains to Osaka leave around midnight."
+  },
+  "neighborhoods": [
+    {
+      "name": "Kyoto Station area",
+      "vibe": "Transport hub, big hostels and business hotels, less charm",
+      "stay_here_if": "You want the airport train, shinkansen and day trips at your door"
+    },
+    {
+      "name": "Shijo-Kawaramachi / Pontocho",
+      "vibe": "Downtown shopping, Nishiki Market, Kiyamachi bars, riverside",
+      "stay_here_if": "You want food and nightlife within walking distance"
+    },
+    {
+      "name": "Gion / Higashiyama",
+      "vibe": "Teahouse lanes, temples, ryokan, quiet and pricey",
+      "stay_here_if": "You want to walk to Kiyomizu-dera at dawn"
+    },
+    {
+      "name": "Demachiyanagi / Kyoto University area",
+      "vibe": "Student cafes, the Kamo River delta, cheap eats",
+      "stay_here_if": "You want a local student feel and quick trains to Kurama"
+    },
+    {
+      "name": "Karasuma-Oike / Sanjo",
+      "vibe": "Central grid of machiya cafes and boutiques",
+      "stay_here_if": "You want a calm, central base by the subway crossing"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Fushimi Inari Taisha",
+      "category": "landmark",
+      "why": "Thousands of vermilion torii gates climbing Mt Inari",
+      "price_note": "Free; open 24 hours. Go before 8am or climb past the first junction to lose the crowds",
+      "booking": "none"
+    },
+    {
+      "name": "Kiyomizu-dera",
+      "category": "landmark",
+      "why": "Wooden stage over the forest, views across the city",
+      "price_note": "Paid; packed from 10am, best at opening time or during evening illuminations",
+      "booking": "none"
+    },
+    {
+      "name": "Kinkaku-ji (Golden Pavilion)",
+      "category": "landmark",
+      "why": "Gold-leaf pavilion reflected in its pond",
+      "price_note": "Paid; ticket is a paper talisman",
+      "booking": "none"
+    },
+    {
+      "name": "Arashiyama: bamboo grove, Tenryu-ji and Togetsukyo Bridge",
+      "category": "outdoors",
+      "why": "Bamboo paths, a World Heritage Zen garden and river scenery",
+      "price_note": "Bamboo grove free; Tenryu-ji garden paid. Grove is crowded after 8am",
+      "booking": "none",
+      "student_tip": "Walk on to Okochi Sanso villa or the Saga-Toriimoto lanes to escape the crowds"
+    },
+    {
+      "name": "Ginkaku-ji and the Philosopher's Path",
+      "category": "outdoors",
+      "why": "Silver Pavilion and a canal-side walk lined with cherry trees",
+      "price_note": "Path free; Ginkaku-ji paid",
+      "booking": "none"
+    },
+    {
+      "name": "Nijo Castle",
+      "category": "history",
+      "why": "Shogun's palace with 'nightingale' floors that squeak to warn of intruders",
+      "price_note": "Paid; Kyoto plans a higher non-resident price (JPY 2,000 for castle and palace) from fiscal 2027",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.nationthailand.com/news/world/40071765"
+    },
+    {
+      "name": "Gion and Yasaka Shrine",
+      "category": "neighborhood",
+      "why": "Hanamikoji and Shirakawa lanes, teahouses, the shrine lit at night",
+      "price_note": "Free; private alleys are off-limits and photographing maiko without permission is banned (see rules)",
+      "booking": "none"
+    },
+    {
+      "name": "Nishiki Market",
+      "category": "food",
+      "why": "'Kyoto's kitchen': pickles, tofu, sweets and skewers along a covered street",
+      "price_note": "Free entry; eating while walking is discouraged, eat at the stall",
+      "booking": "none"
+    },
+    {
+      "name": "Sanjusangen-do",
+      "category": "culture",
+      "why": "1,001 life-size golden Kannon statues in one long hall",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Kyoto Imperial Palace and Gyoen park",
+      "category": "history",
+      "why": "Former imperial residence in a huge free park",
+      "price_note": "Free; palace grounds closed Mondays",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Fushimi Inari's torii trail, free and open all night",
+    "Sitting on the Kamo River banks or hopping the turtle stepping stones at the Demachiyanagi delta",
+    "The Kyoto Imperial Palace grounds and Gyoen park",
+    "Philosopher's Path and the Arashiyama bamboo grove at dawn",
+    "Toji Temple's flea market on the 21st of each month and Kitano Tenmangu's market on the 25th",
+    "Free rooftop garden and city views at Kyoto Station's Skyway"
+  ],
+  "student_discounts": [
+    "Many temples and museums have university-student prices (bring your student ID)",
+    "Subway and Bus 1-Day Pass pays off after about five rides",
+    "Commuter passes (teiki) for enrolled students"
+  ],
+  "hidden_gems": [
+    "Kurama to Kibune mountain hike, ending at riverside restaurants (Eizan Railway from Demachiyanagi)",
+    "Tofuku-ji's Tsutenkyo bridge in autumn colors",
+    "Otagi Nenbutsu-ji's 1,200 smiling stone statues in Arashiyama",
+    "Funaoka Onsen, an old public bathhouse with carved panels",
+    "Shimogamo Shrine's Tadasu no Mori forest"
+  ],
+  "day_trips": [
+    {
+      "name": "Nara",
+      "minutes": 45,
+      "mode": "Kintetsu express or JR Nara Line",
+      "why": "Todai-ji's giant Buddha and bowing deer in Nara Park"
+    },
+    {
+      "name": "Osaka",
+      "minutes": 30,
+      "mode": "JR special rapid, Hankyu or Keihan",
+      "why": "Street food, nightlife and Osaka Castle"
+    },
+    {
+      "name": "Uji",
+      "minutes": 25,
+      "mode": "JR Nara Line or Keihan",
+      "why": "Byodo-in temple and the home of matcha"
+    },
+    {
+      "name": "Himeji Castle",
+      "minutes": 60,
+      "mode": "shinkansen or JR special rapid",
+      "why": "Japan's finest original castle"
+    },
+    {
+      "name": "Hiroshima and Miyajima",
+      "minutes": 100,
+      "mode": "shinkansen",
+      "why": "Peace Memorial Park and the floating torii (long day; better overnight)"
+    },
+    {
+      "name": "Kobe",
+      "minutes": 50,
+      "mode": "JR special rapid or Hankyu",
+      "why": "Harborfront, Kobe beef and Arima Onsen hot springs"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "tokyo",
+    "osaka",
+    "seoul",
+    "taipei",
+    "hong-kong",
+    "shanghai"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Kaiseki or obanzai (Kyoto home-style small plates)",
+      "Yudofu (simmered tofu) near Nanzen-ji",
+      "Matcha sweets and soft-serve",
+      "Nishin soba (herring soba)",
+      "Yatsuhashi cinnamon sweets",
+      "Kyoto-style ramen (rich chicken or soy broth)",
+      "Sake from Fushimi breweries"
+    ],
+    "cheap_eats": [
+      "Ramen counters near Ichijoji (the 'ramen street') and Kyoto Station's Ramen Koji",
+      "Gyudon and udon chains",
+      "Konbini meals",
+      "Nishiki Market snacks",
+      "Department-store food halls at Takashimaya and Daimaru"
+    ],
+    "coffee": [
+      "Historic kissaten such as Smart Coffee and Rokuyosha",
+      "Specialty roasters in machiya townhouses",
+      "% Arabica by the Yasaka Pagoda and in Arashiyama (lines)"
+    ],
+    "markets": [
+      "Nishiki Market",
+      "Toji Temple market (21st of each month)",
+      "Kitano Tenmangu market (25th of each month)",
+      "Demachi Masugata shopping arcade"
+    ],
+    "typical_prices": {
+      "coffee": 500,
+      "beer": 600,
+      "cheap_meal": 1000,
+      "sit_down_meal": 3000,
+      "currency": "JPY",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Kiyamachi",
+        "vibe": "Canal-side strip of bars, izakaya and karaoke; Kyoto's biggest and youngest nightlife area"
+      },
+      {
+        "name": "Pontocho",
+        "vibe": "Lantern-lit alley of restaurants and bars, riverside dining decks in summer; pricier"
+      },
+      {
+        "name": "Kamo River banks",
+        "vibe": "Students drink konbini beers along the river on warm nights"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Club Metro",
+        "type": "club",
+        "note": "Basement club by Jingu-Marutamachi station running since about 1990; DJs, live acts and jazz nights; events listed into January 2027 for its 37th anniversary"
+      },
+      {
+        "name": "Taku-Taku",
+        "type": "live music venue",
+        "note": "Live house in an old sake warehouse near Kawaramachi, one of Kyoto's oldest music venues; shows listed for December 2026"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Club Metro's site and Kyoto's official event listings showed shows in late 2026.",
+    "typical_hours": "Izakaya from 5pm to midnight; bars on Kiyamachi to 2am or later; club nights at Metro from about 10pm, some running to the first train.",
+    "dress_code_note": "Casual. Bring your passport: clubs check you are 20 or over.",
+    "student_nights": "Club Metro sells U-23 tickets for some events; Kiyamachi bars run cheap all-you-can-drink (nomihodai) deals."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "20",
+    "public_drinking": "Drinking in public, including along the Kamo River, is legal and common. Take your cans and bottles with you: there are few bins. No Kyoto-wide street-drinking ban was found.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Setsubun bean-throwing at Yasaka Shrine and Yoshida Shrine (2-3 February)"
+    ],
+    "Mar": [
+      "Higashiyama Hanatoro lantern walk (mid-March)",
+      "Cherry blossoms begin late March"
+    ],
+    "Apr": [
+      "Peak cherry-blossom season: Maruyama Park, the Philosopher's Path, Heian Shrine",
+      "Miyako Odori geiko dance performances in Gion"
+    ],
+    "May": [
+      "Aoi Matsuri procession (15 May)"
+    ],
+    "Jul": [
+      "Gion Matsuri all month, with the great float processions on 17 and 24 July and street-food evenings (yoiyama) the nights before"
+    ],
+    "Aug": [
+      "Gozan Okuribi bonfires light characters on five mountains (16 August)"
+    ],
+    "Oct": [
+      "Jidai Matsuri festival of the ages (22 October)",
+      "Kurama Fire Festival (22 October)"
+    ],
+    "Nov": [
+      "Autumn leaves peak mid to late November, with night illuminations at Kiyomizu-dera, Eikando and Kodai-ji"
+    ],
+    "Dec": [
+      "Arashiyama Hanatoro lantern walk (mid-December)",
+      "Joya no Kane New Year's Eve bells at Chion-in"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Mar",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Kyoto's basin is one of Japan's hottest places in summer; extreme humidity"
+      },
+      {
+        "month": "Jun",
+        "why": "Rainy season"
+      },
+      {
+        "month": "Apr",
+        "why": "Cherry-blossom peak: wonderful but the most crowded, priciest weeks of the year"
+      },
+      {
+        "month": "Nov",
+        "why": "Autumn-leaf peak: book beds months ahead and expect full buses"
+      }
+    ],
+    "weather_summary": "Hot, humid summers in a mountain-ringed basin; cold, dry winters with occasional snow; spring blossoms and autumn leaves are glorious but crowded."
+  },
+  "costs": {
+    "hostel_bed": [
+      3000,
+      6500
+    ],
+    "budget_hotel": [
+      8000,
+      16000
+    ],
+    "mid_hotel": [
+      18000,
+      35000
+    ],
+    "daily_budget": 10000,
+    "currency": "JPY",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hostels JPY 200 (any stay under JPY 6,000 a person); stays of JPY 6,000-19,999 a person pay JPY 400, JPY 20,000-49,999 pay JPY 1,000, JPY 50,000-99,999 pay JPY 4,000 and JPY 100,000 or more pay JPY 10,000. These rates apply since 1 March 2026.",
+      "verification": "verified",
+      "source": "https://kyoto.travel/en/news/tax-change/"
+    }
+  },
+  "safety": {
+    "overall": "Very safe. The main hassles are crowding, traffic on narrow lanes and petty theft at packed sights.",
+    "pickpocket_hotspots": [
+      "Crowded buses to Kiyomizu-dera and Kinkaku-ji",
+      "Fushimi Inari's lower gates",
+      "Gion Matsuri crowds"
+    ],
+    "scams": [
+      "Unofficial 'guides' or rickshaw touts quoting one price and charging another: agree the price first",
+      "Overpriced bars with seat charges in Kiyamachi side streets; check the price list before ordering"
+    ],
+    "areas_caution_night": [],
+    "emergency": "110 police, 119 ambulance and fire (112 does not work)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cash is still needed at many temples, small restaurants, markets and buses without an IC card; chains and hotels take cards. 7-Eleven ATMs take US cards.",
+    "tap_water": "Safe",
+    "plug": "Type A, 100V (US plugs fit)",
+    "closures": "Some temples close early (around 4pm-5pm); the Imperial Palace closes Mondays; many shops close around New Year.",
+    "lgbtq": "Tolerant but low-key; Kyoto City issues partnership certificates. Nightlife scene is small compared with Osaka and Tokyo.",
+    "accessibility": "Temples often have gravel paths, steps and steep approaches; buses are low-floor; the subway has elevators."
+  },
+  "etiquette": [
+    "In Gion, never touch, block or chase geiko and maiko for photos, and stay out of signed private alleys",
+    "At shrines, bow at the torii, rinse hands at the basin and walk at the edges of the path (the center is for the gods)",
+    "Take shoes off when entering temple halls; carry socks if you wear sandals",
+    "Don't eat while walking through Nishiki Market or Gion; eat at the stall",
+    "Let passengers off the bus first, and board with luggage only when there is space"
+  ],
+  "rules_and_fines_2026": [
+    "Gion's residents' council posts signs warning of a JPY 10,000 fine for photographing geiko and maiko without permission or entering designated private side streets near Hanamikoji; it is a local rule, not a law, but follow it",
+    "Kyoto's accommodation tax rose on 1 March 2026 to up to JPY 10,000 a person a night; hostel guests still pay JPY 200",
+    "Drones are banned in Kyoto city parks",
+    "Japan's departure tax rose to JPY 3,000 on 1 July 2026",
+    "Bicycle 'blue ticket' on-the-spot fines started nationwide on 1 April 2026 (for example JPY 12,000 for using a phone while riding)"
+  ],
+  "whats_new_2026": [
+    "New five-band accommodation tax from 1 March 2026 (JPY 200 to JPY 10,000 per person per night)",
+    "Kyoto plans a two-tier city bus fare from April 2027: JPY 360 for non-residents and JPY 200 for residents (the current fare is JPY 230), pending assembly and national approval",
+    "Nijo Castle's combined castle and palace ticket is set to become JPY 2,000 for visitors (and JPY 1,000 for residents) in fiscal 2027",
+    "The Japan Rail Pass rose on 1 October 2026 (7 days ordinary JPY 53,000 from overseas agents)"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "history",
+      "temples",
+      "culture",
+      "food",
+      "photography",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "notes": "Base for Nara, Uji, Osaka and Himeji. Hotel prices and taxes are high at cherry-blossom and autumn-leaf peaks; cheapest in January-February. Start sightseeing at dawn. Penalize July-August heat."
+  },
+  "sources": [
+    {
+      "label": "Kyoto City Tourism: accommodation tax change (March 2026)",
+      "url": "https://kyoto.travel/en/news/tax-change/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ekitan: Haruka timetable and fares",
+      "url": "https://ekitan.com/en/article/haruka-jikoku-ryoukin",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Kyoto University International Support: access from airports",
+      "url": "https://kuiso.oc.kyoto-u.ac.jp/en/resources/access/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Guidoor (GLTJP): Kansai Airport to Kyoto transport guide",
+      "url": "https://www.gltjp.com/en/article/item/20838/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Kyoto City Transportation Bureau: taking the subway",
+      "url": "https://www2.city.kyoto.lg.jp/kotsu/webguide/en/tika/howtoride_tika.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Nation: Kyoto two-tier bus and castle prices",
+      "url": "https://www.nationthailand.com/news/world/40071765",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Metropolis: Japan tourist rules and fines 2026",
+      "url": "https://metropolisjapan.com/japan-tourist-rules-fines-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Club Metro Kyoto",
+      "url": "https://www.metro.ne.jp/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Kyoto City official event listing: Taku-Taku show, December 2026",
+      "url": "https://ja.kyoto.travel/event/single.php?event_id=15621",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Japan Rail Pass official prices",
+      "url": "https://japanrailpass.net/en/purchase/price/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Whether the two-tier bus fare and Nijo Castle visitor price pass and start in April 2027",
+      "Itami limousine bus fare",
+      "Gion private-alley rules and signage",
+      "Public drinking rules along the Kamo River",
+      "Venue list (Club Metro, Taku-Taku)",
+      "Festival dates"
+    ]
+  }
+}
