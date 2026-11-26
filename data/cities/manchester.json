@@ -346,16 +346,7 @@
       "why": "England's biggest lake and easy fell walks (better as a weekend)"
     }
   ],
-  "weekend_trips_from_here": [
-    "liverpool",
-    "york",
-    "edinburgh",
-    "glasgow",
-    "london",
-    "dublin",
-    "belfast",
-    "amsterdam"
-  ],
+  "weekend_trips_from_here": ["liverpool", "york", "lake-district", "edinburgh", "glasgow", "london", "dublin", "belfast", "amsterdam"],
   "food_drink": {
     "must_try": [
       "Curry on the Curry Mile in Rusholme",

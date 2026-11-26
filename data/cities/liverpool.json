@@ -329,15 +329,7 @@
       "why": "Seaside pier, a medieval castle and the edge of Snowdonia"
     }
   ],
-  "weekend_trips_from_here": [
-    "manchester",
-    "york",
-    "edinburgh",
-    "glasgow",
-    "london",
-    "dublin",
-    "belfast"
-  ],
+  "weekend_trips_from_here": ["manchester", "york", "eryri-snowdonia", "edinburgh", "glasgow", "london", "dublin", "belfast"],
   "food_drink": {
     "must_try": [
       "Scouse, the beef or lamb stew that gave locals their name, with pickled red cabbage and bread",

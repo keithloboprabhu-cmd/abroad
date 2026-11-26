@@ -296,14 +296,7 @@
       "why": "Music pubs, Inchydoney beach and the start of the wild coast"
     }
   ],
-  "weekend_trips_from_here": [
-    "dublin",
-    "galway",
-    "london",
-    "amsterdam",
-    "paris",
-    "edinburgh"
-  ],
+  "weekend_trips_from_here": ["dublin", "galway", "killarney", "dingle", "london", "amsterdam", "paris", "edinburgh"],
   "food_drink": {
     "must_try": [
       "Murphy's or Beamish stout (Cork's own; locals order these, not Guinness)",

@@ -338,16 +338,7 @@
       "why": "A rotating boat lift and two 30-metre horse-head sculptures"
     }
   ],
-  "weekend_trips_from_here": [
-    "edinburgh",
-    "inverness",
-    "isle-of-skye",
-    "belfast",
-    "dublin",
-    "london",
-    "york",
-    "manchester"
-  ],
+  "weekend_trips_from_here": ["edinburgh", "inverness", "isle-of-arran", "isle-of-skye", "belfast", "dublin", "london", "york", "manchester"],
   "food_drink": {
     "must_try": [
       "Haggis, neeps and tatties",

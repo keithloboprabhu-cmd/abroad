@@ -291,14 +291,7 @@
       "why": "Ruined abbey, forest walks and Ashford Castle grounds"
     }
   ],
-  "weekend_trips_from_here": [
-    "dublin",
-    "cork",
-    "belfast",
-    "london",
-    "edinburgh",
-    "liverpool"
-  ],
+  "weekend_trips_from_here": ["dublin", "cork", "aran-islands", "belfast", "london", "edinburgh", "liverpool"],
   "food_drink": {
     "must_try": [
       "Galway Bay oysters (native oysters are in season September-April)",
