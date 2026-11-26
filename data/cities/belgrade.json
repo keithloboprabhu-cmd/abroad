@@ -272,14 +272,7 @@
       "why": "Art nouveau town near the Hungarian border"
     }
   ],
-  "weekend_trips_from_here": [
-    "budapest",
-    "zagreb",
-    "kotor",
-    "bucharest",
-    "vienna",
-    "ljubljana"
-  ],
+  "weekend_trips_from_here": ["novi-sad", "sarajevo", "budapest", "zagreb", "kotor", "bucharest", "vienna", "ljubljana"],
   "food_drink": {
     "must_try": [
       "Ćevapi and pljeskavica (grilled minced meat)",

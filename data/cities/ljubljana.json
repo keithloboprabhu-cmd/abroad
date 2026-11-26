@@ -279,16 +279,7 @@
       "why": "High pasture with herders' huts and big views"
     }
   ],
-  "weekend_trips_from_here": [
-    "zagreb",
-    "vienna",
-    "venice",
-    "salzburg",
-    "budapest",
-    "split",
-    "lake-garda",
-    "verona"
-  ],
+  "weekend_trips_from_here": ["lake-bled", "piran", "zagreb", "vienna", "venice", "salzburg", "budapest", "split", "lake-garda", "verona"],
   "food_drink": {
     "must_try": [
       "Kranjska klobasa (Carniolan sausage)",

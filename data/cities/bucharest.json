@@ -279,13 +279,7 @@
       "why": "Beaches and Roman ruins in summer"
     }
   ],
-  "weekend_trips_from_here": [
-    "budapest",
-    "istanbul",
-    "vienna",
-    "belgrade",
-    "thessaloniki"
-  ],
+  "weekend_trips_from_here": ["brasov", "sibiu", "budapest", "istanbul", "vienna", "belgrade", "thessaloniki"],
   "food_drink": {
     "must_try": [
       "Sarmale (cabbage rolls) with mămăligă (polenta)",

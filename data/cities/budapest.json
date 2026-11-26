@@ -295,15 +295,7 @@
       "why": "Empress Sisi's baroque summer palace"
     }
   ],
-  "weekend_trips_from_here": [
-    "vienna",
-    "bratislava",
-    "prague",
-    "krakow",
-    "ljubljana",
-    "zagreb",
-    "salzburg"
-  ],
+  "weekend_trips_from_here": ["lake-balaton", "vienna", "bratislava", "prague", "krakow", "ljubljana", "zagreb", "salzburg"],
   "food_drink": {
     "must_try": [
       "Gulyás (goulash soup)",

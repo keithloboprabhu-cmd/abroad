@@ -266,14 +266,7 @@
       "why": "Shifting sand dunes by the Baltic"
     }
   ],
-  "weekend_trips_from_here": [
-    "warsaw",
-    "krakow",
-    "berlin",
-    "copenhagen",
-    "stockholm",
-    "vilnius"
-  ],
+  "weekend_trips_from_here": ["malbork", "warsaw", "krakow", "berlin", "copenhagen", "stockholm", "vilnius"],
   "food_drink": {
     "must_try": [
       "Pierogi and żurek",

@@ -290,14 +290,7 @@
       "why": "Industrial heritage turned culture zone, Silesian Museum"
     }
   ],
-  "weekend_trips_from_here": [
-    "warsaw",
-    "prague",
-    "budapest",
-    "vienna",
-    "gdansk",
-    "bratislava"
-  ],
+  "weekend_trips_from_here": ["zakopane", "warsaw", "prague", "budapest", "vienna", "gdansk", "bratislava"],
   "food_drink": {
     "must_try": [
       "Pierogi (try ruskie: potato and cheese)",

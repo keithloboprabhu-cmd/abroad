@@ -285,15 +285,7 @@
       "why": "Beer halls and museums across the border"
     }
   ],
-  "weekend_trips_from_here": [
-    "vienna",
-    "munich",
-    "innsbruck",
-    "prague",
-    "cesky-krumlov",
-    "ljubljana",
-    "venice"
-  ],
+  "weekend_trips_from_here": ["hallstatt", "vienna", "munich", "innsbruck", "prague", "cesky-krumlov", "ljubljana", "venice"],
   "food_drink": {
     "must_try": [
       "Salzburger Nockerl (baked soufflé dessert)",
