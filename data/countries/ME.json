@@ -1,0 +1,65 @@
+{
+  "code": "ME",
+  "name": "Montenegro",
+  "schengen": false,
+  "eu": false,
+  "currency": "EUR (used unilaterally; Montenegro is not in the EU or the euro area)",
+  "languages": [
+    "Montenegrin (mutually intelligible with Serbian, Croatian and Bosnian; Latin and Cyrillic scripts)",
+    "English widely spoken in coastal tourism; Russian common in some resorts"
+  ],
+  "entry_us_citizens": {
+    "summary": "Montenegro is outside the EU and Schengen and runs its own border. US citizens need no visa for stays of up to 90 days in any 180-day period; days in Montenegro do not count toward the Schengen limit, and Schengen days do not count here. Bring a passport issued within the last 10 years and valid for at least 3 months after you plan to leave. Every visitor must be registered with the police or local tourist office within 24 hours of arrival: hotels, hostels and licensed hosts do this for you, but in private stays make sure the host registers you (or do it yourself), keep the registration slip ('white card'), and register again if you move to another town for more than 24 hours. Not registering can mean a fine on departure. Leaving Croatia or entering it from Montenegro is a Schengen external border with EES registration.",
+    "cost": "No visa fee; the local tourist tax (about EUR 1 a night) is collected with registration",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Visa_policy_of_Montenegro",
+      "https://www.gov.uk/foreign-travel-advice/montenegro/entry-requirements",
+      "https://euraxess.me/montenegro/information-assistance/entry-conditionsvisas",
+      "https://mdrealty.me/en/blog/registratsiya-i-turisticheskiy-nalog-v-chernogorii-2025-polnoe-rukovodstvo-dlya-turistov"
+    ]
+  },
+  "entry_notes_unverified": "The 10-year issue and 3-month validity rule are from the UK government's page (written for British passports); travel.state.gov and gov.me could not be opened by automated fetch. Sources differ on whether registration is needed for stays of under three days (EURAXESS says over three days; the UK says all visitors); register within 24 hours to be safe. A real-estate guide (April 2026) gives fines of EUR 200-600 for foreigners who are not registered. Re-check on travel.state.gov before launch.",
+  "drinking_age": "18",
+  "cannabis": {
+    "status": "illegal",
+    "summary": "Cannabis is illegal for any non-medical use; possession, growing and selling are all offences, and even small amounts can bring a fine or prosecution. Police on the coast do search cars and people at nightlife spots and borders. A drug record can affect future visas.",
+    "verification": "knowledge"
+  },
+  "cannabis_note": "Wikipedia's stub only confirms that cannabis is illegal; the penalty structure is background knowledge. Re-check before launch.",
+  "emergency": {
+    "general": "112",
+    "police": "122",
+    "fire": "123",
+    "ambulance": "124"
+  },
+  "plugs": "Type C/F, 230V",
+  "tipping": "Not obligatory; rounding up or about 10% for good restaurant service is common. Round up taxi fares.",
+  "tap_water": "Generally safe in towns, including Kotor; many locals still buy bottled water, and summer shortages or cloudy water after storms happen on the coast.",
+  "payments": "Euros only. Cards work in hotels, supermarkets and most Old Town restaurants, but many taxis, buses, kiosks, beach bars and fortress or museum ticket desks are cash-only. Montenegro is not in the EU, so check your card's foreign fees.",
+  "rideshare_apps": [
+    "MonteGO",
+    "Yes Taxi",
+    "Yango (Podgorica and some coastal towns)"
+  ],
+  "rideshare_note": "There is no Uber, Bolt or Lyft in Montenegro. Use a taxi app or call a radio taxi (licensed cars have 'TX' on the plate), agree the price before you go in summer, and refuse drivers who approach you inside airport terminals.",
+  "rideshare_sources": [
+    "https://montenegrodigitalnomad.com/montenegro-blog/montenegro-taxi-for-beginners/"
+  ],
+  "sim": "EU roaming rules do not apply, so EU SIMs and many EU eSIM plans charge heavily or do not work. Buy an eSIM that names Montenegro or a local prepaid SIM (One, m:tel, Crnogorski Telekom).",
+  "driving_side": "right",
+  "student_cards": "ISIC gets small discounts at some museums; most sights are cheap anyway. Bring cash for student-priced tickets.",
+  "health_notes": "No special vaccinations are required beyond routine ones; the CDC also generally suggests hepatitis A for travelers. Healthcare in Kotor is basic (a health center and pharmacies); serious cases go to Podgorica or across the border to Dubrovnik, so carry travel or student health insurance that covers Montenegro (it is outside the EU) and medical evacuation. Pharmacies (apoteka) are well stocked. Summer heat on the coast often passes 35°C; climbing Kotor's fortress at midday is a common cause of heat exhaustion, so start early and carry water. Mountain roads to Lovćen and Cetinje are narrow and winding; use licensed transport. Dial 124 for an ambulance or 112.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mne.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 26 August 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches.",
+  "health_notes_note": "Health notes are background knowledge (the State Department country page could not be opened).",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://www.paragraf.me/dnevne-vijesti/29062018/29062018-vijest6.html"
+  ],
+  "verification": "knowledge"
+}

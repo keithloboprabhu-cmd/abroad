@@ -1,0 +1,614 @@
+{
+  "id": "zagreb",
+  "name": "Zagreb",
+  "country_code": "HR",
+  "region": "Southern Europe",
+  "lat": 45.815,
+  "lng": 15.9819,
+  "timezone": "Europe/Zagreb",
+  "currency": "EUR",
+  "languages": [
+    "Croatian"
+  ],
+  "tagline": "Croatia's café-loving capital: Austro-Hungarian boulevards, a hilltop old town, cheap trams and Europe's favorite Advent, with the coast and Plitvice a bus ride away.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Zagreb",
+      "RIT Croatia (Zagreb campus)",
+      "Zagreb School of Economics and Management (ZSEM)"
+    ],
+    "note": "Few US programs base themselves here, but the University of Zagreb and RIT Croatia take exchange students; it is also the rail and bus hub for weekend trips to Ljubljana, Budapest, Vienna and the coast."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "ZAG",
+        "name": "Zagreb Franjo Tuđman Airport",
+        "km_to_center": 16
+      },
+      {
+        "iata": "LJU",
+        "name": "Ljubljana Jože Pučnik (alternative, Slovenia)",
+        "km_to_center": 140
+      }
+    ],
+    "main_rail_stations": [
+      "Zagreb Glavni kolodvor (main station)"
+    ],
+    "intercity_bus": "Autobusni kolodvor Zagreb (main bus station, Držićeva), with FlixBus and Croatian lines to the coast, Ljubljana, Budapest and Vienna"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "ZAG",
+      "mode": "bus",
+      "route": "Pleso Prijevoz airport shuttle",
+      "to": "Zagreb main bus station",
+      "minutes": 40,
+      "price": 9,
+      "currency": "EUR",
+      "notes": "One-way adult fare in Pleso Prijevoz's online shop; the airport gives 35-40 minutes. From the bus station, trams 2 and 6 run to the main rail station and the center.",
+      "verification": "verified",
+      "sources": [
+        "https://www.plesoprijevoz.hr/Shop?culture=en&route=Zagreb_Airport",
+        "https://www.zagreb-airport.hr/en/passengers/to-from-the-airport/by-bus/89"
+      ]
+    },
+    {
+      "from_iata": "ZAG",
+      "mode": "city bus",
+      "route": "ZET line 290",
+      "to": "Kvaternikov trg (east of the center; trams onward)",
+      "minutes": 50,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The cheapest option: the airport lists ZET line 290 between Kvaternikov trg and Velika Gorica, stopping at the airport, 45-50 minutes. It uses ZET tickets, but the airport page gives no fare; check in the Moj ZET app whether a longer-validity ticket is needed.",
+      "verification": "verified",
+      "source": "https://www.zagreb-airport.hr/en/passengers/to-from-the-airport/by-bus/89"
+    },
+    {
+      "from_iata": "ZAG",
+      "mode": "taxi",
+      "route": "Taxi Gorica fixed maximum fare",
+      "to": "City center or main rail station",
+      "minutes": 25,
+      "price": 35,
+      "currency": "EUR",
+      "notes": "Maximum fixed fares valid from 10 September 2026: EUR 35 to the center or rail station, EUR 30 to the bus station. Uber and Bolt also serve the airport and are often cheaper.",
+      "verification": "verified",
+      "source": "https://www.zagreb-airport.hr/en/passengers/to-from-the-airport/by-taxi/90"
+    },
+    {
+      "from_iata": "LJU",
+      "mode": "bus + bus",
+      "route": "Shuttle to Ljubljana, then FlixBus or train to Zagreb",
+      "to": "Zagreb main bus or rail station",
+      "minutes": 180,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Only worth it for a much cheaper flight; allow three hours or more.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "A dense, cheap tram network (ZET) plus buses covers the city; the Lower Town and Upper Town are walkable, and a tiny funicular links them. Buy tickets in the Moj ZET app (scan the QR code or tap your phone in the vehicle), at kiosks, or from the driver at a higher price. The ZET site does not mention paying by bank card on board.",
+    "tickets": [
+      {
+        "name": "Single ticket, 30 minutes",
+        "price": 0.53,
+        "currency": "EUR",
+        "notes": "EUR 0.80 from the driver.",
+        "verification": "verified",
+        "source": "https://www.zet.hr/en/tickets-and-fares/fares/605"
+      },
+      {
+        "name": "Single ticket, 90 minutes",
+        "price": 1.33,
+        "currency": "EUR",
+        "notes": "EUR 1.99 from the driver. A 60-minute ticket is EUR 0.93.",
+        "verification": "verified",
+        "source": "https://www.zet.hr/en/tickets-and-fares/fares/605"
+      },
+      {
+        "name": "Day ticket",
+        "price": 3.98,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.zet.hr/en/tickets-and-fares/fares/605"
+      },
+      {
+        "name": "Night ticket",
+        "price": 1.99,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.zet.hr/en/tickets-and-fares/fares/605"
+      },
+      {
+        "name": "Funicular, one way",
+        "price": 0.66,
+        "currency": "EUR",
+        "notes": "One of the shortest public funiculars in the world, from Tomićeva street up to Lotrščak Tower.",
+        "verification": "verified",
+        "source": "https://www.zet.hr/en/tickets-and-fares/fares/605"
+      }
+    ],
+    "passes": [
+      "3-day ticket EUR 9.29",
+      "7-day ticket EUR 19.91",
+      "15-day ticket EUR 26.54",
+      "30-day ticket EUR 53.09",
+      "Annual student coupon (enrolled students) much cheaper; ask your university"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Moj ZET",
+      "Uber",
+      "Bolt",
+      "HŽPP Planer (trains)",
+      "GetByBus / FlixBus"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt"
+    ],
+    "bikes_scooters": "Nextbike public bikes across the city; the Lower Town, the Sava embankment and Jarun lake are flat and good for cycling.",
+    "night_transport": "Night trams and night buses run after midnight on a reduced network (night ticket EUR 1.99); Uber and Bolt are cheap."
+  },
+  "neighborhoods": [
+    {
+      "name": "Donji Grad (Lower Town)",
+      "vibe": "Grand 19th-century blocks, parks, museums, cafés",
+      "stay_here_if": "You want everything walkable and the tram hub on your doorstep"
+    },
+    {
+      "name": "Gornji Grad and Kaptol (Upper Town)",
+      "vibe": "Cobbled medieval hilltop, quiet at night",
+      "stay_here_if": "You want atmosphere and views"
+    },
+    {
+      "name": "Tkalčićeva and Medveščak",
+      "vibe": "Bar street below the Upper Town, lively evenings",
+      "stay_here_if": "You want nightlife on the doorstep (and can sleep through noise)"
+    },
+    {
+      "name": "Trešnjevka",
+      "vibe": "Residential, local market, cheap eats, tram-connected",
+      "stay_here_if": "You want lower prices and a local feel"
+    },
+    {
+      "name": "Maksimir",
+      "vibe": "Leafy east side by the big park and stadium",
+      "stay_here_if": "You want green space and calm"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Upper Town and St. Mark's Church",
+      "category": "landmark",
+      "why": "The tiled roof with Zagreb's and Croatia's coats of arms, gas lamps and quiet lanes",
+      "price_note": "Free to wander; church access can be limited after the 2020 earthquake repairs",
+      "booking": "none"
+    },
+    {
+      "name": "Museum of Broken Relationships",
+      "category": "museum",
+      "why": "Donated objects and stories from ended relationships; Zagreb's most original museum",
+      "price_note": "Paid; student discount",
+      "booking": "none"
+    },
+    {
+      "name": "Dolac Market",
+      "category": "food",
+      "why": "Red umbrellas over fruit and veg, with cheese and cream (sir i vrhnje) sellers in the hall below",
+      "price_note": "Free entry; busiest on Saturday mornings",
+      "booking": "none"
+    },
+    {
+      "name": "Lotrščak Tower and the Grič cannon",
+      "category": "viewpoint",
+      "why": "A cannon fires from the tower every day at noon; views over the Lower Town",
+      "price_note": "Small fee to climb; ride up on the funicular",
+      "booking": "none"
+    },
+    {
+      "name": "Zagreb Cathedral",
+      "category": "landmark",
+      "why": "Neo-Gothic twin spires over Kaptol",
+      "price_note": "Free; long-running earthquake restoration can close parts of it",
+      "booking": "none"
+    },
+    {
+      "name": "Mirogoj Cemetery",
+      "category": "history",
+      "why": "Arcades, domes and ivy; one of Europe's most beautiful cemeteries",
+      "price_note": "Free; bus 106 from Kaptol",
+      "booking": "none"
+    },
+    {
+      "name": "Strossmayer Promenade",
+      "category": "viewpoint",
+      "why": "Upper Town walkway with sunset views and summer pop-up bars and concerts",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Croatian Museum of Naive Art",
+      "category": "museum",
+      "why": "Small collection of Croatia's self-taught peasant painters",
+      "price_note": "Paid; student discount",
+      "booking": "none"
+    },
+    {
+      "name": "Maksimir Park",
+      "category": "outdoors",
+      "why": "Huge 18th-century landscaped park with lakes and the city zoo",
+      "price_note": "Park free; zoo paid",
+      "booking": "none"
+    },
+    {
+      "name": "Ban Jelačić Square and Tkalčićeva",
+      "category": "neighborhood",
+      "why": "The main square and the café-bar street climbing toward the Upper Town",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Join the Saturday-morning 'špica' coffee ritual on the terraces around Flower Square"
+    }
+  ],
+  "free_and_cheap": [
+    "The noon cannon from Lotrščak Tower",
+    "Sunset on Strossmayer Promenade",
+    "Mirogoj Cemetery",
+    "Swimming and lazing at Jarun lake in summer",
+    "Walking the Upper Town and the Lower Town's 'Green Horseshoe' of parks",
+    "Museum Night (late January): most museums free in the evening"
+  ],
+  "student_discounts": [
+    "Student prices at most museums with ISIC or a university card",
+    "Semester students in Zagreb who live elsewhere are exempt from the tourist tax with proof of enrolment",
+    "ZET annual coupons for enrolled students cost far less than the general rate"
+  ],
+  "hidden_gems": [
+    "Grič Tunnel (a WWII tunnel under the Upper Town, open to walk through)",
+    "Britanac (Britanski trg) Sunday antiques market",
+    "Hrelić flea market on Sunday mornings",
+    "Medvednica and Sljeme hiking above the city",
+    "Lake Bundek on the south bank of the Sava"
+  ],
+  "day_trips": [
+    {
+      "name": "Plitvice Lakes National Park",
+      "minutes": 150,
+      "mode": "bus",
+      "why": "Terraced turquoise lakes and waterfalls; book a timed ticket in summer"
+    },
+    {
+      "name": "Samobor",
+      "minutes": 40,
+      "mode": "bus",
+      "why": "Pretty small town famous for kremšnita custard cake and hiking"
+    },
+    {
+      "name": "Varaždin",
+      "minutes": 90,
+      "mode": "bus or train",
+      "why": "Baroque old capital; Špancirfest street festival in late summer"
+    },
+    {
+      "name": "Ljubljana",
+      "minutes": 140,
+      "mode": "train or bus",
+      "why": "Slovenia's compact, car-free capital"
+    },
+    {
+      "name": "Rastoke (Slunj)",
+      "minutes": 120,
+      "mode": "bus",
+      "why": "Water mills and small waterfalls; often combined with Plitvice"
+    },
+    {
+      "name": "Trakošćan Castle",
+      "minutes": 90,
+      "mode": "car or bus via Varaždin",
+      "why": "Romantic hilltop castle above a lake"
+    }
+  ],
+  "weekend_trips_from_here": ["plitvice-lakes", "lake-bled", "ljubljana", "budapest", "vienna", "split", "bratislava", "belgrade"],
+  "food_drink": {
+    "must_try": [
+      "Zagorski štrukli (baked or boiled cheese dumplings)",
+      "Zagrebački odrezak (veal cutlet stuffed with ham and cheese)",
+      "Purica s mlincima (turkey with baked pasta sheets)",
+      "Sir i vrhnje (fresh cheese and cream from Dolac)",
+      "Kremšnita (custard cream cake)",
+      "Burek from a bakery",
+      "Ćevapi",
+      "Gemišt (white wine with sparkling water)"
+    ],
+    "cheap_eats": [
+      "Bakeries (pekara) for burek and pastries",
+      "Ćevapi grills",
+      "Dolac Market stalls",
+      "Student canteens (menza) if you have a student card"
+    ],
+    "coffee": [
+      "Café terraces around Flower Square and Preradovićeva (the Saturday 'špica')",
+      "Specialty roasters in the Lower Town"
+    ],
+    "markets": [
+      "Dolac (central, daily)",
+      "Trešnjevka market",
+      "Britanac (Britanski trg)"
+    ],
+    "typical_prices": {
+      "coffee": 2,
+      "beer": 3.5,
+      "cheap_meal": 10,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Tkalčićeva",
+        "vibe": "Bar street with terraces, students and visitors"
+      },
+      {
+        "name": "Lower Town (Bogovićeva, Preradovićev trg)",
+        "vibe": "Café-bars that run into the night"
+      },
+      {
+        "name": "Jarun lake",
+        "vibe": "Summer lakeside clubs and festivals"
+      },
+      {
+        "name": "Trnje and Savska",
+        "vibe": "Alternative clubs and concert venues"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Močvara",
+        "type": "club / live music",
+        "note": "Long-running alternative club and concert venue on the Sava embankment; program running into December 2026"
+      },
+      {
+        "name": "Tvornica Kulture",
+        "type": "concert venue / club",
+        "note": "Former factory turned the city's main mid-size concert hall; 2026-2027 shows listed"
+      },
+      {
+        "name": "KSET",
+        "type": "student club",
+        "note": "The electrical engineering faculty's club since the 1970s: cheap concerts and parties"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Café-bars to about midnight on weeknights and 2am at weekends; clubs to 5am.",
+    "dress_code_note": "Casual for bars and alternative clubs; smarter for Jarun clubs in summer.",
+    "student_nights": "University clubs (KSET, Student Centre) run cheap gigs and parties in term time."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "No citywide ban on drinking in public, but disorderly behaviour is fined and shops close on most Sundays.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Museum Night (last Friday of January)"
+    ],
+    "Mar": [
+      "Festival of Lights"
+    ],
+    "May": [
+      "Cest is d'Best street festival (late May to early June)"
+    ],
+    "Jun": [
+      "INmusic festival at Jarun lake",
+      "Animafest animation festival",
+      "Zagreb Pride"
+    ],
+    "Jul": [
+      "Courtyards (Dvorišta): summer bars and concerts in Upper Town courtyards"
+    ],
+    "Sep": [
+      "Špancirfest in nearby Varaždin (late August to early September)"
+    ],
+    "Nov": [
+      "Zagreb Film Festival",
+      "Advent in Zagreb opens (late November)"
+    ],
+    "Dec": [
+      "Advent in Zagreb: Christmas markets, ice rink and outdoor stalls across the center"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot, and many locals leave for the coast, so some places close"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, grey and foggy"
+      }
+    ],
+    "weather_summary": "Continental: hot summers, cold winters with occasional snow."
+  },
+  "costs": {
+    "hostel_bed": [
+      18,
+      35
+    ],
+    "budget_hotel": [
+      60,
+      100
+    ],
+    "mid_hotel": [
+      100,
+      170
+    ],
+    "daily_budget": 55,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 1.86 per person per night all year (ages 12-17 pay half, under 12 free); EUR 1.06 at camps. Students enrolled in Zagreb who live elsewhere are exempt.",
+      "verification": "verified",
+      "sources": [
+        "https://zagreb.hr/userdocsimages/arhiva/gospodarstvo/savjetovanje%20sa%20zainteresiranom%20javno%C5%A1%C4%87u/nacrt%20prijedloga%20odluke%20o%20visini%20turisti%C4%8Dke%20pristojbe%20za%202026%20godinu/Odluka%20o%20visini%20turisticke%20pristojbe%20za%202026.%20godinu%20-%20NACRT%20PRIJEDLOGA.doc",
+        "https://www.zagreb.hr/userdocsimages/arhiva/gospodarstvo/savjetovanje%20sa%20zainteresiranom%20javno%C5%A1%C4%87u/nacrt%20prijedloga%20odluke%20o%20visini%20turisti%C4%8Dke%20pristojbe%20za%202027%20godinu/Odluka%20o%20visini%20turisticke%20pristojbe%20za%202027.doc",
+        "https://gov.hr/hr/turisticka-pristojba/1520?lang=en"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; petty theft on crowded trams and at Advent markets is the main risk.",
+    "pickpocket_hotspots": [
+      "Trams 6, 13 and 14 at rush hour",
+      "Ban Jelačić Square",
+      "Main rail and bus stations",
+      "Advent market crowds"
+    ],
+    "scams": [
+      "Card machines or ATMs offering to charge in dollars (always choose euros)",
+      "Unlicensed taxis at stations; use the app or the official rank"
+    ],
+    "areas_caution_night": [
+      "Around the main bus station late at night",
+      "Football derby days near Maksimir stadium"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere; small cash for markets and bakeries.",
+    "tap_water": "Safe.",
+    "plug": "Type C/F",
+    "closures": "Most shops, including supermarkets, close on Sundays (a 2023 law allows only a limited number of trading Sundays); many museums close on Mondays.",
+    "lgbtq": "Generally accepting in central Zagreb, with an annual Pride; more conservative outside the center. Same-sex life partnerships are legal.",
+    "accessibility": "The Lower Town is flat and most trams are low-floor; the Upper Town is steep and cobbled, but the funicular helps."
+  },
+  "etiquette": [
+    "Coffee is a social ritual: sitting for an hour over one espresso is normal",
+    "Greet with 'Dobar dan' in shops",
+    "Validate your tram ticket or scan it in the app as you board"
+  ],
+  "rules_and_fines_2026": [
+    "Riding without a valid ZET ticket brings an on-the-spot fine; ZET calls 'no ticket' its most expensive fare",
+    "Airport taxis have fixed maximum fares (EUR 35 to the center) from 10 September 2026; ask for a receipt",
+    "Shops close on most Sundays under the 2023 trade law; plan grocery runs"
+  ],
+  "whats_new_2026": [
+    "New maximum airport taxi fares from 10 September 2026: EUR 35 to the center or rail station, EUR 30 to the bus station",
+    "Zagreb kept its tourist tax at EUR 1.86 a night for 2026, and the city's draft for 2027 leaves it unchanged",
+    "ZET line 290 gives a city-bus link between the airport and Kvaternikov trg"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "cafes",
+      "museums",
+      "christmas-markets",
+      "budget",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Dec"
+    ],
+    "notes": "Good-value base and transport hub for Plitvice, Ljubljana and the Croatian coast; boost December for Advent."
+  },
+  "sources": [
+    {
+      "label": "Zagreb Airport: by bus",
+      "url": "https://www.zagreb-airport.hr/en/passengers/to-from-the-airport/by-bus/89",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Zagreb Airport: by taxi (fixed fares from 10 September 2026)",
+      "url": "https://www.zagreb-airport.hr/en/passengers/to-from-the-airport/by-taxi/90",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Pleso Prijevoz airport bus ticket shop",
+      "url": "https://www.plesoprijevoz.hr/Shop?culture=en&route=Zagreb_Airport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ZET fares",
+      "url": "https://www.zet.hr/en/tickets-and-fares/fares/605",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ZET Moj ZET app",
+      "url": "https://www.zet.hr/en/tickets-and-fares/moj-zet-app/8111",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "City of Zagreb: tourist tax decision for 2026 (draft)",
+      "url": "https://zagreb.hr/userdocsimages/arhiva/gospodarstvo/savjetovanje%20sa%20zainteresiranom%20javno%C5%A1%C4%87u/nacrt%20prijedloga%20odluke%20o%20visini%20turisti%C4%8Dke%20pristojbe%20za%202026%20godinu/Odluka%20o%20visini%20turisticke%20pristojbe%20za%202026.%20godinu%20-%20NACRT%20PRIJEDLOGA.doc",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "City of Zagreb: tourist tax decision for 2027 (draft)",
+      "url": "https://www.zagreb.hr/userdocsimages/arhiva/gospodarstvo/savjetovanje%20sa%20zainteresiranom%20javno%C5%A1%C4%87u/nacrt%20prijedloga%20odluke%20o%20visini%20turisti%C4%8Dke%20pristojbe%20za%202027%20godinu/Odluka%20o%20visini%20turisticke%20pristojbe%20za%202027.doc",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "gov.hr: tourist tax exemptions",
+      "url": "https://gov.hr/hr/turisticka-pristojba/1520?lang=en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Močvara program",
+      "url": "https://www.mochvara.hr",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Tvornica Kulture program",
+      "url": "https://www.tvornicakulture.com",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "KSET",
+      "url": "https://www.kset.org",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "ZET line 290 fare from the airport",
+      "Ljubljana airport transfer time and price",
+      "whether ZET now takes bank cards on board",
+      "public drinking rules",
+      "Sunday trading rules",
+      "safety notes",
+      "venue list",
+      "event dates"
+    ]
+  }
+}

@@ -1,0 +1,526 @@
+{
+  "id": "kotor",
+  "name": "Kotor",
+  "country_code": "ME",
+  "region": "Southern Europe",
+  "lat": 42.4247,
+  "lng": 18.7712,
+  "timezone": "Europe/Podgorica",
+  "currency": "EUR",
+  "languages": [
+    "Montenegrin"
+  ],
+  "tagline": "A walled Venetian town at the end of a fjord-like bay, with a fortress climb above it, cats in every alley and prices well below Dubrovnik's.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Montenegro (Faculty of Maritime Studies, Kotor)"
+    ],
+    "note": "Almost no US programs; students come on weekend trips from Dubrovnik or Split, or on Balkan backpacking routes."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "TIV",
+        "name": "Tivat Airport",
+        "km_to_center": 8
+      },
+      {
+        "iata": "TGD",
+        "name": "Podgorica Airport (more year-round flights)",
+        "km_to_center": 90
+      },
+      {
+        "iata": "DBV",
+        "name": "Dubrovnik, Croatia (border crossing)",
+        "km_to_center": 90
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "Kotor bus station (Autoboka), a short walk south of the Old Town; buses to Budva, Tivat, Podgorica, Dubrovnik, Split, Sarajevo and Belgrade"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "TIV",
+      "mode": "taxi",
+      "route": "Official taxi rank outside the terminal",
+      "to": "Kotor Old Town",
+      "minutes": 15,
+      "price": 15,
+      "currency": "EUR",
+      "notes": "About EUR 15 from the airport, 15 minutes in light traffic and 30 or more in summer; the reverse trip is often quoted at EUR 25-30. Take only cars with 'TX' on the plate and agree the price first. The airport itself gives only the distance (8 km, about 12 minutes by car).",
+      "verification": "verified",
+      "sources": [
+        "https://montenegrodigitalnomad.com/montenegro-blog/montenegro-taxi-for-beginners/",
+        "https://montenegroairports.com/en/tivat-airport/how-to-reach-us/"
+      ]
+    },
+    {
+      "from_iata": "TGD",
+      "mode": "bus + bus",
+      "route": "Airport bus to Podgorica bus station, then intercity bus to Kotor",
+      "to": "Kotor bus station",
+      "minutes": 180,
+      "price": null,
+      "currency": "EUR",
+      "notes": "BTC Zeta, MS Tours and Zejdin run from the airport to Podgorica bus station; tickets on board or at busticket4.me. Fares not published on the airport page.",
+      "verification": "verified",
+      "source": "https://montenegroairports.com/en/podgorica-airport/parking-and-transportation/"
+    },
+    {
+      "from_iata": "DBV",
+      "mode": "bus or shared transfer",
+      "route": "Intercity bus or pre-booked transfer via the Croatia-Montenegro border",
+      "to": "Kotor",
+      "minutes": 150,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Summer border queues can add an hour or more; this crossing is a Schengen external border.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The Old Town is tiny and car-free. Local and intercity buses run around the bay to Dobrota, Perast, Tivat and Budva; pay the driver or buy at the bus station, in cash. There is no Uber or Bolt; use a taxi app or a radio taxi.",
+    "tickets": [
+      {
+        "name": "Intercity bus Kotor-Budva (one way)",
+        "price": 3,
+        "currency": "EUR",
+        "notes": "Cheapest fare seen; about 45 minutes, many operators and roughly 24 departures a day.",
+        "verification": "verified",
+        "source": "https://www.obilet.com/en/bus-ticket/kotor-budva"
+      },
+      {
+        "name": "Local bus around the bay (to Perast or Dobrota)",
+        "price": null,
+        "currency": "EUR",
+        "notes": "A couple of euros, cash to the driver; no official fare table found.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [],
+    "pay_contactless": false,
+    "apps": [
+      "MonteGO (taxi)",
+      "Yes Taxi",
+      "busticket4.me (intercity buses)"
+    ],
+    "rideshare": [
+      "MonteGO",
+      "Yes Taxi"
+    ],
+    "bikes_scooters": "No bike share; the flat road along the bay to Dobrota and Perast is fine for rented bikes, but traffic is heavy in summer.",
+    "night_transport": "Buses stop in the evening; walk or call a taxi."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town (Stari Grad)",
+      "vibe": "Walled maze of squares, churches, cats and bars",
+      "stay_here_if": "You want atmosphere and nightlife steps away (light sleepers beware)"
+    },
+    {
+      "name": "Dobrota",
+      "vibe": "Long strip of stone captains' houses along the bay, swimming platforms",
+      "stay_here_if": "You want calm and sea swimming 20-30 minutes' walk from the Old Town"
+    },
+    {
+      "name": "Škaljari",
+      "vibe": "Residential area behind the bus station, cheaper rooms",
+      "stay_here_if": "You want budget rooms near buses and the Old Town"
+    },
+    {
+      "name": "Muo and Prčanj",
+      "vibe": "Quiet villages on the opposite shore",
+      "stay_here_if": "You want views back at the Old Town and peace"
+    },
+    {
+      "name": "Perast",
+      "vibe": "Tiny baroque village up the bay",
+      "stay_here_if": "You want a romantic base and day trips by bus"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Kotor Old Town",
+      "category": "landmark",
+      "why": "UNESCO-listed Venetian walled town at the head of the bay",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "San Giovanni Fortress and the City Walls",
+      "category": "viewpoint",
+      "why": "About 1,350 steps up the walls to the fortress for the bay view",
+      "price_note": "Paid at the gate (2026 guides quote about EUR 15, cash safest); go at dawn or late afternoon in summer",
+      "booking": "none",
+      "verification": "knowledge"
+    },
+    {
+      "name": "Ladder of Kotor",
+      "category": "outdoors",
+      "why": "Old switchback caravan path up the mountain behind the walls",
+      "price_note": "Free from the trailhead outside the north gate",
+      "booking": "none",
+      "student_tip": "Hike up early and cut across to the fortress from behind"
+    },
+    {
+      "name": "Cathedral of St. Tryphon",
+      "category": "landmark",
+      "why": "Romanesque cathedral from 1166 with a treasury",
+      "price_note": "Small fee",
+      "booking": "none"
+    },
+    {
+      "name": "Maritime Museum of Montenegro",
+      "category": "museum",
+      "why": "Boka Kotorska's seafaring history in a baroque palace",
+      "price_note": "Paid; cheap",
+      "booking": "none"
+    },
+    {
+      "name": "Perast and Our Lady of the Rocks",
+      "category": "culture",
+      "why": "Baroque village and an artificial island church reached by boat",
+      "price_note": "Bus to Perast cheap; small boat fee to the island",
+      "booking": "none"
+    },
+    {
+      "name": "Boat trip around the Bay of Kotor and the Blue Cave",
+      "category": "experience",
+      "why": "Mountains plunging into the bay, swimming stops and a glowing sea cave",
+      "price_note": "Paid; compare group tours at the harbor",
+      "booking": "recommended"
+    },
+    {
+      "name": "Lovćen National Park and Njegoš Mausoleum",
+      "category": "outdoors",
+      "why": "Mountain-top mausoleum with views over half of Montenegro",
+      "price_note": "Park and mausoleum fees; reach by tour, car or the Kotor-Lovćen cable car",
+      "booking": "none"
+    },
+    {
+      "name": "Cats Museum and the Old Town cats",
+      "category": "unique",
+      "why": "Kotor's unofficial mascots, with a quirky small museum",
+      "price_note": "Small fee",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Wandering the Old Town squares in the evening",
+    "Hiking the Ladder of Kotor",
+    "Swimming off the platforms in Dobrota",
+    "Bus to Perast for a few euros",
+    "Morning market outside the Sea Gate"
+  ],
+  "student_discounts": [
+    "ISIC gets small discounts at some museums",
+    "Ages 12-17 pay half the tourist tax"
+  ],
+  "hidden_gems": [
+    "Church of Our Lady of Remedy, halfway up the fortress walls",
+    "Prčanj's oversized church and waterfront",
+    "Njeguši village for smoked ham and cheese",
+    "Sunset from the Muo shore looking back at the walls"
+  ],
+  "day_trips": [
+    {
+      "name": "Perast",
+      "minutes": 20,
+      "mode": "bus",
+      "why": "Baroque village and island churches"
+    },
+    {
+      "name": "Budva",
+      "minutes": 45,
+      "mode": "bus",
+      "why": "Beaches, a small old town and the coast's party scene"
+    },
+    {
+      "name": "Lovćen and Njeguši",
+      "minutes": 60,
+      "mode": "car, tour or cable car",
+      "why": "Mountain serpentine road, mausoleum and smoked ham"
+    },
+    {
+      "name": "Cetinje",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "Old royal capital with museums and monasteries"
+    },
+    {
+      "name": "Tivat and Porto Montenegro",
+      "minutes": 20,
+      "mode": "bus",
+      "why": "Superyacht marina and promenade"
+    },
+    {
+      "name": "Dubrovnik",
+      "minutes": 150,
+      "mode": "bus or tour",
+      "why": "The walled city (allow for the border)"
+    }
+  ],
+  "weekend_trips_from_here": ["sarajevo", "mostar", "dubrovnik", "split", "belgrade", "zagreb", "istanbul"],
+  "food_drink": {
+    "must_try": [
+      "Njeguški pršut and Njeguški sir (smoked ham and cheese)",
+      "Black risotto",
+      "Buzara (mussels or shrimp in wine and garlic)",
+      "Grilled fish from the bay",
+      "Priganice (fried dough with honey)",
+      "Kačamak (mountain cornmeal with cheese)",
+      "Vranac red wine",
+      "Nikšićko beer"
+    ],
+    "cheap_eats": [
+      "Bakeries for burek and pizza slices",
+      "Grills (roštilj) outside the walls",
+      "Market picnics"
+    ],
+    "coffee": [
+      "Café terraces on the Old Town squares",
+      "Cafés along the bay in Dobrota"
+    ],
+    "markets": [
+      "Green market outside the Sea Gate (mornings)"
+    ],
+    "typical_prices": {
+      "coffee": 2,
+      "beer": 3.5,
+      "cheap_meal": 10,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Old Town",
+        "vibe": "Small bars in squares and alleys, hostel crowds in summer"
+      },
+      {
+        "name": "Budva (45 minutes)",
+        "vibe": "The coast's big-club scene for a night out"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Maximus",
+        "type": "club",
+        "note": "Kotor's long-running big club inside the Old Town walls; busiest in summer"
+      },
+      {
+        "name": "Letrika",
+        "type": "bar",
+        "note": "Café by day, alley party bar with DJs on summer nights; cash only"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; both appear in a September 2026 nightlife guide but were not confirmed on an official venue page, and winter hours are limited.",
+    "typical_hours": "Old Town bars to about 1am; the club to about 5am in season.",
+    "dress_code_note": "Casual; no swimwear in the Old Town.",
+    "student_nights": "No student scene; hostel pub crawls run in summer."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Bars spill onto the Old Town squares; drinking from bottles in the street is frowned on and disorderly behaviour can be fined.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Kotor Winter Carnival"
+    ],
+    "Jul": [
+      "Fašinada boat procession to Our Lady of the Rocks, Perast (22 July)",
+      "Kotor Children's Theatre Festival"
+    ],
+    "Aug": [
+      "Boka Night (Bokeška noć): decorated boats and fireworks on the bay",
+      "Kotor Summer Carnival"
+    ],
+    "Dec": [
+      "New Year's Eve concerts in the Old Town"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Heat on the fortress climb, several cruise ships a day and border queues"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Very wet (the mountains above are among Europe's rainiest spots) and many places closed"
+      }
+    ],
+    "weather_summary": "Mediterranean with very rainy winters; hot summers, warm sea from June to October."
+  },
+  "costs": {
+    "hostel_bed": [
+      15,
+      40
+    ],
+    "budget_hotel": [
+      50,
+      110
+    ],
+    "mid_hotel": [
+      100,
+      200
+    ],
+    "daily_budget": 50,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 1 per person per night (ages 12-17 pay half, under 12 free; stays of more than 30 days in a row are exempt).",
+      "verification": "verified",
+      "sources": [
+        "https://www.paragraf.me/dnevne-vijesti/29062018/29062018-vijest6.html",
+        "https://mdrealty.me/en/blog/registratsiya-i-turisticheskiy-nalog-v-chernogorii-2025-polnoe-rukovodstvo-dlya-turistov"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; watch for heat, slippery stones and taxi overcharging.",
+    "pickpocket_hotspots": [
+      "Sea Gate and the main square when cruise passengers arrive",
+      "Bus station"
+    ],
+    "scams": [
+      "Unlicensed drivers approaching you inside Tivat airport; use the rank and agree the price",
+      "Private rooms that don't register you, leaving you liable for a fine on departure"
+    ],
+    "areas_caution_night": [
+      "The unlit fortress walls and Ladder path after dark"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Carry cash: buses, taxis, the fortress gate and many small bars take cash only.",
+    "tap_water": "Generally safe; many locals buy bottled.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming does not apply; buy a Montenegro eSIM or local SIM.",
+    "closures": "Many restaurants, bars and boat trips close or cut hours from November to March.",
+    "lgbtq": "Socially conservative; same-sex partnerships are legal, but keep public displays low-key outside tourist venues.",
+    "accessibility": "Old Town lanes are flat but uneven stone; the walls and fortress are steep steps only."
+  },
+  "etiquette": [
+    "No swimwear or bare chests in the Old Town",
+    "Dress modestly in churches and monasteries",
+    "Leave the cats alone (they are cared for by locals)"
+  ],
+  "rules_and_fines_2026": [
+    "Register within 24 hours of arrival: hosts must do it, and unregistered visitors can be fined on departure",
+    "Tour coaches and minibuses must pay a cultural-heritage fee and book drop-off slots at Benovo since 1 August 2025; individual visitors are not charged to enter the Old Town",
+    "Tourist tax of EUR 1 a night is collected by your host"
+  ],
+  "whats_new_2026": [
+    "The municipality's bus.kotor.me system now manages coach drop-offs (slots at Benovo; Old Town pick-ups at the Autoboka and Puč car parks), easing tour-bus jams by the walls",
+    "Kotor's tourist organisation introduced the eBoravak app for hosts to register guests and pay the tourist tax"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "hiking",
+      "history",
+      "views",
+      "budget",
+      "bay"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Pair with Dubrovnik (border crossing). Cheaper than Croatia; penalize wet winters and cruise-heavy summer days."
+  },
+  "sources": [
+    {
+      "label": "Montenegro Digital Nomad: taxis in Montenegro (May 2026)",
+      "url": "https://montenegrodigitalnomad.com/montenegro-blog/montenegro-taxi-for-beginners/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Airports of Montenegro: Tivat, how to reach us",
+      "url": "https://montenegroairports.com/en/tivat-airport/how-to-reach-us/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Airports of Montenegro: Podgorica transport",
+      "url": "https://montenegroairports.com/en/podgorica-airport/parking-and-transportation/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Obilet: Kotor-Budva buses",
+      "url": "https://www.obilet.com/en/bus-ticket/kotor-budva",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Paragraf.me: Kotor tourist tax raised to EUR 1",
+      "url": "https://www.paragraf.me/dnevne-vijesti/29062018/29062018-vijest6.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MD Realty: registration and tourist tax in Montenegro (April 2026)",
+      "url": "https://mdrealty.me/en/blog/registratsiya-i-turisticheskiy-nalog-v-chernogorii-2025-polnoe-rukovodstvo-dlya-turistov",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Municipality of Kotor: cultural-heritage fee for passenger vehicles",
+      "url": "https://www.kotor.me/en/secretariat-of-local-revenue,-budget-and-finance/notice-for-obligators-of-fees-for-the-economic-use-of-cultural-property-for-vehicles-used-for-the-transportation-of-passengers-in-road-traffic-for-commercial-purposes/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "bus.kotor.me user guide",
+      "url": "https://bus.kotor.me/docs/engbuskotor.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Boka News: eBoravak app (June 2025)",
+      "url": "https://bokanews.me/?p=309847",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Europe Nightlife: Kotor Old Town (September 2026)",
+      "url": "https://europenightlife.com/montenegro/kotor/kotor-old-town-nightlife",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: EUR 1 is from a 2018 Kotor decision and a 2026 general guide; confirm the current Kotor rate",
+      "San Giovanni Fortress price (blogs say EUR 15)",
+      "Local bus fares around the bay",
+      "Podgorica and Dubrovnik transfer prices",
+      "venue list (Maximus, Letrika)",
+      "public drinking rules and Old Town dress fines",
+      "cruise ship limits",
+      "event dates",
+      "safety notes"
+    ]
+  }
+}

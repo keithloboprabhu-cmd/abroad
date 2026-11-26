@@ -1,0 +1,62 @@
+{
+  "code": "HR",
+  "name": "Croatia",
+  "schengen": true,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "Croatian",
+    "English widely spoken in tourism and by younger people; German and Italian common on the coast"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Croatia joined both the Schengen area and the euro on 1 January 2023, so days in Croatia count toward the same 90-in-180-day limit as the rest of Schengen and there are no routine checks at the Slovenian and Hungarian borders. Crossings into Bosnia and Herzegovina (including the short Neum corridor on the Split-Dubrovnik coast road) and into Montenegro are Schengen external borders with full passport checks and EES registration. Every hotel, hostel and private host must register guests in the national eVisitor system within 24 hours of arrival, so expect to hand over your passport at check-in.",
+    "cost": "No fee",
+    "verification": "verified",
+    "sources": [
+      "https://european-union.europa.eu/principles-countries-history/eu-countries/croatia_en",
+      "https://visitsplit.com/clients/1/multimedia/65uwz6329ay8v3d.pdf"
+    ]
+  },
+  "entry_notes_unverified": "The Neum corridor and Montenegro crossings being external Schengen borders with EES registration is background knowledge; long queues are common at the Croatia-Montenegro border (Karasovići-Debeli Brijeg) in summer. Re-check before launch.",
+  "drinking_age": "18 (for buying and being served alcohol)",
+  "cannabis": {
+    "status": "illegal (small personal amounts a misdemeanour; medical use legal)",
+    "summary": "Recreational cannabis is illegal. Since 2013, possessing a small amount for personal use is a misdemeanour rather than a crime, punished by a fine set in the law at HRK 5,000-20,000 (about EUR 660-2,650 at the fixed euro conversion rate). Growing or selling is a serious crime with prison terms of at least three years. Cannabis-based medicines have been legal on prescription since October 2015; this does not cover visitors' own supplies. A drug record can affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Croatia"
+    ]
+  },
+  "cannabis_note": "The fine range is the kuna figure from the 2013 law as summarised by Wikipedia, converted at the official rate (EUR 1 = HRK 7.53450); the current euro amounts in the law were not opened. Re-check before launch.",
+  "emergency": {
+    "general": "112",
+    "police": "192",
+    "fire": "193",
+    "ambulance": "194",
+    "sea_rescue": "195"
+  },
+  "plugs": "Type C/F, 230V",
+  "tipping": "Not obligatory. Rounding up in cafes and bars, and about 10% for good table service in restaurants, is normal; card machines often offer a tip option. Round up taxi fares.",
+  "tap_water": "Safe and good everywhere in the cities and on the coast.",
+  "payments": "Cards and phone payments work almost everywhere in cities. Carry some cash for markets, small konobas, island buses, beach bars and bakeries. Use bank ATMs; avoid the Euronet-style standalone machines that charge high fees and push poor conversion rates (always choose to be charged in euros).",
+  "rideshare_apps": [
+    "Uber",
+    "Bolt"
+  ],
+  "rideshare_note": "Uber and Bolt both operate in Zagreb, Split and Dubrovnik and are usually cheaper than street taxis; licensed taxi apps also exist. (Background knowledge.)",
+  "tourist_tax_note": "Each city or municipality sets its tourist tax per person per night within national limits; coastal towns charge more from 1 April to 30 September. National law: children under 12 pay nothing; ages 12-18, and under-29 members of youth hostel organisations staying in Hostelling International hostels, pay half. Students who are not residents of the city where they study pay nothing while staying there, so a semester student is exempt in their study city with proof of enrolment (but not on weekend trips elsewhere).",
+  "tourist_tax_sources": [
+    "https://gov.hr/hr/turisticka-pristojba/1520?lang=en"
+  ],
+  "alcohol_sales": "There is no national ban on drinking in public, but cities set their own rules: Split fines drinking in public in its old town, and Dubrovnik fines eating and drinking at cultural monuments. A 2025 change to the trade law lets towns ban shop sales of alcohol at night; Split's council approved an 8pm-6am shop ban reported to start in September 2026. (Split fines verified on the city tourist board site; the national law change is background knowledge.)",
+  "sim": "EU roaming rules apply, so any EU SIM or eSIM works. Prepaid SIMs from Hrvatski Telekom, A1 and Telemach (and their budget brands) are cheap; note that EU roaming does not cover Montenegro or Bosnia and Herzegovina, which you may cross on the coast.",
+  "driving_side": "right",
+  "student_cards": "ISIC and university cards get reduced entry at most museums and some national parks; ask for the 'studentska' price. Semester students in their study city are exempt from the tourist tax with proof of enrolment.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://visitsplit.com/en/6177/split-public-order-act",
+    "https://www.explore.com/2108572/alcohol-sales-ban-croatia-new-rule-us-citizens-need-know-visiting-popular-destination-2026"
+  ],
+  "travel_advisory_note": "Not required for an EU country. For reference, the State Department lists Croatia at Level 1: Exercise Normal Precautions (published 17 May 2026; read from its advisory data feed on 2026-11-26).",
+  "verification": "knowledge"
+}

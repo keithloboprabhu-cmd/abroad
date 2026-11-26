@@ -1,0 +1,564 @@
+{
+  "id": "split",
+  "name": "Split",
+  "country_code": "HR",
+  "region": "Southern Europe",
+  "lat": 43.5081,
+  "lng": 16.4402,
+  "timezone": "Europe/Zagreb",
+  "currency": "EUR",
+  "languages": [
+    "Croatian"
+  ],
+  "tagline": "A living Roman palace on the Adriatic: cafés inside Diocletian's walls, beaches in walking distance and ferries to Hvar, Brač and Vis from the harbor.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Split"
+    ],
+    "note": "A few exchange and summer programs; most US students come on weekend and spring-break trips or island-hopping tours."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SPU",
+        "name": "Split Airport (in Kaštela, west of the city)",
+        "km_to_center": 25
+      },
+      {
+        "iata": "ZAD",
+        "name": "Zadar (alternative budget airport)",
+        "km_to_center": 160
+      }
+    ],
+    "main_rail_stations": [
+      "Split railway station (next to the bus station and ferry port)"
+    ],
+    "intercity_bus": "Split main bus station (Obala kneza Domagoja), beside the ferry and catamaran port; buses to Zagreb, Dubrovnik, Zadar, Mostar and Kotor"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SPU",
+      "mode": "shuttle bus",
+      "route": "Platanus airport shuttle",
+      "to": "Split main bus station (by the ferry port and Old Town)",
+      "minutes": 30,
+      "price": 10,
+      "currency": "EUR",
+      "notes": "Leaves about 30 minutes after each flight arrival, from the first flight to the last; no stops on the way.",
+      "verification": "verified",
+      "source": "https://platanus.hr/split-airport-shuttle-bus/"
+    },
+    {
+      "from_iata": "SPU",
+      "mode": "city bus",
+      "route": "Promet Split intercity line (Split-Trogir, line 37) from the stop on the main road outside the airport",
+      "to": "Split (Sukoišanska local bus station)",
+      "minutes": 50,
+      "price": 2,
+      "currency": "EUR",
+      "notes": "Cheapest option. The airport is in Kaštela, so the Split-Kaštela fare applies: EUR 2 from a ticket machine, online or kiosk, EUR 4 from the driver (Promet fares from 1 June 2026). Line number and journey time are approximate.",
+      "verification": "verified",
+      "source": "https://www.promet-split.hr/Portals/0/adam/Documents/nxTsFBBAZEqNiue6f6kkVQ/Files/GLAVNI%20CJENIK%20-%20Vrijedi%20od%2001.06.2026.%20g.pdf"
+    },
+    {
+      "from_iata": "SPU",
+      "mode": "taxi or rideshare",
+      "route": "Uber, Bolt or airport taxi",
+      "to": "Old Town",
+      "minutes": 30,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Uber and Bolt usually undercut the taxi rank; summer traffic on the coast road can double the time.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The Old Town, Riva, Bačvice and Marjan are all walkable. Promet Split buses cover the suburbs, Trogir, Klis and Omiš; buy tickets from machines, kiosks or online (half the driver price). Ferries and catamarans to the islands leave from the harbor next to the bus station.",
+    "tickets": [
+      {
+        "name": "Single ticket, within Split (60 minutes)",
+        "price": 1.5,
+        "currency": "EUR",
+        "notes": "EUR 3 from the driver. Fares from 1 June 2026.",
+        "verification": "verified",
+        "source": "https://www.promet-split.hr/Portals/0/adam/Documents/nxTsFBBAZEqNiue6f6kkVQ/Files/GLAVNI%20CJENIK%20-%20Vrijedi%20od%2001.06.2026.%20g.pdf"
+      },
+      {
+        "name": "Day ticket, within Split (24 hours)",
+        "price": 6,
+        "currency": "EUR",
+        "notes": "EUR 12 for the whole Promet network (Trogir, Klis, Omiš).",
+        "verification": "verified",
+        "source": "https://www.promet-split.hr/Portals/0/adam/Documents/nxTsFBBAZEqNiue6f6kkVQ/Files/GLAVNI%20CJENIK%20-%20Vrijedi%20od%2001.06.2026.%20g.pdf"
+      },
+      {
+        "name": "Single ticket, Split-Trogir (105 minutes)",
+        "price": 2.5,
+        "currency": "EUR",
+        "notes": "EUR 5 from the driver.",
+        "verification": "verified",
+        "source": "https://www.promet-split.hr/Portals/0/adam/Documents/nxTsFBBAZEqNiue6f6kkVQ/Files/Cjenik%20pojedina%C4%8Dnih%20karata%20s%20vremenima%20valjanosti%20i%20popisom%20JLS-ova%20na%20podru%C4%8Dju%20kojih%20se%20ostvaruje%20pravo%20prijevoza%20-%20vrijedi%20od%2001.06.2026..pdf"
+      }
+    ],
+    "passes": [
+      "3-day ticket EUR 15 within Split (EUR 30 whole network)",
+      "7-day ticket EUR 30 within Split (EUR 60 whole network)",
+      "Personalised monthly card EUR 35 within Split (plus EUR 3 for the contactless card)"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Uber",
+      "Bolt",
+      "Jadrolinija (car ferries)",
+      "Krilo / TP Line (catamarans)",
+      "FlixBus / GetByBus"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt"
+    ],
+    "bikes_scooters": "Nextbike stations around the city; Marjan's park roads are good for cycling. E-scooters rent through apps in summer.",
+    "night_transport": "Buses thin out after about 11pm; walk or use Uber and Bolt."
+  },
+  "neighborhoods": [
+    {
+      "name": "Diocletian's Palace (Old Town)",
+      "vibe": "Roman walls, alleys, bars and apartments inside the palace",
+      "stay_here_if": "You want to step out into the sights (and accept noise)"
+    },
+    {
+      "name": "Varoš",
+      "vibe": "Old fishermen's quarter on the slope of Marjan, stone houses and konobas",
+      "stay_here_if": "You want quiet and character five minutes from the Riva"
+    },
+    {
+      "name": "Bačvice and Firule",
+      "vibe": "Beach, picigin, clubs and student flats",
+      "stay_here_if": "You want the beach and the club strip"
+    },
+    {
+      "name": "Lučac-Manuš",
+      "vibe": "Residential lanes just east of the palace, local bakeries",
+      "stay_here_if": "You want cheaper rooms within walking distance"
+    },
+    {
+      "name": "Spinut and Poljud",
+      "vibe": "Marinas, the Hajduk stadium and Marjan's north side",
+      "stay_here_if": "You want calm and easy access to Marjan beaches"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Diocletian's Palace",
+      "category": "landmark",
+      "why": "A Roman emperor's 4th-century retirement palace that became the old town",
+      "price_note": "Free to walk through; the palace cellars (substructures) are paid",
+      "booking": "none"
+    },
+    {
+      "name": "Cathedral of St. Domnius and bell tower",
+      "category": "landmark",
+      "why": "Diocletian's mausoleum turned cathedral; climb the tower for the view",
+      "price_note": "Paid combined tickets; modest dress for the cathedral",
+      "booking": "none"
+    },
+    {
+      "name": "Peristyle",
+      "category": "history",
+      "why": "The palace's columned courtyard, with 'Roman soldiers' at noon in summer",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Riva promenade",
+      "category": "neighborhood",
+      "why": "Palm-lined seafront for coffee and people-watching",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Marjan Hill and Vidilica viewpoint",
+      "category": "viewpoint",
+      "why": "Forest park on a peninsula with chapels, trails and quiet coves",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Climb the steps from Varoš to Vidilica for sunset, then keep going to the Telegrin summit"
+    },
+    {
+      "name": "Bačvice Beach",
+      "category": "outdoors",
+      "why": "Sandy city beach and home of picigin, a local keep-the-ball-up water game",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Meštrović Gallery",
+      "category": "museum",
+      "why": "Croatia's great sculptor's seaside villa and work",
+      "price_note": "Paid; student discount",
+      "booking": "none"
+    },
+    {
+      "name": "Pazar green market and Peškarija fish market",
+      "category": "food",
+      "why": "Morning markets just outside the palace walls",
+      "price_note": "Free entry; go before noon",
+      "booking": "none"
+    },
+    {
+      "name": "Grgur Ninski statue and the Temple of Jupiter",
+      "category": "culture",
+      "why": "Rub the bishop's toe for luck; a Roman temple hides in a palace alley",
+      "price_note": "Statue free; temple paid",
+      "booking": "none"
+    },
+    {
+      "name": "Klis Fortress",
+      "category": "history",
+      "why": "Hilltop fortress above the city, a Game of Thrones location",
+      "price_note": "Paid; Promet bus from Split",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset from Vidilica on Marjan",
+    "Picigin and swimming at Bačvice",
+    "Walking the palace at night when the day-trippers leave",
+    "Kašjuni and other Marjan coves",
+    "Watching the ferries load from the harbor"
+  ],
+  "student_discounts": [
+    "Student prices at most museums and the cathedral with ISIC",
+    "Students enrolled in Split who live elsewhere are exempt from the tourist tax with proof of enrolment"
+  ],
+  "hidden_gems": [
+    "Sustipan park and its old cemetery-turned-viewpoint",
+    "The hermitage chapels cut into Marjan's cliffs",
+    "Veli Varoš lanes and konobas",
+    "Bene beach on the far side of Marjan"
+  ],
+  "day_trips": [
+    {
+      "name": "Trogir",
+      "minutes": 35,
+      "mode": "Promet bus or boat",
+      "why": "UNESCO island old town"
+    },
+    {
+      "name": "Hvar Town",
+      "minutes": 60,
+      "mode": "catamaran",
+      "why": "Fortress, harbor and the island's party scene"
+    },
+    {
+      "name": "Bol (Brač)",
+      "minutes": 60,
+      "mode": "catamaran",
+      "why": "Zlatni Rat beach"
+    },
+    {
+      "name": "Krka National Park",
+      "minutes": 90,
+      "mode": "bus or tour",
+      "why": "Waterfalls and boardwalks (swimming no longer allowed at Skradinski Buk)"
+    },
+    {
+      "name": "Omiš and the Cetina canyon",
+      "minutes": 40,
+      "mode": "Promet bus",
+      "why": "Rafting, ziplining and a pirate-town fortress"
+    },
+    {
+      "name": "Šibenik",
+      "minutes": 90,
+      "mode": "bus",
+      "why": "Stone old town and St. James Cathedral"
+    }
+  ],
+  "weekend_trips_from_here": ["hvar", "plitvice-lakes", "dubrovnik", "zagreb", "kotor", "ljubljana", "rome"],
+  "food_drink": {
+    "must_try": [
+      "Soparnik (Swiss-chard pie from nearby Poljica)",
+      "Pašticada with gnocchi",
+      "Black cuttlefish risotto",
+      "Gregada (fish stew)",
+      "Peka (meat or octopus slow-cooked under a bell)",
+      "Grilled fish, priced by the kilo",
+      "Fritule (small doughnuts)",
+      "Plavac Mali red wine"
+    ],
+    "cheap_eats": [
+      "Bakeries for burek and pizza slices",
+      "Marenda (cheap set lunches) at local konobas",
+      "Fish sandwiches by the Peškarija"
+    ],
+    "coffee": [
+      "Riva terraces (pricier, for the view)",
+      "Café-bars in the palace alleys and Varoš"
+    ],
+    "markets": [
+      "Pazar (green market, east of the palace)",
+      "Peškarija (fish market)"
+    ],
+    "typical_prices": {
+      "coffee": 2.2,
+      "beer": 5,
+      "cheap_meal": 12,
+      "sit_down_meal": 30,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Old Town (palace alleys)",
+        "vibe": "Small bars on steps and in courtyards"
+      },
+      {
+        "name": "Bačvice",
+        "vibe": "Beach bars and clubs, the late-night strip"
+      },
+      {
+        "name": "Riva",
+        "vibe": "Cafés turning into cocktail bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Central The Club",
+        "type": "club",
+        "note": "Club on Trg Gaje Bulata in the center since 2016; open nightly midnight-5am per its site"
+      },
+      {
+        "name": "Hemingway Bar",
+        "type": "cocktail bar",
+        "note": "Long-running Croatian cocktail-lounge brand with a Split venue; 2026 events listed"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; many Split bars and clubs are seasonal.",
+    "typical_hours": "Old Town bars to about 1am; clubs midnight to 5am, busiest June to September.",
+    "dress_code_note": "Smart-casual for clubs; no swimwear or bare chests away from the beach.",
+    "student_nights": "Summer is driven by tourists; in term time, University of Split students fill Old Town bars midweek."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking alcohol in public in the old town (inside the baroque ramparts), near schools and in other public areas is fined EUR 300 under the city's public order act. The council has also approved a ban on shop sales of alcohol from 8pm to 6am, reported to start in September 2026.",
+    "verification": "verified",
+    "sources": [
+      "https://visitsplit.com/en/6177/split-public-order-act",
+      "https://www.explore.com/2108572/alcohol-sales-ban-croatia-new-rule-us-citizens-need-know-visiting-popular-destination-2026"
+    ]
+  },
+  "events_by_month": {
+    "Feb": [
+      "Split Carnival"
+    ],
+    "May": [
+      "Sudamja, the feast of St. Domnius and city day (7 May)"
+    ],
+    "Jul": [
+      "Ultra Europe electronic festival (early to mid July)",
+      "Split Summer Festival opens (mid July to mid August)"
+    ],
+    "Aug": [
+      "Split Summer Festival: opera and theatre on the Peristyle",
+      "Days of Diocletian Roman festival"
+    ],
+    "Dec": [
+      "Advent on the Riva"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak prices, cruise and festival crowds (Ultra Europe week is wild), heat"
+      },
+      {
+        "month": "Nov-Mar",
+        "why": "Fewer island ferries, many seasonal bars and hostels closed, bura wind"
+      }
+    ],
+    "weather_summary": "Mediterranean: hot dry summers, mild wet winters; swim from June to early October."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      60
+    ],
+    "budget_hotel": [
+      80,
+      150
+    ],
+    "mid_hotel": [
+      140,
+      250
+    ],
+    "daily_budget": 75,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 2.65 per person per night from 1 April to 30 September, and EUR 1.86 from 1 October to 31 March (ages 12-17 pay half, under 12 free). Students enrolled in Split who live elsewhere are exempt.",
+      "verification": "verified",
+      "sources": [
+        "https://visitsplit.com/clients/1/multimedia/65uwz6329ay8v3d.pdf",
+        "https://gov.hr/hr/turisticka-pristojba/1520?lang=en"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; watch for petty theft in summer crowds and touts at the port.",
+    "pickpocket_hotspots": [
+      "Riva and the Peristyle",
+      "Bus station and ferry port",
+      "Bačvice on summer nights"
+    ],
+    "scams": [
+      "Unlicensed taxi touts at the port (offering an unarranged taxi ride is itself fined)",
+      "Fish priced per kilo: ask the weight and price before it is cooked",
+      "Card machines offering to charge in dollars (choose euros)"
+    ],
+    "areas_caution_night": [
+      "Bačvice club strip at closing time in July and August"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted; cash for markets, bakeries and some beach bars.",
+    "tap_water": "Safe.",
+    "plug": "Type C/F",
+    "closures": "Most shops close on Sundays outside a limited number of trading Sundays; ferry and catamaran timetables shrink sharply from October to May.",
+    "lgbtq": "Tolerant in tourist areas but more conservative than Zagreb; Split holds a small annual Pride.",
+    "accessibility": "Palace streets are polished limestone with steps and are slippery when wet; the Riva is flat."
+  },
+  "etiquette": [
+    "Swimwear and bare chests belong on the beach, not in town",
+    "Cover shoulders and knees in the cathedral",
+    "Don't sit on monuments or climb into fountains (both fined)"
+  ],
+  "rules_and_fines_2026": [
+    "EUR 300 fines for drinking alcohol in public in the old town or near schools, climbing or sitting on monuments, bathing in fountains, eating or drinking where it leaves mess, and offering or taking an unarranged taxi",
+    "EUR 150 fine for sleeping in parks, squares and other public spaces",
+    "Swimwear and going shirtless are only allowed on the beach",
+    "Shop alcohol sales banned from 8pm to 6am, reported to start in September 2026"
+  ],
+  "whats_new_2026": [
+    "New Promet bus fares from 1 June 2026: EUR 1.50 for a 60-minute city ticket, EUR 3 from the driver",
+    "City council approved a ban on night-time shop alcohol sales, reported to start in September 2026",
+    "Split charges cruise ships a per-ship tourist tax for 2026, from EUR 265.45 to EUR 5,308.91 by passenger capacity"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "beach",
+      "history",
+      "islands",
+      "nightlife",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Ferry hub for Hvar, Brač and Vis; penalize November to March for closed islands and July-August for prices."
+  },
+  "sources": [
+    {
+      "label": "Platanus Split airport shuttle",
+      "url": "https://platanus.hr/split-airport-shuttle-bus/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Promet Split main price list from 1 June 2026",
+      "url": "https://www.promet-split.hr/Portals/0/adam/Documents/nxTsFBBAZEqNiue6f6kkVQ/Files/GLAVNI%20CJENIK%20-%20Vrijedi%20od%2001.06.2026.%20g.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Promet Split single-ticket price list from 1 June 2026",
+      "url": "https://www.promet-split.hr/Portals/0/adam/Documents/nxTsFBBAZEqNiue6f6kkVQ/Files/Cjenik%20pojedina%C4%8Dnih%20karata%20s%20vremenima%20valjanosti%20i%20popisom%20JLS-ova%20na%20podru%C4%8Dju%20kojih%20se%20ostvaruje%20pravo%20prijevoza%20-%20vrijedi%20od%2001.06.2026..pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Split Tourist Board: instructions for accommodation providers (tourist tax rates)",
+      "url": "https://visitsplit.com/clients/1/multimedia/65uwz6329ay8v3d.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Split-Dalmatia County tourist tax decision for 2025",
+      "url": "https://visitsplit.com/clients/1/multimedia/61c8li3rkwbryys.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "City of Split: cruise ship tourist tax for 2026",
+      "url": "https://visitsplit.com/clients/1/multimedia/69pu9v7cbt68wz1.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "gov.hr: tourist tax exemptions",
+      "url": "https://gov.hr/hr/turisticka-pristojba/1520?lang=en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Split Public Order Act (Visit Split)",
+      "url": "https://visitsplit.com/en/6177/split-public-order-act",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Croatia Week: Split warning signs and swimwear rule",
+      "url": "https://www.croatiaweek.com/tourist-warning-signs-go-up-in-split-highlighting-potential-fines/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Explore: Split shop alcohol sales ban",
+      "url": "https://www.explore.com/2108572/alcohol-sales-ban-croatia-new-rule-us-citizens-need-know-visiting-popular-destination-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Central The Club",
+      "url": "https://www.centralclub.hr/home",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hemingway Bar",
+      "url": "https://www.hemingway.hr",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: the county's 2025 decision lists EUR 2.50 in season for Split, while the tourist board's later instructions give EUR 2.65; confirm the 2026 figure",
+      "Shop alcohol-sales ban start date and hours",
+      "Airport bus line number and journey time",
+      "Zadar alternative and taxi/Uber fares",
+      "venue list and seasonal opening",
+      "event dates",
+      "safety notes"
+    ]
+  }
+}

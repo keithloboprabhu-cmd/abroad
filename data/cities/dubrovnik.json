@@ -1,0 +1,555 @@
+{
+  "id": "dubrovnik",
+  "name": "Dubrovnik",
+  "country_code": "HR",
+  "region": "Southern Europe",
+  "lat": 42.6507,
+  "lng": 18.0944,
+  "timezone": "Europe/Zagreb",
+  "currency": "EUR",
+  "languages": [
+    "Croatian"
+  ],
+  "tagline": "The walled 'Pearl of the Adriatic': marble streets, cliff-side swimming and island boats, at Croatia's highest prices; come early or late in the season.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "RIT Croatia (Dubrovnik campus)",
+      "University of Dubrovnik"
+    ],
+    "note": "RIT Croatia, a campus of the Rochester Institute of Technology, hosts US students; otherwise most students visit on weekend trips from Split or Kotor."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "DBV",
+        "name": "Dubrovnik Ruđer Bošković Airport (Čilipi)",
+        "km_to_center": 20
+      },
+      {
+        "iata": "TIV",
+        "name": "Tivat, Montenegro (alternative; border crossing)",
+        "km_to_center": 80
+      },
+      {
+        "iata": "SPU",
+        "name": "Split (alternative; long coastal drive)",
+        "km_to_center": 230
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "Dubrovnik bus station in Gruž (no trains); buses to Split, Zagreb, Kotor and Mostar. The road north crosses the short Bosnian Neum corridor, so keep your passport handy."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "DBV",
+      "mode": "shuttle bus",
+      "route": "Platanus airport shuttle",
+      "to": "Old Town (Ploče gate), then Gruž bus station",
+      "minutes": 30,
+      "price": 10,
+      "currency": "EUR",
+      "notes": "Return ticket EUR 15 (valid 15 days); under-6s free. Leaves about 30 minutes after each arrival, from the first flight to the last; about 35 minutes to Gruž.",
+      "verification": "verified",
+      "source": "https://platanus.hr/dubrovnik-airport-shuttle/"
+    },
+    {
+      "from_iata": "DBV",
+      "mode": "city bus",
+      "route": "Libertas lines 11, 27 and 38",
+      "to": "Dubrovnik (via the Old Town area)",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The airport lists Libertas lines 11, 27 and 38 as running daily to and from the airport. They are infrequent and the fare is not on the airport page; check the Libertas suburban timetable.",
+      "verification": "verified",
+      "source": "https://www.dbv.hr/en/getting-to-dbv/54"
+    },
+    {
+      "from_iata": "DBV",
+      "mode": "taxi or rideshare",
+      "route": "Airport taxi rank or Uber/Bolt",
+      "to": "Old Town",
+      "minutes": 30,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The airport posts taxi prices at the information window in Terminal B; Uber and Bolt are usually cheaper.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The Old Town is car-free and all stairs; Libertas buses link Pile Gate with Lapad, Gruž and Ploče. Buy tickets in the Libertas app or at kiosks; paying on board costs more.",
+    "tickets": [
+      {
+        "name": "Ticket bought on the bus (one ride)",
+        "price": 2.5,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://libertasdubrovnik.hr/en/price-list"
+      },
+      {
+        "name": "1-hour ticket",
+        "price": 1.73,
+        "currency": "EUR",
+        "notes": "Valid one hour from first validation.",
+        "verification": "verified",
+        "source": "https://libertasdubrovnik.hr/en/price-list"
+      },
+      {
+        "name": "24-hour ticket",
+        "price": 5.31,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://libertasdubrovnik.hr/en/price-list"
+      }
+    ],
+    "passes": [
+      "3-day bus ticket EUR 11.95",
+      "Dubrovnik Pass (digital): city museums and public transport for 1, 3 or 7 days"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Libertas Dubrovnik",
+      "Dubrovnik Pass",
+      "Uber",
+      "Bolt",
+      "Jadrolinija / Krilo (ferries and catamarans)"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt"
+    ],
+    "bikes_scooters": "Hilly, with bikes and scooters banned in the Old Town; not a cycling city.",
+    "night_transport": "Main Libertas lines run until around midnight in summer, less in winter; Uber and Bolt after that."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town (Grad)",
+      "vibe": "Inside the walls, marble streets, apartments up steep stairs",
+      "stay_here_if": "You want the walls at your door and can carry your bag up steps"
+    },
+    {
+      "name": "Ploče",
+      "vibe": "Just east of the walls, sea views, Banje Beach",
+      "stay_here_if": "You want views and a beach near the Old Town"
+    },
+    {
+      "name": "Pile",
+      "vibe": "West gate, bus hub, Fort Lovrijenac",
+      "stay_here_if": "You want the Old Town and buses both close"
+    },
+    {
+      "name": "Lapad",
+      "vibe": "Beaches, a pedestrian promenade, cheaper bars and hostels",
+      "stay_here_if": "You want beach days and lower prices (15 minutes by bus)"
+    },
+    {
+      "name": "Gruž",
+      "vibe": "Ferry port, bus station and morning market",
+      "stay_here_if": "You arrive late, leave early or island-hop on a budget"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "City Walls",
+      "category": "landmark",
+      "why": "Two kilometers of medieval walls around the Old Town, with sea and rooftop views",
+      "price_note": "Paid and one of Croatia's priciest tickets; go at opening or late afternoon to avoid heat and cruise crowds",
+      "booking": "recommended"
+    },
+    {
+      "name": "Stradun",
+      "category": "neighborhood",
+      "why": "The polished limestone main street from Pile Gate to the old port",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Rector's Palace",
+      "category": "museum",
+      "why": "Seat of the old Republic of Ragusa",
+      "price_note": "Paid; included in the Dubrovnik Pass",
+      "booking": "none"
+    },
+    {
+      "name": "Fort Lovrijenac",
+      "category": "landmark",
+      "why": "Clifftop fortress outside the walls; King's Landing in Game of Thrones",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Srđ Hill (cable car or hike)",
+      "category": "viewpoint",
+      "why": "The classic view over the walled city and islands",
+      "price_note": "Cable car paid; the zig-zag trail from the Adriatic road is free (go early, no shade)",
+      "booking": "none"
+    },
+    {
+      "name": "Lokrum Island",
+      "category": "outdoors",
+      "why": "Forested island with peacocks, rocks to swim from and a salt-water 'Dead Sea' lake",
+      "price_note": "Paid boat ticket including island entry; no overnight stays",
+      "booking": "none"
+    },
+    {
+      "name": "Franciscan Monastery and old pharmacy",
+      "category": "history",
+      "why": "Cloister and one of Europe's oldest working pharmacies",
+      "price_note": "Paid (museum); pharmacy shop free",
+      "booking": "none"
+    },
+    {
+      "name": "War Photo Limited",
+      "category": "museum",
+      "why": "Hard-hitting photojournalism, including the 1991-92 siege of Dubrovnik",
+      "price_note": "Paid; seasonal",
+      "booking": "none"
+    },
+    {
+      "name": "Banje Beach",
+      "category": "outdoors",
+      "why": "Pebble beach facing the Old Town walls and Lokrum",
+      "price_note": "Public part free; loungers paid",
+      "booking": "none"
+    },
+    {
+      "name": "Swimming off the rocks below the walls",
+      "category": "experience",
+      "why": "Ladders into the sea beside the cliff bars outside the south walls",
+      "price_note": "Free (drinks at the bars are not)",
+      "booking": "none",
+      "student_tip": "Swim in daylight only and never jump after drinking"
+    }
+  ],
+  "free_and_cheap": [
+    "Hiking up Srđ instead of taking the cable car",
+    "Walking the Stradun and side streets after the cruise passengers leave",
+    "Swimming at Banje, Lapad or off the rocks",
+    "Sunset along the Lapad promenade",
+    "Gruž market in the morning"
+  ],
+  "student_discounts": [
+    "Reduced student tickets at the City Walls and city museums with ISIC or a student card",
+    "Students enrolled in Dubrovnik who live elsewhere are exempt from the tourist tax with proof of enrolment"
+  ],
+  "hidden_gems": [
+    "Gradac Park, a pine park above the sea west of Pile",
+    "Dominican Monastery museum",
+    "Danče beach and its little church",
+    "Trsteno Arboretum (north of the city)"
+  ],
+  "day_trips": [
+    {
+      "name": "Cavtat",
+      "minutes": 45,
+      "mode": "boat or bus",
+      "why": "Quiet harborside town and coastal walk"
+    },
+    {
+      "name": "Elafiti Islands (Koločep, Lopud, Šipan)",
+      "minutes": 60,
+      "mode": "ferry",
+      "why": "Car-free islands and Šunj sandy beach on Lopud"
+    },
+    {
+      "name": "Ston and Pelješac",
+      "minutes": 75,
+      "mode": "bus",
+      "why": "Europe's longest defensive walls, oysters and Dingač red wine"
+    },
+    {
+      "name": "Kotor (Montenegro)",
+      "minutes": 150,
+      "mode": "bus or tour",
+      "why": "Fjord-like bay and walled town; summer border queues"
+    },
+    {
+      "name": "Mostar (Bosnia and Herzegovina)",
+      "minutes": 180,
+      "mode": "bus or tour",
+      "why": "The Old Bridge and Ottoman bazaar"
+    },
+    {
+      "name": "Korčula",
+      "minutes": 120,
+      "mode": "catamaran",
+      "why": "Walled island town and white wine"
+    }
+  ],
+  "weekend_trips_from_here": ["korcula", "mostar", "kotor", "split", "zagreb", "belgrade", "istanbul"],
+  "food_drink": {
+    "must_try": [
+      "Black cuttlefish risotto",
+      "Ston oysters and mussels",
+      "Rozata (Dubrovnik custard pudding)",
+      "Dubrovnik-style pašticada",
+      "Grilled fish",
+      "Plavac Mali and Dingač red wines",
+      "Kotonjata (quince jelly) and candied orange peel"
+    ],
+    "cheap_eats": [
+      "Bakeries for burek and pizza slices",
+      "Gruž and Lapad konobas (cheaper than the Old Town)",
+      "Supermarket picnics for the beach"
+    ],
+    "coffee": [
+      "Gundulić Square cafés by the morning market",
+      "Lapad promenade cafés (cheaper)"
+    ],
+    "markets": [
+      "Gundulić Square market (Old Town, mornings)",
+      "Gruž market (produce and fish)"
+    ],
+    "typical_prices": {
+      "coffee": 3,
+      "beer": 7,
+      "cheap_meal": 15,
+      "sit_down_meal": 40,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Old Town",
+        "vibe": "Wine bars, cliff bars and a fortress club"
+      },
+      {
+        "name": "Lapad",
+        "vibe": "Cheaper bars and happy hours along the promenade"
+      },
+      {
+        "name": "Banje and Ploče",
+        "vibe": "Beach club by day, cocktails at night"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Culture Club Revelin",
+        "type": "club",
+        "note": "Club inside the 16th-century Revelin Fortress by Ploče gate; site lists Mon-Sun 22:30-05:30"
+      },
+      {
+        "name": "Banje Beach",
+        "type": "beach club",
+        "note": "Long-running beach club and restaurant facing the Old Town; seasonal"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; Dubrovnik nightlife is very seasonal (May to October).",
+    "typical_hours": "Bars to 1-2am; Revelin to 5:30am in season.",
+    "dress_code_note": "Smart-casual; no swimwear or bare chests in the Old Town.",
+    "student_nights": "Little student scene outside RIT Croatia; Lapad bars have the cheapest drinks and happy hours."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Consuming food or drinks near cultural monuments, and drunken or inappropriate behaviour there, can be fined up to EUR 265 under a city council regulation; wardens warn first.",
+    "verification": "verified",
+    "source": "https://www.themayor.eu/en/a/view/dubrovnik-won-t-fine-noisy-suitcases-but-it-may-sanction-bad-behaviour-11958"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Feast of St. Blaise (Festa sv. Vlaha), the city's patron saint (3 February)"
+    ],
+    "Apr": [
+      "Dubrovnik FestiWine"
+    ],
+    "Jul": [
+      "Dubrovnik Summer Festival opens (10 July, runs to 25 August)"
+    ],
+    "Aug": [
+      "Dubrovnik Summer Festival: theatre and concerts in forts and squares"
+    ],
+    "Oct": [
+      "Good Food Festival"
+    ],
+    "Dec": [
+      "Dubrovnik Winter Festival and Advent on the Stradun"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Highest prices, heat on the walls and cruise crowds on the Stradun"
+      },
+      {
+        "month": "Dec-Feb",
+        "why": "Many restaurants, bars and boat trips closed; rainy"
+      }
+    ],
+    "weather_summary": "Mediterranean: hot dry summers, mild rainy winters; swim from June to October."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      75
+    ],
+    "budget_hotel": [
+      110,
+      200
+    ],
+    "mid_hotel": [
+      200,
+      350
+    ],
+    "daily_budget": 95,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 2.65 per person per night from 1 April to 30 September, and EUR 1.86 the rest of the year (ages 12-17 pay half, under 12 free). Students enrolled in Dubrovnik who live elsewhere are exempt.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Very safe; the main risks are summer crowds, heat and slippery marble.",
+    "pickpocket_hotspots": [
+      "Stradun and Pile Gate at cruise peak (late morning)",
+      "Crowded Libertas buses to Pile",
+      "City Walls entrances"
+    ],
+    "scams": [
+      "Old Town restaurants with no prices on the menu, or fish charged by weight without telling you",
+      "Unlicensed boat and tour touts at the old port",
+      "Card machines offering to charge in dollars (choose euros)"
+    ],
+    "areas_caution_night": [
+      "Cliff and rock swimming spots below the walls after dark"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted; keep cash for boats, markets and some cliff bars.",
+    "tap_water": "Safe; refill at the Onofrio fountains.",
+    "plug": "Type C/F",
+    "closures": "Many tourist businesses close from November to March; shops close on most Sundays.",
+    "lgbtq": "Tolerant in tourist areas; public displays draw less attention than in rural Croatia.",
+    "accessibility": "Hard: the Old Town's side streets are stairs, the walls have steep steps, and buses get packed. The Stradun itself is flat."
+  },
+  "etiquette": [
+    "Cover up away from the beach: swimwear and bare chests are not allowed in the Old Town",
+    "Carry rather than roll your suitcase through the Old Town at night; residents sleep above the stones",
+    "Don't eat or sit on monuments and fountains"
+  ],
+  "rules_and_fines_2026": [
+    "Fines up to EUR 265 for walking in swimwear or partly undressed, eating or drinking at cultural monuments, climbing the walls, riding bikes or e-scooters without a permit, throwing cigarette butts or spitting",
+    "Wheeled suitcases are not banned or fined; the 2023 reports were wrong, though the city asks for consideration",
+    "No more than two cruise ships may dock at once, with at most 4,000 passengers, and calls must last at least eight hours",
+    "Tour coaches from Montenegro, Bosnia and the islands must book arrival slots"
+  ],
+  "whats_new_2026": [
+    "Port authority expects about 661,000 cruise passengers on 461 calls in 2026",
+    "Visitor counters across the Old Town now track crowds; the Dubrovnik Pass app suggests quieter times",
+    "The city has fixed its per-ship cruise tourist tax for 2027 at 2026 levels (EUR 265.45 to EUR 5,308.91)"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "history",
+      "beach",
+      "islands",
+      "film-locations",
+      "views"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Most expensive Croatian stop; pair with Kotor and Split. Penalize July-August and the closed winter months."
+  },
+  "sources": [
+    {
+      "label": "Platanus Dubrovnik airport shuttle",
+      "url": "https://platanus.hr/dubrovnik-airport-shuttle/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dubrovnik Airport: getting to DBV",
+      "url": "https://www.dbv.hr/en/getting-to-dbv/54",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dubrovnik Airport: taxi",
+      "url": "https://www.dbv.hr/en/taxi-and-rent-a-car/58",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Libertas Dubrovnik price list",
+      "url": "https://libertasdubrovnik.hr/en/price-list",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "TheMayor.eu: Dubrovnik suitcases and behaviour fines",
+      "url": "https://www.themayor.eu/en/a/view/dubrovnik-won-t-fine-noisy-suitcases-but-it-may-sanction-bad-behaviour-11958",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Euronews: Respect the City (July 2026)",
+      "url": "https://www.euronews.com/travel/2026/07/24/respect-the-city-how-dubrovnik-is-managing-overtourism-without-losing-its-charm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "EU Transition Pathways: 2026 cruise berthing regulations",
+      "url": "https://transition-pathways.europa.eu/tourism/policy/2026-cruise-berthing-regulations-dubrovnik-port-authority",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Službeni glasnik Grada Dubrovnika 18/2025 (cruise tourist tax for 2027)",
+      "url": "https://www.dubrovnik.hr/uploads/SLUZBENI-GLASNIK-BROJ-18%252C-16.-listopada-2025..pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "gov.hr: tourist tax exemptions",
+      "url": "https://gov.hr/hr/turisticka-pristojba/1520?lang=en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Culture Club Revelin",
+      "url": "https://www.clubrevelin.com",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Banje Beach Dubrovnik",
+      "url": "https://banjebeach.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax rates for 2026 (only older secondary sources found: EUR 2.65 April-September, EUR 1.86 otherwise)",
+      "Libertas fares (the price page still shows a kuna conversion line and may be dated)",
+      "Airport bus fare on lines 11/27/38 and taxi fares",
+      "City Walls price and the mayor's reported advance-booking system from 2026",
+      "Whether the 2023 behaviour fines (up to EUR 265) have been raised in 2026",
+      "venue list and seasonal opening",
+      "event dates",
+      "safety notes"
+    ]
+  }
+}
