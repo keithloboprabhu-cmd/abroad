@@ -121,6 +121,10 @@ describe("announced rate changes", () => {
     expect(ruleOf("amsterdam").changes).toEqual([{ from: "2027-01-01", percent: 16 }]);
   });
 
+  it("puts Istanbul back to 2% on 1 January 2027", () => {
+    expect(ruleOf("istanbul")).toMatchObject({ percent: 1, changes: [{ from: "2027-01-01", percent: 2 }] });
+  });
+
   it("does not read a change to a legal maximum as the tax's start (Gdańsk)", () => {
     const rule = ruleOf("gdansk");
     expect(rule.starts_on).toBeUndefined();

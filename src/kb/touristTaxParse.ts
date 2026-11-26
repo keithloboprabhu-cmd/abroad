@@ -67,7 +67,7 @@ export function startDate(text: string): string | undefined {
 export function rateChanges(text: string): { from: string; amount?: number; percent?: number }[] {
   const out: { from: string; amount?: number; percent?: number }[] = [];
   const re = new RegExp(
-    String.raw`(?:rises?|rising|doubles?|doubling|increases?|increasing|goes up|going up)\s+to\s+(?:(?:[A-Z]{3})\s+(\d+(?:\.\d+)?)|(\d+(?:\.\d+)?)%)(?:\s+(?:per|a)\s+(?:person\s+)?(?:per\s+)?night)?(?:\s+\([^)]*\))?\s+(?:on\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})|in\s+(\d{4}))`,
+    String.raw`(?:rises?|rising|doubles?|doubling|increases?|increasing|goes up|going up|returns?|returning)\s+to\s+(?:(?:[A-Z]{3})\s+(\d+(?:\.\d+)?)|(\d+(?:\.\d+)?)%)(?:\s+(?:per|a)\s+(?:person\s+)?(?:per\s+)?night)?(?:\s+\([^)]*\))?\s+(?:on\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})|in\s+(\d{4}))`,
     "gi",
   );
   for (const m of text.matchAll(re)) {
