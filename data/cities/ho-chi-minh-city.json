@@ -1,0 +1,542 @@
+{
+  "id": "ho-chi-minh-city",
+  "name": "Ho Chi Minh City",
+  "country_code": "VN",
+  "region": "Southeast Asia",
+  "lat": 10.8231,
+  "lng": 106.6297,
+  "timezone": "Asia/Ho_Chi_Minh",
+  "currency": "VND",
+  "languages": [
+    "Vietnamese"
+  ],
+  "tagline": "Saigon: motorbike-fueled energy, war history, rooftop bars and the best street food in the south, with a brand-new metro and the Mekong Delta next door.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Vietnam National University, Ho Chi Minh City",
+      "University of Economics Ho Chi Minh City (UEH)",
+      "RMIT University Vietnam",
+      "Fulbright University Vietnam"
+    ],
+    "note": "Vietnam's business capital; RMIT and Fulbright teach in English, and many US Vietnam programs base students here."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SGN",
+        "name": "Tan Son Nhat International (new domestic Terminal 3 opened in 2025)",
+        "km_to_center": 7
+      }
+    ],
+    "main_rail_stations": [
+      "Saigon Railway Station (Ga Sài Gòn; Reunification Express north to Nha Trang, Da Nang, Hue and Hanoi)"
+    ],
+    "intercity_bus": "Mien Dong (east and north: Da Lat, Nha Trang) and Mien Tay (Mekong Delta) bus stations; Futa/Phuong Trang and other sleeper-bus companies also run from their own offices. Bus companies to Phnom Penh leave from the Pham Ngu Lao backpacker area."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SGN",
+      "mode": "bus",
+      "route": "Public bus 109",
+      "to": "Ben Thanh Market (District 1)",
+      "minutes": 40,
+      "price": 20000,
+      "currency": "VND",
+      "notes": "Vietnam Airlines gives VND 10,000-20,000 by distance (the price here is the top of that range); some 2026 guides say VND 15,000 to District 1. Daily 5:30am-11pm, every 15-20 minutes, from the international terminal. Bus 152 (from the domestic side) is cheaper and slower.",
+      "verification": "verified",
+      "source": "https://www.vietnamairlines.com/mo/zh-tw/plan-book/travel/travel-guide/airport-ho-chi-minh-to-city"
+    },
+    {
+      "from_iata": "SGN",
+      "mode": "taxi or app",
+      "route": "Official taxi stand, or Grab, Be or Xanh SM",
+      "to": "District 1",
+      "minutes": 20,
+      "price": null,
+      "currency": "VND",
+      "notes": "Vietnam Airlines quotes about VND 150,000-200,000 for a taxi plus a VND 10,000 airport toll, and about VND 130,000-170,000 by app; 15-30 minutes depending on traffic. Use the official taxi queue or app pickup zone and ignore touts.",
+      "verification": "verified",
+      "source": "https://www.vietnamairlines.com/mo/zh-tw/plan-book/travel/travel-guide/airport-ho-chi-minh-to-city"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "District 1 is walkable in parts; Metro Line 1 (opened December 2024) runs from Ben Thanh east to Thu Duc and Suoi Tien, buses cover the rest, and app motorbike taxis are the quickest way through traffic.",
+    "tickets": [
+      {
+        "name": "Metro Line 1 single journey",
+        "price": 7000,
+        "currency": "VND",
+        "notes": "VND 7,000-20,000 in cash by distance (Ben Thanh to Suoi Tien is the top fare); VND 1,000 less paying by card or app (VND 6,000-19,000). Tap Visa, Mastercard or NAPAS cards at the gates, or pay with MoMo or ZaloPay.",
+        "verification": "verified",
+        "sources": [
+          "https://vietnamnet.vn/en/hcm-city-launches-metro-line-1-fares-unlimited-day-pass-at-vnd-40-000-2344282.html",
+          "https://hochiminhcitymetro.com/tickets"
+        ]
+      },
+      {
+        "name": "Metro Line 1 day pass",
+        "price": 40000,
+        "currency": "VND",
+        "notes": "3-day pass VND 90,000; monthly VND 300,000, or VND 150,000 for students.",
+        "verification": "verified",
+        "source": "https://vietnamnet.vn/en/hcm-city-launches-metro-line-1-fares-unlimited-day-pass-at-vnd-40-000-2344282.html"
+      }
+    ],
+    "passes": [
+      "Metro day pass VND 40,000 and 3-day pass VND 90,000",
+      "Metro monthly pass VND 300,000 (VND 150,000 students)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Grab",
+      "Be",
+      "Xanh SM",
+      "HCMC Metro HURC",
+      "BusMap (city buses)"
+    ],
+    "rideshare": [
+      "Grab (cars and GrabBike)",
+      "Be",
+      "Xanh SM (electric taxis and bikes)",
+      "Vinasun and Mai Linh metered taxis"
+    ],
+    "bikes_scooters": "Foreigners need a Vietnamese licence or a 1968-convention IDP to ride legally (the US permit doesn't count), so most students use GrabBike or Xanh SM Bike. The riverside walkway in District 1 and Thu Thiem are pleasant on foot.",
+    "night_transport": "Metro Line 1 starts at 5am and closes in the evening (longer hours on weekends and holidays); after that, use Grab, Be or Xanh SM, which run all night."
+  },
+  "neighborhoods": [
+    {
+      "name": "District 1 (Ben Thanh, Dong Khoi, Nguyen Hue)",
+      "vibe": "Colonial landmarks, malls, rooftop bars",
+      "stay_here_if": "You want to walk to the main sights"
+    },
+    {
+      "name": "Pham Ngu Lao / Bui Vien",
+      "vibe": "Backpacker hostels and the loud walking-street bar strip",
+      "stay_here_if": "You want the cheapest beds and nightlife on the doorstep"
+    },
+    {
+      "name": "District 3",
+      "vibe": "Leafy streets, cafes, local food, pink Tan Dinh church",
+      "stay_here_if": "You want local life close to District 1"
+    },
+    {
+      "name": "Binh Thanh (near Thao Dien bridge)",
+      "vibe": "Student apartments and cheap eats near the metro",
+      "stay_here_if": "You want lower rents with metro access"
+    },
+    {
+      "name": "Thao Dien (Thu Duc)",
+      "vibe": "Expat cafes, riverside bars, international schools",
+      "stay_here_if": "You're staying long-term and want calm on the metro line"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "War Remnants Museum",
+      "category": "history",
+      "why": "Unflinching record of the American War, from Agent Orange to war photography",
+      "price_note": "Paid; inexpensive",
+      "booking": "none",
+      "student_tip": "Go early; give yourself time, it is emotionally heavy"
+    },
+    {
+      "name": "Independence Palace",
+      "category": "history",
+      "why": "The 1960s presidential palace where tanks crashed the gates on 30 April 1975",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Cu Chi Tunnels",
+      "category": "history",
+      "why": "Viet Cong tunnel network you can crawl through",
+      "price_note": "Paid; foreigners pay more; add transport or a tour",
+      "booking": "recommended"
+    },
+    {
+      "name": "Saigon Central Post Office",
+      "category": "landmark",
+      "why": "Eiffel-era hall with a giant Ho Chi Minh portrait",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Notre-Dame Cathedral Basilica of Saigon",
+      "category": "landmark",
+      "why": "Red-brick French cathedral opposite the post office",
+      "price_note": "Free; under long-running restoration, so access may be limited",
+      "booking": "none"
+    },
+    {
+      "name": "Ben Thanh Market",
+      "category": "food",
+      "why": "The landmark market; stalls and food court by day",
+      "price_note": "Free entry; bargain hard",
+      "booking": "none"
+    },
+    {
+      "name": "Nguyen Hue walking street",
+      "category": "neighborhood",
+      "why": "Pedestrian boulevard to the river; the city's evening hangout",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Cholon (Chinatown): Binh Tay Market & Thien Hau Temple",
+      "category": "culture",
+      "why": "Incense-filled temples and the wholesale market of District 5",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Jade Emperor Pagoda",
+      "category": "culture",
+      "why": "Smoky 1909 Taoist temple with carved deities",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Metro Line 1 ride to Thu Duc",
+      "category": "experience",
+      "why": "Vietnam's newest metro, elevated over the Saigon River after the underground center",
+      "price_note": "VND 7,000-20,000; day pass VND 40,000",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Evening crowds on Nguyen Hue walking street",
+    "Post Office and cathedral square",
+    "Cholon temples",
+    "Saigon riverside park and Thu Thiem bridge at sunset",
+    "Free metro rides on some public holidays"
+  ],
+  "student_discounts": [
+    "Metro monthly pass at half price for students (VND 150,000)",
+    "Some museums offer student prices with ID"
+  ],
+  "hidden_gems": [
+    "42 Ton That Thiep and other cafe apartment blocks (e.g. 42 Nguyen Hue)",
+    "Tan Dinh pink church",
+    "Ho Thi Ky flower market and food alley",
+    "Ba Chieu Market in Binh Thanh",
+    "Can Gio mangrove forest"
+  ],
+  "day_trips": [
+    {
+      "name": "Cu Chi Tunnels",
+      "minutes": 90,
+      "mode": "tour, bus or speedboat",
+      "why": "War tunnels and history"
+    },
+    {
+      "name": "Mekong Delta (My Tho / Ben Tre)",
+      "minutes": 120,
+      "mode": "bus or tour",
+      "why": "Coconut canals, boat rides, fruit orchards"
+    },
+    {
+      "name": "Vung Tau",
+      "minutes": 120,
+      "mode": "bus or ferry",
+      "why": "Closest beach town; giant Jesus statue"
+    },
+    {
+      "name": "Tay Ninh (Cao Dai Holy See and Ba Den Mountain)",
+      "minutes": 150,
+      "mode": "tour or bus",
+      "why": "Cao Dai noon ceremony; cable car up the mountain"
+    },
+    {
+      "name": "Can Gio",
+      "minutes": 120,
+      "mode": "bus or Grab plus ferry",
+      "why": "Mangrove biosphere reserve and monkey island"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "hanoi",
+    "bangkok",
+    "singapore",
+    "kuala-lumpur",
+    "bali",
+    "hong-kong",
+    "chiang-mai"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Com tam (broken rice with grilled pork)",
+      "Banh mi",
+      "Pho (southern style, with herbs and bean sprouts)",
+      "Hu tieu (Chinese-Vietnamese noodle soup)",
+      "Banh xeo (crispy turmeric pancake)",
+      "Oc (snails and shellfish with beer)",
+      "Ca phe sua da (iced coffee with condensed milk)"
+    ],
+    "cheap_eats": [
+      "Street com tam and banh mi (about VND 30,000-60,000)",
+      "Ben Thanh Street Food Market",
+      "Ho Thi Ky food alley",
+      "Vinh Khanh snail street (District 4)"
+    ],
+    "coffee": [
+      "Sidewalk ca phe sua da stalls",
+      "Highlands Coffee and Phuc Long (local chains)",
+      "Third-wave cafes in District 1 and 3"
+    ],
+    "markets": [
+      "Ben Thanh Market",
+      "Binh Tay Market (Cholon)",
+      "Tan Dinh Market"
+    ],
+    "typical_prices": {
+      "coffee": 30000,
+      "beer": 30000,
+      "cheap_meal": 50000,
+      "sit_down_meal": 220000,
+      "currency": "VND",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Bui Vien walking street",
+        "vibe": "Neon backpacker strip with very cheap beer; pedestrianized on weekend evenings"
+      },
+      {
+        "name": "Hai Ba Trung / Thi Sach (District 1)",
+        "vibe": "Clubs open late"
+      },
+      {
+        "name": "Rooftop bars (Dong Khoi, Nguyen Hue)",
+        "vibe": "Skyline views, happy hours around 5-7pm"
+      },
+      {
+        "name": "District 3 and Thao Dien",
+        "vibe": "Live music, craft beer, quieter bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Saigon Saigon Rooftop Bar",
+        "type": "rooftop bar",
+        "note": "Historic 9th-floor bar at the Caravelle hotel tied to the 1975 evacuation; reopened after a 2026 makeover; daily 4pm-1am with live music"
+      },
+      {
+        "name": "Apocalypse Now",
+        "type": "club",
+        "note": "Saigon club institution since the 1990s on Thi Sach street; late nights, relaxed dress"
+      },
+      {
+        "name": "Acoustic Bar",
+        "type": "live-music bar",
+        "note": "Long-running District 3 bar with local cover bands"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bui Vien bars run to about 2am (a few to 4am); clubs 10pm-4am; rooftops wind down by 1am.",
+    "dress_code_note": "Bui Vien and Apocalypse Now are casual; rooftops and bigger clubs ask for smart-casual (no shorts, flip-flops or sportswear).",
+    "student_nights": "Bui Vien bars compete with cheap beer and promoters; rooftops run happy hours. Laughing-gas balloons are illegal, police raid clubs for drugs, and drink spiking happens: never leave a drink unattended."
+  },
+  "cannabis": {
+    "status": "illegal (severe penalties)",
+    "summary": "See country rules. Police raid Bui Vien bars and District 1 clubs for drugs; foreigners caught face prison and deportation.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking at sidewalk stools and on Bui Vien is normal. Zero blood-alcohol limit for anyone riding a motorbike, with frequent night checkpoints.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Tet preparations; Nguyen Hue Flower Street (late January or February)"
+    ],
+    "Feb": [
+      "Tet (Lunar New Year): many businesses close for several days"
+    ],
+    "Apr": [
+      "Reunification Day (30 April) and Labor Day (1 May) holidays; domestic travel peaks"
+    ],
+    "Sep": [
+      "National Day (2 September); free metro rides and fireworks in 2026",
+      "Mid-Autumn Festival lanterns in Cholon (September or early October)"
+    ],
+    "Dec": [
+      "Christmas crowds around the cathedral and Nguyen Hue",
+      "New Year countdown on the riverside"
+    ]
+  },
+  "events_verification": "knowledge (recurring; Tet and Mid-Autumn follow the lunar calendar)",
+  "events_sources": [
+    "https://news.tuoitre.vn/free-rides-extended-hours-on-ho-chi-minh-citys-metro-line-1-for-national-day-103260831123744837.htm"
+  ],
+  "seasonality": {
+    "best_months": [
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "shoulder": [
+      "Mar",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Apr-May",
+        "why": "Hottest and most humid weeks before the rains"
+      },
+      {
+        "month": "Jun-Oct",
+        "why": "Rainy season: daily afternoon downpours and street flooding, worse at high tides in October and November"
+      },
+      {
+        "month": "Feb",
+        "why": "Tet closures and full buses, trains and flights around the holiday"
+      }
+    ],
+    "weather_summary": "Tropical and hot all year (around 30-35°C): dry season December to April, rainy season May to November with short, heavy afternoon storms."
+  },
+  "costs": {
+    "hostel_bed": [
+      180000,
+      400000
+    ],
+    "budget_hotel": [
+      450000,
+      1000000
+    ],
+    "mid_hotel": [
+      1100000,
+      2200000
+    ],
+    "daily_budget": 850000,
+    "currency": "VND",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Ho Chi Minh City as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Low violent crime, but bag and phone snatching from motorbikes is the city's signature petty crime; traffic is the bigger danger.",
+    "pickpocket_hotspots": [
+      "Phone snatching along District 1 curbs and Bui Vien (hold phones away from the road)",
+      "Ben Thanh Market",
+      "Bui Vien walking street crowds",
+      "Riding pillion with a bag on the street side"
+    ],
+    "scams": [
+      "Coconut or shoe-shine vendors who put a load on your shoulder for a photo, then demand money",
+      "Fake taxis with fast meters; stick to Vinasun, Mai Linh or apps",
+      "Cyclo rides that triple in price at the end",
+      "Card-game and 'visit my family' cons near Ben Thanh",
+      "Market overpricing; bargain before buying"
+    ],
+    "areas_caution_night": [
+      "Dark side streets off Bui Vien late at night for bag snatching"
+    ],
+    "emergency": "113 (police); 115 (ambulance); 114 (fire)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cash for street food, markets and Bui Vien bars (many cash only); cards and phone wallets in malls, chains, hotels and on the metro.",
+    "tap_water": "Not drinkable; use bottled or filtered water.",
+    "plug": "Type A/C (some G), 220V",
+    "sim_esim": "Viettel, Vinaphone or Mobifone SIM at the airport (passport needed) or an eSIM.",
+    "closures": "Tet shuts much of the city for several days; most museums close at lunchtime or early evening; the cathedral is under restoration.",
+    "lgbtq": "Tolerant, with a visible scene in District 1 and Pride events; same-sex marriage is not recognized.",
+    "accessibility": "Sidewalks are blocked by parked motorbikes and stalls; Metro Line 1 stations have lifts."
+  },
+  "etiquette": [
+    "Cross the street slowly and steadily; don't run",
+    "Dress modestly in pagodas and temples",
+    "Use both hands to give and receive money",
+    "Keep political opinions to yourself, especially about the war",
+    "Bargain politely in markets"
+  ],
+  "rules_and_fines_2026": [
+    "Traffic fines under Decree 168: no helmet VND 400,000-600,000; red lights or sidewalk riding VND 4-6 million",
+    "Foreigners riding without a valid licence (US IDP not recognized) are fined and lose the bike",
+    "Laughing-gas balloons and drugs are illegal; frequent bar raids",
+    "Saigon Saigon Rooftop Bar reopened in October 2026 after a full renovation"
+  ],
+  "whats_new_2026": [
+    "Metro Line 1 (opened 22 December 2024) takes Visa, Mastercard, NAPAS and wallet payments; free rides on National Day 2026",
+    "Tan Son Nhat's Terminal 3 handles domestic flights",
+    "Saigon Saigon Rooftop Bar reopened after a complete makeover in 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "food",
+      "history",
+      "nightlife",
+      "street-life",
+      "day-trips"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Apr"
+    ],
+    "notes": "Gateway to the Mekong Delta and Cu Chi; cheap flights to Bangkok, Singapore and Kuala Lumpur. Penalize Tet week and the June-October rains lightly (storms are short); pair with Hanoi."
+  },
+  "sources": [
+    {
+      "label": "Tan Son Nhat to the city (Vietnam Airlines)",
+      "url": "https://www.vietnamairlines.com/mo/zh-tw/plan-book/travel/travel-guide/airport-ho-chi-minh-to-city",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Metro Line 1 fares and passes (VietNamNet)",
+      "url": "https://vietnamnet.vn/en/hcm-city-launches-metro-line-1-fares-unlimited-day-pass-at-vnd-40-000-2344282.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "HCMC Metro tickets and payment (independent guide)",
+      "url": "https://hochiminhcitymetro.com/tickets",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Saigon Saigon Rooftop Bar makeover (VnExpress, October 2026)",
+      "url": "https://e.vnexpress.net/photo/places/ho-chi-minh-citys-famous-wartime-bar-gets-new-look-5129391.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ho Chi Minh City nightlife guide (updated July 2026)",
+      "url": "https://vietnamspot.ru/en/blog/ho-chi-minh-nightlife",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Decree 168 motorbike fines (VnExpress)",
+      "url": "https://e.vnexpress.net/news/news/traffic/fines-increased-10-fold-for-motorcyclists-riding-on-sidewalks-4836060.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Free metro rides on National Day 2026 (Tuoi Tre)",
+      "url": "https://news.tuoitre.vn/free-rides-extended-hours-on-ho-chi-minh-citys-metro-line-1-for-national-day-103260831123744837.htm",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Bus 109 fare (VND 10,000-20,000 vs 15,000) and bus 152 fare",
+      "Metro Line 1 closing time",
+      "War Remnants Museum, Independence Palace and Cu Chi entry prices",
+      "Cathedral restoration status",
+      "Tourist tax (none known in Vietnam)",
+      "Venue list (Apocalypse Now and Acoustic Bar from a 2026 guide only)",
+      "Event dates (lunar calendar)",
+      "Metro Line 1 opening date (22 December 2024, background knowledge)"
+    ]
+  }
+}

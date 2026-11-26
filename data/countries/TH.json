@@ -1,0 +1,87 @@
+{
+  "code": "TH",
+  "name": "Thailand",
+  "schengen": false,
+  "eu": false,
+  "currency": "THB (Thai baht)",
+  "languages": [
+    "Thai",
+    "English widely used in tourist areas, hostels and malls; less so on buses and at street stalls"
+  ],
+  "entry_us_citizens": {
+    "summary": "US citizens can enter visa-free for tourism for up to 30 days. Thailand cut the exemption from 60 to 30 days from 15 September 2026; older guides still say 60. Land-border entries on the exemption are generally limited to two per calendar year. Every foreign visitor must also file the free Thailand Digital Arrival Card (TDAC) online at tdac.immigration.go.th within 3 days before arrival, by air, land or sea, and again for each new entry; look-alike sites charge fees for it. A one-time 30-day extension at an immigration office is commonly reported, for a fee (knowledge). Staying longer, or studying, needs a visa arranged before you fly: a semester student needs an Education (ED) visa sponsored by the host university. Immigration may ask for an onward ticket and proof of funds (knowledge).",
+    "cost": "No fee for the exemption or the TDAC",
+    "verification": "verified",
+    "sources": [
+      "https://www.tatnews.org/2026/09/thailand-introduces-new-30-day-and-15-day-visa-exemption-rules-from-15-september/",
+      "https://kualalumpur.thaiembassy.org/en/publicservice/thailand-digital-arrival-card-tdac"
+    ]
+  },
+  "entry_note": "The 30-day exemption and the 15 September 2026 start come from the Tourism Authority of Thailand's own news site. The TDAC rule (all non-Thai nationals, within 3 days before arrival, from 1 May 2025) comes from the Royal Thai Embassy in Kuala Lumpur; the embassy page does not state a fee, and 'free' is from the TDAC site's own wording as reported by several guides. Extension length and fee, onward-ticket and funds checks are background knowledge.",
+  "tourist_entry_fee": "A THB 300 'travel fee' for foreigners arriving by air has been proposed since 2023 and repeatedly delayed. In April 2026 it was still awaiting Cabinet approval (now for air arrivals only; the land and sea fee was shelved). No source found during this research showed it in force, so it is not charged in trip estimates. Check before launch.",
+  "tourist_entry_fee_sources": [
+    "https://www.timeout.com/asia/news/all-you-need-to-know-about-thailands-thb300-tourist-fee-040726"
+  ],
+  "drinking_age": "20",
+  "alcohol_rules": "Shops, bars and restaurants may sell alcohol from 11am to midnight nationwide. The old 2pm-5pm afternoon ban (dating from 1972) was lifted on trial in December 2025 and ended for good on 29 May 2026. No sales between midnight and 11am outside licensed entertainment venues, hotels and airports, which follow their own licences. Where alcohol is sold, people who started drinking before a restricted period may finish within an hour, so in practice drinks stop around 1am outside licensed clubs. Sale and drinking are banned in temples, government offices, petrol stations, public parks and on public transport. Sales are also banned on major Buddhist holidays (such as Makha Bucha, Visakha Bucha, Asahna Bucha and the start of Buddhist Lent) and usually on election days; many bars close those days. Bars and clubs check ID for the 20+ rule.",
+  "alcohol_sources": [
+    "https://www.vinetur.com/en/amp/20260602101862/thailand-ends-its-afternoon-alcohol-sales-ban.html",
+    "https://www.bakermckenzie.com/en/insight/publications/alerts/2025/12/thailand-new-alcohol-sales-and-consumption-rules"
+  ],
+  "cannabis": {
+    "status": "medical use only (recreational use banned since June 2025)",
+    "summary": "Thailand removed cannabis from its narcotics list in June 2022, which led to thousands of open shops, then reversed course: since 26 June 2025 cannabis flower is a controlled herb and recreational use is banned. Licensed outlets may sell flower only to a buyer holding a prescription from a licensed Thai practitioner (doctors, pharmacists, dentists, Thai or Chinese traditional medicine practitioners and folk healers), valid for up to 30 days. Shops have to operate as clinics or pharmacies with a licensed practitioner on site, and advertising and recreational sales are banned. Foreign prescriptions are not accepted, and you cannot bring cannabis into or take it out of Thailand. Smoking in public can be fined as a nuisance. Many shops still trade in tourist areas, and some offer a quick 'consultation' to issue a prescription; buying without a valid prescription, or from an unregistered shop, is outside the rules. In September 2026 the Cabinet sent a stricter bill to parliament that would limit cannabis to medical use by doctor's prescription with tougher penalties; it is not yet law. Hemp and CBD products with very low THC are a separate category. Never take cannabis edibles across a border: neighboring countries, including Vietnam, Cambodia, Laos, Malaysia and Singapore, punish drugs severely.",
+    "verification": "verified",
+    "sources": [
+      "https://www.tilleke.com/insights/thailands-cannabis-reset-dispensaries-to-clinics/",
+      "https://www.nationthailand.com/news/politics/40071386",
+      "https://www.legal500.com/developments/thought-leadership/thailands-legal-reversal-on-cannabis-restriction-to-medical-use-only"
+    ]
+  },
+  "cannabis_note": "Prescription rule, prescriber list and 30-day validity are from Tilleke & Gibbins (January 2026); the 26 June 2025 date and the medical-only rule from a Legal 500 overview; the September 2026 Cabinet bill from The Nation. The nuisance fine for public smoking, and that foreign prescriptions and import/export are barred, are background knowledge confirmed only by secondary summaries; check before launch. Other drugs remain illegal with heavy penalties, including long prison terms for trafficking.",
+  "laws_to_know": [
+    "Lèse-majesté: insulting, defaming or threatening the King, Queen, heir or regent is a crime under Section 112 of the Criminal Code, punished with 3 to 15 years in prison per count. It has been applied to social media posts and shares, and to foreigners. Do not mock the monarchy, deface banknotes (they carry the King's image) or step on a dropped coin. Stand for the royal anthem before films in cinemas. (knowledge)",
+    "E-cigarettes and vapes are illegal to import, sell or use, including heated tobacco devices. Tourists have been fined on the spot or arrested; the Tourism Authority of Thailand advises leaving them at home. Customs penalties for importing them are severe. Leave vapes and refill liquids at home.",
+    "Smoking is banned on beaches in many tourist areas, in bars, restaurants and public buildings; fines apply. (knowledge)",
+    "Carry your passport or a photocopy; police can ask for ID. (knowledge)",
+    "Temples: cover shoulders and knees, take shoes off before entering halls, don't point feet at Buddha images, and women must not touch monks or hand things to them directly. The Grand Palace refuses entry to visitors in shorts, sleeveless tops or see-through clothes.",
+    "Buddha images: tattoos or decor that disrespect the Buddha are frowned on, and taking Buddha images out of the country needs a Fine Arts Department permit (knowledge)."
+  ],
+  "laws_sources": [
+    "https://www.tatnews.org/2017/09/electronic-cigarettes-are-illegal-in-thailand/"
+  ],
+  "emergency": {
+    "general": "191",
+    "police": "191",
+    "tourist_police": "1155 (English-speaking)",
+    "ambulance": "1669",
+    "fire": "199"
+  },
+  "plugs": "Type A, B, C and O sockets, 220V. Most outlets in hotels and hostels take both flat US pins and round European pins, but check before plugging in high-wattage devices, and many older sockets lack a ground pin.",
+  "tipping": "Not expected but appreciated. Round up at street stalls and in taxis; leave THB 20-100 at casual restaurants. Hotels and upscale restaurants add a 10% service charge plus 7% VAT ('++' on menus), so no extra tip is needed. Tip massage therapists about THB 50-100.",
+  "tap_water": "Not recommended for drinking. Buy bottled water or refill from the coin-operated water machines (THB 1-2 per liter) found on many streets; ice in restaurants is factory-made and generally fine.",
+  "payments": "Cash is still king at street stalls, markets, songthaews and small guesthouses. Cards work in malls, chain stores and hotels; 7-Eleven takes cards. Thai ATMs charge foreign cards a flat fee of about THB 220 per withdrawal on top of your bank's fee, so withdraw larger amounts less often. Decline 'dynamic currency conversion' and pay in baht. Thai QR payments (PromptPay) need a Thai bank account, but some tourist e-wallets and travel cards now link to it.",
+  "rideshare_apps": [
+    "Grab",
+    "Bolt",
+    "LINE MAN (taxi and food)",
+    "inDrive (Bangkok)"
+  ],
+  "rideshare_note": "Grab is the most reliable for cars, motorbike taxis and food delivery and takes foreign cards. Bolt is usually cheaper in Bangkok, Chiang Mai, Phuket and Pattaya. Ride-hailing in private cars was legalised in 2021. Metered taxis are plentiful in Bangkok but some refuse the meter for tourists; say 'meter, please' or use an app.",
+  "health_notes": "See a travel clinic 4 to 6 weeks before you fly: routine shots plus hepatitis A and typhoid are commonly advised, and rabies and Japanese encephalitis are considered for longer stays or rural trips. Dengue fever is common year-round and peaks in the rainy season (about May to October); there is no preventive pill, so use DEET or picaridin repellent day and night. Malaria risk is limited to forested border areas, not Bangkok, Chiang Mai or the main islands. Rabies is present: don't touch street dogs, cats or temple monkeys, and get treatment the same day after any bite or scratch. Heat and humidity cause heatstroke and dehydration, especially March to May. Air pollution from PM2.5 is serious in Bangkok in the cool, dry months and in Chiang Mai and the north during the burning season (about February to April); check an air-quality app and use an N95 mask on bad days. Private hospitals in Bangkok and Chiang Mai are excellent but bill foreigners heavily and may ask for a deposit, so carry travel or student insurance that covers motorbike accidents (many policies exclude riding without a valid licence). Road accidents, especially on rented scooters, are a leading cause of injury and death for visitors. Avoid cheap spirits and buckets from unlicensed sellers; methanol poisoning has hit travelers in the region.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tha.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 6 July 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. The advisory asks travelers to exercise increased caution near the Thai-Cambodian border because of the risk of armed conflict, and in Yala, Pattani and Narathiwat provinces in the far south because of unrest. None of these areas are near Bangkok, Chiang Mai or the main islands.",
+  "sim": "Buy a tourist SIM at the airport arrival halls (AIS, TrueMove H, dtac) or an eSIM before you fly; you need your passport to register a SIM. For a semester, a monthly prepaid plan from a carrier shop in a mall is much cheaper than the tourist packs.",
+  "driving_side": "left",
+  "scooters": "Riding a scooter legally needs a Thai licence or an International Driving Permit with a motorcycle endorsement plus your home motorcycle licence; a US car licence alone is not enough. Helmets are compulsory for rider and passenger. Police run checkpoints in tourist areas and fine unlicensed or helmetless riders, and travel insurance usually won't pay out if you ride without a valid licence. (knowledge)",
+  "transit_note": "Long-distance travel is cheap: State Railway trains (including sleeper trains Bangkok-Chiang Mai), government (Transport Co.) and private buses from Mo Chit and Ekkamai, and many low-cost flights from Don Mueang and Suvarnabhumi. Book trains on the SRT D-Ticket site or at stations; sleeper berths sell out around holidays.",
+  "student_cards": "Student discounts are rare for foreigners at temples and palaces; some museums and the BTS/MRT student fares are for Thai-registered students only. ISIC occasionally works at private museums and attractions.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "verification": "knowledge"
+}

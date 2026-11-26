@@ -1,0 +1,553 @@
+{
+  "id": "chiang-mai",
+  "name": "Chiang Mai",
+  "country_code": "TH",
+  "region": "Southeast Asia",
+  "lat": 18.7883,
+  "lng": 98.9853,
+  "timezone": "Asia/Bangkok",
+  "currency": "THB",
+  "languages": [
+    "Thai",
+    "Northern Thai (Kham Mueang)"
+  ],
+  "tagline": "A moated old city of 300-plus temples, mountain day trips, cooking classes and khao soi; the north's laid-back, low-cost base.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Chiang Mai University",
+      "Payap University",
+      "Chiang Mai Rajabhat University"
+    ],
+    "note": "Chiang Mai University hosts exchange students in English-taught courses; the city is also a hub for language schools, volunteering and digital nomads."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "CNX",
+        "name": "Chiang Mai International",
+        "km_to_center": 4
+      }
+    ],
+    "main_rail_stations": [
+      "Chiang Mai Railway Station (end of the Northern Line; day and sleeper trains from Bangkok's Krung Thep Aphiwat, about 11-13 hours)"
+    ],
+    "intercity_bus": "Chiang Mai Arcade Bus Terminal (Terminal 2 and 3): Green Bus to Chiang Rai, Pai minivans and overnight VIP buses to Bangkok's Mo Chit."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "CNX",
+      "mode": "bus",
+      "route": "Airport Shuttle Bus A1",
+      "to": "Nimmanhaemin Road, Huay Kaew Road and the Old City moat",
+      "minutes": null,
+      "price": 40,
+      "currency": "THB",
+      "notes": "Flat fare for the whole route; boards at Gate 10, ground floor of international arrivals. A2 (also THB 40) runs to the Night Bazaar and Chang Klan Road hotels; A3 (THB 60) to the Second Ring Road. Set departure times, not frequent; the airport says to confirm fares before travel.",
+      "verification": "verified",
+      "source": "https://chiangmai.airportthai.co.th/service/transportation/detail/145"
+    },
+    {
+      "from_iata": "CNX",
+      "mode": "bus",
+      "route": "RTC Chiang Mai City Bus, Line 24 (left and right loops)",
+      "to": "Chiang Mai Gate, Tha Phae Gate, Night Bazaar, Nimman (left loop)",
+      "minutes": null,
+      "price": 50,
+      "currency": "THB",
+      "notes": "The airport's page gives a flat THB 50 per trip; another airport listing and some 2026 guides quote THB 30, so check on board. Stops outside the terminal, ground floor.",
+      "verification": "verified",
+      "source": "https://chiangmai.airportthai.co.th/service/transportation/detail/139"
+    },
+    {
+      "from_iata": "CNX",
+      "mode": "taxi",
+      "route": "Airport metered taxi (Entrance 1) or flat-rate airport taxi counter",
+      "to": "Old City",
+      "minutes": 15,
+      "price": null,
+      "currency": "THB",
+      "notes": "Metered taxis add a THB 50 charge on top of the meter, according to the airport. Flat-rate counter fares to the Old City are commonly reported at about THB 150-200 but were not confirmed on an official page. Grab and Bolt pick up at a signed zone outside arrivals and are usually cheaper. Only about 4 km, 10-15 minutes outside rush hour.",
+      "verification": "verified",
+      "source": "https://chiangmai.airportthai.co.th/service/transportation/detail/126"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The square, moated Old City is walkable. Beyond it, shared red pickup trucks (songthaews, 'rot daeng') work like cheap flexible buses, and Grab or Bolt fill the gaps. No metro or tram.",
+    "tickets": [
+      {
+        "name": "RTC city bus (flat fare, Line 24 airport loops)",
+        "price": 50,
+        "currency": "THB",
+        "notes": "Sources conflict (THB 30 or 50); the airport's own RTC page says 50.",
+        "verification": "verified",
+        "source": "https://chiangmai.airportthai.co.th/service/transportation/detail/139"
+      },
+      {
+        "name": "Red songthaew shared ride within the city",
+        "price": null,
+        "currency": "THB",
+        "notes": "No meter: flag one down, name your destination and agree the price before getting in. Short shared rides inside town are commonly a few tens of baht per person; chartering the truck costs more.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "No visitor transit pass; students staying a semester usually rent a bicycle or use Grab/Bolt"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Grab",
+      "Bolt",
+      "Google Maps",
+      "IQAir or AirVisual (air quality)"
+    ],
+    "rideshare": [
+      "Grab",
+      "Bolt",
+      "inDrive"
+    ],
+    "bikes_scooters": "Scooter rental is everywhere, but riding legally needs a motorcycle licence plus an International Driving Permit, and police checkpoints around the Old City fine foreigners without them; insurance won't pay out if you're unlicensed. Bicycles are a good way to cover the Old City and Nimman.",
+    "night_transport": "No night buses; after about 11pm use Grab or Bolt, or a tuk-tuk at negotiated prices."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old City (inside the moat)",
+      "vibe": "Temples, guesthouses, cafes and massage shops",
+      "stay_here_if": "You want to walk to sights and the Sunday Walking Street"
+    },
+    {
+      "name": "Nimman (Nimmanhaemin)",
+      "vibe": "Trendy cafes, malls and bars near Chiang Mai University",
+      "stay_here_if": "You want the student and nightlife scene"
+    },
+    {
+      "name": "Tha Phae Gate / east of the moat",
+      "vibe": "Backpacker bars, cooking schools, tour desks",
+      "stay_here_if": "You want budget hostels and easy tour pickups"
+    },
+    {
+      "name": "Night Bazaar / Chang Klan",
+      "vibe": "Markets, riverside restaurants, bigger hotels",
+      "stay_here_if": "You want shopping and the river"
+    },
+    {
+      "name": "Santitham",
+      "vibe": "Local, cheap long-stay apartments north of the moat",
+      "stay_here_if": "You're staying a month or more"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Wat Phra That Doi Suthep",
+      "category": "landmark",
+      "why": "Golden hilltop temple with views over the city, up a naga staircase of about 300 steps",
+      "price_note": "Small entry fee for foreigners; shared songthaews from Chiang Mai University gate",
+      "booking": "none",
+      "student_tip": "Hike up the Monk's Trail from the end of Suthep Road past Wat Pha Lat"
+    },
+    {
+      "name": "Wat Chedi Luang",
+      "category": "landmark",
+      "why": "Huge ruined 15th-century chedi in the Old City; monk chats in the afternoon",
+      "price_note": "Paid entry for foreigners",
+      "booking": "none"
+    },
+    {
+      "name": "Wat Phra Singh",
+      "category": "landmark",
+      "why": "The city's most revered temple, classic Lanna architecture",
+      "price_note": "Small fee for the main hall",
+      "booking": "none"
+    },
+    {
+      "name": "Sunday Walking Street (Ratchadamnoen Road)",
+      "category": "food",
+      "why": "The weekly market that takes over the Old City from Tha Phae Gate",
+      "price_note": "Free; Sunday evenings. Saturday's version is on Wualai Road",
+      "booking": "none"
+    },
+    {
+      "name": "Elephant sanctuary (no riding, no shows)",
+      "category": "experience",
+      "why": "Watch and feed rescued elephants in the hills",
+      "price_note": "Paid full- or half-day trips with transport; prices vary widely",
+      "booking": "required",
+      "student_tip": "Choose a place with no riding, bathing or performances"
+    },
+    {
+      "name": "Doi Inthanon National Park",
+      "category": "outdoors",
+      "why": "Thailand's highest peak, waterfalls and twin royal pagodas",
+      "price_note": "National park fee for foreigners is higher than for Thais",
+      "booking": "none"
+    },
+    {
+      "name": "Thai cooking class",
+      "category": "experience",
+      "why": "Market visit plus cooking five or six dishes, often on a farm outside town",
+      "price_note": "Paid; half-day and full-day options",
+      "booking": "recommended"
+    },
+    {
+      "name": "Wat Umong",
+      "category": "history",
+      "why": "Forest temple with 700-year-old meditation tunnels",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Warorot Market (Kad Luang)",
+      "category": "food",
+      "why": "The locals' market for northern snacks, sai ua sausage and dried goods",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Bua Tong Sticky Waterfalls",
+      "category": "outdoors",
+      "why": "Limestone falls you can climb barefoot",
+      "price_note": "Free; hire a songthaew or Grab for the hour's drive",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Monk chats at Wat Chedi Luang and Wat Suan Dok",
+    "Sunday and Saturday walking street markets",
+    "Hiking the Monk's Trail to Wat Pha Lat",
+    "Sunset at Huay Tueng Thao reservoir",
+    "Wat Umong tunnels and forest"
+  ],
+  "student_discounts": [
+    "Few student prices for foreigners; Chiang Mai University students get campus canteen prices and discounted gym and pool",
+    "Long-stay deals on scooters, gyms, apartments and Thai language schools"
+  ],
+  "hidden_gems": [
+    "Wat Pha Lat jungle temple",
+    "Baan Kang Wat artists' village",
+    "Mae Kampong mountain village",
+    "Jing Jai Market (weekend mornings)",
+    "Wat Sri Suphan, the silver temple"
+  ],
+  "day_trips": [
+    {
+      "name": "Doi Inthanon",
+      "minutes": 120,
+      "mode": "tour or private songthaew",
+      "why": "Highest peak, waterfalls, Karen villages"
+    },
+    {
+      "name": "Chiang Rai",
+      "minutes": 180,
+      "mode": "Green Bus",
+      "why": "White Temple, Blue Temple, Black House (long day; better overnight)"
+    },
+    {
+      "name": "Lamphun",
+      "minutes": 40,
+      "mode": "songthaew or train",
+      "why": "Ancient Haripunchai temples, very few tourists"
+    },
+    {
+      "name": "Bua Tong Sticky Waterfalls",
+      "minutes": 60,
+      "mode": "chartered songthaew or Grab",
+      "why": "Climbable limestone falls"
+    },
+    {
+      "name": "Mae Kampong",
+      "minutes": 60,
+      "mode": "songthaew or tour",
+      "why": "Coffee village in the hills, zipline"
+    },
+    {
+      "name": "Pai",
+      "minutes": 180,
+      "mode": "minivan (762 curves; take motion-sickness pills)",
+      "why": "Hippie valley town, canyon and hot springs (stay a few nights)"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "bangkok",
+    "singapore",
+    "kuala-lumpur",
+    "hong-kong",
+    "hanoi",
+    "ho-chi-minh-city"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Khao soi (curry noodle soup with crispy noodles)",
+      "Sai ua (northern herb sausage)",
+      "Nam prik ong and nam prik noom dips",
+      "Khao kha moo (stewed pork leg on rice)",
+      "Gaeng hang lay (Burmese-style pork curry)",
+      "Mango sticky rice"
+    ],
+    "cheap_eats": [
+      "Khao soi shops (bowls about THB 50-70)",
+      "Chang Phuak Gate night market (the 'cowboy hat lady' khao kha moo)",
+      "Chiang Mai University canteens",
+      "Sunday Walking Street food stalls"
+    ],
+    "coffee": [
+      "Northern-grown beans everywhere in Nimman",
+      "Akha Ama Coffee (hill-tribe owned)"
+    ],
+    "markets": [
+      "Warorot Market",
+      "Chang Phuak Gate night market",
+      "Jing Jai Market (weekends)",
+      "Sunday Walking Street"
+    ],
+    "typical_prices": {
+      "coffee": 60,
+      "beer": 90,
+      "cheap_meal": 60,
+      "sit_down_meal": 250,
+      "currency": "THB",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Nimman",
+        "vibe": "Thai student crowd, clubs and craft-beer bars"
+      },
+      {
+        "name": "Old City and Zoe in Yellow area (Ratvithi Road)",
+        "vibe": "Backpacker bar cluster and late drinks"
+      },
+      {
+        "name": "Chang Phuak Gate / North Gate",
+        "vibe": "Live jazz and small bars"
+      },
+      {
+        "name": "Riverside",
+        "vibe": "Live-music restaurants by the Ping River"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Warm Up Cafe",
+        "type": "club",
+        "note": "Nimman institution since the late 1990s with live-band, hip-hop and electronic rooms; open late"
+      },
+      {
+        "name": "North Gate Jazz Co-Op",
+        "type": "live-music bar",
+        "note": "Tiny jazz bar by Chang Phuak Gate with jam sessions; crowds spill onto the street"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars mostly close around midnight to 1am; licensed clubs in Nimman stay open later.",
+    "dress_code_note": "Casual; clubs may refuse flip-flops and check ID for the 20+ rule.",
+    "student_nights": "Nimman bars fill with Chiang Mai University students, especially on Friday and Saturday; the Tuesday jam session at North Gate is a long-running favorite."
+  },
+  "cannabis": {
+    "status": "medical use only (prescription required)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "20",
+    "public_drinking": "Sales 11am to midnight since 29 May 2026; no drinking in temples or parks; no alcohol sales on Buddhist holidays.",
+    "verification": "verified",
+    "source": "https://www.vinetur.com/en/amp/20260602101862/thailand-ends-its-afternoon-alcohol-sales-ban.html"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Bo Sang Umbrella Festival (mid-January)"
+    ],
+    "Feb": [
+      "Chiang Mai Flower Festival parade (first weekend of February)"
+    ],
+    "Apr": [
+      "Songkran (13-15 April), the country's biggest water fight around the moat"
+    ],
+    "May": [
+      "Inthakin city pillar festival at Wat Chedi Luang"
+    ],
+    "Nov": [
+      "Yi Peng and Loy Krathong: sky lanterns and river floats on the full moon",
+      "Chiang Mai Street Jazz Festival"
+    ],
+    "Dec": [
+      "Cool-season peak; Christmas and New Year events at Tha Phae Gate"
+    ]
+  },
+  "events_verification": "knowledge (recurring; lunar dates move yearly). Yi Peng mass lantern releases are ticketed and regulated, and lanterns are restricted near the airport.",
+  "seasonality": {
+    "best_months": [
+      "Nov",
+      "Dec",
+      "Jan"
+    ],
+    "shoulder": [
+      "Oct",
+      "Feb"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Feb-Apr",
+        "why": "Burning season: smoke from crop burning and forest fires makes Chiang Mai one of the world's most polluted cities on bad days, peaking in March; mountain views vanish"
+      },
+      {
+        "month": "Apr-May",
+        "why": "Hot season, often around 40°C"
+      },
+      {
+        "month": "Jun-Oct",
+        "why": "Rainy season; green and quiet, but trekking trails get muddy and some rural roads flood"
+      }
+    ],
+    "weather_summary": "Cooler than Bangkok in the dry season (chilly mornings in December-January), hot and smoky from February to April, monsoon rains June to October."
+  },
+  "costs": {
+    "hostel_bed": [
+      200,
+      450
+    ],
+    "budget_hotel": [
+      600,
+      1200
+    ],
+    "mid_hotel": [
+      1500,
+      3000
+    ],
+    "daily_budget": 1000,
+    "currency": "THB",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Chiang Mai as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Very safe and relaxed; the main risks are scooter crashes and bad air in burning season.",
+    "pickpocket_hotspots": [
+      "Sunday Walking Street crowds",
+      "Night Bazaar",
+      "Songkran crowds around the moat"
+    ],
+    "scams": [
+      "Tuk-tuk drivers steering you to gem, silk or tailor shops",
+      "Scooter rental shops claiming pre-existing damage (photograph the bike first and never leave your passport as a deposit)",
+      "Unethical elephant camps sold as 'sanctuaries'"
+    ],
+    "areas_caution_night": [
+      "Unlit rural roads outside town for scooter riders"
+    ],
+    "emergency": "191 (police); 1155 (tourist police, English); 1669 (ambulance)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Mostly cash for food, songthaews and markets; cards in malls, hotels and Nimman cafes.",
+    "tap_water": "Don't drink it; refill machines and bottled water are everywhere.",
+    "plug": "Type A/B/C/O, 220V",
+    "sim_esim": "Tourist SIMs at the airport or 7-Eleven; AIS and True have good coverage in town.",
+    "closures": "Temples close to visitors in the evening; no alcohol sales on Buddhist holidays; many trekking operators slow down in the rainy season.",
+    "lgbtq": "Friendly; same-sex marriage is legal in Thailand and Chiang Mai holds a Pride event.",
+    "accessibility": "Old City sidewalks are narrow, broken or missing; few accessible songthaews."
+  },
+  "etiquette": [
+    "Dress modestly at temples (cover shoulders and knees) and remove shoes",
+    "Women should not touch monks or their robes",
+    "Never criticize the royal family",
+    "Ask before photographing hill-tribe villagers"
+  ],
+  "rules_and_fines_2026": [
+    "US visa exemption cut to 30 days from 15 September 2026",
+    "Scooter riders without a valid motorcycle licence and IDP are fined at police checkpoints",
+    "Open burning is banned in Chiang Mai province during the haze season",
+    "Vapes and e-cigarettes are illegal; fines or arrest",
+    "Cannabis flower only with a Thai prescription"
+  ],
+  "whats_new_2026": [
+    "Thailand's afternoon alcohol sales ban ended on 29 May 2026",
+    "Chiang Mai topped global air-pollution rankings on several days in March and April 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "temples",
+      "food",
+      "nature",
+      "hiking",
+      "cooking-classes",
+      "festivals"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Apr"
+    ],
+    "notes": "Strongly penalize February-April for burning-season air pollution; boost November (Yi Peng/Loy Krathong) and April (Songkran). Base for Pai and Chiang Rai; overnight train or 1-hour flight from Bangkok."
+  },
+  "sources": [
+    {
+      "label": "Chiang Mai Airport shuttle bus (AOT)",
+      "url": "https://chiangmai.airportthai.co.th/service/transportation/detail/145",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RTC Chiang Mai City Bus (AOT)",
+      "url": "https://chiangmai.airportthai.co.th/service/transportation/detail/139",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Chiang Mai Airport metered taxi (AOT)",
+      "url": "https://chiangmai.airportthai.co.th/service/transportation/detail/126",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Chiang Mai airport taxi guide (August 2026)",
+      "url": "https://www.thetraveler.org/chiang-mai-airport-taxi-guide-fares-counters-zones/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Chiang Mai air pollution, April 2026 (IQAir)",
+      "url": "https://www.iqair.com/newsroom/chiang-mai-among-top-10-most-polluted-cities-in-the-world-4-16-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Thailand ends afternoon alcohol sales ban (June 2026)",
+      "url": "https://www.vinetur.com/en/amp/20260602101862/thailand-ends-its-afternoon-alcohol-sales-ban.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Warm Up Cafe (Time Out Chiang Mai)",
+      "url": "https://www.timeout.com/chiang-mai/clubs/warm-up-cafe",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Chiang Mai International Jazz Day 2026 venues incl. North Gate Jazz Co-Op (Time Out)",
+      "url": "https://www.timeout.com/chiang-mai/news/chiang-mai-international-jazz-day-041726",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Provincial hotel fees and Bangkok proposal (September 2026)",
+      "url": "https://regfollower.com/thailand-bangkok-considers-3-tax-on-hotel-accommodation-charges/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: Thai provincial administrative organisations may levy a hotel fee of up to 3% of the room rate; whether Chiang Mai's does was not confirmed",
+      "Airport flat-rate taxi fare to the Old City",
+      "RTC bus fare (THB 30 vs 50)",
+      "Songthaew fares",
+      "Temple and national park entry fees",
+      "Venue list",
+      "Yi Peng and Flower Festival dates"
+    ]
+  }
+}

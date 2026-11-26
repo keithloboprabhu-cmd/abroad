@@ -1,0 +1,548 @@
+{
+  "id": "hanoi",
+  "name": "Hanoi",
+  "country_code": "VN",
+  "region": "Southeast Asia",
+  "lat": 21.0278,
+  "lng": 105.8342,
+  "timezone": "Asia/Ho_Chi_Minh",
+  "currency": "VND",
+  "languages": [
+    "Vietnamese"
+  ],
+  "tagline": "A thousand-year-old capital of lakes, French boulevards and Old Quarter street food, with Ha Long Bay and Ninh Binh close by.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Vietnam National University, Hanoi",
+      "Hanoi University",
+      "Foreign Trade University"
+    ],
+    "note": "Hanoi draws US students for Vietnamese language, history and development studies; many programs combine Hanoi with Ho Chi Minh City."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "HAN",
+        "name": "Noi Bai International",
+        "km_to_center": 28
+      }
+    ],
+    "main_rail_stations": [
+      "Hanoi Railway Station (Ga Hà Nội; Reunification Express south to Hue, Da Nang and Ho Chi Minh City)",
+      "Long Bien and Tran Quy Cap stations (some northbound trains, including Lao Cai for Sapa)"
+    ],
+    "intercity_bus": "My Dinh (west: Sapa, Ha Giang), Giap Bat (south: Ninh Binh) and Gia Lam (east: Ha Long, Hai Phong) bus stations; most sleeper buses and Ha Long shuttles pick up from Old Quarter hotels."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "HAN",
+      "mode": "bus",
+      "route": "Express bus 86",
+      "to": "Hanoi Railway Station via the Old Quarter (Long Bien, Hoan Kiem Lake area)",
+      "minutes": null,
+      "price": 45000,
+      "currency": "VND",
+      "notes": "Orange airport express; pay cash on board. Runs about 5am to 9pm per Vietnam Airlines; departures roughly every 20-45 minutes, and the trip takes about an hour in traffic. City buses 07 (to Kim Ma) and 17 (to Long Bien) cost VND 9,000 but are slower and crowded.",
+      "verification": "verified",
+      "source": "https://www.vietnamairlines.com/en-th/distance-from-hanoi-airport-to-old-quarter"
+    },
+    {
+      "from_iata": "HAN",
+      "mode": "taxi or app",
+      "route": "Metered taxi, Grab, Be or Xanh SM",
+      "to": "Old Quarter",
+      "minutes": 45,
+      "price": null,
+      "currency": "VND",
+      "notes": "Vietnam Airlines puts a typical taxi fare to the center around VND 600,000 including tolls; app cars quote a fixed price up front and are often cheaper. Use the official taxi queue or the app pickup zone, not touts in the arrivals hall.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "The Old Quarter and Hoan Kiem Lake are walkable if you can handle motorbike traffic; two elevated metro lines (2A and 3) serve the west, city buses cover the rest, and Grab, Be and Xanh SM motorbike taxis are the fastest way around.",
+    "tickets": [
+      {
+        "name": "Metro single journey (Line 2A or Line 3)",
+        "price": 9000,
+        "currency": "VND",
+        "notes": "VND 9,000 for a short ride up to VND 19,000 (2A) or 15,000 (3). QR tickets at counters or in the Hanoi Metro app; contactless Visa and phone wallets work at the gates. Paper tickets and tokens were withdrawn in November 2025 and January 2026.",
+        "verification": "verified",
+        "source": "https://en.wikipedia.org/wiki/Hanoi_Metro"
+      },
+      {
+        "name": "Metro day pass (both lines)",
+        "price": 40000,
+        "currency": "VND",
+        "verification": "verified",
+        "source": "https://en.wikipedia.org/wiki/Hanoi_Metro"
+      },
+      {
+        "name": "City bus (e.g. routes 07 and 17)",
+        "price": 9000,
+        "currency": "VND",
+        "notes": "Flat fares on most routes; pay the conductor in cash.",
+        "verification": "verified",
+        "source": "https://www.vietnamairlines.com/en-th/distance-from-hanoi-airport-to-old-quarter"
+      }
+    ],
+    "passes": [
+      "Metro monthly pass VND 280,000 (VND 140,000 for students with eligible ID)",
+      "Metro day pass VND 40,000"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Grab",
+      "Be",
+      "Xanh SM",
+      "Hanoi Metro",
+      "Google Maps (buses)"
+    ],
+    "rideshare": [
+      "Grab (cars and GrabBike)",
+      "Be",
+      "Xanh SM (electric taxis and bikes)"
+    ],
+    "bikes_scooters": "Most locals ride motorbikes, but foreigners need a Vietnamese licence or a 1968-convention IDP (the US permit doesn't count), so app motorbike taxis are the legal way to ride. The TNGo public bike-share scheme has docks around the center; cycling round West Lake is pleasant.",
+    "night_transport": "Metro and most buses stop around 10-11pm; Grab, Be and Xanh SM run all night and are cheap."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Quarter (Hoan Kiem)",
+      "vibe": "36 guild streets, hostels, beer corners and street food",
+      "stay_here_if": "You want the action and walking access to everything"
+    },
+    {
+      "name": "French Quarter",
+      "vibe": "Tree-lined boulevards, Opera House, quieter hotels",
+      "stay_here_if": "You want central but calmer"
+    },
+    {
+      "name": "Tay Ho (West Lake)",
+      "vibe": "Expat cafes, lakeside cycling, live-music venues",
+      "stay_here_if": "You're staying longer and want space"
+    },
+    {
+      "name": "Ba Dinh",
+      "vibe": "Government district, Ho Chi Minh Mausoleum, Truc Bach Lake",
+      "stay_here_if": "You want quiet streets near the sights"
+    },
+    {
+      "name": "Cau Giay / Dong Da",
+      "vibe": "University district with cheap food and student cafes",
+      "stay_here_if": "You're studying at the national universities and want metro access"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Hoan Kiem Lake & Ngoc Son Temple",
+      "category": "landmark",
+      "why": "The city's heart; red Huc Bridge to the island temple",
+      "price_note": "Lake free; small fee for the temple. Streets around the lake go car-free on Friday to Sunday evenings",
+      "booking": "none"
+    },
+    {
+      "name": "Old Quarter",
+      "category": "neighborhood",
+      "why": "Guild streets, tube houses, street-food stools",
+      "price_note": "Free to wander",
+      "booking": "none"
+    },
+    {
+      "name": "Temple of Literature (Van Mieu)",
+      "category": "history",
+      "why": "Vietnam's first university, founded in 1070",
+      "price_note": "Paid entry",
+      "booking": "none"
+    },
+    {
+      "name": "Ho Chi Minh Mausoleum & Ba Dinh Square",
+      "category": "history",
+      "why": "Ho Chi Minh's embalmed body, the Presidential Palace and One Pillar Pagoda",
+      "price_note": "Mausoleum free, mornings only; closed some weekdays and for annual maintenance. Strict dress and behavior rules",
+      "booking": "none",
+      "student_tip": "Go early; no shorts, bags or photos inside"
+    },
+    {
+      "name": "Hoa Lo Prison",
+      "category": "history",
+      "why": "French colonial prison later known to US POWs as the 'Hanoi Hilton'",
+      "price_note": "Paid; night tours some evenings",
+      "booking": "none"
+    },
+    {
+      "name": "Vietnam Museum of Ethnology",
+      "category": "museum",
+      "why": "The best introduction to Vietnam's 54 ethnic groups, with full-size village houses",
+      "price_note": "Paid; closed Mondays",
+      "booking": "none"
+    },
+    {
+      "name": "Imperial Citadel of Thang Long",
+      "category": "history",
+      "why": "UNESCO-listed royal citadel and wartime command bunkers",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Water puppet show (Thang Long theater)",
+      "category": "culture",
+      "why": "Traditional puppetry on water with live folk music",
+      "price_note": "Paid; several shows nightly",
+      "booking": "recommended"
+    },
+    {
+      "name": "West Lake & Tran Quoc Pagoda",
+      "category": "outdoors",
+      "why": "The city's oldest pagoda on a lake islet; sunset bike loop",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Long Bien Bridge",
+      "category": "viewpoint",
+      "why": "1903 iron bridge over the Red River; walk it at sunset beside the trains",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Weekend walking streets around Hoan Kiem Lake (Friday to Sunday evenings)",
+    "Long Bien Bridge at sunset",
+    "Free Sunday-afternoon jazz by Binh Minh Jazz Club musicians at the Ly Thai To flower garden",
+    "Bia hoi (fresh draft beer) for small change",
+    "Dawn exercise and dancing around Hoan Kiem Lake",
+    "Phung Hung street murals"
+  ],
+  "student_discounts": [
+    "Some museums offer student prices with an ID",
+    "Hanoi Metro monthly pass at half price for eligible students (VND 140,000)"
+  ],
+  "hidden_gems": [
+    "Egg coffee at the original cafes (Giang, Dinh)",
+    "Bat Trang ceramic village",
+    "Quang Ba flower market before dawn",
+    "Hanoi Train Street (access restricted; respect police closures)",
+    "Vietnam Women's Museum"
+  ],
+  "day_trips": [
+    {
+      "name": "Ninh Binh (Trang An, Tam Coc, Hang Mua)",
+      "minutes": 120,
+      "mode": "bus, train or tour",
+      "why": "Rowboats through limestone karsts and caves (great overnight)"
+    },
+    {
+      "name": "Ha Long Bay",
+      "minutes": 150,
+      "mode": "expressway shuttle bus or tour",
+      "why": "Karst bay cruise; an overnight boat beats a rushed day"
+    },
+    {
+      "name": "Bat Trang",
+      "minutes": 45,
+      "mode": "bus 47A or Grab",
+      "why": "Ceramics village; make your own pot"
+    },
+    {
+      "name": "Perfume Pagoda (Chua Huong)",
+      "minutes": 120,
+      "mode": "tour",
+      "why": "Boat ride and cable car to cave temples; packed during the spring festival"
+    },
+    {
+      "name": "Duong Lam ancient village",
+      "minutes": 90,
+      "mode": "bus or tour",
+      "why": "Laterite-brick village houses"
+    },
+    {
+      "name": "Sapa",
+      "minutes": 330,
+      "mode": "sleeper bus or overnight train to Lao Cai",
+      "why": "Rice terraces and trekking (weekend, not a day trip)"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "ho-chi-minh-city",
+    "bangkok",
+    "hong-kong",
+    "singapore",
+    "kuala-lumpur",
+    "chiang-mai",
+    "taipei"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pho bo (Hanoi-style beef noodle soup)",
+      "Bun cha (grilled pork with noodles)",
+      "Cha ca La Vong (turmeric fish with dill)",
+      "Banh cuon (steamed rice rolls)",
+      "Bun rieu cua (crab noodle soup)",
+      "Egg coffee (ca phe trung)",
+      "Bia hoi"
+    ],
+    "cheap_eats": [
+      "Street-stool pho and bun cha (about VND 40,000-60,000)",
+      "Dong Xuan Market food stalls",
+      "Banh mi from Old Quarter carts",
+      "Ta Hien and Ma May street food at night"
+    ],
+    "coffee": [
+      "Egg coffee at Giang Cafe or Cafe Dinh",
+      "Cong Caphe (chain, coconut coffee)",
+      "Railway-side and lake-view cafes"
+    ],
+    "markets": [
+      "Dong Xuan Market",
+      "Old Quarter night market (Friday to Sunday)",
+      "Long Bien wholesale market (before dawn)"
+    ],
+    "typical_prices": {
+      "coffee": 30000,
+      "beer": 30000,
+      "cheap_meal": 50000,
+      "sit_down_meal": 200000,
+      "currency": "VND",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Ta Hien 'beer street' & Old Quarter",
+        "vibe": "Plastic stools, bia hoi and backpacker bars"
+      },
+      {
+        "name": "Tay Ho (West Lake)",
+        "vibe": "Expat bars, craft beer and live music"
+      },
+      {
+        "name": "Truc Bach & Hoan Kiem",
+        "vibe": "Rooftop and lakeside cocktail bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Binh Minh Jazz Club",
+        "type": "jazz club",
+        "note": "Vietnam's first jazz club, founded in 1997 by saxophonist Quyen Van Minh; nightly live sets"
+      },
+      {
+        "name": "Hanoi Rock City",
+        "type": "live-music venue",
+        "note": "Indie, rock and electronic gigs and DJ nights in Tay Ho since the early 2010s"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bia hoi corners run from late afternoon; bars mostly wind down around midnight to 1am, when police may enforce closing in the Old Quarter.",
+    "dress_code_note": "Casual almost everywhere; rooftop bars ask for smart-casual.",
+    "student_nights": "Ta Hien fills with students and backpackers every night; hostel pub crawls run most evenings. Avoid laughing-gas balloons (illegal) and never leave drinks unattended."
+  },
+  "cannabis": {
+    "status": "illegal (severe penalties)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking at street-side stools is normal and tolerated; police clear Old Quarter sidewalks late at night. Zero blood-alcohol limit for anyone riding a motorbike.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Tet (Lunar New Year) preparations; flower markets on Hang Luoc (late January or February)"
+    ],
+    "Feb": [
+      "Tet (Lunar New Year): many shops and restaurants close for several days",
+      "Perfume Pagoda festival season begins (runs into March)"
+    ],
+    "Jun": [
+      "Lotus season on West Lake (June-July)"
+    ],
+    "Sep": [
+      "National Day (2 September) parades and fireworks",
+      "Mid-Autumn Festival lanterns on Hang Ma street (September or early October)",
+      "Hanoi International Jazz Festival (held 17-19 September in 2026)"
+    ],
+    "Oct": [
+      "Hanoi Liberation Day (10 October)"
+    ],
+    "Dec": [
+      "Christmas lights around St Joseph's Cathedral"
+    ]
+  },
+  "events_verification": "knowledge (recurring; Tet and Mid-Autumn follow the lunar calendar)",
+  "events_sources": [
+    "https://vietnamnews.vn/life-style/1796826/fusing-jazz-with-traditional-vietnamese-music-to-create-a-new-sound.html"
+  ],
+  "seasonality": {
+    "best_months": [
+      "Oct",
+      "Nov",
+      "Mar",
+      "Apr"
+    ],
+    "shoulder": [
+      "Dec",
+      "May",
+      "Sep"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Aug",
+        "why": "Hot and very humid, with heavy downpours; typhoons can hit the north from July to September"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, gray and damp (often 10-15°C with no indoor heating), and Tet closures"
+      },
+      {
+        "month": "Nov-Mar",
+        "why": "PM2.5 air pollution is often very high; check an air-quality app"
+      }
+    ],
+    "weather_summary": "Four seasons: a hot, wet summer (May-Sep), crisp autumn (Oct-Nov), cool drizzly winter (Dec-Feb) and warm spring (Mar-Apr)."
+  },
+  "costs": {
+    "hostel_bed": [
+      150000,
+      350000
+    ],
+    "budget_hotel": [
+      400000,
+      900000
+    ],
+    "mid_hotel": [
+      1000000,
+      2000000
+    ],
+    "daily_budget": 800000,
+    "currency": "VND",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Hanoi as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Safe from violent crime; traffic is the real danger, plus petty theft and overcharging.",
+    "pickpocket_hotspots": [
+      "Old Quarter night market and Ta Hien",
+      "Phone snatching by passing motorbikes (keep phones away from the curb)",
+      "Dong Xuan Market",
+      "Long-distance bus stations"
+    ],
+    "scams": [
+      "Shoe-shine and fruit-basket vendors who insist on a photo or 'fix' your shoes, then demand payment",
+      "Fake or rigged-meter taxis at the airport and Old Quarter",
+      "Cyclo drivers raising the agreed price at the end",
+      "Mixing up VND 10,000 and 200,000 notes when paying",
+      "Fake e-visa websites"
+    ],
+    "areas_caution_night": [
+      "Crossing busy roads: walk slowly and steadily so riders can predict you"
+    ],
+    "emergency": "113 (police); 115 (ambulance); 114 (fire)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Carry cash in small notes for street food, bia hoi and markets; cards and Apple Pay in hotels, malls, chains and many cafes.",
+    "tap_water": "Not drinkable; use bottled or filtered water.",
+    "plug": "Type A/C (some G), 220V",
+    "sim_esim": "Viettel or Vinaphone tourist SIM at Noi Bai arrivals (passport needed) or an eSIM.",
+    "closures": "Tet (late January or February) closes many businesses for days; the Mausoleum keeps short morning hours and closes some weekdays and for annual maintenance; many museums close Mondays.",
+    "lgbtq": "Generally tolerant and low-key; same-sex marriage is not recognized, and public displays of affection are uncommon for anyone. Hanoi hosts Viet Pride events.",
+    "accessibility": "Difficult: sidewalks are used for parking and cooking, curbs are high, and few buildings have lifts; the metro lines have lifts."
+  },
+  "etiquette": [
+    "Dress modestly at the Mausoleum, pagodas and temples",
+    "Use both hands when giving or receiving money or business cards",
+    "Don't point chopsticks at people or leave them standing in rice",
+    "Avoid political arguments; respect Ho Chi Minh and national symbols",
+    "Bargain with a smile in markets, not in shops with fixed prices"
+  ],
+  "rules_and_fines_2026": [
+    "Traffic fines under Decree 168 (since 1 January 2025): no helmet VND 400,000-600,000; running a red light or riding on sidewalks VND 4-6 million",
+    "Foreigners riding without a valid licence (the US-issued IDP is not valid) face fines and impoundment",
+    "Metro paper tickets and Line 3 tokens withdrawn; use QR tickets, the app or contactless cards",
+    "Laughing-gas balloons and drugs are illegal; police raid Old Quarter bars"
+  ],
+  "whats_new_2026": [
+    "Hanoi Metro Line 3 dropped tokens in January 2026 for QR tickets; contactless cards work at the gates",
+    "Free Sunday jazz in the Ly Thai To flower garden since early 2026",
+    "Line 3's underground extension to Hanoi Station is still under construction"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "food",
+      "history",
+      "culture",
+      "street-life",
+      "day-trips"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Apr"
+    ],
+    "notes": "Base for Ha Long Bay, Ninh Binh and Sapa (each better as an overnight). Penalize Tet week, summer heat and winter air pollution; pair with Ho Chi Minh City by cheap domestic flight or the Reunification Express."
+  },
+  "sources": [
+    {
+      "label": "Noi Bai to Old Quarter transport (Vietnam Airlines)",
+      "url": "https://www.vietnamairlines.com/en-th/distance-from-hanoi-airport-to-old-quarter",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hanoi Metro fares and ticketing (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hanoi_Metro",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Binh Minh Jazz Club, founded 1997 (Viet Nam News, August 2026)",
+      "url": "https://vietnamnews.vn/life-style/1796826/fusing-jazz-with-traditional-vietnamese-music-to-create-a-new-sound.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "History of Hanoi Rock City (Saigoneer)",
+      "url": "https://saigoneer.com/saigon-music-art/26021-on-its-12th-birthday,-a-brief-history-of-hanoi-rock-city,-a-bastion-of-the-indie-spirit",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hanoi jazz scene and Ly Thai To Sunday jazz (Tuoi Tre, August 2026)",
+      "url": "https://news.tuoitre.vn/hanoi-already-vietnams-jazz-center-artists-say-103260813133906477.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Decree 168 motorbike fines (VnExpress)",
+      "url": "https://e.vnexpress.net/news/news/traffic/fines-increased-10-fold-for-motorcyclists-riding-on-sidewalks-4836060.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Foreigners riding motorbikes in Vietnam (Vietcetera)",
+      "url": "https://vietcetera.com/en/why-many-foreigners-ride-illegally-in-vietnam-without-realizing-it",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport taxi and app fares to the Old Quarter",
+      "Bus 86 hours and frequency (sources differ)",
+      "Temple of Literature, Hoa Lo, Ethnology Museum and Citadel prices",
+      "Mausoleum opening days and maintenance closure",
+      "Tourist tax (none known in Vietnam)",
+      "Venue list (Hanoi Rock City's current status is from older sources)",
+      "Train Street access rules",
+      "Event dates (lunar calendar)"
+    ]
+  }
+}

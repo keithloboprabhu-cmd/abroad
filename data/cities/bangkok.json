@@ -1,0 +1,675 @@
+{
+  "id": "bangkok",
+  "name": "Bangkok",
+  "country_code": "TH",
+  "region": "Southeast Asia",
+  "lat": 13.7563,
+  "lng": 100.5018,
+  "timezone": "Asia/Bangkok",
+  "currency": "THB",
+  "languages": [
+    "Thai"
+  ],
+  "tagline": "Gilded temples, river boats, street food at every hour and Southeast Asia's main flight hub, on a student budget.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Chulalongkorn University",
+      "Thammasat University",
+      "Mahidol University International College",
+      "Kasetsart University"
+    ],
+    "note": "Thailand's top universities run English-taught international programs and exchanges; many US students on Southeast Asia programs pass through Bangkok."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BKK",
+        "name": "Suvarnabhumi (main international airport)",
+        "km_to_center": 30
+      },
+      {
+        "iata": "DMK",
+        "name": "Don Mueang (low-cost hub: AirAsia, Nok Air, Thai Lion Air)",
+        "km_to_center": 24
+      }
+    ],
+    "main_rail_stations": [
+      "Krung Thep Aphiwat Central Terminal (Bang Sue; long-distance and sleeper trains, SRT Red Line, MRT Blue Line)",
+      "Hua Lamphong (historic station; a few ordinary and commuter trains)"
+    ],
+    "intercity_bus": "Mo Chit 2 (north and northeast, including Chiang Mai), Ekkamai (east coast: Pattaya, Rayong, Trat for Koh Chang) and Sai Tai Mai (south and Kanchanaburi). Minivans leave from the same terminals."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BKK",
+      "mode": "train",
+      "route": "Airport Rail Link (City Line)",
+      "to": "Phaya Thai (BTS interchange); stops at Makkasan for MRT Phetchaburi",
+      "minutes": 27,
+      "price": 45,
+      "currency": "THB",
+      "notes": "Fares run THB 15-45 by distance; the full ride to Phaya Thai is the top fare. Trains about 5:30am to midnight. Tap a contactless Visa, Mastercard, JCB or UnionPay card at the gates (since November 2025). Asia Era One runs the line until 31 January 2027, when the SRT's electric-train company takes over; no fare change announced.",
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Airport_Rail_Link_(Bangkok)",
+        "https://www.nationthailand.com/news/general/40068936",
+        "https://www.nationthailand.com/news/40071005"
+      ]
+    },
+    {
+      "from_iata": "BKK",
+      "mode": "taxi",
+      "route": "Public taxi rank (Level 1)",
+      "to": "Sukhumvit, Silom or Khao San",
+      "minutes": 45,
+      "price": null,
+      "currency": "THB",
+      "notes": "Metered fare plus a THB 50 airport surcharge and expressway tolls, which the passenger pays. Insist on the meter; refuse flat 'fixed price' offers inside the terminal. Grab and Bolt also pick up at the airport. Rush hour can double the time.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "DMK",
+      "mode": "bus",
+      "route": "BMTA airport bus A1 (A2 to Victory Monument, also THB 30)",
+      "to": "Mo Chit 2 Bus Terminal, near BTS Mo Chit and MRT Chatuchak Park",
+      "minutes": null,
+      "price": 30,
+      "currency": "THB",
+      "notes": "From the Service Hall, Level 1; 6am to midnight. A3 to Lumphini Park and A4 to Sanam Luang (walk to Khao San) cost THB 50 and run to 11pm.",
+      "verification": "verified",
+      "source": "https://www.nationthailand.com/news/general/40073046"
+    },
+    {
+      "from_iata": "DMK",
+      "mode": "train",
+      "route": "SRT Red Line from Don Mueang station",
+      "to": "Krung Thep Aphiwat Central Terminal (change to MRT Blue Line)",
+      "minutes": null,
+      "price": null,
+      "currency": "THB",
+      "notes": "Skywalk from Level 2 of Terminal 2; trains 5am to midnight. Fares are distance-based (the operator quotes THB 42 for the whole Rangsit to Krung Thep Aphiwat run, so this shorter ride costs less). The walk from Terminal 1 adds time.",
+      "verification": "verified",
+      "sources": [
+        "https://www.nationthailand.com/news/general/40073046",
+        "https://www.srtet.co.th/en/"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 2,
+    "transit_summary": "Fast elevated BTS Skytrain and MRT subway lines cross the center, Chao Phraya river boats serve the old town, and buses, motorbike taxis and apps fill the gaps. Traffic is notorious; take rail or boats at rush hour.",
+    "tickets": [
+      {
+        "name": "BTS Skytrain single journey (from)",
+        "price": 17,
+        "currency": "THB",
+        "notes": "Distance-based: THB 17 up to about 65 for long through trips onto the extensions. Buy at machines or use a Rabbit card. A unified THB 17-45 fare for all lines is planned for 1 January 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://gkomunika.com/pages/complete-guide-to-bangkok-public-transportation-2026-bts-skytrain-mrt-and-chao-phraya-boats",
+          "https://www.nationthailand.com/news/general/40057608"
+        ]
+      },
+      {
+        "name": "MRT Blue Line single journey (from)",
+        "price": 17,
+        "currency": "THB",
+        "notes": "THB 17 to about 45. Since 1 June 2026 the MRT no longer takes its old stored-value cards: tap a contactless Visa, Mastercard or UnionPay card, or buy a single-journey token.",
+        "verification": "verified",
+        "sources": [
+          "https://gkomunika.com/pages/complete-guide-to-bangkok-public-transportation-2026-bts-skytrain-mrt-and-chao-phraya-boats",
+          "https://www.nationthailand.com/news/policy/40063062"
+        ]
+      },
+      {
+        "name": "Chao Phraya Express Boat, orange flag (flat fare)",
+        "price": 18,
+        "currency": "THB",
+        "notes": "Stops at the main piers for the Grand Palace (Tha Chang), Wat Pho/Wat Arun (Tha Tien) and Banglamphu (Phra Arthit). Pay the conductor on board. The blue-flag tourist boat costs more.",
+        "verification": "verified",
+        "source": "https://www.chaophrayaexpressboat.com/"
+      }
+    ],
+    "passes": [
+      "Rabbit card (BTS stored value; also used at some shops)",
+      "BTS One-Day Pass (unlimited BTS rides for a day; check price at stations)",
+      "Contactless bank card on MRT Blue/Purple/Yellow/Pink lines and the Airport Rail Link",
+      "Mangmoom EMV card (state transit card for MRT, Red Line and Airport Rail Link; issue fee waived through 2026)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Grab",
+      "Bolt",
+      "ViaBus (live bus tracking)",
+      "Google Maps (rail and boat routing)",
+      "Rabbit Rewards",
+      "LINE MAN"
+    ],
+    "rideshare": [
+      "Grab (cars and motorbike taxis)",
+      "Bolt (often cheapest)",
+      "inDrive",
+      "Metered taxis (insist on the meter)"
+    ],
+    "bikes_scooters": "Orange-vest motorbike taxis (win) wait at soi entrances with posted fares; fast in traffic but risky, so wear the helmet. Renting a scooter in Bangkok traffic is not advised. Cycling works in Bang Krachao and Lumphini Park, not on main roads.",
+    "night_transport": "BTS runs about 5:15am to midnight and MRT about 5:30am to midnight. After that, use Grab, Bolt or metered taxis; night buses exist on some routes but are hard for visitors to use."
+  },
+  "neighborhoods": [
+    {
+      "name": "Banglamphu / Khao San Road / Phra Athit",
+      "vibe": "Backpacker bars and hostels by the old town and river",
+      "stay_here_if": "You want cheap beds and walking access to the Grand Palace"
+    },
+    {
+      "name": "Sukhumvit (Asok, Phrom Phong, Thong Lo, Ekkamai)",
+      "vibe": "Malls, rooftop bars, international food on the BTS line",
+      "stay_here_if": "You want convenience and nightlife on the Skytrain"
+    },
+    {
+      "name": "Silom / Sathorn",
+      "vibe": "Business district by day, food stalls and bars by night, next to Lumphini Park",
+      "stay_here_if": "You want central, with BTS and MRT both close"
+    },
+    {
+      "name": "Siam / Ratchathewi",
+      "vibe": "Student shopping core near Chulalongkorn University",
+      "stay_here_if": "You want the BTS interchange and budget hostels"
+    },
+    {
+      "name": "Ari",
+      "vibe": "Leafy, local cafe district",
+      "stay_here_if": "You want a calmer, more local base on the BTS"
+    },
+    {
+      "name": "Chinatown (Yaowarat) / Talat Noi",
+      "vibe": "Street food, old shophouses and riverside cafes",
+      "stay_here_if": "You want food at all hours and character on the MRT"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Grand Palace & Wat Phra Kaew (Temple of the Emerald Buddha)",
+      "category": "landmark",
+      "why": "The royal palace complex and Thailand's most sacred temple",
+      "price_note": "THB 500 for foreigners (includes the Queen Sirikit Museum of Textiles); tickets sold 8:30am-3:30pm. Strict dress code: no shorts, sleeveless or see-through tops.",
+      "booking": "recommended",
+      "student_tip": "Arrive at opening to beat tour groups and heat; ignore anyone outside saying it is closed",
+      "verification": "verified",
+      "source": "https://www.royalgrandpalace.th/en/buy-ticket"
+    },
+    {
+      "name": "Wat Pho",
+      "category": "landmark",
+      "why": "The 46 m Reclining Buddha and the home of Thai massage",
+      "price_note": "Paid entry for foreigners; massage school on site",
+      "booking": "none"
+    },
+    {
+      "name": "Wat Arun",
+      "category": "landmark",
+      "why": "Porcelain-studded riverside spire; best from the Tha Tien bank at sunset",
+      "price_note": "Paid entry; cross-river ferry from Tha Tien costs a few baht",
+      "booking": "none"
+    },
+    {
+      "name": "Chatuchak Weekend Market",
+      "category": "food",
+      "why": "Around 15,000 stalls of clothes, vintage, plants and food",
+      "price_note": "Free entry; Saturday and Sunday",
+      "booking": "none",
+      "student_tip": "Go early before the heat and bring cash"
+    },
+    {
+      "name": "Chinatown (Yaowarat Road) at night",
+      "category": "food",
+      "why": "Neon signs and the city's best street-food strip",
+      "price_note": "Free to wander; dishes from about THB 50",
+      "booking": "none"
+    },
+    {
+      "name": "Jim Thompson House",
+      "category": "museum",
+      "why": "Teak houses of the American silk trader who vanished in 1967",
+      "price_note": "Paid; guided tours included",
+      "booking": "none"
+    },
+    {
+      "name": "Chao Phraya River by boat",
+      "category": "experience",
+      "why": "The cheapest sightseeing cruise in town on the commuter express boats",
+      "price_note": "Orange-flag boat THB 18 flat",
+      "booking": "none"
+    },
+    {
+      "name": "Lumphini Park",
+      "category": "outdoors",
+      "why": "Lakes, joggers, outdoor gyms and wild monitor lizards",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Muay Thai at Rajadamnern Stadium",
+      "category": "sports",
+      "why": "Thailand's oldest boxing stadium",
+      "price_note": "Paid; ringside seats cost much more than upper stands",
+      "booking": "recommended"
+    },
+    {
+      "name": "Bangkok National Museum",
+      "category": "museum",
+      "why": "Thai art and history in a former palace",
+      "price_note": "Paid; closed Mondays and Tuesdays",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Lumphini Park and Benjakitti Forest Park (free; boardwalks over wetlands)",
+    "River views from the THB 18 orange-flag boat",
+    "Golden Mount (Wat Saket) for a low-cost city view",
+    "Chinatown and Talat Noi street-art walks",
+    "Free exhibitions at the Bangkok Art and Culture Centre (BACC)",
+    "Evening aerobics in the parks"
+  ],
+  "student_discounts": [
+    "Few foreigner student discounts at temples; private museums sometimes accept ISIC",
+    "BTS and MRT student fares need a Thai student card, so exchange students should ask their host university",
+    "University canteens (Chulalongkorn, Thammasat) sell meals at student prices"
+  ],
+  "hidden_gems": [
+    "Bang Krachao ('green lung') by cross-river ferry and rented bike",
+    "Talat Noi riverside lanes",
+    "Wat Ratchanatdaram (Loha Prasat) metal castle",
+    "Erawan Museum's stained-glass dome (just outside the city)",
+    "Koh Kret pottery island",
+    "Khlong Saen Saep canal boat as a commute"
+  ],
+  "day_trips": [
+    {
+      "name": "Ayutthaya",
+      "minutes": 90,
+      "mode": "train from Krung Thep Aphiwat or minivan",
+      "why": "Ruined temples of the old capital, best by rented bike"
+    },
+    {
+      "name": "Maeklong Railway Market & Amphawa",
+      "minutes": 90,
+      "mode": "minivan or tour",
+      "why": "Market on the tracks; evening floating market (Fri-Sun)"
+    },
+    {
+      "name": "Damnoen Saduak Floating Market",
+      "minutes": 100,
+      "mode": "minivan or tour",
+      "why": "Famous (touristy) boat market; go early"
+    },
+    {
+      "name": "Kanchanaburi",
+      "minutes": 150,
+      "mode": "train from Thonburi or minivan",
+      "why": "Bridge on the River Kwai, Death Railway history, Erawan Falls (better as an overnight)"
+    },
+    {
+      "name": "Khao Yai National Park",
+      "minutes": 180,
+      "mode": "bus or tour",
+      "why": "Wild elephants, waterfalls, jungle hikes"
+    },
+    {
+      "name": "Koh Kret",
+      "minutes": 60,
+      "mode": "boat or Grab plus ferry",
+      "why": "Car-free Mon pottery island on the river"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "chiang-mai",
+    "singapore",
+    "kuala-lumpur",
+    "ho-chi-minh-city",
+    "hanoi",
+    "bali",
+    "hong-kong"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pad kra pao (holy basil stir-fry with a fried egg)",
+      "Tom yum goong",
+      "Som tam (green papaya salad)",
+      "Boat noodles (kuay teow reua)",
+      "Khao man gai (Hainanese chicken rice)",
+      "Mango sticky rice",
+      "Thai iced tea (cha yen)"
+    ],
+    "cheap_eats": [
+      "Street stalls and food courts (dishes about THB 50-80)",
+      "Mall food courts (MBK, Terminal 21's Pier 21)",
+      "Victory Monument boat-noodle alley",
+      "Chinatown night stalls"
+    ],
+    "coffee": [
+      "Ari's independent cafes",
+      "Roots (specialty coffee, several branches)"
+    ],
+    "markets": [
+      "Chatuchak Weekend Market",
+      "Or Tor Kor Market (premium produce, next to Chatuchak)",
+      "Jodd Fairs night market",
+      "Khlong Toei wet market (early morning)"
+    ],
+    "typical_prices": {
+      "coffee": 70,
+      "beer": 120,
+      "cheap_meal": 60,
+      "sit_down_meal": 300,
+      "currency": "THB",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Khao San Road & Soi Rambuttri",
+        "vibe": "Loud, cheap backpacker bars and street drinking"
+      },
+      {
+        "name": "Thong Lo & Ekkamai",
+        "vibe": "Trendy bars and clubs with a young Thai crowd"
+      },
+      {
+        "name": "Chinatown (Soi Nana) & Talat Noi",
+        "vibe": "Small cocktail and craft bars in old shophouses"
+      },
+      {
+        "name": "Silom Soi 2 & Soi 4",
+        "vibe": "Bangkok's main LGBTQ+ bar strip"
+      },
+      {
+        "name": "Rooftop bars (Silom, Sathorn, Sukhumvit)",
+        "vibe": "Skyline views; dress codes and high drink prices"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Saxophone Pub",
+        "type": "live-music bar",
+        "note": "Jazz and blues nightly since 1987, near Victory Monument; daily 6pm-2am"
+      },
+      {
+        "name": "Tep Bar",
+        "type": "cocktail bar",
+        "note": "Thai herbal-liquor cocktails and live traditional music on Soi Nana, Chinatown"
+      },
+      {
+        "name": "Sky Bar (lebua at State Tower)",
+        "type": "rooftop bar",
+        "note": "The famous open-air rooftop from The Hangover Part II; walk-in, smart-casual dress code, pricey drinks"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Licensed sales run 11am to midnight; bars usually close by 1-2am and licensed clubs in entertainment zones later.",
+    "dress_code_note": "Rooftop bars refuse flip-flops, sportswear and sleeveless shirts for men; clubs check ID for the 20+ age rule, so carry your passport or a copy.",
+    "student_nights": "Khao San and Thong Lo bars run happy hours and ladies' nights; watch for bills padded with drinks you didn't order, and never leave a drink unattended."
+  },
+  "cannabis": {
+    "status": "medical use only (prescription required)",
+    "summary": "See country rules. Many cannabis shops still line Khao San Road and Sukhumvit, but since June 2025 they may sell only to buyers with a valid Thai prescription, and smoking in public is fined. The app does not list or recommend shops.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "20",
+    "public_drinking": "Sales 11am to midnight since 29 May 2026 (the afternoon ban is gone). No drinking in temples, parks, on public transport or at petrol stations; dry days on Buddhist holidays and election days. Street drinking on Khao San is tolerated but buckets from unlicensed stalls carry a spiking and fake-spirit risk.",
+    "verification": "verified",
+    "source": "https://www.vinetur.com/en/amp/20260602101862/thailand-ends-its-afternoon-alcohol-sales-ban.html"
+  },
+  "events_by_month": {
+    "Jan": [
+      "New Year countdown fireworks along the river"
+    ],
+    "Feb": [
+      "Chinese New Year in Yaowarat (late January or February)"
+    ],
+    "Apr": [
+      "Songkran, the Thai New Year water fight (13-15 April); Khao San and Silom are the epicenters"
+    ],
+    "Jun": [
+      "Bangkok Pride parade"
+    ],
+    "Oct": [
+      "Vegetarian Festival in Chinatown (dates follow the lunar calendar)"
+    ],
+    "Nov": [
+      "Loy Krathong lantern and float festival on the full moon"
+    ],
+    "Dec": [
+      "Father's Day and King Bhumibol memorial (5 December)",
+      "Christmas lights at CentralWorld and riverside malls"
+    ]
+  },
+  "events_verification": "knowledge (recurring; lunar dates move yearly)",
+  "seasonality": {
+    "best_months": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "shoulder": [
+      "Mar",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Apr-May",
+        "why": "Hottest months, often above 35°C"
+      },
+      {
+        "month": "Jun-Oct",
+        "why": "Rainy season; afternoon downpours and street flooding, worst in September and October"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "PM2.5 air pollution often spikes in the dry season; check an air-quality app"
+      }
+    ],
+    "weather_summary": "Tropical: hot all year, with a cooler dry season (Nov-Feb), a very hot season (Mar-May) and a monsoon season (Jun-Oct)."
+  },
+  "costs": {
+    "hostel_bed": [
+      300,
+      700
+    ],
+    "budget_hotel": [
+      800,
+      1600
+    ],
+    "mid_hotel": [
+      1800,
+      3500
+    ],
+    "daily_budget": 1300,
+    "currency": "THB",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Bangkok as of this research.",
+      "verification": "verified",
+      "source": "https://regfollower.com/thailand-bangkok-considers-3-tax-on-hotel-accommodation-charges/"
+    }
+  },
+  "safety": {
+    "overall": "Generally safe, with low violent crime against visitors; scams and traffic are the main risks.",
+    "pickpocket_hotspots": [
+      "Chatuchak Weekend Market",
+      "Khao San Road at night",
+      "Crowded BTS trains at Siam and Asok",
+      "Songkran crowds (keep phones in waterproof pouches)"
+    ],
+    "scams": [
+      "'The Grand Palace is closed today' followed by a cheap tuk-tuk tour",
+      "Tuk-tuk detours to gem and tailor shops that pay commission; the 'government sale' gems are worthless glass or overpriced",
+      "Taxis refusing the meter and quoting a flat fare",
+      "Bar bills padded with extra drinks or cover charges",
+      "Fake TDAC or visa websites charging fees"
+    ],
+    "areas_caution_night": [
+      "Go-go bar strips (Nana, Soi Cowboy, Patpong) for overcharging and bill disputes"
+    ],
+    "emergency": "191 (police); 1155 (tourist police, English); 1669 (ambulance)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cash for street food, markets, boats and motorbike taxis; cards in malls, chains and hotels. ATMs charge foreign cards a flat fee per withdrawal.",
+    "tap_water": "Don't drink it; buy bottled or use refill machines.",
+    "plug": "Type A/B/C/O, 220V",
+    "sim_esim": "Tourist SIMs at the airport (passport needed) or an eSIM bought before arrival.",
+    "closures": "The Grand Palace closes for royal ceremonies; the National Museum closes Mondays and Tuesdays; Chatuchak is mainly weekends; no alcohol sales on Buddhist holidays.",
+    "lgbtq": "Very friendly; same-sex marriage has been legal since January 2025, Silom is the main scene and Bangkok Pride takes place in June.",
+    "accessibility": "BTS and MRT stations have lifts at most stations, but sidewalks are broken, high and crowded with stalls; river boats are hard for wheelchair users."
+  },
+  "etiquette": [
+    "Dress modestly at temples and take off shoes before entering halls",
+    "Never criticize or joke about the royal family; stand for the royal anthem in cinemas",
+    "Don't touch anyone's head or point your feet at people or Buddha images",
+    "Women should not touch monks; give way to them on transport",
+    "Keep your cool in disputes; raising your voice loses face"
+  ],
+  "rules_and_fines_2026": [
+    "US visa exemption cut from 60 to 30 days from 15 September 2026",
+    "Alcohol may be sold 11am to midnight from 29 May 2026; the 2pm-5pm ban has ended",
+    "Cannabis flower only with a Thai prescription since June 2025; public smoking fined",
+    "Vapes and e-cigarettes are illegal; fines or arrest",
+    "MRT stopped accepting its old stored-value cards on 1 June 2026; pay by contactless card or token"
+  ],
+  "whats_new_2026": [
+    "Airport Rail Link takes contactless bank cards; its operator changes on 31 January 2027",
+    "MRT switched to contactless bank cards and Mangmoom EMV cards in June 2026",
+    "A unified THB 17-45 rail fare across lines is planned for 1 January 2027",
+    "A THB 300 air-arrival tourist fee is still pending, not in force"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "temples",
+      "food",
+      "nightlife",
+      "markets",
+      "shopping",
+      "flight-hub"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan",
+      "Apr"
+    ],
+    "notes": "Southeast Asia's cheapest big flight hub (budget flights from DMK); pair with Chiang Mai or the islands. Penalize April-May heat and September-October floods; boost Songkran (13-15 April) and Loy Krathong (November)."
+  },
+  "sources": [
+    {
+      "label": "Airport Rail Link fares, hours and contactless (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Airport_Rail_Link_(Bangkok)",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Airport Rail Link service hours (The Nation, July 2026)",
+      "url": "https://www.nationthailand.com/news/general/40068936",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Airport Rail Link operator handover (The Nation, September 2026)",
+      "url": "https://www.nationthailand.com/news/40071005",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Don Mueang airport transport guide (The Nation, November 2026)",
+      "url": "https://www.nationthailand.com/news/general/40073046",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "SRT Red Line fares and hours",
+      "url": "https://www.srtet.co.th/en/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bangkok public transport guide 2026",
+      "url": "https://gkomunika.com/pages/complete-guide-to-bangkok-public-transportation-2026-bts-skytrain-mrt-and-chao-phraya-boats",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BTS extension fares from November 2025 (The Nation)",
+      "url": "https://www.nationthailand.com/news/general/40057608",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MRT switch to EMV contactless (The Nation, February 2026)",
+      "url": "https://www.nationthailand.com/news/policy/40063062",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MRT EMV contactless (BEM)",
+      "url": "https://metro.bemplc.co.th/EMV-Contactless?lang=en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Unified 17-45 baht rail fare plan (Thairath, June 2026)",
+      "url": "https://en.thairath.co.th/news/politic/2941459",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Chao Phraya Express Boat fares",
+      "url": "https://www.chaophrayaexpressboat.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Grand Palace tickets (Bureau of the Royal Household)",
+      "url": "https://www.royalgrandpalace.th/en/buy-ticket",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bangkok hotel tax proposal, BMA lacks authority (September 2026)",
+      "url": "https://regfollower.com/thailand-bangkok-considers-3-tax-on-hotel-accommodation-charges/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Thailand ends afternoon alcohol sales ban (June 2026)",
+      "url": "https://www.vinetur.com/en/amp/20260602101862/thailand-ends-its-afternoon-alcohol-sales-ban.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Saxophone Pub (Time Out Bangkok)",
+      "url": "https://www.timeout.com/bangkok/bars/saxophone-pub-restaurant",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Tep Bar (Time Out Bangkok, March 2026)",
+      "url": "https://www.timeout.com/bangkok/bars/tep-bar",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Sky Bar (lebua)",
+      "url": "https://lebua.com/restaurants/sky-bar/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Thai tourist fee still pending (Time Out, April 2026)",
+      "url": "https://www.timeout.com/asia/news/all-you-need-to-know-about-thailands-thb300-tourist-fee-040726",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Suvarnabhumi taxi fare and surcharge",
+      "Red Line fare Don Mueang to Krung Thep Aphiwat",
+      "Wat Pho, Wat Arun, Jim Thompson House and National Museum prices",
+      "BTS One-Day Pass price",
+      "THB 300 tourist entry fee status",
+      "Unified rail fare start (1 January 2027) and foreigner eligibility",
+      "Venue list",
+      "Event dates (lunar calendar)"
+    ]
+  }
+}
