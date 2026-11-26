@@ -1,0 +1,504 @@
+{
+  "id": "salamanca",
+  "name": "Salamanca",
+  "country_code": "ES",
+  "region": "Southern Europe",
+  "lat": 40.9701,
+  "lng": -5.6635,
+  "timezone": "Europe/Madrid",
+  "currency": "EUR",
+  "languages": [
+    "Spanish"
+  ],
+  "tagline": "Spain's golden sandstone university town: Plaza Mayor, two cathedrals, the hunt for the frog on the façade, and a student nightlife out of all proportion to its size.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Universidad de Salamanca (Cursos Internacionales)",
+      "Universidad Pontificia de Salamanca"
+    ],
+    "note": "One of Spain's oldest universities (founded 1218) and a classic destination for Spanish-language study; much of the city is students, which keeps prices low."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MAD",
+        "name": "Madrid-Barajas (main gateway)",
+        "km_to_center": 215
+      },
+      {
+        "iata": "SLM",
+        "name": "Salamanca-Matacán (very few scheduled flights)",
+        "km_to_center": 15
+      }
+    ],
+    "main_rail_stations": [
+      "Salamanca (Vialia) station, for trains to Madrid Chamartín, Valladolid and Ávila"
+    ],
+    "intercity_bus": "The Estación de Autobuses on Calle Filiberto Villalobos has direct coaches to Madrid (city and airport), Valladolid, Ávila, Zamora and Portugal."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MAD",
+      "mode": "bus",
+      "route": "Monbus direct coach from Barajas T1 and T4",
+      "to": "Salamanca bus station (Calle Filiberto Villalobos)",
+      "minutes": 150,
+      "price": 21.46,
+      "currency": "EUR",
+      "notes": "From EUR 21.46. About five departures a day, from roughly 10:30am to 9:45pm. The bus station is a 15-20 minute walk from Plaza Mayor.",
+      "verification": "verified",
+      "source": "https://www.movelia.es/ca/node/1405"
+    },
+    {
+      "from_iata": "MAD",
+      "mode": "train",
+      "route": "Cercanías or metro to Madrid Chamartín, then Renfe train to Salamanca",
+      "to": "Salamanca station",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Possible but slower and more complicated than the direct coach from the airport; fares and times were not confirmed in this research.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "SLM",
+      "mode": "taxi",
+      "route": "Taxi",
+      "to": "City center",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Few scheduled flights use Matacán; fare not confirmed in this research.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The historic center is compact and mostly car-free, so you will walk almost everywhere. Salamanca de Transportes city buses connect outlying neighborhoods, the stations and the campuses.",
+    "tickets": [
+      {
+        "name": "City bus single ticket",
+        "price": 1.2,
+        "currency": "EUR",
+        "notes": "Bought on the bus (2026 fares).",
+        "verification": "verified",
+        "source": "https://salamancadetransportes.com/tarifas/"
+      },
+      {
+        "name": "Bonobús card, per trip",
+        "price": 0.37,
+        "currency": "EUR",
+        "notes": "Rechargeable card (EUR 2 for the card); one free transfer within 45 minutes.",
+        "verification": "verified",
+        "source": "https://salamancadetransportes.com/tarifas/"
+      },
+      {
+        "name": "Abono general, monthly",
+        "price": 13.88,
+        "currency": "EUR",
+        "notes": "Unlimited monthly travel.",
+        "verification": "verified",
+        "source": "https://salamancadetransportes.com/tarifas/"
+      }
+    ],
+    "passes": [
+      "Abono joven: EUR 7.34 a month for under-30s registered (empadronados) in Salamanca",
+      "Abono general: EUR 13.88 a month",
+      "Bonobús rechargeable card: EUR 0.37 a trip"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Salamanca de Transportes",
+      "Moovit",
+      "Renfe"
+    ],
+    "rideshare": [],
+    "bikes_scooters": "Flat around the river but hilly in the old town; the center is small enough that most students walk.",
+    "night_transport": "Limited; the center is walkable and taxis cover the rest."
+  },
+  "neighborhoods": [
+    {
+      "name": "Casco Histórico (around Plaza Mayor)",
+      "vibe": "Golden sandstone streets, cathedrals and the university",
+      "stay_here_if": "You want to walk everywhere and live the student nightlife"
+    },
+    {
+      "name": "Barrio del Oeste",
+      "vibe": "Residential area covered in street-art murals, with local bars",
+      "stay_here_if": "You want a local feel close to the center"
+    },
+    {
+      "name": "Van Dyck",
+      "vibe": "Tapas-bar street favored by locals",
+      "stay_here_if": "You want cheap tapas away from tourists"
+    },
+    {
+      "name": "Garrido",
+      "vibe": "Cheaper residential district near the train station",
+      "stay_here_if": "You want lower rent on a long stay"
+    },
+    {
+      "name": "Tejares / across the Roman bridge",
+      "vibe": "Quieter south bank with views of the old town",
+      "stay_here_if": "You want calm and the skyline at sunset"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Plaza Mayor",
+      "category": "landmark",
+      "why": "One of Spain's most beautiful baroque squares and the city's living room, best at night when lit up",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Escuelas Mayores (University of Salamanca)",
+      "category": "history",
+      "why": "The plateresque façade (find the frog on the skull) and Fray Luis de León's lecture hall",
+      "price_note": "EUR 10; reduced EUR 5; free on Mondays from 3pm",
+      "booking": "none",
+      "student_tip": "Go on a Monday after 3pm for free entry.",
+      "verification": "verified",
+      "source": "https://www.turismocastillayleon.com/es/patrimonio-cultura/edificios/escuelas-mayores-universidad-salamanca"
+    },
+    {
+      "name": "New and Old Cathedrals",
+      "category": "landmark",
+      "why": "Two cathedrals joined together, Romanesque and Gothic; look for the astronaut carved on the Puerta de Ramos",
+      "price_note": "Paid; check current prices",
+      "booking": "none"
+    },
+    {
+      "name": "Ieronimus towers",
+      "category": "viewpoint",
+      "why": "Climb the cathedral towers for views over the city",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Casa de las Conchas",
+      "category": "history",
+      "why": "Gothic palace covered in scallop shells, now a public library",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Clerecía and Scala Coeli",
+      "category": "viewpoint",
+      "why": "Baroque Jesuit church whose towers face the cathedrals",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Puente Romano",
+      "category": "outdoors",
+      "why": "Roman bridge over the Tormes with the classic skyline view",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Casa Lis (Art Nouveau & Art Deco Museum)",
+      "category": "museum",
+      "why": "Stained-glass modernista mansion on the old city wall",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Convento de San Esteban",
+      "category": "history",
+      "why": "Dominican convent with a huge carved façade and cloisters",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Huerto de Calixto y Melibea",
+      "category": "outdoors",
+      "why": "Small romantic garden on the city walls linked to La Celestina",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Plaza Mayor by night",
+    "Casa de las Conchas courtyard",
+    "Walk across the Puente Romano at sunset",
+    "Escuelas Mayores free on Mondays from 3pm",
+    "Huerto de Calixto y Melibea",
+    "Murals in Barrio del Oeste"
+  ],
+  "student_discounts": [
+    "Reduced EUR 5 ticket at the Escuelas Mayores",
+    "Abono joven bus pass, EUR 7.34 a month, for registered residents under 30",
+    "Free tapa with a drink in many bars"
+  ],
+  "hidden_gems": [
+    "Patio de Escuelas Menores",
+    "Cielo de Salamanca, a 15th-century astronomical fresco",
+    "Barrio del Oeste street art",
+    "The Tormes riverside paths",
+    "Huerto de Calixto y Melibea at sunset",
+    "Calle Van Dyck tapas crawl"
+  ],
+  "day_trips": [
+    {
+      "name": "Ávila",
+      "minutes": 75,
+      "mode": "train or bus",
+      "why": "Complete medieval walls you can walk on"
+    },
+    {
+      "name": "Zamora",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "Romanesque churches and the Duero river"
+    },
+    {
+      "name": "Ciudad Rodrigo",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "Walled border town near Portugal"
+    },
+    {
+      "name": "La Alberca",
+      "minutes": 75,
+      "mode": "bus",
+      "why": "Half-timbered mountain village in the Sierra de Francia"
+    },
+    {
+      "name": "Valladolid",
+      "minutes": 75,
+      "mode": "train",
+      "why": "Big student city with a strong museum of sculpture"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "madrid",
+    "porto",
+    "coimbra",
+    "lisbon",
+    "bilbao",
+    "san-sebastian"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Hornazo (meat-filled pastry, eaten on Lunes de Aguas)",
+      "Jamón ibérico from Guijuelo",
+      "Farinato sausage with fried eggs",
+      "Chanfaina (rice and offal stew)",
+      "Patatas meneás",
+      "Free tapas with drinks"
+    ],
+    "cheap_eats": [
+      "Free tapa with every drink in many bars",
+      "Menú del día at lunch",
+      "Tapas on Calle Van Dyck",
+      "Pinchos in the bars around Plaza Mayor side streets"
+    ],
+    "coffee": [
+      "Café Novelty on Plaza Mayor, open since 1905",
+      "Café con churros in the morning"
+    ],
+    "markets": [
+      "Mercado Central de Abastos (by Plaza Mayor)"
+    ],
+    "typical_prices": {
+      "coffee": 1.5,
+      "beer": 2,
+      "cheap_meal": 12,
+      "sit_down_meal": 22,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Around Plaza Mayor and Calle Bordadores",
+        "vibe": "Student bars, Erasmus crowds and late clubs"
+      },
+      {
+        "name": "Gran Vía / Calle Varillas",
+        "vibe": "Bars and pubs into the small hours"
+      },
+      {
+        "name": "Van Dyck",
+        "vibe": "Local tapas and beer bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Café Novelty",
+        "type": "café / bar",
+        "note": "Historic café on Plaza Mayor (open since 1905) where Unamuno sat; open until 12:30am, or 1:30am on Fridays and Saturdays"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; Café Novelty was confirmed on its own site in November 2026. Add more confirmed bars and clubs.",
+    "typical_hours": "Tapas from 8:30pm; bars until 2-3am; clubs to 5-6am.",
+    "dress_code_note": "Casual.",
+    "student_nights": "Thursday is the big student night, and Erasmus parties run most weeks during term."
+  },
+  "cannabis": {
+    "status": "decriminalized in private; fined in public",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Street drinking (botellón) is restricted by city by-law and can be fined.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Semana Santa processions",
+      "Lunes de Aguas: picnics with hornazo by the river, the Monday after Easter Monday"
+    ],
+    "Jun": [
+      "Festival Internacional de las Artes de Castilla y León (FÀCYL)"
+    ],
+    "Sep": [
+      "Ferias y Fiestas de la Virgen de la Vega: concerts, bullfights and fairs"
+    ],
+    "Oct": [
+      "Start of the academic year: the city fills with students"
+    ],
+    "Dec": [
+      "Christmas market and nativity scenes"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec-Feb",
+        "why": "Cold, frosty nights on the high plateau"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Hot days, and the city empties of students"
+      }
+    ],
+    "weather_summary": "Continental: hot dry summers, cold winters with frost, big day-night temperature swings."
+  },
+  "costs": {
+    "hostel_bed": [
+      18,
+      30
+    ],
+    "budget_hotel": [
+      45,
+      80
+    ],
+    "mid_hotel": [
+      75,
+      130
+    ],
+    "daily_budget": 45,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Salamanca as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Very safe; normal care in crowded nightlife streets.",
+    "pickpocket_hotspots": [
+      "Plaza Mayor on busy nights",
+      "Crowded bars on student nights"
+    ],
+    "scams": [
+      "Little beyond the occasional rosemary-sprig 'gift'"
+    ],
+    "areas_caution_night": [
+      "Unlit riverside paths late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted; small bars may prefer cash for small amounts.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type C/F",
+    "closures": "Shops close about 2-5pm; some monuments close Monday mornings or Sunday afternoons.",
+    "lgbtq": "Friendly, with a young student population.",
+    "accessibility": "Pedestrianized center, but cobbles and slopes around the cathedrals."
+  },
+  "etiquette": [
+    "Order a drink and expect a free tapa in many bars; don't ask for the bill straight away",
+    "Eat late: lunch 2-4pm, dinner from 9pm",
+    "Finding the frog on the university façade is supposed to bring students luck in their exams"
+  ],
+  "rules_and_fines_2026": [
+    "Street drinking is restricted and can be fined",
+    "Pay your bus fare in cash on board or use a Bonobús card; contactless bank cards were not confirmed on city buses"
+  ],
+  "whats_new_2026": [
+    "New city bus fares for 2026 were published in January 2026: single ticket EUR 1.20, Bonobús EUR 0.37 a trip"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "architecture",
+      "university",
+      "nightlife",
+      "food",
+      "budget"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "Sep"
+    ],
+    "notes": "A cheap, easy 2-day trip from Madrid; a major study-abroad base in its own right."
+  },
+  "sources": [
+    {
+      "label": "Movelia: Madrid-Barajas to Salamanca coach",
+      "url": "https://www.movelia.es/ca/node/1405",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Salamanca de Transportes: fares",
+      "url": "https://salamancadetransportes.com/tarifas/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Turismo Castilla y León: Escuelas Mayores",
+      "url": "https://www.turismocastillayleon.com/es/patrimonio-cultura/edificios/escuelas-mayores-universidad-salamanca",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Café Novelty",
+      "url": "https://www.cafenovelty.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: confirm no overnight tax applies in Salamanca or Castilla y León",
+      "Madrid Chamartín to Salamanca train fare and time",
+      "Matacán airport flights and taxi fare",
+      "Contactless bank-card payment on city buses",
+      "Cathedral, Ieronimus, Clerecía, Casa Lis and San Esteban prices",
+      "Street-drinking fine amount",
+      "Event dates",
+      "venue list (only one venue confirmed)"
+    ]
+  }
+}

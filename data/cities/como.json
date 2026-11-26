@@ -1,0 +1,594 @@
+{
+  "id": "como",
+  "name": "Como and Lake Como",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 45.8081,
+  "lng": 9.0852,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian"
+  ],
+  "tagline": "A silk town at the foot of Italy's most glamorous lake: ferries to Bellagio, villa gardens and mountain trails an hour from Milan.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Università degli Studi dell'Insubria (Como campus)"
+    ],
+    "note": "Few semester programs are based here; most students come for a day or weekend from Milan or Florence."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MXP",
+        "name": "Milan Malpensa",
+        "km_to_center": 45
+      },
+      {
+        "iata": "LIN",
+        "name": "Milan Linate",
+        "km_to_center": 55
+      },
+      {
+        "iata": "BGY",
+        "name": "Milan Bergamo Orio al Serio (budget flights)",
+        "km_to_center": 70
+      }
+    ],
+    "main_rail_stations": [
+      "Como San Giovanni (Trenitalia to Milano Centrale and Porta Garibaldi; Swiss trains to Lugano and beyond)",
+      "Como Nord Lago (Trenord to Milano Cadorna via Saronno; on the lakefront)",
+      "Como Camerlata"
+    ],
+    "intercity_bus": "FlixBus stops at Piazzale San Gottardo by San Giovanni station; ASF buses up both lake shores leave from Piazza Matteotti."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MXP",
+      "mode": "bus",
+      "route": "FlixBus Malpensa to Como",
+      "to": "Piazzale San Gottardo (Como San Giovanni)",
+      "minutes": 35,
+      "price": 9.98,
+      "currency": "EUR",
+      "notes": "Fares from EUR 9.98 on FlixBus's Italian site (the global site advertises from EUR 4.99); prices rise with demand. About 11 buses a day. Boards at T1 bay 7 (level -1) or T2 bay 11. Some runs stop at Como Grandate instead, so check your stop.",
+      "verification": "verified",
+      "source": "https://www.flixbus.it/tratte-autobus/milano-malpensa-aeroporto-como"
+    },
+    {
+      "from_iata": "MXP",
+      "mode": "train",
+      "route": "Malpensa Express or regional to Saronno, change for Trenord to Como Nord Lago (or via Milan to Como San Giovanni)",
+      "to": "Como Nord Lago or Como San Giovanni",
+      "minutes": 74,
+      "price": null,
+      "currency": "EUR",
+      "notes": "No direct train; at least one change. Fastest journeys take about 1h15, many closer to 2 hours. Booking sites quote roughly EUR 11-13; fare not confirmed on Trenord's site, which blocked automated access.",
+      "verification": "knowledge",
+      "source": "https://www.thetrainline.com/train-times/milan-malpensa-airport-to-como-san-giovanni"
+    },
+    {
+      "from_iata": "LIN",
+      "mode": "metro + train",
+      "route": "M4 metro into Milan, then a regional train from Milano Centrale or Porta Garibaldi to Como San Giovanni",
+      "to": "Como San Giovanni",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Fares and total time not confirmed in this research.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "BGY",
+      "mode": "bus + train",
+      "route": "Airport bus to Milano Centrale, then a regional train to Como San Giovanni",
+      "to": "Como San Giovanni",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Allow two to three hours; fares not confirmed in this research.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The walled old town and lakefront are flat and walkable. ASF runs the city buses, the Brunate funicular climbs the hill in 7 minutes, and Navigazione Lago di Como ferries, hydrofoils and catamarans link the lake towns.",
+    "tickets": [
+      {
+        "name": "City bus ticket, Como municipality (75 minutes)",
+        "price": 1.5,
+        "currency": "EUR",
+        "notes": "Fares in force since 1 September 2025. The 90-minute 'area urbana' ticket (EUR 2) also covers Cernobbio and Chiasso.",
+        "verification": "verified",
+        "source": "https://www.asfautolinee.it/wp-content/uploads/2026/04/ASF_Carta_Mobilita_Urbana_2026.pdf"
+      },
+      {
+        "name": "City bus ticket bought on board",
+        "price": 2.5,
+        "currency": "EUR",
+        "notes": "Contactless bank cards are accepted on board at a flat fare; buying from the driver costs more.",
+        "verification": "verified",
+        "source": "https://www.asfautolinee.it/wp-content/uploads/2026/04/ASF_Carta_Mobilita_Urbana_2026.pdf"
+      },
+      {
+        "name": "City bus day ticket",
+        "price": 3.5,
+        "currency": "EUR",
+        "notes": "EUR 5 for the wider urban area.",
+        "verification": "verified",
+        "source": "https://www.asfautolinee.it/wp-content/uploads/2026/04/ASF_Carta_Mobilita_Urbana_2026.pdf"
+      },
+      {
+        "name": "Lake ferry single, Como to Bellagio (slow boat)",
+        "price": 12,
+        "currency": "EUR",
+        "notes": "Fares from 1 April 2026; price depends on distance. Hydrofoils and catamarans add EUR 5. A return costs double.",
+        "verification": "verified",
+        "source": "https://www.navigazionelaghi.it/biglietti-e-orari-lago-di-como/tariffe-lago-di-como/?arrivo=27&partenza=1"
+      },
+      {
+        "name": "Lake ferry day pass (unlimited hop-on, hop-off)",
+        "price": 27,
+        "currency": "EUR",
+        "notes": "Fast services need the EUR 5 supplement. A 6-day pass costs EUR 81.",
+        "verification": "verified",
+        "source": "https://www.navigazionelaghi.it/biglietti-e-orari-lago-di-como/tariffe-lago-di-como/?arrivo=27&partenza=1"
+      }
+    ],
+    "passes": [
+      "11-ride city carnet EUR 15",
+      "Weekly city pass EUR 13.50; monthly EUR 39 (needs a EUR 10 ASF photocard)",
+      "'Io viaggio ovunque in Lombardia' day pass EUR 18 from 1 September 2026: all trains and buses in Lombardy, but not the lake boats"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Arriva MyPay (ASF bus tickets)",
+      "Navigazione Laghi",
+      "Trenord",
+      "Trenitalia",
+      "Moovit"
+    ],
+    "rideshare": [
+      "Local taxis at San Giovanni station and Piazza Cavour"
+    ],
+    "bikes_scooters": "No large bike-share confirmed; e-bike and kayak rentals operate in the lake towns in season.",
+    "night_transport": "City line 1 runs until about 00:20 on winter weekdays; the funicular runs to about 10:30pm (later on some summer nights); the last ferries leave the lake towns in the early evening, so check the return before you go."
+  },
+  "neighborhoods": [
+    {
+      "name": "Città Murata (old town)",
+      "vibe": "Walled grid of lanes around the Duomo, cafes and shops",
+      "stay_here_if": "You want to walk everywhere, including the ferry pier"
+    },
+    {
+      "name": "Borgo Vico / Villa Olmo",
+      "vibe": "Lakeside villas and the long promenade west of the center",
+      "stay_here_if": "You want lake views and quiet evenings"
+    },
+    {
+      "name": "Near Como San Giovanni",
+      "vibe": "Practical streets by the main station and FlixBus stop",
+      "stay_here_if": "You arrive late or leave early by train or bus"
+    },
+    {
+      "name": "Bellagio",
+      "vibe": "The 'pearl of the lake' at the junction of its three arms",
+      "stay_here_if": "You want the classic postcard and can pay for it"
+    },
+    {
+      "name": "Menaggio",
+      "vibe": "West-shore town with ferry links in every direction",
+      "stay_here_if": "You want a cheaper central base for boats and hikes"
+    },
+    {
+      "name": "Varenna",
+      "vibe": "Tiny east-shore village with a train station to Milan",
+      "stay_here_if": "You want lake mornings and an easy rail exit"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Como Cathedral (Duomo)",
+      "category": "landmark",
+      "why": "Gothic-to-Renaissance cathedral with a marble facade and a domed crossing",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Brunate funicular and the Volta Lighthouse",
+      "category": "viewpoint",
+      "why": "Seven-minute ride up to a village with views over the lake and the Alps",
+      "price_note": "Paid; 2026 funicular fares not confirmed in this research",
+      "booking": "none",
+      "student_tip": "Walk down the old mule path instead of riding back."
+    },
+    {
+      "name": "Lakefront walk to Villa Olmo",
+      "category": "outdoors",
+      "why": "Promenade past the Tempio Voltiano and grand villas to a neoclassical villa with public gardens",
+      "price_note": "Walk and gardens free; exhibitions inside the villa are paid",
+      "booking": "none"
+    },
+    {
+      "name": "Tempio Voltiano",
+      "category": "museum",
+      "why": "Small museum to Alessandro Volta, inventor of the battery, born in Como",
+      "price_note": "Paid; price not confirmed",
+      "booking": "none"
+    },
+    {
+      "name": "Basilica di Sant'Abbondio",
+      "category": "history",
+      "why": "Romanesque church with twin bell towers and a frescoed apse",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Bellagio",
+      "category": "neighborhood",
+      "why": "Stepped lanes, lakefront cafes and the villa gardens at the tip of the promontory",
+      "price_note": "Free to wander; ferry from Como EUR 12 one way (slow boat), villa gardens paid",
+      "booking": "none",
+      "student_tip": "A EUR 27 day pass covers Bellagio, Varenna and Menaggio in one loop."
+    },
+    {
+      "name": "Villa Carlotta (Tremezzo)",
+      "category": "museum",
+      "why": "Neoclassical sculpture and terraced botanical gardens famous for spring azaleas",
+      "price_note": "Adults EUR 17.50; students 6-18 EUR 7; over-65s EUR 15. Open 10am to 7pm in season (last ticket 6pm).",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.villacarlotta.it/en/visit/"
+    },
+    {
+      "name": "Villa del Balbianello (Lenno)",
+      "category": "landmark",
+      "why": "Terraced villa on a wooded point, a film location for Star Wars and Casino Royale",
+      "price_note": "Paid (run by FAI); reached on foot or by water taxi",
+      "booking": "recommended"
+    },
+    {
+      "name": "Varenna",
+      "category": "neighborhood",
+      "why": "Colorful village with the Villa Monastero gardens and the lakeside Passeggiata degli Innamorati",
+      "price_note": "Free to wander; villa gardens paid",
+      "booking": "none"
+    },
+    {
+      "name": "Greenway del Lago di Como",
+      "category": "outdoors",
+      "why": "Easy signed walk along the west shore through villages and olive groves, with buses and boats at each end",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "The lakefront promenade from Piazza Cavour to Villa Olmo",
+    "The Duomo and Sant'Abbondio are free",
+    "Walk up to Brunate on the mule path and take in the view",
+    "The Greenway walk on the west shore",
+    "A picnic on the Villa Olmo lawns",
+    "Aperitivo with free snacks in the old town"
+  ],
+  "student_discounts": [
+    "Villa Carlotta student ticket EUR 7 for ages 6-18; university students should ask",
+    "Reduced lake ferry fares (EUR 9.60 single on the operator's fare tool) for eligible categories",
+    "ASF annual city bus pass for under-26s (EUR 313; EUR 260 for Como students)"
+  ],
+  "hidden_gems": [
+    "Orrido di Nesso, a waterfall gorge in a lakeside village",
+    "Torno, a quiet village a short boat ride from Como",
+    "Castello Baradello, a medieval tower on the hill above town",
+    "Faro Voltiano lighthouse above Brunate",
+    "The Sentiero del Viandante walking path on the east shore",
+    "Como's silk heritage in the Silk Museum"
+  ],
+  "day_trips": [
+    {
+      "name": "Bellagio",
+      "minutes": 45,
+      "mode": "hydrofoil (slow boat about 2 hours)",
+      "why": "The lake's most famous village"
+    },
+    {
+      "name": "Varenna and Menaggio",
+      "minutes": 120,
+      "mode": "ferry loop",
+      "why": "Hop between villages on a day pass"
+    },
+    {
+      "name": "Lugano (Switzerland)",
+      "minutes": 35,
+      "mode": "train",
+      "why": "A second lake, Swiss lakeside promenade and Monte Brè"
+    },
+    {
+      "name": "Milan",
+      "minutes": 50,
+      "mode": "regional train",
+      "why": "The Duomo, The Last Supper and Navigli nightlife"
+    },
+    {
+      "name": "Bergamo",
+      "minutes": 120,
+      "mode": "train via Milan",
+      "why": "Hilltop upper town inside Venetian walls"
+    },
+    {
+      "name": "Brunate",
+      "minutes": 7,
+      "mode": "funicular",
+      "why": "Views and hiking trails right above town"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "milan",
+    "lucerne",
+    "zurich",
+    "verona",
+    "venice",
+    "turin",
+    "cinque-terre"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Risotto con pesce persico (risotto topped with butter-fried lake perch)",
+      "Missoltini: sun-dried lake shad with polenta",
+      "Polenta uncia, polenta baked with butter and cheese",
+      "Miascia, a bread-and-fruit cake",
+      "Cassoeula, a pork and cabbage stew in winter",
+      "Aperitivo with a spritz on the lakefront"
+    ],
+    "cheap_eats": [
+      "Pizza al taglio and focaccia shops in the old town",
+      "Aperitivo buffets",
+      "Supermarket picnic on the lakefront",
+      "Piadina and panini bars"
+    ],
+    "coffee": [
+      "Espresso at the bar, the cheapest coffee in town",
+      "Historic cafes on Piazza Duomo and Piazza Cavour, at lakefront prices"
+    ],
+    "markets": [
+      "Mercato coperto (covered food market) in the city",
+      "Weekly street markets in the lake towns"
+    ],
+    "typical_prices": {
+      "coffee": 1.3,
+      "beer": 6,
+      "cheap_meal": 12,
+      "sit_down_meal": 35,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Old town (around Piazza San Fedele and the Duomo)",
+        "vibe": "Wine bars and aperitivo spots; quiet after midnight"
+      },
+      {
+        "name": "Lakefront by Piazza Cavour",
+        "vibe": "Terraces and evening strolls"
+      },
+      {
+        "name": "Cernobbio in summer",
+        "vibe": "Seasonal lake clubs and bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Teatro Sociale di Como",
+        "type": "opera house",
+        "note": "Historic theater with an opera, dance and concert season and an Under30 program"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Only the Teatro Sociale was confirmed in this research; for clubs, most students go to Milan.",
+    "typical_hours": "Aperitivo 6-9pm; bars close around midnight to 1am.",
+    "dress_code_note": "Smart-casual; Como is a dressy town.",
+    "student_nights": "Few; students head to Milan for big nights out."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "No citywide street-drinking ban confirmed; summer ordinances in Italian towns often restrict glass and late takeaway sales.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Villa gardens reopen; azaleas and rhododendrons at Villa Carlotta"
+    ],
+    "Jun": [
+      "Sagra di San Giovanni on Isola Comacina, with fireworks over the lake (late June)"
+    ],
+    "Aug": [
+      "Ferragosto fireworks in lake towns (15 August)"
+    ],
+    "Sep": [
+      "Palio del Baradello, a medieval pageant"
+    ],
+    "Nov": [
+      "Teatro Sociale's 'Turandot delle stelle' videomapping show (28-30 November 2026)",
+      "Città dei Balocchi Christmas festival begins"
+    ],
+    "Dec": [
+      "Città dei Balocchi lights and Christmas market"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates). Teatro Sociale dates from its site.",
+  "events_sources": [
+    "https://www.teatrosocialecomo.it/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak crowds, long ferry queues and top hotel prices"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Many villas and gardens close and ferries run a reduced winter timetable"
+      }
+    ],
+    "weather_summary": "Mild lake climate: warm summers with afternoon storms, cool damp winters, and fog some days."
+  },
+  "costs": {
+    "hostel_bed": [
+      35,
+      60
+    ],
+    "budget_hotel": [
+      90,
+      160
+    ],
+    "mid_hotel": [
+      160,
+      280
+    ],
+    "daily_budget": 85,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hostels EUR 2, campsites EUR 2, 1-star EUR 2, 2-star EUR 3, 3-star EUR 4, 4-star EUR 5, 5-star EUR 5; short-term rentals EUR 3.",
+      "verification": "verified",
+      "source": "https://www.ilgiorno.it/como/cronaca/como-stangata-sui-turisti-triplicata-la-tassa-di-soggiorno-ma-non-per-chi-alloggia-nei-cinque-stelle-ba8fd023"
+    }
+  },
+  "safety": {
+    "overall": "Very safe; the main risks are pickpockets in summer crowds and on packed boats.",
+    "pickpocket_hotspots": [
+      "Ferry piers at Como, Bellagio and Varenna",
+      "Crowded ferries and the funicular queue",
+      "Como San Giovanni station"
+    ],
+    "scams": [
+      "Private boat 'taxis' quoting inflated prices; agree the fare first",
+      "Unofficial parking attendants"
+    ],
+    "areas_caution_night": [
+      "Station areas are quiet late at night; walk with others"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted, including contactless on city buses; carry a little cash for small cafes and boat kiosks.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type F/L",
+    "closures": "Many villas and gardens close from November to March; some museums close on Mondays; ferries thin out in winter.",
+    "lgbtq": "Friendly; more low-key than Milan.",
+    "accessibility": "The city center is flat; lake villages are steep with many steps, and not all ferries and piers are step-free."
+  },
+  "etiquette": [
+    "Let people off the ferry before you board, and queue at the pier",
+    "Keep voices down in villa gardens and churches",
+    "Don't fly drones over villas or crowds without permission",
+    "Order coffee standing at the bar to pay less"
+  ],
+  "rules_and_fines_2026": [
+    "Riding an ASF bus without a valid ticket is fined 30 to 100 times the single fare",
+    "No eating or drinking on city buses",
+    "Swim only at lidos and marked beaches; the lake is busy with boats",
+    "The walled old town is a limited-traffic zone with camera fines for cars"
+  ],
+  "whats_new_2026": [
+    "New lake ferry fares from 1 April 2026: EUR 27 day pass, EUR 5 fast-boat supplement",
+    "Trenord fares rose 3.88% from 1 September 2026; Malpensa Express fares frozen until September 2027",
+    "Contactless bank cards accepted on board Como city buses at a flat fare"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "lakes",
+      "scenery",
+      "villas",
+      "hiking",
+      "boat-trips",
+      "day-trips"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Easy day trip from Milan; stay 2-3 nights to do the ferry loop. Winter cuts villa openings and boat service; summer brings crowds and high prices."
+  },
+  "sources": [
+    {
+      "label": "CO.MO. Fun&Bus / ASF Carta della Mobilità 2026 (Como city bus fares)",
+      "url": "https://www.asfautolinee.it/wp-content/uploads/2026/04/ASF_Carta_Mobilita_Urbana_2026.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Navigazione Lago di Como fares (from 1 April 2026)",
+      "url": "https://www.navigazionelaghi.it/biglietti-e-orari-lago-di-como/tariffe-lago-di-como/?arrivo=27&partenza=1",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "FlixBus: Milan Malpensa Airport to Como",
+      "url": "https://www.flixbus.it/tratte-autobus/milano-malpensa-aeroporto-como",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Trainline: Malpensa Airport to Como San Giovanni",
+      "url": "https://www.thetrainline.com/train-times/milan-malpensa-airport-to-como-san-giovanni",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Villa Carlotta: visit, prices and hours",
+      "url": "https://www.villacarlotta.it/en/visit/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Il Giorno: Como tourist tax rates from 1 January 2024",
+      "url": "https://www.ilgiorno.it/como/cronaca/como-stangata-sui-turisti-triplicata-la-tassa-di-soggiorno-ma-non-per-chi-alloggia-nei-cinque-stelle-ba8fd023",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Il Giorno: Trenord fares from 1 September 2026",
+      "url": "https://www.ilgiorno.it/cronaca/trenord-prezzi-1-settembre-hcc2gx05",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Teatro Sociale di Como",
+      "url": "https://www.teatrosocialecomo.it/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: rates are the ones set from 1 January 2024 (Il Giorno); no later change found, and no night cap confirmed. Lake towns such as Bellagio set their own rates",
+      "Malpensa to Como train fare (Trenord site blocked automated access)",
+      "Linate and Bergamo transfer fares and times",
+      "Brunate funicular fare and hours (ATM has run it since July 2025)",
+      "Tempio Voltiano and Villa del Balbianello prices and seasons",
+      "Which categories get the reduced lake ferry fare",
+      "That the EUR 12 single fare read from the operator's fare tool (stops 1 to 27) is the Como-Bellagio fare",
+      "Night bus and last ferry times",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

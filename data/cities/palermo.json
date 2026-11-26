@@ -1,0 +1,611 @@
+{
+  "id": "palermo",
+  "name": "Palermo",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 38.1157,
+  "lng": 13.3615,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian",
+    "Sicilian"
+  ],
+  "tagline": "Sicily's loud, layered capital: Arab-Norman mosaics, open-air markets and the best street food in Italy, at southern prices.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Università degli Studi di Palermo (UniPa)"
+    ],
+    "note": "Few US programs are based here, but UniPa hosts a large Erasmus crowd, and Palermo is a popular long-weekend trip for students based in Rome or Florence."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "PMO",
+        "name": "Palermo Falcone Borsellino (Punta Raisi)",
+        "km_to_center": 35
+      },
+      {
+        "iata": "TPS",
+        "name": "Trapani Birgi (some budget flights)",
+        "km_to_center": 100
+      }
+    ],
+    "main_rail_stations": [
+      "Palermo Centrale",
+      "Palermo Notarbartolo (airport trains stop here too)"
+    ],
+    "intercity_bus": "Regional coaches (SAIS, AST, Segesta, Cuffaro) leave from the streets beside Palermo Centrale; overnight ferries run from the port to Naples, Genoa and other mainland ports."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "PMO",
+      "mode": "bus",
+      "route": "Prestia e Comandè airport bus",
+      "to": "Piazza Politeama and Stazione Centrale",
+      "minutes": 50,
+      "price": 6,
+      "currency": "EUR",
+      "notes": "EUR 6 online or in the app, EUR 6.50 on board. Every 30 minutes from the airport, all year. The operator says the last bus leaves the airport at 01:35; a 2026 travel guide gives 01:05, so check on the day. After 11pm, buy on board.",
+      "verification": "verified",
+      "sources": [
+        "https://bluekeys.it/blog/prestia-e-comande-palermo-airport-bus",
+        "https://www.prestiaecomande.it/",
+        "https://www.prestiaecomande.it/biglietti-e-abbonamenti/"
+      ]
+    },
+    {
+      "from_iata": "PMO",
+      "mode": "train",
+      "route": "Trenitalia regional train (airport link)",
+      "to": "Palermo Notarbartolo, continuing to Palermo Centrale",
+      "minutes": 35,
+      "price": 6.8,
+      "currency": "EUR",
+      "notes": "EUR 6.80 adult. Two trains an hour, one an hour at some times. The fastest trains reach Notarbartolo in a little over half an hour; Centrale takes longer. Weekday last train from the airport 00:20, first 05:18. Tap&Tap contactless and the Trenitalia app both work.",
+      "verification": "verified",
+      "source": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/collegamenti-con-aeroporto-falcone-e-borsellino.html"
+    },
+    {
+      "from_iata": "PMO",
+      "mode": "taxi",
+      "route": "Taxi rank outside arrivals",
+      "to": "City center",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Fare not confirmed in this research; agree on the price or check the meter before you set off, and share a cab if you can.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "TPS",
+      "mode": "bus",
+      "route": "Coach from Trapani airport",
+      "to": "Palermo",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Coaches run from Trapani airport to Palermo around flight times, but the operator, fare and timetable were not confirmed in this research. Check before booking a cheap Trapani flight.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The historic center is walkable along Via Maqueda and Corso Vittorio Emanuele. AMAT runs the city buses and the tram lines on the edges; Trenitalia's urban rail line links Centrale, Notarbartolo and the airport.",
+    "tickets": [
+      {
+        "name": "AMAT single ticket (bus and tram, 90 minutes)",
+        "price": 1.4,
+        "currency": "EUR",
+        "notes": "Unchanged under AMAT's 2026-2028 plan. Passengers caught without a ticket now have to buy a special EUR 1.80 ticket, on top of any fine.",
+        "verification": "verified",
+        "source": "https://www.balarm.it/news/stangata-per-chi-non-fa-il-biglietto-che-sul-bus-ora-costa-di-piu-il-nuovo-piano-di-amat-169427"
+      },
+      {
+        "name": "AMAT day ticket",
+        "price": 3.5,
+        "currency": "EUR",
+        "notes": "Price from a 2023 guide; not reconfirmed for 2026.",
+        "verification": "knowledge",
+        "source": "https://www.visititaly.eu/it/luoghi-e-itinerari/come-muoversi-a-palermo-con-i-mezzi-pubblici-guida-aggiornata"
+      }
+    ],
+    "passes": [
+      "20-ride AMAT carnet (EUR 23.50 in a 2023 guide; check the current price)",
+      "Palermo Culture Pass, EUR 25.60 for 7 days: Palazzo Steri, Museo Salinas, the Botanical Garden and Palazzo Riso"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "AMAT Palermo",
+      "Prestia e Comandè",
+      "Trenitalia",
+      "Moovit",
+      "itTaxi"
+    ],
+    "rideshare": [
+      "itTaxi",
+      "FREENOW (limited)"
+    ],
+    "bikes_scooters": "BiciPa bike share and Dott e-scooters and bikes; traffic is chaotic, so ride with care.",
+    "night_transport": "AMAT night lines run from about 11pm to 5:30am (per a 2023 guide); the airport bus runs until about 1:30am. Otherwise walk in groups or take a taxi."
+  },
+  "neighborhoods": [
+    {
+      "name": "Kalsa",
+      "vibe": "Old Arab quarter by the sea: palazzi, Piazza Magione, bars on Via Alloro",
+      "stay_here_if": "You want character and evening drinks within walking distance"
+    },
+    {
+      "name": "La Loggia / Vucciria",
+      "vibe": "Narrow lanes around the old Vucciria market; loud late-night street drinking",
+      "stay_here_if": "You want to be in the middle of the nightlife"
+    },
+    {
+      "name": "Albergheria / Ballarò",
+      "vibe": "The city's liveliest daily market, multicultural and gritty",
+      "stay_here_if": "You want the cheapest beds and street food on the doorstep"
+    },
+    {
+      "name": "Politeama / Libertà",
+      "vibe": "19th-century boulevards, shops, the airport bus stop",
+      "stay_here_if": "You want calmer streets and easy airport transfers"
+    },
+    {
+      "name": "Il Capo",
+      "vibe": "Market quarter behind the Teatro Massimo",
+      "stay_here_if": "You want central and local on a budget"
+    },
+    {
+      "name": "Mondello",
+      "vibe": "Beach suburb with a Liberty-style seafront",
+      "stay_here_if": "You come in summer for the sea and don't mind the bus ride"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Palazzo dei Normanni & Cappella Palatina",
+      "category": "landmark",
+      "why": "Royal palace with the Palatine Chapel's gold Byzantine mosaics, the high point of Arab-Norman Palermo",
+      "price_note": "EUR 19 for palace and chapel; EUR 15.50 or 19 for the chapel route depending on the day (city list, November 2025). Palace rooms not open on Tuesdays and Wednesdays.",
+      "booking": "recommended",
+      "student_tip": "Book a timed ticket online and go at 8:30 opening; shoulders and knees must be covered in the chapel.",
+      "verification": "verified",
+      "source": "https://turismo.comune.palermo.it/js/server/uploads/new/_17112025093804.pdf"
+    },
+    {
+      "name": "Palermo Cathedral",
+      "category": "landmark",
+      "why": "Norman cathedral rebuilt over centuries; walk the rooftops for views over the old town",
+      "price_note": "Church free; the monumental area (treasury, crypt, royal tombs, roofs) costs EUR 1 to 18 depending on the combination",
+      "booking": "none",
+      "student_tip": "The roof walk is the best value part.",
+      "verification": "verified",
+      "source": "https://turismo.comune.palermo.it/js/server/uploads/new/_17112025093804.pdf"
+    },
+    {
+      "name": "Teatro Massimo",
+      "category": "culture",
+      "why": "Italy's largest opera house, with guided tours of the auditorium and royal box",
+      "price_note": "Guided tour EUR 12; daily 9:30am to 6pm (last entry 5:20pm). A EUR 17 combined ticket adds Palazzo Butera (valid 3 days).",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://turismo.comune.palermo.it/js/server/uploads/new/_17112025093804.pdf"
+    },
+    {
+      "name": "Ballarò and Vucciria markets",
+      "category": "food",
+      "why": "Shouting vendors, fish, fried snacks and the city's daily life",
+      "price_note": "Free to wander; street food from a couple of euros",
+      "booking": "none",
+      "student_tip": "Go in the morning for Ballarò; Vucciria comes alive at night."
+    },
+    {
+      "name": "Quattro Canti & Fontana Pretoria",
+      "category": "landmark",
+      "why": "Baroque crossroads at the heart of the old town and a fountain crowded with nude statues",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "La Martorana & San Cataldo",
+      "category": "landmark",
+      "why": "Two neighboring medieval churches: one glittering with mosaics, one with red Arab-style domes",
+      "price_note": "Martorana EUR 2, San Cataldo EUR 2.50 (EUR 1 less with the Circuito del Sacro ticket); Martorana opens mornings only",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://turismo.comune.palermo.it/js/server/uploads/new/_17112025093804.pdf"
+    },
+    {
+      "name": "Capuchin Catacombs",
+      "category": "unique",
+      "why": "Corridors of mummified bodies dressed in their best clothes; unsettling and unforgettable",
+      "price_note": "EUR 5; daily 9am to 12:30pm and 3 to 5:30pm",
+      "booking": "none",
+      "student_tip": "No photos inside; take a bus or taxi, it's outside the old town.",
+      "verification": "verified",
+      "source": "https://turismo.comune.palermo.it/js/server/uploads/new/_17112025093804.pdf"
+    },
+    {
+      "name": "Galleria Regionale di Palazzo Abatellis",
+      "category": "museum",
+      "why": "Sicilian art in a Gothic palace, including the huge Triumph of Death fresco",
+      "price_note": "EUR 10; free on the first Sunday of the month; closed Mondays",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://turismo.comune.palermo.it/js/server/uploads/new/_17112025093804.pdf"
+    },
+    {
+      "name": "Monreale Cathedral & Cloister",
+      "category": "landmark",
+      "why": "Hilltop cathedral covered in golden mosaics, with a cloister of carved twin columns",
+      "price_note": "Cathedral free; cloister EUR 8, free on the first Sunday of the month",
+      "booking": "none",
+      "student_tip": "Check cathedral hours: Sunday visits are afternoon only.",
+      "verification": "verified",
+      "source": "https://turismo.comune.palermo.it/js/server/uploads/new/_17112025093804.pdf"
+    },
+    {
+      "name": "Museo Archeologico Salinas",
+      "category": "museum",
+      "why": "Sicily's main archaeology museum, with the temple sculptures from Selinunte",
+      "price_note": "EUR 8; free on the first Sunday of the month; closed Mondays. Included in the EUR 25.60 Palermo Culture Pass.",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://turismo.comune.palermo.it/js/server/uploads/new/_17112025093804.pdf"
+    },
+    {
+      "name": "Mondello beach",
+      "category": "outdoors",
+      "why": "White sand and turquoise water under Monte Pellegrino",
+      "price_note": "Free public stretches; paid beach clubs",
+      "booking": "none",
+      "student_tip": "Bus 806 from the center; go early on summer weekends."
+    }
+  ],
+  "free_and_cheap": [
+    "First Sunday of the month: free entry at regional sites such as Palazzo Abatellis, the Zisa, Museo Salinas, the Monreale cloister and San Giovanni degli Eremiti",
+    "Monreale Cathedral is free",
+    "Walk the Foro Italico seafront and Via Maqueda's pedestrian stretch",
+    "Climb Monte Pellegrino to the free Santuario di Santa Rosalia",
+    "Ponte dell'Ammiraglio, a Norman bridge you can visit any time for free",
+    "Street-food lunch at a market for under EUR 10"
+  ],
+  "student_discounts": [
+    "Palermo Culture Pass, EUR 25.60 for 7 days across four sites",
+    "Reduced tickets at some sites for EU citizens aged 18-25; non-EU students usually pay full price, but always ask",
+    "First-Sunday free entry at regional museums"
+  ],
+  "hidden_gems": [
+    "Oratorio di Santa Cita and Oratorio del Rosario, white stucco work by Serpotta (joint ticket EUR 6)",
+    "Castello della Zisa, an Arab-Norman summer palace",
+    "Orto Botanico, one of Italy's great botanical gardens",
+    "Palazzo Butera, a restored seafront palace with contemporary art",
+    "Casina Cinese in the Parco della Favorita",
+    "San Giovanni degli Eremiti, red domes and a quiet cloister"
+  ],
+  "day_trips": [
+    {
+      "name": "Monreale",
+      "minutes": 40,
+      "mode": "city bus",
+      "why": "Golden mosaics and a view over the Conca d'Oro"
+    },
+    {
+      "name": "Cefalù",
+      "minutes": 60,
+      "mode": "regional train",
+      "why": "Seaside old town, Norman cathedral and a beach"
+    },
+    {
+      "name": "Mondello",
+      "minutes": 40,
+      "mode": "bus 806",
+      "why": "The city beach"
+    },
+    {
+      "name": "Segesta",
+      "minutes": 75,
+      "mode": "coach or tour",
+      "why": "A lone Doric temple in open countryside"
+    },
+    {
+      "name": "Erice & Trapani",
+      "minutes": 120,
+      "mode": "coach",
+      "why": "Medieval hilltop town, salt pans and almond pastries"
+    },
+    {
+      "name": "Agrigento (Valley of the Temples)",
+      "minutes": 120,
+      "mode": "coach or train",
+      "why": "Greek temples on a ridge above the sea; long but worth it"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "naples",
+    "valletta",
+    "sorrento",
+    "rome",
+    "florence"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Arancina (the Palermo spelling): fried rice ball with ragù or butter and ham",
+      "Pane e panelle: chickpea fritters in a sesame bun",
+      "Pani ca' meusa (spleen sandwich), once",
+      "Sfincione: thick Palermo pizza with onion and breadcrumbs",
+      "Pasta con le sarde",
+      "Cannoli and cassata",
+      "Granita with a brioche for breakfast in summer",
+      "Caponata"
+    ],
+    "cheap_eats": [
+      "Market friggitorie for panelle and crocchè",
+      "Arancina counters all over town",
+      "Sfincione from street carts",
+      "Pizzerias in Ballarò and Il Capo"
+    ],
+    "coffee": [
+      "Espresso standing at the bar is the cheap way",
+      "Pasticcerie for cannoli and granita"
+    ],
+    "markets": [
+      "Ballarò",
+      "Il Capo",
+      "Vucciria",
+      "Borgo Vecchio"
+    ],
+    "typical_prices": {
+      "coffee": 1.2,
+      "beer": 4,
+      "cheap_meal": 8,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Vucciria",
+        "vibe": "Cheap beers from hole-in-the-wall bars, grills in the street, very loud"
+      },
+      {
+        "name": "Kalsa and Piazza Magione",
+        "vibe": "Wine bars and cocktail spots in old palazzi"
+      },
+      {
+        "name": "Via Maqueda and Piazza Bellini",
+        "vibe": "Pedestrian strip with bars and late gelato"
+      },
+      {
+        "name": "Mondello (summer)",
+        "vibe": "Beach bars and seasonal clubs"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Teatro Massimo",
+        "type": "opera house",
+        "note": "Opera, ballet and concerts in one of Europe's largest theaters; worth one dressed-up night"
+      }
+    ],
+    "venues_note": "Bars and clubs change often; verify each venue is open before display. Only the Teatro Massimo was confirmed in this research.",
+    "typical_hours": "Bars until 1-2am; clubs to about 4am. In summer 2026 a city ordinance banned takeaway alcohol sales from 1am to 7am.",
+    "dress_code_note": "Casual for street bars; smart-casual for clubs and the opera.",
+    "student_nights": "Erasmus groups run weekly bar nights during term; ask at UniPa or in student hostels."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "A 30-day anti-movida ordinance from July 2026 banned takeaway alcohol sales and drinking in public spaces (outside licensed bar terraces) from 1am to 7am, and closed food minimarkets from 10pm (8pm on part of Via Maqueda). Similar rules tend to return each summer.",
+    "verification": "verified",
+    "source": "https://www.balarm.it/news/movida-a-palermo-stretta-su-alcolici-e-minimarket-in-centro-ecco-le-nuove-regole-167785"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Holy Week processions (Easter)"
+    ],
+    "Jun": [
+      "Palermo Pride"
+    ],
+    "Jul": [
+      "Festino di Santa Rosalia, the city's patron-saint festival with a parade and fireworks (14-15 July)"
+    ],
+    "Aug": [
+      "Ferragosto beach day and closures (15 August)"
+    ],
+    "Sep": [
+      "Night pilgrimage on foot up Monte Pellegrino to Santa Rosalia's shrine (3-4 September)"
+    ],
+    "Nov": [
+      "Festa dei Morti: marzipan fruit and sweets for the dead (2 November)"
+    ],
+    "Dec": [
+      "Santa Lucia: no bread or pasta, only arancine and cuccìa (13 December)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Very hot, with scirocco winds; beaches packed and many locals away in August"
+      }
+    ],
+    "weather_summary": "Mild, short winters and long hot summers; swimmable from June to October."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      40
+    ],
+    "budget_hotel": [
+      60,
+      110
+    ],
+    "mid_hotel": [
+      100,
+      170
+    ],
+    "daily_budget": 50,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hostels EUR 4, 1-star EUR 3, 2-star EUR 3.50, 3-star EUR 4, 4-star EUR 4.50, 5-star EUR 5; short-term rentals EUR 4, campsites EUR 4. Charged for up to 4 consecutive nights.",
+      "verification": "verified",
+      "source": "https://www.holidu.it/magazine/tassa-di-soggiorno-palermo-tariffe-attuali-e-come-pagarla"
+    }
+  },
+  "safety": {
+    "overall": "Generally safe for visitors, with more petty crime than northern Italian cities: bag snatching and pickpocketing in crowds.",
+    "pickpocket_hotspots": [
+      "Stazione Centrale and the airport bus stop",
+      "Ballarò and Vucciria markets",
+      "Via Maqueda crowds in the evening",
+      "Bus 806 to Mondello in summer"
+    ],
+    "scams": [
+      "Bracelet or 'charity' petition approaches",
+      "Market stalls quoting tourist prices for seafood; ask the price per portion first",
+      "Unlicensed taxis at the station"
+    ],
+    "areas_caution_night": [
+      "Empty back lanes of the old town after the bars close; stick to lit main streets",
+      "Around Stazione Centrale late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Carry cash for markets, street food and small bars; cards work in most restaurants and shops.",
+    "tap_water": "Generally safe, but taste varies by building; many locals drink bottled water.",
+    "plug": "Type F/L",
+    "closures": "Regional museums close on Mondays; the Palazzo Reale rooms are closed on Tuesdays and Wednesdays; small shops close for a long lunch.",
+    "lgbtq": "Friendly; Palermo Pride is one of the larger Prides in southern Italy.",
+    "accessibility": "Hard: uneven paving, cobbles, scooters on sidewalks and few step-free buses in the old town."
+  },
+  "etiquette": [
+    "Cover shoulders and knees in churches, including the Cappella Palatina",
+    "Ask before photographing market vendors",
+    "Order coffee at the bar to pay the counter price",
+    "Don't refuse food offered at a market stall too bluntly; a smile and a 'grazie, dopo' works"
+  ],
+  "rules_and_fines_2026": [
+    "Summer 2026 movida ordinance: no takeaway alcohol sales and no drinking in public spaces outside licensed terraces from 1am to 7am",
+    "Riding an AMAT bus without a ticket now means buying a EUR 1.80 special ticket from inspectors, plus a fine",
+    "Validate paper regional train tickets before boarding",
+    "Buying counterfeit goods from street vendors can be fined"
+  ],
+  "whats_new_2026": [
+    "AMAT's 2026-2028 plan keeps the ordinary bus and tram ticket at EUR 1.40 but adds a EUR 1.80 ticket for fare dodgers",
+    "A 30-day anti-movida ordinance from July 2026 restricted night alcohol sales and minimarket hours in the center",
+    "City-tax rates set from 1 July 2025 run up to EUR 5 a night in 5-star hotels"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "street-food",
+      "history",
+      "architecture",
+      "beaches",
+      "markets",
+      "budget"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Cheap, warm base for western Sicily; pair with Cefalù and Monreale. Penalize July-August heat."
+  },
+  "sources": [
+    {
+      "label": "Comune di Palermo tourism office: opening hours and prices of main sights (November 2025)",
+      "url": "https://turismo.comune.palermo.it/js/server/uploads/new/_17112025093804.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Trenitalia: trains to Palermo airport",
+      "url": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/collegamenti-con-aeroporto-falcone-e-borsellino.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bluekeys: Prestia e Comandè airport bus times and fares (2026)",
+      "url": "https://bluekeys.it/blog/prestia-e-comande-palermo-airport-bus",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Prestia e Comandè home page",
+      "url": "https://www.prestiaecomande.it/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Prestia e Comandè tickets",
+      "url": "https://www.prestiaecomande.it/biglietti-e-abbonamenti/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Balarm: AMAT plan, fares and fare-dodger ticket (September 2026)",
+      "url": "https://www.balarm.it/news/stangata-per-chi-non-fa-il-biglietto-che-sul-bus-ora-costa-di-piu-il-nuovo-piano-di-amat-169427",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Balarm: Palermo movida ordinance (July 2026)",
+      "url": "https://www.balarm.it/news/movida-a-palermo-stretta-su-alcolici-e-minimarket-in-centro-ecco-le-nuove-regole-167785",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "VisitItaly: getting around Palermo by public transport (2023)",
+      "url": "https://www.visititaly.eu/it/luoghi-e-itinerari/come-muoversi-a-palermo-con-i-mezzi-pubblici-guida-aggiornata",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Holidu: Palermo tourist tax 2026",
+      "url": "https://www.holidu.it/magazine/tassa-di-soggiorno-palermo-tariffe-attuali-e-come-pagarla",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Chekin: Palermo tourist tax (conflicting, lower rates)",
+      "url": "https://chekin.com/it/blog/tassa-di-soggiorno-palermo/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: Holidu gives the July 2025 rates used here (EUR 3-5 by category, first 4 nights); Chekin (May 2026) lists lower, older-looking rates (hostels EUR 1.50). Confirm on the Comune di Palermo site",
+      "Sight prices come from the city's November 2025 list; recheck for 2026",
+      "Airport bus last departure (01:35 per the operator, 01:05 per a guide)",
+      "Airport taxi fare",
+      "Trapani airport coach to Palermo",
+      "AMAT day ticket and carnet prices (2023 figures)",
+      "Contactless on AMAT buses (confirmed only on Trenitalia trains)",
+      "Night bus hours",
+      "Reduced-ticket rules for under-26s at regional sites",
+      "Whether the movida ordinance returns in 2027",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

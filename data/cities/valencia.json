@@ -1,0 +1,599 @@
+{
+  "id": "valencia",
+  "name": "Valencia",
+  "country_code": "ES",
+  "region": "Southern Europe",
+  "lat": 39.4699,
+  "lng": -0.3763,
+  "timezone": "Europe/Madrid",
+  "currency": "EUR",
+  "languages": [
+    "Spanish",
+    "Valencian"
+  ],
+  "tagline": "Spain's third city: paella's home town, a 9 km park in an old riverbed, city beaches and Fallas, at a fraction of Barcelona's prices.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universitat de València",
+      "Universitat Politècnica de València (UPV)",
+      "Universidad Católica de Valencia",
+      "Universidad CEU Cardenal Herrera"
+    ],
+    "note": "One of Spain's biggest Erasmus cities, with a growing number of US provider programs; cheaper and more relaxed than Barcelona or Madrid."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "VLC",
+        "name": "Valencia (Manises)",
+        "km_to_center": 8
+      },
+      {
+        "iata": "ALC",
+        "name": "Alicante-Elche (more budget flights)",
+        "km_to_center": 170
+      }
+    ],
+    "main_rail_stations": [
+      "València Joaquín Sorolla (AVE high-speed to Madrid)",
+      "València Estació del Nord (regional and Cercanías trains)"
+    ],
+    "intercity_bus": "Alsa and other coaches use the Estación de Autobuses on Avenida Menéndez Pidal, across the Turia from the old town."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "VLC",
+      "mode": "metro",
+      "route": "Metrovalencia line 3 or 5",
+      "to": "Xàtiva / Colón / Àngel Guimerà (city center)",
+      "minutes": 20,
+      "price": 4.8,
+      "currency": "EUR",
+      "notes": "Zones A + B+ single EUR 4.80, plus a reusable card (EUR 1.10 cardboard or EUR 2.20 plastic) on your first trip. Trains every 15-20 minutes; metro runs about 4am-11:30pm on weekdays and 5am-12:30am at weekends. Buy at station machines by card. The Valencia Tourist Card includes the airport.",
+      "verification": "verified",
+      "source": "https://www.visitvalencia.com/en/plan-your-trip-to-valencia/getting-around/metro-in-valencia"
+    },
+    {
+      "from_iata": "VLC",
+      "mode": "bus",
+      "route": "Metrobus line 150",
+      "to": "City center",
+      "minutes": 45,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Every 20-30 minutes, about 6:20am-10:35pm Monday to Saturday and 7:35am-10:15pm on Sundays, with a reduced night service; stops at T1 level 0 by arrivals. Fare not confirmed in this research.",
+      "verification": "knowledge",
+      "source": "https://www.visitvalencia.com/planifica-tu-viaje-a-valencia/como-moverse/autobuses"
+    },
+    {
+      "from_iata": "VLC",
+      "mode": "taxi",
+      "route": "Taxi rank outside arrivals",
+      "to": "City center",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Metered; fare not confirmed in this research. Uber and Cabify also serve the airport.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "ALC",
+      "mode": "bus",
+      "route": "Direct coach from Alicante airport",
+      "to": "Valencia bus station",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Direct coaches run between Alicante airport and Valencia; operator, fare and journey time not confirmed in this research.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Flat and compact: walk or cycle the old town and the Turia gardens. EMT buses cover the city and beaches; Metrovalencia metro and tram lines reach the airport, the port and the beach.",
+    "tickets": [
+      {
+        "name": "EMT bus single (EMTicket)",
+        "price": 2,
+        "currency": "EUR",
+        "notes": "Bought on board; one trip, no transfers. Regular riders save a lot with the Bonobús or MovimEMT.",
+        "verification": "verified",
+        "source": "https://www.visitvalencia.com/planifica-tu-viaje-a-valencia/como-moverse/autobuses"
+      },
+      {
+        "name": "EMT Bonobús (10 trips)",
+        "price": 5.1,
+        "currency": "EUR",
+        "notes": "Standard price EUR 8.50; the city's 40% discount brings it to EUR 5.10 and was extended through the first half of 2026. Check whether it still applies.",
+        "verification": "verified",
+        "sources": [
+          "https://www.valencia.es/cas/actualidad/-/content/tarifas-emt",
+          "https://www.valencia.es/cas/actualidad/-/content/mantenimiento-tarifas-emt-primer-semestre-2026"
+        ]
+      },
+      {
+        "name": "Metro single, zone A",
+        "price": 1.5,
+        "currency": "EUR",
+        "notes": "Zones A and B together EUR 2.80; needs the EUR 1.10 card.",
+        "verification": "verified",
+        "source": "https://www.visitvalencia.com/en/plan-your-trip-to-valencia/getting-around/metro-in-valencia"
+      }
+    ],
+    "passes": [
+      "EMT Jove: unlimited EMT buses for under-30s, EUR 12.50 a month (confirmed for the first half of 2026)",
+      "Valencia Tourist Card, 24, 48 or 72 hours: metro (including the airport), tram, EMT and Renfe suburban trains, plus museum discounts",
+      "SUMA rechargeable cards for metro and bus"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "EMT València",
+      "Metrovalencia",
+      "Moovit",
+      "Renfe Cercanías",
+      "Valenbisi"
+    ],
+    "rideshare": [
+      "Uber",
+      "Cabify"
+    ],
+    "bikes_scooters": "Very bike-friendly: lanes across the city and the Turia gardens path. Valenbisi bike share suits long stays; tourists usually rent from shops.",
+    "night_transport": "EMT night buses run from about 10:30pm to about 2am on weekdays and 3:15am at weekends; metro to about 12:30am at weekends."
+  },
+  "neighborhoods": [
+    {
+      "name": "El Carmen (Ciutat Vella)",
+      "vibe": "Medieval lanes, street art, bars and the main sights",
+      "stay_here_if": "You want to walk to everything and go out at night"
+    },
+    {
+      "name": "Russafa (Ruzafa)",
+      "vibe": "Hip cafes, brunch spots, vintage shops and late bars",
+      "stay_here_if": "You want the trendiest evenings"
+    },
+    {
+      "name": "Benimaclet",
+      "vibe": "Old village swallowed by the city, next to the universities; cheap and student-filled",
+      "stay_here_if": "You want local prices and a student crowd"
+    },
+    {
+      "name": "El Cabanyal",
+      "vibe": "Tiled fishermen's houses a block from the beach",
+      "stay_here_if": "You want the sea on your doorstep"
+    },
+    {
+      "name": "Blasco Ibáñez / university area",
+      "vibe": "Residential avenues around the campuses",
+      "stay_here_if": "You study at UV or UPV"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "City of Arts and Sciences",
+      "category": "landmark",
+      "why": "Calatrava's white futuristic complex: science museum, IMAX planetarium and Europe's largest aquarium",
+      "price_note": "Walking the grounds is free; the Oceanogràfic, Hemisfèric and science museum are paid, and the Oceanogràfic is one of the priciest tickets in the city",
+      "booking": "recommended",
+      "student_tip": "Combined tickets save money if you want more than one venue."
+    },
+    {
+      "name": "Valencia Cathedral & the Micalet",
+      "category": "landmark",
+      "why": "Gothic cathedral that claims the Holy Grail; climb the Micalet bell tower for city views",
+      "price_note": "Paid; cathedral and tower are separate tickets",
+      "booking": "none"
+    },
+    {
+      "name": "La Lonja de la Seda (Silk Exchange)",
+      "category": "history",
+      "why": "UNESCO-listed Gothic trading hall with twisting columns",
+      "price_note": "EUR 2 (reduced EUR 1); free on Sundays and public holidays",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/monumentos-en-valencia/lonja-seda"
+    },
+    {
+      "name": "Mercado Central",
+      "category": "food",
+      "why": "Huge modernista market hall with hundreds of stalls",
+      "price_note": "Free entry",
+      "booking": "none",
+      "student_tip": "Go before 1pm; it closes in the afternoon and on Sundays."
+    },
+    {
+      "name": "Jardín del Turia",
+      "category": "outdoors",
+      "why": "A 9 km park built in the old riverbed after a 1957 flood, crossing the whole city",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Rent a bike and ride from Bioparc to the City of Arts and Sciences."
+    },
+    {
+      "name": "Torres de Serranos & Torres de Quart",
+      "category": "history",
+      "why": "Two surviving medieval city gates you can climb",
+      "price_note": "Small fee; check for free Sundays",
+      "booking": "none"
+    },
+    {
+      "name": "Museo de Bellas Artes",
+      "category": "museum",
+      "why": "One of Spain's major art museums: Sorolla, Goya, Velázquez",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "La Albufera & El Palmar",
+      "category": "outdoors",
+      "why": "Freshwater lagoon and rice fields where paella was born; sunset boat rides",
+      "price_note": "Boat rides paid; lunch in El Palmar",
+      "booking": "none",
+      "student_tip": "Eat paella in El Palmar at lunchtime, never for dinner."
+    },
+    {
+      "name": "Malvarrosa & Las Arenas beaches",
+      "category": "outdoors",
+      "why": "Wide city beaches with a long promenade",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Bioparc",
+      "category": "experience",
+      "why": "Immersive African-habitat zoo at the west end of the Turia",
+      "price_note": "Paid",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "The Turia gardens end to end, on foot or by bike",
+    "City beaches and the seafront promenade",
+    "Museo de Bellas Artes is free",
+    "La Lonja is free on Sundays and holidays",
+    "Mercado de Colón's modernista architecture",
+    "Street art in El Carmen"
+  ],
+  "student_discounts": [
+    "EMT Jove: EUR 12.50 a month for unlimited buses if you're under 30",
+    "Reduced EUR 1 ticket at La Lonja",
+    "Valencia Tourist Card for short stays with transport included"
+  ],
+  "hidden_gems": [
+    "Mercado de Colón for horchata in a modernista hall",
+    "Jardín Botánico of the Universitat de València",
+    "Bombas Gens arts center in a former factory",
+    "L'Almoina, Roman and Visigothic ruins under a glass plaza",
+    "Mercado de Russafa",
+    "El Cabanyal's tiled facades"
+  ],
+  "day_trips": [
+    {
+      "name": "La Albufera & El Palmar",
+      "minutes": 35,
+      "mode": "bus",
+      "why": "Lagoon boat rides and the best paella"
+    },
+    {
+      "name": "Sagunto",
+      "minutes": 30,
+      "mode": "Cercanías train",
+      "why": "Roman theater and a hilltop castle"
+    },
+    {
+      "name": "Xàtiva",
+      "minutes": 60,
+      "mode": "Cercanías train",
+      "why": "Castle on a ridge above a quiet old town"
+    },
+    {
+      "name": "Cuenca",
+      "minutes": 60,
+      "mode": "AVE high-speed train",
+      "why": "Hanging houses over a gorge"
+    },
+    {
+      "name": "Alicante",
+      "minutes": 110,
+      "mode": "train",
+      "why": "Santa Bárbara castle and beaches"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "madrid",
+    "barcelona",
+    "ibiza",
+    "palma",
+    "granada",
+    "seville",
+    "malaga"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Paella valenciana (chicken, rabbit and beans; no seafood)",
+      "Arroz a banda and arroz negro",
+      "Horchata with fartons",
+      "Agua de Valencia (cava, orange juice and spirits; strong)",
+      "All i pebre (eel stew) in El Palmar",
+      "Esmorzaret: the mid-morning sandwich-and-beer break",
+      "Buñuelos during Fallas",
+      "Clóchinas, local mussels in summer"
+    ],
+    "cheap_eats": [
+      "Menú del día at lunch",
+      "Esmorzaret bocadillos in local bars",
+      "Mercado Central food stalls",
+      "Tapas bars in Benimaclet"
+    ],
+    "coffee": [
+      "Cremaet: coffee with flamed rum, sugar and cinnamon",
+      "Specialty coffee shops in Russafa",
+      "Horchaterías near the Mercado Central"
+    ],
+    "markets": [
+      "Mercado Central",
+      "Mercado de Colón",
+      "Mercado de Russafa",
+      "Mercado del Cabanyal"
+    ],
+    "typical_prices": {
+      "coffee": 1.6,
+      "beer": 2.5,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "El Carmen",
+        "vibe": "Old-town bars, live music and cheap drinks"
+      },
+      {
+        "name": "Russafa",
+        "vibe": "Cocktail bars and late cafes"
+      },
+      {
+        "name": "Benimaclet",
+        "vibe": "Student bars near the campuses"
+      },
+      {
+        "name": "Marina and beach clubs (summer)",
+        "vibe": "Open-air clubs by the port and the beach"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Radio City",
+        "type": "bar / live music",
+        "note": "El Carmen institution (Calle Santa Teresa 19) with a Tuesday flamenco show that has run for almost 25 years, plus DJs and gigs most nights"
+      },
+      {
+        "name": "Café de las Horas",
+        "type": "cocktail bar",
+        "note": "Baroque-styled bar near the cathedral known for agua de Valencia; open daily from 10am to 1:30am"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; both were confirmed on their own sites in November 2026.",
+    "typical_hours": "Dinner from 9pm; bars until 1:30-3am; clubs from about 1am to 6am.",
+    "dress_code_note": "Casual for bars; smart-casual for clubs, and some refuse sportswear.",
+    "student_nights": "Erasmus nights run midweek in El Carmen bars and clubs; Radio City's Tuesday flamenco is a student favorite."
+  },
+  "cannabis": {
+    "status": "decriminalized in private; fined in public",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Street drinking (botellón) is banned by city by-law and fined, including on the beach and in the Turia gardens.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Las Fallas: giant satirical monuments, daily 2pm mascletà firecracker shows in Plaza del Ayuntamiento from 1 March, and the burning (cremà) on the night of 19 March"
+    ],
+    "Apr": [
+      "Semana Santa Marinera, Holy Week processions in the seafront districts"
+    ],
+    "May": [
+      "Fiesta of the Virgen de los Desamparados, the city's patron (second Sunday of May)"
+    ],
+    "Jul": [
+      "Feria de Julio: concerts and the Batalla de Flores flower parade"
+    ],
+    "Aug": [
+      "La Tomatina tomato fight in nearby Buñol (last Wednesday of August)"
+    ],
+    "Oct": [
+      "Valencian Community Day (9 October)"
+    ],
+    "Dec": [
+      "Valencia Marathon (early December)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "15-19 March",
+        "why": "Fallas: amazing but deafening, packed, with lodging prices tripled and streets closed"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Hot and humid"
+      },
+      {
+        "month": "Oct-Nov",
+        "why": "Season for torrential rain (DANA); follow weather alerts"
+      }
+    ],
+    "weather_summary": "Mediterranean: about 300 sunny days, mild winters, hot humid summers; autumn can bring sudden heavy rain."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      40
+    ],
+    "budget_hotel": [
+      60,
+      110
+    ],
+    "mid_hotel": [
+      100,
+      180
+    ],
+    "daily_budget": 55,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Valencia as of this research.",
+      "verification": "verified",
+      "sources": [
+        "https://www.esdiario.com/comunidad-valenciana/260320/182984/habra-tasa-turistica-valencia-ayuntamiento-generalitat-dan-carpetazo-debate-fallas.html",
+        "https://euroweeklynews.com/2026/06/11/where-in-spain-will-tourists-pay-tourist-tax-in-2026-as-holiday-hotspots-add-summer-charges/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe; petty theft is the main issue, especially in crowds and on the beach.",
+    "pickpocket_hotspots": [
+      "Mercado Central and La Lonja",
+      "Plaza de la Virgen and the cathedral",
+      "Metro lines 3 and 5 to the airport",
+      "Malvarrosa beach (unattended bags)",
+      "Fallas crowds"
+    ],
+    "scams": [
+      "Rosemary sprig 'gift' followed by a demand for money",
+      "Distraction thefts: someone points out a 'stain' on your clothes",
+      "Fake petition clipboards"
+    ],
+    "areas_caution_night": [
+      "Unlit stretches of the Turia gardens late at night",
+      "Fallas nights: firecrackers in the streets"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and contactless almost everywhere; carry small cash for markets.",
+    "tap_water": "Safe but hard and chlorinated; many locals drink filtered or bottled water.",
+    "plug": "Type C/F",
+    "closures": "Many museums close on Mondays; the Mercado Central closes afternoons and Sundays; small shops close 2-5pm.",
+    "lgbtq": "Very friendly; Valencia Pride is in late June.",
+    "accessibility": "Flat city with good step-free access on metro and buses; the old town has some narrow lanes."
+  },
+  "etiquette": [
+    "Never call seafood rice 'paella valenciana' to a Valencian; and paella is a lunch dish",
+    "Eat late: lunch 2-4pm, dinner from 9pm",
+    "Cover up away from the beach; walking around shirtless in town is frowned upon",
+    "A few words of Valencian ('bon dia') are appreciated"
+  ],
+  "rules_and_fines_2026": [
+    "Street drinking is fined, including on beaches and in the Turia gardens",
+    "EMT single tickets (EUR 2) allow no transfers; use a Bonobús or EMT Jove pass",
+    "Metro tickets need a card and must be validated at entry and exit",
+    "During Fallas, firecrackers may only be set off where and when the city allows"
+  ],
+  "whats_new_2026": [
+    "In March 2026 the city and the regional government ruled out a tourist tax for now",
+    "The 40% EMT discount (Bonobús EUR 5.10) and the EUR 12.50 EMT Jove pass for under-30s were kept for the first half of 2026",
+    "MovimEMT pay-per-trip (EUR 0.51 a trip, capped at EUR 21 a month) started on 1 July 2025"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "food",
+      "beaches",
+      "architecture",
+      "festivals",
+      "cycling",
+      "budget"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Cheaper, calmer alternative to Barcelona with beaches. Flag Fallas (15-19 March) as a must-see but expensive week."
+  },
+  "sources": [
+    {
+      "label": "Visit València: metro and tram",
+      "url": "https://www.visitvalencia.com/en/plan-your-trip-to-valencia/getting-around/metro-in-valencia",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit València: getting around by bus",
+      "url": "https://www.visitvalencia.com/planifica-tu-viaje-a-valencia/como-moverse/autobuses",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ajuntament de València: EMT discounts from July 2025",
+      "url": "https://www.valencia.es/cas/actualidad/-/content/tarifas-emt",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ajuntament de València: EMT fares kept for the first half of 2026",
+      "url": "https://www.valencia.es/cas/actualidad/-/content/mantenimiento-tarifas-emt-primer-semestre-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit València: La Lonja de la Seda",
+      "url": "https://www.visitvalencia.com/que-hacer-valencia/cultura-valenciana/monumentos-en-valencia/lonja-seda",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ESdiario: no tourist tax in Valencia (March 2026)",
+      "url": "https://www.esdiario.com/comunidad-valenciana/260320/182984/habra-tasa-turistica-valencia-ayuntamiento-generalitat-dan-carpetazo-debate-fallas.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Euro Weekly News: where Spain charges tourist tax in 2026",
+      "url": "https://euroweeklynews.com/2026/06/11/where-in-spain-will-tourists-pay-tourist-tax-in-2026-as-holiday-hotspots-add-summer-charges/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Radio City Valencia",
+      "url": "https://www.radiocityvalencia.es/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Café de las Horas",
+      "url": "https://www.cafedelashoras.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Whether the EMT 40% discount (Bonobús EUR 5.10, EMT Jove EUR 12.50) continued after June 2026",
+      "Metrobus 150 airport fare",
+      "Airport taxi fare",
+      "Alicante airport to Valencia coach operator, fare and time",
+      "Contactless bank-card payment on EMT buses (MovimEMT) and metro gates",
+      "Cathedral, Micalet, Torres de Serranos, City of Arts and Sciences and Bioparc prices",
+      "Street-drinking fine amount",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}
