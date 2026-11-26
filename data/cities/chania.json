@@ -1,0 +1,517 @@
+{
+  "id": "chania",
+  "name": "Chania and Crete",
+  "country_code": "GR",
+  "region": "Southern Europe",
+  "lat": 35.5138,
+  "lng": 24.018,
+  "timezone": "Europe/Athens",
+  "currency": "EUR",
+  "languages": [
+    "Greek"
+  ],
+  "tagline": "A Venetian harbour town on Greece's biggest island: gorges, pink-sand lagoons and Cretan food at mainland prices.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Technical University of Crete (Chania)",
+      "Mediterranean Agronomic Institute of Chania (MAICh)",
+      "University of Crete (Rethymno and Heraklion)"
+    ],
+    "note": "A few US summer programs (archaeology, ecology, Greek culture) use Chania or Rethymno; most students visit on a long weekend or after a semester in Athens."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "CHQ",
+        "name": "Chania International Airport Ioannis Daskalogiannis",
+        "km_to_center": 14
+      },
+      {
+        "iata": "HER",
+        "name": "Heraklion Nikos Kazantzakis (more flights, 2.5-3 hours east by road)",
+        "km_to_center": 140
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "No rail on Crete. KTEL Chania-Rethymno buses leave the central bus station (Kydonias Street) for the airport, Rethymno, Heraklion, Kissamos (Balos boats), Omalos (Samaria Gorge) and the south coast. Overnight ferries to Piraeus use Souda port, 7 km east."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "CHQ",
+      "mode": "bus",
+      "route": "KTEL Chania airport bus",
+      "to": "Chania central bus station",
+      "minutes": 30,
+      "price": 2.5,
+      "currency": "EUR",
+      "notes": "About EUR 2.50 one way in cash to the driver, 20-30 minutes (guide updated July 2026). Buses are not timed to every flight; check e-ktel.com for the timetable and last bus.",
+      "verification": "verified",
+      "source": "https://www.davestravelpages.com/chania-airport-to-chania-town/"
+    },
+    {
+      "from_iata": "CHQ",
+      "mode": "taxi",
+      "route": "Taxi rank with a board of set prices",
+      "to": "Chania centre",
+      "minutes": 25,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The rank shows set prices; a July 2026 guide puts the town fare at roughly EUR 20-25 but could not confirm the current board price, so it is left blank here.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "HER",
+      "mode": "bus",
+      "route": "City bus to Heraklion KTEL station, then KTEL to Chania",
+      "to": "Chania central bus station",
+      "minutes": 180,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Frequent intercity buses along the north coast via Rethymno; fare not confirmed during this research (e-ktel.com could not be opened).",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The old town and harbour are compact and pedestrian. Blue city buses reach the beaches west of town, Souda port and the university; green KTEL buses cover the rest of Crete. A car opens up the island, but the old town is closed to traffic.",
+    "tickets": [
+      {
+        "name": "City bus, zone A (bought before boarding)",
+        "price": 1.3,
+        "currency": "EUR",
+        "notes": "EUR 2.30 if bought on the bus; students EUR 0.80 (EUR 1.30 on board). E-tickets in the Chania Urban Bus app.",
+        "verification": "verified",
+        "source": "https://www.chaniabus.gr/en/tickets"
+      },
+      {
+        "name": "City bus, zone B (outer beaches and suburbs)",
+        "price": 1.8,
+        "currency": "EUR",
+        "notes": "EUR 2.80 if bought on the bus; students EUR 1.00 (EUR 1.60 on board).",
+        "verification": "verified",
+        "source": "https://www.chaniabus.gr/en/tickets"
+      }
+    ],
+    "passes": [
+      "30-day unlimited city bus card: zone A EUR 55 (students EUR 35), zones A and B EUR 75 (students EUR 45)"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Chania Urban Bus (e-tickets and live buses)",
+      "KTEL Chania-Rethymno (e-ktel.com)",
+      "Ferryhopper",
+      "FREENOW"
+    ],
+    "rideshare": [
+      "FREENOW (licensed taxis)"
+    ],
+    "bikes_scooters": "Bike and scooter rental shops in town; car hire is the usual way to explore Crete (US licence plus an International Driving Permit).",
+    "night_transport": "City buses stop late in the evening; after that, taxis from the rank on the market square or via FREENOW. (Background knowledge.)"
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town and Venetian Harbour",
+      "vibe": "Lanes of Venetian and Ottoman houses around the lighthouse harbour",
+      "stay_here_if": "You want to walk everywhere and step out to the bars"
+    },
+    {
+      "name": "Splantzia",
+      "vibe": "The old Turkish quarter's quiet square of cafes and plane trees",
+      "stay_here_if": "You want old-town charm with fewer crowds"
+    },
+    {
+      "name": "Koum Kapi",
+      "vibe": "Seafront cafes and bars east of the old walls, popular with locals",
+      "stay_here_if": "You want a local evening scene by the water"
+    },
+    {
+      "name": "Nea Chora",
+      "vibe": "Town beach with fish tavernas, a short walk west of the harbour",
+      "stay_here_if": "You want a beach on the doorstep"
+    },
+    {
+      "name": "Agia Marina / Platanias",
+      "vibe": "Beach resort strip west of town with clubs",
+      "stay_here_if": "You want a beach holiday with nightlife"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Venetian Harbour and lighthouse",
+      "category": "landmark",
+      "why": "Walk the breakwater to the 16th-century lighthouse at sunset",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Samaria Gorge",
+      "category": "outdoors",
+      "why": "A 16 km hike down one of Europe's longest gorges to the Libyan Sea, with a boat out",
+      "price_note": "Paid national-park entry; open roughly May to October, closed in bad weather",
+      "booking": "recommended",
+      "student_tip": "Take the early KTEL bus to Omalos and the boat from Agia Roumeli to Sfakia for the bus back"
+    },
+    {
+      "name": "Balos Lagoon and Gramvousa",
+      "category": "outdoors",
+      "why": "Turquoise lagoon and a Venetian fort on Crete's north-west tip",
+      "price_note": "Paid boat from Kissamos or a dirt road with a parking and entry fee",
+      "booking": "recommended"
+    },
+    {
+      "name": "Elafonissi",
+      "category": "outdoors",
+      "why": "Pink-tinged sand and shallow water in a protected area",
+      "price_note": "Free; sunbeds paid; protected dunes are off-limits",
+      "booking": "none"
+    },
+    {
+      "name": "Knossos (near Heraklion)",
+      "category": "history",
+      "why": "The Minoan palace of the Minotaur legend",
+      "price_note": "Paid; free for EU citizens under 25 and non-EU visitors under 18",
+      "booking": "recommended"
+    },
+    {
+      "name": "Chania Municipal Market (Agora)",
+      "category": "food",
+      "why": "Cross-shaped 1913 covered market",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Archaeological Museum of Chania",
+      "category": "museum",
+      "why": "Minoan to Roman finds in a modern building",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Etz Hayyim Synagogue",
+      "category": "history",
+      "why": "Restored synagogue of Crete's lost Jewish community",
+      "price_note": "Small fee or donation",
+      "booking": "none"
+    },
+    {
+      "name": "Rethymno old town",
+      "category": "neighborhood",
+      "why": "Venetian fortress and minarets an hour east",
+      "price_note": "Free to walk; fortress paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset walk to the harbour lighthouse",
+    "Nea Chora and Koum Kapi town beaches",
+    "Raki (tsikoudia) often comes free after a taverna meal",
+    "The Venetian walls and Firkas fortress",
+    "Hiking smaller gorges like Imbros for a fraction of tour prices"
+  ],
+  "student_discounts": [
+    "Student fares on city buses (EUR 0.80 in zone A with a student ID)",
+    "State sites are free for EU citizens up to 25 and non-EU visitors under 18; US students usually pay full price",
+    "Food and rooms are much cheaper than on Santorini or Mykonos"
+  ],
+  "hidden_gems": [
+    "Seitan Limania beach on the Akrotiri peninsula",
+    "Agia Triada and Gouverneto monasteries",
+    "Knife-makers' street (Sifaka) in the old town",
+    "Loutro, a car-free south-coast village reached by boat",
+    "Lake Kournas, Crete's only freshwater lake"
+  ],
+  "day_trips": [
+    {
+      "name": "Samaria Gorge",
+      "minutes": 75,
+      "mode": "early KTEL bus to Omalos (return by boat and bus)",
+      "why": "Classic full-day gorge hike"
+    },
+    {
+      "name": "Balos and Gramvousa",
+      "minutes": 60,
+      "mode": "KTEL bus to Kissamos, then boat",
+      "why": "Lagoon swimming and a pirate fort"
+    },
+    {
+      "name": "Elafonissi",
+      "minutes": 120,
+      "mode": "KTEL bus (summer) or car",
+      "why": "Pink-sand beach"
+    },
+    {
+      "name": "Rethymno",
+      "minutes": 60,
+      "mode": "KTEL bus",
+      "why": "Venetian old town and fortress"
+    },
+    {
+      "name": "Heraklion and Knossos",
+      "minutes": 150,
+      "mode": "KTEL bus",
+      "why": "Minoan palace and the archaeological museum (long day)"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "athens",
+    "santorini",
+    "mykonos",
+    "thessaloniki",
+    "istanbul"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Dakos (barley rusk with tomato and cheese)",
+      "Boureki (courgette and potato bake)",
+      "Kalitsounia (cheese pastries)",
+      "Gamopilafo (wedding rice)",
+      "Snails (chochlioi boubouristi)",
+      "Tsikoudia (raki) and Cretan olive oil",
+      "Bougatsa with mizithra cheese"
+    ],
+    "cheap_eats": [
+      "Bougatsa shops for breakfast",
+      "Gyros and souvlaki in Splantzia and near the market",
+      "Rakadika (raki bars) with free meze"
+    ],
+    "coffee": [
+      "Freddo espresso on the harbour or in Splantzia square"
+    ],
+    "markets": [
+      "Municipal Market (Agora)",
+      "Saturday farmers' market on Minoos Street"
+    ],
+    "typical_prices": {
+      "coffee": 3,
+      "beer": 5,
+      "cheap_meal": 5,
+      "sit_down_meal": 18,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Old Town lanes (Kondilaki, Sifaka)",
+        "vibe": "Courtyard cocktail bars and rock bars"
+      },
+      {
+        "name": "Venetian Harbour",
+        "vibe": "Waterfront bars, busy in summer"
+      },
+      {
+        "name": "Koum Kapi",
+        "vibe": "Local cafe-bars on the seafront"
+      },
+      {
+        "name": "Platanias and Agia Marina",
+        "vibe": "Summer clubs and beach bars west of town"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Sinagogi",
+        "type": "cocktail bar",
+        "note": "Open-air bar in old-town ruins on Kondilaki Street, open since 1995"
+      },
+      {
+        "name": "Fagotto Jazz Bar",
+        "type": "bar",
+        "note": "Jazz bar in a Venetian building by the Old Port, running for more than 30 years"
+      }
+    ],
+    "venues_note": "Both appear in a February 2025 Chania bar guide and Greeka's undated town bar list; a 2026 opening could not be confirmed. Verify each venue is open before display.",
+    "typical_hours": "Bars from about 10pm to 3am; Platanias clubs to dawn in summer.",
+    "dress_code_note": "Casual.",
+    "student_nights": "No formal student nights; the Technical University crowd keeps old-town bars busy in term."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not banned in general; police act on drunk or rowdy behaviour. Raki offered free after meals is customary.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Orthodox Easter, with bonfires and fireworks (date moves)"
+    ],
+    "May": [
+      "Battle of Crete anniversary events (late May)",
+      "Samaria Gorge opens for the season"
+    ],
+    "Jul": [
+      "Summer music and wine festivals in villages"
+    ],
+    "Aug": [
+      "Panagia festivals on 15 August; peak season"
+    ],
+    "Oct": [
+      "Olive harvest begins; Samaria Gorge closes for the season"
+    ],
+    "Nov": [
+      "Raki distilling season (kazanemata) in villages"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Aug",
+        "why": "Peak crowds and prices; very hot inland and in gorges"
+      },
+      {
+        "month": "Dec-Feb",
+        "why": "Rainy, beach life closed, Samaria Gorge shut"
+      }
+    ],
+    "weather_summary": "Long, hot, dry summers and mild, wet winters; the sea is warm from June to October."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      40
+    ],
+    "budget_hotel": [
+      55,
+      110
+    ],
+    "mid_hotel": [
+      110,
+      200
+    ],
+    "daily_budget": 60,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per room per night (not per person), April to October: 1-star and 2-star EUR 2, 3-star EUR 5, 4-star EUR 10, 5-star EUR 15; short-term rentals EUR 8. November to March the fee drops to EUR 0.50 (1-2 star), EUR 1.50 (3-star), EUR 3 (4-star), EUR 4 (5-star) and EUR 2 for short-term rentals. Furnished rooms pay the 1-2 star rate; large houses and villas pay EUR 15 (EUR 4 in winter).",
+      "verification": "verified",
+      "source": "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html"
+    }
+  },
+  "safety": {
+    "overall": "Very safe; the main risks are heat, hiking accidents, rough seas and driving on mountain roads.",
+    "pickpocket_hotspots": [
+      "Venetian Harbour on summer evenings",
+      "Central bus station"
+    ],
+    "scams": [
+      "Harbour restaurant touts and menus without prices",
+      "Rental cars or scooters charged for old damage; photograph them first"
+    ],
+    "areas_caution_night": [
+      "Unlit harbour walls and breakwater after drinking"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted in town; cash for KTEL buses, village tavernas and beach sunbeds.",
+    "tap_water": "Generally drinkable in Chania town; many people still drink bottled. Ask your host.",
+    "plug": "Type C/F",
+    "sim_esim": "See country rules.",
+    "closures": "Many beach businesses and the Samaria Gorge close from November to April; shops close on Sunday.",
+    "lgbtq": "Tolerant in town and tourist areas; Crete is more traditional in villages.",
+    "accessibility": "The harbour front is flat, but old-town lanes are cobbled and stepped; gorges and Balos need good mobility."
+  },
+  "etiquette": [
+    "Accept the free raki and fruit after a meal; refusing everything can seem rude",
+    "Dress modestly in monasteries (long skirts or trousers are sometimes lent)",
+    "Stay out of the protected dunes at Elafonissi and Balos"
+  ],
+  "rules_and_fines_2026": [
+    "Removing sand, shells or stones from Elafonissi and Balos is prohibited and fined",
+    "Causing a wildfire is a criminal offence even if accidental; outdoor fires and barbecues are banned in summer",
+    "City bus tickets cost EUR 1 more if bought on board",
+    "Carry your passport for police ID checks"
+  ],
+  "whats_new_2026": [
+    "City bus line 13 (Souda port to Chania) was rerouted along Souda Avenue from 9 February 2026",
+    "Chania Urban Bus app sells e-tickets, avoiding the on-board surcharge"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "islands",
+      "beaches",
+      "hiking",
+      "food",
+      "history",
+      "budget"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Crete is big: base in Chania for the west (Samaria, Balos, Elafonissi) and add Heraklion for Knossos. Cheaper than the Cyclades and good from May to October."
+  },
+  "sources": [
+    {
+      "label": "Chania airport to town (updated July 2026)",
+      "url": "https://www.davestravelpages.com/chania-airport-to-chania-town/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Chania Urban Bus ticket prices",
+      "url": "https://www.chaniabus.gr/en/tickets",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Chania Urban Bus news (line 13 change)",
+      "url": "https://www.chaniabus.gr/en/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Greek climate resilience fee rates (Ministerial Decision A.1202/2024)",
+      "url": "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rental Center Crete: bars in Chania",
+      "url": "https://www.rental-center-crete.com/blog/chania/bars",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Greeka: bars in Chania town",
+      "url": "https://www.greeka.com/crete/chania/eat-drink/bars/town/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK travel advice: Greece safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport taxi set price and HER-Chania bus fare (e-ktel.com could not be opened)",
+      "Airport bus timetable and last departure",
+      "Samaria Gorge entry fee and season dates",
+      "Knossos and museum prices",
+      "Beach sand-removal fines",
+      "Venue list (2026 opening not confirmed)",
+      "Event dates"
+    ]
+  }
+}

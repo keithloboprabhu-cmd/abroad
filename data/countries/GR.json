@@ -1,0 +1,68 @@
+{
+  "code": "GR",
+  "name": "Greece",
+  "schengen": true,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "Greek",
+    "English widely spoken in tourist areas and by younger people"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Greek law expects you to carry your passport and show it if police ask; a photocopy may not be accepted. Ferry companies also check ID at boarding, so keep the passport on you when island-hopping.",
+    "verification": "knowledge",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security"
+    ]
+  },
+  "entry_note": "The passport-carrying rule is in the UK government's Greece travel advice (opened 2026-11-26). The Schengen and EES details come from the shared schengen_area notes; travel.state.gov could not be opened during this research, so the US-specific entry wording is background knowledge.",
+  "drinking_age": "18 to buy or be served alcohol (background knowledge; ID checks are loose in tourist bars but the law applies)",
+  "cannabis": {
+    "status": "illegal (medical use only, by prescription)",
+    "summary": "Recreational cannabis is illegal. Medical cannabis has been legal since 2017 but only on a Greek prescription; a US medical card or prescription gives no protection. Possessing even a small amount for personal use is a criminal offence that can bring a prison sentence (often suspended for first offenders), and police treat larger amounts or sharing as dealing, with long sentences. Smoking in public is prohibited. Never carry anything across a border or onto a ferry or plane; airports scan baggage, including in transit.",
+    "verification": "verified",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security",
+      "https://en.wikipedia.org/wiki/Cannabis_in_Greece"
+    ]
+  },
+  "cannabis_note": "The UK travel advice says drugs, cannabis included, bring severe penalties and long jail terms. The usual statement that personal-use possession carries up to five months' imprisonment under Article 29 of Law 4139/2013 comes from secondary sources and Wikipedia cites a blog for it, so no maximum sentence is stated as fact. Low-THC CBD shops exist, but reports of a 2026 law restricting hemp flower could not be confirmed on an official page.",
+  "emergency": {
+    "general": "112",
+    "police": "100",
+    "ambulance": "166",
+    "fire": "199",
+    "tourist_police": "1571"
+  },
+  "plugs": "Type C/F, 230V",
+  "tipping": "Not obligatory. Round up or leave 5-10% in sit-down tavernas and cafes for good service; leave it in cash for the server. Round up taxi fares. By law the bill must be itemised: ask for a receipt (apodeixi) everywhere.",
+  "tap_water": "Safe in Athens, Thessaloniki and Chania. On many Cycladic islands (Santorini, Mykonos) tap water is desalinated or trucked in: it is used for washing, but locals drink bottled water or refill from filtered stations.",
+  "payments": "Cards and contactless are accepted almost everywhere in cities, and businesses must have a card terminal. Keep EUR 20-40 in cash for small kiosks (periptero), village tavernas, beach sunbed rentals and island buses, which are often cash-only.",
+  "rideshare_apps": [
+    "FREENOW",
+    "Uber (books licensed taxis)"
+  ],
+  "rideshare_note": "There is no private-car ride-hailing in Greece. FREENOW and Uber book licensed yellow (Athens) or other licensed taxis at the meter rate. On the islands taxis are few in summer; book transfers ahead. (Background knowledge.)",
+  "transit_note": "Athens has a metro, tram, suburban rail and buses on one fare system (OASA ATH.ENA ticket, contactless bank cards accepted). Thessaloniki opened its metro in November 2024. Ferries are the main way between islands: book on the operators' sites or Ferryhopper, and expect fewer sailings from November to April.",
+  "accommodation_levy": "Greece charges a national 'climate crisis resilience fee' instead of a city tourist tax: a fixed amount per room or apartment per night (not per person), set by category and season. April to October: 1-2 star hotels and furnished rooms EUR 2, 3-star EUR 5, 4-star EUR 10, 5-star EUR 15; short-term rentals EUR 8 (detached houses over 80 m² and villas EUR 15). November to March: EUR 0.50, 1.50, 3 and 4 by star rating; short-term rentals EUR 2 (large houses and villas EUR 4). The same scale applies everywhere, Santorini and Mykonos included; it is paid at the property, usually on a separate receipt, and is not in online room prices.",
+  "accommodation_levy_source": "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html",
+  "cruise_fee": "Cruise passengers pay a separate per-person fee at each port call, collected through the cruise line, since 21 July 2025. Santorini and Mykonos: EUR 20 from June to September, EUR 12 in April, May and October, EUR 4 from November to March. Other Greek ports: EUR 5, EUR 3 and EUR 1. It does not apply to ferry or air passengers.",
+  "cruise_fee_source": "https://cruiseindustrynews.com/cruise-news/2025/07/greece-starts-charging-taxes-for-cruise-guests/",
+  "cruise_fee_note": "A September 2024 report (iefimerida) gave EUR 4 rather than EUR 3 for other ports in the shoulder months; the July 2025 report of the fee as it started is used here.",
+  "alcohol_sales": "No national ban on drinking in public, but drunk or rowdy behaviour leads to arrest, and some islands and beaches ban glass. Smoking is banned indoors in bars, clubs and restaurants, with fines for venues and smokers. (Background knowledge, apart from the arrest warning in UK travel advice.)",
+  "wildfire_rule": "Causing a wildfire is a criminal offence even if it was an accident. Do not light barbecues or fires outdoors, and never drop cigarette ends or leave glass in dry countryside; summer fire-risk days can close hiking areas.",
+  "photography_rule": "Photographing military sites, vehicles or installations is illegal, and some islands near the Turkish border have many of them.",
+  "cultural_closures": "Shops often close on Sunday and, outside big-city centres, for an afternoon break (about 2-5:30pm) on some weekdays; quiet hours are respected in residential areas in the early afternoon and after 11pm. Dinner runs late, from about 9pm. Many island hotels, bars and ferries shut or thin out from November to April. (Background knowledge.)",
+  "sim": "EU roaming rules apply. Cosmote, Vodafone and Nova sell prepaid SIMs (ID needed to register); an eSIM (Airalo, Holafly, Saily) is simpler for short stays.",
+  "driving_side": "right",
+  "student_cards": "State archaeological sites and museums are free for EU citizens up to 25 and for non-EU visitors under 18, but US students aged 18-25 normally pay the full price unless enrolled at a Greek or EU university (bring that university's ID). Sites have free-entry days each month and an extra free Sunday each month from November to March. Students at Greek public universities, Erasmus students included, get reduced public transport fares.",
+  "student_cards_source": "https://en.protothema.gr/2025/04/14/what-tourists-say-about-the-e30-ticket-for-the-acropolis-new-prices-for-museums-and-archaeological-sites/",
+  "sources_extra": [
+    "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html",
+    "https://cruiseindustrynews.com/cruise-news/2025/07/greece-starts-charging-taxes-for-cruise-guests/",
+    "https://www.iefimerida.gr/english/cruise-passengers-face-increased-levy-popular-greek-islands",
+    "https://greektriplanner.me/insights/greece-tourism-taxes-fees-2025",
+    "https://en.protothema.gr/2025/04/14/what-tourists-say-about-the-e30-ticket-for-the-acropolis-new-prices-for-museums-and-archaeological-sites/"
+  ],
+  "verification": "knowledge"
+}

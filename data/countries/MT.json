@@ -1,0 +1,62 @@
+{
+  "code": "MT",
+  "name": "Malta",
+  "schengen": true,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "Maltese",
+    "English (both official; English is used everywhere)"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Malta is reached only by air or sea, so the EES registration happens at Malta International Airport or the ferry terminal from Sicily if Malta is your first Schengen entry.",
+    "verification": "knowledge"
+  },
+  "entry_note": "Background knowledge plus the shared schengen_area notes; travel.state.gov could not be opened during this research.",
+  "drinking_age": "17 to buy or be served alcohol (background knowledge; many clubs in Paceville set their own door age of 18)",
+  "cannabis": {
+    "status": "legal for adults in limited amounts (2021 law); no legal way for visitors to buy; public use fined",
+    "summary": "Since December 2021, adults (18+) in Malta may carry up to 7 g for personal use without committing a crime, keep up to 50 g at their home and grow up to four plants out of public view. Carrying 7-28 g is dealt with by a fine from the Commissioner for Justice rather than a criminal court; more is treated as a criminal offence. Smoking or using cannabis in public is still an offence with a EUR 235 fine, and EUR 300-500 if done in front of under-18s. The only legal source is a licensed non-profit association, and members must be Malta residents over 18, so a visitor has no legal way to buy: street dealing is a crime and the app lists no sellers or associations. The UK government's travel advice reads the 7 g allowance as applying to residents only, so visitors should not rely on it. Importing cannabis, including legal US products and edibles, is drug trafficking, and airport bags are scanned even in transit.",
+    "verification": "verified",
+    "sources": [
+      "https://harris-sliwoski.com/cannalawblog/in-eu-first-legal-cannabis-in-malta/",
+      "https://www.legal500.com/intelligence/malta/cannabis-hemp/authority-for-the-responsible-use-of-cannabis-aruc-licensing-guidelines",
+      "https://www.gov.uk/foreign-travel-advice/malta/safety-and-security"
+    ]
+  },
+  "cannabis_note": "Sources conflict on whether the 7 g allowance covers visitors: the 2021 Act as summarised by a law firm refers to any adult, while the UK Foreign Office says residents only. The app follows the stricter reading. The 7-28 g fine band comes from search-result summaries of the Act and should be re-checked against Chapter 628 on legislation.mt.",
+  "emergency": {
+    "general": "112"
+  },
+  "plugs": "Type G, 230V (the same three-pin plug as the UK and Ireland)",
+  "tipping": "Not obligatory. Leave 5-10% in restaurants for good table service if no service charge is on the bill; round up in cafes and taxis. (Background knowledge.)",
+  "tap_water": "Safe to drink and tested, but much of it is desalinated sea water with a slightly salty or chlorine taste, so most locals drink bottled or filtered water. Carry a bottle and use refill stations where you find them.",
+  "payments": "Cards and contactless are accepted in most shops, restaurants and on buses (tap on boarding). Keep some cash for kiosks, village bars (kazini), pastizzi shops and Gozo ferries' snack bars.",
+  "rideshare_apps": [
+    "Bolt",
+    "Uber",
+    "eCabs"
+  ],
+  "rideshare_note": "Private-hire apps are legal and cheap in Malta and are how most visitors get around at night; Bolt also runs food delivery. White taxis wait at the airport and the Valletta ferry terminals. (Background knowledge.)",
+  "transit_note": "Malta Public Transport runs every bus on Malta and Gozo. A single ticket bought on board (cash or contactless) lasts two hours with free transfers: EUR 2.50 on day routes in summer and EUR 2 in winter (winter fare from 18 October 2026 to 12 June 2027), EUR 3 on night routes. Riding without a valid ticket risks a EUR 50 fine. Residents ride free with a personalised tallinja card; visitors use single tickets, the 12-journey card or an Explore card.",
+  "transit_source": "https://www.publictransport.com.mt/en/fares",
+  "accommodation_levy": "An eco-contribution (environmental contribution) of EUR 1.50 per person per night has been charged since 1 July 2026 on guests aged 18 and over, capped at EUR 22.50 per person per visit (Malta and Gozo combined). Budget 2027, announced on 26 October 2026, plans to raise it on 1 January 2027 to EUR 8 per night in hotels and other collective accommodation (capped at EUR 64 per stay) and EUR 10 per adult per night in short-term rentals (capped at EUR 80), plus a EUR 10 fee for cruise passengers who come ashore and a EUR 5 fee to visit Comino. The 2027 measures were announced but their legal notice had not been confirmed during this research.",
+  "accommodation_levy_sources": [
+    "https://mta.com.mt/environmental-contribution/",
+    "https://www.rustourismnews.com/?p=149762",
+    "https://visitworld.today/blog/4734/malta-to-raise-tourist-tax-fivefold-how-much-will-a-holiday-cost-in-2027"
+  ],
+  "alcohol_sales": "No national ban on drinking in public, but local by-laws and police act against drunk or rowdy behaviour, especially in Paceville and on beaches, and glass is banned at some events. (Background knowledge.)",
+  "dress_note": "Churches, including St John's Co-Cathedral, require covered shoulders and knees; shawls are sometimes lent at the door. Swimwear away from the beach is frowned on in towns. Nudity and topless sunbathing are illegal on public beaches.",
+  "hunting_note": "Bird hunting with guns is legal in spring and autumn, normally from two hours before sunrise to two hours after sunset, and hunting areas are rarely marked; stay on paths in the countryside during the seasons.",
+  "cultural_closures": "Shops in towns often close for a long lunch (about 1-4pm) and many close on Sundays and public holidays; malls and big supermarkets stay open. Village festa season runs from June to September, with fireworks and road closures on weekends. (Background knowledge.)",
+  "sim": "EU roaming rules apply. GO, Epic and Melita sell prepaid SIMs; an eSIM is simpler for short stays.",
+  "driving_side": "left",
+  "student_cards": "Heritage Malta sites give reduced tickets to students with a valid student card (ISIC works) and to young people; the national Valletta museums and Ħal Saflieni Hypogeum book out weeks ahead. (Background knowledge; check heritagemalta.mt for current categories.)",
+  "sources_extra": [
+    "https://www.publictransport.com.mt/en/fares",
+    "https://www.publictransport.com.mt/en/airport",
+    "https://maltabusinessweekly.com/malta-to-triple-tourist-eco-contribution-from-july/30436/"
+  ],
+  "verification": "knowledge"
+}

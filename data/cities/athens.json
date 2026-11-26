@@ -1,0 +1,602 @@
+{
+  "id": "athens",
+  "name": "Athens",
+  "country_code": "GR",
+  "region": "Southern Europe",
+  "lat": 37.9838,
+  "lng": 23.7275,
+  "timezone": "Europe/Athens",
+  "currency": "EUR",
+  "languages": [
+    "Greek"
+  ],
+  "tagline": "The Acropolis above a gritty, late-night, cheap-to-eat capital, with island ferries leaving from Piraeus.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "College Year in Athens (CYA)",
+      "American College of Greece (Deree)",
+      "Arcadia University Athens",
+      "National and Kapodistrian University of Athens",
+      "Athens University of Economics and Business"
+    ],
+    "note": "A steady US study-abroad destination for classics, archaeology, business and Mediterranean studies; many programs base students in Pangrati, Kolonaki or Koukaki."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "ATH",
+        "name": "Athens International Airport Eleftherios Venizelos",
+        "km_to_center": 33
+      }
+    ],
+    "main_rail_stations": [
+      "Athens Central Station (Larissis), for Thessaloniki and suburban rail",
+      "Piraeus port (metro line 1) for ferries"
+    ],
+    "intercity_bus": "KTEL buses: Kifissos terminal (Peloponnese, northern Greece, Ionian) and Liosion terminal (Delphi, Meteora area); KTEL Attikis from Pedion tou Areos for Cape Sounion. FlixBus also runs to Thessaloniki and abroad."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "ATH",
+      "mode": "metro",
+      "route": "Metro line 3 (blue), direct to Syntagma and Monastiraki",
+      "to": "Syntagma",
+      "minutes": 40,
+      "price": 9,
+      "currency": "EUR",
+      "notes": "EUR 9 one way, EUR 16 return (valid 30 days); reduced EUR 4.50 for eligible students and young people with a personalised card. The same airport ticket covers the suburban railway (Proastiakos). Tap a contactless bank card at the gate or buy at machines. Trains run about every half hour; the last ones leave the airport before midnight (times are background knowledge; check the OASA or STASY app).",
+      "verification": "verified",
+      "source": "https://www.oasa.gr/en/tickets/prices-of-products/"
+    },
+    {
+      "from_iata": "ATH",
+      "mode": "express bus",
+      "route": "X95 to Syntagma (X96 to Piraeus port, X93 to Kifissos bus terminal)",
+      "to": "Syntagma (Amalias Avenue)",
+      "minutes": 60,
+      "price": 5.5,
+      "currency": "EUR",
+      "notes": "Cheapest option and runs 24 hours a day, so it is the way in after the last metro. EUR 5.50 one way (EUR 2.70 reduced). Allow 60-90 minutes in traffic (journey time is background knowledge).",
+      "verification": "verified",
+      "source": "https://www.oasa.gr/en/tickets/prices-of-products/"
+    },
+    {
+      "from_iata": "ATH",
+      "mode": "taxi",
+      "route": "Fixed fare to the inner ring (central Athens)",
+      "to": "Central Athens",
+      "minutes": 40,
+      "price": 50,
+      "currency": "EUR",
+      "notes": "Fixed fare per car, tolls and luggage included: EUR 50 from 5am to midnight and EUR 65 from midnight to 5am since 18 September 2026 (was EUR 40 and EUR 55). Outside the inner ring the meter runs. Use the official rank at exit 3, or FREENOW/Uber, which book the same licensed taxis.",
+      "verification": "verified",
+      "source": "https://www.hemenhesap.com/en/athens-airport-taxi-fare"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Three metro lines, a tram to the coast, trolleybuses and buses share one OASA fare system. The historic centre (Plaka, Monastiraki, Psyrri, Thissio) is walkable; use the metro for Piraeus, the airport and outer districts.",
+    "tickets": [
+      {
+        "name": "90-minute single ticket (metro, tram, bus, trolleybus)",
+        "price": 1.2,
+        "currency": "EUR",
+        "notes": "Unlimited transfers for 90 minutes, not valid to the airport. EUR 0.50 reduced for eligible students and young people on a personalised ATH.ENA card. Tap a contactless bank card or phone at validators, or buy a paper ATH.ENA ticket at machines.",
+        "verification": "verified",
+        "source": "https://www.oasa.gr/en/tickets/prices-of-products/"
+      },
+      {
+        "name": "24-hour ticket",
+        "price": 4.1,
+        "currency": "EUR",
+        "notes": "All urban modes; not the airport routes.",
+        "verification": "verified",
+        "source": "https://www.oasa.gr/en/tickets/prices-of-products/"
+      },
+      {
+        "name": "5-day ticket",
+        "price": 8.2,
+        "currency": "EUR",
+        "notes": "All urban modes; not the airport routes.",
+        "verification": "verified",
+        "source": "https://www.oasa.gr/en/tickets/prices-of-products/"
+      },
+      {
+        "name": "3-day tourist ticket (includes one airport round trip)",
+        "price": 20,
+        "currency": "EUR",
+        "notes": "Worth it if you arrive and leave by metro within three days.",
+        "verification": "verified",
+        "source": "https://www.oasa.gr/en/tickets/prices-of-products/"
+      }
+    ],
+    "passes": [
+      "30-day urban pass EUR 27 (EUR 13.50 reduced) on a personalised ATH.ENA card; EUR 45 with airport routes",
+      "10+1 single tickets EUR 12 on an ATH.ENA card",
+      "Semester students: apply online for a personalised ATH.ENA card to unlock reduced fares; incoming exchange students under 25 can use their home university card until the Greek academic ID arrives"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "OASA Telematics (live bus times)",
+      "STASY / Athens metro",
+      "Moovit",
+      "FREENOW",
+      "Ferryhopper (ferries from Piraeus and Rafina)"
+    ],
+    "rideshare": [
+      "FREENOW",
+      "Uber (licensed taxis only)"
+    ],
+    "bikes_scooters": "Hills, heat and traffic make cycling hard; there is no big city bike share. E-scooter rental apps come and go. Walk or take the metro.",
+    "night_transport": "The metro runs until about 12:30am (later on Friday and Saturday nights on some lines); the X95 airport bus and a few night routes run all night. After that, use FREENOW or Uber taxis. (Hours are background knowledge.)"
+  },
+  "neighborhoods": [
+    {
+      "name": "Koukaki",
+      "vibe": "Residential, cafe-lined streets just south of the Acropolis",
+      "stay_here_if": "You want walkable sights with local prices"
+    },
+    {
+      "name": "Psyrri / Monastiraki",
+      "vibe": "Flea market, rooftop bars, street art, loud at night",
+      "stay_here_if": "You want to be in the middle of the nightlife"
+    },
+    {
+      "name": "Pangrati",
+      "vibe": "Student neighbourhood with cheap tavernas and bars around Varnava Square",
+      "stay_here_if": "You want to live like an Athenian student"
+    },
+    {
+      "name": "Plaka",
+      "vibe": "Pretty old town under the Acropolis, touristy and pricier",
+      "stay_here_if": "It's your first visit and you want everything close"
+    },
+    {
+      "name": "Exarchia",
+      "vibe": "Bookshops, cheap bars, anarchist politics and graffiti",
+      "stay_here_if": "You like an alternative scene and don't mind edge"
+    },
+    {
+      "name": "Kerameikos / Gazi",
+      "vibe": "Old gasworks turned club and cocktail-bar district",
+      "stay_here_if": "You want clubs within walking distance"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Acropolis and the Parthenon",
+      "category": "history",
+      "why": "The temple-topped rock that defines Athens",
+      "price_note": "EUR 30 for adults all year since April 2025, with no winter discount; free for EU citizens under 25 and non-EU visitors under 18. Free on set free-entry days each month and an extra Sunday a month from November to March. Timed entry tickets sell on hhticket.gr.",
+      "booking": "required",
+      "student_tip": "Go at opening time or the last two hours before closing; summer midday heat can close the site.",
+      "verification": "verified",
+      "source": "https://en.protothema.gr/2025/04/14/what-tourists-say-about-the-e30-ticket-for-the-acropolis-new-prices-for-museums-and-archaeological-sites/"
+    },
+    {
+      "name": "Acropolis Museum",
+      "category": "museum",
+      "why": "Parthenon sculptures in a glass building with the excavations under your feet",
+      "price_note": "Paid; it sets its own prices, separate from the Acropolis site ticket",
+      "booking": "recommended",
+      "student_tip": "The cafe terrace has an Acropolis view at museum prices."
+    },
+    {
+      "name": "Ancient Agora and Temple of Hephaestus",
+      "category": "history",
+      "why": "The best-preserved Greek temple and the marketplace where Socrates taught",
+      "price_note": "Paid; separate ticket since most combined tickets were abolished in 2025",
+      "booking": "none"
+    },
+    {
+      "name": "National Archaeological Museum",
+      "category": "museum",
+      "why": "Mycenae's gold mask, bronze statues and the Antikythera mechanism",
+      "price_note": "Paid; sets its own prices",
+      "booking": "none"
+    },
+    {
+      "name": "Plaka and Anafiotika",
+      "category": "neighborhood",
+      "why": "Old-town lanes and a whitewashed island-style hamlet on the Acropolis slope",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Lycabettus Hill",
+      "category": "viewpoint",
+      "why": "Highest point in central Athens, with sunset over the city and the sea",
+      "price_note": "Free on foot; the funicular is paid",
+      "booking": "none",
+      "student_tip": "Walk up from Kolonaki in about 30 minutes and take water."
+    },
+    {
+      "name": "Temple of Olympian Zeus and Hadrian's Arch",
+      "category": "history",
+      "why": "Giant Corinthian columns next to the National Garden",
+      "price_note": "Paid; the arch is visible free from the street",
+      "booking": "none"
+    },
+    {
+      "name": "Panathenaic Stadium",
+      "category": "sports",
+      "why": "All-marble stadium of the first modern Olympics in 1896",
+      "price_note": "Paid, with an audio guide; free to see from the gate",
+      "booking": "none"
+    },
+    {
+      "name": "Monastiraki flea market and Syntagma changing of the guard",
+      "category": "culture",
+      "why": "Sunday junk market, then the evzones guards at Parliament on the hour",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Stavros Niarchos Foundation Cultural Center",
+      "category": "culture",
+      "why": "Renzo Piano's opera and library complex with a rooftop lighthouse and park by the sea",
+      "price_note": "Free entry to the park and building; many free events",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Free-entry days at state sites each month, plus an extra free Sunday a month from November to March",
+    "Sunset on Filopappou Hill or the Areopagus rock, facing the Acropolis",
+    "Changing of the guard at Syntagma every hour, with the big ceremony on Sunday at 11am",
+    "Stavros Niarchos Park and its free summer concerts and films",
+    "Walking the pedestrian Dionysiou Areopagitou promenade around the Acropolis",
+    "Open-air cinemas (Thission, Cine Paris) in summer for the price of a movie ticket"
+  ],
+  "student_discounts": [
+    "State sites are free for EU citizens up to 25 and non-EU visitors under 18; US students usually pay full price unless enrolled at a Greek or EU university",
+    "Reduced public transport fares (EUR 0.50 a ride) with a personalised ATH.ENA card for eligible students",
+    "Souvlaki and gyros for a few euros make eating out cheaper than in most EU capitals"
+  ],
+  "hidden_gems": [
+    "Varvakios central meat and fish market on Athinas Street",
+    "First Cemetery of Athens, an open-air sculpture garden",
+    "Kerameikos ancient cemetery, quiet and rarely crowded",
+    "Street art in Psyrri and Exarchia",
+    "Lake Vouliagmeni and the Athens Riviera beaches by tram and bus",
+    "Strefi Hill, Exarchia's local viewpoint"
+  ],
+  "day_trips": [
+    {
+      "name": "Cape Sounion (Temple of Poseidon)",
+      "minutes": 120,
+      "mode": "KTEL bus along the coast",
+      "why": "Clifftop temple at sunset"
+    },
+    {
+      "name": "Aegina",
+      "minutes": 60,
+      "mode": "ferry or fast boat from Piraeus",
+      "why": "Pistachios, beaches and a temple, the easiest island day"
+    },
+    {
+      "name": "Hydra",
+      "minutes": 110,
+      "mode": "fast ferry from Piraeus",
+      "why": "Car-free island of stone mansions and donkeys"
+    },
+    {
+      "name": "Delphi",
+      "minutes": 180,
+      "mode": "KTEL bus from Liosion terminal",
+      "why": "Oracle's sanctuary on a mountainside"
+    },
+    {
+      "name": "Nafplio and Mycenae",
+      "minutes": 140,
+      "mode": "KTEL bus from Kifissos",
+      "why": "Greece's first capital and the Lion Gate (better as an overnight)"
+    },
+    {
+      "name": "Corinth Canal and Ancient Corinth",
+      "minutes": 80,
+      "mode": "suburban train or bus",
+      "why": "Sheer-sided canal and St Paul's city"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "santorini",
+    "mykonos",
+    "chania",
+    "thessaloniki",
+    "istanbul",
+    "valletta"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Souvlaki or gyros pita",
+      "Spanakopita and tiropita (spinach and cheese pies) from a bakery",
+      "Moussaka",
+      "Loukoumades (honey doughnuts)",
+      "Koulouri (sesame bread ring) for breakfast",
+      "Freddo espresso or freddo cappuccino",
+      "Greek salad (horiatiki) and fava",
+      "Ouzo or tsipouro with meze"
+    ],
+    "cheap_eats": [
+      "Souvlaki shops around Monastiraki Square and in Pangrati",
+      "Bakery pies (pites) for breakfast",
+      "Koulouri carts",
+      "Neighbourhood tavernas with house wine by the carafe"
+    ],
+    "coffee": [
+      "Freddo espresso (iced espresso), the Greek default from spring to autumn",
+      "Specialty coffee in Koukaki, Psyrri and Kolonaki",
+      "Traditional Greek coffee in old kafeneia"
+    ],
+    "markets": [
+      "Varvakios Central Market (Athinas Street)",
+      "Weekly street markets (laiki agora) in every neighbourhood",
+      "Monastiraki flea market (Sundays are biggest)"
+    ],
+    "typical_prices": {
+      "coffee": 3,
+      "beer": 5,
+      "cheap_meal": 5,
+      "sit_down_meal": 18,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Psyrri and Monastiraki",
+        "vibe": "Rooftop bars with Acropolis views, busy street bars"
+      },
+      {
+        "name": "Kerameikos and Gazi",
+        "vibe": "Clubs, cocktail bars and LGBTQ+ venues"
+      },
+      {
+        "name": "Syntagma backstreets (Kolokotroni, Karytsi)",
+        "vibe": "Award-winning cocktail bars"
+      },
+      {
+        "name": "Exarchia",
+        "vibe": "Cheap student bars and rock dives"
+      },
+      {
+        "name": "Athens Riviera (summer)",
+        "vibe": "Big clubs move to the coast from June to September"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Baba au Rum",
+        "type": "cocktail bar",
+        "note": "Rum-focused bar near Syntagma open since 2009; No. 14 on Europe's 50 Best Bars 2026"
+      },
+      {
+        "name": "The Clumsies",
+        "type": "cocktail bar",
+        "note": "All-day bar on Praxitelous Street; No. 30 on Europe's 50 Best Bars 2026"
+      },
+      {
+        "name": "Line",
+        "type": "cocktail bar",
+        "note": "Kerameikos bar named the best in Europe on the 2026 list; expect queues and higher prices"
+      }
+    ],
+    "venues_note": "All three appeared on Europe's 50 Best Bars list published 30 June 2026. Verify each venue is open before display.",
+    "typical_hours": "People go out late: bars fill after 11pm and run to 3am or later; clubs from about 1am to dawn.",
+    "dress_code_note": "Smart-casual for cocktail bars and clubs; summer coast clubs are dressier and have door selection.",
+    "student_nights": "No formal student nights; cheap drinks are in Exarchia and Pangrati bars, and study-abroad groups gather in Psyrri and Gazi."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not banned in general, and people drink in squares, but police arrest for drunk or rowdy behaviour. Smoking is banned inside bars and clubs.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Apokries (carnival) parties before Lent; Clean Monday kite-flying on Filopappou Hill"
+    ],
+    "Mar": [
+      "Independence Day parade (25 March)"
+    ],
+    "Apr": [
+      "Orthodox Easter: candlelit midnight services and lamb roasts (date moves; often a week after Western Easter)"
+    ],
+    "Jun": [
+      "Athens Epidaurus Festival begins (theatre and concerts at the Odeon of Herodes Atticus, to August)",
+      "Open-air cinema season starts"
+    ],
+    "Aug": [
+      "City empties around the 15 August holiday; many tavernas close"
+    ],
+    "Sep": [
+      "Summer clubs close; city bars reopen"
+    ],
+    "Oct": [
+      "Ochi Day parades (28 October)"
+    ],
+    "Nov": [
+      "Athens Authentic Marathon on the original route from Marathon (usually the second Sunday)",
+      "Polytechnic uprising anniversary march (17 November); expect demonstrations"
+    ],
+    "Dec": [
+      "Christmas tree and markets in Syntagma Square"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Sep",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Heatwaves above 40°C can close the Acropolis at midday; wildfire risk around Attica"
+      },
+      {
+        "month": "17 November",
+        "why": "Polytechnic anniversary march; protests and police around Exarchia"
+      }
+    ],
+    "weather_summary": "Hot, dry summers and mild, sometimes rainy winters; sunny most of the year."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      45
+    ],
+    "budget_hotel": [
+      60,
+      110
+    ],
+    "mid_hotel": [
+      110,
+      200
+    ],
+    "daily_budget": 60,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per room per night (not per person), April to October: 1-star and 2-star EUR 2, 3-star EUR 5, 4-star EUR 10, 5-star EUR 15; short-term rentals EUR 8. November to March the fee drops to EUR 0.50 (1-2 star), EUR 1.50 (3-star), EUR 3 (4-star), EUR 4 (5-star) and EUR 2 for short-term rentals. Furnished rooms pay the 1-2 star rate; large houses and villas pay EUR 15 (EUR 4 in winter).",
+      "verification": "verified",
+      "source": "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html"
+    }
+  },
+  "safety": {
+    "overall": "Generally safe, with lots of people out late; pickpocketing on the metro and in tourist squares is the main risk.",
+    "pickpocket_hotspots": [
+      "Metro line 1 between Piraeus and Monastiraki, and line 3 to the airport",
+      "Monastiraki and Syntagma squares",
+      "Acropolis entrance queues",
+      "Sunday flea market crowds"
+    ],
+    "scams": [
+      "Friendly stranger invites you for a drink and the bar presents a huge bill (clip-joint scam); walk away from bar invitations",
+      "Bracelet or flower 'gift' sellers who then demand money",
+      "Unlicensed taxis or meters not switched on; use the airport rank or an app",
+      "Restaurants without itemised bills; by law you should get a receipt"
+    ],
+    "areas_caution_night": [
+      "Omonia Square and the streets around it late at night (drug use and petty crime)",
+      "Exarchia Square during demonstrations"
+    ],
+    "emergency": "112 (tourist police 1571)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and contactless almost everywhere, including the metro; small cash for kiosks and street food.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type C/F",
+    "sim_esim": "See country rules.",
+    "closures": "Many shops close on Sunday; some on weekday afternoons. Archaeological sites have shorter winter hours and close on some public holidays; summer heatwaves can close the Acropolis at midday.",
+    "lgbtq": "Friendly in the centre, with an LGBTQ+ scene in Gazi and Athens Pride in June; same-sex marriage has been legal since 2024. More conservative outside cities.",
+    "accessibility": "The Acropolis has a lift for wheelchair users (check it is running); elsewhere, broken pavements, steep streets and parked cars make the centre hard going. Newer metro stations have lifts."
+  },
+  "etiquette": [
+    "Carry your passport; police may ask for ID",
+    "Dress modestly (covered shoulders and knees) in churches and monasteries",
+    "Don't flash an open palm at someone (the moutza is an insult)",
+    "Dinner starts late, around 9-10pm; lingering is normal"
+  ],
+  "rules_and_fines_2026": [
+    "Airport taxi fixed fare rose to EUR 50 (EUR 65 midnight-5am) from 18 September 2026",
+    "Ride without a validated ticket and inspectors fine you on the spot",
+    "Causing a wildfire is a criminal offence even if accidental; no barbecues or fires outdoors",
+    "Photographing military sites is illegal",
+    "Touching or climbing ancient monuments and taking stones from sites is prohibited"
+  ],
+  "whats_new_2026": [
+    "Line in Kerameikos was named the best bar in Europe and Athens took the top two places on the first Europe's 50 Best Bars list (June 2026)",
+    "Airport taxi fixed fare up from EUR 40 to EUR 50 (September 2026)",
+    "Acropolis ticket fixed at EUR 30 all year, with no winter half price, since April 2025"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "history",
+      "ancient-sites",
+      "food",
+      "nightlife",
+      "islands",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Gateway for the islands: pair with Santorini, Mykonos or Crete. Spring and October are best; penalize July-August heat. Island ferries thin out from November to April."
+  },
+  "sources": [
+    {
+      "label": "OASA ticket prices",
+      "url": "https://www.oasa.gr/en/tickets/prices-of-products/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Athens airport taxi fixed fare 2026",
+      "url": "https://www.hemenhesap.com/en/athens-airport-taxi-fare",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Greek climate resilience fee rates (Ministerial Decision A.1202/2024)",
+      "url": "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Protothema: new Acropolis and museum ticket prices",
+      "url": "https://en.protothema.gr/2025/04/14/what-tourists-say-about-the-e30-ticket-for-the-acropolis-new-prices-for-museums-and-archaeological-sites/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Europe's 50 Best Bars 2026",
+      "url": "https://www.the50.com/stories/News/europes-50-best-bars-2026-the-list.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Clumsies",
+      "url": "https://www.theclumsies.gr/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK travel advice: Greece safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Protothema: contactless payments on Athens transport",
+      "url": "https://en.protothema.gr/2025/01/15/contactless-payments-with-cards-on-metro-trams-buses-and-trolleys-starting-today/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Metro and X95 journey times and last departures from the airport",
+      "Acropolis Museum and other site prices; free-entry day calendar",
+      "Airport taxi fare: confirm EUR 50/65 on aia.gr (the airport site still showed EUR 40/55 in late September 2026)",
+      "Metro late-night hours on weekends",
+      "Event dates (Easter, marathon, festival season)",
+      "Alcohol and smoking rules"
+    ]
+  }
+}

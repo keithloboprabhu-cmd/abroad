@@ -1,0 +1,532 @@
+{
+  "id": "thessaloniki",
+  "name": "Thessaloniki",
+  "country_code": "GR",
+  "region": "Southern Europe",
+  "lat": 40.6401,
+  "lng": 22.9444,
+  "timezone": "Europe/Athens",
+  "currency": "EUR",
+  "languages": [
+    "Greek"
+  ],
+  "tagline": "Greece's student city: a seafront promenade, Byzantine churches, Ottoman markets and the country's best food and bar scene for the money.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "American College of Thessaloniki (ACT, Anatolia College)",
+      "Aristotle University of Thessaloniki",
+      "University of Macedonia",
+      "Perrotis College (American Farm School)"
+    ],
+    "note": "Aristotle University is the largest university in Greece, so the centre is full of students during term; ACT runs English-language semesters popular with US students."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SKG",
+        "name": "Thessaloniki Macedonia Airport",
+        "km_to_center": 15
+      }
+    ],
+    "main_rail_stations": [
+      "Thessaloniki New Railway Station (trains to Athens in about 4 hours 30 minutes; check Hellenic Train for current timings)"
+    ],
+    "intercity_bus": "KTEL Macedonia bus terminal on Giannitson Street, west of the centre, for Halkidiki, Kalambaka (Meteora), Athens and the north. Halkidiki buses leave from their own terminal in the east. Coaches also run to Sofia, Skopje and Istanbul."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SKG",
+      "mode": "bus",
+      "route": "01X (daytime) or 01N (night) via the waterfront and Egnatia to the KTEL bus terminal",
+      "to": "Aristotelous Square and the railway station",
+      "minutes": 45,
+      "price": 2,
+      "currency": "EUR",
+      "notes": "OASTH lists the special-routes ticket for the airport lines at EUR 2 (EUR 1 reduced), valid 70 minutes. A September 2026 travel guide still quotes EUR 1.80; the operator's price is used. Buses run day and night, roughly every 20-40 minutes by day; journey time depends on traffic (background knowledge).",
+      "verification": "verified",
+      "source": "https://oseth.com.gr/en/bus-fare-products"
+    },
+    {
+      "from_iata": "SKG",
+      "mode": "taxi",
+      "route": "Fixed fare to the city centre",
+      "to": "City centre",
+      "minutes": 30,
+      "price": 28,
+      "currency": "EUR",
+      "notes": "Fixed EUR 28 from 5am to midnight and EUR 38 from midnight to 5am, raised in September 2026 from EUR 25 and EUR 35 (news reports from 17 September 2026 gave the rise but not its start date). Book through FREENOW or Uber, or use the rank outside arrivals.",
+      "verification": "verified",
+      "source": "https://www.davestravelpages.com/thessaloniki-airport-taxi/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "A compact, flat centre along the bay that you can walk end to end, plus OASTH buses and the metro that opened in November 2024 from the railway station under Egnatia to the east. Ano Poli (the upper town) is a steep climb or a short bus ride.",
+    "tickets": [
+      {
+        "name": "Urban zone ticket (70 minutes)",
+        "price": 0.6,
+        "currency": "EUR",
+        "notes": "City buses within the urban zone; EUR 0.30 reduced on a personalised ThessCard. Not valid on the airport lines. The metro's single fare was also EUR 0.60 when it opened; check whether one ticket now covers both metro and bus.",
+        "verification": "verified",
+        "source": "https://oseth.com.gr/en/bus-fare-products"
+      },
+      {
+        "name": "24-hour ticket (urban and suburban buses)",
+        "price": 2.5,
+        "currency": "EUR",
+        "notes": "Not valid on airport lines or the Cultural Route.",
+        "verification": "verified",
+        "source": "https://oseth.com.gr/en/bus-fare-products"
+      },
+      {
+        "name": "10+1 tickets (urban zone)",
+        "price": 5.8,
+        "currency": "EUR",
+        "notes": "Full-price packs stop charging after four rides in a day.",
+        "verification": "verified",
+        "source": "https://oseth.com.gr/en/bus-fare-products"
+      }
+    ],
+    "passes": [
+      "ThessCard 30 days EUR 16 (EUR 8 reduced), airport lines included",
+      "ThessCard 90 days EUR 45 (EUR 22.50 reduced)"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "OASTH (live bus times)",
+      "Thessaloniki Metro",
+      "Moovit",
+      "FREENOW",
+      "Hellenic Train"
+    ],
+    "rideshare": [
+      "FREENOW",
+      "Uber (licensed taxis only)"
+    ],
+    "bikes_scooters": "The flat seafront cycle path from the port to the Concert Hall is the city's best ride; rental shops and e-scooter apps operate along it.",
+    "night_transport": "Selected buses, including the 01N to the airport, run through the night; otherwise taxis via FREENOW. (Metro hours are background knowledge: roughly early morning to after midnight.)"
+  },
+  "neighborhoods": [
+    {
+      "name": "Ladadika",
+      "vibe": "Restored warehouse lanes of tavernas and bars by the port",
+      "stay_here_if": "You want food and nightlife on the doorstep"
+    },
+    {
+      "name": "Aristotelous / Agia Sofia",
+      "vibe": "The central square, shops and Byzantine churches",
+      "stay_here_if": "You want to walk everywhere"
+    },
+    {
+      "name": "Ano Poli",
+      "vibe": "Old upper town of Ottoman houses and city walls",
+      "stay_here_if": "You want views and quiet, and don't mind hills"
+    },
+    {
+      "name": "Navarinou / Kamara",
+      "vibe": "Student bars and cafes around the Arch of Galerius and the university",
+      "stay_here_if": "You want the student scene"
+    },
+    {
+      "name": "Valaoritou",
+      "vibe": "Old trading streets turned late-night bar district",
+      "stay_here_if": "You go out every night"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "White Tower and the seafront promenade",
+      "category": "landmark",
+      "why": "The city's symbol, with a museum inside and a view from the top",
+      "price_note": "Paid to enter the tower; the promenade is free",
+      "booking": "none"
+    },
+    {
+      "name": "Rotunda and Arch of Galerius",
+      "category": "history",
+      "why": "Roman emperor's monuments in the middle of student cafes",
+      "price_note": "Arch free; small fee for the Rotunda",
+      "booking": "none"
+    },
+    {
+      "name": "Archaeological Museum of Thessaloniki",
+      "category": "museum",
+      "why": "Macedonian gold and the Derveni krater",
+      "price_note": "Paid; free for EU citizens under 25 and non-EU visitors under 18",
+      "booking": "none"
+    },
+    {
+      "name": "Museum of Byzantine Culture",
+      "category": "museum",
+      "why": "One of Europe's best collections of Byzantine art",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Ano Poli and Heptapyrgion (Yedi Kule)",
+      "category": "viewpoint",
+      "why": "Old town lanes up to the fortress walls and a view over the bay",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Go up for sunset, then walk down through the lanes to dinner"
+    },
+    {
+      "name": "Church of Agios Dimitrios",
+      "category": "landmark",
+      "why": "Basilica of the city's patron saint with a Roman crypt",
+      "price_note": "Free; dress modestly",
+      "booking": "none"
+    },
+    {
+      "name": "Modiano and Kapani markets",
+      "category": "food",
+      "why": "Covered and street markets of fish, olives, spices and cheap tavernas",
+      "price_note": "Free to browse",
+      "booking": "none"
+    },
+    {
+      "name": "Umbrellas sculpture and Nea Paralia",
+      "category": "outdoors",
+      "why": "Gardens and a long waterfront walk to Zongolopoulos' Umbrellas",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Bey Hamam and the Ottoman monuments",
+      "category": "history",
+      "why": "The city's oldest Ottoman bath and the Bezesteni market hall",
+      "price_note": "Usually free when open",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset walk along the seafront from the port to the Concert Hall",
+    "Byzantine churches (UNESCO-listed) are free to enter",
+    "Free-entry days at state museums each month",
+    "Climbing Ano Poli to the Trigoniou Tower viewpoint",
+    "A coffee lasts hours: students linger over a freddo all afternoon"
+  ],
+  "student_discounts": [
+    "State museums are free for EU citizens up to 25 and non-EU visitors under 18; US students usually pay full price unless enrolled at a Greek or EU university",
+    "Reduced bus fares (EUR 0.30) on a personalised ThessCard for eligible students",
+    "Some of the cheapest food and drink of any Greek city"
+  ],
+  "hidden_gems": [
+    "Vlatadon Monastery with peacocks and a city view in Ano Poli",
+    "Jewish Museum of Thessaloniki",
+    "Atatürk's birthplace house next to the Turkish consulate",
+    "Bit Bazaar flea market lanes with bars at night",
+    "Old waterfront warehouses at the port (cinema museum and photography museum)"
+  ],
+  "day_trips": [
+    {
+      "name": "Vergina (Aigai) royal tombs",
+      "minutes": 75,
+      "mode": "KTEL bus via Veria",
+      "why": "Underground museum over the tomb of Philip II of Macedon"
+    },
+    {
+      "name": "Mount Olympus and Litochoro",
+      "minutes": 75,
+      "mode": "train or KTEL bus",
+      "why": "Gorge hikes on the home of the gods"
+    },
+    {
+      "name": "Halkidiki beaches",
+      "minutes": 90,
+      "mode": "KTEL Halkidiki bus",
+      "why": "Pine-backed turquoise beaches, the city's summer escape"
+    },
+    {
+      "name": "Pella",
+      "minutes": 50,
+      "mode": "KTEL bus",
+      "why": "Alexander the Great's birthplace and its mosaics"
+    },
+    {
+      "name": "Edessa waterfalls",
+      "minutes": 100,
+      "mode": "regional train",
+      "why": "Waterfalls tumbling through the middle of a town"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "athens",
+    "istanbul",
+    "belgrade",
+    "chania",
+    "santorini",
+    "budapest"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Bougatsa (custard or cheese filo pie) for breakfast",
+      "Koulouri Thessalonikis (sesame bread ring)",
+      "Trigona Panoramatos (cream-filled filo cones)",
+      "Gyros pita",
+      "Soutzoukakia (spiced meatballs)",
+      "Mussels and seafood meze with tsipouro",
+      "Peinirli (boat-shaped stuffed bread)"
+    ],
+    "cheap_eats": [
+      "Bougatsa shops (open early and late)",
+      "Gyros and souvlaki around the university",
+      "Kapani market tavernas",
+      "Tsipouradika (tsipouro bars) where small plates come with each round"
+    ],
+    "coffee": [
+      "Freddo espresso on the seafront or in Navarinou",
+      "Specialty coffee around Agia Sofia and Ladadika"
+    ],
+    "markets": [
+      "Kapani (Vlali) market",
+      "Modiano market",
+      "Bezesteni (old covered market)"
+    ],
+    "typical_prices": {
+      "coffee": 2.5,
+      "beer": 4,
+      "cheap_meal": 4,
+      "sit_down_meal": 15,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Valaoritou",
+        "vibe": "Dense late-night bar streets with DJs"
+      },
+      {
+        "name": "Ladadika and Ano Ladadika",
+        "vibe": "Bars and tavernas in old warehouses; cocktail bars upstairs"
+      },
+      {
+        "name": "Navarinou and Kamara",
+        "vibe": "Cheap student bars"
+      },
+      {
+        "name": "Seafront (Nikis Avenue)",
+        "vibe": "Bars with bay views, busiest in summer"
+      },
+      {
+        "name": "Bit Bazaar",
+        "vibe": "Small bars in flea-market lanes"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Thermaikos",
+        "type": "bar",
+        "note": "Seafront bar running since 1992"
+      },
+      {
+        "name": "On the Road",
+        "type": "bar",
+        "note": "Waterfront rock-and-cocktails bar since the mid-1990s"
+      },
+      {
+        "name": "Gorilla",
+        "type": "cocktail bar",
+        "note": "Ano Ladadika bar; No. 33 on Europe's 50 Best Bars 2026"
+      }
+    ],
+    "venues_note": "Listed in a January 2026 Thessaloniki bar guide (travel.gr) and, for Gorilla, on Europe's 50 Best Bars in June 2026. Verify each venue is open before display.",
+    "typical_hours": "Bars fill from about 11pm and stay busy until 3am or later; clubs run to dawn, and summer nightlife moves toward the coast.",
+    "dress_code_note": "Casual in student bars; smart-casual for cocktail bars and clubs.",
+    "student_nights": "No formal student nights; term-time weeknights are lively because of the big student population, and Navarinou bars keep prices low."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not banned, and drinking on the seafront is common, but police act on drunk or rowdy behaviour. Smoking is banned inside bars.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Carnival (Apokries) parties"
+    ],
+    "Mar": [
+      "Thessaloniki Documentary Festival"
+    ],
+    "Apr": [
+      "Orthodox Easter (date moves)"
+    ],
+    "Sep": [
+      "Thessaloniki International Fair, with the prime minister's economic speech and protests"
+    ],
+    "Oct": [
+      "Dimitria cultural festival",
+      "Feast of Agios Dimitrios and the city's liberation day (26 October)"
+    ],
+    "Nov": [
+      "Thessaloniki International Film Festival"
+    ],
+    "Dec": [
+      "Christmas lights and markets on Aristotelous Square"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot and humid; many locals leave for Halkidiki and some bars close"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, with the Vardaris north wind"
+      }
+    ],
+    "weather_summary": "Hot summers, colder winters than Athens or the islands, with an occasional icy north wind."
+  },
+  "costs": {
+    "hostel_bed": [
+      18,
+      35
+    ],
+    "budget_hotel": [
+      50,
+      90
+    ],
+    "mid_hotel": [
+      90,
+      160
+    ],
+    "daily_budget": 50,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per room per night (not per person), April to October: 1-star and 2-star EUR 2, 3-star EUR 5, 4-star EUR 10, 5-star EUR 15; short-term rentals EUR 8. November to March the fee drops to EUR 0.50 (1-2 star), EUR 1.50 (3-star), EUR 3 (4-star), EUR 4 (5-star) and EUR 2 for short-term rentals. Furnished rooms pay the 1-2 star rate; large houses and villas pay EUR 15 (EUR 4 in winter).",
+      "verification": "verified",
+      "source": "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html"
+    }
+  },
+  "safety": {
+    "overall": "Safe and relaxed, with crowds out late; the usual petty theft in busy spots.",
+    "pickpocket_hotspots": [
+      "Crowded buses on Egnatia and Tsimiski",
+      "Aristotelous Square at events",
+      "Railway station and the KTEL bus terminal"
+    ],
+    "scams": [
+      "Taxis without the meter on; insist on the meter or the fixed airport fare",
+      "Bracelet or flower sellers who then demand money"
+    ],
+    "areas_caution_night": [
+      "Around the railway station and the western port area late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted; keep coins and small notes for bus ticket machines, kiosks and bougatsa shops.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type C/F",
+    "sim_esim": "See country rules.",
+    "closures": "Shops close on Sunday and on some weekday afternoons; state museums keep shorter hours in winter.",
+    "lgbtq": "Generally friendly in the centre; Thessaloniki Pride is held each summer. More conservative than Athens in places.",
+    "accessibility": "The seafront and centre are flat with ramps; Ano Poli is steep and cobbled. Metro stations have lifts."
+  },
+  "etiquette": [
+    "Dress modestly in churches",
+    "Lunch is late (2-4pm) and dinner later still",
+    "Locals call the city 'Saloniki'; the name Macedonia is politically sensitive, so avoid arguments about it"
+  ],
+  "rules_and_fines_2026": [
+    "Airport taxi fixed fare rose to EUR 28 by day and EUR 38 at night in autumn 2026",
+    "Riding without a validated bus ticket brings an on-the-spot fine",
+    "Carry your passport for police ID checks",
+    "Causing a wildfire is a criminal offence even if accidental"
+  ],
+  "whats_new_2026": [
+    "Gorilla in Ano Ladadika made the first Europe's 50 Best Bars list (No. 33, June 2026)",
+    "Airport taxi fixed fare raised from EUR 25 to EUR 28 (September 2026)",
+    "The metro, opened in late 2024, is now the fastest way across the centre"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "food",
+      "nightlife",
+      "student-city",
+      "history",
+      "budget"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Sep",
+      "Oct"
+    ],
+    "notes": "Cheap, student-heavy and good year-round; base for Halkidiki beaches, Mount Olympus and Vergina. Islands are far, so pair with Athens by train or flight."
+  },
+  "sources": [
+    {
+      "label": "OSETH bus fare products",
+      "url": "https://oseth.com.gr/en/bus-fare-products",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Thessaloniki airport taxi guide (updated September 2026)",
+      "url": "https://www.davestravelpages.com/thessaloniki-airport-taxi/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Protothema: Thessaloniki metro opening and fares",
+      "url": "https://en.protothema.gr/2024/11/27/thessaloniki-metro-opening-date-free-ticket-period-and-ticket-prices/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Greek climate resilience fee rates (Ministerial Decision A.1202/2024)",
+      "url": "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Travel.gr: Thessaloniki best bars 2026",
+      "url": "https://www.travel.gr/en/best-of-en/thessaloniki-best-bars-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Europe's 50 Best Bars 2026",
+      "url": "https://www.the50.com/stories/News/europes-50-best-bars-2026-the-list.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK travel advice: Greece safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Whether a single ticket covers both metro and bus, and the current metro fare",
+      "Contactless bank-card payment on OASTH buses and the metro (set to false here)",
+      "Start date of the EUR 28/38 airport taxi fare",
+      "Airport bus frequency and journey time",
+      "Museum prices",
+      "Event dates",
+      "Venue list"
+    ]
+  }
+}

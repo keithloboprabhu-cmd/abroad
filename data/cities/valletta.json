@@ -1,0 +1,565 @@
+{
+  "id": "valletta",
+  "name": "Valletta and Malta",
+  "country_code": "MT",
+  "region": "Southern Europe",
+  "lat": 35.8989,
+  "lng": 14.5146,
+  "timezone": "Europe/Malta",
+  "currency": "EUR",
+  "languages": [
+    "Maltese",
+    "English"
+  ],
+  "tagline": "A golden-stone fortress capital on a small, English-speaking island: harbours, prehistoric temples, Gozo and Comino by ferry, and Paceville's clubs.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Malta",
+      "Many English-language schools in Sliema and St Julian's"
+    ],
+    "note": "English is an official language, so a handful of US programs and exchanges use the University of Malta; the island is also a big English-language-school destination."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MLA",
+        "name": "Malta International Airport (Luqa)",
+        "km_to_center": 8
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "No rail. All buses on Malta radiate from the Valletta bus terminus outside City Gate. Fast catamarans run from Valletta's Grand Harbour to Pozzallo and Catania in Sicily, and a fast ferry links Valletta with Gozo."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MLA",
+      "mode": "bus",
+      "route": "TD4 Airport Direct",
+      "to": "Valletta bus terminus (City Gate), continuing to the Gozo fast ferry",
+      "minutes": 25,
+      "price": 3,
+      "currency": "EUR",
+      "notes": "EUR 3 per passenger, cash or contactless on board, every 30 minutes. TD3 goes to Sliema and St Julian's (EUR 3), TD1 to Bugibba and Cirkewwa (EUR 3.50). With a 12-journey card the airport counts as two journeys. Journey time is background knowledge.",
+      "verification": "verified",
+      "source": "https://www.publictransport.com.mt/en/airport"
+    },
+    {
+      "from_iata": "MLA",
+      "mode": "taxi or ride-hailing app",
+      "route": "White taxi from the arrivals kiosk, or Bolt / Uber / eCabs",
+      "to": "Valletta",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Airport taxis work on set fares paid at the kiosk; app rides are usually cheaper. The official fare list could not be opened during this research.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Valletta itself is small and walkable (with steep streets). Malta Public Transport buses reach everywhere on the island from the Valletta terminus but are slow in traffic; harbour ferries to Sliema and the Three Cities are faster and scenic. Ride-hailing apps are cheap and widely used.",
+    "tickets": [
+      {
+        "name": "Single bus ticket, day routes (2 hours, free transfers)",
+        "price": 2.5,
+        "currency": "EUR",
+        "notes": "Summer fare; EUR 2.00 in the winter period (18 October 2026 to 12 June 2027). Buy from the driver with cash, contactless card or phone. EUR 50 fine for riding without a valid ticket.",
+        "verification": "verified",
+        "source": "https://www.publictransport.com.mt/en/fares"
+      },
+      {
+        "name": "Night route single (N routes)",
+        "price": 3,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.publictransport.com.mt/en/fares"
+      },
+      {
+        "name": "12 Single Day Journeys card",
+        "price": 19,
+        "currency": "EUR",
+        "notes": "Twelve day-route journeys with transfers, shareable in a group, valid six months from first use; night and airport routes count as two journeys.",
+        "verification": "verified",
+        "source": "https://www.publictransport.com.mt/en/fares"
+      },
+      {
+        "name": "Explore Flex, 7 days (unlimited buses, airport included)",
+        "price": 27,
+        "currency": "EUR",
+        "notes": "The same page also mentions an Explore Adult 7-day card at EUR 25; check which is on sale. A 4-day version starts at EUR 21.",
+        "verification": "verified",
+        "source": "https://www.publictransport.com.mt/en/fares"
+      }
+    ],
+    "passes": [
+      "Explore Flex add-ons bundle the Gozo fast ferry, harbour cruise or hop-on bus",
+      "Semester students living in Malta can apply for a personalised tallinja card (free travel is for residents)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "tallinja (Malta Public Transport)",
+      "Bolt",
+      "Uber",
+      "eCabs",
+      "Gozo Channel / Gozo HighSpeed"
+    ],
+    "rideshare": [
+      "Bolt",
+      "Uber",
+      "eCabs"
+    ],
+    "bikes_scooters": "Traffic is heavy and roads narrow, so cycling is for the brave; e-bike and scooter shares have come and gone. Harbour ferries and buses are better.",
+    "night_transport": "Night routes (N) run on weekends and in summer, including Paceville to Valletta and the main resorts, for EUR 3; otherwise use Bolt, Uber or eCabs."
+  },
+  "neighborhoods": [
+    {
+      "name": "Valletta",
+      "vibe": "Baroque capital, quiet at night except Strait Street's bars",
+      "stay_here_if": "You want history, harbour views and the bus hub"
+    },
+    {
+      "name": "Sliema",
+      "vibe": "Seafront promenade, shops and rocky swimming spots, ferry to Valletta",
+      "stay_here_if": "You want a practical, lively base"
+    },
+    {
+      "name": "St Julian's / Paceville",
+      "vibe": "Malta's club and bar district around Spinola Bay",
+      "stay_here_if": "You plan to go out most nights"
+    },
+    {
+      "name": "Gżira / Msida",
+      "vibe": "Cheaper residential areas near Sliema and the university",
+      "stay_here_if": "You're on a budget or studying at the university"
+    },
+    {
+      "name": "The Three Cities (Birgu, Senglea, Cospicua)",
+      "vibe": "Older fortified towns across the Grand Harbour, calm and local",
+      "stay_here_if": "You want character and quiet, with a ferry to Valletta"
+    },
+    {
+      "name": "Gozo (Victoria, Marsalforn, Xlendi)",
+      "vibe": "Slower, greener sister island",
+      "stay_here_if": "You want diving, hiking and quiet"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "St John's Co-Cathedral",
+      "category": "landmark",
+      "why": "Gilded Knights' church with Caravaggio's Beheading of Saint John",
+      "price_note": "Paid; covered shoulders and knees required",
+      "booking": "recommended"
+    },
+    {
+      "name": "Upper Barrakka Gardens and Saluting Battery",
+      "category": "viewpoint",
+      "why": "Grand Harbour view and the noon and 4pm cannon salute",
+      "price_note": "Gardens free; battery tour paid",
+      "booking": "none",
+      "student_tip": "Take the lift down to the waterfront for the ferry to the Three Cities"
+    },
+    {
+      "name": "Ħal Saflieni Hypogeum",
+      "category": "history",
+      "why": "5,000-year-old underground burial complex, UNESCO-listed",
+      "price_note": "Paid; tiny daily quota",
+      "booking": "required",
+      "student_tip": "Book weeks ahead on Heritage Malta's site"
+    },
+    {
+      "name": "Mdina",
+      "category": "neighborhood",
+      "why": "The walled 'Silent City' on a hill in the island's centre",
+      "price_note": "Free to walk",
+      "booking": "none"
+    },
+    {
+      "name": "Ġgantija and Ħaġar Qim temples",
+      "category": "history",
+      "why": "Megalithic temples older than the Egyptian pyramids",
+      "price_note": "Paid (Heritage Malta)",
+      "booking": "none"
+    },
+    {
+      "name": "Comino's Blue Lagoon",
+      "category": "outdoors",
+      "why": "Electric-blue water between Comino and Cominotto",
+      "price_note": "Paid boats from Ċirkewwa, Mġarr or Sliema; visitor numbers are managed in summer, and a EUR 5 Comino fee is planned in Budget 2027",
+      "booking": "recommended"
+    },
+    {
+      "name": "Fort St Elmo and the National War Museum",
+      "category": "history",
+      "why": "Star fort at Valletta's tip, from the Great Siege to WWII",
+      "price_note": "Paid (Heritage Malta)",
+      "booking": "none"
+    },
+    {
+      "name": "The Three Cities and the Grand Harbour",
+      "category": "neighborhood",
+      "why": "Birgu's lanes and Fort St Angelo by ferry or traditional dgħajsa boat",
+      "price_note": "Ferry and Fort St Angelo paid; streets free",
+      "booking": "none"
+    },
+    {
+      "name": "Gozo: Citadel, Ramla Bay and Dwejra",
+      "category": "outdoors",
+      "why": "Hilltop citadel, red-sand beach and dramatic coastline",
+      "price_note": "Ferry paid; Citadel walls free",
+      "booking": "none"
+    },
+    {
+      "name": "Marsaxlokk Sunday fish market",
+      "category": "food",
+      "why": "Colourful luzzu boats and a seafront market",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Upper and Lower Barrakka Gardens and the noon gun",
+    "Swimming off the rocks in Sliema or at St Peter's Pool",
+    "Walking Mdina in the evening",
+    "Pastizzi (ricotta or pea pastries) for well under EUR 1 each at a pastizzeria",
+    "Friday open-air jazz on the Bridge Bar steps in summer (bring or rent a cushion)"
+  ],
+  "student_discounts": [
+    "Heritage Malta sites offer student tickets with a valid student card",
+    "The 12-journey bus card can be shared within a group",
+    "Semester students who become residents get free public transport on a personalised tallinja card"
+  ],
+  "hidden_gems": [
+    "Għar Lapsi and Wied iż-Żurrieq swimming coves",
+    "Dingli Cliffs at sunset",
+    "St Peter's Pool near Marsaxlokk",
+    "Casa Rocca Piccola, a noble family's palace in Valletta",
+    "Village festa fireworks on summer weekends"
+  ],
+  "day_trips": [
+    {
+      "name": "Mdina and Rabat",
+      "minutes": 35,
+      "mode": "bus from Valletta",
+      "why": "Walled city and St Paul's catacombs"
+    },
+    {
+      "name": "The Three Cities",
+      "minutes": 10,
+      "mode": "harbour ferry",
+      "why": "Older fortified towns and Fort St Angelo"
+    },
+    {
+      "name": "Gozo",
+      "minutes": 45,
+      "mode": "fast ferry from Valletta (or bus to Ċirkewwa and the car ferry)",
+      "why": "Citadel, beaches and diving"
+    },
+    {
+      "name": "Comino and the Blue Lagoon",
+      "minutes": 90,
+      "mode": "bus to Ċirkewwa, then boat",
+      "why": "Swimming in the Blue Lagoon (go early)"
+    },
+    {
+      "name": "Marsaxlokk and St Peter's Pool",
+      "minutes": 35,
+      "mode": "bus",
+      "why": "Sunday fish market and rock swimming"
+    },
+    {
+      "name": "Blue Grotto and Ħaġar Qim",
+      "minutes": 45,
+      "mode": "bus",
+      "why": "Sea caves by boat and clifftop temples"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "palermo",
+    "siracusa",
+    "taormina",
+    "rome",
+    "naples",
+    "athens"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pastizzi (ricotta or pea pastries)",
+      "Ftira (Maltese bread sandwich, especially from Gozo)",
+      "Rabbit stew (stuffat tal-fenek)",
+      "Lampuki pie (dorado, in autumn)",
+      "Ħobż biż-żejt (bread with tomato paste, olive oil and capers)",
+      "Kinnie (bitter-orange soda) and Cisk lager"
+    ],
+    "cheap_eats": [
+      "Pastizzerias (Crystal Palace in Rabat is the famous one)",
+      "Ftira and kiosk snacks",
+      "Village band-club bars (kazini) for cheap drinks"
+    ],
+    "coffee": [
+      "Caffe Cordina in Valletta (historic)",
+      "Specialty coffee in Valletta and Sliema"
+    ],
+    "markets": [
+      "Is-Suq tal-Belt (Valletta food hall)",
+      "Marsaxlokk Sunday fish market"
+    ],
+    "typical_prices": {
+      "coffee": 2.5,
+      "beer": 4,
+      "cheap_meal": 8,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Paceville (St Julian's)",
+        "vibe": "Dense, loud club district, mainly 18-28, open until about 4am"
+      },
+      {
+        "name": "Strait Street, Valletta",
+        "vibe": "The old sailors' street, now wine bars and live music"
+      },
+      {
+        "name": "Valletta Waterfront",
+        "vibe": "Restaurants and late bars in old harbour warehouses"
+      },
+      {
+        "name": "Sliema seafront",
+        "vibe": "Pubs and lounge bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Trabuxu Wine Bar",
+        "type": "wine bar",
+        "note": "Maltese wines in a vaulted cellar at 2 Strait Street; book at weekends"
+      },
+      {
+        "name": "The Pub",
+        "type": "pub",
+        "note": "Tiny Archbishop Street pub known for Oliver Reed memorabilia"
+      },
+      {
+        "name": "Bridge Bar",
+        "type": "bar",
+        "note": "Friday open-air jazz on the steps of St Ursula Street, May to October"
+      },
+      {
+        "name": "Havana Club",
+        "type": "club",
+        "note": "Long-running Paceville club for R&B and hip-hop"
+      }
+    ],
+    "venues_note": "All four are listed in a Valletta nightlife guide updated 23 April 2026. Verify each venue is open before display.",
+    "typical_hours": "Valletta bars to about 1am; Paceville clubs to 4am or later, busiest on Friday and Saturday.",
+    "dress_code_note": "Relaxed in Paceville; smart-casual in hotel bars, where beachwear and flip-flops can be refused.",
+    "student_nights": "Paceville clubs run promotions aimed at language-school and university students, especially in summer; check each club."
+  },
+  "cannabis": {
+    "status": "legal for adults in limited amounts; no legal purchase for visitors; public use fined",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "17",
+    "public_drinking": "Not banned in general, but police act on drunk or rowdy behaviour, especially in Paceville, and glass is banned at some events.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Carnival in Valletta and Nadur (Gozo)"
+    ],
+    "Mar": [
+      "Holy Week processions (dates move with Easter)"
+    ],
+    "Apr": [
+      "Malta International Fireworks Festival (late April into May)"
+    ],
+    "Jun": [
+      "Village festa season begins (to September)",
+      "Isle of MTV free concert in Floriana (in years it is held)"
+    ],
+    "Jul": [
+      "Malta Jazz Festival in Valletta"
+    ],
+    "Sep": [
+      "Victory Day regatta in the Grand Harbour (8 September)"
+    ],
+    "Oct": [
+      "Notte Bianca, a free all-night arts event in Valletta"
+    ],
+    "Dec": [
+      "Christmas lights and nativity displays"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Very hot and humid, with peak prices and crowds at Comino"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Windy and damp; sea ferries can be cancelled"
+      }
+    ],
+    "weather_summary": "Hot, dry summers and mild, windy winters; the sea is warm enough to swim from June to October."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      45
+    ],
+    "budget_hotel": [
+      60,
+      120
+    ],
+    "mid_hotel": [
+      120,
+      220
+    ],
+    "daily_budget": 65,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 1.50 per person per night (guests aged 18 and over). Charged for up to 15 nights per visit, a cap of EUR 22.50 per person across Malta and Gozo; in force since 1 July 2026. Budget 2027 plans a large rise on 1 January 2027 to EUR 8 per night for guests of collective accommodation (capped at EUR 64 per stay) and EUR 10 per adult per night for short-term lets (capped at EUR 80); its legal notice was not confirmed during this research.",
+      "verification": "verified",
+      "sources": [
+        "https://mta.com.mt/environmental-contribution/",
+        "https://www.rustourismnews.com/?p=149762"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe overall; Paceville at night and summer crowds bring petty theft, fights and drink spiking.",
+    "pickpocket_hotspots": [
+      "Paceville on weekend nights",
+      "Crowded buses to the airport and Ċirkewwa",
+      "Valletta bus terminus and Sliema ferries"
+    ],
+    "scams": [
+      "Restaurants adding unexpected cover or service charges; check the menu",
+      "Boat trips that overpromise Blue Lagoon time; check the schedule before paying"
+    ],
+    "areas_caution_night": [
+      "Paceville's main streets after 2am at weekends"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and contactless widely accepted, including on buses; cash for pastizzerias, kiosks and village bars.",
+    "tap_water": "Safe but desalinated and tastes salty; most people drink bottled or filtered water.",
+    "plug": "Type G (UK three-pin)",
+    "sim_esim": "See country rules.",
+    "closures": "Many shops close for a long lunch and on Sundays; Heritage Malta sites have shorter winter hours and close on some public holidays.",
+    "lgbtq": "Very friendly: Malta tops European rankings for LGBTQ+ legal rights, and EuroPride was held in Valletta in 2023.",
+    "accessibility": "Valletta is hilly with many steps; low-floor buses and the Barrakka lift help. Older towns are cobbled."
+  },
+  "etiquette": [
+    "Cover shoulders and knees in churches, especially St John's Co-Cathedral",
+    "Don't walk around towns in swimwear",
+    "Traffic drives on the left; look right first when crossing",
+    "Festa weekends mean road closures, brass bands and fireworks; join in or plan around them"
+  ],
+  "rules_and_fines_2026": [
+    "Eco-contribution tripled to EUR 1.50 per adult per night from 1 July 2026 (cap EUR 22.50 per visit)",
+    "EUR 50 fine for riding a bus without a valid ticket",
+    "Smoking or using cannabis in public is fined (EUR 235, more near minors), even though small amounts are decriminalised",
+    "Nudity and topless sunbathing are illegal on public beaches"
+  ],
+  "whats_new_2026": [
+    "Eco-contribution rose from EUR 0.50 to EUR 1.50 per night on 1 July 2026",
+    "Budget 2027 (October 2026) proposes EUR 8-10 a night accommodation fees, a EUR 10 cruise passenger fee and a EUR 5 Comino fee from 1 January 2027",
+    "Winter bus fare of EUR 2.00 applies from 18 October 2026 to 12 June 2027"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "history",
+      "beaches",
+      "islands",
+      "diving",
+      "nightlife",
+      "english-speaking"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Stay in Sliema or Valletta and day-trip across the island and to Gozo and Comino. Mild winters make it a good off-season trip. Accommodation fees are planned to rise sharply in January 2027."
+  },
+  "sources": [
+    {
+      "label": "Malta Public Transport fares",
+      "url": "https://www.publictransport.com.mt/en/fares",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Malta Public Transport airport routes",
+      "url": "https://www.publictransport.com.mt/en/airport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MTA environmental contribution",
+      "url": "https://mta.com.mt/environmental-contribution/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RusTourismNews: Malta Budget 2027 tourist charges",
+      "url": "https://www.rustourismnews.com/?p=149762",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Malta Business Weekly: eco-contribution tripled from July 2026",
+      "url": "https://maltabusinessweekly.com/malta-to-triple-tourist-eco-contribution-from-july/30436/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "EuropeNightlife: Valletta nightlife (April 2026)",
+      "url": "https://europenightlife.com/malta/valletta/valletta-nightlife",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK travel advice: Malta safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/malta/safety-and-security",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Budget 2027 eco-contribution: legal notice and final rates before 1 January 2027",
+      "Airport taxi set fares",
+      "Explore card price (EUR 25 vs EUR 27 on the same page)",
+      "Heritage Malta and Co-Cathedral prices and student rates",
+      "Comino visitor management and the planned EUR 5 fee",
+      "Drinking age (17) and beach nudity rules",
+      "Event dates",
+      "Venue list"
+    ]
+  }
+}

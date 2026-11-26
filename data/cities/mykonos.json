@@ -1,0 +1,498 @@
+{
+  "id": "mykonos",
+  "name": "Mykonos",
+  "country_code": "GR",
+  "region": "Southern Europe",
+  "lat": 37.4467,
+  "lng": 25.3289,
+  "timezone": "Europe/Athens",
+  "currency": "EUR",
+  "languages": [
+    "Greek"
+  ],
+  "tagline": "Windmills, whitewashed lanes and the Aegean's biggest party scene, at the highest prices in Greece; Delos is a boat ride away.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [],
+    "note": "No study-abroad programs are based here; students visit on island-hopping trips from Athens, mostly in May, June and September."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "JMK",
+        "name": "Mykonos Island National Airport",
+        "km_to_center": 4
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "No rail. Ferries from Piraeus and Rafina (Athens), Santorini, Paros, Naxos and Tinos dock at the New Port in Tourlos, about 2 km north of town; a sea bus and buses link it to Chora. Rafina is the shorter crossing from Athens airport."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "JMK",
+      "mode": "bus",
+      "route": "KTEL Mykonos, airport to Fabrika bus station",
+      "to": "Fabrika (Chora)",
+      "minutes": 15,
+      "price": 2.5,
+      "currency": "EUR",
+      "notes": "EUR 2.50 one way, bought from the driver (cash), hourly from about 9:15am to 10:15pm in summer. Other guides quote EUR 1.60 or EUR 2.00 and the operator's site does not publish fares, so check on board. Walking to town takes about 30-40 minutes.",
+      "verification": "verified",
+      "source": "https://www.davestravelpages.com/mykonos-airport-to-mykonos-town/"
+    },
+    {
+      "from_iata": "JMK",
+      "mode": "taxi",
+      "route": "Taxi rank or pre-booked transfer",
+      "to": "Chora",
+      "minutes": 10,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Few taxis and long queues in summer; a July 2026 guide puts the fare at roughly EUR 15-20, but there is no official fixed fare. Pre-book through your hotel or agree the price first.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Chora (Mykonos Town) is a car-free maze you walk. KTEL buses from Fabrika and the Old Port reach the main south-coast beaches, Ano Mera and the ports; sea taxis link Platis Gialos with Paradise and other beaches. Elsewhere you need a bus, taxi, scooter or quad.",
+    "tickets": [
+      {
+        "name": "KTEL bus single, Fabrika to the airport",
+        "price": 2.5,
+        "currency": "EUR",
+        "notes": "From a guide updated July 2026; buy from the driver in cash.",
+        "verification": "verified",
+        "source": "https://www.davestravelpages.com/mykonos-airport-to-mykonos-town/"
+      },
+      {
+        "name": "KTEL bus single, town to the beaches",
+        "price": null,
+        "currency": "EUR",
+        "notes": "Guides published in 2026 give single fares from about EUR 1.60 to EUR 2.80 depending on distance; the operator's site lists routes but no fares. Kiosks at Fabrika and the Old Port sell tickets; drivers take cash.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "No visitor pass; pay per ride",
+      "Sea taxi tickets from Platis Gialos to the southern beaches are sold at the jetty"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Mykonos Bus (KTEL timetables and online tickets)",
+      "Ferryhopper",
+      "FREENOW (very few cars)"
+    ],
+    "rideshare": [
+      "FREENOW (limited)"
+    ],
+    "bikes_scooters": "Quads and scooters are popular but roads are narrow and accidents common; you need a licence valid for the vehicle (a US licence with an International Driving Permit at minimum, and a motorcycle licence for scooters). Helmets are mandatory.",
+    "night_transport": "In summer some buses to Paradise and the main beaches run late into the night; otherwise taxis are scarce, so book or plan to walk. Off-season there is almost nothing after dark. (Background knowledge.)"
+  },
+  "neighborhoods": [
+    {
+      "name": "Chora (Mykonos Town)",
+      "vibe": "Whitewashed lanes, boutiques and bars; loud at night",
+      "stay_here_if": "You want to walk to the bars and the ferry"
+    },
+    {
+      "name": "Paradise / Super Paradise",
+      "vibe": "Party beaches with camping, cabins and clubs",
+      "stay_here_if": "You came to party and want the cheapest beds"
+    },
+    {
+      "name": "Platis Gialos / Psarou",
+      "vibe": "Family beach resort with sea-taxi links; Psarou is glitzy",
+      "stay_here_if": "You want a beach base with buses to town"
+    },
+    {
+      "name": "Ornos",
+      "vibe": "Sheltered bay close to town, quieter evenings",
+      "stay_here_if": "You want calm but close to Chora"
+    },
+    {
+      "name": "Ano Mera",
+      "vibe": "Inland village with a monastery and tavernas on the square",
+      "stay_here_if": "You want local life and lower prices"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Delos",
+      "category": "history",
+      "why": "Sacred island of Apollo, one of Greece's greatest archaeological sites",
+      "price_note": "Boat from the Old Port plus a site ticket; free for EU citizens under 25 and non-EU visitors under 18; no overnight stays on the island",
+      "booking": "recommended",
+      "student_tip": "Take the first boat, bring water and a hat; there is almost no shade"
+    },
+    {
+      "name": "Little Venice",
+      "category": "neighborhood",
+      "why": "Houses with balconies over the sea and the island's sunset bars",
+      "price_note": "Free; drinks are expensive",
+      "booking": "none"
+    },
+    {
+      "name": "Kato Mili windmills",
+      "category": "landmark",
+      "why": "The row of windmills on the ridge above Little Venice",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Panagia Paraportiani",
+      "category": "landmark",
+      "why": "Lumpy whitewashed church built from five chapels",
+      "price_note": "Free (exterior)",
+      "booking": "none"
+    },
+    {
+      "name": "Chora lanes and Matoyianni Street",
+      "category": "neighborhood",
+      "why": "The maze built to confuse pirates, now lined with shops and bars",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Paradise and Super Paradise beaches",
+      "category": "outdoors",
+      "why": "The party beaches, busiest from afternoon",
+      "price_note": "Free beach; sunbeds and beach clubs are paid",
+      "booking": "none"
+    },
+    {
+      "name": "Armenistis lighthouse",
+      "category": "viewpoint",
+      "why": "Sunset over Tinos away from the crowds",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Monastery of Panagia Tourliani, Ano Mera",
+      "category": "culture",
+      "why": "16th-century monastery with a carved bell tower",
+      "price_note": "Free; dress modestly",
+      "booking": "none"
+    },
+    {
+      "name": "Archaeological Museum of Mykonos",
+      "category": "museum",
+      "why": "Finds from Delos and nearby Rhenia",
+      "price_note": "Paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset from the windmills instead of a Little Venice bar",
+    "Public beaches: you can always lay a towel down away from the paid sunbeds",
+    "Gyros pita in Chora's back lanes",
+    "Walking Chora's lanes early in the morning before the shops open",
+    "Agios Sokratis, Fokos and other north-coast beaches for free, quiet swimming"
+  ],
+  "student_discounts": [
+    "Delos and the museum are free for EU citizens up to 25 and non-EU visitors under 18; US students usually pay full price",
+    "Visiting in May, early June or late September cuts room prices sharply",
+    "Paradise-area camping and cabins are the cheapest beds on the island"
+  ],
+  "hidden_gems": [
+    "Fokos beach and its taverna on the north coast",
+    "Kapari beach near the Armenistis lighthouse",
+    "Aegean Maritime Museum in Chora",
+    "Tinos by ferry for pilgrimage churches and marble villages"
+  ],
+  "day_trips": [
+    {
+      "name": "Delos",
+      "minutes": 30,
+      "mode": "boat from the Old Port",
+      "why": "UNESCO-listed sacred island"
+    },
+    {
+      "name": "Tinos",
+      "minutes": 30,
+      "mode": "ferry",
+      "why": "Marble villages and the Panagia Evangelistria church"
+    },
+    {
+      "name": "Paros",
+      "minutes": 60,
+      "mode": "fast ferry",
+      "why": "Naoussa harbour and cheaper beaches"
+    },
+    {
+      "name": "Naxos",
+      "minutes": 75,
+      "mode": "fast ferry",
+      "why": "The Portara temple gate and long sandy beaches"
+    },
+    {
+      "name": "Ano Mera and the north beaches",
+      "minutes": 20,
+      "mode": "bus or scooter",
+      "why": "Village lunch and quiet coves"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "santorini",
+    "athens",
+    "chania",
+    "thessaloniki",
+    "istanbul"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Kopanisti (peppery local cheese spread)",
+      "Louza (cured pork)",
+      "Kremidopita (onion pie)",
+      "Amygdalota (almond sweets)",
+      "Gyros pita",
+      "Fresh fish and octopus by the harbour"
+    ],
+    "cheap_eats": [
+      "Gyros and souvlaki shops in Chora's back lanes",
+      "Bakeries for pies and koulouri",
+      "Supermarket picnics on the beach"
+    ],
+    "coffee": [
+      "Freddo espresso; Little Venice cafes charge a premium for the view"
+    ],
+    "markets": [
+      "Fish market by the Old Port in the morning",
+      "Supermarkets near Fabrika"
+    ],
+    "typical_prices": {
+      "coffee": 5,
+      "beer": 9,
+      "cheap_meal": 7,
+      "sit_down_meal": 40,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Chora lanes",
+        "vibe": "Bars and small clubs from 11pm to dawn"
+      },
+      {
+        "name": "Little Venice",
+        "vibe": "Sunset cocktail bars on the water"
+      },
+      {
+        "name": "Paradise and Super Paradise",
+        "vibe": "Beach parties and big-name DJ clubs"
+      },
+      {
+        "name": "Old Port waterfront",
+        "vibe": "LGBTQ+ bars and drag shows"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Cavo Paradiso",
+        "type": "club",
+        "note": "Open-air club on the cliff above Paradise Beach, going since 1993; international DJs from late May to September, and big nights carry a high cover charge"
+      },
+      {
+        "name": "Skandinavian Bar",
+        "type": "bar and club",
+        "note": "Long-running, cheaper late-night bar in the Chora lanes"
+      },
+      {
+        "name": "JackieO' Town Bar",
+        "type": "LGBTQ+ bar",
+        "note": "Drag shows and a mixed crowd in Chora"
+      }
+    ],
+    "venues_note": "Cavo Paradiso's history and 2026 season come from a July 2026 guide; the other two are listed in a July 2026 Mykonos Town nightlife guide. Nightlife is seasonal (about May to early October). Verify each venue is open before display.",
+    "typical_hours": "Sunset bars from about 6pm, town bars from 9pm to 3am, clubs from 1am to sunrise.",
+    "dress_code_note": "Beach-chic; beach clubs and big clubs have door selection and minimum spends for tables.",
+    "student_nights": "No student nights; Skandinavian and the bus-reachable Paradise beach parties are the cheaper options."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not banned in general, but police patrol Chora and arrest for drunk or rowdy behaviour; glass on beaches is discouraged because of fire risk.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "May": [
+      "Season opening; beach clubs and Cavo Paradiso start up late in the month"
+    ],
+    "Jun": [
+      "Cruise season peak begins"
+    ],
+    "Aug": [
+      "Peak party season and the 15 August Panagia festival, with the highest prices of the year",
+      "XLSIOR LGBTQ+ festival (usually late August)"
+    ],
+    "Sep": [
+      "Closing parties at the clubs"
+    ],
+    "Nov": [
+      "Most hotels, clubs and shops closed until spring"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "May",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Highest prices in Greece, full ferries and cruise crowds; strong meltemi wind"
+      },
+      {
+        "month": "Nov-Mar",
+        "why": "Most of the island closes; ferries can be cancelled by wind"
+      }
+    ],
+    "weather_summary": "Hot, dry and very windy in summer; mild, quiet and windy in winter."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      90
+    ],
+    "budget_hotel": [
+      90,
+      200
+    ],
+    "mid_hotel": [
+      200,
+      450
+    ],
+    "daily_budget": 110,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per room per night (not per person), April to October: 1-star and 2-star EUR 2, 3-star EUR 5, 4-star EUR 10, 5-star EUR 15; short-term rentals EUR 8. November to March the fee drops to EUR 0.50 (1-2 star), EUR 1.50 (3-star), EUR 3 (4-star), EUR 4 (5-star) and EUR 2 for short-term rentals. Large houses and villas pay EUR 15 (EUR 4 in winter). The room fee is the same as elsewhere in Greece; only cruise passengers pay more here: EUR 20 per person from June to September, EUR 12 in April, May and October and EUR 4 in winter, through the cruise line.",
+      "verification": "verified",
+      "sources": [
+        "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html",
+        "https://cruiseindustrynews.com/cruise-news/2025/07/greece-starts-charging-taxes-for-cruise-guests/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Low crime, but heavy drinking, quad and scooter crashes and drink spiking in crowded clubs are the real risks.",
+    "pickpocket_hotspots": [
+      "Little Venice at sunset",
+      "Fabrika bus station",
+      "Crowded clubs and beach parties"
+    ],
+    "scams": [
+      "Bar or restaurant bills far above the menu, or menus without prices; check before ordering",
+      "Sunbed 'minimum spend' sprung on you at beach clubs",
+      "Rental shops charging for pre-existing quad or scooter damage; photograph it first"
+    ],
+    "areas_caution_night": [
+      "Roads between town and the beaches at night on a quad or scooter",
+      "Walking unlit roads back from Paradise after clubbing; use the late bus or a booked taxi"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards in most hotels, shops and bars; keep cash for buses, some taxis and small tavernas.",
+    "tap_water": "Do not drink: tap water is desalinated. Buy bottled water.",
+    "plug": "Type C/F",
+    "sim_esim": "See country rules.",
+    "closures": "Highly seasonal: most hotels, clubs and many restaurants close from November to April, and bus and ferry services shrink.",
+    "lgbtq": "One of Europe's most LGBTQ+-friendly islands for decades, with gay bars by the Old Port and gay-friendly beaches (Elia, Super Paradise).",
+    "accessibility": "Chora's narrow, stepped, cobbled lanes are hard for wheelchairs; beaches and the new port are easier but transport is limited."
+  },
+  "etiquette": [
+    "Cover up away from the beach; swimwear in shops and churches is frowned on",
+    "Dress modestly in churches and monasteries",
+    "Ask before photographing locals and their homes",
+    "Keep noise down in Chora's residential lanes late at night"
+  ],
+  "rules_and_fines_2026": [
+    "Cruise passengers pay a EUR 20 fee per person per call from June to September (since July 2025)",
+    "Helmets are mandatory on scooters and quads; police fine riders without the right licence",
+    "Causing a wildfire is a criminal offence even if accidental",
+    "Restaurants must give an itemised bill; ask for a receipt"
+  ],
+  "whats_new_2026": [
+    "Cavo Paradiso's 2026 season ran with international DJ residencies from late May",
+    "Cruise fee of EUR 20 per passenger in summer is now in its second season"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "islands",
+      "beaches",
+      "nightlife",
+      "lgbtq-friendly",
+      "ancient-sites"
+    ],
+    "budget_tier": 5,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "The most expensive place in Greece in July and August; aim for June or September. Pair with Santorini, Paros or Naxos by ferry, or fly from Athens. Almost everything closes from November to April."
+  },
+  "sources": [
+    {
+      "label": "Mykonos airport to town (updated July 2026)",
+      "url": "https://www.davestravelpages.com/mykonos-airport-to-mykonos-town/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Mykonos Bus (KTEL)",
+      "url": "https://mykonosbus.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Greek climate resilience fee rates (Ministerial Decision A.1202/2024)",
+      "url": "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cruise Industry News: Greece starts charging cruise fee",
+      "url": "https://cruiseindustrynews.com/cruise-news/2025/07/greece-starts-charging-taxes-for-cruise-guests/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Discover Cyclades: Cavo Paradiso guide (July 2026)",
+      "url": "https://discovercyclades.gr/el/blog/cavo-paradiso-mykonos",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "EuropeNightlife: Mykonos Town nightlife (July 2026)",
+      "url": "https://europenightlife.com/greece/mykonos/mykonos-town-nightlife",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK travel advice: Greece safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "KTEL bus fares (sources give EUR 1.60 to EUR 2.80; operator publishes none)",
+      "Airport taxi fare",
+      "Delos boat and site ticket prices",
+      "Late-night summer bus services",
+      "Event dates (XLSIOR festival)",
+      "Venue list and seasonal opening"
+    ]
+  }
+}

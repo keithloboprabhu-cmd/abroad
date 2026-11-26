@@ -1,0 +1,506 @@
+{
+  "id": "santorini",
+  "name": "Santorini",
+  "country_code": "GR",
+  "region": "Southern Europe",
+  "lat": 36.3932,
+  "lng": 25.4615,
+  "timezone": "Europe/Athens",
+  "currency": "EUR",
+  "languages": [
+    "Greek"
+  ],
+  "tagline": "White villages on the rim of a flooded volcano: famous sunsets and black-sand beaches, at the highest prices in the Cyclades.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [],
+    "note": "No study-abroad programs are based here; students come for a weekend from Athens or as part of island-hopping trips."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "JTR",
+        "name": "Santorini (Thira) International Airport",
+        "km_to_center": 6
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "No rail. Ferries and fast boats dock at Athinios port, 10 km south of Fira, from Piraeus and Rafina (Athens) and from the other Cyclades and Crete. Local KTEL buses meet many ferries."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "JTR",
+      "mode": "bus",
+      "route": "KTEL Santorini, airport to Fira (route via Kamari and Monolithos)",
+      "to": "Fira bus station",
+      "minutes": 20,
+      "price": 2.2,
+      "currency": "EUR",
+      "notes": "EUR 2.20, students EUR 1.70 (25% off), night fare (00:30-05:00) EUR 2.80; fares updated 19 May 2026. Buses are not timed to every flight and run less often outside summer; carry cash. Journey time is background knowledge.",
+      "verification": "verified",
+      "source": "https://www.ktel-santorini.gr/pricetable/"
+    },
+    {
+      "from_iata": "JTR",
+      "mode": "taxi or pre-booked transfer",
+      "route": "Taxi rank or hotel transfer",
+      "to": "Fira or your hotel",
+      "minutes": 15,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Santorini has very few taxis and long queues in summer; most visitors pre-book a transfer through their hotel. No official fixed fare was found during this research, so agree the price before setting off.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 2,
+    "transit_summary": "KTEL buses radiate from Fira to Oia, the beaches, the airport and Athinios port, cash on board. Walking works within each village and along the caldera path (Fira to Oia in 3-4 hours); otherwise you need buses, an ATV or scooter, or tours.",
+    "tickets": [
+      {
+        "name": "Bus Fira to Oia, Kamari, Akrotiri or the airport",
+        "price": 2.2,
+        "currency": "EUR",
+        "notes": "Students EUR 1.70 with a student card; night fare EUR 2.80.",
+        "verification": "verified",
+        "source": "https://www.ktel-santorini.gr/pricetable/"
+      },
+      {
+        "name": "Bus Fira to Athinios port or Perissa",
+        "price": 2.7,
+        "currency": "EUR",
+        "notes": "Students EUR 2.00; night fare EUR 3.40. Port buses run around ferry arrivals and departures; leave plenty of time.",
+        "verification": "verified",
+        "source": "https://www.ktel-santorini.gr/pricetable/"
+      }
+    ],
+    "passes": [
+      "No day pass; pay each ride on the bus",
+      "3-day ticket for Santorini's state archaeological sites (Akrotiri, Ancient Thira and the museums in Fira)"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "KTEL Santorini timetable (website PDF)",
+      "Ferryhopper",
+      "FREENOW (very few cars)"
+    ],
+    "rideshare": [
+      "FREENOW (limited)"
+    ],
+    "bikes_scooters": "ATV and scooter rental is everywhere, but roads are narrow, busy and steep and accidents are common; you need a licence valid for the vehicle class (a US car licence plus an International Driving Permit at minimum, and a motorcycle licence for scooters). Helmets are mandatory.",
+    "night_transport": "Buses stop around midnight in summer (earlier in winter); taxis are scarce. Stay near where you go out, or book a transfer ahead."
+  },
+  "neighborhoods": [
+    {
+      "name": "Fira",
+      "vibe": "The capital and bus hub on the caldera rim, with the island's bars",
+      "stay_here_if": "You want nightlife and buses everywhere"
+    },
+    {
+      "name": "Perissa / Perivolos",
+      "vibe": "Long black-sand beach with beach bars and the island's cheapest rooms and hostels",
+      "stay_here_if": "You're on a budget and want the beach"
+    },
+    {
+      "name": "Kamari",
+      "vibe": "Black-sand beach resort near the airport, calmer than Perissa",
+      "stay_here_if": "You want an easy beach base with restaurants"
+    },
+    {
+      "name": "Oia",
+      "vibe": "Postcard village of blue domes and cave suites; quiet at night, packed at sunset",
+      "stay_here_if": "You have the budget for a once-in-a-lifetime view"
+    },
+    {
+      "name": "Firostefani / Imerovigli",
+      "vibe": "Caldera views a short walk north of Fira, calmer and pricier",
+      "stay_here_if": "You want the view without Oia's crowds"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Oia sunset",
+      "category": "viewpoint",
+      "why": "The famous sunset from the castle ruins over the caldera",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Arrive 90 minutes early, or watch from Imerovigli or Fira with far fewer people"
+    },
+    {
+      "name": "Fira to Oia caldera hike",
+      "category": "outdoors",
+      "why": "About 10 km along the rim past Skaros Rock, with views the whole way",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Start early, carry water and take the bus back from Oia"
+    },
+    {
+      "name": "Akrotiri prehistoric city",
+      "category": "history",
+      "why": "Bronze Age town buried by the eruption, under a protective roof",
+      "price_note": "Paid; free for EU citizens under 25 and non-EU visitors under 18; also covered by the 3-day Santorini sites ticket",
+      "booking": "none"
+    },
+    {
+      "name": "Volcano boat tour (Nea Kameni and the hot springs)",
+      "category": "experience",
+      "why": "Walk the crater of the young volcano and swim in warm, iron-red water",
+      "price_note": "Paid tours from the old port below Fira; prices vary by boat",
+      "booking": "recommended"
+    },
+    {
+      "name": "Ancient Thira",
+      "category": "history",
+      "why": "Hilltop ruins between Kamari and Perissa with views of both beaches",
+      "price_note": "Paid; part of the 3-day sites ticket",
+      "booking": "none"
+    },
+    {
+      "name": "Red Beach and Akrotiri lighthouse",
+      "category": "outdoors",
+      "why": "Red cliffs and a sunset lighthouse on the south-west tip",
+      "price_note": "Free; the beach is often closed by authorities for rockfall risk, so view it from the path",
+      "booking": "none"
+    },
+    {
+      "name": "Perissa and Kamari black-sand beaches",
+      "category": "outdoors",
+      "why": "Long volcanic beaches with clear water",
+      "price_note": "Free; sunbeds are paid or come with a drink",
+      "booking": "none"
+    },
+    {
+      "name": "Pyrgos village",
+      "category": "neighborhood",
+      "why": "Hilltop medieval village with a castle and quieter lanes",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Winery tasting",
+      "category": "food",
+      "why": "Assyrtiko white wine from vines grown in basket shapes against the wind",
+      "price_note": "Paid tastings at the wineries",
+      "booking": "recommended"
+    },
+    {
+      "name": "Museum of Prehistoric Thera (Fira)",
+      "category": "museum",
+      "why": "Frescoes and finds from Akrotiri",
+      "price_note": "Paid; part of the 3-day sites ticket",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "The caldera path between Fira, Firostefani, Imerovigli and Oia",
+    "Sunset from Imerovigli or the Fira cliffs instead of a paid terrace",
+    "Black-sand beaches at Perissa, Perivolos and Kamari",
+    "Gyros and supermarket picnics with a caldera view",
+    "Walking the 580-odd steps between Fira and the old port instead of paying for the cable car or a donkey"
+  ],
+  "student_discounts": [
+    "KTEL buses give 25% off with a student card",
+    "State archaeological sites are free for EU citizens up to 25 and non-EU visitors under 18; secondary sources say non-EU students get a reduced ticket at Akrotiri, so bring a student card",
+    "Visiting in May, June or late September cuts room prices sharply"
+  ],
+  "hidden_gems": [
+    "Thirassia island by small boat from Ammoudi or the old port",
+    "Megalochori village and its bell towers",
+    "Vlychada beach and its wind-carved cliffs",
+    "Ammoudi Bay below Oia for fish tavernas and cliff jumping",
+    "Emporio's medieval castle quarter"
+  ],
+  "day_trips": [
+    {
+      "name": "Oia",
+      "minutes": 25,
+      "mode": "KTEL bus from Fira",
+      "why": "Lanes and sunset; go in the morning to beat the crowds"
+    },
+    {
+      "name": "Nea Kameni volcano and hot springs",
+      "minutes": 30,
+      "mode": "boat from the old port",
+      "why": "Hike the crater and swim in the springs"
+    },
+    {
+      "name": "Thirassia",
+      "minutes": 30,
+      "mode": "small boat",
+      "why": "The other side of the caldera, almost untouched"
+    },
+    {
+      "name": "Ios",
+      "minutes": 40,
+      "mode": "fast ferry",
+      "why": "Party island and beaches (check same-day return times)"
+    },
+    {
+      "name": "Akrotiri and Red Beach",
+      "minutes": 30,
+      "mode": "KTEL bus",
+      "why": "Prehistoric city then the lighthouse at sunset"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "mykonos",
+    "athens",
+    "chania",
+    "thessaloniki",
+    "istanbul"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Tomatokeftedes (fried cherry-tomato fritters)",
+      "Santorini fava (yellow split-pea puree)",
+      "White aubergine and chlorotyri cheese",
+      "Assyrtiko white wine and sweet Vinsanto",
+      "Gyros pita",
+      "Fresh fish in Ammoudi Bay"
+    ],
+    "cheap_eats": [
+      "Gyros shops in Fira",
+      "Bakeries for spanakopita and koulouri",
+      "Supermarkets in Fira and Perissa",
+      "Beach tavernas in Perissa"
+    ],
+    "coffee": [
+      "Freddo espresso; caldera-view cafes charge far more than the same coffee one street back"
+    ],
+    "markets": [
+      "Supermarkets and bakeries in Fira; no large food market"
+    ],
+    "typical_prices": {
+      "coffee": 4,
+      "beer": 7,
+      "cheap_meal": 6,
+      "sit_down_meal": 30,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Fira (Erythrou Stavrou street and the caldera edge)",
+        "vibe": "The island's bar and club strip; cocktail bars on the cliffs"
+      },
+      {
+        "name": "Perissa and Perivolos beach bars",
+        "vibe": "Daytime and sunset beach parties"
+      },
+      {
+        "name": "Oia",
+        "vibe": "Quiet wine and lounge bars after sunset"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Kira Thira Jazz Bar",
+        "type": "bar",
+        "note": "Small jazz and sangria bar in Fira, open since the 1970s"
+      },
+      {
+        "name": "Two Brothers",
+        "type": "bar",
+        "note": "Fira's long-running cheap-drinks bar (since 1983) with happy hours"
+      },
+      {
+        "name": "Enigma Club",
+        "type": "club",
+        "note": "One of Santorini's oldest clubs, near Fira's main square; opens weekends in winter"
+      }
+    ],
+    "venues_note": "Listed in a Santorini nightlife guide last updated September 2026; opening is seasonal (roughly May to October). Verify each venue is open before display.",
+    "typical_hours": "Bars to about 3am; clubs from 1am to dawn in summer. Much of the nightlife closes from November to April.",
+    "dress_code_note": "Casual in Fira bars; smart-casual for caldera cocktail bars.",
+    "student_nights": "No student nights; Fira bars run happy hours in the evening."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not banned in general, but police act on drunk or rowdy behaviour, and glass on beaches is discouraged because of fire risk.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Orthodox Easter: candlelit processions in Pyrgos (date moves)"
+    ],
+    "Jun": [
+      "Season in full swing; cruise ship peak begins"
+    ],
+    "Jul": [
+      "Wine harvest festivals at local wineries (dates vary)"
+    ],
+    "Aug": [
+      "Panagia festival on 15 August with village feasts; peak crowds"
+    ],
+    "Sep": [
+      "Grape harvest at the wineries"
+    ],
+    "Nov": [
+      "Most hotels, bars and many restaurants closed until spring"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak prices and cruise crowds; Oia and Fira lanes jam at sunset"
+      },
+      {
+        "month": "Nov-Mar",
+        "why": "Most hotels, bars and boats closed; strong winds can cancel ferries"
+      }
+    ],
+    "weather_summary": "Hot, dry and windy summers (the meltemi wind in July and August); mild but grey and windy winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      70
+    ],
+    "budget_hotel": [
+      70,
+      150
+    ],
+    "mid_hotel": [
+      150,
+      350
+    ],
+    "daily_budget": 90,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per room per night (not per person), April to October: 1-star and 2-star EUR 2, 3-star EUR 5, 4-star EUR 10, 5-star EUR 15; short-term rentals EUR 8. November to March the fee drops to EUR 0.50 (1-2 star), EUR 1.50 (3-star), EUR 3 (4-star), EUR 4 (5-star) and EUR 2 for short-term rentals. Large houses and villas pay EUR 15 (EUR 4 in winter). The room fee is the same as elsewhere in Greece; only cruise passengers pay more here: EUR 20 per person from June to September, EUR 12 in April, May and October and EUR 4 in winter, through the cruise line.",
+      "verification": "verified",
+      "sources": [
+        "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html",
+        "https://cruiseindustrynews.com/cruise-news/2025/07/greece-starts-charging-taxes-for-cruise-guests/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe for crime; the real risks are ATV and scooter crashes, heat, cliff edges and drinking near drops.",
+    "pickpocket_hotspots": [
+      "Oia's castle at sunset",
+      "Fira's main lanes when cruise ships are in",
+      "Crowded buses to Oia"
+    ],
+    "scams": [
+      "Overpriced caldera-view menus without prices shown; check before ordering",
+      "Rental shops charging for pre-existing ATV or scooter damage; photograph the vehicle first",
+      "Unofficial 'taxis' at the port quoting high fixed prices"
+    ],
+    "areas_caution_night": [
+      "Unlit caldera paths and cliff edges after drinking",
+      "Roads between villages at night on an ATV or scooter"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in most hotels, shops and restaurants; buses, some taxis, small bars and beach sunbeds can be cash-only.",
+    "tap_water": "Do not drink: tap water is desalinated. Buy bottled water or use refill stations.",
+    "plug": "Type C/F",
+    "sim_esim": "See country rules.",
+    "closures": "Highly seasonal: many hotels, bars and boat tours close from November to March, and buses run less often.",
+    "lgbtq": "Welcoming in tourist areas, though the scene is much smaller than Mykonos.",
+    "accessibility": "Hard: villages are built on cliffs with steep steps and cobbles, and many cave hotels are reached only by stairs. Kamari and Perissa are flatter."
+  },
+  "etiquette": [
+    "Don't climb onto private rooftops or church domes for photos; owners can and do fine trespassers",
+    "Dress modestly inside churches",
+    "Keep noise down in Oia lanes, where people live and sleep",
+    "Refuse donkey rides if you weigh over 100 kg (an animal-welfare rule) and consider walking instead"
+  ],
+  "rules_and_fines_2026": [
+    "Cruise passengers pay a EUR 20 fee per person per call from June to September (since July 2025)",
+    "A daily cap limits cruise passengers landing on Santorini, tightened for 2026",
+    "Helmets are mandatory on scooters and ATVs, and police fine riders without the right licence",
+    "Causing a wildfire is a criminal offence even if accidental",
+    "Climbing on church roofs or private terraces for photos can be fined"
+  ],
+  "whats_new_2026": [
+    "Santorini's daily cap on cruise passengers was tightened for 2026, with ship loads counted at full occupancy",
+    "KTEL bus fares updated in May 2026 (EUR 2.20 for most routes from Fira)"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "islands",
+      "beaches",
+      "sunsets",
+      "wine",
+      "photography"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Expensive in summer and mostly closed in winter; best in May, June or September. Pair with Mykonos (ferry) or Crete, or fly from Athens. Ferries can cancel in strong wind."
+  },
+  "sources": [
+    {
+      "label": "KTEL Santorini price list (updated 19 May 2026)",
+      "url": "https://www.ktel-santorini.gr/pricetable/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Greek climate resilience fee rates (Ministerial Decision A.1202/2024)",
+      "url": "https://www.e-nomothesia.gr/kat-tourismos/ya-1202-2024.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cruise Industry News: Greece starts charging cruise fee",
+      "url": "https://cruiseindustrynews.com/cruise-news/2025/07/greece-starts-charging-taxes-for-cruise-guests/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Greece tourism taxes and fees, with Santorini cruise cap",
+      "url": "https://greektriplanner.me/insights/greece-tourism-taxes-fees-2025",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Santorini Secrets nightlife guide (updated September 2026)",
+      "url": "https://www.santorinisecrets.com/?p=161",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK travel advice: Greece safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport taxi or transfer prices (no official fixed fare found)",
+      "Akrotiri, Ancient Thira and 3-day ticket prices, and the non-EU student reduction",
+      "Cable car fare (sources give EUR 6 and EUR 10)",
+      "Red Beach access status",
+      "Donkey weight rule and rooftop-trespass fines",
+      "Bus last departures by season",
+      "Venue list and seasonal opening"
+    ]
+  }
+}
