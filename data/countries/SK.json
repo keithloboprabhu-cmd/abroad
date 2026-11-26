@@ -1,0 +1,47 @@
+{
+  "code": "SK",
+  "name": "Slovakia",
+  "schengen": true,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "Slovak",
+    "Hungarian in the south",
+    "English common among younger people in Bratislava"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Bratislava sits on the Austrian and Hungarian borders, so Vienna airport and day trips to Vienna or Budapest involve no routine passport checks.",
+    "verification": "knowledge"
+  },
+  "drinking_age": "18",
+  "cannabis": {
+    "status": "illegal (small personal amounts decriminalised in 2024)",
+    "summary": "Cannabis is illegal for all purposes. A 2024 change to the criminal code turned possession of a small amount for personal use (Wikipedia gives about 2 g of dried herb, or up to 200 mg THC) into a misdemeanour; larger amounts are still crimes with long prison terms, and selling or sharing is treated as trafficking. There is no medical or retail system. CBD products have been legal since 2021.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Slovakia"
+    ]
+  },
+  "cannabis_note": "The 2 g / 200 mg figures come from Wikipedia citing Slovak public broadcaster STVR; they have not been checked against the criminal code. Police discretion applies.",
+  "emergency": {
+    "general": "112",
+    "police": "158",
+    "ambulance": "155",
+    "fire": "150"
+  },
+  "plugs": "Type E, 230V (Type C plugs also fit)",
+  "tipping": "About 5-10% in restaurants for good service; round up in pubs and cafes.",
+  "tap_water": "Safe",
+  "payments": "Cards and phone payments accepted almost everywhere in Bratislava. Keep some euros in cash for small pubs and markets.",
+  "rideshare_apps": [
+    "Bolt",
+    "Uber",
+    "Hopin"
+  ],
+  "rideshare_note": "From background knowledge: Bolt and Uber work in Bratislava and Košice; Hopin is a local taxi app.",
+  "transit_note": "Background knowledge: Slovak state railways (ZSSK) have long offered free or heavily discounted travel to students, but the rules changed several times since 2023 and depend on enrolment; exchange students should check with ZSSK. A zero-fare ticket must still be booked. Regional trains to Vienna are cheap.",
+  "sim": "EU roaming rules apply. Orange, Telekom, O2 and 4ka sell prepaid SIMs.",
+  "driving_side": "right",
+  "student_cards": "ISIC and university cards get student prices at most museums and castles.",
+  "verification": "knowledge"
+}

@@ -1,0 +1,63 @@
+{
+  "code": "RS",
+  "name": "Serbia",
+  "schengen": false,
+  "eu": false,
+  "currency": "RSD (Serbian dinar; euros are quoted for rents and some hotels but you pay in dinars)",
+  "languages": [
+    "Serbian (written in both Cyrillic and Latin script)",
+    "English widely spoken by younger people in Belgrade and Novi Sad"
+  ],
+  "entry_us_citizens": {
+    "summary": "Serbia is outside both the EU and Schengen, so Schengen rules do not apply. US citizens with an ordinary passport need no visa for visits of up to 90 days within a six-month period counted from the date of first entry. Your accommodation must register your stay with the police within 24 hours of arrival; hotels and hostels do this automatically, but if you stay with friends or in a private rental, make sure the host registers you. At the border you can be asked for proof of funds. Days in Serbia do not count toward the Schengen 90/180 limit, but leaving Schengen for Serbia and coming back means EES exit and entry records each time.",
+    "cost": "No fee",
+    "verification": "verified",
+    "sources": [
+      "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sjedinjene-americke-drzave",
+      "https://www.mfa.gov.rs/en/citizens/travel-serbia/registration-stay",
+      "https://www.mfa.gov.rs/en/citizens/travel-serbia/general-entry-requirements"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed: officers may check the police registration slip (beli karton) when you leave, and an unregistered stay can bring a fine. Passport validity rules quoted by third-party sites (three or six months) conflict; Serbia's own page says only that the document must be valid. Kosovo is not recognised by Serbia: entering Serbia from Kosovo when you first entered Kosovo from another country can be refused.",
+  "drinking_age": "18",
+  "cannabis": {
+    "status": "illegal",
+    "summary": "Cannabis is illegal for all purposes. Possession, even of a small amount, can be punished by a fine or up to 3 years in prison; selling, transporting or growing carries prison terms of several years. There is no medical cannabis system and no decriminalisation. Police do search young foreigners at night and at borders; a drug conviction abroad can affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Serbia"
+    ]
+  },
+  "cannabis_note": "Penalty ranges are from Wikipedia citing the Serbian Criminal Code; the article was last edited in 2025 and no later change was found.",
+  "emergency": {
+    "general": "112",
+    "police": "192",
+    "ambulance": "194",
+    "fire": "193"
+  },
+  "emergency_note": "192, 193 and 194 are the long-standing national numbers; whether 112 is fully live across Serbia is background knowledge, so tell students to use 192 or 194.",
+  "plugs": "Type C/F, 230V",
+  "tipping": "About 10% in sit-down restaurants and kafanas for good service; round up for cafes and taxis.",
+  "tap_water": "Safe in Belgrade and Novi Sad; some smaller towns advise bottled water.",
+  "payments": "Cards work in most cafes, restaurants and shops in Belgrade, but cash in dinars is still common at kiosks, bakeries, markets and older kafanas. Use bank ATMs and decline conversion to dollars. Exchange offices (menjačnica) in town give fair rates; airport exchange does not.",
+  "rideshare_apps": [
+    "CarGo",
+    "Yandex Go",
+    "Pink Taxi and other taxi-firm apps"
+  ],
+  "rideshare_note": "Background knowledge: Uber and Bolt do not operate in Serbia. CarGo is the local ride-hailing app; licensed taxi firms take app orders at metered rates.",
+  "health_notes": "No special vaccinations beyond routine ones (CDC also lists hepatitis A and B for most travellers). Belgrade's air quality is among the worst in Europe from November to February, when heating smog builds up; students with asthma should bring inhalers and check an air-quality app. Ticks carrying Lyme disease and tick-borne encephalitis are present in forests and along rivers in spring and summer. Public hospitals are adequate but private clinics are better for English speakers and usually want payment up front, so carry travel or student health insurance that covers Serbia. Pharmacies (apoteka) are common and some are open 24 hours.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.srb.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution due to crime, published 26 August 2026. The advisory notes violence linked to organised crime and high-profile sporting events, and petty crime in tourist areas. Read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches.",
+  "sim": "Serbia is outside EU roaming, so EU SIMs and many EU eSIMs charge high roaming fees. Buy a local prepaid SIM (Yettel, A1, mts) at the airport or any kiosk, or an eSIM that names Serbia. Western Balkans countries have their own regional roaming deal that does not cover EU SIMs.",
+  "driving_side": "right",
+  "student_cards": "ISIC gets reduced entry at many museums; museum tickets are cheap anyway.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "verification": "knowledge"
+}

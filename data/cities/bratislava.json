@@ -1,0 +1,523 @@
+{
+  "id": "bratislava",
+  "name": "Bratislava",
+  "country_code": "SK",
+  "region": "Central Europe",
+  "lat": 48.1486,
+  "lng": 17.1077,
+  "timezone": "Europe/Bratislava",
+  "currency": "EUR",
+  "languages": [
+    "Slovak"
+  ],
+  "tagline": "A compact old town on the Danube, an hour from Vienna, with cheap beer, castle views and few crowds.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Comenius University Bratislava",
+      "Slovak University of Technology (STU)",
+      "University of Economics in Bratislava"
+    ],
+    "note": "Mostly Erasmus exchanges; a cheap base for weekends in Vienna and Budapest."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BTS",
+        "name": "Bratislava M. R. Štefánik Airport (Ryanair and Wizz Air routes)",
+        "km_to_center": 9
+      },
+      {
+        "iata": "VIE",
+        "name": "Vienna International Airport (most long-haul and US connections)",
+        "km_to_center": 50
+      }
+    ],
+    "main_rail_stations": [
+      "Bratislava hlavná stanica (trains to Vienna, Budapest, Prague, Košice)",
+      "Bratislava-Petržalka (regional trains to Vienna)"
+    ],
+    "intercity_bus": "FlixBus, RegioJet and Slovak Lines leave from the Nivy bus station (under the Nivy shopping center), with frequent buses to Vienna airport and Vienna."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BTS",
+      "mode": "bus",
+      "route": "City bus 61",
+      "to": "Hlavná stanica (main station)",
+      "minutes": 25,
+      "price": 1.6,
+      "currency": "EUR",
+      "notes": "A 60-minute ticket costs EUR 1.60 when you tap a bank card on the validator on board (paper tickets cost more); a 30-minute ticket is EUR 1.09 by card but can run out on a slow trip. Journey time is approximate.",
+      "verification": "verified",
+      "source": "https://www.startitup.sk/pokuta-az-120-eur-za-jazdu-na-cierno-bratislavcania-si-za-mhd-od-zajtra-vyrazne-priplatia-prehlad-zmien/"
+    },
+    {
+      "from_iata": "VIE",
+      "mode": "bus",
+      "route": "Slovak Lines, FlixBus or RegioJet coaches",
+      "to": "Nivy bus station or Einsteinova (Petržalka)",
+      "minutes": 60,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Coaches run roughly every 30-60 minutes; fares are usually single-digit euros when booked ahead but vary by time.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "BTS",
+      "mode": "rideshare",
+      "route": "Bolt or Uber",
+      "to": "Old Town",
+      "minutes": 15,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Usually cheaper than a taxi from the rank; price depends on demand.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The old town is small and walkable. DPB trams, trolleybuses and buses cover the rest under the regional IDS BK tariff. Tap a bank card on the validator to buy a ticket on board; the system caps you at the 24-hour price.",
+    "tickets": [
+      {
+        "name": "30-minute ticket (zones 100 + 101), paid by card on board",
+        "price": 1.09,
+        "currency": "EUR",
+        "notes": "Paper version EUR 1.20 (since 1 June 2025). Half price for discount holders.",
+        "verification": "verified",
+        "source": "https://www.startitup.sk/pokuta-az-120-eur-za-jazdu-na-cierno-bratislavcania-si-za-mhd-od-zajtra-vyrazne-priplatia-prehlad-zmien/"
+      },
+      {
+        "name": "60-minute ticket, paid by card on board",
+        "price": 1.6,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.startitup.sk/pokuta-az-120-eur-za-jazdu-na-cierno-bratislavcania-si-za-mhd-od-zajtra-vyrazne-priplatia-prehlad-zmien/"
+      },
+      {
+        "name": "24-hour ticket, paid by card (also the daily cap)",
+        "price": 4.85,
+        "currency": "EUR",
+        "notes": "Once your card rides in a day add up to this, further rides that day are free.",
+        "verification": "verified",
+        "source": "https://www.startitup.sk/pokuta-az-120-eur-za-jazdu-na-cierno-bratislavcania-si-za-mhd-od-zajtra-vyrazne-priplatia-prehlad-zmien/"
+      }
+    ],
+    "passes": [
+      "24-hour card cap EUR 4.85",
+      "72-hour and 7-day tickets",
+      "Monthly passes on a personal card, with student discounts for those enrolled in Slovakia"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "IDS BK / ubian",
+      "imhd.sk",
+      "ZSSK (trains)",
+      "Bolt",
+      "Slovak Lines"
+    ],
+    "rideshare": [
+      "Bolt",
+      "Uber",
+      "Hopin"
+    ],
+    "bikes_scooters": "Slovnaft BAjk bike share; Bolt scooters. Riding along the Danube embankments is easy.",
+    "night_transport": "Night buses (N lines) run roughly hourly through the night from the center and the main station."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town (Staré Mesto)",
+      "vibe": "Pastel lanes, squares, bars below the castle",
+      "stay_here_if": "You want to walk everywhere (pricier)"
+    },
+    {
+      "name": "Around Obchodná and Kamenné námestie",
+      "vibe": "Student street, cheap food, nightlife on the old town edge",
+      "stay_here_if": "You want budget beds next to the action"
+    },
+    {
+      "name": "Nivy / Mlynské Nivy",
+      "vibe": "New high-rises, the bus station and a big mall",
+      "stay_here_if": "You want modern hotels and an early bus"
+    },
+    {
+      "name": "Petržalka",
+      "vibe": "Huge socialist-era housing estate across the river, parks and Sad Janka Kráľa",
+      "stay_here_if": "You want a cheap long stay and a different view of the city"
+    },
+    {
+      "name": "Palisády and the castle district",
+      "vibe": "Quiet villas and embassies above the old town",
+      "stay_here_if": "You want calm and views"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Bratislava Castle",
+      "category": "landmark",
+      "why": "Square white castle with views over the Danube to Austria and Hungary",
+      "price_note": "Grounds and gardens free; museum paid",
+      "booking": "none"
+    },
+    {
+      "name": "Old Town and Main Square (Hlavné námestie)",
+      "category": "neighborhood",
+      "why": "Old Town Hall, Michael's Gate and the quirky street statues like Čumil",
+      "price_note": "Free; tower climbs paid",
+      "booking": "none"
+    },
+    {
+      "name": "St Martin's Cathedral",
+      "category": "landmark",
+      "why": "Coronation church of the Hungarian kings for almost 300 years",
+      "price_note": "Small fee for the interior",
+      "booking": "none"
+    },
+    {
+      "name": "Blue Church (St Elizabeth's)",
+      "category": "landmark",
+      "why": "Art nouveau church painted baby blue",
+      "price_note": "Free (open at service times)",
+      "booking": "none"
+    },
+    {
+      "name": "UFO Tower (Most SNP)",
+      "category": "viewpoint",
+      "why": "Saucer-shaped observation deck and restaurant on top of the bridge",
+      "price_note": "Paid; the fee counts toward food in the restaurant",
+      "booking": "none"
+    },
+    {
+      "name": "Devín Castle",
+      "category": "history",
+      "why": "Ruined fortress on a cliff where the Morava meets the Danube, on the old Iron Curtain line",
+      "price_note": "Paid",
+      "booking": "none",
+      "student_tip": "City bus 29 gets you there; cycle back along the river"
+    },
+    {
+      "name": "Slovak National Gallery",
+      "category": "museum",
+      "why": "Renovated riverside gallery with Slovak art",
+      "price_note": "Permanent collection often free; exhibitions paid",
+      "booking": "none"
+    },
+    {
+      "name": "Kamzík Hill and TV Tower",
+      "category": "outdoors",
+      "why": "Forest trails, chairlift and a revolving tower restaurant in the Small Carpathians",
+      "price_note": "Forest free; tower and chairlift paid",
+      "booking": "none"
+    },
+    {
+      "name": "Danubiana Meulensteen Art Museum",
+      "category": "museum",
+      "why": "Modern art on a peninsula in the Danube",
+      "price_note": "Paid; student rate",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Castle gardens at sunset",
+    "Street-statue hunt in the old town",
+    "Sad Janka Kráľa, Central Europe's oldest public park",
+    "Walk or cycle the Danube embankment to Devín",
+    "Beer for about EUR 2.50-3.50 in local pubs"
+  ],
+  "student_discounts": [
+    "Student prices at the castle museum, galleries and Devín with ISIC",
+    "Cheap regional trains and buses to Vienna"
+  ],
+  "hidden_gems": [
+    "Slavín war memorial viewpoint",
+    "Primate's Palace Hall of Mirrors and tapestries",
+    "Eurovea and the new riverside promenade",
+    "Kamzík forest park trails",
+    "Small Carpathian wine villages (Svätý Jur, Pezinok)"
+  ],
+  "day_trips": [
+    {
+      "name": "Vienna",
+      "minutes": 60,
+      "mode": "train or bus",
+      "why": "Palaces, museums and coffee houses for the price of a cheap ticket"
+    },
+    {
+      "name": "Devín Castle",
+      "minutes": 25,
+      "mode": "bus",
+      "why": "Cliff-top ruin at the river confluence"
+    },
+    {
+      "name": "Small Carpathian wine route (Pezinok, Modra)",
+      "minutes": 40,
+      "mode": "train or bus",
+      "why": "Wine cellars, ceramics and vineyard walks"
+    },
+    {
+      "name": "Červený Kameň Castle",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "Well-preserved castle with huge cellars"
+    },
+    {
+      "name": "Trnava",
+      "minutes": 35,
+      "mode": "train",
+      "why": "Slovakia's 'little Rome' of churches, a student town"
+    },
+    {
+      "name": "Győr (Hungary)",
+      "minutes": 75,
+      "mode": "train or bus",
+      "why": "Baroque Hungarian town, thermal baths"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "vienna",
+    "budapest",
+    "prague",
+    "krakow",
+    "salzburg",
+    "ljubljana",
+    "cesky-krumlov",
+    "zagreb"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Bryndzové halušky (potato dumplings with sheep cheese and bacon)",
+      "Kapustnica (sauerkraut soup, a Christmas staple)",
+      "Lokše (potato pancakes) at the Christmas markets",
+      "Bratislavské rožky (poppy-seed or walnut pastries)",
+      "Kofola (Czechoslovak cola)",
+      "Small Carpathian wines and burčiak (young wine) in autumn"
+    ],
+    "cheap_eats": [
+      "Weekday lunch menus (obedové menu) for about EUR 7-9",
+      "Slovak Pub on Obchodná for halušky",
+      "Christmas market stalls in season"
+    ],
+    "coffee": [
+      "Specialty cafes around the old town and Panenská street"
+    ],
+    "markets": [
+      "Stará tržnica (Old Market Hall) Saturday market",
+      "Miletičova market",
+      "Christmas markets on Main Square and Františkánske námestie"
+    ],
+    "typical_prices": {
+      "coffee": 2.8,
+      "beer": 3,
+      "cheap_meal": 9,
+      "sit_down_meal": 22,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Old Town",
+        "vibe": "Pubs and cocktail bars, busy with stag groups at weekends"
+      },
+      {
+        "name": "Obchodná and around",
+        "vibe": "Cheaper student bars"
+      },
+      {
+        "name": "Nivy and the river",
+        "vibe": "Clubs and summer river bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Nu Spirit Bar",
+        "type": "bar and club",
+        "note": "Long-running cellar bar on Medená with DJs and live jazz most nights"
+      },
+      {
+        "name": "KC Dunaj",
+        "type": "cultural center and bar",
+        "note": "Rooftop-terrace venue in a former department store; concerts, stand-up and parties"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs to midnight-2am; clubs to 4-5am Thursday to Saturday.",
+    "dress_code_note": "Casual; some old-town clubs refuse large stag groups.",
+    "student_nights": "ESN Bratislava runs Erasmus parties weekly in term; many bars have happy hours."
+  },
+  "cannabis": {
+    "status": "illegal (small personal amounts decriminalised in 2024)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking alcohol in public spaces is banned across much of Bratislava under a city ordinance, with fines; Christmas markets and terraces are exceptions.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jun": [
+      "Coronation Festivities re-enacting the Hungarian coronations (some years)"
+    ],
+    "Jul": [
+      "Pohoda festival in Trenčín (day or weekend trip)"
+    ],
+    "Sep": [
+      "Grape harvest festivals (vinobranie) in Pezinok and Modra"
+    ],
+    "Oct": [
+      "Bratislava Jazz Days"
+    ],
+    "Nov": [
+      "Christmas markets open late November"
+    ],
+    "Dec": [
+      "Christmas markets on Main Square and Františkánske námestie"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot, with stag parties and day-trippers from Vienna cruises"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold and grey"
+      }
+    ],
+    "weather_summary": "Continental; warm summers, cold winters, windy along the Danube."
+  },
+  "costs": {
+    "hostel_bed": [
+      18,
+      32
+    ],
+    "budget_hotel": [
+      55,
+      90
+    ],
+    "mid_hotel": [
+      90,
+      140
+    ],
+    "daily_budget": 45,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 3 per person per night (EUR 3.50 in the Old Town district); charged for up to 60 nights a year.",
+      "verification": "verified",
+      "source": "https://bratislava.sk/en/city-of-bratislava/taxes-and-levies/tourist-tax"
+    }
+  },
+  "safety": {
+    "overall": "Safe; petty theft and nightlife rip-offs are the main issues.",
+    "pickpocket_hotspots": [
+      "Main Square and Michalská street crowds",
+      "Christmas markets",
+      "Hlavná stanica and Nivy bus station"
+    ],
+    "scams": [
+      "Strip and 'gentlemen's' clubs with huge bills",
+      "Flagged taxis overcharging (use Bolt, Uber or Hopin)",
+      "Dynamic currency conversion at card terminals"
+    ],
+    "areas_caution_night": [
+      "Around Hlavná stanica late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere; small cash for pubs and markets.",
+    "tap_water": "Safe.",
+    "plug": "Type E",
+    "closures": "Many museums close Mondays; shops in malls open Sundays.",
+    "lgbtq": "Tolerated in the city but less visible than in Vienna; same-sex partnerships are not recognised, and a 2025 constitutional amendment recognises only two sexes. Be discreet outside the center.",
+    "accessibility": "Old town is flat but cobbled; the castle hill is steep."
+  },
+  "etiquette": [
+    "Say 'Na zdravie' with eye contact when toasting",
+    "Greet with 'Dobrý deň' when entering small shops",
+    "Do not call Slovakia 'Czechoslovakia' or confuse it with Slovenia"
+  ],
+  "rules_and_fines_2026": [
+    "Fare-dodging fine EUR 99 on the spot, rising to EUR 120 if not paid within 10 days (since June 2025)",
+    "Tap your bank card on the validator as soon as you board; inspectors are common",
+    "Public drinking is banned in much of the city"
+  ],
+  "whats_new_2026": [
+    "Tap-to-ride on all DPB vehicles with a daily cap at the 24-hour price (EUR 4.85), introduced June 2025",
+    "EES biometric registration at Bratislava and Vienna airports since April 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "budget",
+      "beer",
+      "castles",
+      "small-city",
+      "christmas-markets",
+      "wine"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Often paired with Vienna (one hour) and Budapest; good cheap base for Vienna flights out of VIE or BTS. Boost December for Christmas markets."
+  },
+  "sources": [
+    {
+      "label": "Startitup: Bratislava fares and fines from June 2025",
+      "url": "https://www.startitup.sk/pokuta-az-120-eur-za-jazdu-na-cierno-bratislavcania-si-za-mhd-od-zajtra-vyrazne-priplatia-prehlad-zmien/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "City of Bratislava: tourist tax",
+      "url": "https://bratislava.sk/en/city-of-bratislava/taxes-and-levies/tourist-tax",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cannabis in Slovakia",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_Slovakia",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Nu Spirit Bar programme",
+      "url": "https://www.nuspirit.sk",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "KC Dunaj programme",
+      "url": "https://www.kcdunaj.sk",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Bus 61 journey time",
+      "Vienna airport coach fares",
+      "Public-drinking ordinance and fine",
+      "2025 constitutional amendment wording for the LGBTQ+ note",
+      "venue list"
+    ]
+  }
+}

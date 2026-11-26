@@ -1,0 +1,44 @@
+{
+  "code": "SI",
+  "name": "Slovenia",
+  "schengen": true,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "Slovene",
+    "English widely spoken, especially by younger people"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Slovenia borders Croatia, which joined Schengen in 2023, so the drive or bus to the Croatian coast has no routine passport check.",
+    "verification": "knowledge"
+  },
+  "drinking_age": "18",
+  "cannabis": {
+    "status": "illegal (small-amount possession is a misdemeanour)",
+    "summary": "Recreational cannabis is illegal. Possessing a small amount of any drug for personal use is a misdemeanour rather than a crime, punished with a fine of EUR 36 to 179 that can be reduced if you agree to treatment. Selling, sharing or growing is a criminal offence. Medical cannabis was legalised in 2025, but only for Slovene patients through doctors; there are no shops or clubs, and anything sold as legal cannabis to tourists is not.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Slovenia"
+    ]
+  },
+  "cannabis_note": "The fine range comes from Wikipedia's summary of the Production and Trade in Illicit Drugs Act; it has not been checked against the act itself.",
+  "emergency": {
+    "general": "112",
+    "police": "113",
+    "ambulance_and_fire": "112"
+  },
+  "plugs": "Type C/F, 230V",
+  "tipping": "Not obligatory. Round up or leave about 10% for good table service; nothing is expected at a bar counter.",
+  "tap_water": "Safe and good; Ljubljana has public drinking fountains around the center.",
+  "payments": "Cards and phone payments are accepted almost everywhere in Ljubljana; carry some cash for markets, mountain huts and small village bakeries.",
+  "rideshare_apps": [
+    "Uber (Ljubljana)",
+    "Bolt (Ljubljana)"
+  ],
+  "rideshare_note": "From background knowledge: ride-hailing reached Ljubljana only recently and coverage outside the capital is thin. Local taxi firms (Metro, Laguna) take phone and app orders.",
+  "transit_note": "Intercity buses are often faster than trains; the national ticketing system (IJPP) covers buses and trains on many routes. Students under 26 get discounts on Slovenian Railways.",
+  "sim": "EU roaming rules apply, so an EU eSIM or SIM works across Schengen trips. A1, Telekom Slovenije and Telemach sell prepaid SIMs.",
+  "driving_side": "right",
+  "student_cards": "ISIC and university cards get student prices at most museums and castles. Students can use subsidised meal vouchers (študentski boni) only with a Slovene student status.",
+  "verification": "knowledge"
+}

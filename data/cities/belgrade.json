@@ -1,0 +1,553 @@
+{
+  "id": "belgrade",
+  "name": "Belgrade",
+  "country_code": "RS",
+  "region": "Eastern Europe",
+  "lat": 44.7866,
+  "lng": 20.4489,
+  "timezone": "Europe/Belgrade",
+  "currency": "RSD",
+  "languages": [
+    "Serbian"
+  ],
+  "tagline": "A gritty, late-night river city where the clubs float, the kafanas sing and public transport is free.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Belgrade",
+      "Singidunum University",
+      "Erasmus+ partners of Serbian universities"
+    ],
+    "note": "Few US programs; outside Schengen, so days here do not count toward the 90/180 limit."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BEG",
+        "name": "Belgrade Nikola Tesla Airport",
+        "km_to_center": 18
+      },
+      {
+        "iata": "INI",
+        "name": "Niš Constantine the Great (budget flights)",
+        "km_to_center": 240
+      }
+    ],
+    "main_rail_stations": [
+      "Beograd Centar (Prokop): high-speed trains to Novi Sad and Subotica, regional and international trains",
+      "BG Voz city rail stations"
+    ],
+    "intercity_bus": "Belgrade's main bus station (BAS) has moved out to Novi Beograd near Ušće; buses go all over the Balkans, including Sarajevo, Zagreb, Podgorica and Skopje. FlixBus also serves the city."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BEG",
+      "mode": "bus",
+      "route": "City bus 72",
+      "to": "Zeleni Venac (center)",
+      "minutes": 45,
+      "price": 0,
+      "currency": "RSD",
+      "notes": "Free, like all regular Belgrade city transport since 1 January 2025. About every 35-40 minutes, roughly 4am to midnight; slower than the A1. Lines 600 (main station) and 607 (Novi Beograd) are also free.",
+      "verification": "verified",
+      "sources": [
+        "https://www.cestee.com/airport/belgrade-beg/transport",
+        "https://www.tob.rs/en/info/useful-info/city-public-transport"
+      ]
+    },
+    {
+      "from_iata": "BEG",
+      "mode": "express bus",
+      "route": "A1 express",
+      "to": "Slavija square",
+      "minutes": 35,
+      "price": 400,
+      "currency": "RSD",
+      "notes": "The one airport line that is not free. Cash only on board, about every 25 minutes; last bus from the airport around 8pm.",
+      "verification": "verified",
+      "source": "https://www.cestee.com/airport/belgrade-beg/transport"
+    },
+    {
+      "from_iata": "BEG",
+      "mode": "taxi",
+      "route": "Fixed-price voucher from the taxi desk in arrivals",
+      "to": "City center",
+      "minutes": 25,
+      "price": 3000,
+      "currency": "RSD",
+      "notes": "Get a voucher with the price printed on it at the arrivals kiosk and pay the driver in cash; Novi Beograd about RSD 2,500. Ignore drivers who approach you inside the hall. Uber and Bolt do not operate.",
+      "verification": "verified",
+      "source": "https://www.cestee.com/airport/belgrade-beg/transport"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Buses, trams, trolleybuses and BG Voz city trains are free for everyone since 1 January 2025; just get on. The center is walkable but hilly, and Novi Beograd across the Sava is spread out.",
+    "tickets": [
+      {
+        "name": "City and suburban transport (all regular lines)",
+        "price": 0,
+        "currency": "RSD",
+        "notes": "Free since 1 January 2025; the A1 airport express is the exception.",
+        "verification": "verified",
+        "source": "https://www.tob.rs/en/info/useful-info/city-public-transport"
+      }
+    ],
+    "passes": [
+      "None needed: regular city transport is free"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Moovit",
+      "BG prevoz (bgprevoz.rs timetables)",
+      "CarGo",
+      "Yandex Go",
+      "Srbija Voz"
+    ],
+    "rideshare": [
+      "CarGo",
+      "Yandex Go",
+      "Taxi-firm apps (Pink Taxi, Naxis)"
+    ],
+    "bikes_scooters": "Long, flat riverside bike paths along the Sava and Danube to Zemun and Ada Ciganlija; bike hire at Ada and the riverfront.",
+    "night_transport": "Night buses run from Republic Square and Slavija roughly hourly; the city is busy until very late and taxi apps work all night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Dorćol",
+      "vibe": "Cafes, bars and old streets sloping down to the Danube",
+      "stay_here_if": "You want the best mix of nightlife and calm"
+    },
+    {
+      "name": "Stari Grad (Knez Mihailova and Republic Square)",
+      "vibe": "Pedestrian main street, fortress, museums",
+      "stay_here_if": "You want to be central for a short stay"
+    },
+    {
+      "name": "Savamala",
+      "vibe": "Former warehouse riverside quarter, street art, bars",
+      "stay_here_if": "You want nightlife on your doorstep"
+    },
+    {
+      "name": "Vračar",
+      "vibe": "Leafy residential, St Sava Temple, local cafes",
+      "stay_here_if": "You want local and pleasant"
+    },
+    {
+      "name": "Zemun",
+      "vibe": "Former Habsburg town on the Danube, fish restaurants",
+      "stay_here_if": "You want a village feel and river views"
+    },
+    {
+      "name": "Novi Beograd",
+      "vibe": "Socialist-era blocks, Ušće park, river clubs (splavovi)",
+      "stay_here_if": "You want cheap apartments and a modern side"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Belgrade Fortress and Kalemegdan Park",
+      "category": "landmark",
+      "why": "Roman-to-Ottoman fortress above the meeting of the Sava and Danube; the city's sunset spot",
+      "price_note": "Park and walls free; some towers and museums paid",
+      "booking": "none"
+    },
+    {
+      "name": "Temple of Saint Sava",
+      "category": "landmark",
+      "why": "One of the largest Orthodox churches in the world, with a gold mosaic crypt",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Knez Mihailova Street and Republic Square",
+      "category": "neighborhood",
+      "why": "Pedestrian promenade from the National Museum to the fortress",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Nikola Tesla Museum",
+      "category": "museum",
+      "why": "Tesla's ashes and live demonstrations of his inventions",
+      "price_note": "Paid; guided tours run on a set schedule",
+      "booking": "recommended"
+    },
+    {
+      "name": "Museum of Yugoslavia and the House of Flowers",
+      "category": "history",
+      "why": "Tito's mausoleum and the story of Yugoslavia",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "National Museum of Serbia",
+      "category": "museum",
+      "why": "Renovated national collection from prehistory to modern art",
+      "price_note": "Paid; free on some days",
+      "booking": "none"
+    },
+    {
+      "name": "Skadarlija",
+      "category": "food",
+      "why": "Cobbled bohemian street of kafanas with live folk bands",
+      "price_note": "Free to walk",
+      "booking": "none"
+    },
+    {
+      "name": "Zemun and Gardoš Tower",
+      "category": "viewpoint",
+      "why": "Danube views and riverside fish restaurants",
+      "price_note": "Free; tower small fee",
+      "booking": "none"
+    },
+    {
+      "name": "Ada Ciganlija",
+      "category": "outdoors",
+      "why": "River island with a lake beach, sports and cafes, Belgrade's summer 'sea'",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Splavovi (river clubs)",
+      "category": "experience",
+      "why": "Floating bars and clubs moored along the Sava and Danube",
+      "price_note": "Entry and drinks vary",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset at Kalemegdan",
+    "Free city transport everywhere except the A1",
+    "Walk or cycle the Sava promenade to Zemun",
+    "Ada Ciganlija beach in summer",
+    "Street art in Savamala and Dorćol"
+  ],
+  "student_discounts": [
+    "Museum tickets are cheap and most have student rates with ISIC",
+    "Students get reduced tickets at many concerts and the cinema"
+  ],
+  "hidden_gems": [
+    "Kosančićev Venac old streets",
+    "Ušće park sunset across from the fortress",
+    "Bajrakli Mosque, the last surviving Ottoman mosque in the city",
+    "Avala Tower on the hill south of the city",
+    "Great War Island (Veliko ratno ostrvo) nature reserve, seen from the fortress"
+  ],
+  "day_trips": [
+    {
+      "name": "Novi Sad and Petrovaradin Fortress",
+      "minutes": 40,
+      "mode": "high-speed train",
+      "why": "Laid-back Austro-Hungarian city and a hilltop fortress"
+    },
+    {
+      "name": "Sremski Karlovci",
+      "minutes": 60,
+      "mode": "train or bus",
+      "why": "Baroque town, wine cellars and bermet dessert wine"
+    },
+    {
+      "name": "Fruška Gora monasteries",
+      "minutes": 75,
+      "mode": "bus or tour",
+      "why": "Orthodox monasteries in wooded hills"
+    },
+    {
+      "name": "Smederevo Fortress",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "Huge medieval fortress on the Danube"
+    },
+    {
+      "name": "Golubac Fortress and the Iron Gates",
+      "minutes": 150,
+      "mode": "tour or car",
+      "why": "Fortress at the entrance of the Danube gorge"
+    },
+    {
+      "name": "Subotica",
+      "minutes": 90,
+      "mode": "high-speed train",
+      "why": "Art nouveau town near the Hungarian border"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "budapest",
+    "zagreb",
+    "kotor",
+    "bucharest",
+    "vienna",
+    "ljubljana"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Ćevapi and pljeskavica (grilled minced meat)",
+      "Burek with drinking yogurt for breakfast",
+      "Kajmak (clotted cream) and ajvar (pepper relish)",
+      "Sarma (cabbage rolls)",
+      "Karađorđeva šnicla (rolled breaded schnitzel)",
+      "Rakija (fruit brandy)",
+      "Gibanica (cheese pie)"
+    ],
+    "cheap_eats": [
+      "Burek bakeries (pekara), open early and late",
+      "Grill counters (roštilj) for pljeskavica",
+      "Kafana lunch dishes (kuvano jelo)"
+    ],
+    "coffee": [
+      "Domestic (Turkish-style) coffee in kafanas",
+      "Specialty cafes in Dorćol and Vračar"
+    ],
+    "markets": [
+      "Kalenić market (Vračar)",
+      "Zeleni Venac market",
+      "Bajloni market (Skadarlija)"
+    ],
+    "typical_prices": {
+      "coffee": 250,
+      "beer": 300,
+      "cheap_meal": 800,
+      "sit_down_meal": 2000,
+      "currency": "RSD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Splavovi on the Sava and Danube",
+        "vibe": "Floating clubs, turbo-folk to techno, open late in summer"
+      },
+      {
+        "name": "Savamala and Karađorđeva street",
+        "vibe": "Warehouse bars and clubs"
+      },
+      {
+        "name": "Dorćol and Cetinjska street",
+        "vibe": "Bar courtyards and craft beer"
+      },
+      {
+        "name": "Strahinjića Bana ('Silicon Valley')",
+        "vibe": "Dressy cafe-bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "KC Grad",
+        "type": "cultural center and bar",
+        "note": "Riverside warehouse in Savamala open since 2009; exhibitions, concerts and DJ nights"
+      },
+      {
+        "name": "Drugstore",
+        "type": "club",
+        "note": "Techno and live-music club in a former slaughterhouse; hosts international acts"
+      },
+      {
+        "name": "Dorćol Platz",
+        "type": "arts venue and bar",
+        "note": "Industrial complex on Lower Dorćol open since 2016, with a summer garden and concerts"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; splavovi open and close by season.",
+    "typical_hours": "Bars to 1-2am; clubs and splavovi to 4-6am, busiest after midnight.",
+    "dress_code_note": "Casual at alternative clubs; splavovi and Strahinjića Bana bars expect a dressier look, and some clubs want a table reservation for groups.",
+    "student_nights": "ESN and student unions run weekly parties in term; cheap entry before midnight at many clubs."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not generally banned and widely tolerated in parks and on the riverfront, but police can fine disorderly drinking; shops may not sell alcohol late at night (about 10pm-6am).",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "FEST international film festival (Feb-Mar)"
+    ],
+    "Apr": [
+      "Belgrade Marathon",
+      "Orthodox Easter (date varies)"
+    ],
+    "Aug": [
+      "Belgrade Beer Fest",
+      "Guča Trumpet Festival (weekend trip)"
+    ],
+    "Sep": [
+      "BITEF international theatre festival"
+    ],
+    "Oct": [
+      "Belgrade Jazz Festival (Oct-Nov)"
+    ],
+    "Dec": [
+      "New Year's Eve concerts in the squares",
+      "Orthodox Christmas on 7 January"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Cold, and winter heating smog gives some of Europe's worst air quality"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Heat waves over 35°C, though the river clubs are at their best"
+      }
+    ],
+    "weather_summary": "Continental: hot summers, cold winters with the košava wind, pleasant spring and autumn."
+  },
+  "costs": {
+    "hostel_bed": [
+      12,
+      25
+    ],
+    "budget_hotel": [
+      45,
+      75
+    ],
+    "mid_hotel": [
+      75,
+      120
+    ],
+    "daily_budget": 35,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "RSD 240 per person per night (since 15 October 2026, up from RSD 160).",
+      "verification": "verified",
+      "source": "https://biznis.rs/vesti/taksa-za-boravak-u-beogradu-od-sutra-poskupljuje-za-50-odsto/"
+    }
+  },
+  "safety": {
+    "overall": "Generally safe for visitors day and night, but the State Department rates Serbia Level 2 for crime: petty theft is common in tourist areas, and organised-crime and football-related violence occur.",
+    "pickpocket_hotspots": [
+      "Knez Mihailova and Republic Square",
+      "Crowded buses (free transport means packed lines)",
+      "Bus and train stations"
+    ],
+    "scams": [
+      "Unofficial airport taxis; use the voucher desk or an app",
+      "Taxi drivers adding a zero to the fare",
+      "Bars presenting inflated bills to tourists brought in by friendly strangers",
+      "Card terminals offering to charge in dollars or euros (choose RSD)"
+    ],
+    "areas_caution_night": [
+      "Stay away from football derbies (Red Star v Partizan) and fan groups",
+      "Avoid large political demonstrations, which have been frequent since late 2024"
+    ],
+    "emergency": "192 police, 194 ambulance, 193 fire (112 may also connect)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards in most cafes and shops; carry dinars for bakeries, markets, the A1 bus and older kafanas.",
+    "tap_water": "Safe in Belgrade.",
+    "plug": "Type C/F",
+    "closures": "Shops open long hours, many on Sundays; some museums close Mondays.",
+    "lgbtq": "Legal but socially conservative; Belgrade Pride runs under police protection. Avoid public displays of affection outside liberal spots in the center.",
+    "accessibility": "Hilly center, high curbs and uneven pavements; newer buses are low-floor."
+  },
+  "etiquette": [
+    "Toast with 'Živeli' and eye contact",
+    "Smoking indoors is still common in kafanas and clubs",
+    "Do not raise Kosovo, the 1990s wars or the 1999 NATO bombing casually",
+    "Expect late dinners and long coffee sessions"
+  ],
+  "rules_and_fines_2026": [
+    "Your accommodation must register you with the police within 24 hours of arrival; private hosts often forget, so ask",
+    "The A1 airport bus is cash only; all other city lines are free",
+    "Days in Serbia do not count toward Schengen, but leaving and re-entering Schengen creates new EES records"
+  ],
+  "whats_new_2026": [
+    "Tourist tax up from RSD 160 to RSD 240 per night from 15 October 2026",
+    "Free city transport, introduced 1 January 2025, continues in 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "budget",
+      "nightlife",
+      "river",
+      "history",
+      "food",
+      "non-schengen"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Outside Schengen: useful for students near their 90-day limit. Boost spring and early autumn; penalise winter smog. Add the dated travel advisory on the guide."
+  },
+  "sources": [
+    {
+      "label": "Cestee: Belgrade airport transport (updated 2025)",
+      "url": "https://www.cestee.com/airport/belgrade-beg/transport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Tourist Organization of Belgrade: city public transport",
+      "url": "https://www.tob.rs/en/info/useful-info/city-public-transport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Biznis.rs: Belgrade tourist tax rise October 2026",
+      "url": "https://biznis.rs/vesti/taksa-za-boravak-u-beogradu-od-sutra-poskupljuje-za-50-odsto/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Serbian MFA: registration of stay",
+      "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/registration-stay",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department advisory feed (Serbia Level 2)",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "KC Grad",
+      "url": "https://www.kcgrad.rs",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dorćol Platz",
+      "url": "https://dorcolplatz.rs",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Eventworld: Drugstore Beograd concert November 2026",
+      "url": "https://www.eventworld.com/conway-the-machine-beograd-tickets-14-11-2026/event/480585",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "A1 fare and last-bus time (source updated April 2025)",
+      "Airport taxi voucher prices",
+      "Whether 112 works nationwide",
+      "Late-night alcohol sales ban hours",
+      "Main bus station relocation details",
+      "venue list"
+    ]
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "id": "ljubljana",
+  "name": "Ljubljana",
+  "country_code": "SI",
+  "region": "Central Europe",
+  "lat": 46.0569,
+  "lng": 14.5058,
+  "timezone": "Europe/Ljubljana",
+  "currency": "EUR",
+  "languages": [
+    "Slovene"
+  ],
+  "tagline": "A small, car-free riverside capital with a castle, a student-run squat quarter and the Julian Alps an hour away.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Ljubljana",
+      "Erasmus and direct-exchange partners of the University of Ljubljana"
+    ],
+    "note": "Few US program centers, but a big Erasmus scene: the University of Ljubljana has around 40,000 students in a city of under 300,000."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "LJU",
+        "name": "Ljubljana Jože Pučnik Airport (Brnik)",
+        "km_to_center": 26
+      },
+      {
+        "iata": "ZAG",
+        "name": "Zagreb Franjo Tuđman (more routes; Croatia)",
+        "km_to_center": 140
+      },
+      {
+        "iata": "TSF",
+        "name": "Venice Treviso (Ryanair base; Italy)",
+        "km_to_center": 220
+      },
+      {
+        "iata": "TRS",
+        "name": "Trieste (Italy)",
+        "km_to_center": 130
+      }
+    ],
+    "main_rail_stations": [
+      "Ljubljana železniška postaja (trains to Zagreb, Vienna, Munich, Trieste, Budapest)"
+    ],
+    "intercity_bus": "Ljubljana bus station sits next to the train station; FlixBus, Nomago and Arriva go to Zagreb, Trieste, Venice, Vienna and Belgrade, and buses are often faster than trains inside Slovenia. GoOpti runs shared shuttles to airports in Italy, Austria and Croatia."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "LJU",
+      "mode": "bus",
+      "route": "Regular airport bus (Alpetour)",
+      "to": "Ljubljana bus station, stop 28",
+      "minutes": 50,
+      "price": 4.1,
+      "currency": "EUR",
+      "notes": "Roughly hourly from about 5am to 8pm; buy the ticket from the driver. Slovenia raised integrated (IJPP) bus and train fares in August 2025, so this price may now be a little higher.",
+      "verification": "verified",
+      "sources": [
+        "https://centerslo.si/en/exams/alte-ljubljana/getting-to-ljubljana/",
+        "https://www.inyourpocket.com/ljubljana/getting-to-and-from-the-airport_130700v"
+      ]
+    },
+    {
+      "from_iata": "LJU",
+      "mode": "shuttle van",
+      "route": "Markun Shuttle, GoOpti, Nomago and other shared shuttles",
+      "to": "City center or your address",
+      "minutes": 30,
+      "price": 8,
+      "currency": "EUR",
+      "notes": "EUR 8 per person one way with Markun; others start at about EUR 8-9. Book ahead; best after the last bus.",
+      "verification": "verified",
+      "source": "https://centerslo.si/en/exams/alte-ljubljana/getting-to-ljubljana/"
+    },
+    {
+      "from_iata": "LJU",
+      "mode": "taxi",
+      "route": "Taxi rank outside the terminal",
+      "to": "City center",
+      "minutes": 25,
+      "price": 20,
+      "currency": "EUR",
+      "notes": "Quoted at EUR 20-45 depending on the company; agree the price first or book ahead.",
+      "verification": "verified",
+      "source": "https://centerslo.si/en/exams/alte-ljubljana/getting-to-ljubljana/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The old town is a car-free pedestrian zone, so you walk almost everywhere. LPP city buses cover the rest; there is no metro or tram. Pay with an Urbana card for free transfers within 90 minutes.",
+    "tickets": [
+      {
+        "name": "Single ride, zone 1 (90 minutes with transfers on Urbana)",
+        "price": 1.5,
+        "currency": "EUR",
+        "notes": "Up from EUR 1.30 on 1 October 2025. Zone 2 EUR 2.50, zone 3 EUR 3.50. The whole city is zone 1. Monthly pass unchanged at EUR 37.",
+        "verification": "verified",
+        "source": "https://n1info.si/novice/slovenija/za-voznjo-z-ljubljanskim-mestnim-avtobusom-boste-odslej-placali-vec/"
+      }
+    ],
+    "passes": [
+      "Monthly general pass EUR 37 (cheaper student passes for those enrolled in Slovenia)",
+      "Ljubljana Card for tourists (transport, museums, castle funicular)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Urbana (LPP)",
+      "Moovit",
+      "Slovenske železnice",
+      "Nomago",
+      "GoOpti"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Local taxis (Metro, Laguna)"
+    ],
+    "bikes_scooters": "BicikeLJ bike share with stations all over the center; short rides are free after a small yearly registration. The old town is flat and ideal for cycling.",
+    "night_transport": "Most buses stop between about 10:30pm and midnight; after that you walk (the center is compact) or take a taxi."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town (Stari trg and Mestni trg)",
+      "vibe": "Baroque lanes below the castle, river cafes",
+      "stay_here_if": "You want to step outside into the postcard"
+    },
+    {
+      "name": "Center / Prešernov trg and Kongresni trg",
+      "vibe": "The main squares, university buildings, riverside bars",
+      "stay_here_if": "You want everything within ten minutes on foot"
+    },
+    {
+      "name": "Tabor and Metelkova",
+      "vibe": "Hostels, the Metelkova squat quarter, galleries",
+      "stay_here_if": "You want cheap beds near the station and the alternative scene"
+    },
+    {
+      "name": "Trnovo and Krakovo",
+      "vibe": "Village-like streets, gardens, riverside bars",
+      "stay_here_if": "You want calm and local but still central"
+    },
+    {
+      "name": "Šiška",
+      "vibe": "Residential, Kino Šiška concert hall, cheaper rents",
+      "stay_here_if": "You want a longer stay on a budget"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Ljubljana Castle",
+      "category": "landmark",
+      "why": "Hilltop castle with the best view over the red roofs to the Alps",
+      "price_note": "Courtyard free; tower, exhibitions and funicular paid",
+      "booking": "none",
+      "student_tip": "Walk up the wooded path from Stari trg and skip the funicular fare"
+    },
+    {
+      "name": "Prešeren Square and the Triple Bridge",
+      "category": "landmark",
+      "why": "The city's meeting point and Plečnik's three-span bridge",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Central Market and Plečnik Colonnade",
+      "category": "food",
+      "why": "Open-air produce market along the river, with the Open Kitchen street-food market on Fridays in season",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Dragon Bridge",
+      "category": "landmark",
+      "why": "Art nouveau bridge guarded by the city's dragon symbol",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Metelkova Mesto",
+      "category": "culture",
+      "why": "Former army barracks turned autonomous art and club quarter, covered in murals",
+      "price_note": "Free to walk; bar and club entry varies",
+      "booking": "none"
+    },
+    {
+      "name": "Tivoli Park and Rožnik Hill",
+      "category": "outdoors",
+      "why": "The city's big park with trails up to a hilltop inn",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "National Gallery and Museum of Modern Art",
+      "category": "museum",
+      "why": "Slovene art from the Middle Ages to the 20th century",
+      "price_note": "Paid; student reductions",
+      "booking": "none"
+    },
+    {
+      "name": "Plečnik House",
+      "category": "museum",
+      "why": "Home and studio of the architect who shaped modern Ljubljana",
+      "price_note": "Paid; guided visits",
+      "booking": "recommended"
+    },
+    {
+      "name": "Ljubljanica river cruise or kayak",
+      "category": "experience",
+      "why": "See the bridges and embankments from the water",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Nebotičnik terrace",
+      "category": "viewpoint",
+      "why": "Rooftop cafe on a 1930s skyscraper with a free-to-enter view",
+      "price_note": "Free entry; drinks paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Free walking tours from Prešeren Square",
+    "Castle hill walk and courtyard",
+    "Tivoli Park, Rožnik and the Path of Remembrance and Comradeship (a 33 km trail around the city)",
+    "Metelkova murals and street art",
+    "Riverside sunsets on the embankments in Trnovo",
+    "Lunch-menu deals (malica) for about EUR 8-12 on weekdays"
+  ],
+  "student_discounts": [
+    "ISIC or a university card gets student prices at the castle and most museums",
+    "Free Wi-Fi and cheap BicikeLJ rides",
+    "Student-rate tickets at Kino Šiška and many concerts"
+  ],
+  "hidden_gems": [
+    "Krakovo and Trnovo village lanes",
+    "Rog Center and the Ljubljanica's Špica point",
+    "Cukrarna gallery in a former sugar factory",
+    "Ljubljana Marshes (Ljubljansko barje) by bike",
+    "Šmarna gora hill for a sunrise hike"
+  ],
+  "day_trips": [
+    {
+      "name": "Lake Bled",
+      "minutes": 80,
+      "mode": "bus",
+      "why": "Island church, castle on a cliff, cream cake (kremšnita)"
+    },
+    {
+      "name": "Lake Bohinj and Savica waterfall",
+      "minutes": 120,
+      "mode": "bus",
+      "why": "Wilder, quieter Alpine lake in Triglav National Park"
+    },
+    {
+      "name": "Postojna Cave and Predjama Castle",
+      "minutes": 60,
+      "mode": "bus or train",
+      "why": "Huge show cave with a train ride, plus a castle built into a cliff"
+    },
+    {
+      "name": "Škocjan Caves",
+      "minutes": 80,
+      "mode": "train to Divača + shuttle",
+      "why": "UNESCO-listed underground canyon"
+    },
+    {
+      "name": "Piran",
+      "minutes": 140,
+      "mode": "bus",
+      "why": "Venetian-style town on the Adriatic"
+    },
+    {
+      "name": "Velika Planina",
+      "minutes": 60,
+      "mode": "bus + cable car",
+      "why": "High pasture with herders' huts and big views"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "zagreb",
+    "vienna",
+    "venice",
+    "salzburg",
+    "budapest",
+    "split",
+    "lake-garda",
+    "verona"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Kranjska klobasa (Carniolan sausage)",
+      "Štruklji (rolled dumplings, sweet or savory)",
+      "Ajdovi žganci (buckwheat spoonbread)",
+      "Prekmurska gibanica (layered cake)",
+      "Bled cream cake (kremšnita)",
+      "Burek from a late-night counter",
+      "Slovene wine: rebula, teran, cviček"
+    ],
+    "cheap_eats": [
+      "Weekday lunch menus (dnevno kosilo) in gostilnas",
+      "Burek shops",
+      "Open Kitchen (Odprta kuhna) on Fridays in the warmer months",
+      "Market stalls at the Central Market"
+    ],
+    "coffee": [
+      "Cafe culture along the Ljubljanica embankments",
+      "Specialty roasters around the old town"
+    ],
+    "markets": [
+      "Central Market (Vodnikov trg and Pogačarjev trg)",
+      "Open Kitchen street-food market (Pogačarjev trg, Fridays in season)",
+      "Sunday flea market on the Cobblers' Bridge embankment"
+    ],
+    "typical_prices": {
+      "coffee": 2,
+      "beer": 4,
+      "cheap_meal": 10,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Metelkova Mesto",
+        "vibe": "Alternative clubs and bars in former barracks; punk, techno, queer nights"
+      },
+      {
+        "name": "Ljubljanica embankments (Old Town)",
+        "vibe": "Riverside bars, outdoor terraces into the night"
+      },
+      {
+        "name": "Šiška",
+        "vibe": "Concert hall and club nights"
+      },
+      {
+        "name": "Trnovo",
+        "vibe": "Laid-back riverside bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Kino Šiška",
+        "type": "concert hall and club",
+        "note": "Centre for urban culture in a former cinema; international and Slovene gigs most weeks"
+      },
+      {
+        "name": "Orto Bar",
+        "type": "rock club and bar",
+        "note": "Long-running live-music bar near Tabor; runs the Orto Fest every spring"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; Metelkova clubs change often, so point students to the area.",
+    "typical_hours": "Bars to 1-2am; clubs and Metelkova to 4-5am at weekends.",
+    "dress_code_note": "Casual everywhere.",
+    "student_nights": "Erasmus Student Network Ljubljana runs weekly parties and trips during term."
+  },
+  "cannabis": {
+    "status": "illegal (small-amount possession is a misdemeanour)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "No blanket national ban; the city restricts drinking in some public spaces and shops cannot sell alcohol late at night. Check local signs.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Kurentovanje carnival in Ptuj (day trip)"
+    ],
+    "Mar": [
+      "Open Kitchen street-food Fridays start (Mar-Oct)"
+    ],
+    "Jun": [
+      "Ljubljana Pride",
+      "Statehood Day (25 June)"
+    ],
+    "Jul": [
+      "Ljubljana Festival concerts and theatre (Jul-Aug)"
+    ],
+    "Aug": [
+      "Ljubljana Festival continues"
+    ],
+    "Oct": [
+      "Ljubljana Marathon"
+    ],
+    "Dec": [
+      "Festive December: Christmas markets and lights along the river"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot, and Bled and the caves are packed"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Cold and often foggy in the basin (December lights help)"
+      }
+    ],
+    "weather_summary": "Continental: warm summers, cold foggy winters, frequent rain in autumn."
+  },
+  "costs": {
+    "hostel_bed": [
+      22,
+      40
+    ],
+    "budget_hotel": [
+      70,
+      110
+    ],
+    "mid_hotel": [
+      110,
+      170
+    ],
+    "daily_budget": 55,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 3.13 per person per night (tourist tax EUR 2.50 plus national promotion tax EUR 0.63; half rate for children aged 7-17).",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "One of the safest capitals in Europe; petty theft is rare but happens in crowds.",
+    "pickpocket_hotspots": [
+      "Prešeren Square and Triple Bridge crowds",
+      "Central Market on Saturdays",
+      "Bus and train station area"
+    ],
+    "scams": [
+      "Unlicensed airport taxis quoting high fixed fares",
+      "Dynamic currency conversion at card terminals (always pay in EUR)"
+    ],
+    "areas_caution_night": [
+      "Metelkova late at night: drugs are offered and police do check; stay with friends"
+    ],
+    "emergency": "112 (police 113)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere; small cash for markets and burek counters.",
+    "tap_water": "Safe; drinking fountains around the center.",
+    "plug": "Type C/F",
+    "closures": "Many shops close early on Saturday and stay shut on Sunday; museums often close Mondays.",
+    "lgbtq": "Friendly in the city; Metelkova has long-running queer clubs. Same-sex marriage has been legal since 2022.",
+    "accessibility": "Flat, car-free center; castle hill is steep but the funicular is step-free."
+  },
+  "etiquette": [
+    "Greet shop staff with 'Dober dan' when you walk in",
+    "Say 'Na zdravje' with eye contact when toasting",
+    "Ljubljana is quiet at night: keep it down in residential streets"
+  ],
+  "rules_and_fines_2026": [
+    "The old town center is a car-free zone; delivery and electric shuttle (Kavalir) only",
+    "Paying the bus fare by bank card works, but free transfers within 90 minutes only apply with an Urbana card",
+    "EES biometric registration on first entry to Schengen at the airport"
+  ],
+  "whats_new_2026": [
+    "LPP single bus ride up from EUR 1.30 to EUR 1.50 (since 1 October 2025); monthly pass unchanged at EUR 37",
+    "Medical cannabis legal since 2025 for Slovene patients only; nothing changes for visitors"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "small-city",
+      "outdoors",
+      "lakes",
+      "day-trips",
+      "green",
+      "christmas-markets"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Pair with Bled and the caves; easy bus links to Zagreb, Trieste and Venice. Winter fog lowers appeal except during Festive December."
+  },
+  "sources": [
+    {
+      "label": "Center for Slovene: getting to Ljubljana",
+      "url": "https://centerslo.si/en/exams/alte-ljubljana/getting-to-ljubljana/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "In Your Pocket: Ljubljana airport transfers",
+      "url": "https://www.inyourpocket.com/ljubljana/getting-to-and-from-the-airport_130700v",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "N1 Slovenija: LPP fare rise October 2025",
+      "url": "https://n1info.si/novice/slovenija/za-voznjo-z-ljubljanskim-mestnim-avtobusom-boste-odslej-placali-vec/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cannabis in Slovenia",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_Slovenia",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Kino Šiška programme",
+      "url": "https://www.kinosiska.si",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Orto Bar",
+      "url": "https://www.orto-bar.com",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax (EUR 3.13 total; visitljubljana.com blocked automated fetches)",
+      "Airport bus fare after the August 2025 IJPP fare change",
+      "Uber and Bolt availability in Ljubljana",
+      "Public-drinking rules",
+      "venue list"
+    ]
+  }
+}

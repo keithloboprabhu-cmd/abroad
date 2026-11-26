@@ -1,0 +1,45 @@
+{
+  "code": "RO",
+  "name": "Romania",
+  "schengen": true,
+  "eu": true,
+  "currency": "RON (Romanian leu; the euro is not used in shops)",
+  "languages": [
+    "Romanian",
+    "Hungarian in parts of Transylvania",
+    "English widely spoken by younger people in cities"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Romania became a full Schengen member on 1 January 2025, when checks at its internal land borders were lifted (air and sea checks ended on 31 March 2024), so days in Romania count toward the same 90-in-180-day limit as the rest of Schengen and EES registration happens on first entry into the area.",
+    "verification": "verified",
+    "sources": [
+      "https://home-affairs.ec.europa.eu/news/bulgaria-and-romania-join-schengen-area-2025-01-03_en"
+    ]
+  },
+  "drinking_age": "18",
+  "cannabis": {
+    "status": "illegal",
+    "summary": "Cannabis is illegal for recreational and, in practice, medical use; possession for personal use is a criminal offence, not a misdemeanour, and can lead to prosecution and a criminal record. Organised-crime prosecutors (DIICOT) pursue import cases hard, including travellers carrying cannabis prescribed elsewhere in the EU. A 2023 bill to make small-amount possession a misdemeanour was rejected.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Romania"
+    ]
+  },
+  "cannabis_note": "Exact penalty ranges for possession (Law 143/2000) are background knowledge and are not stated here.",
+  "emergency": {
+    "general": "112"
+  },
+  "plugs": "Type C/F, 230V",
+  "tipping": "About 10% in restaurants for good service is normal; round up in bars and taxis. Say 'thank you' (mulțumesc) only when you want no change back, as it is often taken to mean keep the change.",
+  "tap_water": "Officially safe in Bucharest, but old building pipes put many locals off; bottled or filtered water is common.",
+  "payments": "Cards and phone payments are accepted almost everywhere in Bucharest. Carry some lei for markets and small shops, and always pay in RON when a card machine offers dollars.",
+  "rideshare_apps": [
+    "Uber",
+    "Bolt"
+  ],
+  "rideshare_note": "Background knowledge: Uber and Bolt are widely used in Bucharest and other big cities and are usually cheaper and safer than flagging a taxi.",
+  "sim": "EU roaming rules apply. Orange, Vodafone and Digi sell cheap prepaid SIMs; Digi has some of the lowest data prices in Europe.",
+  "driving_side": "right",
+  "student_cards": "Students get reduced prices at most museums with ISIC or a university card. EU-enrolled students get discounts on CFR trains; exchange students should check eligibility.",
+  "verification": "knowledge"
+}

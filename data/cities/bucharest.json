@@ -1,0 +1,539 @@
+{
+  "id": "bucharest",
+  "name": "Bucharest",
+  "country_code": "RO",
+  "region": "Eastern Europe",
+  "lat": 44.4268,
+  "lng": 26.1025,
+  "timezone": "Europe/Bucharest",
+  "currency": "RON",
+  "languages": [
+    "Romanian"
+  ],
+  "tagline": "Belle-époque boulevards, communist megastructures and some of Europe's cheapest, latest nights.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Bucharest",
+      "Bucharest University of Economic Studies (ASE)",
+      "National University of Science and Technology Politehnica Bucharest"
+    ],
+    "note": "Large Erasmus population and many medical students from abroad; few US program centers."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "OTP",
+        "name": "Bucharest Henri Coandă (Otopeni)",
+        "km_to_center": 17
+      }
+    ],
+    "main_rail_stations": [
+      "București Nord (Gara de Nord): trains to Brașov, Sibiu, Cluj, Constanța and Budapest"
+    ],
+    "intercity_bus": "FlixBus and regional operators use several terminals (Militari, Autogara Augustina, Gara de Nord area); buses to Sofia, Istanbul, Chișinău and Budapest."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "OTP",
+      "mode": "bus",
+      "route": "Express line 100",
+      "to": "Piața Unirii (via Piața Victoriei, Romana and Universitate)",
+      "minutes": 50,
+      "price": 3,
+      "currency": "RON",
+      "notes": "Uses the standard metropolitan 90-minute ticket (RON 3); runs day and night. Tap a bank card on the validator or buy at the airport machine. Route and timing are background knowledge.",
+      "verification": "verified",
+      "source": "https://tpbi.ro/en/tickets-and-subscriptions-for-surface-transport"
+    },
+    {
+      "from_iata": "OTP",
+      "mode": "train",
+      "route": "Airport rail shuttle (CFR / Regio)",
+      "to": "Gara de Nord",
+      "minutes": 25,
+      "price": null,
+      "currency": "RON",
+      "notes": "Sources disagree on the fare (RON 5.50 or 6.50); roughly hourly, with a walk or shuttle bus from the terminal to the station.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "OTP",
+      "mode": "rideshare",
+      "route": "Uber or Bolt (pickup zone outside arrivals)",
+      "to": "City center",
+      "minutes": 35,
+      "price": null,
+      "currency": "RON",
+      "notes": "Safer and cheaper than unbooked taxis; traffic can double the time at rush hour.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Five metro lines (Metrorex) plus STB buses, trams and trolleybuses. Surface transport uses metropolitan tickets; the metro has its own tickets, though combined passes exist. Traffic is heavy, so the metro is often fastest.",
+    "tickets": [
+      {
+        "name": "One metropolitan journey, 90 minutes (STB surface transport)",
+        "price": 3,
+        "currency": "RON",
+        "notes": "A rise to RON 5 has been proposed several times in 2026 but the General Council had not approved it by late November 2026; check before launch.",
+        "verification": "verified",
+        "source": "https://tpbi.ro/en/tickets-and-subscriptions-for-surface-transport"
+      },
+      {
+        "name": "Metropolitan 24-hour subscription (surface)",
+        "price": 8,
+        "currency": "RON",
+        "verification": "verified",
+        "source": "https://tpbi.ro/en/tickets-and-subscriptions-for-surface-transport"
+      },
+      {
+        "name": "Metropolitan 72-hour subscription (surface)",
+        "price": 20,
+        "currency": "RON",
+        "verification": "verified",
+        "source": "https://tpbi.ro/en/tickets-and-subscriptions-for-surface-transport"
+      },
+      {
+        "name": "Metro single journey",
+        "price": null,
+        "currency": "RON",
+        "notes": "Metrorex raised fares in 2025; price not confirmed. Tap a bank card at the gates.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "24-hour (RON 8) and 72-hour (RON 20) surface passes",
+      "Monthly combined STB + metro passes; big student discounts for those enrolled in Romania"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "24pay",
+      "Info Trafic Bucharest / STB",
+      "Moovit",
+      "Uber",
+      "Bolt",
+      "CFR Călători"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt"
+    ],
+    "bikes_scooters": "Bolt scooters and bikes are everywhere; bike lanes are patchy, but Herăstrău (King Michael I) Park and the Văcărești delta are good rides.",
+    "night_transport": "Metro runs about 5am to 11pm; STB night buses (N lines) radiate from Piața Unirii, and Uber or Bolt are cheap all night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town (Centrul Vechi / Lipscani)",
+      "vibe": "Cobbled lanes packed with bars and clubs",
+      "stay_here_if": "You want nightlife outside your door (noisy)"
+    },
+    {
+      "name": "Piața Romană and Calea Victoriei",
+      "vibe": "Central boulevards, ASE students, cafes and museums",
+      "stay_here_if": "You want central with metro links"
+    },
+    {
+      "name": "Cotroceni",
+      "vibe": "Villa-lined streets near the Botanical Garden and Politehnica",
+      "stay_here_if": "You want quiet and green"
+    },
+    {
+      "name": "Dorobanți and Floreasca",
+      "vibe": "Upscale cafes, parks, nightlife at the lakes",
+      "stay_here_if": "You want leafy and polished"
+    },
+    {
+      "name": "Universitate and Armenească",
+      "vibe": "University square, old houses, local bars",
+      "stay_here_if": "You want a student feel near the center"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Palace of the Parliament",
+      "category": "landmark",
+      "why": "Ceaușescu's colossal palace, one of the largest buildings in the world",
+      "price_note": "Paid guided tours only; bring your passport",
+      "booking": "required"
+    },
+    {
+      "name": "Old Town and Stavropoleos Monastery",
+      "category": "neighborhood",
+      "why": "Tiny 18th-century church in a carved courtyard amid the bars",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Romanian Athenaeum",
+      "category": "culture",
+      "why": "Domed concert hall, home of the George Enescu Philharmonic",
+      "price_note": "Paid visits; concert tickets cheap for students",
+      "booking": "recommended"
+    },
+    {
+      "name": "National Village Museum (Muzeul Satului)",
+      "category": "museum",
+      "why": "Open-air museum of rural houses and wooden churches from across Romania",
+      "price_note": "Paid; student reduction",
+      "booking": "none"
+    },
+    {
+      "name": "Revolution Square and Calea Victoriei",
+      "category": "history",
+      "why": "Where the 1989 revolution unfolded, on the city's grandest avenue",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Cărturești Carusel",
+      "category": "unique",
+      "why": "Restored 19th-century building turned into a white, spiralling bookshop",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Herăstrău (King Michael I) Park",
+      "category": "outdoors",
+      "why": "Lake park with rowing boats and beer gardens",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "National Museum of Romanian History",
+      "category": "museum",
+      "why": "Treasury of gold and a cast of Trajan's Column",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Romanian Peasant Museum",
+      "category": "museum",
+      "why": "Quirky, beloved folk-culture museum with a good craft shop",
+      "price_note": "Paid; student reduction",
+      "booking": "none"
+    },
+    {
+      "name": "Văcărești Nature Park",
+      "category": "outdoors",
+      "why": "Wild urban delta that grew in an abandoned communist reservoir",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Calea Victoriei walk on car-free weekends in summer",
+    "Cișmigiu Gardens",
+    "Stavropoleos and the Old Town churches",
+    "Herăstrău and Văcărești parks",
+    "Covrigi (pretzels) for a few lei from street bakeries"
+  ],
+  "student_discounts": [
+    "Most museums give student reductions with ISIC or a university card",
+    "Cheap student tickets at the Athenaeum and National Theatre",
+    "Large transport discounts for students enrolled in Romania"
+  ],
+  "hidden_gems": [
+    "Macca-Vilacrosse Passage and its covered cafes",
+    "Hanul lui Manuc courtyard inn",
+    "Mogoșoaia Palace (bus ride north)",
+    "Bellu Cemetery",
+    "Art nouveau villas of the Mântuleasa quarter"
+  ],
+  "day_trips": [
+    {
+      "name": "Brașov",
+      "minutes": 150,
+      "mode": "train",
+      "why": "Medieval Transylvanian town under the Carpathians; better overnight"
+    },
+    {
+      "name": "Sinaia and Peleș Castle",
+      "minutes": 100,
+      "mode": "train",
+      "why": "Neo-Renaissance royal castle and mountain resort"
+    },
+    {
+      "name": "Bran Castle ('Dracula's Castle')",
+      "minutes": 180,
+      "mode": "train + bus or tour",
+      "why": "The castle marketed as Dracula's"
+    },
+    {
+      "name": "Snagov Monastery",
+      "minutes": 60,
+      "mode": "car or tour",
+      "why": "Island monastery said to hold Vlad the Impaler's grave"
+    },
+    {
+      "name": "Mogoșoaia Palace",
+      "minutes": 45,
+      "mode": "bus",
+      "why": "Brâncovenesc-style palace and gardens"
+    },
+    {
+      "name": "Constanța and the Black Sea",
+      "minutes": 140,
+      "mode": "train",
+      "why": "Beaches and Roman ruins in summer"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "budapest",
+    "istanbul",
+    "vienna",
+    "belgrade",
+    "thessaloniki"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Sarmale (cabbage rolls) with mămăligă (polenta)",
+      "Mici (grilled skinless sausages) with mustard",
+      "Ciorbă de burtă (tripe soup) or ciorbă de perișoare (meatball soup)",
+      "Papanași (fried cheese doughnuts with sour cream and jam)",
+      "Covrigi (street pretzels)",
+      "Țuică or pálincă (plum brandy)",
+      "Romanian wine (Fetească Neagră)"
+    ],
+    "cheap_eats": [
+      "Covrigării and plăcintării (pretzel and pie bakeries)",
+      "Lunch menus (meniul zilei) for about RON 35-45",
+      "Shaormerie (shawarma counters)",
+      "Mici at Obor market"
+    ],
+    "coffee": [
+      "Specialty coffee shops around Romana, Universitate and Cotroceni"
+    ],
+    "markets": [
+      "Piața Obor (the biggest food market)",
+      "Piața Amzei",
+      "Bucharest Christmas Market (Dec)"
+    ],
+    "typical_prices": {
+      "coffee": 15,
+      "beer": 15,
+      "cheap_meal": 40,
+      "sit_down_meal": 100,
+      "currency": "RON",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Old Town (Lipscani)",
+        "vibe": "Dense bar and club streets, touristy and loud"
+      },
+      {
+        "name": "Calea Victoriei and Amzei",
+        "vibe": "Alternative clubs and cocktail bars"
+      },
+      {
+        "name": "Floreasca and Herăstrău",
+        "vibe": "Upscale clubs and summer lake terraces"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Control Club",
+        "type": "club and live venue",
+        "note": "Indie and electronic institution near Calea Victoriei; gigs and DJ nights most weekends"
+      },
+      {
+        "name": "Expirat",
+        "type": "club and live venue",
+        "note": "Alternative venue at Halele Carol (started in 2002); open to 6am Fridays and Saturdays"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to 2-3am; clubs to 5-6am.",
+    "dress_code_note": "Casual at alternative clubs; upscale clubs in Floreasca have strict doors and expect smart outfits.",
+    "student_nights": "ESN Bucharest and student unions host weekly parties; many Old Town bars have cheap student drink deals."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in public spaces is generally banned by local rules and can be fined, though enforcement varies.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Mărțișor spring tokens (1 March)"
+    ],
+    "May": [
+      "Night of the Museums (mid-May)"
+    ],
+    "Jul": [
+      "Electric Castle festival near Cluj (weekend trip)"
+    ],
+    "Aug": [
+      "Untold festival in Cluj (weekend trip)",
+      "Summer Well festival near Bucharest"
+    ],
+    "Sep": [
+      "George Enescu Festival (odd-numbered years: next in 2027)"
+    ],
+    "Dec": [
+      "National Day parade (1 December)",
+      "Bucharest Christmas Market in front of the Parliament"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot (often over 35°C) and many locals leave for the coast"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, with snow and grey skies"
+      }
+    ],
+    "weather_summary": "Continental: hot summers, cold snowy winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      12,
+      25
+    ],
+    "budget_hotel": [
+      40,
+      70
+    ],
+    "mid_hotel": [
+      70,
+      120
+    ],
+    "daily_budget": 35,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "RON 10 per person per night (flat rate since 1 January 2026, replacing the old 1% of the room price).",
+      "verification": "verified",
+      "sources": [
+        "https://traveltomorrow.com/bucharest-introduces-new-tourist-tax-from-2026-amid-industry-concerns/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe for visitors; taxi and money scams are the main risks.",
+    "pickpocket_hotspots": [
+      "Gara de Nord",
+      "Old Town at night",
+      "Crowded metro lines (M2 at Piața Unirii)",
+      "Bus 100 to the airport"
+    ],
+    "scams": [
+      "Unlicensed taxis at Gara de Nord and the airport (use Uber or Bolt)",
+      "Fake police asking to check your wallet",
+      "Clip-joint bars and strip clubs with inflated bills in the Old Town",
+      "Card terminals offering to charge in euros or dollars (choose RON)"
+    ],
+    "areas_caution_night": [
+      "Around Gara de Nord late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere; small lei for markets and bakeries.",
+    "tap_water": "Treated and officially safe, but old building pipes make many people prefer bottled or filtered water.",
+    "plug": "Type C/F",
+    "closures": "Many museums close Monday (some Tuesday); shops open on Sundays in malls.",
+    "lgbtq": "Legal, but society is conservative and same-sex couples have no legal recognition; Bucharest Pride is held each summer. Discretion advised outside the center.",
+    "accessibility": "Wide boulevards but broken pavements and many underpasses; older metro stations have few lifts."
+  },
+  "etiquette": [
+    "Say 'Noroc' when toasting",
+    "Saying 'mulțumesc' as you pay can be taken to mean 'keep the change'",
+    "Cover shoulders and knees in Orthodox churches"
+  ],
+  "rules_and_fines_2026": [
+    "New flat tourist tax of RON 10 per night collected by every hotel, hostel and platform since 1 January 2026",
+    "Inspectors fine riders without a validated ticket; tap your card or validate on every STB vehicle",
+    "Carry your passport for the Palace of the Parliament tour"
+  ],
+  "whats_new_2026": [
+    "Tourist tax switched to RON 10 per night from 1 January 2026",
+    "A rise in the STB fare from RON 3 to RON 5 was proposed in 2026 but not approved as of late November"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "budget",
+      "nightlife",
+      "history",
+      "architecture",
+      "communist-history"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "notes": "Gateway to Transylvania (Brașov, Sinaia) by train; a cheap, lively weekend. Penalise peak summer heat."
+  },
+  "sources": [
+    {
+      "label": "TPBI: metropolitan tickets for surface transport",
+      "url": "https://tpbi.ro/en/tickets-and-subscriptions-for-surface-transport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Travel Tomorrow: Bucharest tourist tax from 2026",
+      "url": "https://traveltomorrow.com/bucharest-introduces-new-tourist-tax-from-2026-amid-industry-concerns/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "European Commission: Romania joins Schengen fully",
+      "url": "https://home-affairs.ec.europa.eu/news/bulgaria-and-romania-join-schengen-area-2025-01-03_en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cannabis in Romania",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_Romania",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Control Club programme",
+      "url": "https://www.control-club.ro",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Expirat events and hours",
+      "url": "https://www.expirat.org/events",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "STB fare (proposed rise to RON 5)",
+      "Metro single fare after the 2025 rise",
+      "Airport train fare (RON 5.50 vs 6.50 in sources)",
+      "Line 100 route and journey time",
+      "Public-drinking rules",
+      "venue list"
+    ]
+  }
+}
