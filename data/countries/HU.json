@@ -1,0 +1,48 @@
+{
+  "code": "HU",
+  "name": "Hungary",
+  "schengen": true,
+  "eu": true,
+  "currency": "HUF (Hungarian forint; the euro is not legal tender, though some tourist businesses quote or accept it at poor rates)",
+  "languages": [
+    "Hungarian",
+    "English widely spoken by younger people in Budapest"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply.",
+    "verification": "knowledge"
+  },
+  "drinking_age": "18 (buying and being served)",
+  "cannabis": {
+    "status": "illegal (criminal offence, including use)",
+    "summary": "Hungary has some of the strictest drug laws in the EU. Using cannabis is itself a crime, not only possessing it, and police can require a urine or blood test if they find drugs or suspect use. A small amount for personal use carries up to 2 years in prison; larger amounts carry 2 to 8 years or more. First-time offenders with a small amount can usually avoid prosecution by completing a 6-month diversion programme of counselling, but since the June 2025 tightening this requires describing the offence and helping identify the seller. A 2025 constitutional amendment also bans the 'promotion' of drugs. CBD products are legal only below 0.2% THC. A drug record can affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://drogriporter.hu/en/drug-law-in-hungary-hclus-guide-for-foreigners/",
+      "https://en.wikipedia.org/wiki/Cannabis_in_Hungary"
+    ]
+  },
+  "cannabis_note": "The small-amount threshold differs by source: the Hungarian Civil Liberties Union guide (updated June 2025) gives 6 g of pure THC, while Wikipedia gives 1 g of THC. No threshold is stated as fact here.",
+  "emergency": {
+    "general": "112",
+    "police": "107",
+    "ambulance": "104",
+    "fire": "105"
+  },
+  "plugs": "Type C/F, 230V",
+  "tipping": "About 10-15% in restaurants. Check the bill first: many Budapest restaurants add a service charge (szervízdíj) of 10-15%, and then nothing more is expected. Hand the tip to the server or say the total you want to pay rather than leaving cash on the table. Round up taxis and bar tabs.",
+  "tap_water": "Safe",
+  "payments": "Cards and phone payments work almost everywhere in Budapest. Always choose to be charged in HUF, never in dollars or euros. Use bank ATMs (OTP, K&H, Erste) and decline the conversion; avoid Euronet ATMs and street exchange booths. Keep some forint cash for markets, small bars and public toilets.",
+  "rideshare_apps": [
+    "Bolt",
+    "Főtaxi",
+    "City Taxi"
+  ],
+  "rideshare_note": "Uber left Hungary in 2016. Bolt works in Budapest but books licensed taxis at regulated taxi fares. (Background knowledge.)",
+  "alcohol_sales": "No national ban on drinking in public, but Budapest districts ban it in many central streets and squares, including much of the party district (District VII), and fine offenders. (Background knowledge; check local signs.)",
+  "cultural_closures": "Shops in Budapest open on Sundays; many museums close on Mondays. National holidays on 15 March, 20 August and 23 October bring closures and big events.",
+  "sim": "EU roaming rules apply. Local prepaid SIMs and eSIMs from Yettel, Telekom and One (Vodafone) are cheap.",
+  "driving_side": "right",
+  "student_cards": "ISIC or a university card gets reduced entry at most museums; many charge students with an EU or EEA student card less, so ask whether ISIC counts. Budapest's student transit pass is for students enrolled in Hungary.",
+  "verification": "knowledge"
+}

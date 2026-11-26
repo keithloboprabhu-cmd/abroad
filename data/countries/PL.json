@@ -1,0 +1,50 @@
+{
+  "code": "PL",
+  "name": "Poland",
+  "schengen": true,
+  "eu": true,
+  "currency": "PLN (Polish złoty; the euro is not legal tender)",
+  "languages": [
+    "Polish",
+    "English widely spoken by younger people in cities"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply.",
+    "verification": "knowledge"
+  },
+  "drinking_age": "18 (buying and being served; ID is checked)",
+  "cannabis": {
+    "status": "illegal (medical use legal on prescription)",
+    "summary": "Recreational cannabis is illegal and possession of any amount is a crime. Since May 2011 prosecutors may drop a case involving a small amount for personal use, typically for a first offence, but this is their choice and no amount is set in law. Medical cannabis has been legal on prescription since November 2018. Bills to decriminalise small amounts have been discussed but none is law. A drug record can affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Poland"
+    ]
+  },
+  "cannabis_note": "Background knowledge, not confirmed on an official page: simple possession carries up to 3 years in prison, and shops sell low-THC CBD products legally.",
+  "emergency": {
+    "general": "112",
+    "police": "997",
+    "ambulance": "999",
+    "fire": "998"
+  },
+  "plugs": "Type E (also fits Type C), 230V",
+  "tipping": "About 10% in sit-down restaurants and cafes for good service; nothing extra if a service charge is on the bill. Saying 'dziękuję' (thank you) as you hand over cash means 'keep the change', so only say it if you mean that.",
+  "tap_water": "Safe to drink in the big cities, though many locals still buy bottled water.",
+  "payments": "Poland is one of Europe's most card-friendly countries: contactless and phone payments work almost everywhere, including market stalls and city transit. Always choose to be charged in PLN, never in dollars. Avoid Euronet ATMs and 'kantor' exchange booths in tourist areas; bank ATMs are fine.",
+  "rideshare_apps": [
+    "Uber",
+    "Bolt",
+    "FREENOW"
+  ],
+  "rideshare_note": "Uber, Bolt and FREENOW all work in Warsaw, Kraków and Gdańsk and are usually cheaper than hailing a street taxi.",
+  "alcohol_sales": "Drinking alcohol in public places (streets, parks, squares, beaches outside licensed areas) is banned under national law and fined by police and city guards. Warsaw (since 1 June 2026), Kraków (22:00-6:00 since 1 September 2026, after midnight-5:30 from July 2023) and Gdańsk (since 1 September 2025) ban shops, kiosks and petrol stations from selling alcohol between 22:00 and 6:00; bars, clubs and restaurants keep serving.",
+  "alcohol_sales_sources": "https://warszawa19115.pl/en/-/zakaz-nocnego-handlu-alkoholem https://www.rmf24.pl/regiony/krakow/news-nocna-prohibicja-w-krakowie-zaostrzona,nIdn,1009285 https://tvn24.pl/trojmiasto/gdansk-zakaz-sprzedazy-alkoholu-w-nocy-st8625051",
+  "accommodation_levy": "Some towns charge an 'opłata miejscowa' per person for each started day of a stay longer than one day, collected by the accommodation; the 2026 legal maximum is PLN 3.46. A law signed in October 2026 drops the old climate requirement and raises the maximum to PLN 5 from 1 January 2027, so big cities such as Kraków and Wrocław are preparing to charge it. Gdańsk already charges; Warsaw and Kraków did not as of November 2026.",
+  "accommodation_levy_sources": "https://notesfrompoland.com/2026/10/17/poland-moves-to-allow-more-municipalities-to-charge-tourist-fee https://podatki.gov.pl/podatki-lokalne/oplata-miejscowa/informacje-podstawowe",
+  "cultural_closures": "Most shops are closed on most Sundays under the Sunday trading ban; only a handful of 'trading Sundays' a year are allowed. Small convenience shops run by the owner, petrol stations and station shops stay open. Almost everything closes on 1 November (All Saints') and over Christmas and Easter. (Background knowledge.)",
+  "sim": "EU roaming rules apply. Prepaid SIMs from Orange, Play, Plus and T-Mobile are cheap; buying one requires registration with your passport.",
+  "driving_side": "right",
+  "student_cards": "Students under 26 enrolled in Poland get large legal discounts on trains and city transit with a Polish student ID (legitymacja); ISIC is often accepted for museum discounts but not for transit discounts. (Background knowledge.)",
+  "verification": "knowledge"
+}

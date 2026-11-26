@@ -1,0 +1,566 @@
+{
+  "id": "krakow",
+  "name": "Kraków",
+  "country_code": "PL",
+  "region": "Central Europe",
+  "lat": 50.0647,
+  "lng": 19.945,
+  "timezone": "Europe/Warsaw",
+  "currency": "PLN",
+  "languages": [
+    "Polish"
+  ],
+  "tagline": "Poland's royal capital: a vast medieval square, a castle on a hill, Kazimierz's bars and some of Europe's cheapest pierogi and beer.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Jagiellonian University",
+      "AGH University of Krakow",
+      "Cracow University of Economics",
+      "Kraków University of Technology",
+      "CIEE and other provider programs"
+    ],
+    "note": "One of Central Europe's great student cities: over 100,000 students, a big Erasmus scene and Jagiellonian University, founded in 1364."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "KRK",
+        "name": "Kraków John Paul II International (Balice)",
+        "km_to_center": 15
+      },
+      {
+        "iata": "KTW",
+        "name": "Katowice (budget flights; about 80 km away)",
+        "km_to_center": 80
+      }
+    ],
+    "main_rail_stations": [
+      "Kraków Główny (trains to Warsaw, Gdańsk, Wrocław, Prague, Vienna and Budapest)"
+    ],
+    "intercity_bus": "FlixBus and Polish coach lines use the MDA bus station next to Kraków Główny and Galeria Krakowska."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "KRK",
+      "mode": "train",
+      "route": "SKA1 airport train",
+      "to": "Kraków Główny",
+      "minutes": 17,
+      "price": 20,
+      "currency": "PLN",
+      "notes": "The station is linked to the terminal by a covered walkway. Older guides quote PLN 17; a fare rise to PLN 20 has been reported. Buy from the machine on the platform or on board. Source is a commercial tourism site; confirm with Koleje Małopolskie.",
+      "verification": "verified",
+      "source": "https://visitkrakow.com/getting-around-in-krakow"
+    },
+    {
+      "from_iata": "KRK",
+      "mode": "bus",
+      "route": "City bus 208 or 209 (night bus 902)",
+      "to": "Kraków Główny / city center",
+      "minutes": null,
+      "price": 6,
+      "currency": "PLN",
+      "notes": "Cheapest option: a KMK single-ride ticket (PLN 6, valid in all zones) or any time ticket. Buy at the stop machine or tap a card at the machine on board. Journey time depends on traffic.",
+      "verification": "verified",
+      "sources": [
+        "https://www.kk.krakow.pl/aktyprawne/taryfa-biletowa/download,43.html",
+        "https://visitkrakow.com/getting-around-in-krakow"
+      ]
+    },
+    {
+      "from_iata": "KTW",
+      "mode": "bus",
+      "route": "Airport coach (Matuszek / Pyrzowice Ekspres-type services)",
+      "to": "Kraków MDA bus station",
+      "minutes": null,
+      "price": null,
+      "currency": "PLN",
+      "notes": "Direct coaches link Katowice airport with Kraków, timed to flights; operator, fare and journey time not confirmed in this research.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "KRK",
+      "mode": "rideshare",
+      "route": "Uber or Bolt from the pick-up zone",
+      "to": "Old Town",
+      "minutes": 30,
+      "price": null,
+      "currency": "PLN",
+      "notes": "Usually cheaper than a street taxi; price varies with demand.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The Old Town and Kazimierz are walkable; trams and buses (MPK, under the KMK tariff) cover the rest. Fares rose on 2 March 2026. Time tickets and the single-ride ticket are valid in all zones, including the airport.",
+    "tickets": [
+      {
+        "name": "Single-ride ticket (jednoprzejazdowy)",
+        "price": 6,
+        "currency": "PLN",
+        "notes": "One ride, all zones. Time tickets: 15 minutes PLN 4, 30 minutes PLN 6, 60 minutes PLN 8, 90 minutes PLN 9. Reduced (50%) fares need a Polish student card (under 26). In force since 2 March 2026.",
+        "verification": "verified",
+        "source": "https://www.kk.krakow.pl/aktyprawne/taryfa-biletowa/download,43.html"
+      },
+      {
+        "name": "24-hour ticket",
+        "price": 20,
+        "currency": "PLN",
+        "notes": "Zone I; PLN 25 for all zones (airport included). 48 hours PLN 40, 72 hours PLN 55, 7 days PLN 65 (zone I) or PLN 80 (all zones).",
+        "verification": "verified",
+        "source": "https://www.kk.krakow.pl/aktyprawne/taryfa-biletowa/download,43.html"
+      }
+    ],
+    "passes": [
+      "24-hour, 48-hour, 72-hour and 7-day tickets",
+      "Monthly passes on the KKM city card or app; half price with a Polish student ID (legitymacja)",
+      "Kraków Card for sightseers: transit plus museum entries"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Jakdojade",
+      "mobileMPK",
+      "SkyCash or moBILET for tickets",
+      "PKP Intercity",
+      "Bolt"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW"
+    ],
+    "bikes_scooters": "Bolt and Lime e-scooters across the center (banned on the Main Square at busy times); the Vistula riverbank paths are good for cycling.",
+    "night_transport": "Trams run about 5am-11pm; night buses (600-series) replace them from about 11pm to 4am."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town (Stare Miasto)",
+      "vibe": "The Main Square, Planty park ring, cellar bars",
+      "stay_here_if": "You want everything on foot (pricier and noisy at weekends)"
+    },
+    {
+      "name": "Kazimierz",
+      "vibe": "Former Jewish quarter: synagogues, cafes, street food and the best bars",
+      "stay_here_if": "You want character and nightlife"
+    },
+    {
+      "name": "Podgórze",
+      "vibe": "Across the river from Kazimierz: Schindler's Factory, Zabłocie lofts, quieter",
+      "stay_here_if": "You want cheaper and calm, ten minutes from Kazimierz"
+    },
+    {
+      "name": "Kleparz & Krowodrza",
+      "vibe": "Residential, markets, close to the AGH and Jagiellonian campuses",
+      "stay_here_if": "You want local prices near the universities"
+    },
+    {
+      "name": "Dębniki",
+      "vibe": "Riverside, views of Wawel, leafy",
+      "stay_here_if": "You want quiet with a short walk across the river"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Main Market Square (Rynek Główny) & Cloth Hall",
+      "category": "landmark",
+      "why": "One of Europe's largest medieval squares with the Renaissance Cloth Hall in the middle",
+      "price_note": "Free; the Rynek Underground museum below is paid",
+      "booking": "none"
+    },
+    {
+      "name": "St Mary's Basilica",
+      "category": "landmark",
+      "why": "Veit Stoss altarpiece; a trumpeter plays the hejnał from the tower every hour",
+      "price_note": "Paid entry for visitors; tower climb paid separately in season",
+      "booking": "none",
+      "student_tip": "Hear the hejnał for free on the square on the hour."
+    },
+    {
+      "name": "Wawel Royal Castle & Cathedral",
+      "category": "landmark",
+      "why": "Seat of Polish kings, with royal tombs and the Dragon's Den",
+      "price_note": "Courtyards free; each exhibition route is ticketed separately, with reduced prices for students",
+      "booking": "recommended",
+      "student_tip": "Daily ticket numbers are limited; buy online or arrive early."
+    },
+    {
+      "name": "Kazimierz",
+      "category": "neighborhood",
+      "why": "Synagogues, the Old Jewish Cemetery, Plac Nowy and Schindler's List film sites",
+      "price_note": "Free to wander; synagogues charge small fees",
+      "booking": "none"
+    },
+    {
+      "name": "Oskar Schindler's Enamel Factory",
+      "category": "museum",
+      "why": "Gripping museum of Kraków under Nazi occupation",
+      "price_note": "Paid; reduced for students",
+      "booking": "recommended",
+      "student_tip": "Timed tickets sell out in summer; book online."
+    },
+    {
+      "name": "Auschwitz-Birkenau Memorial and Museum",
+      "category": "history",
+      "why": "The former Nazi German concentration and extermination camp, about 1.5 hours away",
+      "price_note": "Entry is free with a named, timed reservation; guided tours are paid and required at peak hours",
+      "booking": "required",
+      "student_tip": "Book only on the official visit.auschwitz.org site, weeks ahead in summer, and allow a full day."
+    },
+    {
+      "name": "Wieliczka Salt Mine",
+      "category": "unique",
+      "why": "Underground chapels and lakes carved from salt",
+      "price_note": "Paid guided tour; tours in foreign languages cost more than Polish-language tours",
+      "booking": "recommended"
+    },
+    {
+      "name": "Kopiec Krakusa (Krakus Mound)",
+      "category": "viewpoint",
+      "why": "Prehistoric mound in Podgórze with a sweeping city view",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Best at sunset."
+    },
+    {
+      "name": "Collegium Maius",
+      "category": "history",
+      "why": "The Jagiellonian University's 15th-century college, where Copernicus studied",
+      "price_note": "Courtyard free; museum paid",
+      "booking": "none"
+    },
+    {
+      "name": "Nowa Huta",
+      "category": "neighborhood",
+      "why": "A Socialist Realist planned town built in the 1950s",
+      "price_note": "Free to explore",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "The Planty park ring around the Old Town",
+    "The hourly hejnał trumpet call from St Mary's",
+    "Vistula riverbank below Wawel at sunset",
+    "Kopiec Krakusa view",
+    "Zapiekanki on Plac Nowy for about PLN 20",
+    "Milk bars (bar mleczny) for a full meal at very low prices"
+  ],
+  "student_discounts": [
+    "Reduced tickets at most museums with a student card; ISIC usually accepted",
+    "Half-price transit for students under 26 with a Polish student ID",
+    "Some museums have a weekly free day for permanent exhibitions"
+  ],
+  "hidden_gems": [
+    "Zakrzówek quarry lake and park",
+    "Kopiec Kościuszki and its fort",
+    "Plac Nowy flea market at weekends",
+    "Tyniec Benedictine abbey, reachable by riverside bike path",
+    "Bernatek footbridge's acrobat sculptures",
+    "Hala Targowa Sunday flea market"
+  ],
+  "day_trips": [
+    {
+      "name": "Auschwitz-Birkenau",
+      "minutes": 90,
+      "mode": "bus or train to Oświęcim",
+      "why": "The most important Holocaust memorial site; book entry ahead"
+    },
+    {
+      "name": "Wieliczka Salt Mine",
+      "minutes": 25,
+      "mode": "train",
+      "why": "Underground salt chapels"
+    },
+    {
+      "name": "Zakopane & the Tatra Mountains",
+      "minutes": 150,
+      "mode": "bus or train",
+      "why": "Mountain town, hiking and skiing"
+    },
+    {
+      "name": "Ojców National Park",
+      "minutes": 45,
+      "mode": "bus",
+      "why": "Limestone valleys, caves and Pieskowa Skała castle"
+    },
+    {
+      "name": "Katowice",
+      "minutes": 60,
+      "mode": "train",
+      "why": "Industrial heritage turned culture zone, Silesian Museum"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "warsaw",
+    "prague",
+    "budapest",
+    "vienna",
+    "gdansk",
+    "bratislava"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pierogi (try ruskie: potato and cheese)",
+      "Obwarzanek, Kraków's braided bagel, from street carts",
+      "Zapiekanka, the open baguette pizza of Plac Nowy",
+      "Żurek (sour rye soup)",
+      "Oscypek, smoked sheep's cheese, grilled with cranberry",
+      "Kiełbasa from the late-night sausage van at Hala Targowa",
+      "Polish vodka and craft beer"
+    ],
+    "cheap_eats": [
+      "Milk bars (bar mleczny) like Bar Mleczny Pod Temidą",
+      "Zapiekanki at Plac Nowy",
+      "Lunch sets (zestaw dnia) at local restaurants",
+      "Food trucks at Skwer Judah in Kazimierz"
+    ],
+    "coffee": [
+      "Specialty cafes in Kazimierz and Podgórze",
+      "Old-style cafes on the Main Square for people-watching"
+    ],
+    "markets": [
+      "Stary Kleparz",
+      "Hala Targowa (Sunday flea market)",
+      "Plac Nowy"
+    ],
+    "typical_prices": {
+      "coffee": 15,
+      "beer": 16,
+      "cheap_meal": 35,
+      "sit_down_meal": 80,
+      "currency": "PLN",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Kazimierz (Plac Nowy and around)",
+        "vibe": "Bohemian bars, live music and late-night zapiekanki"
+      },
+      {
+        "name": "Old Town cellar bars",
+        "vibe": "Clubs and bars in medieval cellars around the Main Square and Floriańska"
+      },
+      {
+        "name": "Podgórze and Zabłocie",
+        "vibe": "Riverside bars and alternative venues"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Alchemia",
+        "type": "bar / live music",
+        "note": "Candle-lit Kazimierz bar by Plac Nowy, a fixture since the late 1990s; jazz and gigs listed through December 2026."
+      },
+      {
+        "name": "Klub Pod Jaszczurami",
+        "type": "student club / bar",
+        "note": "Long-running student club on the Main Square (Rynek Główny 8); karaoke Sunday-Thursday, disco Friday and Saturday, open to 1-3am."
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; both were checked on their own sites in November 2026.",
+    "typical_hours": "Bars to 2-4am; clubs to 5am at weekends.",
+    "dress_code_note": "Casual; Old Town clubs may turn away large groups of men or obvious stag parties.",
+    "student_nights": "ESN Kraków and the universities run Erasmus parties weekly; many bars have student discounts midweek."
+  },
+  "cannabis": {
+    "status": "illegal (medical use legal on prescription)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in public places (including the Main Square and the riverbank) under national law and fined. Since 1 September 2026, shops and petrol stations may not sell alcohol between 22:00 and 6:00 anywhere in Kraków (previously midnight to 5:30, from July 2023); bars and restaurants are not affected.",
+    "verification": "verified",
+    "source": "https://www.rmf24.pl/regiony/krakow/news-nocna-prohibicja-w-krakowie-zaostrzona,nIdn,1009285"
+  },
+  "events_by_month": {
+    "Jun": [
+      "Wianki midsummer festival on the Vistula",
+      "Jewish Culture Festival in Kazimierz (late June-early July)"
+    ],
+    "Jul": [
+      "Summer Jazz Festival"
+    ],
+    "Oct": [
+      "Unsound experimental music festival"
+    ],
+    "Nov": [
+      "Christmas market opens on the Main Square (late November)"
+    ],
+    "Dec": [
+      "Christmas market and the szopki (nativity crib) competition on the Main Square (first Thursday of December)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak tour-group crowds; Auschwitz and Wieliczka sell out"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, dark and smoggy on still days"
+      }
+    ],
+    "weather_summary": "Continental: warm summers, cold snowy winters; winter smog can be bad on windless days."
+  },
+  "costs": {
+    "hostel_bed": [
+      12,
+      30
+    ],
+    "budget_hotel": [
+      45,
+      85
+    ],
+    "mid_hotel": [
+      80,
+      140
+    ],
+    "daily_budget": 40,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Kraków as of this research. A draft resolution under public consultation (6-27 November 2026) would charge PLN 5 per person per night once the new national law takes effect on 1 January 2027; it had not been adopted.",
+      "verification": "verified",
+      "sources": [
+        "https://bip.krakow.pl/?news_id=265963",
+        "https://notesfrompoland.com/2026/10/17/poland-moves-to-allow-more-municipalities-to-charge-tourist-fee"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; drunk stag parties and nightlife scams are the main annoyances.",
+    "pickpocket_hotspots": [
+      "Main Market Square and Floriańska Street",
+      "Trams to and from Kraków Główny",
+      "Christmas market crowds",
+      "Plac Nowy at night"
+    ],
+    "scams": [
+      "Friendly strangers inviting you to a 'party' in a strip or cellar club that then charges huge bills",
+      "Kantor exchange booths with bad rates near the square; always pay in PLN",
+      "Unlicensed taxis at the station; use Uber, Bolt or FREENOW",
+      "Unofficial Auschwitz tickets; book only on the museum's site or with a known operator"
+    ],
+    "areas_caution_night": [
+      "Around Kraków Główny and the bus station late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and contactless nearly everywhere; keep coins for older ticket machines on trams.",
+    "tap_water": "Safe.",
+    "plug": "Type E",
+    "closures": "Most shops close on most Sundays (malls included); many museums close on Mondays; 1 November and Christmas shut almost everything.",
+    "lgbtq": "Generally fine in the center; a small scene in Kazimierz. Poland is more conservative than Western Europe, so be discreet outside nightlife areas.",
+    "accessibility": "Low-floor trams on most lines; cobbles in the Old Town and Wawel; many cellar bars have steep steps."
+  },
+  "etiquette": [
+    "Say 'Na zdrowie' when toasting and keep eye contact",
+    "Saying 'dziękuję' while handing over cash means keep the change",
+    "Be respectful and quiet at Auschwitz; no posed selfies",
+    "Take off shoes when invited into a Polish home"
+  ],
+  "rules_and_fines_2026": [
+    "Shops may not sell alcohol 22:00-6:00 since 1 September 2026",
+    "Drinking in public is banned and fined, including on the Main Square and riverbank",
+    "Validate paper tickets on boarding; inspectors fine riders without a valid ticket",
+    "Auschwitz requires a named reservation; ID is checked at entry"
+  ],
+  "whats_new_2026": [
+    "New KMK fares from 2 March 2026: single ride PLN 6, 24-hour ticket PLN 20 (zone I)",
+    "The night ban on shop alcohol sales widened to 22:00-6:00 from 1 September 2026",
+    "Kraków is consulting on a PLN 5 per night tourist fee that a new national law would allow from 1 January 2027"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "budget",
+      "history",
+      "architecture",
+      "nightlife",
+      "food",
+      "christmas-markets"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Plan a full day for Auschwitz and a half day for Wieliczka; strong December pick for the Christmas market. Check whether the PLN 5 tourist fee is adopted for 2027."
+  },
+  "sources": [
+    {
+      "label": "Kraków public transport tariff from 2 March 2026 (order 425/2026)",
+      "url": "https://www.kk.krakow.pl/aktyprawne/taryfa-biletowa/download,43.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Krakow: getting around and airport transfers",
+      "url": "https://visitkrakow.com/getting-around-in-krakow",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BIP Kraków: consultation on the tourist fee (November 2026)",
+      "url": "https://bip.krakow.pl/?news_id=265963",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Notes from Poland: new tourist fee law",
+      "url": "https://notesfrompoland.com/2026/10/17/poland-moves-to-allow-more-municipalities-to-charge-tourist-fee",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RMF24: Kraków night alcohol sales ban tightened (July 2026)",
+      "url": "https://www.rmf24.pl/regiony/krakow/news-nocna-prohibicja-w-krakowie-zaostrzona,nIdn,1009285",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bezprawnik: cities preparing the tourist fee (November 2026)",
+      "url": "https://bezprawnik.pl/najpierw-wroclaw-potem-kolejne-miasta-turysci-zaplaca-nowa-danine/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Alchemia",
+      "url": "https://www.alchemia.com.pl/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Klub Pod Jaszczurami",
+      "url": "https://www.podjaszczurami.pl/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Whether the PLN 5 tourist fee is adopted and its start date",
+      "Airport train fare (PLN 20 from a commercial site; older sources say PLN 17) on the Koleje Małopolskie site",
+      "Press reports that a 20-minute ticket will replace the 15-minute one (a tariff amendment was issued in November 2026)",
+      "Katowice airport coach operator, fare and time",
+      "Wawel, St Mary's, Schindler's Factory, Wieliczka and Auschwitz guided-tour prices",
+      "Public drinking fine amount",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

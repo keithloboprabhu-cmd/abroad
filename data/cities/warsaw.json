@@ -1,0 +1,558 @@
+{
+  "id": "warsaw",
+  "name": "Warsaw",
+  "country_code": "PL",
+  "region": "Central Europe",
+  "lat": 52.2297,
+  "lng": 21.0122,
+  "timezone": "Europe/Warsaw",
+  "currency": "PLN",
+  "languages": [
+    "Polish"
+  ],
+  "tagline": "A rebuilt old town, sharp WWII history, riverside bars and a fast-moving capital that is still cheap by Western standards.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Warsaw",
+      "Warsaw School of Economics (SGH)",
+      "Warsaw University of Technology",
+      "Kozminski University",
+      "SWPS University"
+    ],
+    "note": "Poland's biggest university city with many English-taught programs; a business-and-politics capital rather than a postcard city."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "WAW",
+        "name": "Warsaw Chopin",
+        "km_to_center": 10
+      },
+      {
+        "iata": "WMI",
+        "name": "Warsaw Modlin (Ryanair and other budget flights)",
+        "km_to_center": 40
+      }
+    ],
+    "main_rail_stations": [
+      "Warszawa Centralna (intercity and international trains to Berlin, Prague, Vienna, Kraków and Gdańsk)",
+      "Warszawa Wschodnia and Warszawa Zachodnia (many of the same trains stop here too)"
+    ],
+    "intercity_bus": "FlixBus and other coaches use Warszawa Zachodnia bus station and stops near the Palace of Culture."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "WAW",
+      "mode": "train",
+      "route": "SKM S2 or S3, or Koleje Mazowieckie RL, from the station under the terminal",
+      "to": "Warszawa Śródmieście / Centralna",
+      "minutes": 30,
+      "price": 4.4,
+      "currency": "PLN",
+      "notes": "The airport recommends at least a 75-minute ZTM ticket (PLN 4.40, zone 1), valid on SKM trains, buses and the metro. Buy at the station machine or in the app.",
+      "verification": "verified",
+      "sources": [
+        "https://www.lotnisko-chopina.pl/en/public-transport.html",
+        "https://warszawa19115.pl/en/-/bilety-kr%C3%B3tkookresowe-w-komunikacji-miejskiej"
+      ]
+    },
+    {
+      "from_iata": "WAW",
+      "mode": "bus",
+      "route": "Bus 175 (night bus N32)",
+      "to": "Centrum / Plac Piłsudskiego",
+      "minutes": 30,
+      "price": 4.4,
+      "currency": "PLN",
+      "notes": "Same 75-minute ticket. N32 runs at night to Centrum.",
+      "verification": "verified",
+      "sources": [
+        "https://www.lotnisko-chopina.pl/en/public-transport.html",
+        "https://warszawa19115.pl/en/-/bilety-kr%C3%B3tkookresowe-w-komunikacji-miejskiej"
+      ]
+    },
+    {
+      "from_iata": "WAW",
+      "mode": "taxi",
+      "route": "Licensed taxi rank, Uber (kiosks in arrivals) or Bolt",
+      "to": "City center",
+      "minutes": 20,
+      "price": 50,
+      "currency": "PLN",
+      "notes": "About PLN 50 to the center according to the airport; tariffs must be displayed in the window.",
+      "verification": "verified",
+      "source": "https://www.lotnisko-chopina.pl/en/public-transport.html"
+    },
+    {
+      "from_iata": "WMI",
+      "mode": "bus + train",
+      "route": "Shuttle bus to Modlin station, then Koleje Mazowieckie train; or a direct airport coach",
+      "to": "Warszawa Centralna",
+      "minutes": null,
+      "price": null,
+      "currency": "PLN",
+      "notes": "Allow about an hour each way. Fares, times and the coach operator were not confirmed in this research (the Modlin airport site blocked automated access).",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Two metro lines, a big tram network, buses and SKM suburban trains on one ZTM ticket. The city is spread out, so a 24-hour or 72-hour ticket pays off quickly.",
+    "tickets": [
+      {
+        "name": "75-minute ticket (zone 1)",
+        "price": 4.4,
+        "currency": "PLN",
+        "notes": "Unlimited transfers for 75 minutes. 20-minute ticket PLN 3.40; 90-minute ticket (zones 1+2) PLN 7. Reduced fares are half price.",
+        "verification": "verified",
+        "source": "https://warszawa19115.pl/en/-/bilety-kr%C3%B3tkookresowe-w-komunikacji-miejskiej"
+      },
+      {
+        "name": "24-hour ticket (zone 1)",
+        "price": 15,
+        "currency": "PLN",
+        "notes": "PLN 26 for zones 1+2. 72-hour ticket PLN 36 (zone 1); weekend ticket (Friday 7pm to Monday 8am) PLN 24.",
+        "verification": "verified",
+        "source": "https://warszawa19115.pl/en/-/bilety-kr%C3%B3tkookresowe-w-komunikacji-miejskiej"
+      }
+    ],
+    "passes": [
+      "24-hour, 72-hour and weekend tickets",
+      "30-day and 90-day passes on the Warsaw City Card (Warszawska Karta Miejska); half price for students with a Polish student ID",
+      "Weekend group ticket for up to 5 people, PLN 40"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Jakdojade",
+      "mobiWAWA",
+      "SkyCash or moBILET for tickets",
+      "PKP Intercity",
+      "Veturilo (bike share)"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW",
+      "iTaxi"
+    ],
+    "bikes_scooters": "Veturilo bike share in season plus Bolt and Lime e-scooters; good bike paths along the Vistula boulevards.",
+    "night_transport": "Metro runs to about midnight and all night on Friday and Saturday; night buses (N-lines) meet at Centrum every 30 minutes."
+  },
+  "neighborhoods": [
+    {
+      "name": "Śródmieście (center)",
+      "vibe": "Palace of Culture, Nowy Świat, bars around Plac Zbawiciela",
+      "stay_here_if": "You want transit and nightlife on your doorstep"
+    },
+    {
+      "name": "Old Town & New Town",
+      "vibe": "Rebuilt pastel squares and the Royal Castle",
+      "stay_here_if": "You want pretty and walkable (touristy)"
+    },
+    {
+      "name": "Powiśle",
+      "vibe": "Riverside, the University of Warsaw library, Copernicus Science Centre, summer beach bars",
+      "stay_here_if": "You want the student riverside scene"
+    },
+    {
+      "name": "Praga",
+      "vibe": "Gritty pre-war tenements, street art, Neon Museum, alternative bars",
+      "stay_here_if": "You want cheap and edgy across the river"
+    },
+    {
+      "name": "Mokotów",
+      "vibe": "Leafy residential district with SGH and cafes",
+      "stay_here_if": "You study at SGH or want a calm local base"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Old Town & Castle Square",
+      "category": "landmark",
+      "why": "Rebuilt from rubble after 1944 so faithfully it is on the UNESCO list",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Warsaw Uprising Museum",
+      "category": "museum",
+      "why": "Immersive museum of the 63-day 1944 uprising",
+      "price_note": "Paid; reduced for students; check for a weekly free day",
+      "booking": "recommended",
+      "student_tip": "Go early; queues build by late morning."
+    },
+    {
+      "name": "POLIN Museum of the History of Polish Jews",
+      "category": "museum",
+      "why": "A thousand years of Jewish life in Poland, in the former ghetto area",
+      "price_note": "Paid; reduced for students; check for a weekly free day",
+      "booking": "recommended"
+    },
+    {
+      "name": "Royal Castle",
+      "category": "history",
+      "why": "Rebuilt royal residence with restored state rooms",
+      "price_note": "Paid; reduced for students; check for a weekly free day",
+      "booking": "none"
+    },
+    {
+      "name": "Palace of Culture and Science",
+      "category": "viewpoint",
+      "why": "Stalin's 'gift' tower; the 30th-floor terrace has the best skyline view",
+      "price_note": "Paid terrace ticket",
+      "booking": "none"
+    },
+    {
+      "name": "Łazienki Park",
+      "category": "outdoors",
+      "why": "Palace on the Isle, peacocks and free open-air Chopin recitals on summer Sundays",
+      "price_note": "Park free; palaces paid",
+      "booking": "none"
+    },
+    {
+      "name": "Wilanów Palace",
+      "category": "history",
+      "why": "Baroque royal summer palace and gardens",
+      "price_note": "Paid; gardens charged separately",
+      "booking": "none"
+    },
+    {
+      "name": "Copernicus Science Centre",
+      "category": "experience",
+      "why": "Hands-on science museum and planetarium on the river",
+      "price_note": "Paid; timed tickets",
+      "booking": "recommended"
+    },
+    {
+      "name": "Vistula Boulevards",
+      "category": "outdoors",
+      "why": "Riverside promenade with summer bars, and wild beaches on the Praga bank",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Neon Museum (Praga)",
+      "category": "unique",
+      "why": "Rescued Cold War neon signs in a Soho Factory hall",
+      "price_note": "Paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Old Town and the Royal Route (Krakowskie Przedmieście to Nowy Świat)",
+    "University of Warsaw Library rooftop garden",
+    "Free Chopin concerts in Łazienki Park on summer Sundays",
+    "Vistula boulevards and Praga's river beaches",
+    "Milk bars for full meals at very low prices",
+    "Weekly free days at many museums"
+  ],
+  "student_discounts": [
+    "Reduced tickets at most museums with a student card; ISIC usually accepted",
+    "Half-price transit for students under 26 with a Polish student ID",
+    "Weekly free-entry days at the major museums"
+  ],
+  "hidden_gems": [
+    "University of Warsaw Library rooftop garden",
+    "Praga's courtyard shrines and Ząbkowska Street",
+    "Hala Koszyki food hall",
+    "Fotoplastikon, a 1900s stereoscopic viewer",
+    "Pole Mokotowskie park bars in summer",
+    "The narrowest house in the world, Keret House (viewed from outside)"
+  ],
+  "day_trips": [
+    {
+      "name": "Żelazowa Wola",
+      "minutes": 60,
+      "mode": "bus or car",
+      "why": "Chopin's birthplace with summer concerts"
+    },
+    {
+      "name": "Kampinos National Park",
+      "minutes": 45,
+      "mode": "bus",
+      "why": "Forest and dune hiking right outside the city"
+    },
+    {
+      "name": "Łódź",
+      "minutes": 80,
+      "mode": "train",
+      "why": "Restored textile-mill city, Piotrkowska Street and Manufaktura"
+    },
+    {
+      "name": "Toruń",
+      "minutes": 150,
+      "mode": "train",
+      "why": "Gothic old town, Copernicus's birthplace, gingerbread"
+    },
+    {
+      "name": "Treblinka",
+      "minutes": 120,
+      "mode": "car or tour",
+      "why": "Memorial at the former Nazi German extermination camp"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "krakow",
+    "gdansk",
+    "vilnius",
+    "berlin",
+    "prague",
+    "riga"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pierogi in every filling",
+      "Pączki (filled doughnuts), best on Fat Thursday",
+      "Żurek sour rye soup in a bread bowl",
+      "Bigos hunter's stew",
+      "Zapiekanka and late-night kebabs",
+      "Polish vodka, craft beer and nalewka fruit liqueurs"
+    ],
+    "cheap_eats": [
+      "Milk bars such as Bar Prasowy",
+      "Lunch sets (zestaw dnia) in business districts",
+      "Hala Koszyki and Elektrownia Powiśle food halls",
+      "Vietnamese pho in Praga and the center"
+    ],
+    "coffee": [
+      "Specialty cafes on Hoża and in Powiśle",
+      "E. Wedel chocolate lounges for hot chocolate"
+    ],
+    "markets": [
+      "Hala Mirowska",
+      "Hala Koszyki",
+      "Nocny Market night street-food market (summer weekends)",
+      "Bazar Różyckiego in Praga"
+    ],
+    "typical_prices": {
+      "coffee": 16,
+      "beer": 18,
+      "cheap_meal": 40,
+      "sit_down_meal": 90,
+      "currency": "PLN",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Mazowiecka & Nowy Świat",
+        "vibe": "Clubs and bars in the center, busy at weekends"
+      },
+      {
+        "name": "Plac Zbawiciela",
+        "vibe": "Hip cafes and cocktail bars"
+      },
+      {
+        "name": "Powiśle & the Vistula boulevards",
+        "vibe": "Student bars and summer riverside crowds"
+      },
+      {
+        "name": "Praga (Ząbkowska, Soho Factory)",
+        "vibe": "Alternative bars and clubs"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Klub Stodoła",
+        "type": "concert club",
+        "note": "Warsaw University of Technology's student club, founded in 1956, at Batorego 10; big Polish and international gigs listed through December 2026."
+      },
+      {
+        "name": "Pardon, To Tu",
+        "type": "jazz and experimental music club / bar",
+        "note": "Running since 2011, now at Aleja Armii Ludowej 14; improvised and jazz concerts plus a bar with craft beer and wine, with events listed into December 2026."
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; both were checked on their own sites in November 2026.",
+    "typical_hours": "Bars to 2-4am; clubs to 5-6am at weekends.",
+    "dress_code_note": "Casual in most bars; smart-casual and strict selection at some Mazowiecka clubs.",
+    "student_nights": "ESN Warsaw sections run Erasmus parties weekly; riverside bars fill with students on summer weekdays."
+  },
+  "cannabis": {
+    "status": "illegal (medical use legal on prescription)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in public places under national law and fined; the city allows drinking in some marked zones along the Vistula boulevards. Since 1 June 2026, shops, kiosks, petrol stations and takeaway counters may not sell alcohol between 22:00 and 6:00 anywhere in Warsaw (a pilot covered only Śródmieście and Praga-Północ from November 2025); bars, clubs and restaurants keep serving.",
+    "verification": "verified",
+    "source": "https://warszawa19115.pl/en/-/zakaz-nocnego-handlu-alkoholem"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Fat Thursday (Tłusty Czwartek): queues for pączki"
+    ],
+    "Jun": [
+      "Wianki midsummer festival on the Vistula",
+      "Warsaw Pride (Parada Równości)"
+    ],
+    "Aug": [
+      "1 August: the city stops at 5pm (Godzina W) to mark the 1944 uprising"
+    ],
+    "Sep": [
+      "Warsaw Autumn contemporary music festival"
+    ],
+    "Nov": [
+      "11 November Independence Day marches",
+      "Christmas market opens at the Old Town"
+    ],
+    "Dec": [
+      "Royal Route Christmas lights and the Old Town Christmas market"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, dark and grey"
+      },
+      {
+        "month": "11 November",
+        "why": "Independence Day marches can turn tense; avoid the nationalist march route"
+      }
+    ],
+    "weather_summary": "Continental: warm summers, cold winters with snow and short days."
+  },
+  "costs": {
+    "hostel_bed": [
+      14,
+      30
+    ],
+    "budget_hotel": [
+      50,
+      90
+    ],
+    "mid_hotel": [
+      85,
+      150
+    ],
+    "daily_budget": 45,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Warsaw as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Safe; watch for bar scams and pickpockets on busy trams.",
+    "pickpocket_hotspots": [
+      "Trams and buses through Centrum",
+      "Warszawa Centralna and Złote Tarasy",
+      "Old Town Square",
+      "Bus 175 from the airport"
+    ],
+    "scams": [
+      "Women inviting tourists to a club where drinks cost hundreds of euros; never go to a bar a stranger chooses",
+      "Unlicensed taxis at the airport and station; use the rank, Uber, Bolt or FREENOW",
+      "Kantor exchange booths with bad rates; always pay in PLN"
+    ],
+    "areas_caution_night": [
+      "Around Warszawa Centralna and Warszawa Wschodnia late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and phone payments almost everywhere.",
+    "tap_water": "Safe.",
+    "plug": "Type E",
+    "closures": "Most shops close on most Sundays; museums often close on Mondays; 1 November and Christmas shut almost everything.",
+    "lgbtq": "The most open city in Poland, with a visible scene and a large Pride in June; still be discreet in some districts.",
+    "accessibility": "Metro and most trams are step-free; the rebuilt Old Town is cobbled."
+  },
+  "etiquette": [
+    "Stand still for a minute at 5pm on 1 August when sirens sound for the uprising",
+    "Say 'Na zdrowie' and keep eye contact when toasting",
+    "Saying 'dziękuję' while handing over cash means keep the change",
+    "Give up seats on trams to older passengers"
+  ],
+  "rules_and_fines_2026": [
+    "Shops may not sell alcohol 22:00-6:00 citywide since 1 June 2026",
+    "Drinking in public is banned outside marked riverside zones",
+    "Validate paper tickets on boarding; inspectors fine riders without a valid ticket",
+    "Chopin airport travel needs at least a 75-minute ticket"
+  ],
+  "whats_new_2026": [
+    "The night ban on shop alcohol sales went citywide on 1 June 2026 after a pilot in two districts",
+    "A new national law lets more cities charge a tourist fee of up to PLN 5 a night from 1 January 2027; Warsaw had not announced one"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "history",
+      "museums",
+      "budget",
+      "nightlife",
+      "food"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Pair with Kraków (2.5 hours by train) or Gdańsk; best for WWII history and museums rather than postcard charm."
+  },
+  "sources": [
+    {
+      "label": "Warsaw Chopin Airport: public transport",
+      "url": "https://www.lotnisko-chopina.pl/en/public-transport.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Warsaw 19115: short-term ticket prices",
+      "url": "https://warszawa19115.pl/en/-/bilety-kr%C3%B3tkookresowe-w-komunikacji-miejskiej",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Warsaw 19115: night ban on alcohol sales",
+      "url": "https://warszawa19115.pl/en/-/zakaz-nocnego-handlu-alkoholem",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Notes from Poland: new tourist fee law",
+      "url": "https://notesfrompoland.com/2026/10/17/poland-moves-to-allow-more-municipalities-to-charge-tourist-fee",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Klub Stodoła",
+      "url": "https://www.stodola.pl/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Pardon, To Tu",
+      "url": "https://pardontotu.pl/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "That Warsaw still charges no opłata miejscowa, and whether it adopts one for 2027",
+      "Modlin airport transfer options, fares and times",
+      "Museum prices and current free days (Uprising Museum, POLIN, Royal Castle)",
+      "Public drinking fine amount and the riverside drinking zones",
+      "Ticket prices page was last updated November 2025; confirm no 2026 fare change",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

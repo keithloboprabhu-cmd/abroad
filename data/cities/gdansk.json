@@ -1,0 +1,537 @@
+{
+  "id": "gdansk",
+  "name": "Gdańsk",
+  "country_code": "PL",
+  "region": "Central Europe",
+  "lat": 54.352,
+  "lng": 18.6466,
+  "timezone": "Europe/Warsaw",
+  "currency": "PLN",
+  "languages": [
+    "Polish"
+  ],
+  "tagline": "A Hanseatic port of tall gabled houses, amber and shipyard history, with Baltic beaches a tram ride away.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Gdańsk",
+      "Gdańsk University of Technology",
+      "Medical University of Gdańsk"
+    ],
+    "note": "A smaller Erasmus city; together with Sopot and Gdynia (the Tricity) it offers beaches, nightlife and low costs."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "GDN",
+        "name": "Gdańsk Lech Wałęsa",
+        "km_to_center": 14
+      }
+    ],
+    "main_rail_stations": [
+      "Gdańsk Główny (intercity trains to Warsaw in under 3 hours, Kraków and Berlin; SKM suburban trains to Sopot and Gdynia)",
+      "Gdańsk Wrzeszcz (PKM airport line and SKM)"
+    ],
+    "intercity_bus": "FlixBus and other coaches stop at the bus station behind Gdańsk Główny."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "GDN",
+      "mode": "bus",
+      "route": "City bus 210 (night bus N3)",
+      "to": "Gdańsk Główny",
+      "minutes": null,
+      "price": 6,
+      "currency": "PLN",
+      "notes": "Cheapest option: a ZTM 75-minute ticket (PLN 6), valid on all city buses and trams. Buy from the machine at the stop or in an app. Journey time depends on traffic.",
+      "verification": "verified",
+      "source": "https://ztm.gda.pl/bilety/bilety-jednorazowe,a,3019"
+    },
+    {
+      "from_iata": "GDN",
+      "mode": "train",
+      "route": "PKM train from Gdańsk Port Lotniczy to Gdańsk Wrzeszcz, changing to SKM for Gdańsk Główny",
+      "to": "Gdańsk Wrzeszcz / Gdańsk Główny",
+      "minutes": null,
+      "price": null,
+      "currency": "PLN",
+      "notes": "The station is next to the terminal. Visitors need a train ticket: ordinary ZTM city tickets are not valid on PKM (only Gdańsk residents with registered season tickets ride free). Fare and journey time not confirmed in this research.",
+      "verification": "knowledge",
+      "source": "https://ztm.gda.pl/bilety/skm-polregio,a,6042"
+    },
+    {
+      "from_iata": "GDN",
+      "mode": "rideshare",
+      "route": "Uber or Bolt",
+      "to": "Main Town",
+      "minutes": 25,
+      "price": null,
+      "currency": "PLN",
+      "notes": "Usually cheaper than a street taxi; price varies with demand.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The Main Town is compact and walkable. ZTM trams and buses cover Gdańsk; SKM suburban trains run every few minutes along the coast to Sopot and Gdynia (separate tickets or a metropolitan ticket).",
+    "tickets": [
+      {
+        "name": "75-minute ticket (single journey)",
+        "price": 6,
+        "currency": "PLN",
+        "notes": "Valid for one journey within 75 minutes on ZTM buses and trams; reduced PLN 3 with a Polish student ID. Prices unchanged since 3 April 2023.",
+        "verification": "verified",
+        "source": "https://ztm.gda.pl/bilety/bilety-jednorazowe,a,3019"
+      },
+      {
+        "name": "24-hour ticket",
+        "price": 22,
+        "currency": "PLN",
+        "notes": "All ZTM Gdańsk lines; reduced PLN 11. Does not cover SKM or PKM trains.",
+        "verification": "verified",
+        "source": "https://ztm.gda.pl/bilety/bilety-jednorazowe,a,3019"
+      }
+    ],
+    "passes": [
+      "24-hour ZTM ticket",
+      "Metropolitan tickets covering buses, trams and SKM/PKM trains across the Tricity",
+      "Monthly and semester passes; half price for students with a Polish student ID"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Jakdojade",
+      "SkyCash or moBILET for tickets",
+      "SKM Trójmiasto",
+      "PKP Intercity",
+      "Mevo (bike share)"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW"
+    ],
+    "bikes_scooters": "Mevo e-bike share across the Tricity and a long coastal bike path from Gdańsk to Sopot and Gdynia; Bolt e-scooters.",
+    "night_transport": "Night buses (N-lines) through the center; SKM trains run late, with a reduced night service along the coast."
+  },
+  "neighborhoods": [
+    {
+      "name": "Main Town (Główne Miasto)",
+      "vibe": "Royal Way, Long Market, Mariacka Street, riverfront",
+      "stay_here_if": "You want the postcard old town on foot"
+    },
+    {
+      "name": "Granary Island (Wyspa Spichrzów) & Old Town",
+      "vibe": "New waterfront hotels and bars, quieter Old Town lanes",
+      "stay_here_if": "You want modern and central"
+    },
+    {
+      "name": "Wrzeszcz",
+      "vibe": "Student district with cafes, cheaper rents, the main universities nearby",
+      "stay_here_if": "You want local prices and fast trains to the coast"
+    },
+    {
+      "name": "Oliwa",
+      "vibe": "Green, cathedral and park, close to the University of Gdańsk",
+      "stay_here_if": "You study at the university or want calm"
+    },
+    {
+      "name": "Sopot (next door)",
+      "vibe": "Beach resort with the longest wooden pier in Europe and the Tricity's party street",
+      "stay_here_if": "You want beach days and nightlife in summer"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Long Market (Długi Targ) & Neptune's Fountain",
+      "category": "landmark",
+      "why": "The grand Royal Way lined with gabled merchant houses",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "St Mary's Church",
+      "category": "landmark",
+      "why": "One of the world's largest brick churches; climb the tower for the view",
+      "price_note": "Church free or small fee; tower climb paid",
+      "booking": "none"
+    },
+    {
+      "name": "Museum of the Second World War",
+      "category": "museum",
+      "why": "Huge, powerful museum near where the war began",
+      "price_note": "Paid; reduced for students; check for a weekly free day",
+      "booking": "recommended",
+      "student_tip": "Allow at least three hours."
+    },
+    {
+      "name": "European Solidarity Centre",
+      "category": "history",
+      "why": "The story of Solidarity and the fall of communism, at the shipyard gates",
+      "price_note": "Paid exhibition; the building's roof terrace and library are free",
+      "booking": "none"
+    },
+    {
+      "name": "Westerplatte",
+      "category": "history",
+      "why": "Where WWII began on 1 September 1939; monument and ruins",
+      "price_note": "Free outdoor site",
+      "booking": "none",
+      "student_tip": "Take the summer boat from the Motława riverfront or bus 106/138."
+    },
+    {
+      "name": "The Crane (Żuraw) & National Maritime Museum",
+      "category": "museum",
+      "why": "Medieval port crane, Gdańsk's emblem, on the Motława",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Mariacka Street",
+      "category": "neighborhood",
+      "why": "Gargoyle-spouted terraces and amber shops",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Main Town Hall (Museum of Gdańsk)",
+      "category": "museum",
+      "why": "Ornate council chambers and a tower over the Long Market",
+      "price_note": "Paid; tower paid separately",
+      "booking": "none"
+    },
+    {
+      "name": "Oliwa Cathedral & Park",
+      "category": "culture",
+      "why": "Rococo organ recitals in a cathedral beside a formal park",
+      "price_note": "Park free; short organ concerts paid",
+      "booking": "none"
+    },
+    {
+      "name": "Sopot Pier & beaches",
+      "category": "outdoors",
+      "why": "Europe's longest wooden pier and wide sandy Baltic beaches",
+      "price_note": "Pier charges a small fee in summer; beaches free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walk the Royal Way and the Motława riverfront",
+    "European Solidarity Centre roof terrace",
+    "Brzeźno and Jelitkowo beaches by tram",
+    "Westerplatte outdoor site",
+    "Coastal bike path to Sopot",
+    "Milk bars and pierogi spots for cheap lunches"
+  ],
+  "student_discounts": [
+    "Reduced tickets at most museums with a student card; ISIC usually accepted",
+    "Half-price transit with a Polish student ID",
+    "Weekly free days at several museums"
+  ],
+  "hidden_gems": [
+    "Gdańsk Shipyard's street art and the historic BHP Hall",
+    "Gradowa Hill (Góra Gradowa) viewpoint",
+    "Zaspa housing estate's giant murals",
+    "Brzeźno pier at sunset",
+    "Amber workshops on Mariacka"
+  ],
+  "day_trips": [
+    {
+      "name": "Malbork Castle",
+      "minutes": 40,
+      "mode": "train",
+      "why": "The world's largest brick castle, built by the Teutonic Knights"
+    },
+    {
+      "name": "Sopot",
+      "minutes": 20,
+      "mode": "SKM train",
+      "why": "Pier, beach and the Monte Cassino party street"
+    },
+    {
+      "name": "Gdynia",
+      "minutes": 35,
+      "mode": "SKM train",
+      "why": "Modernist port city, museum ships and the Emigration Museum"
+    },
+    {
+      "name": "Hel Peninsula",
+      "minutes": 120,
+      "mode": "train or summer ferry",
+      "why": "Sandy spit with beaches and seal sanctuary"
+    },
+    {
+      "name": "Słowiński National Park (Łeba)",
+      "minutes": 150,
+      "mode": "train + bus",
+      "why": "Shifting sand dunes by the Baltic"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "warsaw",
+    "krakow",
+    "berlin",
+    "copenhagen",
+    "stockholm",
+    "vilnius"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pierogi and żurek",
+      "Smoked and fried Baltic fish (herring, flounder)",
+      "Goldwasser, the gold-flecked Gdańsk herbal liqueur",
+      "Local craft beer at brewpubs",
+      "Gofry (waffles) and ice cream on the Sopot seafront",
+      "Kashubian dishes such as potato pancakes"
+    ],
+    "cheap_eats": [
+      "Milk bars in the Main Town and Wrzeszcz",
+      "Lunch sets (zestaw dnia)",
+      "Fish fry shacks (smażalnia) by the beaches",
+      "Food halls at the Granary Island"
+    ],
+    "coffee": [
+      "Specialty cafes in Wrzeszcz and the Main Town"
+    ],
+    "markets": [
+      "Hala Targowa (Market Hall) by St Catherine's Church",
+      "Christmas market at Targ Węglowy (December)"
+    ],
+    "typical_prices": {
+      "coffee": 15,
+      "beer": 17,
+      "cheap_meal": 38,
+      "sit_down_meal": 85,
+      "currency": "PLN",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Main Town (Długa, Piwna and the riverfront)",
+        "vibe": "Pubs, cocktail bars and craft beer"
+      },
+      {
+        "name": "Gdańsk Shipyard (Elektryków street)",
+        "vibe": "Industrial concert venues and summer open-air bars"
+      },
+      {
+        "name": "Sopot (Monte Cassino Street)",
+        "vibe": "The Tricity's busiest clubs, especially in summer"
+      },
+      {
+        "name": "Wrzeszcz",
+        "vibe": "Student clubs near the universities"
+      }
+    ],
+    "venues": [
+      {
+        "name": "B90",
+        "type": "concert club",
+        "note": "The Tricity's biggest concert club, a former shipyard warehouse at Elektryków 4; gigs listed through December 2026."
+      },
+      {
+        "name": "Klub Kwadratowa",
+        "type": "student club",
+        "note": "Long-running Gdańsk University of Technology student club in Wrzeszcz; parties every Thursday-Saturday from 10pm, with events listed for late November 2026."
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; both were checked on their own sites in November 2026.",
+    "typical_hours": "Bars to 2-3am; clubs to 5am at weekends, later in Sopot in summer.",
+    "dress_code_note": "Casual in the Main Town and student clubs; smarter for Sopot clubs.",
+    "student_nights": "Student clubs like Kwadratowa run Thursday to Saturday; ESN Gdańsk organizes Erasmus parties."
+  },
+  "cannabis": {
+    "status": "illegal (medical use legal on prescription)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in public places, including beaches outside licensed bars, under national law and fined. Since 1 September 2025, shops and petrol stations across Gdańsk may not sell alcohol between 22:00 and 6:00 (before that the ban covered only Śródmieście); bars, pubs and restaurants are not affected.",
+    "verification": "verified",
+    "source": "https://tvn24.pl/trojmiasto/gdansk-zakaz-sprzedazy-alkoholu-w-nocy-st8625051"
+  },
+  "events_by_month": {
+    "Jul": [
+      "Open'er Festival in nearby Gdynia (early July)",
+      "St Dominic's Fair (Jarmark św. Dominika), one of Europe's oldest fairs (late July-August)"
+    ],
+    "Aug": [
+      "St Dominic's Fair continues; Solidarity anniversary on 31 August"
+    ],
+    "Sep": [
+      "1 September commemorations at Westerplatte"
+    ],
+    "Nov": [
+      "Christmas market opens at Targ Węglowy (late November)"
+    ],
+    "Dec": [
+      "Christmas market at Targ Węglowy"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "May",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Mar",
+        "why": "Cold, windy and dark on the Baltic; beaches empty"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Peak beach season: Sopot and lodging prices spike"
+      }
+    ],
+    "weather_summary": "Baltic: mild summers (rarely hot), cold windy winters; the sea is chilly even in August."
+  },
+  "costs": {
+    "hostel_bed": [
+      14,
+      32
+    ],
+    "budget_hotel": [
+      50,
+      90
+    ],
+    "mid_hotel": [
+      85,
+      150
+    ],
+    "daily_budget": 42,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "PLN 3.46 per person per night (opłata miejscowa, charged for each started day of a stay longer than one day). The legal maximum rises to PLN 5 from 1 January 2027; Gdańsk had not announced its 2027 rate.",
+      "verification": "verified",
+      "sources": [
+        "https://www.rmf24.pl/regiony/trojmiasto/news-gdanscy-radni-zdecydowali-ws-stawki-podatkow-zmiany-od-stycz,nId,8036204",
+        "https://podatki.gov.pl/podatki-lokalne/oplata-miejscowa/informacje-podstawowe"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; petty theft in summer crowds and rowdy nights in Sopot are the main issues.",
+    "pickpocket_hotspots": [
+      "Long Market and St Dominic's Fair crowds",
+      "SKM trains to Sopot on summer nights",
+      "Sopot's Monte Cassino Street"
+    ],
+    "scams": [
+      "Overpriced 'amber' that is plastic or resin; buy from reputable shops with certificates",
+      "Kantor exchange booths with bad rates; always pay in PLN",
+      "Unlicensed taxis; use Uber, Bolt or FREENOW"
+    ],
+    "areas_caution_night": [
+      "Around Gdańsk Główny station late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and contactless almost everywhere.",
+    "tap_water": "Safe.",
+    "plug": "Type E",
+    "closures": "Most shops close on most Sundays; many museums close on Mondays; the seaside is quiet out of season.",
+    "lgbtq": "Generally relaxed in the Tricity, with a Pride march in summer; be discreet outside nightlife areas.",
+    "accessibility": "Main Town is flat but cobbled; newer trams and the SKM are mostly step-free."
+  },
+  "etiquette": [
+    "Say 'Na zdrowie' and keep eye contact when toasting",
+    "Saying 'dziękuję' while handing over cash means keep the change",
+    "Be respectful at Westerplatte and the Solidarity sites"
+  ],
+  "rules_and_fines_2026": [
+    "Shops may not sell alcohol 22:00-6:00 citywide",
+    "Drinking in public, including on beaches, is banned and fined",
+    "City tickets are not valid on SKM or PKM trains; buy a train or metropolitan ticket",
+    "Opłata miejscowa of PLN 3.46 per person per night is added to lodging bills"
+  ],
+  "whats_new_2026": [
+    "Tourist fee (opłata miejscowa) rose to PLN 3.46 per night from 1 January 2026",
+    "A new national law raises the maximum tourist fee to PLN 5 a night from 1 January 2027"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "history",
+      "beaches",
+      "architecture",
+      "budget",
+      "seafood"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Best June to September for beaches in Sopot; add Malbork Castle as a half-day. Pairs well with Warsaw by fast train."
+  },
+  "sources": [
+    {
+      "label": "ZTM Gdańsk: single and 24-hour ticket prices",
+      "url": "https://ztm.gda.pl/bilety/bilety-jednorazowe,a,3019",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ZTM Gdańsk: ZTM tickets on SKM, PKM and POLREGIO trains",
+      "url": "https://ztm.gda.pl/bilety/skm-polregio,a,6042",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RMF24: Gdańsk opłata miejscowa PLN 3.46 from 2026",
+      "url": "https://www.rmf24.pl/regiony/trojmiasto/news-gdanscy-radni-zdecydowali-ws-stawki-podatkow-zmiany-od-stycz,nId,8036204",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "podatki.gov.pl: opłata miejscowa basics",
+      "url": "https://podatki.gov.pl/podatki-lokalne/oplata-miejscowa/informacje-podstawowe",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "TVN24: Gdańsk citywide night alcohol sales ban",
+      "url": "https://tvn24.pl/trojmiasto/gdansk-zakaz-sprzedazy-alkoholu-w-nocy-st8625051",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Notes from Poland: new tourist fee law",
+      "url": "https://notesfrompoland.com/2026/10/17/poland-moves-to-allow-more-municipalities-to-charge-tourist-fee",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "B90",
+      "url": "https://b90.pl/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Klub Kwadratowa",
+      "url": "https://kwadratowa.pl/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Gdańsk's opłata miejscowa rate for 2027",
+      "Airport PKM train fare and time; bus 210 journey time",
+      "Contactless pay-as-you-go on Tricity trains",
+      "Museum of WWII, Solidarity Centre, St Mary's tower and Malbork prices",
+      "Public drinking fine amount",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

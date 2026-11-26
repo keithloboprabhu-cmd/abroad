@@ -1,0 +1,602 @@
+{
+  "id": "budapest",
+  "name": "Budapest",
+  "country_code": "HU",
+  "region": "Central Europe",
+  "lat": 47.4979,
+  "lng": 19.0402,
+  "timezone": "Europe/Budapest",
+  "currency": "HUF",
+  "languages": [
+    "Hungarian"
+  ],
+  "tagline": "Thermal baths, ruin bars and a Danube skyline lit up at night, on one of Europe's friendliest student budgets.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Corvinus University of Budapest",
+      "Eötvös Loránd University (ELTE)",
+      "Budapest University of Technology and Economics (BME)",
+      "Central European University (CEU)",
+      "Budapest Semesters in Mathematics, CIEE and other provider programs"
+    ],
+    "note": "A large Erasmus city with English-taught programs; cheap, central for Central European weekends, and famous for its nightlife."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BUD",
+        "name": "Budapest Ferenc Liszt International",
+        "km_to_center": 20
+      }
+    ],
+    "main_rail_stations": [
+      "Budapest-Keleti (international trains to Vienna, Munich, Prague and beyond)",
+      "Budapest-Nyugati (trains to the Danube Bend, Esztergom and eastern Hungary)",
+      "Budapest-Déli (Lake Balaton trains)"
+    ],
+    "intercity_bus": "FlixBus and Volánbusz international coaches use Népliget bus station (metro M3)."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BUD",
+      "mode": "bus",
+      "route": "100E Airport Express (stops at Kálvin tér)",
+      "to": "Deák Ferenc tér",
+      "minutes": 40,
+      "price": 2500,
+      "currency": "HUF",
+      "notes": "Runs 24 hours a day: every 6-10 minutes in the daytime, every 10-15 minutes mornings and evenings, about every 30-40 minutes at night. Needs its own airport shuttle ticket; ordinary tickets and passes are not valid (pass holders buy a HUF 1,000 add-on in the BudapestGO app). Tap a bank card on the Pay&GO device on board, or buy in the app or at machines.",
+      "verification": "verified",
+      "source": "https://bkk.hu/en/travel-information/airport-express/"
+    },
+    {
+      "from_iata": "BUD",
+      "mode": "bus + metro",
+      "route": "Bus 200E to Kőbánya-Kispest, then metro M3",
+      "to": "Deák Ferenc tér",
+      "minutes": 50,
+      "price": 850,
+      "currency": "HUF",
+      "notes": "Cheapest option: a 90-minute ticket (HUF 850) covers the transfer; a single ticket (HUF 500) is for one uninterrupted ride only. Bus 200E runs 24 hours. Airport shuttle tickets are not valid on 200E. Journey time is an estimate.",
+      "verification": "verified",
+      "sources": [
+        "https://bkk.hu/en/tickets-and-passes/prices/",
+        "https://bkk.hu/en/travel-information/airport-express/"
+      ]
+    },
+    {
+      "from_iata": "BUD",
+      "mode": "taxi",
+      "route": "Főtaxi rank outside arrivals, or Bolt",
+      "to": "City center",
+      "minutes": 30,
+      "price": null,
+      "currency": "HUF",
+      "notes": "Budapest taxi fares are set by the city and metered; fare not confirmed in this research. Use the official rank or an app, never drivers who approach you inside the terminal.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Four metro lines, the famous yellow trams (lines 2, 4 and 6), buses, trolleybuses and HÉV suburban trains, all run by BKK. Tickets work across the city; time tickets (30 or 90 minutes) allow transfers, single tickets do not.",
+    "tickets": [
+      {
+        "name": "Single ticket",
+        "price": 500,
+        "currency": "HUF",
+        "notes": "HUF 700 if bought from the driver. Valid for one uninterrupted trip; a metro-to-metro change is allowed, other changes need a new ticket. Block of 10: HUF 4,500.",
+        "verification": "verified",
+        "source": "https://bkk.hu/en/tickets-and-passes/prices/"
+      },
+      {
+        "name": "90-minute ticket",
+        "price": 850,
+        "currency": "HUF",
+        "notes": "Unlimited transfers for 90 minutes; 30-minute ticket HUF 600.",
+        "verification": "verified",
+        "source": "https://bkk.hu/en/tickets-and-passes/prices/"
+      },
+      {
+        "name": "24-hour Budapest travelcard",
+        "price": 2750,
+        "currency": "HUF",
+        "notes": "72-hour travelcard HUF 5,750. Not valid on the 100E airport bus.",
+        "verification": "verified",
+        "source": "https://bkk.hu/en/tickets-and-passes/prices/"
+      }
+    ],
+    "passes": [
+      "Monthly Budapest pass HUF 8,950; HUF 3,450 for students with a Hungarian student ID",
+      "Hungary Pass: all local and intercity public transport nationwide, HUF 18,900 a month (HUF 1,890 with a Hungarian student ID)",
+      "Budapest Card for sightseers: transit plus museum discounts"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "BudapestGO (BKK journey planner and tickets)",
+      "MÁV app (trains)",
+      "Bolt",
+      "BuBi (MOL Bubi bike share)"
+    ],
+    "rideshare": [
+      "Bolt (licensed taxis)",
+      "Főtaxi",
+      "City Taxi"
+    ],
+    "bikes_scooters": "MOL Bubi docked bike share across the center; Lime and Bolt e-scooters. The riverside and Margaret Island are good for cycling; main roads less so.",
+    "night_transport": "Metro stops around 11:30pm; a dense night-bus network (9xx numbers) runs all night, and tram 6 on the Grand Boulevard runs 24 hours."
+  },
+  "neighborhoods": [
+    {
+      "name": "District VII (Erzsébetváros / Jewish Quarter)",
+      "vibe": "Ruin bars, street food, synagogues; loud at night",
+      "stay_here_if": "You came for the nightlife and don't mind noise"
+    },
+    {
+      "name": "District V (Belváros-Lipótváros)",
+      "vibe": "Parliament, the Basilica, the Danube promenade",
+      "stay_here_if": "You want to walk to the big sights (pricier)"
+    },
+    {
+      "name": "District VI (Terézváros)",
+      "vibe": "Andrássy Avenue, the Opera, bars around Liszt Ferenc tér",
+      "stay_here_if": "You want central with a bit more calm"
+    },
+    {
+      "name": "District VIII (Palotanegyed / Palace Quarter)",
+      "vibe": "Grand old mansions near the National Museum and universities, cafes",
+      "stay_here_if": "You want cheaper rents near ELTE and Corvinus"
+    },
+    {
+      "name": "District IX (Ferencváros / Ráday utca)",
+      "vibe": "Restaurant street, Central Market Hall, Corvinus University",
+      "stay_here_if": "You study at Corvinus or want a local feel"
+    },
+    {
+      "name": "Buda side (Districts I, XI around Bartók Béla út)",
+      "vibe": "Castle Hill, Gellért baths, cafe strip on Bartók Béla út",
+      "stay_here_if": "You want quieter streets and green hills"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Hungarian Parliament",
+      "category": "landmark",
+      "why": "The neo-Gothic riverfront icon; guided tours show the Holy Crown",
+      "price_note": "Paid guided tour only; non-EU visitors pay considerably more than EU citizens",
+      "booking": "required",
+      "student_tip": "Tours sell out days ahead in summer; book on the official visitor-center site only."
+    },
+    {
+      "name": "Buda Castle & Castle Hill",
+      "category": "landmark",
+      "why": "Royal palace complex with the National Gallery, Matthias Church and old-town lanes",
+      "price_note": "Walking the hill is free; the National Gallery, Matthias Church and the funicular are paid",
+      "booking": "none",
+      "student_tip": "Walk up or take bus 16 instead of the pricey funicular."
+    },
+    {
+      "name": "Fisherman's Bastion",
+      "category": "viewpoint",
+      "why": "Fairy-tale terraces with the best Parliament view",
+      "price_note": "Lower terraces free; upper turrets paid in the daytime",
+      "booking": "none",
+      "student_tip": "Come at sunrise or after dark, when it is empty and the view is lit."
+    },
+    {
+      "name": "Széchenyi Thermal Bath",
+      "category": "experience",
+      "why": "Yellow neo-baroque bath complex with steaming outdoor pools, even in winter",
+      "price_note": "Paid; weekend tickets cost more than weekdays",
+      "booking": "recommended",
+      "student_tip": "Bring flip-flops and a towel to save on rentals; go early on a weekday."
+    },
+    {
+      "name": "St Stephen's Basilica",
+      "category": "landmark",
+      "why": "Huge domed church with a panorama terrace",
+      "price_note": "Entry and the dome terrace are paid",
+      "booking": "none"
+    },
+    {
+      "name": "Dohány Street Synagogue",
+      "category": "history",
+      "why": "Europe's largest synagogue, with a Holocaust memorial garden",
+      "price_note": "Paid; closed Saturdays and Jewish holidays",
+      "booking": "recommended",
+      "student_tip": "Cover shoulders and knees."
+    },
+    {
+      "name": "Shoes on the Danube Bank",
+      "category": "history",
+      "why": "Memorial to Jews shot into the river in 1944-45",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "House of Terror",
+      "category": "museum",
+      "why": "Museum of the Nazi and Communist regimes in the former secret-police HQ",
+      "price_note": "Paid; reduced price for students",
+      "booking": "none"
+    },
+    {
+      "name": "Gellért Hill & Citadella",
+      "category": "viewpoint",
+      "why": "Climb for the classic view over the bridges and Parliament",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Bring drinks for sunset; the walk takes about 30 minutes from Liberty Bridge."
+    },
+    {
+      "name": "Margaret Island",
+      "category": "outdoors",
+      "why": "Car-free island park with a running track, ruins and a musical fountain",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walk the Danube promenade and the Chain Bridge at night",
+    "Sunset on Gellért Hill or at Fisherman's Bastion's free terraces",
+    "Margaret Island and City Park (Városliget)",
+    "Szimpla Kert's Sunday farmers market",
+    "Tram 2 along the Pest riverbank: one of Europe's most scenic tram rides on a normal ticket",
+    "Lángos and a beer for well under EUR 10"
+  ],
+  "student_discounts": [
+    "Reduced prices at most museums with a student card; ask whether ISIC counts, as some discounts are for EU/EEA student IDs only",
+    "Cheap monthly transit pass (HUF 3,450) for students with a Hungarian student ID",
+    "Weekday bath tickets are cheaper than weekends"
+  ],
+  "hidden_gems": [
+    "Gül Baba's tomb and rose garden",
+    "Hospital in the Rock, a WWII bunker hospital under Castle Hill",
+    "Ervin Szabó Central Library's mansion reading rooms",
+    "Memento Park, statues of the Communist era",
+    "Római-part riverside snack bars in summer",
+    "Rudas Bath's rooftop hot tub"
+  ],
+  "day_trips": [
+    {
+      "name": "Szentendre",
+      "minutes": 40,
+      "mode": "HÉV suburban train",
+      "why": "Colorful artists' town on the Danube"
+    },
+    {
+      "name": "Visegrád & the Danube Bend",
+      "minutes": 60,
+      "mode": "train + ferry, or summer boat",
+      "why": "Hilltop citadel above the river bend"
+    },
+    {
+      "name": "Esztergom",
+      "minutes": 75,
+      "mode": "train",
+      "why": "Hungary's largest basilica on the Slovak border"
+    },
+    {
+      "name": "Eger",
+      "minutes": 120,
+      "mode": "train",
+      "why": "Castle, baroque old town and Valley of the Beautiful Women wine cellars"
+    },
+    {
+      "name": "Lake Balaton",
+      "minutes": 120,
+      "mode": "train",
+      "why": "Central Europe's largest lake; summer party town Siófok or the quieter Tihany peninsula"
+    },
+    {
+      "name": "Gödöllő Royal Palace",
+      "minutes": 60,
+      "mode": "HÉV suburban train",
+      "why": "Empress Sisi's baroque summer palace"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "vienna",
+    "bratislava",
+    "prague",
+    "krakow",
+    "ljubljana",
+    "zagreb",
+    "salzburg"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Gulyás (goulash soup)",
+      "Lángos: fried dough with sour cream and cheese",
+      "Chicken paprikash with nokedli dumplings",
+      "Halászlé (paprika fish soup)",
+      "Kürtőskalács (chimney cake)",
+      "Túró Rudi, the chocolate-coated curd snack",
+      "Pálinka fruit brandy and Unicum herbal liqueur",
+      "Tokaji and Egri Bikavér wines"
+    ],
+    "cheap_eats": [
+      "Weekday lunch menus (napi menü) at local restaurants",
+      "Önkiszolgáló (self-service) canteens",
+      "Lángos stands and the Central Market Hall upstairs food counters",
+      "Karaván street-food court next to Szimpla Kert"
+    ],
+    "coffee": [
+      "Historic coffee houses (New York Café, Gerbeaud) for one splurge",
+      "Third-wave cafes in Districts VII and VIII"
+    ],
+    "markets": [
+      "Central Market Hall (Nagyvásárcsarnok)",
+      "Lehel Market",
+      "Hold utca Market Hall",
+      "Szimpla Kert Sunday farmers market"
+    ],
+    "typical_prices": {
+      "coffee": 900,
+      "beer": 1200,
+      "cheap_meal": 3500,
+      "sit_down_meal": 8000,
+      "currency": "HUF",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "District VII ruin-bar quarter (Kazinczy, Dob and Király utca)",
+        "vibe": "Ruin bars in old courtyards, packed and cheap; the party center"
+      },
+      {
+        "name": "Gozsdu Udvar",
+        "vibe": "Passage of bars and restaurants, busy and touristy"
+      },
+      {
+        "name": "Erzsébet tér / Akvárium",
+        "vibe": "Clubs and concerts under the central square"
+      },
+      {
+        "name": "Danube riverside (A38 and summer terraces)",
+        "vibe": "Boat venues and open-air bars in summer"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Szimpla Kert",
+        "type": "ruin bar",
+        "note": "The original ruin bar in a crumbling District VII tenement (Kazinczy utca 14), running since the early 2000s; Sunday farmers market. Its site was live in November 2026."
+      },
+      {
+        "name": "A38",
+        "type": "concert hall / club",
+        "note": "Converted Ukrainian stone-carrier ship moored by Petőfi Bridge on the Buda side; concerts and DJ nights listed through December 2026."
+      },
+      {
+        "name": "Akvárium Klub",
+        "type": "club / concert venue",
+        "note": "Underground halls beneath Erzsébet tér with a terrace above; open Friday 2pm-5am, Saturday 2pm-7am, Sunday 10am-11pm, with gigs listed through December 2026."
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; all three were checked on their own sites in November 2026.",
+    "typical_hours": "Ruin bars from late afternoon to 2-4am; clubs to 5-6am at weekends.",
+    "dress_code_note": "Casual everywhere in the ruin-bar quarter; smarter for a few clubs.",
+    "student_nights": "Erasmus parties run several nights a week in District VII bars and clubs, organized by the ESN sections of the universities."
+  },
+  "cannabis": {
+    "status": "illegal (criminal offence, including use)",
+    "summary": "See country rules. Police patrol the District VII party area and can require a drug test; never accept offers from street dealers, who are a common scam and police target.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in many central streets, squares and parks by district decrees, including much of District VII; fines apply. Drinking is allowed on bar terraces.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "15 March national holiday: flags, cockades and speeches at the National Museum"
+    ],
+    "Apr": [
+      "Budapest Spring Festival (arts)"
+    ],
+    "Aug": [
+      "Sziget Festival on Óbuda Island (early-mid August)",
+      "20 August St Stephen's Day: fireworks over the Danube"
+    ],
+    "Sep": [
+      "Budapest Wine Festival at Buda Castle"
+    ],
+    "Oct": [
+      "23 October national holiday (1956 revolution)",
+      "Budapest Marathon"
+    ],
+    "Nov": [
+      "Christmas markets open in mid to late November"
+    ],
+    "Dec": [
+      "Christmas markets at Vörösmarty tér and St Stephen's Basilica",
+      "New Year's Eve parties and the bath 'sparties'"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot (often 30°C+) and crowded; book Sziget week early"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold and grey, though the outdoor baths are magical in the snow"
+      },
+      {
+        "month": "20 August",
+        "why": "St Stephen's Day fireworks draw huge crowds and close riverside roads"
+      }
+    ],
+    "weather_summary": "Continental: hot summers, cold winters with some snow, pleasant springs and autumns."
+  },
+  "costs": {
+    "hostel_bed": [
+      15,
+      35
+    ],
+    "budget_hotel": [
+      50,
+      90
+    ],
+    "mid_hotel": [
+      90,
+      160
+    ],
+    "daily_budget": 45,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "4% of the net accommodation price per guest night (guests under 18 exempt). Each district sets the tax; the central districts charge 4%.",
+      "verification": "verified",
+      "source": "https://hegyvidek.hu/english/taxation/tourist-tax-return"
+    }
+  },
+  "safety": {
+    "overall": "Safe for a capital; the risks are scams and overcharging in nightlife areas.",
+    "pickpocket_hotspots": [
+      "Tram 2 and tram 4/6",
+      "Metro M2 and M3 at Deák Ferenc tér",
+      "Váci utca",
+      "Ruin-bar crowds in District VII",
+      "Christmas markets"
+    ],
+    "scams": [
+      "Friendly strangers (often women) who invite you to a bar that then charges hundreds of euros for drinks",
+      "Exchange booths and Euronet ATMs with bad rates; always pay in HUF",
+      "Unofficial taxis; use Főtaxi, City Taxi or Bolt",
+      "Restaurants on Váci utca with unpriced menus or a surprise service charge"
+    ],
+    "areas_caution_night": [
+      "Rákóczi tér and parts of District VIII late at night",
+      "Underpasses around Keleti and Nyugati stations late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules: check the bill for a 10-15% service charge before tipping.",
+    "cash_vs_card": "Cards almost everywhere; carry some HUF for markets and small bars. Always pay in HUF.",
+    "tap_water": "Safe.",
+    "plug": "Type C/F",
+    "closures": "Many museums close on Mondays; most shops open on Sundays; national holidays on 15 March, 20 August and 23 October.",
+    "lgbtq": "Budapest has a visible scene and Pride is held each summer, but national laws restrict LGBTQ+ content and a 2025 law targeted Pride; be discreet outside the center.",
+    "accessibility": "Metro M4 and newer trams are step-free; older metro lines, Castle Hill cobbles and many ruin bars are not."
+  },
+  "etiquette": [
+    "Hungarians traditionally don't clink beer glasses (a 1849 tradition); wine and pálinka are fine",
+    "Say 'Egészségedre' and make eye contact when toasting",
+    "Bring shower shoes and shower before entering the bath pools",
+    "Remember Hungarian names put the family name first"
+  ],
+  "rules_and_fines_2026": [
+    "Single tickets allow no transfers (except metro to metro); inspectors fine riders without a valid ticket",
+    "The 100E airport bus needs its own HUF 2,500 ticket; passes and singles are not valid",
+    "Public drinking is banned in much of the center and fined",
+    "Using cannabis is itself a crime in Hungary, and police can require a drug test"
+  ],
+  "whats_new_2026": [
+    "Short-term rentals (Airbnb-type) are banned in District VI from 1 January 2026, and District VII also set a zero-night limit from that date for flats without a condominium agreement; book licensed hostels and hotels",
+    "The 100E airport bus runs 24 hours; tap a bank card on board to pay"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "budget",
+      "nightlife",
+      "thermal-baths",
+      "architecture",
+      "history",
+      "christmas-markets"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Boost for nightlife and baths; strong December pick for Christmas markets. Sziget week in August raises prices sharply."
+  },
+  "sources": [
+    {
+      "label": "BKK: ticket and pass prices",
+      "url": "https://bkk.hu/en/tickets-and-passes/prices/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BKK: 100E Airport Express",
+      "url": "https://bkk.hu/en/travel-information/airport-express/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hegyvidék (District XII): tourist tax",
+      "url": "https://hegyvidek.hu/english/taxation/tourist-tax-return",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Erzsébetváros decree 46/2025 on short-term rentals",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2025-46-SP-5Y256",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Economx: Terézváros short-term rental ban from January 2026",
+      "url": "https://www.economx.hu/gazdasag/2025/12/14/szallasadok-kormany-budapest-idegenforgalom-terezvaros-airbnb-lakhatas-tiltas-820787/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Daily News Hungary: tourist tax changes for 2026",
+      "url": "https://dailynewshungary.com/new-taxes-increases-2026-hungary/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "HCLU drug law guide for foreigners",
+      "url": "https://drogriporter.hu/en/drug-law-in-hungary-hclus-guide-for-foreigners/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "A38",
+      "url": "https://www.a38.hu/en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Akvárium Klub",
+      "url": "https://akvariumklub.hu/en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Szimpla Kert",
+      "url": "https://szimpla.hu/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax confirmed only on the District XII page; confirm 4% in Districts V, VI, VII and VIII",
+      "Airport taxi fare",
+      "200E + M3 journey time",
+      "Parliament, Széchenyi Bath, Basilica, National Gallery and Dohány Synagogue prices",
+      "Public drinking ban areas and fine",
+      "Whether the new government (April 2026 election) changes drug, LGBTQ+ or rental rules",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}
