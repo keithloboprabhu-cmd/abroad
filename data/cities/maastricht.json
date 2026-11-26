@@ -1,0 +1,575 @@
+{
+  "id": "maastricht",
+  "name": "Maastricht",
+  "country_code": "NL",
+  "region": "Western Europe",
+  "lat": 50.8514,
+  "lng": 5.691,
+  "timezone": "Europe/Amsterdam",
+  "currency": "EUR",
+  "languages": [
+    "Dutch",
+    "Limburgish (local dialect)",
+    "English widely spoken; French and German common"
+  ],
+  "tagline": "The Netherlands' most southern, most Burgundian city: Roman roots, café terraces on the Vrijthof and Belgium and Germany a bus ride away.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Maastricht University (UM)",
+      "Zuyd University of Applied Sciences",
+      "Conservatorium Maastricht"
+    ],
+    "note": "Maastricht University is one of the most international in Europe, with most programs taught in English and many US exchange and summer students."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MST",
+        "name": "Maastricht Aachen Airport (small; a few holiday and Eastern Europe routes)",
+        "km_to_center": 10
+      },
+      {
+        "iata": "EIN",
+        "name": "Eindhoven (budget airlines; closed 1 February to 18 July 2027)",
+        "km_to_center": 85
+      },
+      {
+        "iata": "BRU",
+        "name": "Brussels Airport",
+        "km_to_center": 100
+      }
+    ],
+    "main_rail_stations": [
+      "Maastricht (Intercity to Eindhoven, Utrecht and Amsterdam; trains to Liège and Aachen)"
+    ],
+    "intercity_bus": "FlixBus stops near Maastricht station; regional Arriva buses run to Aachen, Liège and Valkenburg."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "EIN",
+      "mode": "bus + train",
+      "route": "Bus 400 or 401 to Eindhoven Centraal, then direct Intercity to Maastricht",
+      "to": "Maastricht station",
+      "minutes": 95,
+      "price": 5.15,
+      "currency": "EUR",
+      "notes": "EUR 5.15 is the Eindhoven Airport bus ticket only (valid on lines 20, 400 and 401); add the train fare, about an hour from Eindhoven. Eindhoven Airport has no flights from 1 February to 18 July 2027; many of its holiday flights move to Maastricht Aachen Airport for that period.",
+      "verification": "verified",
+      "sources": [
+        "https://www.breng.nl/en/shop/e-tickets/eindhoven-airport-express-single-trip",
+        "https://eindhovenairport.nl/en/runway-closure-passengers"
+      ]
+    },
+    {
+      "from_iata": "MST",
+      "mode": "bus",
+      "route": "Arriva bus 59",
+      "to": "Maastricht station",
+      "minutes": 25,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The only public transport to the airport; infrequent, so check the timetable against your flight. Tap a contactless card. KLM also runs a coach twice a day from Maastricht station via Maastricht Aachen and Eindhoven airports to Schiphol, free for KLM passengers.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "BRU",
+      "mode": "train",
+      "route": "SNCB train via Leuven and Liège-Guillemins (change trains)",
+      "to": "Maastricht station",
+      "minutes": 115,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The Brussels Airport rail supplement applies on the first leg. Flibco also runs shuttle coaches from Maastricht to Brussels Airport and Charleroi.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Small and walkable: station to Vrijthof is about 15 minutes on foot across the Maas. Arriva city buses cover Randwyck campus and the edges; tap a contactless card in and out.",
+    "tickets": [
+      {
+        "name": "Arriva bus, pay-as-you-go (OVpay contactless or OV-chipkaart): base fare",
+        "price": 1.16,
+        "currency": "EUR",
+        "notes": "EUR 1.16 is the national 2026 base fare charged on every check-in-out trip; Limburg adds its own per-km charge on top (check the Arriva app). Always check out.",
+        "verification": "verified",
+        "sources": [
+          "https://zoek.officielebekendmakingen.nl/prb-2025-21876.html",
+          "https://ret.nl/en/home/travel-products/products-and-fares"
+        ]
+      },
+      {
+        "name": "NS OV-fiets bike hire at Maastricht station (per 24 hours)",
+        "price": 4.8,
+        "currency": "EUR",
+        "notes": "2026 price; rises to EUR 4.95 in 2027. Needs an NS account with OV-fiets enabled.",
+        "verification": "verified",
+        "source": "https://nltimes.nl/2026/10/20/dutch-rail-operator-ns-raise-ticket-prices-47-starting-january-2027"
+      }
+    ],
+    "passes": [
+      "Arriva day tickets for Limburg",
+      "NS off-peak discount subscriptions for trips to the Randstad"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Arriva",
+      "9292",
+      "NS",
+      "SNCB (for Belgium)",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber"
+    ],
+    "bikes_scooters": "Most students cycle; the center is partly hilly to the south (Sint Pietersberg). Lease or buy a bike for a semester; OV-fiets at the station for short stays.",
+    "night_transport": "Little night transit; the center is walkable and taxis wait at the station and Vrijthof."
+  },
+  "neighborhoods": [
+    {
+      "name": "Binnenstad (Vrijthof and Markt)",
+      "vibe": "Squares, cafes, shopping streets and university buildings",
+      "stay_here_if": "You want the classic Maastricht on your doorstep"
+    },
+    {
+      "name": "Jekerkwartier",
+      "vibe": "Quiet lanes, city walls and the Jeker stream, student faculties",
+      "stay_here_if": "You want the prettiest, calmest corner of the center"
+    },
+    {
+      "name": "Wyck",
+      "vibe": "East bank near the station, boutiques and restaurants",
+      "stay_here_if": "You arrive by train and want easy access"
+    },
+    {
+      "name": "Céramique",
+      "vibe": "Modern riverside district with the Bonnefanten museum",
+      "stay_here_if": "You want newer buildings by the Maas"
+    },
+    {
+      "name": "Randwyck",
+      "vibe": "University health campus and hospital, student housing",
+      "stay_here_if": "You study medicine or health sciences at UM"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Vrijthof",
+      "category": "landmark",
+      "why": "The main square, ringed by cafe terraces and two churches",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Basilica of Saint Servatius",
+      "category": "landmark",
+      "why": "Romanesque basilica over the tomb of the city's first bishop, with a rich treasury",
+      "price_note": "Church free; treasury paid",
+      "booking": "none"
+    },
+    {
+      "name": "Boekhandel Dominicanen",
+      "category": "unique",
+      "why": "Bookshop inside a 13th-century Gothic church",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Fort Sint Pieter and the Sint Pietersberg caves",
+      "category": "history",
+      "why": "18th-century fort and miles of hand-cut marlstone tunnels used as wartime shelters",
+      "price_note": "Paid; guided tours only (the tunnels are a maze)",
+      "booking": "recommended"
+    },
+    {
+      "name": "Bonnefanten",
+      "category": "museum",
+      "why": "Old masters and contemporary art in an Aldo Rossi building on the Maas",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Basilica of Our Lady (Onze Lieve Vrouwebasiliek)",
+      "category": "landmark",
+      "why": "Fortress-like Romanesque church and pilgrimage chapel on a cafe-lined square",
+      "price_note": "Free; small fee for the treasury",
+      "booking": "none"
+    },
+    {
+      "name": "Helpoort and the city walls",
+      "category": "history",
+      "why": "The oldest surviving city gate in the Netherlands and walkable medieval ramparts",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Sint Servaasbrug",
+      "category": "landmark",
+      "why": "13th-century stone bridge, one of the oldest in the country",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "ENCI quarry viewpoint on the Sint Pietersberg",
+      "category": "outdoors",
+      "why": "Former cement quarry turned nature area with a viewing platform and hiking trails",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Browse Boekhandel Dominicanen",
+    "Walk the city walls, Helpoort and the Jeker valley park",
+    "Hike the Sint Pietersberg to the ENCI quarry viewpoint",
+    "Wednesday and Friday market on the Markt",
+    "Cross the Maas on the Sint Servaasbrug at sunset"
+  ],
+  "student_discounts": [
+    "Student prices at the Bonnefanten and most museums",
+    "Museumkaart (Dutch museum card) for long stays",
+    "Under-26 rail discounts on Belgian SNCB tickets for trips to Liège and Brussels"
+  ],
+  "hidden_gems": [
+    "Stadspark and the remains of the medieval walls",
+    "Zonneberg and North caves tours",
+    "The Jeker mill and Jekerkwartier lanes",
+    "Ferry across the Maas to the Sint Pietersberg villages in summer",
+    "Valkenburg's cave Christmas markets in December"
+  ],
+  "day_trips": [
+    {
+      "name": "Valkenburg",
+      "minutes": 12,
+      "mode": "train",
+      "why": "Castle ruin, caves and Christmas markets underground"
+    },
+    {
+      "name": "Liège",
+      "minutes": 30,
+      "mode": "train",
+      "why": "Calatrava's Guillemins station, Liège waffles, the Montagne de Bueren steps"
+    },
+    {
+      "name": "Aachen",
+      "minutes": 55,
+      "mode": "bus or train",
+      "why": "Charlemagne's cathedral and thermal baths in Germany"
+    },
+    {
+      "name": "Cologne",
+      "minutes": 105,
+      "mode": "train via Aachen",
+      "why": "The cathedral and Rhine riverfront"
+    },
+    {
+      "name": "Brussels",
+      "minutes": 110,
+      "mode": "train via Liège",
+      "why": "Grand-Place, comics and Belgian beer"
+    },
+    {
+      "name": "Heuvelland (South Limburg hills)",
+      "minutes": 30,
+      "mode": "bus or bike",
+      "why": "Hiking, vineyards and half-timbered villages"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "brussels",
+    "cologne",
+    "amsterdam",
+    "utrecht",
+    "ghent",
+    "bruges",
+    "paris"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Limburgse vlaai (fruit tart), the regional pride",
+      "Zoervleis (sweet-sour beef stew) with fries",
+      "Local Limburg beers and South Limburg wine",
+      "Liège-style waffles across the border",
+      "Hollandse nieuwe herring in season"
+    ],
+    "cheap_eats": [
+      "Fries and zoervleis from a snackbar",
+      "Student cafes near the university buildings",
+      "Market stalls on the Markt",
+      "Supermarket meals (Albert Heijn, Jumbo)"
+    ],
+    "coffee": [
+      "Specialty cafes in Wyck and around the Vrijthof"
+    ],
+    "markets": [
+      "Markt general market (Wednesday and Friday)",
+      "Friday fish market on the Markt",
+      "Magisch Maastricht Christmas market on the Vrijthof (December)"
+    ],
+    "typical_prices": {
+      "coffee": 3.3,
+      "beer": 5,
+      "cheap_meal": 13,
+      "sit_down_meal": 27,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Platielstraat and the Markt",
+        "vibe": "Student bars and late cafes"
+      },
+      {
+        "name": "Vrijthof",
+        "vibe": "Historic cafes and big terraces"
+      },
+      {
+        "name": "Sphinx Quarter (Lage Frontenpark area)",
+        "vibe": "Concerts and club nights in former factory buildings"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Muziekgieterij",
+        "type": "music venue",
+        "note": "Pop venue in a former factory in the Sphinx Quarter, about 1,500 capacity; full 2026 program"
+      },
+      {
+        "name": "In Den Ouden Vogelstruys",
+        "type": "historic cafe",
+        "note": "Wood-panelled cafe on the Vrijthof dating from the 18th century, with a big terrace; open daily from 9:30am, to 3am on Fridays and Saturdays"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Cafes to 2am, some bars to 3-4am on weekends.",
+    "dress_code_note": "Casual to smart-casual; Maastricht dresses up a little more than the north.",
+    "student_nights": "Maastricht University student associations and ESN run weekly parties; the INKOM intro week in August is the busiest."
+  },
+  "cannabis": {
+    "status": "coffeeshops serve Dutch residents only",
+    "summary": "Maastricht's coffeeshops may sell only to people who live in the Netherlands: national experiment rules ban sales to anyone living abroad in the border cities of Breda, Heerlen and Maastricht, so foreign tourists, US travellers included, are turned away. A semester student who is registered with the municipality counts as a resident; shops check ID plus proof of registration. Customers must be 18+, no alcohol is sold, and since 7 April 2025 the shops sell only legally grown cannabis from licensed growers under the national closed-chain experiment. The city has ordered a review of its coffeeshop policy, with results due by the end of 2026. Street dealers who approach visitors are illegal and sell fake or dangerous products.",
+    "verification": "verified",
+    "sources": [
+      "https://www.rijksoverheid.nl/onderwerpen/experiment-gesloten-coffeeshopketen-wietexperiment/voorwaarden-coffeeshops-in-wietexperiment",
+      "https://www.rijksoverheid.nl/onderwerpen/experiment-gesloten-coffeeshopketen-wietexperiment/tijdlijn-experiment-gesloten-coffeeshopketen",
+      "https://www.government.nl/topics/drugs/toleration-policy-regarding-soft-drugs-and-coffee-shops",
+      "https://cannabizzz.nl/en/news/maastricht-coffeeshop-policy-review-wietexperiment-2026"
+    ]
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in parts of the center outside events; Carnival brings temporary glass bans.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Carnaval (Vastelaovend), three days of costumed street parties before Ash Wednesday (sometimes early March)"
+    ],
+    "Mar": [
+      "TEFAF, one of the world's leading art and antiques fairs, at MECC"
+    ],
+    "Jul": [
+      "André Rieu's open-air concerts on the Vrijthof"
+    ],
+    "Aug": [
+      "Preuvenemint food festival on the Vrijthof (late August)",
+      "INKOM university introduction week"
+    ],
+    "Dec": [
+      "Magisch Maastricht Christmas market and ice rink on the Vrijthof"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Feb",
+        "why": "Carnival: beds sell out and the center is one big party (great if you want it)"
+      },
+      {
+        "month": "Jan-Mar",
+        "why": "Cold and grey; TEFAF week in March pushes hotel prices up"
+      }
+    ],
+    "weather_summary": "The mildest summers in the Netherlands; cool, damp winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      55
+    ],
+    "budget_hotel": [
+      90,
+      150
+    ],
+    "mid_hotel": [
+      140,
+      220
+    ],
+    "daily_budget": 65,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in 2026: hostels and campsites EUR 1.88, 1-star EUR 3.78, 2-star EUR 4.68, 3-star EUR 5.68, 4-star EUR 6.75, 5-star EUR 7.73; short-term rentals EUR 3.78. Unstarred hotels and B&Bs pay the 1-star rate; holiday homes in parks pay a little more. No age exemption.",
+      "verification": "verified",
+      "source": "https://zoek.officielebekendmakingen.nl/gmb-2025-525303.html"
+    }
+  },
+  "safety": {
+    "overall": "Very safe and small; petty theft and bike theft are the main issues.",
+    "pickpocket_hotspots": [
+      "Maastricht station",
+      "Vrijthof during Carnival and the Christmas market",
+      "Markt on market days"
+    ],
+    "scams": [
+      "Street dealers near the station and border roads offering cannabis to visitors who are refused at coffeeshops",
+      "Stolen bikes sold cheaply"
+    ],
+    "areas_caution_night": [
+      "Maas riverbanks after drinking"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted; carry a little cash for markets and Carnival.",
+    "tap_water": "Excellent.",
+    "plug": "Type C/F",
+    "closures": "Shops open later on Sundays; some museums close on Mondays.",
+    "lgbtq": "Friendly.",
+    "accessibility": "Cobbled lanes and a hilly south side; the center is compact."
+  },
+  "etiquette": [
+    "Greet shopkeepers; Limburgers are more formal and warm than northerners",
+    "Never walk in bike lanes",
+    "Respect quiet hours in the student-heavy Jekerkwartier"
+  ],
+  "rules_and_fines_2026": [
+    "Coffeeshops refuse anyone not living in the Netherlands; show ID plus proof of municipal registration if you are a registered student",
+    "Coffeeshops sell only legally grown cannabis from licensed growers (closed-chain experiment since 7 April 2025)",
+    "Buying cannabis on the street is illegal"
+  ],
+  "whats_new_2026": [
+    "Tourist tax rates rose for 2026 (hostels EUR 1.88, 3-star hotels EUR 5.68 per person per night)",
+    "Maastricht is reviewing its coffeeshop policy; results due by the end of 2026",
+    "Eindhoven Airport closes from 1 February to 18 July 2027, and Transavia and TUI move some flights to Maastricht Aachen Airport",
+    "NS announced fares rising 4.7% on average from January 2027; a late-November 2026 report says the government agreed a fare freeze until end-May 2027, so check"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "student-city",
+      "food",
+      "history",
+      "festivals",
+      "cross-border"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Feb",
+      "Mar",
+      "Jul",
+      "Dec"
+    ],
+    "notes": "Three-country base: Liège, Aachen and Valkenburg are under an hour, Brussels and Cologne under two. Boost February for Carnival and December for markets; coffeeshops are closed to visitors."
+  },
+  "sources": [
+    {
+      "label": "Maastricht Verordening toeristenbelasting 2026",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2025-525303.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rijksoverheid: conditions for coffeeshops in the experiment",
+      "url": "https://www.rijksoverheid.nl/onderwerpen/experiment-gesloten-coffeeshopketen-wietexperiment/voorwaarden-coffeeshops-in-wietexperiment",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rijksoverheid: experiment timeline",
+      "url": "https://www.rijksoverheid.nl/onderwerpen/experiment-gesloten-coffeeshopketen-wietexperiment/tijdlijn-experiment-gesloten-coffeeshopketen",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Government of the Netherlands: coffee shop toleration policy",
+      "url": "https://www.government.nl/topics/drugs/toleration-policy-regarding-soft-drugs-and-coffee-shops",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cannabizzz: Maastricht coffeeshop policy review 2026",
+      "url": "https://cannabizzz.nl/en/news/maastricht-coffeeshop-policy-review-wietexperiment-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Eindhoven Airport bus ticket (Hermes/Breng)",
+      "url": "https://www.breng.nl/en/shop/e-tickets/eindhoven-airport-express-single-trip",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Eindhoven Airport runway closure 2027",
+      "url": "https://eindhovenairport.nl/en/runway-closure-passengers",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Maastricht: flying in (KLM bus, Flibco)",
+      "url": "https://www.visitmaastricht.com/en/plan-your-stay/accessibility-and-transport/to-fly",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NL Times: NS fares up 4.7% from January 2027",
+      "url": "https://nltimes.nl/2026/10/20/dutch-rail-operator-ns-raise-ticket-prices-47-starting-january-2027",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Muziekgieterij listings (Songkick)",
+      "url": "https://songkick.com/venues/569801-muziekgieterij",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Provincial fare decision 2026 (national base fare EUR 1.16)",
+      "url": "https://zoek.officielebekendmakingen.nl/prb-2025-21876.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RET products and fares 2026 (national base fare)",
+      "url": "https://ret.nl/en/home/travel-products/products-and-fares",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "In Den Ouden Vogelstruys (official site)",
+      "url": "https://www.vogelstruys.nl/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Bus 59 to Maastricht Aachen Airport: route, times and fare",
+      "Train fares Eindhoven to Maastricht and Brussels Airport to Maastricht",
+      "Arriva Limburg 2026 bus fares",
+      "Current airlines at Maastricht Aachen Airport (Ryanair reportedly left in October 2025; Wizz Air and Corendon fly)",
+      "Outcome of the Maastricht coffeeshop policy review",
+      "Public drinking zones and Carnival rules",
+      "Fort Sint Pieter cave tour and Bonnefanten prices",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

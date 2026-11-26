@@ -1,0 +1,585 @@
+{
+  "id": "rotterdam",
+  "name": "Rotterdam",
+  "country_code": "NL",
+  "region": "Western Europe",
+  "lat": 51.9244,
+  "lng": 4.4777,
+  "timezone": "Europe/Amsterdam",
+  "currency": "EUR",
+  "languages": [
+    "Dutch",
+    "English widely spoken"
+  ],
+  "tagline": "Europe's biggest port rebuilt as an open-air architecture lab: bold buildings, harbour views and a younger, cheaper alternative to Amsterdam.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Erasmus University Rotterdam (EUR)",
+      "Rotterdam University of Applied Sciences",
+      "Codarts University for the Arts"
+    ],
+    "note": "Erasmus University's business, economics and law schools take many exchange students and teach widely in English."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "RTM",
+        "name": "Rotterdam The Hague Airport (small; mostly holiday and short-haul flights)",
+        "km_to_center": 6
+      },
+      {
+        "iata": "AMS",
+        "name": "Amsterdam Schiphol (main hub)",
+        "km_to_center": 60
+      },
+      {
+        "iata": "EIN",
+        "name": "Eindhoven (budget airlines; closed 1 February to 18 July 2027)",
+        "km_to_center": 110
+      }
+    ],
+    "main_rail_stations": [
+      "Rotterdam Centraal (Intercity Direct to Schiphol and Amsterdam, Eurostar to Brussels, Paris and London)",
+      "Rotterdam Blaak (for the Markthal and Cube Houses)"
+    ],
+    "intercity_bus": "FlixBus and other coaches stop at Rotterdam Centraal (Conradstraat side)."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "RTM",
+      "mode": "bus + metro",
+      "route": "Bus 33 to Meijersplein, then metro E",
+      "to": "Rotterdam Centraal",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "RET says the trip takes under 20 minutes and the bus and metro timetables connect. Tap a contactless card in and out and you pay the RET pay-as-you-go fare (EUR 1.16 base plus EUR 0.18 per km in 2026); RET 2-hour and day tickets are sold at the airport machines.",
+      "verification": "verified",
+      "sources": [
+        "https://ret.nl/en/home/travel-products/tourist/rotterdam-the-hague-airport.html",
+        "https://ret.nl/en/home/travel-products/products-and-fares"
+      ]
+    },
+    {
+      "from_iata": "AMS",
+      "mode": "train",
+      "route": "NS Intercity Direct (fastest) or regular Intercity via Leiden and The Hague",
+      "to": "Rotterdam Centraal",
+      "minutes": 27,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Direct trains run all day and through the night. Intercity Direct needs the high-speed supplement (EUR 3.20 in 2026, EUR 3.40 from January 2027) on top of the normal fare; the regular Intercity takes about 50 minutes with no supplement. Tap a contactless card at the gates. Check the base fare in the NS app.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "EIN",
+      "mode": "bus + train",
+      "route": "Bus 400 or 401 to Eindhoven Centraal, then Intercity to Rotterdam (change at Breda or 's-Hertogenbosch)",
+      "to": "Rotterdam Centraal",
+      "minutes": 100,
+      "price": 5.15,
+      "currency": "EUR",
+      "notes": "EUR 5.15 is the Eindhoven Airport bus ticket only (valid on lines 20, 400 and 401); add the train fare. Eindhoven Airport has no flights from 1 February to 18 July 2027.",
+      "verification": "verified",
+      "sources": [
+        "https://www.breng.nl/en/shop/e-tickets/eindhoven-airport-express-single-trip",
+        "https://eindhovenairport.nl/en/runway-closure-passengers"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Spread out but flat: the center is walkable, and RET metro, trams and buses (plus water taxis and waterbuses) cover the rest. Most students cycle. Tap a contactless card in and out.",
+    "tickets": [
+      {
+        "name": "RET pay-as-you-go (OVpay contactless or OV-chipkaart)",
+        "price": 1.16,
+        "currency": "EUR",
+        "notes": "2026 base fare per trip, plus EUR 0.18 per km in the Rotterdam area (EUR 0.20 per km in The Hague area). Always check out, or you are charged a correction fare.",
+        "verification": "verified",
+        "source": "https://ret.nl/en/home/travel-products/products-and-fares"
+      },
+      {
+        "name": "Tourist Day Ticket (all public transport in the Rotterdam-The Hague region for a day)",
+        "price": 14.5,
+        "currency": "EUR",
+        "notes": "RET's airport page gives EUR 14.50; the city tourist site rotterdam.info lists EUR 17.50, so check before buying.",
+        "verification": "verified",
+        "source": "https://ret.nl/en/home/travel-products/tourist/rotterdam-the-hague-airport.html"
+      }
+    ],
+    "passes": [
+      "RET 2-hour, 1-day and multi-day tickets (in the RET app and at machines)",
+      "Rotterdam Welcome Card: transit plus museum discounts",
+      "NS OV-fiets bike hire at stations (EUR 4.80 per day in 2026, EUR 4.95 from 2027)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "RET",
+      "9292",
+      "NS",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt"
+    ],
+    "bikes_scooters": "Cycling is the default; buy or lease a bike for a semester (Swapfiets and similar monthly subscriptions) or rent an OV-fiets at stations. Water taxis cross the Maas to Kop van Zuid and Katendrecht.",
+    "night_transport": "Metro and trams wind down around midnight to 12:30am; RET night buses (BOB-bus) run on Friday and Saturday nights at a fixed fare."
+  },
+  "neighborhoods": [
+    {
+      "name": "Centrum / Cool district (Witte de Withstraat, Nieuwe Binnenweg)",
+      "vibe": "Galleries, bars, vintage shops and cheap eats",
+      "stay_here_if": "You want nightlife and everything on foot"
+    },
+    {
+      "name": "Kralingen",
+      "vibe": "Leafy student district by the Kralingse Plas lake, near Erasmus University's Woudestein campus",
+      "stay_here_if": "You study at Erasmus or want a calmer base"
+    },
+    {
+      "name": "Delfshaven",
+      "vibe": "The one historic harbour that survived 1940: canals, brewery, old warehouses",
+      "stay_here_if": "You want old-Dutch charm at Rotterdam prices"
+    },
+    {
+      "name": "Katendrecht ('De Kaap')",
+      "vibe": "Former sailors' quarter turned food-and-bar peninsula, home of the Fenix museum",
+      "stay_here_if": "You want waterside restaurants and skyline views"
+    },
+    {
+      "name": "Kop van Zuid",
+      "vibe": "Skyscrapers by the Erasmus Bridge, Hotel New York, cruise terminal",
+      "stay_here_if": "You want the postcard skyline from your window"
+    },
+    {
+      "name": "Oude Noorden",
+      "vibe": "Local cafes, the Zwaanshals strip, multicultural and residential",
+      "stay_here_if": "You want to live like a local on a budget"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Markthal",
+      "category": "food",
+      "why": "Horseshoe-shaped market hall with a giant painted ceiling, food stalls under apartments",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Cube Houses (Kubuswoningen)",
+      "category": "landmark",
+      "why": "Tilted yellow cube homes by Piet Blom next to Blaak station",
+      "price_note": "Free to walk through; small fee for the show cube (Kijk-Kubus)",
+      "booking": "none"
+    },
+    {
+      "name": "Depot Boijmans Van Beuningen",
+      "category": "museum",
+      "why": "The world's first publicly accessible art storage, a mirrored bowl with a rooftop forest",
+      "price_note": "Up to EUR 20; free under 18 and with the Museumkaart; rooftop included in the ticket by day. Closed Mondays",
+      "booking": "required",
+      "student_tip": "You cannot enter without a booked time slot; the main Boijmans museum next door is closed for renovation",
+      "verification": "verified",
+      "source": "https://www.boijmans.nl/en/depot/tickets"
+    },
+    {
+      "name": "Erasmus Bridge",
+      "category": "landmark",
+      "why": "The white 'Swan' cable bridge; walk or cycle across for skyline views",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Euromast",
+      "category": "viewpoint",
+      "why": "185 m tower with the city's highest viewing deck, by Het Park",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Fenix",
+      "category": "museum",
+      "why": "Museum of migration in a former harbour warehouse on Katendrecht, with a spiral 'Tornado' viewing staircase",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Delfshaven",
+      "category": "neighborhood",
+      "why": "Historic harbour where the Pilgrims set sail in 1620",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Spido harbour tour",
+      "category": "experience",
+      "why": "Boat trip through one of the world's biggest ports",
+      "price_note": "Paid; departs near the Erasmus Bridge",
+      "booking": "recommended"
+    },
+    {
+      "name": "Kunsthal",
+      "category": "museum",
+      "why": "Rem Koolhaas building with changing exhibitions in Museumpark",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Hotel New York and Kop van Zuid",
+      "category": "viewpoint",
+      "why": "Former Holland America Line headquarters with views of the skyline across the Maas",
+      "price_note": "Free to walk; water taxi or metro to get there",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walk the Erasmus Bridge and Kop van Zuid waterfront at sunset",
+    "Markthal and the Saturday Centrummarkt at Binnenrotte",
+    "Street art and galleries on Witte de Withstraat",
+    "Kralingse Bos park and lake for picnics and swimming in summer",
+    "Free entry to Depot Boijmans for under-18s (and the Museumkaart pays off for long stays)"
+  ],
+  "student_discounts": [
+    "Museumkaart (Dutch museum card) covers Depot Boijmans and most Dutch museums; worth it for a semester",
+    "Student prices at the Kunsthal and many museums with a student card",
+    "NS off-peak discount subscriptions for frequent train trips"
+  ],
+  "hidden_gems": [
+    "Het Park beneath the Euromast",
+    "The Dakpark rooftop park in Delfshaven",
+    "Zwaanshals street in Oude Noorden",
+    "Van Nelle Factory (UNESCO-listed modernist factory; exterior and events)",
+    "Waterbus to Kinderdijk windmills from the Erasmus Bridge"
+  ],
+  "day_trips": [
+    {
+      "name": "Delft",
+      "minutes": 15,
+      "mode": "train",
+      "why": "Canals, Delft Blue pottery, Vermeer's town"
+    },
+    {
+      "name": "The Hague and Scheveningen",
+      "minutes": 25,
+      "mode": "train or metro E",
+      "why": "Mauritshuis (Girl with a Pearl Earring), Parliament, beach"
+    },
+    {
+      "name": "Kinderdijk",
+      "minutes": 45,
+      "mode": "waterbus",
+      "why": "UNESCO windmills on the polder"
+    },
+    {
+      "name": "Gouda",
+      "minutes": 20,
+      "mode": "train",
+      "why": "Cheese market (Thursday mornings in season) and town hall"
+    },
+    {
+      "name": "Dordrecht",
+      "minutes": 15,
+      "mode": "train or waterbus",
+      "why": "The oldest city in Holland, quiet harbours"
+    },
+    {
+      "name": "Antwerp",
+      "minutes": 60,
+      "mode": "train",
+      "why": "Belgian fashion, beer and Rubens across the border"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "amsterdam",
+    "utrecht",
+    "brussels",
+    "bruges",
+    "ghent",
+    "paris",
+    "london",
+    "cologne"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Kapsalon (fries, shawarma, cheese and salad; invented in Rotterdam)",
+      "Bitterballen with a local beer",
+      "Raw herring with onions at a fish stall",
+      "Surinamese roti and broodje pom",
+      "Stroopwafels at the Markthal",
+      "Cape Verdean and Antillean food in Katendrecht and West"
+    ],
+    "cheap_eats": [
+      "Markthal food stalls",
+      "Surinamese and Turkish takeaways on the West-Kruiskade and Nieuwe Binnenweg",
+      "Kapsalon from a snackbar",
+      "Albert Heijn and Jumbo supermarket meals"
+    ],
+    "coffee": [
+      "Specialty cafes along Witte de Withstraat and Nieuwe Binnenweg"
+    ],
+    "markets": [
+      "Markthal (daily)",
+      "Centrummarkt at Binnenrotte (Tuesdays and Saturdays)",
+      "Afrikaandermarkt in Rotterdam-Zuid"
+    ],
+    "typical_prices": {
+      "coffee": 3.5,
+      "beer": 5.5,
+      "cheap_meal": 13,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Witte de Withstraat",
+        "vibe": "Bars and terraces, the city's main evening strip"
+      },
+      {
+        "name": "Oude Haven",
+        "vibe": "Student-friendly bars by the old harbour and Cube Houses"
+      },
+      {
+        "name": "Nieuwe Binnenweg",
+        "vibe": "Alternative bars and late cafes"
+      },
+      {
+        "name": "Stationsplein and Schiekade",
+        "vibe": "Clubs near Centraal"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Rotown",
+        "type": "music venue and bar",
+        "note": "Small (about 250-capacity) stage for upcoming bands on the Nieuwe Binnenweg; busy 2026-2027 concert calendar"
+      },
+      {
+        "name": "BIRD",
+        "type": "club, music venue and restaurant",
+        "note": "Jazz, hip hop and club nights under the railway arches near Centraal; Tuesday to Saturday from 5:30pm, to 5am on Fridays and Saturdays"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to 1-2am on weekdays, later at weekends; clubs to 5-6am.",
+    "dress_code_note": "Casual; some clubs on Stationsplein want smarter shoes.",
+    "student_nights": "Erasmus student associations and ESN Rotterdam run weekly parties during term; Thursday is the big student night."
+  },
+  "cannabis": {
+    "status": "tolerated in licensed coffeeshops",
+    "summary": "Coffeeshops are the only tolerated place to buy: adults 18+ with ID, at most 5 g per sale, no alcohol, no hard drugs and no advertising. National rules let a city restrict sales to Dutch residents, but Rotterdam has not announced a residents-only rule as of this research, so visitors can buy. Smoke inside the coffeeshop or at home rather than on the street, never buy from street dealers (fake or adulterated drugs), and never drive after using.",
+    "verification": "verified",
+    "source": "https://www.government.nl/topics/drugs/toleration-policy-regarding-soft-drugs-and-coffee-shops"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in designated zones of the center and around stations; fines apply.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "International Film Festival Rotterdam (IFFR, late January to early February)"
+    ],
+    "Apr": [
+      "Rotterdam Marathon over the Erasmus Bridge",
+      "King's Day (27 April)"
+    ],
+    "Jul": [
+      "North Sea Jazz Festival at Ahoy",
+      "Rotterdam Unlimited and the Summer Carnival street parade"
+    ],
+    "Sep": [
+      "World Port Days (Wereldhavendagen), the port open to the public"
+    ],
+    "Dec": [
+      "Christmas markets and ice rinks in the center"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Aug",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Grey, windy and wet; short days on the river"
+      },
+      {
+        "month": "Jul",
+        "why": "North Sea Jazz weekend fills hotels and raises prices"
+      }
+    ],
+    "weather_summary": "Mild maritime climate: cool summers, damp windy winters, rain in every season."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      60
+    ],
+    "budget_hotel": [
+      90,
+      150
+    ],
+    "mid_hotel": [
+      150,
+      230
+    ],
+    "daily_budget": 65,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "6.5% of the room price (excluding the tax itself) for all paid overnight stays in 2026, on top of the 21% hotel VAT. The city wants to raise it to 8% in 2027; hotels oppose the plan and it was not adopted as of this research.",
+      "verification": "verified",
+      "sources": [
+        "https://lokaleregelgeving.overheid.nl/CVDR747307/1",
+        "https://khn.nl/nieuws/khn-en-rhc-hogere-toeristenbelasting-zet-rotterdamse-hotels-verder-onder-druk"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe for a big port city; bike theft and traffic are the everyday risks.",
+    "pickpocket_hotspots": [
+      "Rotterdam Centraal",
+      "Markthal and Binnenrotte market",
+      "Lijnbaan shopping street",
+      "Crowded metro at rush hour"
+    ],
+    "scams": [
+      "Street dealers selling fake or dangerous drugs",
+      "Bike thieves selling stolen bikes cheaply (buying one is a crime)"
+    ],
+    "areas_caution_night": [
+      "Empty station surroundings after the last trains",
+      "Quayside edges after drinking (falls into the water)"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards everywhere and some places are card-only; cash is rarely needed.",
+    "tap_water": "Excellent.",
+    "plug": "Type C/F",
+    "closures": "Many museums, including Depot Boijmans, close on Mondays; shops open later and close earlier on Sundays.",
+    "lgbtq": "Very friendly; Rotterdam Pride is held in late summer.",
+    "accessibility": "Modern, flat city with step-free metro and trams; easier than Amsterdam for wheelchairs."
+  },
+  "etiquette": [
+    "Never walk in the red bike lanes",
+    "Check out every time you leave a tram, bus or metro",
+    "Rotterdammers are direct; it is not rudeness"
+  ],
+  "rules_and_fines_2026": [
+    "Coffeeshops sell only to adults 18+ with ID and no more than 5 g per sale",
+    "Forgetting to check out on RET means a correction fare instead of the real fare",
+    "Intercity Direct between Schiphol and Rotterdam needs the high-speed supplement (EUR 3.20 in 2026)"
+  ],
+  "whats_new_2026": [
+    "Hotel VAT rose from 9% to 21% on 1 January 2026; the tourist tax stays at 6.5% for 2026 but the city wants 8% in 2027",
+    "NS announced fares rising 4.7% on average from January 2027 (the high-speed supplement to EUR 3.40); a late-November 2026 report says the government agreed a fare freeze until end-May 2027, so check",
+    "Eindhoven Airport closes to flights from 1 February to 18 July 2027"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "architecture",
+      "museums",
+      "food",
+      "nightlife",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Cheaper beds than Amsterdam with fast trains to Delft, The Hague, Antwerp and Amsterdam; good base for the Randstad. Boost July for North Sea Jazz, September for World Port Days."
+  },
+  "sources": [
+    {
+      "label": "RET: Rotterdam The Hague Airport connection",
+      "url": "https://ret.nl/en/home/travel-products/tourist/rotterdam-the-hague-airport.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RET products and fares 2026",
+      "url": "https://ret.nl/en/home/travel-products/products-and-fares",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Eindhoven Airport bus ticket (Hermes/Breng)",
+      "url": "https://www.breng.nl/en/shop/e-tickets/eindhoven-airport-express-single-trip",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Eindhoven Airport runway closure 2027",
+      "url": "https://eindhovenairport.nl/en/runway-closure-passengers",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rotterdam Verordening logiesbelasting 2026",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR747307/1",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "KHN: Rotterdam plans 8% tourist tax in 2027",
+      "url": "https://khn.nl/nieuws/khn-en-rhc-hogere-toeristenbelasting-zet-rotterdamse-hotels-verder-onder-druk",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Government of the Netherlands: coffee shop toleration policy",
+      "url": "https://www.government.nl/topics/drugs/toleration-policy-regarding-soft-drugs-and-coffee-shops",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Depot Boijmans Van Beuningen tickets",
+      "url": "https://www.boijmans.nl/en/depot/tickets",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NL Times: NS fares up 4.7% from January 2027",
+      "url": "https://nltimes.nl/2026/10/20/dutch-rail-operator-ns-raise-ticket-prices-47-starting-january-2027",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rotown concert listings (Songkick)",
+      "url": "https://songkick.com/venues/53356-rotown",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BIRD Rotterdam (official site)",
+      "url": "https://www.bird-rotterdam.nl/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "NS fare Schiphol to Rotterdam Centraal and whether the 2027 rise or the reported fare freeze applies",
+      "RET 2-hour, day and night-bus ticket prices; Tourist Day Ticket price conflict (EUR 14.50 vs EUR 17.50)",
+      "Whether the 8% tourist tax for 2027 was adopted",
+      "Rotterdam has no residents-only coffeeshop rule (absence of evidence, not confirmed by the city)",
+      "Public drinking zones",
+      "Euromast, Fenix, Kunsthal and Spido prices",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

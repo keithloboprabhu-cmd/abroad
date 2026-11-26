@@ -1,0 +1,642 @@
+{
+  "id": "brussels",
+  "name": "Brussels",
+  "country_code": "BE",
+  "region": "Western Europe",
+  "lat": 50.8503,
+  "lng": 4.3517,
+  "timezone": "Europe/Brussels",
+  "currency": "EUR",
+  "languages": [
+    "French",
+    "Dutch",
+    "English widely spoken"
+  ],
+  "tagline": "Capital of Europe and of comics, fries and beer: a scruffy, multilingual city with a gilded square and an hour from everywhere.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Université libre de Bruxelles (ULB)",
+      "Vrije Universiteit Brussel (VUB)",
+      "Vesalius College",
+      "UCLouvain Saint-Louis Bruxelles",
+      "KU Leuven Brussels campus"
+    ],
+    "note": "Popular for EU-politics, policy and international-relations programs, often with internships at EU institutions, NGOs and lobbies."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BRU",
+        "name": "Brussels Airport (Zaventem)",
+        "km_to_center": 12
+      },
+      {
+        "iata": "CRL",
+        "name": "Brussels South Charleroi (Ryanair and Wizz Air)",
+        "km_to_center": 50
+      }
+    ],
+    "main_rail_stations": [
+      "Brussels-Midi/Zuid (Eurostar to London, Paris and Amsterdam; ICE to Germany)",
+      "Brussels-Central (closest to the Grand-Place)",
+      "Brussels-North/Noord",
+      "Brussels-Luxembourg (EU Quarter)"
+    ],
+    "intercity_bus": "FlixBus and Flibco leave from Brussels-Midi and Brussels-North."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BRU",
+      "mode": "train",
+      "route": "SNCB train from the airport station under the terminal",
+      "to": "Brussels-Central, Midi or North",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Fastest option, several trains an hour. Every rail trip to or from the airport carries the Brussels Airport Supplement (formerly the Diabolo fee) on top of the normal fare, and discounts do not apply to it. Buy in the SNCB app or at a machine: buying on board costs EUR 9 extra.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "BRU",
+      "mode": "bus",
+      "route": "STIB Airport Line: bus 12 (weekdays) or 21 (evenings and weekends)",
+      "to": "Brussels-Luxembourg (EU Quarter)",
+      "minutes": 30,
+      "price": 7.9,
+      "currency": "EUR",
+      "notes": "From the airport you need the Airport2City fare: EUR 7.90 tapping a contactless card or MOBIB, EUR 8.40 on paper. Ordinary STIB tickets and Brupass do not cover the airport section. Both sources may predate the February 2026 indexation.",
+      "verification": "verified",
+      "sources": [
+        "https://www.brusselstimes.com/1733805/how-public-transport-works-in-belgium",
+        "https://migaku.com/blog/language-fun/stib-brussels-transit-guide-metro-tram-and-bus-for-newcomers"
+      ]
+    },
+    {
+      "from_iata": "CRL",
+      "mode": "shuttle bus",
+      "route": "Flibco shuttle",
+      "to": "Brussels-Midi (Rue de France)",
+      "minutes": 55,
+      "price": 14.99,
+      "currency": "EUR",
+      "notes": "From EUR 14.99 online (dynamic pricing; a 2023 report gave EUR 17.90 at the desk). Departures about every 20 minutes from early morning; last departure from the airport around 1am.",
+      "verification": "verified",
+      "source": "https://www.flibco.com/en/shuttle/bus-brussels-charleroi-airport"
+    },
+    {
+      "from_iata": "CRL",
+      "mode": "bus + train",
+      "route": "TEC airport bus to Charleroi-Central, then SNCB train",
+      "to": "Brussels-Midi or Central",
+      "minutes": 60,
+      "price": null,
+      "currency": "EUR",
+      "notes": "A combined bus-and-train 'Charleroi Airport' ticket exists and can be slightly faster than the shuttle; check the current price in the SNCB app.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The center is walkable but hilly between the lower town and the upper town. STIB metro, premetro trams and buses cover the city; tap a contactless card on the validators.",
+    "tickets": [
+      {
+        "name": "STIB single journey (metro, tram, bus; 60 minutes with transfers)",
+        "price": 2.4,
+        "currency": "EUR",
+        "notes": "From 1 February 2026 (was EUR 2.30). Tap a contactless card or phone; a contactless daily cap of about EUR 8.50 applies after four trips (a 2026 transit guide; check).",
+        "verification": "verified",
+        "sources": [
+          "https://www.brusselstimes.com/1938616/public-transport-fares-set-to-rise-in-belgium-from-1-february",
+          "https://migaku.com/blog/language-fun/stib-brussels-transit-guide-metro-tram-and-bus-for-newcomers"
+        ]
+      },
+      {
+        "name": "STIB monthly pass",
+        "price": 56,
+        "currency": "EUR",
+        "notes": "From 1 February 2026 (was EUR 55); annual pass EUR 560. Brussels residents aged 18-24 can get a EUR 12 annual pass.",
+        "verification": "verified",
+        "sources": [
+          "https://www.brusselstimes.com/1938616/public-transport-fares-set-to-rise-in-belgium-from-1-february",
+          "https://www.brusselstimes.com/1733805/how-public-transport-works-in-belgium"
+        ]
+      }
+    ],
+    "passes": [
+      "Brupass and Brupass XL: one ticket valid on STIB, SNCB, De Lijn and TEC inside the region (XL reaches further out, still not the airport bus section)",
+      "STIB 24-hour, 48-hour and 72-hour tickets",
+      "Brussels Card: museums plus optional transit"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "STIB-MIVB",
+      "SNCB",
+      "De Lijn",
+      "Google Maps",
+      "Citymapper"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Uride (taxi drivers' cooperative app, launched April 2026)",
+      "Taxis Verts"
+    ],
+    "bikes_scooters": "Shared e-scooters were pulled from the streets from September 2026 after a Council of State ruling voided the operators' licences; whether free-floating shared bikes return was still being negotiated. Villo! docked bikes remain (an upgrade is planned for 2028). Painted bike lanes are improving but traffic is heavy.",
+    "night_transport": "Metro runs to about 12:30am. Noctis night buses run every 30 minutes from midnight to 3am on Friday and Saturday nights at the normal fare."
+  },
+  "neighborhoods": [
+    {
+      "name": "Sainte-Catherine / Dansaert",
+      "vibe": "Fish restaurants, Flemish designers, bars around Saint-Géry",
+      "stay_here_if": "You want the center with a local edge"
+    },
+    {
+      "name": "Ixelles (Flagey, Matonge, Cimetière d'Ixelles)",
+      "vibe": "Student bars near ULB and VUB, Congolese Matonge, art nouveau, ponds",
+      "stay_here_if": "You want the student scene and cheaper eats"
+    },
+    {
+      "name": "Saint-Gilles",
+      "vibe": "Art nouveau houses, the Parvis cafe square, bohemian and multicultural",
+      "stay_here_if": "You want a lively neighbourhood near Brussels-Midi"
+    },
+    {
+      "name": "Marolles and Sablon",
+      "vibe": "Daily flea market and working-class bars next to antiques and chocolatiers",
+      "stay_here_if": "You want character between the old town and Saint-Gilles"
+    },
+    {
+      "name": "EU Quarter and Cinquantenaire",
+      "vibe": "EU institutions, Parc du Cinquantenaire, quieter evenings",
+      "stay_here_if": "You intern at the EU or want calm"
+    },
+    {
+      "name": "Grand-Place / Îlot Sacré",
+      "vibe": "The tourist core of lanes and restaurants",
+      "stay_here_if": "You want to be steps from the sights for a short stay"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Grand-Place",
+      "category": "landmark",
+      "why": "Gilded guildhalls and the Gothic town hall on one of Europe's finest squares",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Come back after dark when it is lit up and the day-trippers have gone"
+    },
+    {
+      "name": "Atomium",
+      "category": "landmark",
+      "why": "Giant steel model of an iron crystal from the 1958 World's Fair, with a viewing sphere",
+      "price_note": "EUR 17 adults, EUR 9 students; tickets at the office (queues can be long) or online with a fee",
+      "booking": "recommended",
+      "verification": "verified",
+      "source": "https://atomium.be/atomium-price"
+    },
+    {
+      "name": "Royal Museums of Fine Arts and Magritte Museum",
+      "category": "museum",
+      "why": "Flemish old masters (Bruegel, Rubens) and the world's largest Magritte collection",
+      "price_note": "Paid; federal museum, so under-25s get 60% off and entry is free on the first Wednesday of the month from 1pm",
+      "booking": "recommended",
+      "verification": "verified",
+      "source": "https://www.brusselstimes.com/belgium/2099604/belgium-harmonises-ticket-rates-across-all-federal-museums/"
+    },
+    {
+      "name": "Manneken Pis",
+      "category": "landmark",
+      "why": "The tiny peeing statue, often dressed in one of his hundreds of costumes",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Galeries Royales Saint-Hubert",
+      "category": "landmark",
+      "why": "Glass-roofed 1840s shopping arcade of chocolatiers and cafes",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Mont des Arts",
+      "category": "viewpoint",
+      "why": "Formal garden and steps with the classic view over the lower town",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Parlamentarium and House of European History",
+      "category": "museum",
+      "why": "Interactive EU visitor centre and a museum of the continent's 20th century",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Comics Art Museum (Centre Belge de la Bande Dessinée)",
+      "category": "museum",
+      "why": "Tintin, the Smurfs and Belgian comics in a Horta art nouveau building",
+      "price_note": "Paid; reduced for students",
+      "booking": "none",
+      "student_tip": "Follow the free comic-strip mural trail around the center afterwards"
+    },
+    {
+      "name": "Horta Museum",
+      "category": "museum",
+      "why": "Victor Horta's own art nouveau house in Saint-Gilles, UNESCO-listed",
+      "price_note": "Paid; timed slots",
+      "booking": "recommended"
+    },
+    {
+      "name": "Parc du Cinquantenaire and Art & History Museum",
+      "category": "outdoors",
+      "why": "Triumphal arch, park and a huge federal museum of world antiquities",
+      "price_note": "Park free; museum paid with the federal under-25 and first-Wednesday rules",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Federal museums free on the first Wednesday of the month from 1pm",
+    "Parlamentarium and House of European History (free)",
+    "Place du Jeu de Balle flea market in the Marolles, every morning",
+    "Comic-strip mural walk",
+    "Sunset from the Mont des Arts or the Palais de Justice terrace"
+  ],
+  "student_discounts": [
+    "Federal museums: 60% off for visitors under 25 since 1 May 2026",
+    "Atomium student ticket EUR 9",
+    "SNCB under-26 discounts on train tickets and 10-journey passes",
+    "Brussels residents aged 18-24: EUR 12 annual STIB pass"
+  ],
+  "hidden_gems": [
+    "Basilica of Koekelberg panorama terrace",
+    "Musical Instruments Museum rooftop cafe view",
+    "Abbaye de la Cambre gardens",
+    "Sonian Forest (Forêt de Soignes) on the city's edge",
+    "Marolles bars around the Place du Jeu de Balle"
+  ],
+  "day_trips": [
+    {
+      "name": "Bruges",
+      "minutes": 60,
+      "mode": "train",
+      "why": "Canals, belfry and the best-preserved medieval center in Belgium"
+    },
+    {
+      "name": "Ghent",
+      "minutes": 35,
+      "mode": "train",
+      "why": "Student city with a castle, canals and the Ghent Altarpiece"
+    },
+    {
+      "name": "Antwerp",
+      "minutes": 45,
+      "mode": "train",
+      "why": "Grand station, Rubens House, fashion and diamonds"
+    },
+    {
+      "name": "Leuven",
+      "minutes": 25,
+      "mode": "train",
+      "why": "Belgium's oldest university town and its bar-filled Oude Markt"
+    },
+    {
+      "name": "Mechelen",
+      "minutes": 20,
+      "mode": "train",
+      "why": "St Rumbold's Tower climb and a calm old town"
+    },
+    {
+      "name": "Dinant",
+      "minutes": 105,
+      "mode": "train",
+      "why": "Cliffs, citadel and kayaking on the Meuse"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "paris",
+    "amsterdam",
+    "london",
+    "cologne",
+    "bruges",
+    "ghent",
+    "rotterdam",
+    "maastricht"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Fries from a fritkot, with a sauce (andalouse, samurai, mayo)",
+      "Moules-frites (mussels and fries)",
+      "Brussels and Liège waffles",
+      "Pralines from a chocolatier",
+      "Lambic and gueuze, the spontaneously fermented beers of the Brussels region",
+      "Carbonnade flamande (beer-braised beef stew)",
+      "Shrimp croquettes"
+    ],
+    "cheap_eats": [
+      "Fritkots (fry shacks); the Place Flagey one is famous",
+      "Congolese food in Matonge",
+      "Moroccan and Turkish places in Saint-Gilles and around Brussels-Midi",
+      "Sandwich bars and supermarket meals (Delhaize, Carrefour)"
+    ],
+    "coffee": [
+      "Specialty cafes around Sainte-Catherine, Saint-Gilles and Flagey"
+    ],
+    "markets": [
+      "Midi Market by Brussels-Midi (Sunday mornings, one of Europe's biggest)",
+      "Place du Jeu de Balle flea market (daily)",
+      "Flagey market (weekends)"
+    ],
+    "typical_prices": {
+      "coffee": 3,
+      "beer": 4.5,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Saint-Géry and Rue du Marché au Charbon",
+        "vibe": "Bars, terraces and the LGBTQ+ quarter"
+      },
+      {
+        "name": "Cimetière d'Ixelles",
+        "vibe": "Cheap student bars by the ULB and VUB campuses"
+      },
+      {
+        "name": "Flagey and Place du Châtelain",
+        "vibe": "Neighbourhood cafes and terraces"
+      },
+      {
+        "name": "Rue Blaes / Marolles",
+        "vibe": "Techno at Fuse and late bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Fuse",
+        "type": "club",
+        "note": "Brussels' long-running techno club on Rue Blaes; Friday and Saturday from 11pm to about 7am, 18+, strict no-phones-on-the-dancefloor policy"
+      },
+      {
+        "name": "À la Mort Subite",
+        "type": "historic cafe",
+        "note": "Belle-époque beer cafe by the Galeries Royales, open daily, known for its lambic and gueuze"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to 1-3am; clubs to 6-7am at weekends; no fixed closing time for cafes.",
+    "dress_code_note": "Casual; techno clubs prefer dark and simple.",
+    "student_nights": "Thursday is the big student night around the Cimetière d'Ixelles during term; ESN Brussels runs exchange-student parties."
+  },
+  "cannabis": {
+    "status": "illegal (small personal amounts are the lowest prosecution priority)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 for beer and wine; 18 for spirits",
+    "public_drinking": "Generally tolerated, but some communes ban drinking in set zones or at set hours, and public drunkenness is punishable.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Royal Greenhouses of Laeken open to the public (about three weeks in spring)"
+    ],
+    "May": [
+      "Brussels Pride",
+      "Brussels Jazz Weekend",
+      "Zinneke Parade (even-numbered years)"
+    ],
+    "Jul": [
+      "Couleur Café festival (late June or early July)",
+      "Ommegang medieval pageant on the Grand-Place",
+      "Belgian National Day parade and fireworks (21 July)"
+    ],
+    "Aug": [
+      "Flower Carpet on the Grand-Place (mid-August, even-numbered years)",
+      "Meyboom tree-planting folk festival (9 August)"
+    ],
+    "Sep": [
+      "Belgian Beer Weekend",
+      "Heritage Days: private and official buildings open free"
+    ],
+    "Dec": [
+      "Winter Wonders Christmas market and lights (late November to early January)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Grey, wet and dark (December markets help)"
+      },
+      {
+        "month": "Aug",
+        "why": "Flower Carpet weekends in even years pack the Grand-Place"
+      }
+    ],
+    "weather_summary": "Mild and changeable; frequent rain and grey skies, rarely very hot or very cold."
+  },
+  "costs": {
+    "hostel_bed": [
+      28,
+      55
+    ],
+    "budget_hotel": [
+      80,
+      140
+    ],
+    "mid_hotel": [
+      140,
+      220
+    ],
+    "daily_budget": 65,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 5 per night per room since 1 January 2026 (up from EUR 4), charged on each hotel room or other accommodation unit, municipal surcharges included; EUR 4 per unit for homestays and EUR 3 per unit at camping grounds. Stays over 90 days are exempt.",
+      "verification": "verified",
+      "sources": [
+        "https://be.brussels/en/taxes-finances/tax-tourist-accommodation-establishments-higher-rates-1-january-2026",
+        "https://be.brussels/en/taxes-finances/taxes/taxes-businesses-and-professional-activities/regional-tax-tourist-accommodation-establishments"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe for visitors; pickpocketing and phone snatching are the main risks, especially around the big stations.",
+    "pickpocket_hotspots": [
+      "Brussels-Midi and Brussels-North stations",
+      "Grand-Place and Manneken Pis crowds",
+      "Rue Neuve shopping street",
+      "Metro at rush hour"
+    ],
+    "scams": [
+      "Petition or 'deaf charity' clipboards used to distract",
+      "Unlicensed taxi touts at Brussels-Midi",
+      "Overpriced menus touted in the Rue des Bouchers"
+    ],
+    "areas_caution_night": [
+      "Around Brussels-Midi and Brussels-North stations late at night",
+      "Quiet metro stations after midnight"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and contactless almost everywhere; keep coins for fritkots, markets and some toilets.",
+    "tap_water": "Safe; restaurants sell bottled water unless you ask for tap.",
+    "plug": "Type E",
+    "closures": "Many museums close on Mondays; some small shops close on Sundays.",
+    "lgbtq": "Very friendly; Belgium was the second country to legalise same-sex marriage, and the Saint-Géry quarter is the hub.",
+    "accessibility": "Cobbles and steep streets between the lower and upper town; many but not all metro stations have lifts."
+  },
+  "etiquette": [
+    "Greet with 'Bonjour' or 'Goedendag'; don't assume everyone speaks French",
+    "Say hello when entering small shops",
+    "Belgians are proud of their beers: each has its own glass, so don't ask for a different one"
+  ],
+  "rules_and_fines_2026": [
+    "If you sleep in a private home rather than a hotel, hostel or Airbnb, declare your presence within three working days (online, EUR 10 in Brussels City)",
+    "Use an Airport2City fare on airport buses 12 and 21; ordinary STIB tickets are not valid from the airport",
+    "Cannabis possession can bring an on-the-spot fine of up to EUR 150",
+    "Shared e-scooters are banned from the streets since September 2026; riding a private one is still allowed"
+  ],
+  "whats_new_2026": [
+    "STIB single ticket up from EUR 2.30 to EUR 2.40 on 1 February 2026",
+    "Tourist tax up from EUR 4 to EUR 5 per room per night on 1 January 2026",
+    "VAT on hotel rooms rose from 6% to 12% on 1 March 2026",
+    "Federal museums: 60% off for under-25s and free first-Wednesday afternoons since 1 May 2026",
+    "Shared e-scooters removed after a Council of State ruling (operators given until 1 September 2026)",
+    "Uride, a taxi drivers' cooperative booking app, launched in April 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "beer",
+      "food",
+      "museums",
+      "politics",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "May",
+      "Jun",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Best rail hub in the Benelux: Bruges, Ghent, Antwerp and Leuven are under an hour, and Paris, Amsterdam, London and Cologne are direct high-speed trips. Cheaper weekend hotels when EU staff leave."
+  },
+  "sources": [
+    {
+      "label": "be.brussels: tourist accommodation tax rates from 1 January 2026",
+      "url": "https://be.brussels/en/taxes-finances/tax-tourist-accommodation-establishments-higher-rates-1-january-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "be.brussels: regional tax on tourist accommodation",
+      "url": "https://be.brussels/en/taxes-finances/taxes/taxes-businesses-and-professional-activities/regional-tax-tourist-accommodation-establishments",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brussels Times: public transport fares from 1 February 2026",
+      "url": "https://www.brusselstimes.com/1938616/public-transport-fares-set-to-rise-in-belgium-from-1-february",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brussels Times: how public transport works in Belgium",
+      "url": "https://www.brusselstimes.com/1733805/how-public-transport-works-in-belgium",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Migaku: STIB transit guide (2026)",
+      "url": "https://migaku.com/blog/language-fun/stib-brussels-transit-guide-metro-tram-and-bus-for-newcomers",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Flibco: Charleroi Airport to Brussels shuttle",
+      "url": "https://www.flibco.com/en/shuttle/bus-brussels-charleroi-airport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Atomium ticket prices",
+      "url": "https://atomium.be/atomium-price",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brussels Times: federal museum ticket rules from 1 May 2026",
+      "url": "https://www.brusselstimes.com/belgium/2099604/belgium-harmonises-ticket-rates-across-all-federal-museums/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brussels Times: shared e-scooters in Brussels",
+      "url": "https://www.brusselstimes.com/2259560/what-is-happening-with-e-scooters-in-brussels",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brussels Times: Uride taxi app launch",
+      "url": "https://www.brusselstimes.com/2056988/taxi-drivers-launch-belgian-rival-to-uber-in-brussels",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "City of Brussels: short stay declaration of presence",
+      "url": "https://www.brussels.be/node/65236",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BDO: Belgian hotel VAT 12% from 1 March 2026",
+      "url": "https://www.bdo.be/en-gb/insights/news-alerts/2026/the-vat-rate-for-hotels-and-campsites-has-increased-to-12-as-of-the-1st-of-march-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brussels Times: instant drug possession fines",
+      "url": "https://www.brusselstimes.com/belgium/633815/instant-fines-for-drug-possession-in-belgium-e1000-for-mdma",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "À la Mort Subite (official site)",
+      "url": "https://alamortsubite.com",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Fuse event listings (Techno Airlines)",
+      "url": "https://www.technoairlines.com/club/fuse",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "SNCB fare Brussels Airport to the city, including the current Brussels Airport Supplement (belgiantrain.be blocked automated fetches)",
+      "Airport2City price after the February 2026 indexation",
+      "STIB contactless daily cap (EUR 8.50 in a 2026 guide, EUR 8.40 in an older Brussels Times explainer)",
+      "Charleroi combined bus-and-train ticket price",
+      "Whether hostels pay the tourist tax per room or per bed",
+      "Which Brussels museums count as federal for the first-Wednesday rule",
+      "Comics Art Museum, Horta Museum and Royal Museums prices",
+      "Public drinking zones",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

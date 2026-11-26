@@ -1,0 +1,71 @@
+{
+  "code": "BE",
+  "name": "Belgium",
+  "schengen": true,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "Dutch (Flanders, including Bruges and Ghent)",
+    "French (Wallonia)",
+    "German (small eastern region)",
+    "Brussels is officially bilingual French and Dutch; English is widely spoken"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. No visa for stays of up to 90 days in any 180-day period, and the Entry/Exit System registers you automatically at the first Schengen border. Belgium-specific: if you sleep in a private home rather than a hotel, hostel, guesthouse or holiday rental, you must declare your presence to the local commune within three working days (online through the 'My Address in Belgium' service; Brussels City charges EUR 10). Semester students on a long-stay visa register with their commune instead.",
+    "cost": "No visa fee; EUR 10 for the Brussels declaration of presence when it applies",
+    "verification": "verified",
+    "sources": [
+      "https://hongkongmacau.diplomatie.belgium.be/en/travel-belgium/visa-belgium",
+      "https://www.brussels.be/node/65236"
+    ]
+  },
+  "drinking_age": "16 for beer and wine; 18 for spirits such as whisky, rum and vodka. Serving or selling any alcohol to under-16s is banned.",
+  "drinking_age_verification": "verified: https://www.druglijn.be/drugs-abc-in-your-language/abc-drugs-english/alcohol/legislation-on-alcohol/",
+  "cannabis": {
+    "status": "illegal (small personal amounts are the lowest prosecution priority)",
+    "summary": "Cannabis is illegal for everyone, visitors included; there are no coffeeshops. For an adult holding up to 3 g or one female plant for personal use, with no aggravating factors, police usually seize it and write a simplified report rather than prosecute. Some cities and festivals impose an on-the-spot payment even for small amounts, and the national instant fine for cannabis possession introduced in 2022 can reach EUR 150. Using near schools, parks, bus stops or other places where minors gather, using in front of minors, or causing a public nuisance removes the tolerance and the case goes to the prosecutor. Cannabis bought legally in a Dutch coffeeshop is illegal to bring into Belgium. Zero tolerance for drug driving, with roadside saliva tests.",
+    "verification": "verified",
+    "sources": [
+      "https://www.druglijn.be/drugs/cannabis/wet",
+      "https://www.brusselstimes.com/belgium/633815/instant-fines-for-drug-possession-in-belgium-e1000-for-mdma"
+    ]
+  },
+  "emergency": {
+    "general": "112",
+    "police": "101"
+  },
+  "plugs": "Type E (Type C also fits), 230V",
+  "tipping": "Service is included in restaurant and cafe prices. Rounding up or leaving 5-10% for good table service is appreciated but optional; nothing is expected at a bar counter. Taxis: round up.",
+  "tap_water": "Safe to drink. Restaurants usually sell bottled water and rarely bring a free jug unless you ask.",
+  "payments": "Cards are accepted almost everywhere; the domestic debit system is Bancontact, but Visa, Mastercard and phone payments work in most shops, bars and restaurants. Brussels STIB metro, trams and buses accept contactless bank cards at the validators. Carry a little cash for markets, small cafes and fritkots.",
+  "rideshare_apps": [
+    "Uber (Brussels)",
+    "Bolt (Brussels)",
+    "Uride (Brussels taxi drivers' cooperative app)",
+    "Taxis Verts (Brussels taxi app)"
+  ],
+  "rideshare_note": "Ride-hailing is essentially a Brussels service; Brussels regulates it under its 2022 taxi ordinance, and in April 2026 a cooperative of Brussels taxi drivers launched the Uride booking app. In Bruges and Ghent book a licensed local taxi by phone or at a rank. (Brussels Times, April 2026; availability outside Brussels is background knowledge.)",
+  "transit_note": "Each region runs its own buses and trams: STIB-MIVB in Brussels, De Lijn in Flanders (Bruges, Ghent, Antwerp) and TEC in Wallonia; SNCB/NMBS runs the trains. Fares rose on 1 February 2026: the STIB single went from EUR 2.30 to EUR 2.40, SNCB tickets were indexed by 2.14%, and TEC merged its Next and Horizon tickets into a EUR 2.80 Classique ticket. A De Lijn single costs EUR 3, a 10-journey ticket EUR 22 and a 24-hour day ticket EUR 9. Train tickets bought on board cost EUR 9 extra, so buy in the SNCB app or at a machine first. SNCB's Weekend Ticket gives about half-price returns from Friday 7pm to Sunday.",
+  "transit_sources": [
+    "https://www.brusselstimes.com/1938616/public-transport-fares-set-to-rise-in-belgium-from-1-february",
+    "https://www.delijn.be/en/content/tickets/",
+    "https://www.brusselstimes.com/1733805/how-public-transport-works-in-belgium"
+  ],
+  "vat_note": "VAT on hotel rooms, B&Bs, campsites and short-term rentals rose from 6% to 12% on 1 March 2026 (bookings made by 28 February could still be billed at 6% if the VAT fell due before 30 June 2026). Local tourist taxes come on top and are set by each city or region.",
+  "vat_sources": [
+    "https://www.bdo.be/en-gb/insights/news-alerts/2026/the-vat-rate-for-hotels-and-campsites-has-increased-to-12-as-of-the-1st-of-march-2026"
+  ],
+  "museums_note": "Belgium's federal museums (several of them in Brussels) give visitors under 25 a 60% reduction and are free for everyone on the first Wednesday of each month from 1pm, under rules in force since 1 May 2026; the Planetarium is excluded.",
+  "museums_sources": [
+    "https://www.brusselstimes.com/belgium/2099604/belgium-harmonises-ticket-rates-across-all-federal-museums/"
+  ],
+  "student_cards": "Under-26s get reduced SNCB fares on regular tickets and 10-journey passes (Brussels Times explainer; prices not confirmed). ISIC and university cards get reduced entry at many museums; federal museums take 60% off for under-25s.",
+  "sim": "EU roaming rules apply, so an EU SIM or eSIM bought in the Netherlands, France or elsewhere works in Belgium at home rates. Local prepaid SIMs come from Proximus, Orange and Base (background knowledge).",
+  "driving_side": "right",
+  "notes_unverified": "From background knowledge, not confirmed on an official page during this research: 112 also covers fire and ambulance; shared e-bikes and Villo! docked bikes are the main bike-share in Brussels; Belgian law requires shops to offer at least one electronic payment method. SNCB fare pages (belgiantrain.be) and travel.state.gov blocked automated fetches.",
+  "sources_extra": [
+    "https://www.brusselstimes.com/2056988/taxi-drivers-launch-belgian-rival-to-uber-in-brussels",
+    "https://www.brusselstimes.com/2259560/what-is-happening-with-e-scooters-in-brussels"
+  ],
+  "verification": "knowledge"
+}

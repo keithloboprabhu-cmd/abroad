@@ -1,0 +1,545 @@
+{
+  "id": "bruges",
+  "name": "Bruges",
+  "country_code": "BE",
+  "region": "Western Europe",
+  "lat": 51.2093,
+  "lng": 3.2247,
+  "timezone": "Europe/Brussels",
+  "currency": "EUR",
+  "languages": [
+    "Dutch (Flemish)",
+    "English widely spoken"
+  ],
+  "tagline": "A medieval merchant city frozen in time: canals, a belfry, Flemish masters and very good beer. Gorgeous, small and busy with day-trippers.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "College of Europe (postgraduate)",
+      "KU Leuven Bruges campus",
+      "Howest and Vives universities of applied sciences"
+    ],
+    "note": "Few semester programs; most students visit from Brussels, Ghent, Leuven or the Netherlands."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BRU",
+        "name": "Brussels Airport",
+        "km_to_center": 105
+      },
+      {
+        "iata": "CRL",
+        "name": "Brussels South Charleroi (Ryanair and Wizz Air)",
+        "km_to_center": 145
+      },
+      {
+        "iata": "OST",
+        "name": "Ostend-Bruges (small; a few holiday flights)",
+        "km_to_center": 25
+      }
+    ],
+    "main_rail_stations": [
+      "Brugge (about 15-20 minutes' walk from the Markt)"
+    ],
+    "intercity_bus": "FlixBus stops by Brugge station; De Lijn buses run from the station to the Markt every few minutes."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BRU",
+      "mode": "train",
+      "route": "SNCB train from the airport station, direct or with a change in Brussels or Ghent",
+      "to": "Brugge station",
+      "minutes": 90,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The Brussels Airport rail supplement is added to the fare. Buy in the SNCB app or at a machine (EUR 9 extra on board). Under-26s get youth fares.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "CRL",
+      "mode": "shuttle bus + train",
+      "route": "Flibco shuttle to Brussels-Midi, then train to Brugge",
+      "to": "Brugge station",
+      "minutes": 125,
+      "price": 14.99,
+      "currency": "EUR",
+      "notes": "EUR 14.99 is the shuttle's online starting price only; add the train from Brussels-Midi (about 1 hour).",
+      "verification": "verified",
+      "source": "https://www.flibco.com/en/shuttle/bus-brussels-charleroi-airport"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The egg-shaped old town is about 2 km across; walk or cycle. De Lijn buses link the station with the Markt and the edges.",
+    "tickets": [
+      {
+        "name": "De Lijn single ticket (bus and tram, all of Flanders)",
+        "price": 3,
+        "currency": "EUR",
+        "notes": "10-journey ticket EUR 22. Buy in the De Lijn app or at machines.",
+        "verification": "verified",
+        "source": "https://www.delijn.be/en/content/tickets/"
+      },
+      {
+        "name": "De Lijn day ticket (24 hours)",
+        "price": 9,
+        "currency": "EUR",
+        "notes": "Ages 12 and up; valid on buses and trams across Flanders, including the coastal tram.",
+        "verification": "verified",
+        "source": "https://www.delijn.be/en/content/tickets/"
+      }
+    ],
+    "passes": [
+      "Musea Brugge Card: entry to the city-run museums for a few days",
+      "De Lijn 10-journey ticket (EUR 22)",
+      "SNCB Weekend Ticket for cheap weekend returns"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "De Lijn",
+      "SNCB",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Local taxis by phone or at the station and Markt ranks (Uber barely operates outside Brussels)"
+    ],
+    "bikes_scooters": "Rent a bike at the station or from shops in town; cycling the windmill ramparts and out to Damme is the classic trip. Many one-way streets allow cyclists both ways (look for the bike sign).",
+    "night_transport": "Buses thin out after about 11pm; the center is small enough to walk home, and trains to Ghent and Brussels run until around midnight."
+  },
+  "neighborhoods": [
+    {
+      "name": "Historic center (Markt and Burg)",
+      "vibe": "Belfry, squares and canals; busy by day, quiet at night",
+      "stay_here_if": "You want to step out into the postcard"
+    },
+    {
+      "name": "Sint-Anna",
+      "vibe": "Quiet residential lanes on the east side near the windmills",
+      "stay_here_if": "You want calm and local"
+    },
+    {
+      "name": "Sint-Gillis",
+      "vibe": "Peaceful northern canals and small cafes",
+      "stay_here_if": "You want canal views without the crowds"
+    },
+    {
+      "name": "'t Zand and the station area",
+      "vibe": "Big square, Concertgebouw, cheaper hotels",
+      "stay_here_if": "You arrive by train and are on a budget"
+    },
+    {
+      "name": "Langestraat",
+      "vibe": "Long street of hostels, bars and cheap restaurants on the east side",
+      "stay_here_if": "You want the backpacker scene"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Belfry (Belfort)",
+      "category": "viewpoint",
+      "why": "Climb the UNESCO-listed 83 m bell tower over the Markt",
+      "price_note": "Paid; timed tickets and a cap on climbers at once",
+      "booking": "recommended",
+      "student_tip": "Go at opening time or book a slot to skip the queue"
+    },
+    {
+      "name": "Markt and Burg squares",
+      "category": "landmark",
+      "why": "Guildhouses, the Provincial Court and the Gothic town hall",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Basilica of the Holy Blood",
+      "category": "landmark",
+      "why": "Romanesque lower chapel and a richly painted upper chapel holding a revered relic",
+      "price_note": "Free; small fee for the treasury",
+      "booking": "none"
+    },
+    {
+      "name": "Groeningemuseum",
+      "category": "museum",
+      "why": "Flemish Primitives including Jan van Eyck and Hans Memling",
+      "price_note": "Paid; youth reduction; included in the Musea Brugge Card",
+      "booking": "recommended"
+    },
+    {
+      "name": "Church of Our Lady",
+      "category": "landmark",
+      "why": "Michelangelo's Madonna and Child, the only Michelangelo sculpture to leave Italy in his lifetime",
+      "price_note": "Church free; museum section with the Madonna paid",
+      "booking": "none"
+    },
+    {
+      "name": "Saint John's Hospital (Sint-Janshospitaal)",
+      "category": "museum",
+      "why": "One of Europe's oldest hospital buildings with Memling's paintings",
+      "price_note": "Paid; included in the Musea Brugge Card",
+      "booking": "none"
+    },
+    {
+      "name": "Begijnhof and Minnewater",
+      "category": "outdoors",
+      "why": "Whitewashed beguinage around a quiet garden and the 'Lake of Love'",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Canal boat tour",
+      "category": "experience",
+      "why": "Half-hour cruise under low bridges; the best way to see the canals",
+      "price_note": "Paid; boats run from several jetties, limited in winter",
+      "booking": "none"
+    },
+    {
+      "name": "De Halve Maan brewery",
+      "category": "experience",
+      "why": "Family brewery in the center since 1856, maker of Brugse Zot, with a beer pipeline under the streets",
+      "price_note": "Paid tour with a tasting",
+      "booking": "recommended"
+    },
+    {
+      "name": "Windmills on the Kruisvest",
+      "category": "outdoors",
+      "why": "Row of windmills along the green eastern ramparts; Sint-Janshuismolen still grinds",
+      "price_note": "Ramparts free; small fee to enter the working mill (summer)",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Begijnhof and Minnewater",
+    "Walk or cycle the ramparts past the windmills",
+    "Lower chapel of the Basilica of the Holy Blood",
+    "Markt and Burg after dark when the day-trippers leave",
+    "Godshuizen: whitewashed almshouse courtyards (enter quietly)"
+  ],
+  "student_discounts": [
+    "Musea Brugge youth tickets for ages 18-25 at city museums",
+    "SNCB under-26 discounts on train tickets and 10-journey passes",
+    "Student prices on some brewery tours"
+  ],
+  "hidden_gems": [
+    "Jerusalem Chapel in the Sint-Anna quarter",
+    "The Concertgebouw's rooftop and sound circuit",
+    "Hof Arents garden and the Bonifacius bridge at dawn",
+    "Cycling to Damme along the canal",
+    "Gruuthusemuseum's oratory looking into the Church of Our Lady"
+  ],
+  "day_trips": [
+    {
+      "name": "Ghent",
+      "minutes": 25,
+      "mode": "train",
+      "why": "Bigger, livelier student city with a castle and the Ghent Altarpiece"
+    },
+    {
+      "name": "Damme",
+      "minutes": 30,
+      "mode": "bike",
+      "why": "Tiny canal-side village through the polders"
+    },
+    {
+      "name": "Ostend and the coast",
+      "minutes": 15,
+      "mode": "train",
+      "why": "Beach, seafood and the coastal tram"
+    },
+    {
+      "name": "Ypres (Ieper) and Flanders Fields",
+      "minutes": 90,
+      "mode": "train or tour",
+      "why": "In Flanders Fields Museum and the nightly Last Post at the Menin Gate"
+    },
+    {
+      "name": "Brussels",
+      "minutes": 60,
+      "mode": "train",
+      "why": "Grand-Place, museums and nightlife"
+    },
+    {
+      "name": "Knokke-Heist",
+      "minutes": 20,
+      "mode": "train",
+      "why": "Upmarket beach resort and the Zwin nature reserve"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "brussels",
+    "ghent",
+    "amsterdam",
+    "paris",
+    "london",
+    "rotterdam",
+    "maastricht"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Belgian fries from a frietkot",
+      "Flemish beef stew (stoofvlees) with fries",
+      "Waffles and pralines",
+      "Brugse Zot and Straffe Hendrik beers brewed in the city",
+      "Mussels in season (roughly September to April)",
+      "Speculoos biscuits"
+    ],
+    "cheap_eats": [
+      "Fries stands on the Markt",
+      "Sandwich shops and bakeries away from the Markt",
+      "Cheap restaurants and kebab shops on Langestraat",
+      "Supermarkets (Delhaize, Carrefour, Lidl) for picnics"
+    ],
+    "coffee": [
+      "Small cafes around Sint-Jakobsstraat and Langestraat"
+    ],
+    "markets": [
+      "Markt weekly market (Wednesday mornings)",
+      "'t Zand and Beursplein market (Saturday mornings)",
+      "Vismarkt fish market (mornings, Wednesday to Saturday)",
+      "Christmas markets on the Markt and Simon Stevinplein (late November to early January)"
+    ],
+    "typical_prices": {
+      "coffee": 3.2,
+      "beer": 5,
+      "cheap_meal": 14,
+      "sit_down_meal": 32,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Eiermarkt",
+        "vibe": "Student and backpacker bars just off the Markt"
+      },
+      {
+        "name": "Langestraat",
+        "vibe": "Hostel bars and late cafes"
+      },
+      {
+        "name": "Around the Burg and Kemelstraat",
+        "vibe": "Beer bars and cellars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "'t Brugs Beertje",
+        "type": "beer bar",
+        "note": "Kemelstraat beer cafe open since 1983, with around 300 Belgian beers; still a top pick in 2026 guides"
+      },
+      {
+        "name": "De Garre",
+        "type": "beer cafe",
+        "note": "Tiny cafe down an alley off the Breidelstraat since 1984, known for its strong house Tripel; shorter hours on Mondays and Tuesdays and a winter closure in January"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to about 1-2am; few clubs; a quiet town after midnight.",
+    "dress_code_note": "Casual.",
+    "student_nights": "Small scene; for student nights take the train to Ghent's Overpoort."
+  },
+  "cannabis": {
+    "status": "illegal (small personal amounts are the lowest prosecution priority)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 for beer and wine; 18 for spirits",
+    "public_drinking": "Generally tolerated in moderation; drinking on church steps and causing a nuisance can be fined.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Bruges Beer Festival"
+    ],
+    "May": [
+      "Procession of the Holy Blood (Ascension Day)"
+    ],
+    "Jul": [
+      "Cactusfestival in the Minnewater park",
+      "Moods! concerts in historic squares"
+    ],
+    "Aug": [
+      "Pageant of the Golden Tree (held every few years)"
+    ],
+    "Dec": [
+      "Christmas markets, ice rink and Winter Glow light trail"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Day-tripper and cruise crowds fill the center by late morning"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, dark and some boats and attractions on reduced hours"
+      }
+    ],
+    "weather_summary": "Mild maritime climate near the coast: cool summers, damp windy winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      55
+    ],
+    "budget_hotel": [
+      90,
+      150
+    ],
+    "mid_hotel": [
+      150,
+      240
+    ],
+    "daily_budget": 70,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 3.75 per person per night in hotels, B&Bs, hostels and holiday rentals. The city plans to raise it to EUR 5 in 2028, and day visitors arriving by cruise ship will pay EUR 5 each from 2027.",
+      "verification": "verified",
+      "sources": [
+        "https://www.vrt.be/vrtnws/nl/2025/11/18/geen-belastingverhoging-voor-de-bruggeling-wel-nieuwe-taksen-vo/",
+        "https://www.brusselstimes.com/1495287/a-tourist-tax-for-a-tourist-trap-bruges-to-tighten-charges-on-visitors"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; the main risks are pickpockets in summer crowds and cyclists on narrow streets.",
+    "pickpocket_hotspots": [
+      "Markt and Burg in summer",
+      "Canal-boat jetties",
+      "Brugge station"
+    ],
+    "scams": [
+      "Tourist-menu restaurants on the Markt charging high prices for average food",
+      "Pricey horse-carriage rides; agree the price first"
+    ],
+    "areas_caution_night": [
+      "Unlit canal edges after drinking"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted; small cash for fries stands and markets.",
+    "tap_water": "Safe; ask for it, as restaurants usually sell bottled water.",
+    "plug": "Type E",
+    "closures": "City museums close on Mondays; many shops close on Sundays outside the tourist center.",
+    "lgbtq": "Friendly; a small scene.",
+    "accessibility": "Flat but cobbled everywhere, with narrow sidewalks; boats and towers are not accessible."
+  },
+  "etiquette": [
+    "Don't block bridges and narrow lanes for photos",
+    "Keep quiet in the Begijnhof, a place of silence",
+    "Each Belgian beer has its own glass; sip, don't chug"
+  ],
+  "rules_and_fines_2026": [
+    "If you sleep in a private home rather than a hotel, hostel or Airbnb, declare your presence to the commune within three working days",
+    "Riding De Lijn without a valid ticket risks a fine of EUR 50-400",
+    "Cannabis possession can bring an on-the-spot fine of up to EUR 150"
+  ],
+  "whats_new_2026": [
+    "VAT on hotel rooms rose from 6% to 12% on 1 March 2026",
+    "Cruise passengers visiting for the day will pay a EUR 5 city tax from 1 January 2027; coach-tour groups from 1 January 2028",
+    "Overnight tourist tax to rise from EUR 3.75 to EUR 5 per person in 2028"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "canals",
+      "medieval",
+      "beer",
+      "art",
+      "romantic"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Apr",
+      "May",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Stay one night to see it empty in the evening and early morning; otherwise do it as a day trip from Ghent or Brussels. Penalize July-August crowds; boost December for markets."
+  },
+  "sources": [
+    {
+      "label": "VRT NWS: Bruges budget 2026, new tourist taxes",
+      "url": "https://www.vrt.be/vrtnws/nl/2025/11/18/geen-belastingverhoging-voor-de-bruggeling-wel-nieuwe-taksen-vo/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brussels Times: Bruges tourist tax",
+      "url": "https://www.brusselstimes.com/1495287/a-tourist-tax-for-a-tourist-trap-bruges-to-tighten-charges-on-visitors",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "De Lijn tickets",
+      "url": "https://www.delijn.be/en/content/tickets/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Flibco: Charleroi Airport to Brussels shuttle",
+      "url": "https://www.flibco.com/en/shuttle/bus-brussels-charleroi-airport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brussels Times: how public transport works in Belgium",
+      "url": "https://www.brusselstimes.com/1733805/how-public-transport-works-in-belgium",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BDO: Belgian hotel VAT 12% from 1 March 2026",
+      "url": "https://www.bdo.be/en-gb/insights/news-alerts/2026/the-vat-rate-for-hotels-and-campsites-has-increased-to-12-as-of-the-1st-of-march-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Belgian embassy: short stays and declaration of presence",
+      "url": "https://hongkongmacau.diplomatie.belgium.be/en/travel-belgium/visa-belgium",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brussels Times: instant drug possession fines",
+      "url": "https://www.brusselstimes.com/belgium/633815/instant-fines-for-drug-possession-in-belgium-e1000-for-mdma",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Edible Reading: Bruges city guide 2026",
+      "url": "https://ediblereading.com/2026/07/17/city-guide-bruges-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "De Garre (official site)",
+      "url": "https://www.degarre.be/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: VRT gives EUR 3.75, Brussels Times (March 2025) EUR 4; the gap is probably VAT; confirm the rate, VAT treatment and the under-18 exemption with the city",
+      "SNCB fare Brussels Airport to Brugge, including the airport supplement",
+      "Belfry, Groeningemuseum, Church of Our Lady museum and boat tour prices",
+      "Musea Brugge youth ticket ages",
+      "Market days",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

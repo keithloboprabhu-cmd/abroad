@@ -1,0 +1,529 @@
+{
+  "id": "ghent",
+  "name": "Ghent",
+  "country_code": "BE",
+  "region": "Western Europe",
+  "lat": 51.0543,
+  "lng": 3.7174,
+  "timezone": "Europe/Brussels",
+  "currency": "EUR",
+  "languages": [
+    "Dutch (Flemish)",
+    "English widely spoken"
+  ],
+  "tagline": "Bruges' medieval looks with a real student city attached: a castle in the middle of town, the Ghent Altarpiece and bars that stay full past midnight.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Ghent University (UGent)",
+      "HOGENT University of Applied Sciences and Arts",
+      "Artevelde University of Applied Sciences"
+    ],
+    "note": "Ghent University is one of Belgium's largest and a major Erasmus host, with a growing number of English-taught courses."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BRU",
+        "name": "Brussels Airport",
+        "km_to_center": 65
+      },
+      {
+        "iata": "CRL",
+        "name": "Brussels South Charleroi (Ryanair and Wizz Air)",
+        "km_to_center": 105
+      }
+    ],
+    "main_rail_stations": [
+      "Gent-Sint-Pieters (main station, tram 1 or 2 to the center)",
+      "Gent-Dampoort (east side, closer to the Patershol)"
+    ],
+    "intercity_bus": "FlixBus stops at Gent-Sint-Pieters (Koningin Maria Hendrikaplein side)."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BRU",
+      "mode": "train",
+      "route": "SNCB train from the airport station, direct or via Brussels",
+      "to": "Gent-Sint-Pieters",
+      "minutes": 55,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The Brussels Airport rail supplement is added to the fare. Buy in the SNCB app or at a machine (EUR 9 extra on board). From Sint-Pieters, tram 1 runs to the Korenmarkt in about 15 minutes.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "CRL",
+      "mode": "shuttle bus + train",
+      "route": "Flibco shuttle to Brussels-Midi, then train to Gent-Sint-Pieters",
+      "to": "Gent-Sint-Pieters",
+      "minutes": 105,
+      "price": 14.99,
+      "currency": "EUR",
+      "notes": "EUR 14.99 is the shuttle's online starting price only; add the train from Brussels-Midi (about 35 minutes).",
+      "verification": "verified",
+      "source": "https://www.flibco.com/en/shuttle/bus-brussels-charleroi-airport"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The car-free center is walkable; De Lijn trams 1, 2 and 4 link the stations with the Korenmarkt. Ghent is a bike city.",
+    "tickets": [
+      {
+        "name": "De Lijn single ticket (tram and bus, all of Flanders)",
+        "price": 3,
+        "currency": "EUR",
+        "notes": "10-journey ticket EUR 22. Buy in the De Lijn app or at stop machines.",
+        "verification": "verified",
+        "source": "https://www.delijn.be/en/content/tickets/"
+      },
+      {
+        "name": "De Lijn day ticket (24 hours)",
+        "price": 9,
+        "currency": "EUR",
+        "notes": "Ages 12 and up; trams and buses across Flanders.",
+        "verification": "verified",
+        "source": "https://www.delijn.be/en/content/tickets/"
+      }
+    ],
+    "passes": [
+      "CityCard Gent: museums, monuments, boat trip and transit for 48 or 72 hours",
+      "De Lijn 10-journey ticket (EUR 22)",
+      "SNCB under-26 youth fares for trips to Bruges and Brussels"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "De Lijn",
+      "SNCB",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Local taxis by phone or at ranks (Uber barely operates outside Brussels)"
+    ],
+    "bikes_scooters": "One of Belgium's most cycle-friendly cities: the center is closed to through traffic. Semester students lease from Studentenmobiliteit or buy second-hand; bike theft is common, so lock well. Shared e-bikes are available.",
+    "night_transport": "Trams run until around midnight; some De Lijn night buses at weekends. Trains to Brussels and Bruges run until around midnight."
+  },
+  "neighborhoods": [
+    {
+      "name": "Center (Korenmarkt, Graslei, Gravensteen)",
+      "vibe": "Canals, towers and terraces",
+      "stay_here_if": "You want the sights on your doorstep"
+    },
+    {
+      "name": "Patershol",
+      "vibe": "Medieval lanes behind the castle packed with restaurants",
+      "stay_here_if": "You want atmosphere and good food"
+    },
+    {
+      "name": "Overpoort and Sint-Pietersnieuwstraat",
+      "vibe": "The student quarter by UGent's main buildings, cheap food and bars",
+      "stay_here_if": "You study at UGent or want the student scene"
+    },
+    {
+      "name": "Kunstenkwartier and Citadelpark",
+      "vibe": "Museums, park and big old houses near Sint-Pieters station",
+      "stay_here_if": "You want calm and easy trains"
+    },
+    {
+      "name": "Dampoort and Oude Beestenmarkt",
+      "vibe": "Local, multicultural and cheaper on the east side",
+      "stay_here_if": "You want value and a neighbourhood feel"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Gravensteen (Castle of the Counts)",
+      "category": "history",
+      "why": "Moated 12th-century castle right in the city center, with a rooftop view",
+      "price_note": "Paid; reduced for ages 19-25, free for under-19s",
+      "booking": "recommended"
+    },
+    {
+      "name": "St Bavo's Cathedral and the Ghent Altarpiece",
+      "category": "museum",
+      "why": "The Van Eyck brothers' Adoration of the Mystic Lamb, with an augmented-reality visitor centre",
+      "price_note": "Cathedral free; paid timed tickets for the Altarpiece",
+      "booking": "recommended"
+    },
+    {
+      "name": "Graslei and Korenlei",
+      "category": "neighborhood",
+      "why": "Guildhouse quays facing each other across the Leie; the city's living room",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Sit on the quay edge with a drink at sunset like the locals"
+    },
+    {
+      "name": "St Michael's Bridge",
+      "category": "viewpoint",
+      "why": "The view of Ghent's three towers in a row",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Belfry of Ghent",
+      "category": "viewpoint",
+      "why": "UNESCO-listed 14th-century bell tower with a lift to the top",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "MSK (Museum of Fine Arts)",
+      "category": "museum",
+      "why": "Flemish masters from Bosch to Ensor in Citadelpark",
+      "price_note": "Paid; reduced for ages 19-25",
+      "booking": "none"
+    },
+    {
+      "name": "S.M.A.K.",
+      "category": "museum",
+      "why": "Contemporary art museum opposite the MSK",
+      "price_note": "Paid; reduced for ages 19-25",
+      "booking": "none"
+    },
+    {
+      "name": "STAM (Ghent City Museum)",
+      "category": "museum",
+      "why": "The city's story in a former abbey, with a giant aerial photo floor",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Werregarenstraat (graffiti street)",
+      "category": "unique",
+      "why": "Alley where street art is legal and changes constantly",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Vrijdagmarkt and Patershol",
+      "category": "neighborhood",
+      "why": "Big market square and the old leather-workers' lanes behind it",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Evenings on the Graslei quays",
+    "St Michael's Bridge and the three-towers view",
+    "Werregarenstraat graffiti alley",
+    "Citadelpark and the Blaarmeersen lake (swimming in summer)",
+    "Free entry to St Bavo's Cathedral (the Altarpiece is extra)"
+  ],
+  "student_discounts": [
+    "Reduced museum tickets for ages 19-25 at city museums",
+    "CityCard Gent bundles museums, a boat trip and transit",
+    "SNCB under-26 discounts on train tickets and 10-journey passes",
+    "UGent student restaurants (resto's) serve cheap meals"
+  ],
+  "hidden_gems": [
+    "The Book Tower (Boekentoren), Henry van de Velde's university library",
+    "Dr Guislain Museum of psychiatry and outsider art",
+    "Klein Begijnhof (small beguinage)",
+    "Prinsenhof, Charles V's birthplace district",
+    "Sint-Jacobs flea market at weekends"
+  ],
+  "day_trips": [
+    {
+      "name": "Bruges",
+      "minutes": 25,
+      "mode": "train",
+      "why": "Canals and belfry; go early to beat the crowds"
+    },
+    {
+      "name": "Brussels",
+      "minutes": 35,
+      "mode": "train",
+      "why": "Grand-Place, museums and nightlife"
+    },
+    {
+      "name": "Antwerp",
+      "minutes": 50,
+      "mode": "train",
+      "why": "Station, cathedral, Rubens House and fashion"
+    },
+    {
+      "name": "Ypres (Ieper)",
+      "minutes": 70,
+      "mode": "train",
+      "why": "WWI history and the Menin Gate's nightly Last Post"
+    },
+    {
+      "name": "Ostend",
+      "minutes": 40,
+      "mode": "train",
+      "why": "Beach, seafood and the coastal tram"
+    },
+    {
+      "name": "Oudenaarde",
+      "minutes": 25,
+      "mode": "train",
+      "why": "Tour of Flanders museum and cobbled climbs for cyclists"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "brussels",
+    "bruges",
+    "amsterdam",
+    "paris",
+    "london",
+    "rotterdam",
+    "maastricht"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Gentse waterzooi (creamy chicken or fish stew)",
+      "Cuberdons ('neuzekes'), purple cone-shaped raspberry sweets",
+      "Tierenteyn mustard",
+      "Stoverij (beef stew) with fries",
+      "Belgian beers, including Gruut, brewed in the city",
+      "Vegetarian food: Ghent has long promoted a weekly Veggie Thursday"
+    ],
+    "cheap_eats": [
+      "UGent student restaurants and Overpoort snack bars",
+      "Frietkots",
+      "Turkish pizza and grill houses around Sleepstraat and Dampoort",
+      "Supermarkets for picnics on the Graslei"
+    ],
+    "coffee": [
+      "Specialty cafes around the Korenmarkt and Sint-Pietersnieuwstraat"
+    ],
+    "markets": [
+      "Vrijdagmarkt (Friday morning and Saturday afternoon)",
+      "Kouter flower market (Sunday mornings)",
+      "Sint-Jacobs flea market (Friday to Sunday)",
+      "Christmas market around St Bavo's (December)"
+    ],
+    "typical_prices": {
+      "coffee": 3,
+      "beer": 4,
+      "cheap_meal": 12,
+      "sit_down_meal": 27,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Overpoort",
+        "vibe": "Student strip of cheap bars and small clubs, busiest Monday to Thursday in term"
+      },
+      {
+        "name": "Vlasmarkt",
+        "vibe": "Late-night bars and live music"
+      },
+      {
+        "name": "Graslei, Korenlei and Vrijdagmarkt",
+        "vibe": "Terraces and beer cafes"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Charlatan",
+        "type": "music venue and club",
+        "note": "Long-running Vlasmarkt venue with concerts and DJ nights on its 2026 calendar"
+      },
+      {
+        "name": "Dulle Griet",
+        "type": "beer cafe",
+        "note": "Vrijdagmarkt cafe with hundreds of beers; order a Max and leave a shoe as deposit"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to 2-3am; Overpoort and Vlasmarkt later at weekends and in term time.",
+    "dress_code_note": "Casual.",
+    "student_nights": "The Overpoort is student central from Monday to Thursday in term; many Belgian students go home at weekends, so Thursday is the big night."
+  },
+  "cannabis": {
+    "status": "illegal (small personal amounts are the lowest prosecution priority)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 for beer and wine; 18 for spirits",
+    "public_drinking": "Generally tolerated; glass and drinking rules tighten during the Gentse Feesten and in parts of the student quarter.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Ghent Light Festival (held every few years)"
+    ],
+    "Jul": [
+      "Gentse Feesten, ten days of free street music and theatre (mid to late July)"
+    ],
+    "Oct": [
+      "Film Fest Gent"
+    ],
+    "Dec": [
+      "Christmas market and ice rink around St Bavo's and the Korenmarkt"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul",
+        "why": "Gentse Feesten: amazing atmosphere but beds sell out and the center is packed"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Grey and wet; short days"
+      }
+    ],
+    "weather_summary": "Mild maritime climate: cool summers, damp winters, rain in every season."
+  },
+  "costs": {
+    "hostel_bed": [
+      28,
+      50
+    ],
+    "budget_hotel": [
+      80,
+      140
+    ],
+    "mid_hotel": [
+      130,
+      210
+    ],
+    "daily_budget": 60,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night for guests 18 and over (2026-2028 rates incl. VAT): hostels and campsites EUR 2.20; B&Bs and hotels EUR 4.40; holiday rentals EUR 4.40 if the host lives in Ghent, otherwise EUR 7.40.",
+      "verification": "verified",
+      "source": "https://stad.gent/nl/over-gent-stadsbestuur/stadsbelastingen/belasting-verstrekken-logies"
+    }
+  },
+  "safety": {
+    "overall": "Safe; bike theft is the main crime students meet.",
+    "pickpocket_hotspots": [
+      "Korenmarkt and Graslei crowds",
+      "Gent-Sint-Pieters station",
+      "Gentse Feesten crowds"
+    ],
+    "scams": [
+      "Stolen bikes sold cheaply (buying one is a crime)",
+      "Distraction thefts at busy terraces"
+    ],
+    "areas_caution_night": [
+      "Overpoort late at night (drunk crowds, fights are not unknown)",
+      "Unrailed quay edges after drinking"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted; small cash for frietkots and markets.",
+    "tap_water": "Safe; ask for it in restaurants.",
+    "plug": "Type E",
+    "closures": "Many museums close on Mondays (the Gravensteen opens daily); some shops close on Sundays.",
+    "lgbtq": "Very friendly, with an active student scene.",
+    "accessibility": "Cobbled but flat; the car-free center helps; some trams have steps."
+  },
+  "etiquette": [
+    "Never walk in bike lanes; cyclists have priority on many central streets",
+    "Each Belgian beer comes in its own glass",
+    "Ghent is Dutch-speaking: try 'dank u' rather than French"
+  ],
+  "rules_and_fines_2026": [
+    "If you sleep in a private home rather than a hotel, hostel or Airbnb, declare your presence to the commune within three working days",
+    "Riding De Lijn without a valid ticket risks a fine of EUR 50-400",
+    "Cannabis possession can bring an on-the-spot fine of up to EUR 150"
+  ],
+  "whats_new_2026": [
+    "New tourist tax grid for 2026-2028: EUR 2.20 hostels, EUR 4.40 hotels and B&Bs, EUR 7.40 holiday rentals with non-resident hosts (per person per night, incl. VAT)",
+    "VAT on hotel rooms rose from 6% to 12% on 1 March 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "student-city",
+      "medieval",
+      "beer",
+      "art",
+      "festivals"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Cheaper and livelier base than Bruges, 25 minutes away, with Brussels and Antwerp under an hour. Boost July for the Gentse Feesten if the traveller wants a party; penalize it for a quiet trip."
+  },
+  "sources": [
+    {
+      "label": "Stad Gent: tax on tourist accommodation 2026-2031",
+      "url": "https://stad.gent/nl/over-gent-stadsbestuur/stadsbelastingen/belasting-verstrekken-logies",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "De Lijn tickets",
+      "url": "https://www.delijn.be/en/content/tickets/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Flibco: Charleroi Airport to Brussels shuttle",
+      "url": "https://www.flibco.com/en/shuttle/bus-brussels-charleroi-airport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brussels Times: how public transport works in Belgium",
+      "url": "https://www.brusselstimes.com/1733805/how-public-transport-works-in-belgium",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BDO: Belgian hotel VAT 12% from 1 March 2026",
+      "url": "https://www.bdo.be/en-gb/insights/news-alerts/2026/the-vat-rate-for-hotels-and-campsites-has-increased-to-12-as-of-the-1st-of-march-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Belgian embassy: short stays and declaration of presence",
+      "url": "https://hongkongmacau.diplomatie.belgium.be/en/travel-belgium/visa-belgium",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brussels Times: instant drug possession fines",
+      "url": "https://www.brusselstimes.com/belgium/633815/instant-fines-for-drug-possession-in-belgium-e1000-for-mdma",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Gent: De Dulle Griet",
+      "url": "https://visit.gent.be/en/eat-drink/de-dulle-griet",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Charlatan listings (Songkick)",
+      "url": "https://songkick.com/venues/582451-charlatan",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "SNCB fare Brussels Airport to Gent-Sint-Pieters, including the airport supplement",
+      "Gravensteen, Ghent Altarpiece, Belfry, MSK and S.M.A.K. prices and youth ages",
+      "CityCard Gent prices",
+      "Market days",
+      "Next Ghent Light Festival edition",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "id": "utrecht",
+  "name": "Utrecht",
+  "country_code": "NL",
+  "region": "Western Europe",
+  "lat": 52.0907,
+  "lng": 5.1214,
+  "timezone": "Europe/Amsterdam",
+  "currency": "EUR",
+  "languages": [
+    "Dutch",
+    "English widely spoken"
+  ],
+  "tagline": "A medieval university town with two-level canals, the Dom Tower and the country's main rail hub: Amsterdam's charm at half the crowds.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Utrecht University (UU), including University College Utrecht",
+      "HU University of Applied Sciences Utrecht",
+      "Utrecht School of the Arts (HKU)"
+    ],
+    "note": "Utrecht University is the largest in the country and runs a big English-taught exchange program; many students live and study at the Utrecht Science Park east of the center."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "AMS",
+        "name": "Amsterdam Schiphol (main hub)",
+        "km_to_center": 40
+      },
+      {
+        "iata": "EIN",
+        "name": "Eindhoven (budget airlines; closed 1 February to 18 July 2027)",
+        "km_to_center": 90
+      },
+      {
+        "iata": "RTM",
+        "name": "Rotterdam The Hague Airport",
+        "km_to_center": 60
+      }
+    ],
+    "main_rail_stations": [
+      "Utrecht Centraal (the busiest station in the Netherlands; ICE to Cologne and Frankfurt)"
+    ],
+    "intercity_bus": "FlixBus and other coaches stop at Utrecht Centraal (Jaarbeurs side)."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "AMS",
+      "mode": "train",
+      "route": "NS Intercity, direct",
+      "to": "Utrecht Centraal",
+      "minutes": 30,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Several direct trains an hour, including through the night. Tap a contactless card at the gates; a single-use paper ticket costs extra. Check the fare in the NS app.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "EIN",
+      "mode": "bus + train",
+      "route": "Bus 400 or 401 to Eindhoven Centraal, then direct Intercity to Utrecht",
+      "to": "Utrecht Centraal",
+      "minutes": 75,
+      "price": 5.15,
+      "currency": "EUR",
+      "notes": "EUR 5.15 is the Eindhoven Airport bus ticket only (valid on lines 20, 400 and 401); add the train fare. Eindhoven Airport has no flights from 1 February to 18 July 2027.",
+      "verification": "verified",
+      "sources": [
+        "https://www.breng.nl/en/shop/e-tickets/eindhoven-airport-express-single-trip",
+        "https://eindhovenairport.nl/en/runway-closure-passengers"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The old center is compact and best on foot or by bike. U-OV buses and trams (to the Science Park and Nieuwegein) leave from Utrecht Centraal; tap a contactless card in and out.",
+    "tickets": [
+      {
+        "name": "U-OV Max Day: daily cap on bus and tram with contactless",
+        "price": 10,
+        "currency": "EUR",
+        "notes": "Tap in and out with the same bank card or phone and you never pay more than EUR 10 a day on U-OV buses and trams (EUR 6.50 for ages 12-18 after registering). Not valid on night buses. Single trips are charged per distance below the cap.",
+        "verification": "verified",
+        "source": "https://www.u-ov.nl/en/tickets/uov-max"
+      },
+      {
+        "name": "U-OV Max Month: monthly cap",
+        "price": 100,
+        "currency": "EUR",
+        "notes": "Switch it on once (free); after EUR 100 in a calendar month, the rest of the month's U-OV bus and tram trips are free.",
+        "verification": "verified",
+        "source": "https://www.u-ov.nl/en/tickets/uov-max"
+      }
+    ],
+    "passes": [
+      "U-OV Max Day and Month caps (contactless)",
+      "NS off-peak discount subscriptions for frequent train trips",
+      "OV-fiets bike hire at the station (EUR 4.80 per day in 2026, EUR 4.95 from 2027)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "U-OV",
+      "9292",
+      "NS",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt"
+    ],
+    "bikes_scooters": "Get a bike: Utrecht is one of the most bike-dense cities in the world. Semester students usually lease (Swapfiets, Student Mobility) or buy second-hand; use two good locks and park in the station's huge bike garages, because bikes left outside racks get removed.",
+    "night_transport": "U-OV night buses run on Friday and Saturday nights; trains to Amsterdam and Schiphol run all night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Binnenstad (old center)",
+      "vibe": "Oudegracht wharves, Dom Tower, cafes and bars",
+      "stay_here_if": "You want everything within a short walk"
+    },
+    {
+      "name": "Wittevrouwen",
+      "vibe": "Student-heavy streets of small houses, cafes, close to the center",
+      "stay_here_if": "You want a local student neighbourhood"
+    },
+    {
+      "name": "Lombok",
+      "vibe": "Multicultural streets, Kanaalstraat food shops and bakeries",
+      "stay_here_if": "You want cheap eats and a lively local feel"
+    },
+    {
+      "name": "Museumkwartier",
+      "vibe": "Quiet canals, Centraal Museum, Lepelenburg park",
+      "stay_here_if": "You want calm and close to museums"
+    },
+    {
+      "name": "Utrecht Science Park (De Uithof) and Oost",
+      "vibe": "University campus, student housing and the Botanic Gardens",
+      "stay_here_if": "Your classes are at the Science Park"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Dom Tower",
+      "category": "viewpoint",
+      "why": "The tallest church tower in the Netherlands; climb with a guide for the whole Randstad view",
+      "price_note": "EUR 13.50 adults, EUR 8.50 students; guided tours only, timed tickets, no bags (free lockers)",
+      "booking": "required",
+      "student_tip": "Book online a few days ahead for weekends; late arrivals lose their slot",
+      "verification": "verified",
+      "source": "https://www.domtoren.nl/en/plan-your-visit"
+    },
+    {
+      "name": "Oudegracht wharves",
+      "category": "neighborhood",
+      "why": "Two-level canal with cellars turned into waterside cafes",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Rietveld Schröder House",
+      "category": "culture",
+      "why": "UNESCO-listed De Stijl house by Gerrit Rietveld",
+      "price_note": "Paid; small timed groups, run by the Centraal Museum",
+      "booking": "required"
+    },
+    {
+      "name": "Centraal Museum",
+      "category": "museum",
+      "why": "Old masters, Rietveld furniture and Dutch design",
+      "price_note": "Paid; Museumkaart accepted",
+      "booking": "none"
+    },
+    {
+      "name": "Miffy Museum (Nijntje Museum)",
+      "category": "museum",
+      "why": "Dick Bruna's rabbit was born in Utrecht",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Museum Speelklok",
+      "category": "museum",
+      "why": "Barrel organs and music boxes demonstrated live in a medieval church",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Railway Museum (Spoorwegmuseum)",
+      "category": "museum",
+      "why": "The national railway museum in an old station",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Domplein and DOMunder",
+      "category": "history",
+      "why": "Square where the cathedral nave collapsed in 1674; tours of the Roman fort remains below",
+      "price_note": "Square free; DOMunder tour paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Utrecht University Botanic Gardens",
+      "category": "outdoors",
+      "why": "Rock garden and greenhouses in an old fort at the Science Park",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Stationsplein bike garage",
+      "category": "unique",
+      "why": "The world's largest bicycle parking garage, under the station square",
+      "price_note": "Free for the first 24 hours",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walk or cycle the Oudegracht and the singel canal ring",
+    "Pandhof cloister garden of the Dom church",
+    "Wilhelminapark and the Griftpark",
+    "Trajectum Lumen light-art route along the canals after dark",
+    "Saturday market at the Vredenburg"
+  ],
+  "student_discounts": [
+    "Student price for the Dom Tower climb (EUR 8.50)",
+    "Museumkaart (Dutch museum card) pays off after a few visits on a semester stay",
+    "Student and CJP discounts at TivoliVredenburg and most theatres"
+  ],
+  "hidden_gems": [
+    "The Pandhof cloister garden",
+    "Kanaalstraat food street in Lombok",
+    "Fort Rhijnauwen and the Amelisweerd woods by bike",
+    "Werfkelders (canal cellars) at water level",
+    "Castle De Haar a short ride west"
+  ],
+  "day_trips": [
+    {
+      "name": "Amsterdam",
+      "minutes": 27,
+      "mode": "train",
+      "why": "Canals and museums without paying Amsterdam hotel prices"
+    },
+    {
+      "name": "Castle De Haar",
+      "minutes": 40,
+      "mode": "bus or bike",
+      "why": "The largest castle in the Netherlands, neo-Gothic with formal gardens"
+    },
+    {
+      "name": "Gouda",
+      "minutes": 20,
+      "mode": "train",
+      "why": "Cheese market and stroopwafels"
+    },
+    {
+      "name": "Rotterdam",
+      "minutes": 40,
+      "mode": "train",
+      "why": "Modern architecture and the Markthal"
+    },
+    {
+      "name": "Amersfoort",
+      "minutes": 15,
+      "mode": "train",
+      "why": "Medieval walled town and the Mondriaan House"
+    },
+    {
+      "name": "Hoge Veluwe National Park and Kröller-Müller Museum",
+      "minutes": 75,
+      "mode": "train + bus",
+      "why": "Free white bikes in the park and a huge Van Gogh collection"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "amsterdam",
+    "rotterdam",
+    "maastricht",
+    "brussels",
+    "bruges",
+    "ghent",
+    "cologne",
+    "paris"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Fresh stroopwafels from a market stall",
+      "Bitterballen and a local beer on a wharf terrace",
+      "Dutch apple pie",
+      "Kibbeling (fried fish bites) from a fish stand",
+      "Moroccan and Turkish breads and sweets on Kanaalstraat"
+    ],
+    "cheap_eats": [
+      "Kanaalstraat shawarma, falafel and bakeries",
+      "University canteens at the Science Park",
+      "Fries with mayo from a snackbar",
+      "Albert Heijn and Jumbo supermarket meals"
+    ],
+    "coffee": [
+      "Specialty cafes around the Neude and Twijnstraat"
+    ],
+    "markets": [
+      "Vredenburg market (Wednesdays and Saturdays)",
+      "Breedstraat cloth market (Saturdays)",
+      "Janskerkhof flower market (Saturdays)"
+    ],
+    "typical_prices": {
+      "coffee": 3.5,
+      "beer": 5.5,
+      "cheap_meal": 13,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Neude and Janskerkhof",
+        "vibe": "Student bars and terraces"
+      },
+      {
+        "name": "Oudegracht and Ledig Erf",
+        "vibe": "Canal-side terraces and brown cafes"
+      },
+      {
+        "name": "Vredenburg",
+        "vibe": "Concerts and club nights at TivoliVredenburg"
+      }
+    ],
+    "venues": [
+      {
+        "name": "TivoliVredenburg",
+        "type": "music venue",
+        "note": "Five-hall concert complex next to Hoog Catharijne with hundreds of shows a year and club nights"
+      },
+      {
+        "name": "Belgisch Biercafé Olivier",
+        "type": "beer cafe",
+        "note": "Belgian beer cafe inside a former hidden church on Achter Clarenburg; open daily, to 1am Thursday to Saturday"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to 1-3am; clubs to 4-5am on weekends.",
+    "dress_code_note": "Casual.",
+    "student_nights": "Student associations and ESN Utrecht run term-time parties; Thursday is the main student night out."
+  },
+  "cannabis": {
+    "status": "tolerated in licensed coffeeshops",
+    "summary": "Utrecht allows at most 20 coffeeshops under the national toleration rules: adults 18+ with ID, at most 5 g per sale, no alcohol, no hard drugs, no advertising. Sales are tolerated, not legal, and the city has no residents-only rule as of this research, so visitors can buy. Use inside the shop or at home, never buy from street dealers, and never cycle or drive after using.",
+    "verification": "verified",
+    "sources": [
+      "https://www.utrecht.nl/wonen-en-leven/veiligheid/softdrugs-en-coffeeshops",
+      "https://www.government.nl/topics/drugs/toleration-policy-regarding-soft-drugs-and-coffee-shops"
+    ]
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in parts of the center and some parks; fines apply.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "King's Day (27 April) street markets and parties"
+    ],
+    "Aug": [
+      "Festival Oude Muziek (early music, late August to early September)"
+    ],
+    "Sep": [
+      "Netherlands Film Festival (late September to early October)"
+    ],
+    "Nov": [
+      "Le Guess Who? music festival"
+    ],
+    "Dec": [
+      "Christmas markets and the Sinterklaas season"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Grey, wet and dark by 5pm"
+      },
+      {
+        "month": "27 April",
+        "why": "King's Day: packed trains and center"
+      }
+    ],
+    "weather_summary": "Mild maritime climate: cool summers, damp winters, rain year-round."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      60
+    ],
+    "budget_hotel": [
+      100,
+      160
+    ],
+    "mid_hotel": [
+      150,
+      240
+    ],
+    "daily_budget": 70,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "10% of the room price for all paid overnight stays in 2026 (hotels, B&Bs, campsites, guesthouses and holiday rentals).",
+      "verification": "verified",
+      "sources": [
+        "https://bghu.nl/Alles-over/Belastingen/Tarieven-2026/Utrecht-2026",
+        "https://www.utrecht.nl/wonen-en-leven/gemeentebelasting"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; bike theft is the main crime students meet.",
+    "pickpocket_hotspots": [
+      "Utrecht Centraal and Hoog Catharijne mall",
+      "Vredenburg market",
+      "Busy trains to Amsterdam"
+    ],
+    "scams": [
+      "Stolen bikes sold cheaply online or on the street (buying one is a crime)",
+      "Street dealers selling fake drugs"
+    ],
+    "areas_caution_night": [
+      "Unrailed canal wharves after drinking (falls into the water)"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards everywhere; many cafes are card-only.",
+    "tap_water": "Excellent.",
+    "plug": "Type C/F",
+    "closures": "Shops open later on Sundays; some museums close on Mondays.",
+    "lgbtq": "Very friendly.",
+    "accessibility": "Flat, but cobbled wharves reached by steep steps; the new station area is step-free."
+  },
+  "etiquette": [
+    "Never walk in bike lanes; ring-ring means move",
+    "Use two locks and park bikes only in racks or garages",
+    "Keep noise down on residential canals at night"
+  ],
+  "rules_and_fines_2026": [
+    "Bikes parked outside racks around the station are removed and must be collected for a fee",
+    "Coffeeshops sell only to adults 18+ with ID and no more than 5 g per sale",
+    "U-OV Max caps do not apply on night buses"
+  ],
+  "whats_new_2026": [
+    "Tourist tax is 10% of the room price in 2026, on top of the 21% hotel VAT introduced on 1 January 2026",
+    "U-OV Max caps bus and tram spending at EUR 10 a day and EUR 100 a month with contactless",
+    "NS announced fares rising 4.7% on average from January 2027; a late-November 2026 report says the government agreed a fare freeze until end-May 2027, so check",
+    "Eindhoven Airport closes to flights from 1 February to 18 July 2027"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "canals",
+      "biking",
+      "student-city",
+      "museums",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "The rail hub of the Netherlands: almost every Dutch city is a direct train away, and it is a calmer base than Amsterdam. Works as a day trip from Amsterdam if beds are scarce."
+  },
+  "sources": [
+    {
+      "label": "U-OV Max fare caps",
+      "url": "https://www.u-ov.nl/en/tickets/uov-max",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BghU: Utrecht tax rates 2026",
+      "url": "https://bghu.nl/Alles-over/Belastingen/Tarieven-2026/Utrecht-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Gemeente Utrecht: municipal taxes",
+      "url": "https://www.utrecht.nl/wonen-en-leven/gemeentebelasting",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Gemeente Utrecht: soft drugs and coffeeshops",
+      "url": "https://www.utrecht.nl/wonen-en-leven/veiligheid/softdrugs-en-coffeeshops",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Government of the Netherlands: coffee shop toleration policy",
+      "url": "https://www.government.nl/topics/drugs/toleration-policy-regarding-soft-drugs-and-coffee-shops",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dom Tower: plan your visit",
+      "url": "https://www.domtoren.nl/en/plan-your-visit",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Eindhoven Airport bus ticket (Hermes/Breng)",
+      "url": "https://www.breng.nl/en/shop/e-tickets/eindhoven-airport-express-single-trip",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Eindhoven Airport runway closure 2027",
+      "url": "https://eindhovenairport.nl/en/runway-closure-passengers",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NL Times: NS fares up 4.7% from January 2027",
+      "url": "https://nltimes.nl/2026/10/20/dutch-rail-operator-ns-raise-ticket-prices-47-starting-january-2027",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Utrecht University: bikes and getting around",
+      "url": "https://www.uu.nl/en/education/welcome-to-utrecht/when-you-arrive/getting-here-around/getting-to-utrecht",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "TivoliVredenburg listings (Songkick)",
+      "url": "https://www.songkick.com/venues/2360344-tivolivredenburg",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Café Olivier Utrecht (official site)",
+      "url": "https://www.cafe-olivier.be/en/utrecht/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "NS fare Schiphol to Utrecht Centraal and whether the 2027 rise or the reported fare freeze applies",
+      "U-OV per-km fare and night bus price",
+      "Utrecht tourist tax rate for 2027 (the new coalition plans a rise)",
+      "Bike-removal fee near the station",
+      "Public drinking zones",
+      "Rietveld Schröder House, Centraal Museum and Railway Museum prices",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}
