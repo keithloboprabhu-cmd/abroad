@@ -1,0 +1,628 @@
+{
+  "id": "turin",
+  "name": "Turin",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 45.0703,
+  "lng": 7.6869,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian"
+  ],
+  "tagline": "Arcaded boulevards, the best Egyptian museum outside Cairo, chocolate, vermouth and aperitivo, with the Alps at the end of every street and prices well below Milan's.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Università degli Studi di Torino",
+      "Politecnico di Torino",
+      "USAC Torino",
+      "IAAD (design)"
+    ],
+    "note": "A real university city with about 100,000 students but few US programs; cheaper and far less touristy than Milan, one hour away."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "TRN",
+        "name": "Turin Caselle (Sandro Pertini)",
+        "km_to_center": 16
+      },
+      {
+        "iata": "MXP",
+        "name": "Milan Malpensa (long-haul alternative with direct coaches to Turin)",
+        "km_to_center": 130
+      }
+    ],
+    "main_rail_stations": [
+      "Torino Porta Nuova (terminus in the center)",
+      "Torino Porta Susa (high-speed through station, airport trains, metro)"
+    ],
+    "intercity_bus": "FlixBus and Itabus from the bus terminal at Corso Vittorio Emanuele II 131 and from Porta Susa"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "TRN",
+      "mode": "train",
+      "route": "SFM suburban trains (lines SFM4, SFM6, SFM7)",
+      "to": "Torino Porta Susa (some continue to Lingotto)",
+      "minutes": 30,
+      "price": 3.7,
+      "currency": "EUR",
+      "notes": "Every 30 minutes on weekdays, less often at weekends; from the airport about 6:00am to 10:30pm. GTT also sells an integrated ticket for about EUR 4.50 that adds the metro, tram and bus. The station is a covered walk from the terminal.",
+      "verification": "verified",
+      "source": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/aeroporto-di-torino-caselle.html"
+    },
+    {
+      "from_iata": "TRN",
+      "mode": "bus",
+      "route": "Arriva Italia airport bus",
+      "to": "Porta Susa and Porta Nuova (Piazza Carlo Felice)",
+      "minutes": 50,
+      "price": 7.5,
+      "currency": "EUR",
+      "notes": "EUR 1 more if bought on board. Every 15 to 30 minutes, every day of the year.",
+      "verification": "verified",
+      "source": "https://www.aeroportoditorino.it/en/tomove/parking-transport/by-bus"
+    },
+    {
+      "from_iata": "TRN",
+      "mode": "bus",
+      "route": "Flibco express coach",
+      "to": "Porta Nuova (Piazza Carlo Felice) or the Corso Vittorio Emanuele II bus terminal",
+      "minutes": 30,
+      "price": 3.99,
+      "currency": "EUR",
+      "notes": "From EUR 3.99 booked online, EUR 6 at the desk. Every 30 minutes; first coach from the airport 4:45am, last at midnight, so it covers flights the train misses.",
+      "verification": "verified",
+      "source": "https://www.aeroportoditorino.it/en/tomove/parking-transport/by-bus"
+    },
+    {
+      "from_iata": "MXP",
+      "mode": "bus",
+      "route": "Direct coach (Flibco or Arriva)",
+      "to": "Turin bus terminal / Porta Susa",
+      "minutes": 120,
+      "price": null,
+      "currency": "EUR",
+      "notes": "About two hours; fares vary by date, so book ahead. The alternative is the Malpensa Express to Milano Centrale and a Frecciarossa to Turin.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "A flat grid city with 18 km of arcades, so the center is easy on foot. GTT runs one driverless metro line (Porta Susa, Porta Nuova, Lingotto), trams and buses.",
+    "tickets": [
+      {
+        "name": "City ticket (100 minutes, one metro ride)",
+        "price": 2,
+        "currency": "EUR",
+        "notes": "EUR 1.90 as a digital ticket in the app; tapping a bank card charges the City fare.",
+        "verification": "verified",
+        "source": "https://gtt.to.it/cms/en/fares"
+      },
+      {
+        "name": "Daily ticket",
+        "price": 3.7,
+        "currency": "EUR",
+        "notes": "EUR 3.70 digital, EUR 4.50 on paper, EUR 3 in the TO Move app. Valid until the end of service that day, so it beats two singles.",
+        "verification": "verified",
+        "source": "https://gtt.to.it/cms/en/fares"
+      },
+      {
+        "name": "Tour ticket, 48 hours",
+        "price": 9.5,
+        "currency": "EUR",
+        "notes": "72 hours costs EUR 12.50.",
+        "verification": "verified",
+        "source": "https://gtt.to.it/cms/en/fares"
+      },
+      {
+        "name": "MultiCity carnet (6 rides)",
+        "price": 11.8,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://gtt.to.it/cms/en/fares"
+      }
+    ],
+    "passes": [
+      "Daily (from EUR 3) and 48/72-hour Tour tickets (EUR 9.50 / EUR 12.50)",
+      "Under-26 monthly pass EUR 25 on a BIP card, the best deal for semester students",
+      "Torino+Piemonte Card: museum pass that includes the Egyptian Museum and Royal Museums"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "TO Move (GTT tickets)",
+      "GTT / Moovit for routes",
+      "Trenitalia",
+      "Italo",
+      "Wetaxi"
+    ],
+    "rideshare": [
+      "Wetaxi (local taxi app with a fixed maximum fare)",
+      "itTaxi",
+      "FREENOW"
+    ],
+    "bikes_scooters": "[TO]Bike docked bike share plus app-based bikes and e-scooters; flat streets and riverside paths along the Po. Watch for tram rails.",
+    "night_transport": "Metro and trams wind down around midnight (later on Friday and Saturday); Night Buster buses fan out from Piazza Vittorio Veneto on Friday and Saturday nights."
+  },
+  "neighborhoods": [
+    {
+      "name": "Centro (Piazza Castello / Via Roma / Via Po)",
+      "vibe": "Grand arcades, royal palaces, historic cafes",
+      "stay_here_if": "You want to walk to every museum"
+    },
+    {
+      "name": "San Salvario",
+      "vibe": "Student nightlife, global food, next to Porta Nuova and Valentino park",
+      "stay_here_if": "You want bars on the doorstep and easy trains"
+    },
+    {
+      "name": "Quadrilatero Romano",
+      "vibe": "Narrow Roman-grid lanes, wine bars, close to Porta Palazzo market",
+      "stay_here_if": "You want atmosphere and aperitivo"
+    },
+    {
+      "name": "Vanchiglia",
+      "vibe": "University quarter by the river: cheap bars, street art, young crowd",
+      "stay_here_if": "You want the student scene away from tourists"
+    },
+    {
+      "name": "Aurora / Porta Palazzo",
+      "vibe": "Multicultural market district with the newer hostels; rougher edges",
+      "stay_here_if": "You are on a tight budget"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Museo Egizio",
+      "category": "museum",
+      "why": "The oldest Egyptian museum in the world and the largest collection outside Egypt",
+      "price_note": "EUR 18; EUR 3 for university students and ages 15-18; free with the Torino+Piemonte Card. Short hours on Mondays (to 2pm).",
+      "booking": "recommended",
+      "student_tip": "Entry is only guaranteed with an online ticket; bring your student ID for the EUR 3 rate",
+      "verification": "verified",
+      "source": "https://turismotorino.org/en/experiences/culture/museums-and-foundations/museo-egizio"
+    },
+    {
+      "name": "Mole Antonelliana and the National Cinema Museum",
+      "category": "museum",
+      "why": "Turin's spire, with a glass lift through the middle of a spectacular film museum to a viewing deck",
+      "price_note": "Museum EUR 18, lift EUR 9, both EUR 23; ages 6-26 pay EUR 16, EUR 7 and EUR 20. Closed Tuesdays.",
+      "booking": "recommended",
+      "student_tip": "Lift slots sell out on weekends; a few extra are released online 24 hours ahead",
+      "verification": "verified",
+      "source": "https://www.museocinema.it/en/plan-your-visit/ticket-prices"
+    },
+    {
+      "name": "Musei Reali (Royal Palace, Armory and Galleria Sabauda)",
+      "category": "museum",
+      "why": "The Savoy kings' palace, with the chapel built for the Shroud of Turin",
+      "price_note": "Paid; free first Sunday of the month; reduced state rate for EU citizens aged 18-25; closed Wednesdays",
+      "booking": "none"
+    },
+    {
+      "name": "Piazza Castello, Palazzo Madama and Via Po",
+      "category": "landmark",
+      "why": "The baroque heart of the city and its arcaded main street down to the river",
+      "price_note": "Free to walk; Palazzo Madama museum paid",
+      "booking": "none"
+    },
+    {
+      "name": "Porta Palazzo market and the Balon",
+      "category": "food",
+      "why": "One of Europe's largest open-air markets, plus a Saturday flea market in the lanes behind it",
+      "price_note": "Free; mornings Monday to Friday, all day Saturday",
+      "booking": "none"
+    },
+    {
+      "name": "Monte dei Cappuccini",
+      "category": "viewpoint",
+      "why": "The classic skyline view: the Mole against the Alps",
+      "price_note": "Free; 15 minutes uphill from Piazza Vittorio Veneto",
+      "booking": "none",
+      "student_tip": "Go on a clear morning or at sunset; haze often hides the mountains midday"
+    },
+    {
+      "name": "Parco del Valentino",
+      "category": "outdoors",
+      "why": "Riverside park along the Po with a castle and a mock medieval village",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Basilica di Superga",
+      "category": "viewpoint",
+      "why": "Hilltop basilica with a view over the whole city and the Alps, and the Torino football team memorial",
+      "price_note": "Basilica free; dome and royal tombs paid; rack tramway fare extra",
+      "booking": "none"
+    },
+    {
+      "name": "Reggia di Venaria Reale",
+      "category": "history",
+      "why": "A Savoy palace and gardens on the scale of Versailles, on the edge of town",
+      "price_note": "Paid; reduced for under-26s; closed Mondays",
+      "booking": "recommended"
+    },
+    {
+      "name": "Juventus Allianz Stadium and museum",
+      "category": "sports",
+      "why": "Home of Italy's most successful club; Torino FC plays across town at the Stadio Olimpico",
+      "price_note": "Match tickets vary; museum and stadium tour paid",
+      "booking": "required",
+      "student_tip": "Tickets are named: bring matching ID. Torino FC matches are cheaper and easier to get."
+    },
+    {
+      "name": "MAUTO National Automobile Museum and Lingotto",
+      "category": "museum",
+      "why": "Italy's car history, near the old Fiat factory with a test track on its roof",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset from Monte dei Cappuccini",
+    "Walk the arcades from Piazza Castello down Via Po to the river",
+    "Parco del Valentino and the Po riverbank",
+    "Porta Palazzo market and the Saturday Balon flea market",
+    "First Sunday of the month: Musei Reali and other state museums free",
+    "Luci d'Artista: artist-designed light installations across the city from November to January",
+    "The Duomo, home of the Shroud (kept out of sight; a copy is displayed)"
+  ],
+  "student_discounts": [
+    "Museo Egizio for EUR 3 with a university student ID",
+    "Cinema Museum and Mole lift reduced for ages 6-26",
+    "GTT under-26 monthly pass for EUR 25",
+    "EU citizens aged 18-25 pay the reduced state rate at the Musei Reali",
+    "Torino+Piemonte Card if you plan three or more museums in two days"
+  ],
+  "hidden_gems": [
+    "Galleria Subalpina and the city's other glass-roofed arcades",
+    "Museo Lavazza and the Nuvola headquarters in Aurora",
+    "Cimitero Monumentale",
+    "Villa della Regina (a royal villa with its own vineyard, on the hill)",
+    "Parco Dora (post-industrial park under the skeleton of a steelworks)",
+    "Borgo Po and the Gran Madre church across the river"
+  ],
+  "day_trips": [
+    {
+      "name": "Reggia di Venaria Reale",
+      "minutes": 35,
+      "mode": "GTT bus or SFM train to Venaria",
+      "why": "Royal palace and gardens"
+    },
+    {
+      "name": "Sacra di San Michele",
+      "minutes": 60,
+      "mode": "train to Sant'Ambrogio or Avigliana, then shuttle or a steep hike",
+      "why": "A clifftop abbey that inspired The Name of the Rose"
+    },
+    {
+      "name": "Alba and the Langhe",
+      "minutes": 75,
+      "mode": "regional train",
+      "why": "Barolo wine hills and the autumn white-truffle fair"
+    },
+    {
+      "name": "Asti",
+      "minutes": 35,
+      "mode": "regional train",
+      "why": "Medieval towers and sparkling wine"
+    },
+    {
+      "name": "Milan",
+      "minutes": 60,
+      "mode": "Frecciarossa / Italo",
+      "why": "Duomo and the Last Supper (book ahead)"
+    },
+    {
+      "name": "Bardonecchia or Sauze d'Oulx (ski and hiking)",
+      "minutes": 85,
+      "mode": "regional train to Oulx or Bardonecchia",
+      "why": "The 2006 Olympic valleys: cheap day skiing in winter, trails in summer"
+    },
+    {
+      "name": "Aosta",
+      "minutes": 120,
+      "mode": "regional train",
+      "why": "Roman ruins under Mont Blanc"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "milan",
+    "como",
+    "cinque-terre",
+    "nice",
+    "lyon",
+    "geneva",
+    "florence",
+    "venice",
+    "bologna"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Bicerin (layered espresso, chocolate and cream)",
+      "Gianduiotti and anything gianduja (hazelnut chocolate was invented here)",
+      "Agnolotti del plin",
+      "Tajarin (thin egg pasta) with butter and sage or ragù",
+      "Vitello tonnato",
+      "Bagna cauda (in winter)",
+      "Vermouth, born in Turin in 1786, and the aperitivo that grew up around it",
+      "Tramezzini (invented at Caffè Mulassano)"
+    ],
+    "cheap_eats": [
+      "Aperitivo buffets in San Salvario and Vanchiglia: a drink plus a plate of food",
+      "Pizza al padellino (Turin's small pan pizza) and farinata",
+      "Stalls and the Mercato Centrale food hall at Porta Palazzo",
+      "University canteens and student trattorias around Via Verdi and Palazzo Nuovo",
+      "Gofri and miasse street snacks from the Alpine valleys"
+    ],
+    "coffee": [
+      "Caffè Al Bicerin (since 1763; closed Wednesdays)",
+      "Caffè Mulassano",
+      "Baratti & Milano",
+      "Orso Laboratorio Caffè (specialty)"
+    ],
+    "markets": [
+      "Porta Palazzo (Monday to Saturday)",
+      "Balon flea market (Saturdays; Gran Balon on the second Sunday of the month)",
+      "Mercato Centrale Torino (food hall)",
+      "Eataly Lingotto (the original Eataly)"
+    ],
+    "typical_prices": {
+      "coffee": 1.3,
+      "beer": 5,
+      "cheap_meal": 10,
+      "sit_down_meal": 27,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "San Salvario",
+        "vibe": "The main bar district: dozens of small bars, students, street crowds"
+      },
+      {
+        "name": "Vanchiglia and Piazza Santa Giulia",
+        "vibe": "University crowd, cheap spritz, live music"
+      },
+      {
+        "name": "Piazza Vittorio Veneto and the Murazzi",
+        "vibe": "Big square of bar terraces sloping to the river; clubs along the embankment"
+      },
+      {
+        "name": "Quadrilatero Romano",
+        "vibe": "Wine bars and aperitivo in old lanes; a little older and dressier"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Hiroshima Mon Amour",
+        "type": "live music club",
+        "note": "Turin's long-running concert and club venue (since the 1980s), south of the center"
+      },
+      {
+        "name": "Caffè Al Bicerin",
+        "type": "historic cafe",
+        "note": "Tiny 1763 cafe where the bicerin was invented; daytime only, closed Wednesdays"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Aperitivo 6:30-9:30pm; bars to 2am; clubs from midnight to 4 or 5am.",
+    "dress_code_note": "Casual in San Salvario and Vanchiglia; smarter in Quadrilatero cocktail bars and clubs.",
+    "student_nights": "ESN Torino and the Politecnico's student groups run midweek Erasmus nights; Wednesday and Thursday are busy in San Salvario and Vanchiglia."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Allowed in general; in the nightlife districts (San Salvario, Vanchiglia, Piazza Vittorio) the city limits takeaway alcohol sales and glass containers at night, mostly from spring to autumn.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "May": [
+      "Salone Internazionale del Libro, Italy's biggest book fair (mid-May, Lingotto)"
+    ],
+    "Jun": [
+      "Festa di San Giovanni, the patron saint: parade and a night show over the Po (24 June)"
+    ],
+    "Jul": [
+      "Kappa FuturFestival, a huge daytime techno festival at Parco Dora (early July)"
+    ],
+    "Sep": [
+      "MITO SettembreMusica classical festival",
+      "Terra Madre Salone del Gusto, the Slow Food fair (even years)"
+    ],
+    "Oct": [
+      "Alba white-truffle fair in the nearby Langhe (October to early December)"
+    ],
+    "Nov": [
+      "Nitto ATP Finals tennis at the Inalpi Arena (mid-November; hotel prices jump)",
+      "Artissima contemporary art fair (early November)",
+      "Torino Film Festival (late November)",
+      "Luci d'Artista light installations begin"
+    ],
+    "Dec": [
+      "Christmas markets and Luci d'Artista"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Nov",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot and humid; in August many restaurants and shops close and the students are gone"
+      },
+      {
+        "month": "Nov",
+        "why": "ATP Finals week (mid-November) fills hotels and raises prices across the city"
+      }
+    ],
+    "weather_summary": "Hot humid summers; cold winters with fog and occasional snow; spring and fall are mild, with the clearest Alpine views after rain or wind."
+  },
+  "costs": {
+    "hostel_bed": [
+      22,
+      45
+    ],
+    "budget_hotel": [
+      70,
+      130
+    ],
+    "mid_hotel": [
+      120,
+      210
+    ],
+    "daily_budget": 55,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night under the rates approved in December 2025: 1-star EUR 3, 2-star EUR 3, 3-star EUR 3.50, 4-star EUR 4.50, 5-star EUR 5; short-term rentals EUR 3.80 (B&Bs the same). Under-13s are exempt. The hostel rate and the cap on taxed nights were not confirmed.",
+      "verification": "verified",
+      "source": "https://www.mentelocale.it/torino/102579-torino-aumenta-la-tassa-di-soggiorno-nel-2025-nuove-tariffe-per-hotel-e-affitti-brevi-esenzioni-e-proteste-del-settore.htm"
+    }
+  },
+  "safety": {
+    "overall": "Generally safe; ordinary big-city care around the stations and markets.",
+    "pickpocket_hotspots": [
+      "Porta Nuova station",
+      "Porta Palazzo market and the Balon",
+      "Tram 4 and crowded buses",
+      "Via Roma and Via Garibaldi shopping streets"
+    ],
+    "scams": [
+      "Fake petitions and 'charity' collectors around Porta Nuova",
+      "Phones offered for sale at Porta Palazzo and the Balon, often stolen or fake",
+      "Unlicensed taxis at the airport and stations: use the rank or Wetaxi"
+    ],
+    "areas_caution_night": [
+      "Around Porta Nuova station (the Via Nizza side) late at night",
+      "Porta Palazzo, Aurora and Parco del Valentino after dark"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely, including on transit; cash for market stalls.",
+    "tap_water": "Safe and good (Alpine sources); drink from the green bull-head fountains, the 'toret'.",
+    "plug": "Type F/L",
+    "closures": "Museum closing days vary: Cinema Museum Tuesday, Musei Reali Wednesday, Venaria Monday; the Egyptian Museum closes at 2pm on Mondays. Many restaurants shut in August.",
+    "lgbtq": "Friendly; Turin was the birthplace of Italy's gay rights movement and hosts the Lovers Film Festival and Torino Pride.",
+    "accessibility": "Flat, with wide arcaded pavements; the metro is fully step-free; older trams have steps. The Mole lift and Egyptian Museum are accessible."
+  },
+  "etiquette": [
+    "Turin is more reserved than Rome or Naples: keep your voice down on trams and under the arcades at night",
+    "Aperitivo is one plate with your drink, not a free dinner",
+    "Order a bicerin and do not stir it; the layers are the point",
+    "Cover shoulders and knees in churches"
+  ],
+  "rules_and_fines_2026": [
+    "Validate GTT tickets every time you board, including when changing; the City ticket covers only one metro ride",
+    "Night-time limits on takeaway alcohol and glass in San Salvario, Vanchiglia and Piazza Vittorio",
+    "Paper regional train tickets (airport train included) must be validated before boarding",
+    "Helmets are compulsory on e-scooters under Italy's highway code",
+    "The center is a camera-enforced limited traffic zone (ZTL) on weekday mornings; do not drive a rental car in"
+  ],
+  "whats_new_2026": [
+    "Tourist tax raised under rules approved in December 2025: 3-star hotels EUR 3.50, apartments and B&Bs EUR 3.80, and the child exemption now runs to age 13",
+    "Flibco now competes with Arriva on the airport route, with online fares from EUR 3.99 and a stop at Porta Nuova",
+    "A one-day GTT ticket costs EUR 3 in the TO Move app, cheaper than two paper singles",
+    "Turin hosted the Nitto ATP Finals again in November 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "food",
+      "chocolate",
+      "museums",
+      "student-city",
+      "mountains",
+      "budget"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "May",
+      "Sep",
+      "Nov",
+      "Dec"
+    ],
+    "notes": "An easy day trip from Milan (one hour by fast train): the Egyptian Museum, the Mole and a bicerin fit in a day. Two days add the Royal Museums, Superga or Venaria and a proper aperitivo night. Good value base for the Langhe wine hills and the Alpine ski valleys. Rarely crowded, so use it to balance a trip heavy on Venice or Florence. Penalize ATP Finals week in mid-November and August closures."
+  },
+  "sources": [
+    {
+      "label": "GTT fares (official)",
+      "url": "https://gtt.to.it/cms/en/fares",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Trenitalia: train to Turin airport",
+      "url": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/aeroporto-di-torino-caselle.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Turin Airport: buses to the city (official)",
+      "url": "https://www.aeroportoditorino.it/en/tomove/parking-transport/by-bus",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Turin tourist tax increase, December 2025 (Mentelocale)",
+      "url": "https://www.mentelocale.it/torino/102579-torino-aumenta-la-tassa-di-soggiorno-nel-2025-nuove-tariffe-per-hotel-e-affitti-brevi-esenzioni-e-proteste-del-settore.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Museo Egizio visitor information (Turismo Torino, official tourism site)",
+      "url": "https://turismotorino.org/en/experiences/culture/museums-and-foundations/museo-egizio",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "National Cinema Museum ticket prices (official)",
+      "url": "https://www.museocinema.it/en/plan-your-visit/ticket-prices",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "National Cinema Museum useful information (official)",
+      "url": "https://www.museocinema.it/en/plan-your-visit/useful-info",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "GTT integrated fare changes, July 2025 (Telepass Moveo)",
+      "url": "https://moveo.telepass.com/aumento-biglietti-gtt-torino-oggi-guida/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: hostel and campsite rate, the cap on taxed nights and the exact start date (the article reports the December 2025 council decision; the official Comune di Torino table was not found)",
+      "Airport train fare: Trenitalia lists EUR 3.70, GTT lists an integrated ticket at EUR 4.50 and a July 2025 report says EUR 4.60",
+      "Malpensa to Turin coach fare and operators",
+      "Night Buster and late metro hours",
+      "Nightlife alcohol ordinance dates",
+      "ATP Finals: 2026 dates (15-22 November) came from search results only; whether Turin hosts in 2027",
+      "Torino+Piemonte Card price",
+      "Prices for Musei Reali, Venaria, Superga, MAUTO",
+      "venue list",
+      "Festival dates (Salone del Libro, Kappa FuturFestival, Terra Madre)"
+    ]
+  }
+}

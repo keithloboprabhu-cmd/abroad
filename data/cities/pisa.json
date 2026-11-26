@@ -1,0 +1,571 @@
+{
+  "id": "pisa",
+  "name": "Pisa",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 43.7228,
+  "lng": 10.4017,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian"
+  ],
+  "tagline": "More than one leaning tower: a flat, cheap university town on the Arno with Tuscany's main budget airport and fast trains to Florence, Lucca and the Cinque Terre.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Università di Pisa",
+      "Scuola Normale Superiore",
+      "Scuola Superiore Sant'Anna"
+    ],
+    "note": "One of Italy's oldest and largest university towns, with a big Erasmus community; few US semester programs are based here, and most American students pass through on a day trip from Florence or on the way to the airport."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "PSA",
+        "name": "Pisa Galileo Galilei (Tuscany's main low-cost airport)",
+        "km_to_center": 2
+      },
+      {
+        "iata": "FLR",
+        "name": "Florence Peretola (tram to Florence station, then train)",
+        "km_to_center": 85
+      }
+    ],
+    "main_rail_stations": [
+      "Pisa Centrale (main station, 20-25 minutes' walk from the Tower)",
+      "Pisa San Rossore (small station five minutes from the Tower; some Lucca and La Spezia trains stop here)"
+    ],
+    "intercity_bus": "FlixBus and other coaches stop outside the center (commonly the Pietrasantina coach park north of the Tower, or the airport); check your ticket."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "PSA",
+      "mode": "people mover",
+      "route": "PisaMover automated shuttle",
+      "to": "Pisa Centrale station",
+      "minutes": 5,
+      "price": 6.5,
+      "currency": "EUR",
+      "notes": "Runs every 5 to 15 minutes, 6am to midnight, every day. Pricey for a ride of a few minutes; no discounts. For Florence, buy a through ticket from 'Pisa Aeroporto' on Trenitalia.",
+      "verification": "verified",
+      "source": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/collegamenti-con-l-aeroporto-galileo-galilei-di-pisa.html"
+    },
+    {
+      "from_iata": "PSA",
+      "mode": "bus",
+      "route": "City bus (LAM Rossa line)",
+      "to": "Pisa Centrale, continuing to the Tower",
+      "minutes": 10,
+      "price": 2,
+      "currency": "EUR",
+      "notes": "The cheap option: an ordinary urban ticket (EUR 3 from the driver). Carries on to Piazza dei Miracoli, which the PisaMover does not. Confirm the route and stop at the airport, as lines are reorganized from time to time.",
+      "verification": "knowledge",
+      "source": "https://www.at-bus.it/en/ticket"
+    },
+    {
+      "from_iata": "PSA",
+      "mode": "walk",
+      "route": "On foot along Via dell'Aeroporto",
+      "to": "Pisa Centrale station",
+      "minutes": 25,
+      "price": 0,
+      "currency": "EUR",
+      "notes": "The airport is about 2 km from the station; fine with a backpack in daylight.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "FLR",
+      "mode": "tram + train",
+      "route": "T2 tram to Firenze Santa Maria Novella, then regional train",
+      "to": "Pisa Centrale",
+      "minutes": 100,
+      "price": null,
+      "currency": "EUR",
+      "notes": "EUR 2 tram plus a regional train fare of roughly EUR 9-10 (not confirmed). Trains run several times an hour and take 50 to 80 minutes.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Flat and compact: the station, the river and the Tower are all within a 25-minute walk. Autolinee Toscane city buses cover the edges and the coast; students get around by bike.",
+    "tickets": [
+      {
+        "name": "Urban single ticket (Autolinee Toscane)",
+        "price": 2,
+        "currency": "EUR",
+        "notes": "From 1 August 2026; EUR 3 if bought from the driver. Tickets bought before the rise stay valid until 31 January 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://www.at-bus.it/en/ticket",
+          "https://www.at-bus.it/en/faq/tickets"
+        ]
+      },
+      {
+        "name": "10-ride urban carnet",
+        "price": 18.2,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.at-bus.it/en/ticket"
+      },
+      {
+        "name": "PisaMover (airport to Pisa Centrale, single)",
+        "price": 6.5,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/collegamenti-con-l-aeroporto-galileo-galilei-di-pisa.html"
+      }
+    ],
+    "passes": [
+      "No visitor pass is worth buying for a short stay; walk",
+      "Monthly student bus passes through the at bus app for semester stays"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "at bus (Autolinee Toscane tickets and trip planner)",
+      "Trenitalia",
+      "Moovit"
+    ],
+    "rideshare": [
+      "No Uber; licensed radio taxis from ranks at the station, the airport and Piazza Garibaldi"
+    ],
+    "bikes_scooters": "The best cycling city in Tuscany: flat, with bike lanes along the river and cheap rental shops near the station. Lock up well; bike theft is common.",
+    "night_transport": "City buses thin out in the evening. The center is small enough to walk home; take a taxi to the airport for dawn flights before the PisaMover starts at 6am."
+  },
+  "neighborhoods": [
+    {
+      "name": "Santa Maria (around the Tower and the university)",
+      "vibe": "Tourist streets by day, quiet at night; faculties, bookshops and the botanical garden",
+      "stay_here_if": "You want to see Piazza dei Miracoli early and late without the crowds"
+    },
+    {
+      "name": "Borgo Stretto and Piazza delle Vettovaglie",
+      "vibe": "Arcaded shopping street and the market square that turns into the student bar zone",
+      "stay_here_if": "You want nightlife on the doorstep and do not mind noise"
+    },
+    {
+      "name": "San Martino and Corso Italia (south of the river)",
+      "vibe": "Pedestrian shopping street between the station and the Arno, local and convenient",
+      "stay_here_if": "You want a short walk to trains and the PisaMover"
+    },
+    {
+      "name": "Around Pisa Centrale",
+      "vibe": "Budget hotels and hostels, functional and a bit scruffy",
+      "stay_here_if": "You have an early flight or train and want the lowest price"
+    },
+    {
+      "name": "Marina di Pisa and Tirrenia",
+      "vibe": "Beach suburbs 25 minutes away by bus",
+      "stay_here_if": "It is summer and you want sea over sights"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Leaning Tower",
+      "category": "landmark",
+      "why": "Climb about 250 tilted marble steps to the bell chamber",
+      "price_note": "EUR 20 with no student or youth reductions; includes the cathedral. Timed tickets only: arrive late and you lose the slot without a refund. Children under 8 are not admitted, and bags must be left at the free cloakroom first.",
+      "booking": "required",
+      "student_tip": "Book on the official site (opapisa.it) a few days ahead in season; resellers add a markup. The view of the tower from the lawn is free",
+      "verification": "verified",
+      "sources": [
+        "https://www.opapisa.it/en/informations/benefits/",
+        "https://www.opapisa.it/en/tickets/a-few-words-of-advice-before-you-buy-your-ticket/"
+      ]
+    },
+    {
+      "name": "Pisa Cathedral",
+      "category": "landmark",
+      "why": "The striped Romanesque church the tower was built for, with Giovanni Pisano's pulpit",
+      "price_note": "Free: any ticket for another monument on the square includes a cathedral pass",
+      "booking": "recommended",
+      "verification": "verified",
+      "source": "https://www.opapisa.it/en/informations/benefits/"
+    },
+    {
+      "name": "Baptistery, Camposanto and the square's museums",
+      "category": "museum",
+      "why": "A domed baptistery with a famous echo, a cloistered cemetery with restored frescoes, and two small museums",
+      "price_note": "Paid; cheaper as a combined 'complete visit' ticket than one by one. No student reductions.",
+      "booking": "none",
+      "student_tip": "A guard sings in the baptistery every half hour to show off the acoustics"
+    },
+    {
+      "name": "Piazza dei Miracoli",
+      "category": "landmark",
+      "why": "The lawn with all four white marble monuments together, a UNESCO site",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Come before 9am or at dusk for photos without the crowd"
+    },
+    {
+      "name": "Piazza dei Cavalieri",
+      "category": "landmark",
+      "why": "Vasari's painted palace, home of the Scuola Normale and the heart of student Pisa",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Lungarni and Santa Maria della Spina",
+      "category": "outdoors",
+      "why": "The curve of palaces along the Arno and a tiny Gothic church perched on the bank",
+      "price_note": "Free to walk",
+      "booking": "none"
+    },
+    {
+      "name": "Keith Haring's 'Tuttomondo' mural",
+      "category": "culture",
+      "why": "One of Haring's last public works, covering a church wall near the station",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Pisa city walls walk (Mura di Pisa)",
+      "category": "viewpoint",
+      "why": "About 3 km of walkway on top of the medieval walls, with views of the Tower from behind",
+      "price_note": "Paid; four access points",
+      "booking": "none"
+    },
+    {
+      "name": "Orto Botanico",
+      "category": "outdoors",
+      "why": "The university's botanical garden, founded in the 1540s, a shady break two minutes from the Tower",
+      "price_note": "Small entry fee",
+      "booking": "none"
+    },
+    {
+      "name": "Palazzo Blu",
+      "category": "museum",
+      "why": "Art exhibitions in a bright blue palace on the river",
+      "price_note": "Paid for major exhibitions; student rate",
+      "booking": "none"
+    },
+    {
+      "name": "Museo Nazionale di San Matteo",
+      "category": "museum",
+      "why": "Medieval Pisan painting and sculpture in a former convent, usually empty",
+      "price_note": "Paid state museum; EUR 2 for EU citizens aged 18-25; free on the first Sunday of the month",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "The lawn of Piazza dei Miracoli and the outside of every monument",
+    "The cathedral, free with any other ticket",
+    "Tuttomondo mural",
+    "Sunset from Ponte di Mezzo, then sitting on the river walls like the students do",
+    "Piazza dei Cavalieri",
+    "The morning produce market in Piazza delle Vettovaglie"
+  ],
+  "student_discounts": [
+    "The Tower and the other monuments on the square have no student price",
+    "EU citizens aged 18-25 pay EUR 2 at the San Matteo museum and other state museums",
+    "Enrolled and exchange students can use the university canteens at subsidised prices"
+  ],
+  "hidden_gems": [
+    "The walls walk, for the view of the Tower from behind",
+    "Giardino Scotto, a park inside a Medici fortress with an outdoor cinema in summer",
+    "Santa Caterina and the quiet lanes east of Borgo Stretto",
+    "San Piero a Grado, a frescoed basilica in the fields toward the coast",
+    "Marina di Pisa at sunset, by bus"
+  ],
+  "day_trips": [
+    {
+      "name": "Lucca",
+      "minutes": 30,
+      "mode": "regional train",
+      "why": "Cycle the tree-lined walls; the best half-day from Pisa"
+    },
+    {
+      "name": "Florence",
+      "minutes": 60,
+      "mode": "regional train",
+      "why": "Frequent trains all day"
+    },
+    {
+      "name": "Cinque Terre",
+      "minutes": 90,
+      "mode": "train to La Spezia, then the Cinque Terre Express",
+      "why": "Closer from here than from Florence; go early"
+    },
+    {
+      "name": "Livorno",
+      "minutes": 15,
+      "mode": "regional train",
+      "why": "Port city with canals and seafood stew"
+    },
+    {
+      "name": "Viareggio",
+      "minutes": 20,
+      "mode": "regional train",
+      "why": "Long sandy beach and a famous February carnival"
+    },
+    {
+      "name": "Marina di Pisa",
+      "minutes": 25,
+      "mode": "bus",
+      "why": "Nearest beach"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "florence",
+    "cinque-terre",
+    "siena",
+    "bologna",
+    "rome",
+    "milan"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Cecina (chickpea-flour flatbread), eaten plain or in focaccia",
+      "Zuppa pisana (bread, bean and kale soup)",
+      "Pasta with wild boar or with seafood from the nearby coast",
+      "Torta co' bischeri (chocolate, rice and pine-nut tart)",
+      "Tuscan salumi and pecorino",
+      "White truffle from San Miniato in autumn"
+    ],
+    "cheap_eats": [
+      "Cecina and pizza by the slice around Borgo Stretto",
+      "Student trattorias and sandwich shops near Piazza dei Cavalieri",
+      "Aperitivo with snacks around Piazza delle Vettovaglie",
+      "Walk five minutes away from the Tower before sitting down; prices drop by a third"
+    ],
+    "coffee": [
+      "Bars under the Borgo Stretto arcades; drink at the counter"
+    ],
+    "markets": [
+      "Piazza delle Vettovaglie (produce stalls in the morning, bars at night)",
+      "Weekly street market on Wednesdays and Saturdays"
+    ],
+    "typical_prices": {
+      "coffee": 1.3,
+      "beer": 5,
+      "cheap_meal": 8,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Piazza delle Vettovaglie",
+        "vibe": "The student square: cheap drinks, crowded arcades, loud until closing"
+      },
+      {
+        "name": "Piazza Garibaldi and the Lungarni",
+        "vibe": "Bars by Ponte di Mezzo; people sit on the river walls with a drink"
+      },
+      {
+        "name": "Piazza dei Cavalieri",
+        "vibe": "Where students gather outdoors on warm nights"
+      },
+      {
+        "name": "Marina di Pisa and Tirrenia",
+        "vibe": "Beach clubs in summer"
+      }
+    ],
+    "venues": [],
+    "venues_note": "No individual venues are listed because none could be confirmed open during research. Verify any venue before display.",
+    "typical_hours": "Aperitivo from 7pm; bars until about 1-2am. City ordinances regularly limit closing times and takeaway alcohol in the center.",
+    "dress_code_note": "Casual student town.",
+    "student_nights": "Wednesday and Thursday during term are the big nights. Many students go home at weekends and the city empties in August."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "The city renews 'anti-movida' ordinances most years: evening bans on takeaway alcohol and glass in the historic center and around the station, with fines. Check the signs on shop doors.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Viareggio Carnival parades, 20 minutes away by train"
+    ],
+    "Mar": [
+      "Capodanno Pisano, the old Pisan New Year (25 March)"
+    ],
+    "Jun": [
+      "Luminara di San Ranieri (16 June): tens of thousands of candles along the Arno, then fireworks",
+      "Regata di San Ranieri boat race (17 June)",
+      "Gioco del Ponte, a costumed push-of-war on Ponte di Mezzo (last Saturday of June)"
+    ],
+    "Oct": [
+      "Internet Festival"
+    ],
+    "Nov": [
+      "San Miniato white truffle fair (weekends, by train)"
+    ],
+    "Dec": [
+      "Pisa Marathon"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot and humid, long lines at the Tower; in August the students are gone and many bars close"
+      },
+      {
+        "month": "16 June",
+        "why": "Luminara night is the best evening of the year, but rooms sell out; book early"
+      }
+    ],
+    "weather_summary": "Mild and humid; hot summers eased by sea breezes, rainy autumns, cool winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      22,
+      40
+    ],
+    "budget_hotel": [
+      65,
+      110
+    ],
+    "mid_hotel": [
+      100,
+      170
+    ],
+    "daily_budget": 50,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hostels EUR 2, 1-star EUR 2, 2-star EUR 2.50, 3-star EUR 2.50, 4-star EUR 3, 5-star EUR 3; short-term rentals EUR 2.50. Charged for up to 5 consecutive nights in high season and 3 in low season; under-16s are exempt.",
+      "verification": "verified",
+      "source": "https://www.holidu.it/magazine/tassa-di-soggiorno-pisa-tariffe-attuali-e-come-pagarla"
+    }
+  },
+  "safety": {
+    "overall": "Safe. Petty theft around the Tower and the station is the main issue.",
+    "pickpocket_hotspots": [
+      "Piazza dei Miracoli",
+      "City buses between the station and the Tower",
+      "Pisa Centrale and trains to Florence and La Spezia"
+    ],
+    "scams": [
+      "Street sellers of fake designer goods around the Tower: the buyer can be fined too",
+      "Bracelets or trinkets pushed into your hand, then a demand for money",
+      "Resale sites charging well above the official Tower price",
+      "Unofficial 'parking attendants' asking for coins"
+    ],
+    "areas_caution_night": [
+      "Around Pisa Centrale and the streets just outside it late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards are accepted nearly everywhere; coins help at market stalls.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type F/L",
+    "closures": "The Tower square opens daily. Smaller museums close one day a week (often Monday), and many shops shut on Sunday and at lunchtime. In August plenty of student bars and restaurants close for holidays.",
+    "lgbtq": "Friendly; a relaxed university town with an active student community.",
+    "accessibility": "Flat, with smooth paving on the main streets. The Tower has no lift; disabled visitors and a helper enter the other monuments free."
+  },
+  "etiquette": [
+    "Stay off the roped-off lawns at Piazza dei Miracoli when signs say so",
+    "Cover shoulders and knees in the cathedral",
+    "Do not block Ponte di Mezzo or the bike lanes for photos",
+    "Buy your bus ticket before boarding"
+  ],
+  "rules_and_fines_2026": [
+    "Tower slots are strict: arrive late and entry is refused with no refund; under-8s are not admitted and under-18s need an adult",
+    "Bags, including handbags, must be left in the cloakroom before the Tower climb",
+    "Bus tickets cost EUR 3 from the driver instead of EUR 2; validate on boarding",
+    "Buying counterfeit goods from street sellers is fined",
+    "Evening takeaway-alcohol and glass bans apply in the center under recurring city ordinances"
+  ],
+  "whats_new_2026": [
+    "Tuscany's bus fares rose on 1 August 2026: the urban single is now EUR 2",
+    "PisaMover costs EUR 6.50 each way, which makes the city bus or the walk better value for anyone not rushing to a train"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
+    "trip_tags": [
+      "landmark",
+      "student-town",
+      "architecture",
+      "budget",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Half a day covers the Tower square and a walk to the river. Best as a day trip from Florence (about an hour by train), combined with Lucca, or as a stop when flying in or out of PSA. Stay overnight only to pair it with Lucca, to use it as a cheaper base for the Cinque Terre, or for the Luminara on 16 June. Too far for a day trip from Rome."
+  },
+  "sources": [
+    {
+      "label": "Trenitalia: Pisa airport link (PisaMover fare and hours)",
+      "url": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/collegamenti-con-l-aeroporto-galileo-galilei-di-pisa.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Autolinee Toscane: tickets and fares",
+      "url": "https://www.at-bus.it/en/ticket",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Autolinee Toscane: ticket FAQ (1 August 2026 fare change)",
+      "url": "https://www.at-bus.it/en/faq/tickets",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Opera della Primaziale Pisana: advice before buying tickets",
+      "url": "https://www.opapisa.it/en/tickets/a-few-words-of-advice-before-you-buy-your-ticket/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Opera della Primaziale Pisana: reduced prices and free tickets",
+      "url": "https://www.opapisa.it/en/informations/benefits/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Pisa tourist tax (Holidu, February 2026)",
+      "url": "https://www.holidu.it/magazine/tassa-di-soggiorno-pisa-tariffe-attuali-e-come-pagarla",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Mura di Pisa (city walls walk)",
+      "url": "https://www.muradipisa.it/en/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Tourist tax: figures come from a February 2026 Holidu guide (rates in force since 2024), not the city's own page; confirm rates and the high and low season dates",
+      "Tower price: EUR 20 is stated on the official reductions page; the official price list is published only as an image and could not be read, so confirm it and the combined-ticket prices",
+      "City bus route between the airport, the station and the Tower (LAM Rossa) and its hours",
+      "Florence-Pisa regional train fare",
+      "Prices for the walls walk, Orto Botanico and Palazzo Blu",
+      "Current alcohol and closing-time ordinance (dates, hours, fines)",
+      "Coach stops for FlixBus and Itabus",
+      "Weekly market days",
+      "No nightlife venues confirmed open; add two or three after checking",
+      "event dates"
+    ]
+  }
+}
