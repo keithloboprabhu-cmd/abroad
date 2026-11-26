@@ -43,7 +43,25 @@ function maxNights(text: string): number | undefined {
   return m ? Number(m[1]) : undefined;
 }
 
+const MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+
+/** "from 25 January 2027", "since 1 April 2026", "starting 24 July 2026" -> "2027-01-25". */
+export function startDate(text: string): string | undefined {
+  const m = text.match(/\b(?:from|since|starting|starts on|as of)\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})/i);
+  if (!m) return undefined;
+  const month = MONTH_NAMES.indexOf(m[2].toLowerCase());
+  if (month < 0) return undefined;
+  return `${m[3]}-${String(month + 1).padStart(2, "0")}-${m[1].padStart(2, "0")}`;
+}
+
 export function parseTouristTax(summary: string): ParsedTax {
+  const parsed = parseRule(summary);
+  const starts = startDate(summary);
+  if (parsed.kind === "rule" && starts) parsed.rule = { ...parsed.rule, starts_on: starts };
+  return parsed;
+}
+
+function parseRule(summary: string): ParsedTax {
   const text = summary.replace(/\s+/g, " ").trim();
   if (/^no (?:overnight |city |local )?(?:tourist|visitor|accommodation|city) (?:tax|levy)/i.test(text) || /^none\b/i.test(text)) return { kind: "none" };
 

@@ -1,0 +1,564 @@
+{
+  "id": "bologna",
+  "name": "Bologna",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 44.4949,
+  "lng": 11.3426,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian"
+  ],
+  "tagline": "Italy's food capital and oldest university town: 40 km of porticoes, cheap osterie, a huge student scene, and fast trains in every direction.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Università di Bologna (founded 1088)",
+      "Johns Hopkins SAIS Europe",
+      "Bologna Consortial Studies Program (BCSP)",
+      "Brown in Bologna",
+      "Dickinson College in Bologna",
+      "University of California EAP"
+    ],
+    "note": "About 90,000 university students set the tone, so prices and nightlife are built for students, not tourists."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BLQ",
+        "name": "Bologna Guglielmo Marconi (Ryanair base, plus full-service airlines)",
+        "km_to_center": 6
+      }
+    ],
+    "main_rail_stations": [
+      "Bologna Centrale (high-speed platforms are deep underground; allow 10 minutes to reach them)"
+    ],
+    "intercity_bus": "FlixBus and Itabus from the Autostazione on Piazza XX Settembre, five minutes from the train station"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BLQ",
+      "mode": "monorail",
+      "route": "Marconi Express people mover",
+      "to": "Bologna Centrale station",
+      "minutes": 7,
+      "price": 12.8,
+      "currency": "EUR",
+      "notes": "EUR 23.30 return (come back within 30 days). Tap a contactless card at the gate; the same payment then covers a city bus for 75 minutes. It closes at times for maintenance, with replacement buses, so check the operator's notices.",
+      "verification": "verified",
+      "source": "https://marconiexpress.it/en/tickets/fares"
+    },
+    {
+      "from_iata": "BLQ",
+      "mode": "taxi",
+      "route": "Metered taxi (Cotabo or CAT)",
+      "to": "Historic center",
+      "minutes": 15,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Usually about EUR 20, so cheaper than the monorail for three or four people sharing. Taxis cannot be hailed in the street; use the rank or an app.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The center is small and almost all under porticoes, so you walk even in the rain. TPER buses cover the rest. A new tram line was in testing during 2026.",
+    "tickets": [
+      {
+        "name": "Single bus ticket (75 minutes)",
+        "price": 2.3,
+        "currency": "EUR",
+        "notes": "Same price by contactless card on board; EUR 2.50 in coins from the on-board machine. Rose from EUR 1.50 in March 2025.",
+        "verification": "verified",
+        "source": "https://www.bolognawelcome.com/it/informazioni/how-to-get-around"
+      },
+      {
+        "name": "24-hour ticket",
+        "price": null,
+        "currency": "EUR",
+        "notes": "Reported at EUR 9 since the March 2025 increase; not confirmed on the TPER fare list.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "10-ride City Pass, shareable between people",
+      "Monthly pass, with discounts for University of Bologna students"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Roger (TPER tickets and journey planner)",
+      "Trenitalia",
+      "Italo",
+      "RideMovi",
+      "Taxi Click (Cotabo)"
+    ],
+    "rideshare": [
+      "Taxi Click (Cotabo taxis)",
+      "Uber (books licensed taxis)",
+      "itTaxi"
+    ],
+    "bikes_scooters": "RideMovi bikes and e-bikes are everywhere and the city is flat. Bike theft is a local sport: use a good lock and never buy a bike offered in the street.",
+    "night_transport": "A few night bus lines run, mostly at weekends; the center is small enough to walk home. Book taxis by app late at night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Centro Storico (Piazza Maggiore / Quadrilatero)",
+      "vibe": "Medieval core, markets, everything on foot",
+      "stay_here_if": "You want to walk to every sight"
+    },
+    {
+      "name": "University quarter (Via Zamboni / Piazza Verdi)",
+      "vibe": "Student bars, cheap food, graffiti, loud at night",
+      "stay_here_if": "You want the student scene and do not need quiet"
+    },
+    {
+      "name": "Pratello / Saragozza",
+      "vibe": "Bar street with a local crowd; quieter porticoes toward San Luca",
+      "stay_here_if": "You want osterie and evenings out with locals"
+    },
+    {
+      "name": "Santo Stefano",
+      "vibe": "Elegant, calm, the prettiest piazza in town",
+      "stay_here_if": "You want pretty and peaceful"
+    },
+    {
+      "name": "Bolognina (behind the station)",
+      "vibe": "Multicultural, cheaper, most of the hostels",
+      "stay_here_if": "You are on a budget or have early trains"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Piazza Maggiore and the Basilica di San Petronio",
+      "category": "landmark",
+      "why": "The city's living room, with an unfinished giant of a church and Neptune's fountain next door",
+      "price_note": "Free; small fees for the basilica's side chapels and terrace",
+      "booking": "none"
+    },
+    {
+      "name": "The Two Towers (Asinelli and Garisenda)",
+      "category": "landmark",
+      "why": "Medieval skyscrapers and the city's symbol; the Garisenda leans more than Pisa's tower",
+      "price_note": "View from the street only: the Asinelli climb has been closed since October 2023 while the leaning Garisenda is stabilized, with no reopening date",
+      "booking": "none",
+      "student_tip": "For a view, climb the Torre dell'Orologio on Piazza Maggiore or walk up to San Michele in Bosco",
+      "verification": "verified",
+      "source": "https://www.bolognawelcome.com/home/find-book/torri-tour/"
+    },
+    {
+      "name": "Portico di San Luca",
+      "category": "outdoors",
+      "why": "The world's longest portico: 3.8 km and 666 arches uphill to a hilltop sanctuary",
+      "price_note": "Free; allow about an hour up from Porta Saragozza",
+      "booking": "none",
+      "student_tip": "A tourist road-train runs up from Piazza Maggiore if you only want to walk down"
+    },
+    {
+      "name": "Archiginnasio and the Anatomical Theatre",
+      "category": "history",
+      "why": "The university's first permanent home, with a carved wooden dissection hall from 1637",
+      "price_note": "Small entry fee for the theatre; courtyard free",
+      "booking": "recommended"
+    },
+    {
+      "name": "Basilica di Santo Stefano (the Seven Churches)",
+      "category": "history",
+      "why": "A maze of interlocking churches and cloisters, some over 1,000 years old",
+      "price_note": "Free (donation)",
+      "booking": "none"
+    },
+    {
+      "name": "Quadrilatero market streets",
+      "category": "food",
+      "why": "Medieval lanes of delis, fishmongers and pasta shops just off Piazza Maggiore",
+      "price_note": "Free to wander",
+      "booking": "none",
+      "student_tip": "Buy mortadella and bread here, then eat it with a glass of wine at Osteria del Sole, which serves only drinks"
+    },
+    {
+      "name": "Torre dell'Orologio and Palazzo d'Accursio",
+      "category": "viewpoint",
+      "why": "Clock-tower terrace over Piazza Maggiore, with the city art collection included",
+      "price_note": "Paid; timed entry",
+      "booking": "recommended"
+    },
+    {
+      "name": "University quarter and Palazzo Poggi",
+      "category": "neighborhood",
+      "why": "Via Zamboni's student life and the university's cabinets of anatomical waxes and old science",
+      "price_note": "Streets free; museum paid, reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Pinacoteca Nazionale di Bologna",
+      "category": "museum",
+      "why": "Raphael, Giotto and the Bolognese school (the Carracci, Guido Reni)",
+      "price_note": "Paid; free first Sunday of the month; reduced state rate for EU citizens aged 18-25",
+      "booking": "none"
+    },
+    {
+      "name": "MAMbo and Museo Morandi",
+      "category": "museum",
+      "why": "Modern art in a former bakery, plus Giorgio Morandi's quiet still lifes",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Giardini Margherita",
+      "category": "outdoors",
+      "why": "The main park, where students picnic; old greenhouses turned into a cafe and co-working space",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walk the porticoes (a UNESCO World Heritage site since 2021)",
+    "Santo Stefano's seven churches",
+    "Climb the portico to San Luca",
+    "Sotto le Stelle del Cinema: free films on a giant screen in Piazza Maggiore, mid-June to mid-August",
+    "First Sunday of the month: Pinacoteca Nazionale free",
+    "The whispering gallery under the Voltone del Podestà: speak into one corner, be heard in the opposite one"
+  ],
+  "student_discounts": [
+    "Reduced tickets at civic museums (MAMbo, Museo Civico Archeologico, Museo Medievale) for students and under-26s",
+    "EU citizens aged 18-25 pay the reduced state rate at the Pinacoteca Nazionale",
+    "Discounted TPER passes for students enrolled at the University of Bologna",
+    "Enrolled University of Bologna students living in student residences are exempt from the tourist tax"
+  ],
+  "hidden_gems": [
+    "Finestrella di Via Piella (a little window onto a hidden canal)",
+    "San Michele in Bosco (free hilltop view over the red roofs)",
+    "Santa Maria della Vita (a terracotta Lamentation with screaming, life-size figures)",
+    "Museo della Musica and the Oratorio di Santa Cecilia",
+    "Cineteca di Bologna's Cinema Modernissimo (restored underground Art Nouveau cinema)",
+    "Mercato Ritrovato (Saturday farmers' market at the Cineteca)"
+  ],
+  "day_trips": [
+    {
+      "name": "Modena",
+      "minutes": 25,
+      "mode": "regional train",
+      "why": "Balsamic vinegar, a Romanesque cathedral, and Ferrari museums here and in Maranello"
+    },
+    {
+      "name": "Ferrara",
+      "minutes": 30,
+      "mode": "regional train",
+      "why": "Moated castle and Renaissance streets best seen by bike"
+    },
+    {
+      "name": "Parma",
+      "minutes": 55,
+      "mode": "regional train",
+      "why": "Prosciutto, Parmigiano and a frescoed cathedral"
+    },
+    {
+      "name": "Ravenna",
+      "minutes": 70,
+      "mode": "regional train",
+      "why": "The best Byzantine mosaics outside Istanbul"
+    },
+    {
+      "name": "Florence",
+      "minutes": 37,
+      "mode": "Frecciarossa / Italo",
+      "why": "The Renaissance in a day; book the Uffizi ahead"
+    },
+    {
+      "name": "Rimini",
+      "minutes": 60,
+      "mode": "Frecciarossa or regional train",
+      "why": "The nearest beach and summer clubs"
+    },
+    {
+      "name": "Venice",
+      "minutes": 90,
+      "mode": "Frecciarossa / Italo",
+      "why": "Doable in a long day; check the day-tripper access fee calendar in spring and summer"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "florence",
+    "venice",
+    "milan",
+    "verona",
+    "rome",
+    "cinque-terre",
+    "turin",
+    "pisa",
+    "siena",
+    "naples"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Tagliatelle al ragù (never ask for 'spaghetti bolognese')",
+      "Tortellini in brodo",
+      "Lasagne verdi",
+      "Mortadella",
+      "Crescentine or tigelle with cured meats and squacquerone cheese",
+      "Gramigna alla salsiccia",
+      "Pignoletto (local sparkling white)"
+    ],
+    "cheap_eats": [
+      "Osteria dell'Orsa (shared tables, big plates of tagliatelle, student prices)",
+      "Mercato delle Erbe food stalls",
+      "Fresh-pasta counters such as Sfoglia Rina",
+      "Piadina and crescentine stands",
+      "Bring-your-own deli picnic at Osteria del Sole"
+    ],
+    "coffee": [
+      "Caffè Terzi (specialty, near the Jewish quarter)",
+      "Aroma (specialty, Via Porta Nova)"
+    ],
+    "markets": [
+      "Mercato delle Erbe (covered market, food court by night)",
+      "Quadrilatero and Mercato di Mezzo",
+      "La Piazzola (clothes and bargains, Friday and Saturday at Piazza VIII Agosto)",
+      "Mercato Ritrovato (Saturday farmers' market)"
+    ],
+    "typical_prices": {
+      "coffee": 1.3,
+      "beer": 5,
+      "cheap_meal": 10,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Via del Pratello",
+        "vibe": "A whole street of osterie and pubs; the locals' night out"
+      },
+      {
+        "name": "University quarter (Via Zamboni, Piazza Verdi, Via Petroni)",
+        "vibe": "Cheap drinks, students on the pavement, late and noisy"
+      },
+      {
+        "name": "Mercato delle Erbe (Via Belvedere)",
+        "vibe": "Aperitivo and bar tables around the market"
+      },
+      {
+        "name": "Via Mascarella",
+        "vibe": "Live jazz and wine bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Osteria del Sole",
+        "type": "historic wine bar",
+        "note": "Pouring wine since 1465; drinks only, bring your own food; closes mid-evening"
+      },
+      {
+        "name": "Cantina Bentivoglio",
+        "type": "jazz club and wine cellar",
+        "note": "Live jazz most nights on Via Mascarella"
+      },
+      {
+        "name": "Cassero LGBTI+ Center",
+        "type": "club and community center",
+        "note": "Italy's best-known LGBTQ+ venue, with club nights Wednesday to Saturday in a former salt warehouse"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Aperitivo 6:30-9pm; bars to 1 or 2am (earlier in the university zone on weeknights); clubs to 4am.",
+    "dress_code_note": "Casual and student-friendly everywhere.",
+    "student_nights": "Erasmus Student Network Bologna runs weekly parties and trips; Wednesday and Thursday are the big student nights around Via Zamboni and Pratello."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Allowed in general, but city ordinances limit evening takeaway alcohol sales and glass bottles in the university zone (Piazza Verdi, Via Petroni) and other nightlife streets; hours change by season.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Arte Fiera contemporary art fair and Art City White Night (late January or early February)"
+    ],
+    "Mar": [
+      "Cosmoprof beauty trade fair (hotel prices spike)",
+      "Bologna Children's Book Fair (March or April)"
+    ],
+    "Jun": [
+      "Il Cinema Ritrovato film festival (late June)",
+      "Sotto le Stelle del Cinema: free open-air films in Piazza Maggiore (to mid-August)",
+      "Bologna Pride"
+    ],
+    "Oct": [
+      "Feast of San Petronio, the patron saint (4 October)",
+      "Bologna Jazz Festival (October to November)"
+    ],
+    "Nov": [
+      "Cioccoshow chocolate fair"
+    ],
+    "Dec": [
+      "Fiera di Santa Lucia Christmas market under the portico of the Servi",
+      "New Year's Eve burning of the Vecchione effigy in Piazza Maggiore"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Nov",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot and very humid; in August students are gone and many osterie close"
+      },
+      {
+        "month": "Mar",
+        "why": "Big trade fairs (Cosmoprof, the Children's Book Fair) can double room prices for a few days"
+      }
+    ],
+    "weather_summary": "Hot, humid summers; cold, damp, foggy winters. The porticoes keep you dry all year."
+  },
+  "costs": {
+    "hostel_bed": [
+      28,
+      55
+    ],
+    "budget_hotel": [
+      80,
+      150
+    ],
+    "mid_hotel": [
+      140,
+      240
+    ],
+    "daily_budget": 60,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in 2026: hostels and campsites EUR 2.80; hotels and tourist apartments EUR 4-7 depending on the nightly price per person (EUR 4 up to EUR 30.99, EUR 5.80 from EUR 31, EUR 6.50 from EUR 71, EUR 7 from EUR 121). Under-14s are exempt.",
+      "verification": "verified",
+      "source": "https://www.bolognawelcome.com/it/informazioni/tassa-di-soggiorno"
+    }
+  },
+  "safety": {
+    "overall": "Safe and lively at all hours; petty theft and bike theft are the main problems.",
+    "pickpocket_hotspots": [
+      "Bologna Centrale station and the underpass",
+      "Via dell'Indipendenza",
+      "Piazza Maggiore and the Quadrilatero on market days",
+      "Crowded buses between the station and the center"
+    ],
+    "scams": [
+      "Stolen bikes sold cheaply around Piazza Verdi: buying one is a crime and you can be charged",
+      "Fake charity petitions around the station",
+      "Street dealers approaching students in the university zone; possession brings penalties for you, not just them"
+    ],
+    "areas_caution_night": [
+      "Around the station, Piazza XX Settembre and Parco della Montagnola after dark",
+      "Piazza Verdi very late at night, when it can get rowdy"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely, including on buses; a little cash for market stalls and old osterie.",
+    "tap_water": "Safe; public fountains in parks and squares.",
+    "plug": "Type F/L",
+    "closures": "Many museums close on Mondays. Small shops shut Thursday afternoons and Sundays; lots of restaurants close in August.",
+    "lgbtq": "One of Italy's most LGBTQ+-friendly cities, home of the Cassero and the national Arcigay movement.",
+    "accessibility": "Flat center with continuous porticoes, but uneven paving and steps between portico levels; buses are low-floor. The Marconi Express is step-free."
+  },
+  "etiquette": [
+    "It is tagliatelle al ragù; 'spaghetti bolognese' does not exist here",
+    "No cheese on seafood pasta and no cappuccino after a meal",
+    "Residents live above the bars: keep the noise down under the porticoes late at night",
+    "Do not lock bikes to portico columns or railings with a 'no bikes' sign; they get removed"
+  ],
+  "rules_and_fines_2026": [
+    "On weekends and public holidays (T-Days), Via Rizzoli, Via Ugo Bassi and Via dell'Indipendenza are closed to all traffic, buses included, so bus stops move",
+    "Most of the city has a 30 km/h speed limit ('Città 30'), which applies to rental cars, mopeds and e-bikes alike",
+    "Evening limits on takeaway alcohol and glass in the university zone",
+    "Validate bus tickets on boarding (or tap your card); inspectors are frequent on the airport and station routes",
+    "The area at the foot of the Two Towers is fenced off for the Garisenda works"
+  ],
+  "whats_new_2026": [
+    "Tourist tax for 2026 runs from EUR 4 to EUR 7 a night by room price, with hostels at EUR 2.80; the higher rates brought in for the 2025 Jubilee were kept",
+    "Bologna's first modern tram line (the Red Line) was built and tested through 2026; the city said rides would be free for the first months of service. Bus routes were diverted around the works",
+    "The Asinelli Tower is still closed to climbers, with no reopening date",
+    "Bus single ticket is EUR 2.30 (EUR 1.50 until March 2025), among the highest in Italy"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "food",
+      "student-city",
+      "history",
+      "nightlife",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "notes": "The best rail hub in Italy: Florence is 37 minutes away, Milan about an hour, Venice and Verona about 90 and 50 minutes, so Bologna works both as a base and as a day trip from Florence. One full day covers the center; stay two for the food and a side trip to Modena, Ferrara or Ravenna. No single must-book sight, so it is easy to add at short notice. Penalize trade-fair dates (bed prices) and August (heat and closures)."
+  },
+  "sources": [
+    {
+      "label": "Bologna tourist tax 2026 (Bologna Welcome, official tourism site)",
+      "url": "https://www.bolognawelcome.com/it/informazioni/tassa-di-soggiorno",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Marconi Express fares (official)",
+      "url": "https://marconiexpress.it/en/tickets/fares",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Getting around Bologna: bus tickets, bikes, taxis (Bologna Welcome)",
+      "url": "https://www.bolognawelcome.com/it/informazioni/how-to-get-around",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Asinelli Tower closed for maintenance (Bologna Welcome)",
+      "url": "https://www.bolognawelcome.com/home/find-book/torri-tour/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bologna tram: free rides at launch, testing (Il Resto del Carlino, March 2026)",
+      "url": "https://www.ilrestodelcarlino.it/bologna/economia/tram-gratis-primi-mesi-lpvwn3zw",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Whether the Red Line tram is carrying passengers yet, and its fare",
+      "TPER 24-hour ticket and City Pass prices (official TPER fare list not opened)",
+      "Tourist tax: maximum number of taxed nights (not stated on the official page) and whether the 2026 rates carry into 2027",
+      "Airport taxi fare",
+      "Night bus lines and hours",
+      "Alcohol ordinance hours and zones",
+      "Attraction prices (Torre dell'Orologio, Anatomical Theatre, San Petronio terrace)",
+      "Asinelli Tower reopening date",
+      "venue list",
+      "Trade fair and festival dates"
+    ]
+  }
+}

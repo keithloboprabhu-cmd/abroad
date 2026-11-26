@@ -1,0 +1,651 @@
+{
+  "id": "madrid",
+  "name": "Madrid",
+  "country_code": "ES",
+  "region": "Southern Europe",
+  "lat": 40.4168,
+  "lng": -3.7038,
+  "timezone": "Europe/Madrid",
+  "currency": "EUR",
+  "languages": [
+    "Spanish"
+  ],
+  "tagline": "Spain's capital: three world-class art museums, tapas bars on every corner and nights that start after midnight.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Universidad Complutense de Madrid",
+      "Universidad Carlos III de Madrid (UC3M)",
+      "Universidad Autónoma de Madrid",
+      "IE University",
+      "Saint Louis University Madrid",
+      "NYU Madrid, Syracuse Madrid, CIEE, IES, API program centers"
+    ],
+    "note": "With Barcelona, the main US study-abroad base in Spain, and the hub of the country's high-speed rail network."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MAD",
+        "name": "Adolfo Suárez Madrid-Barajas",
+        "km_to_center": 12
+      }
+    ],
+    "main_rail_stations": [
+      "Madrid Puerta de Atocha-Almudena Grandes (high-speed trains to Barcelona, Seville, Málaga, Valencia)",
+      "Madrid Chamartín-Clara Campoamor (trains north and northwest, plus some Valencia and Alicante services)"
+    ],
+    "intercity_bus": "Estación Sur at Méndez Álvaro (most Alsa, Avanza and FlixBus routes); Avenida de América and Moncloa for buses north and to El Escorial"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MAD",
+      "mode": "metro",
+      "route": "Line 8 (pink) from T1-T2-T3 or T4",
+      "to": "Nuevos Ministerios (change for Sol, Gran Vía or Atocha)",
+      "minutes": 35,
+      "price": 4.5,
+      "currency": "EUR",
+      "notes": "EUR 1.50 single plus the EUR 3 airport supplement. The Tourist Travel Pass and monthly passes include the supplement; a 10-trip ticket does not. The tourism board page still shows the old EUR 1.50-2.00 distance fare; the transport authority announced a flat EUR 1.50 Zone A single from October 2026. Metro runs 6:00am to 1:30am.",
+      "verification": "verified",
+      "sources": [
+        "https://www.esmadrid.com/en/madrid-metro",
+        "https://crtm.es/comunicacion/sala-de-prensa/noticias/noticias/10092026-diaz-ayuso-anuncia-tarifa-unica-de-1-5-euros-para-el-billete-sencillo-de-la-zona-a-de-metro-desde-octubre/"
+      ]
+    },
+    {
+      "from_iata": "MAD",
+      "mode": "train",
+      "route": "Cercanías C-1 or C-10 (from T4 only)",
+      "to": "Chamartín (about 12 min), Nuevos Ministerios, Atocha (about 25 min)",
+      "minutes": 25,
+      "price": 2.6,
+      "currency": "EUR",
+      "notes": "Cheapest fast option, with no airport supplement, but it leaves only from Terminal 4 (free shuttle bus from T1-T3). Trains run roughly 6am to midnight. Free with a same-day long-distance Renfe ticket.",
+      "verification": "verified",
+      "sources": [
+        "https://spain.info/en/aeroplane/adolfo-suarez-madrid-barajas-airport",
+        "https://www.esmadrid.com/tren-cercanias-madrid"
+      ]
+    },
+    {
+      "from_iata": "MAD",
+      "mode": "bus",
+      "route": "Exprés Aeropuerto (line 203), T4-T2-T1 via O'Donnell and Cibeles",
+      "to": "Atocha station (Plaza de Cibeles only between 11:30pm and 6am)",
+      "minutes": 40,
+      "price": 5.1,
+      "currency": "EUR",
+      "notes": "Runs 24 hours, every 15-20 minutes by day and every 35 minutes at night. Pay the driver in cash (no notes over EUR 20) or by contactless card. Spain's national tourism site lists EUR 5; the Madrid tourism board lists EUR 5.10, used here.",
+      "verification": "verified",
+      "source": "https://www.esmadrid.com/en/airport-express-shuttle"
+    },
+    {
+      "from_iata": "MAD",
+      "mode": "taxi",
+      "route": "Official white taxi, flat fare",
+      "to": "Anywhere inside the M-30 ring road (all of the center)",
+      "minutes": 25,
+      "price": 33,
+      "currency": "EUR",
+      "notes": "Fixed fare in both directions, luggage included, day or night. Use the official rank only and refuse anyone offering rides inside the terminal.",
+      "verification": "verified",
+      "source": "https://spain.info/en/aeroplane/adolfo-suarez-madrid-barajas-airport"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "A big, cheap and clean metro (6:00am to 1:30am) plus EMT city buses and Cercanías commuter trains. The center from the Royal Palace to Retiro is walkable in 40 minutes.",
+    "tickets": [
+      {
+        "name": "Metro single (Zone A)",
+        "price": 1.5,
+        "currency": "EUR",
+        "notes": "Flat fare from October 2026; before that it rose to EUR 2.00 for 10 or more stations, which the tourism board page still shows. Tap a bank card or phone at the gate, or load it on a Tarjeta Multi.",
+        "verification": "verified",
+        "sources": [
+          "https://crtm.es/comunicacion/sala-de-prensa/noticias/noticias/10092026-diaz-ayuso-anuncia-tarifa-unica-de-1-5-euros-para-el-billete-sencillo-de-la-zona-a-de-metro-desde-octubre/",
+          "https://euroweeklynews.com/2026/09/16/passengers-travelling-around-madrid-are-soon-to-get-a-cheaper-deal-heres-where-you-can-cut-costs/",
+          "https://www.esmadrid.com/en/madrid-metro"
+        ]
+      },
+      {
+        "name": "10-trip Metrobús (metro Zone A + EMT buses)",
+        "price": 7.3,
+        "currency": "EUR",
+        "notes": "Discounted price, valid to 31 December 2026; it can be shared between people. Needs a Tarjeta Multi card (EUR 2.50).",
+        "verification": "verified",
+        "sources": [
+          "https://www.esmadrid.com/en/madrid-metro",
+          "https://crtm.es/billetes-y-tarifas/billetes-y-abonos/metro/?lang=en"
+        ]
+      },
+      {
+        "name": "Airport supplement (metro)",
+        "price": 3,
+        "currency": "EUR",
+        "notes": "Added to any single or 10-trip ride that starts or ends at the airport stations.",
+        "verification": "verified",
+        "source": "https://www.esmadrid.com/en/madrid-metro"
+      },
+      {
+        "name": "EMT city bus single",
+        "price": 1.5,
+        "currency": "EUR",
+        "notes": "Pay on board by contactless card or cash.",
+        "verification": "verified",
+        "source": "https://spain.info/en/aeroplane/adolfo-suarez-madrid-barajas-airport"
+      }
+    ],
+    "passes": [
+      "Tourist Travel Pass (Abono Turístico) for 1, 2, 3, 5 or 7 days; includes the airport supplement",
+      "Abono Joven 30-day youth pass (under 26), half price to 31 December 2026; worth it for a semester",
+      "Tarjeta Multi (EUR 2.50) to hold 10-trip tickets"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Metro de Madrid",
+      "EMT Madrid",
+      "Citymapper",
+      "Renfe Cercanías",
+      "BiciMAD",
+      "Cabify"
+    ],
+    "rideshare": [
+      "Uber",
+      "Cabify",
+      "Bolt",
+      "FREENOW (taxis)"
+    ],
+    "bikes_scooters": "BiciMAD is the public electric bike share, with docks across the center. Madrid is hilly and traffic is heavy, so most students walk or take the metro.",
+    "night_transport": "Metro stops at 1:30am. Night buses ('búhos') fan out from Plaza de Cibeles all night; taxis and Cabify are plentiful and cheap by US standards."
+  },
+  "neighborhoods": [
+    {
+      "name": "Malasaña",
+      "vibe": "Vintage shops, dive bars, student crowd",
+      "stay_here_if": "You want nightlife on your doorstep"
+    },
+    {
+      "name": "La Latina",
+      "vibe": "Tapas streets (Cava Baja), Sunday Rastro market",
+      "stay_here_if": "You came to eat and bar-hop"
+    },
+    {
+      "name": "Lavapiés",
+      "vibe": "Multicultural, cheap eats, street art",
+      "stay_here_if": "You want the cheapest central beds"
+    },
+    {
+      "name": "Barrio de las Letras (Huertas)",
+      "vibe": "Literary quarter between Sol and the Prado",
+      "stay_here_if": "You want museums and bars within a short walk"
+    },
+    {
+      "name": "Chueca",
+      "vibe": "LGBTQ+ heart of the city, cafes and terraces",
+      "stay_here_if": "You want lively, central and welcoming"
+    },
+    {
+      "name": "Sol / Gran Vía",
+      "vibe": "The busy tourist core, most hostels",
+      "stay_here_if": "It is a short first visit and you want to be central"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Museo del Prado",
+      "category": "museum",
+      "why": "Velázquez's Las Meninas, Goya's Black Paintings, Bosch's Garden of Earthly Delights",
+      "price_note": "EUR 15 general. Free for everyone Monday-Saturday 6-8pm and Sundays and holidays 5-7pm; expect a line. Students aged 18-25 are widely reported to get in free with ID; confirm on the museum's site.",
+      "booking": "recommended",
+      "student_tip": "Go for the free last two hours and head straight to Velázquez and Goya",
+      "verification": "verified",
+      "source": "https://www.esmadrid.com/en/tourist-information/museo-del-prado"
+    },
+    {
+      "name": "Museo Reina Sofía",
+      "category": "museum",
+      "why": "Picasso's Guernica, plus Dalí and Miró",
+      "price_note": "Paid; free in the evening on most days and on Sunday afternoon. Closed Tuesdays.",
+      "booking": "recommended"
+    },
+    {
+      "name": "Museo Thyssen-Bornemisza",
+      "category": "museum",
+      "why": "Eight centuries of European painting in one manageable building",
+      "price_note": "Paid; the permanent collection is free on Monday afternoons",
+      "booking": "recommended"
+    },
+    {
+      "name": "Royal Palace (Palacio Real)",
+      "category": "landmark",
+      "why": "Europe's largest working royal palace, with the armory and throne room",
+      "price_note": "Paid, with a reduced student rate. The free late-afternoon slots are for EU and Latin American citizens only. Closes without notice for state events.",
+      "booking": "recommended"
+    },
+    {
+      "name": "Retiro Park",
+      "category": "outdoors",
+      "why": "Rowing lake, Crystal Palace and Sunday crowds; a UNESCO site with the Paseo del Prado",
+      "price_note": "Free; rowing boats cost a few euros",
+      "booking": "none"
+    },
+    {
+      "name": "Plaza Mayor & Puerta del Sol",
+      "category": "landmark",
+      "why": "The old Habsburg square and the city's zero-kilometer point",
+      "price_note": "Free; do not eat on the square itself, it is overpriced",
+      "booking": "none"
+    },
+    {
+      "name": "Gran Vía",
+      "category": "neighborhood",
+      "why": "Early 1900s skyscrapers, theaters and rooftop bars",
+      "price_note": "Free to walk; rooftop terraces charge entry or a drink minimum",
+      "booking": "none"
+    },
+    {
+      "name": "Temple of Debod",
+      "category": "viewpoint",
+      "why": "A real Egyptian temple in a park, and the classic sunset spot",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "El Rastro flea market",
+      "category": "culture",
+      "why": "Huge Sunday street market in La Latina, followed by vermouth and tapas",
+      "price_note": "Free; Sundays and holidays, mornings to about 3pm",
+      "booking": "none",
+      "student_tip": "Keep your phone in a front pocket; the crowd is dense"
+    },
+    {
+      "name": "Santiago Bernabéu stadium",
+      "category": "sports",
+      "why": "Real Madrid's rebuilt stadium and museum tour",
+      "price_note": "Paid tour; match tickets sell fast and cost far more for big games",
+      "booking": "required",
+      "student_tip": "The Santiago Bernabéu metro station is closed until at least early 2027; use the free S10 bus from Nuevos Ministerios or walk 15 minutes"
+    }
+  ],
+  "free_and_cheap": [
+    "Prado free entry in the last two hours every day",
+    "Reina Sofía and Thyssen free evening or Monday slots",
+    "Sunset at the Temple of Debod",
+    "Retiro Park and the Crystal Palace",
+    "El Rastro on Sunday morning",
+    "Free tapa with a drink in old-school bars around La Latina and Lavapiés"
+  ],
+  "student_discounts": [
+    "Prado: free for students 18-25 with ID (confirm current rules)",
+    "Abono Joven youth transit pass for under-26s",
+    "Reduced student tickets at the Royal Palace and most museums; bring a physical student ID or ISIC"
+  ],
+  "hidden_gems": [
+    "Museo Sorolla, the painter's house and garden",
+    "San Antonio de la Florida chapel with Goya's frescoes",
+    "Matadero Madrid arts center in a former slaughterhouse by the river",
+    "Madrid Río park along the Manzanares",
+    "Mercado de Antón Martín, a real neighborhood market",
+    "Cerro del Tío Pío ('Seven Tits' hill) for a skyline sunset"
+  ],
+  "day_trips": [
+    {
+      "name": "Toledo",
+      "minutes": 33,
+      "mode": "Avant high-speed train from Atocha",
+      "why": "Hilltop medieval city of three cultures; book the train ahead on weekends"
+    },
+    {
+      "name": "Segovia",
+      "minutes": 30,
+      "mode": "high-speed train from Chamartín, then a short bus",
+      "why": "Roman aqueduct, fairy-tale Alcázar, roast suckling pig"
+    },
+    {
+      "name": "San Lorenzo de El Escorial",
+      "minutes": 60,
+      "mode": "Cercanías C-3a or bus from Moncloa",
+      "why": "Philip II's vast monastery-palace in the mountains"
+    },
+    {
+      "name": "Alcalá de Henares",
+      "minutes": 40,
+      "mode": "Cercanías C-2 or C-7",
+      "why": "Cervantes' birthplace and a historic university town"
+    },
+    {
+      "name": "Aranjuez",
+      "minutes": 45,
+      "mode": "Cercanías C-3",
+      "why": "Royal palace and riverside gardens"
+    },
+    {
+      "name": "Ávila",
+      "minutes": 90,
+      "mode": "regional train",
+      "why": "A complete ring of medieval walls you can walk"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "barcelona",
+    "seville",
+    "valencia",
+    "granada",
+    "salamanca",
+    "malaga",
+    "lisbon",
+    "porto",
+    "bilbao",
+    "san-sebastian"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Bocadillo de calamares (fried squid sandwich) near Plaza Mayor",
+      "Cocido madrileño, a three-course chickpea stew (winter lunch)",
+      "Churros or porras with thick hot chocolate",
+      "Tortilla de patatas",
+      "Huevos rotos",
+      "Vermut de grifo (vermouth on tap) on a Sunday",
+      "Callos a la madrileña (tripe stew), for the curious"
+    ],
+    "cheap_eats": [
+      "Menú del día weekday lunch (about EUR 13-16 for three courses and a drink)",
+      "Bocadillo de calamares for about EUR 4-5",
+      "Lavapiés for Indian, Senegalese and Bangladeshi food",
+      "Mercado de San Fernando and Mercado de Antón Martín stalls"
+    ],
+    "coffee": [
+      "Toma Café (specialty coffee, Malasaña)",
+      "Hola Coffee (specialty, Lavapiés)"
+    ],
+    "markets": [
+      "Mercado de San Miguel (pretty, pricey, touristy)",
+      "Mercado de la Cebada (La Latina)",
+      "Mercado de Antón Martín",
+      "El Rastro (Sunday flea market)"
+    ],
+    "typical_prices": {
+      "coffee": 1.8,
+      "beer": 3,
+      "cheap_meal": 14,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Malasaña",
+        "vibe": "Indie bars and small clubs, the student default"
+      },
+      {
+        "name": "Chueca",
+        "vibe": "LGBTQ+ bars and terraces, open to everyone"
+      },
+      {
+        "name": "La Latina",
+        "vibe": "Tapas crawl and Sunday afternoon drinking"
+      },
+      {
+        "name": "Huertas / Barrio de las Letras",
+        "vibe": "Bar street popular with international students"
+      },
+      {
+        "name": "Lavapiés",
+        "vibe": "Cheap, alternative, late"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Sala El Sol",
+        "type": "live music club",
+        "note": "Basement venue off Gran Vía open since 1979; concerts then a club night"
+      },
+      {
+        "name": "Teatro Kapital",
+        "type": "club",
+        "note": "Seven-floor club in a former theater near Atocha, a rite of passage for study-abroad groups"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Dinner 9-11pm; bars fill after 11pm; clubs get going at 1:30am and close around 6am.",
+    "dress_code_note": "Casual in Malasaña and Lavapiés; the big clubs turn away sportswear, shorts and flip-flops.",
+    "student_nights": "Promoters run guest lists with free or cheap entry before about 1:30am for international students, mostly Wednesday to Saturday. Check the cover and drink prices before you go in."
+  },
+  "cannabis": {
+    "status": "decriminalized in private; fined in public",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in the street or parks (botellón) is banned across the Madrid region and fined, reportedly up to EUR 600. Shops cannot sell alcohol at night, and unlicensed street can-sellers are illegal.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Three Kings parade (5 January)"
+    ],
+    "Feb": [
+      "Carnival",
+      "ARCO contemporary art fair (late February or early March)"
+    ],
+    "Mar": [
+      "Semana Santa processions (March or April)"
+    ],
+    "May": [
+      "Dos de Mayo regional holiday (2 May)",
+      "San Isidro, the city's own festival, with free concerts and open-air dances (around 15 May)"
+    ],
+    "Jun": [
+      "Orgullo (Madrid Pride), one of Europe's biggest, late June into early July"
+    ],
+    "Jul": [
+      "Veranos de la Villa summer arts program",
+      "Mad Cool music festival"
+    ],
+    "Aug": [
+      "Verbenas de San Cayetano, San Lorenzo and La Paloma street parties (first half of August)"
+    ],
+    "Oct": [
+      "Fiesta Nacional military parade (12 October)"
+    ],
+    "Dec": [
+      "Christmas lights and the Plaza Mayor Christmas market",
+      "New Year's Eve grapes at Puerta del Sol (31 December)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Dry heat that often tops 38°C; do sights before noon and after 7pm. Many locals leave in August and some small restaurants close."
+      }
+    ],
+    "weather_summary": "High-plateau climate: very hot, dry summers and cold, bright winters with frosty nights."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      50
+    ],
+    "budget_hotel": [
+      80,
+      150
+    ],
+    "mid_hotel": [
+      140,
+      240
+    ],
+    "daily_budget": 58,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Madrid as of this research.",
+      "verification": "verified",
+      "source": "https://madridinforma.es/?p=59513"
+    }
+  },
+  "safety": {
+    "overall": "Safe, including late at night; the main risk is skilled pickpocketing in the center and on the metro.",
+    "pickpocket_hotspots": [
+      "Puerta del Sol and Gran Vía",
+      "Plaza Mayor",
+      "Metro lines 1, 2 and 8 (airport), especially at the doors",
+      "El Rastro on Sundays",
+      "Atocha station",
+      "Terrace tables (phones left on the table)"
+    ],
+    "scams": [
+      "Clipboard 'petitions' for a fake charity while a partner picks your pocket",
+      "A sprig of rosemary pressed into your hand near the Royal Palace or cathedral, then a demand for money",
+      "Fake plainclothes police asking to check your wallet",
+      "Mustard or 'bird mess' on your jacket and a helpful stranger",
+      "Unofficial airport drivers; the real taxi fare is a flat EUR 33"
+    ],
+    "areas_caution_night": [
+      "Around Sol and Calle Montera in the small hours (phone snatching from people who have been drinking)",
+      "Casa de Campo park after dark"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and phone payments nearly everywhere; keep a few euros for market stalls and old bars.",
+    "tap_water": "Safe and good; Madrid's mountain water is among Spain's best.",
+    "plug": "Type C/F",
+    "closures": "Prado open daily; Reina Sofía closed Tuesdays; many other museums closed Mondays. Small shops close on Sundays and some shut 2-5pm. Many family restaurants close for part of August.",
+    "lgbtq": "Very friendly; Chueca is one of Europe's best-known LGBTQ+ districts and Pride is huge.",
+    "accessibility": "Most central metro stations have lifts, but not all; EMT buses are low-floor. The old center has some steep, narrow streets."
+  },
+  "etiquette": [
+    "Lunch is 2-4pm and dinner after 9pm; kitchens are closed in between",
+    "Greet with 'hola' or 'buenas' when you walk into a shop or bar",
+    "Do not expect the bill until you ask for it ('la cuenta, por favor')",
+    "Keep your voice down on the metro and in residential streets at night"
+  ],
+  "rules_and_fines_2026": [
+    "Street drinking (botellón) is banned and fined across the region",
+    "The metro airport supplement (EUR 3) applies to single and 10-trip tickets; riding without it means a penalty fare",
+    "Low-emission zone covers the whole city: do not rent an older car without checking its environmental sticker (EUR 200 fine)",
+    "Buying from unlicensed street sellers of cans or counterfeit goods can be fined"
+  ],
+  "whats_new_2026": [
+    "Since 1 June 2026 you can tap a bank card or phone at every metro gate for a single ride",
+    "Flat EUR 1.50 metro single for all of Zone A from October 2026",
+    "Santiago Bernabéu metro station (line 10) closed since 28 March 2026 until at least early 2027; free S10 replacement bus",
+    "Metro line 6 (the circular line) closes at 11pm Sunday to Thursday for upgrade works",
+    "10-trip ticket and youth pass discounts extended to 31 December 2026",
+    "City and region confirmed in mid-2026 that they will not introduce a tourist tax"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "art",
+      "nightlife",
+      "food",
+      "day-trips",
+      "history"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "May",
+      "Jun",
+      "Oct",
+      "Dec"
+    ],
+    "notes": "Best rail hub in Spain: pair with Toledo or Segovia day trips and AVE weekends to Seville, Valencia or Barcelona. Penalize July-August heat; boost mid-May (San Isidro) and early July (Pride)."
+  },
+  "sources": [
+    {
+      "label": "esMadrid: metro fares valid to 31 December 2026",
+      "url": "https://www.esmadrid.com/en/madrid-metro",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "CRTM: flat EUR 1.50 Zone A metro single from October 2026",
+      "url": "https://crtm.es/comunicacion/sala-de-prensa/noticias/noticias/10092026-diaz-ayuso-anuncia-tarifa-unica-de-1-5-euros-para-el-billete-sencillo-de-la-zona-a-de-metro-desde-octubre/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "CRTM: metro ticket discounts July-December 2026",
+      "url": "https://crtm.es/billetes-y-tarifas/billetes-y-abonos/metro/?lang=en",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "esMadrid: Airport Express bus",
+      "url": "https://www.esmadrid.com/en/airport-express-shuttle",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Spain.info: Madrid-Barajas airport transport",
+      "url": "https://spain.info/en/aeroplane/adolfo-suarez-madrid-barajas-airport",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "esMadrid: Cercanías trains",
+      "url": "https://www.esmadrid.com/tren-cercanias-madrid",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Madrid Informa: city and region reject a tourist tax (July 2026)",
+      "url": "https://madridinforma.es/?p=59513",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "esMadrid: Museo del Prado",
+      "url": "https://www.esmadrid.com/en/tourist-information/museo-del-prado",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Infobae: bank-card payment at metro gates from 1 June 2026",
+      "url": "https://www.infobae.com/espana/2026/06/01/los-viajeros-de-metro-de-madrid-ya-pueden-pagar-con-tarjeta-o-movil-en-el-torno-sin-sacar-billete-en-todas-las-estaciones/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Euro Weekly News: Madrid metro flat fare from 1 October 2026",
+      "url": "https://euroweeklynews.com/2026/09/16/passengers-travelling-around-madrid-are-soon-to-get-a-cheaper-deal-heres-where-you-can-cut-costs/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Travelers Today: Santiago Bernabéu metro station closure",
+      "url": "https://www.travelerstoday.com/articles/61195/20261028/bernabeu-metro-station-closed-until-2027-how-reach-stadium-now.htm",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Street-drinking fine amount (EUR 600 not confirmed on an official page)",
+      "Airport Express fare (EUR 5.10 vs EUR 5 between official sites)",
+      "Whether tapping a bank card at the airport stations charges the supplement automatically",
+      "Prado free entry for students 18-25",
+      "Reina Sofía, Thyssen and Royal Palace prices and free slots",
+      "Tourist Travel Pass and Abono Joven prices",
+      "Low-emission zone fine (EUR 200, from a search summary of madrid.es, page not opened)",
+      "Fares after 31 December 2026",
+      "coffee shop list",
+      "venue list",
+      "event dates for 2027"
+    ]
+  }
+}

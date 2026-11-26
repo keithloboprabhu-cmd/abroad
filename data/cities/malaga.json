@@ -1,0 +1,590 @@
+{
+  "id": "malaga",
+  "name": "Málaga",
+  "country_code": "ES",
+  "region": "Southern Europe",
+  "lat": 36.7213,
+  "lng": -4.4214,
+  "timezone": "Europe/Madrid",
+  "currency": "EUR",
+  "languages": [
+    "Spanish"
+  ],
+  "tagline": "Picasso's hometown: a beach city with a revived old town, a Moorish fortress and the Costa del Sol's main airport.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universidad de Málaga (Centro Internacional de Español)",
+      "Malaca Instituto (language school)",
+      "Dickinson College in Málaga",
+      "ISA and API programs"
+    ],
+    "note": "Smaller than Seville or Granada for US programs but growing fast, helped by the airport, the beach and a booming tech scene."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "AGP",
+        "name": "Málaga-Costa del Sol",
+        "km_to_center": 8
+      }
+    ],
+    "main_rail_stations": [
+      "Málaga María Zambrano (high-speed trains to Madrid, Córdoba, Seville and Granada)",
+      "Málaga Centro-Alameda (end of the C-1 airport line, closest to the old town)"
+    ],
+    "intercity_bus": "Alsa and Avanza from the Estación de Autobuses beside María Zambrano (Granada, Ronda, Nerja, Marbella, Seville)"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "AGP",
+      "mode": "train",
+      "route": "Cercanías C-1 from the station opposite Terminal 3",
+      "to": "Málaga María Zambrano (8 min) and Málaga Centro-Alameda (12 min)",
+      "minutes": 12,
+      "price": 1.8,
+      "currency": "EUR",
+      "notes": "Cheapest and fastest; every 20 minutes or so, from early morning to around midnight, with no airport surcharge. The same line runs the other way to Torremolinos, Benalmádena and Fuengirola (up to EUR 2.70).",
+      "verification": "verified",
+      "sources": [
+        "https://www.spain.info/es/avion/aeropuerto-malaga",
+        "https://www.redtransporte.com/malaga/precios-abonos.html"
+      ]
+    },
+    {
+      "from_iata": "AGP",
+      "mode": "bus",
+      "route": "EMT line A Express",
+      "to": "María Zambrano station, Alameda Principal and Paseo del Parque",
+      "minutes": 25,
+      "price": 4,
+      "currency": "EUR",
+      "notes": "Useful if you are staying east of the old town; pay on board. The train is cheaper and quicker for most people.",
+      "verification": "verified",
+      "sources": [
+        "https://www.spain.info/es/avion/aeropuerto-malaga",
+        "https://www.redtransporte.com/malaga/precios-abonos.html"
+      ]
+    },
+    {
+      "from_iata": "AGP",
+      "mode": "taxi",
+      "route": "Metered taxi from the rank outside arrivals",
+      "to": "City center",
+      "minutes": 15,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Metered, with a minimum fare from the airport of EUR 17.37 on weekdays by day, EUR 21.72 on weekday nights and weekend days, and EUR 24.93 on weekend nights. Expect a little over the minimum to the old town; insist on the meter.",
+      "verification": "verified",
+      "source": "https://www.spain.info/es/avion/aeropuerto-malaga"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The old town is pedestrianized and small; the beach, port and museums are all within 20 minutes on foot. EMT buses reach the eastern beaches, two metro lines serve the university and the west, and the C-1 train runs along the coast.",
+    "tickets": [
+      {
+        "name": "EMT bus single",
+        "price": 1.4,
+        "currency": "EUR",
+        "notes": "Pay on board. A rise to EUR 1.50 was approved in principle in May 2026 but had not taken effect when checked.",
+        "verification": "verified",
+        "sources": [
+          "https://www.redtransporte.com/malaga/precios-abonos.html",
+          "https://www.elespanol.com/malaga/malaga-ciudad/20260707/malaga-avanza-nueva-ordenanza-emt-subira-billete-autobus-endurecen-normas-bordo/1003744312487_0.html"
+        ]
+      },
+      {
+        "name": "Metro single (billete ocasional)",
+        "price": 1.35,
+        "currency": "EUR",
+        "notes": "EUR 0.49 a ride with the rechargeable metro wallet card.",
+        "verification": "verified",
+        "source": "https://www.redtransporte.com/malaga/precios-abonos.html"
+      },
+      {
+        "name": "Cercanías C-1 single (zones 1-2)",
+        "price": 1.8,
+        "currency": "EUR",
+        "notes": "Covers the airport and Torremolinos; up to EUR 2.70 to Fuengirola.",
+        "verification": "verified",
+        "sources": [
+          "https://www.redtransporte.com/malaga/precios-abonos.html",
+          "https://www.spain.info/es/avion/aeropuerto-malaga"
+        ]
+      }
+    ],
+    "passes": [
+      "EMT 10-trip transfer card (the price is changing under the new 2026 fare ordinance; check before buying)",
+      "Consorcio transport card: cheaper fares across EMT buses, metro, C-1 trains and buses along the coast",
+      "EMT monthly youth/student card for long stays"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "EMT Málaga",
+      "Metro de Málaga",
+      "Renfe Cercanías",
+      "Moovit",
+      "Cabify"
+    ],
+    "rideshare": [
+      "Uber",
+      "Cabify",
+      "Bolt",
+      "FREENOW (taxis)"
+    ],
+    "bikes_scooters": "A flat seafront bike lane runs east to Pedregalejo and El Palo; private bike rentals are cheap. Scooters and bikes are banned from pedestrian streets and pavements.",
+    "night_transport": "A few EMT night bus lines run from Alameda Principal; the metro runs later on Friday and Saturday. The center is small enough to walk, and taxis and ride-hailing are easy to find."
+  },
+  "neighborhoods": [
+    {
+      "name": "Centro Histórico",
+      "vibe": "Marble pedestrian streets, tapas bars and museums",
+      "stay_here_if": "You want everything on foot (it is loud at night)"
+    },
+    {
+      "name": "Soho",
+      "vibe": "Street-art district between the old town and the port",
+      "stay_here_if": "You want central but calmer, with good coffee"
+    },
+    {
+      "name": "La Merced / Lagunillas",
+      "vibe": "Picasso's birthplace square, student bars, murals",
+      "stay_here_if": "You want nightlife and cheaper beds"
+    },
+    {
+      "name": "La Malagueta",
+      "vibe": "City beach and high-rises by the bullring",
+      "stay_here_if": "You want the beach five minutes away"
+    },
+    {
+      "name": "Pedregalejo / El Palo",
+      "vibe": "Old fishing districts with beach bars grilling sardines",
+      "stay_here_if": "You want a local beach stay, 15 minutes out by bus"
+    },
+    {
+      "name": "El Perchel (by María Zambrano)",
+      "vibe": "Practical area by the train and bus stations",
+      "stay_here_if": "You have early trains or are using Málaga as a base for day trips"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Alcazaba",
+      "category": "landmark",
+      "why": "An 11th-century Moorish palace-fortress with gardens, a small-scale Alhambra without the crowds",
+      "price_note": "Very cheap, with a combined ticket for Gibralfaro; reported free on Sunday afternoons",
+      "booking": "none"
+    },
+    {
+      "name": "Castillo de Gibralfaro",
+      "category": "viewpoint",
+      "why": "Hilltop castle walls with the best view over the port and bullring",
+      "price_note": "Very cheap; the viewpoint on the path up is free",
+      "booking": "none",
+      "student_tip": "Walk up before sunset; bus 35 saves the climb"
+    },
+    {
+      "name": "Museo Picasso Málaga",
+      "category": "museum",
+      "why": "More than 200 works in a Renaissance palace near his birthplace",
+      "price_note": "Paid, with a student reduction; reported free in the last two hours on Sundays",
+      "booking": "recommended"
+    },
+    {
+      "name": "Málaga Cathedral ('La Manquita')",
+      "category": "landmark",
+      "why": "The one-towered cathedral; rooftop tours give a close-up of the vaults and the city",
+      "price_note": "Paid; rooftop visit costs extra",
+      "booking": "none"
+    },
+    {
+      "name": "Roman Theater",
+      "category": "history",
+      "why": "First-century theater at the foot of the Alcazaba",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Mercado Central de Atarazanas",
+      "category": "food",
+      "why": "Iron-and-glass market hall behind a Moorish gate, with tapas bars inside",
+      "price_note": "Free entry; closed Sundays and by mid-afternoon",
+      "booking": "none"
+    },
+    {
+      "name": "Old town & Calle Larios",
+      "category": "neighborhood",
+      "why": "Polished pedestrian streets, plazas and wine taverns",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Beaches: La Malagueta to Pedregalejo",
+      "category": "outdoors",
+      "why": "City beach, then a promenade of chiringuitos grilling sardine skewers (espetos) over boat-shaped fires",
+      "price_note": "Free; sunbeds are paid",
+      "booking": "none"
+    },
+    {
+      "name": "Centre Pompidou Málaga & Muelle Uno",
+      "category": "museum",
+      "why": "The Paris museum's outpost under a glass cube on the redeveloped port",
+      "price_note": "Paid; free on Sunday late afternoon",
+      "booking": "none"
+    },
+    {
+      "name": "Museo Carmen Thyssen",
+      "category": "museum",
+      "why": "19th-century Spanish and Andalusian painting",
+      "price_note": "Paid; student reduction",
+      "booking": "none"
+    },
+    {
+      "name": "Caminito del Rey",
+      "category": "outdoors",
+      "why": "A walkway pinned to the walls of a gorge an hour inland",
+      "price_note": "Paid; timed tickets sell out weeks ahead",
+      "booking": "required",
+      "student_tip": "Buy the official ticket first, then book the train to El Chorro to match it"
+    }
+  ],
+  "free_and_cheap": [
+    "Roman Theater and the view of it from Calle Alcazabilla",
+    "Many museums are free on Sunday afternoons",
+    "Soho street art walk",
+    "Sunset from the Gibralfaro viewpoint",
+    "Museo de Málaga in the old customs house, free for EU citizens and very cheap otherwise",
+    "A plate of espetos on the beach for a few euros"
+  ],
+  "student_discounts": [
+    "Reduced student tickets at the Picasso, Thyssen and Pompidou museums",
+    "EMT student and youth monthly cards for enrolled students",
+    "Consorcio transport card for cheaper trains and buses along the coast"
+  ],
+  "hidden_gems": [
+    "English Cemetery, the oldest Protestant cemetery in mainland Spain",
+    "La Concepción botanical garden",
+    "Lagunillas street murals",
+    "Mercado de Salamanca in El Molinillo",
+    "Baños del Carmen, a faded seaside bathing club with a terrace bar",
+    "Museo del Vidrio y Cristal, a private glass collection in an 18th-century house"
+  ],
+  "day_trips": [
+    {
+      "name": "Ronda",
+      "minutes": 115,
+      "mode": "bus (or train, about 2h)",
+      "why": "Bridge over a 100-meter gorge and Spain's oldest bullring"
+    },
+    {
+      "name": "Nerja & Frigiliana",
+      "minutes": 80,
+      "mode": "Alsa bus",
+      "why": "Balcony of Europe, sea caves and a white hill village"
+    },
+    {
+      "name": "Caminito del Rey (El Chorro)",
+      "minutes": 45,
+      "mode": "regional train",
+      "why": "Gorge walkway; tickets required"
+    },
+    {
+      "name": "Granada",
+      "minutes": 100,
+      "mode": "Alsa bus or Avant train (about 1h15)",
+      "why": "The Alhambra; possible as a long day if you hold tickets"
+    },
+    {
+      "name": "Córdoba",
+      "minutes": 60,
+      "mode": "high-speed train",
+      "why": "The Mezquita"
+    },
+    {
+      "name": "Marbella",
+      "minutes": 50,
+      "mode": "Avanza bus",
+      "why": "Old town and beaches of the Costa del Sol"
+    },
+    {
+      "name": "Antequera & El Torcal",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "Prehistoric dolmens and a limestone rock labyrinth"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "granada",
+    "seville",
+    "madrid",
+    "marrakech",
+    "barcelona",
+    "lisbon",
+    "valencia"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Espetos de sardinas (sardines grilled on a cane skewer)",
+      "Fritura malagueña (mixed fried fish) and boquerones",
+      "Ajoblanco (cold almond and garlic soup)",
+      "Porra antequerana",
+      "Campero (a toasted Málaga sandwich)",
+      "Sweet Málaga wine from the barrel",
+      "Coffee ordered the local way: 'nube', 'sombra', 'mitad'"
+    ],
+    "cheap_eats": [
+      "Camperos from neighborhood sandwich bars",
+      "Atarazanas market tapas bars",
+      "Espetos at Pedregalejo and El Palo chiringuitos",
+      "Menú del día lunch (about EUR 11-14)"
+    ],
+    "coffee": [
+      "Next Level Specialty Coffee",
+      "Mia Coffee Shop (specialty)"
+    ],
+    "markets": [
+      "Mercado Central de Atarazanas",
+      "Mercado de Salamanca",
+      "Mercado de la Merced"
+    ],
+    "typical_prices": {
+      "coffee": 1.6,
+      "beer": 2.8,
+      "cheap_meal": 11,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Plaza de la Merced & Plaza Mitjana",
+        "vibe": "Student bars and terraces, the usual starting point"
+      },
+      {
+        "name": "Old town (around Calle Granada and Plaza Uncibay)",
+        "vibe": "Wine taverns, rooftop bars and small clubs"
+      },
+      {
+        "name": "Soho",
+        "vibe": "Craft beer and cocktail bars"
+      },
+      {
+        "name": "Pedregalejo",
+        "vibe": "Beach bars, mostly in summer"
+      }
+    ],
+    "venues": [
+      {
+        "name": "El Pimpi",
+        "type": "historic bodega",
+        "note": "Sprawling wine tavern of barrels and patios by the Roman Theater, open since 1971; try the sweet Málaga wine"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Only one venue could be confirmed as open in 2026; area guidance is more reliable.",
+    "typical_hours": "Tapas 8:30-11pm; bars to 2-3am; clubs to 6am on weekends.",
+    "dress_code_note": "Relaxed, but no swimwear or bare chests in town, and clubs refuse flip-flops.",
+    "student_nights": "Erasmus and language-school nights run mid-week around Plaza de la Merced with wristband deals."
+  },
+  "cannabis": {
+    "status": "decriminalized in private; fined in public",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Street and beach drinking (botellón) is banned under Andalusian law and the city's conduct ordinance and is fined.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Three Kings parade (5 January)"
+    ],
+    "Feb": [
+      "Carnival"
+    ],
+    "Mar": [
+      "Málaga Spanish Film Festival",
+      "Semana Santa (March or April): huge thrones carried by hundreds, and the Legion's arrival on Maundy Thursday"
+    ],
+    "Jun": [
+      "Noche de San Juan beach bonfires (23 June)"
+    ],
+    "Jul": [
+      "Virgen del Carmen sea processions (16 July)"
+    ],
+    "Aug": [
+      "Feria de Málaga, a week of day and night partying in the center and at the fairground (mid-August)"
+    ],
+    "Nov": [
+      "Christmas lights switched on along Calle Larios (late November)"
+    ],
+    "Dec": [
+      "Calle Larios light-and-music shows",
+      "Fiesta Mayor de Verdiales folk music (28 December)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Nov",
+      "Feb"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak prices, crowded beaches and humid heat; on 'terral' wind days it passes 40°C. Feria week in mid-August is fun but the most expensive week of the year."
+      }
+    ],
+    "weather_summary": "The mildest winters in mainland Europe and about 300 sunny days a year; beach season runs May to October."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      50
+    ],
+    "budget_hotel": [
+      80,
+      150
+    ],
+    "mid_hotel": [
+      130,
+      240
+    ],
+    "daily_budget": 52,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Málaga as of this research.",
+      "verification": "verified",
+      "sources": [
+        "https://www.moncloa.com/2026/08/06/tasa-turistica-sevilla-ayuntamiento-patronal-3411627/",
+        "https://www.elespanol.com/sevilla/20260918/alcalde-sevilla-reune-nuevo-consejero-turismo-pedir-tasa-turistica/1003744388454_0.html"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; petty theft on the beach and in summer crowds is the main issue.",
+    "pickpocket_hotspots": [
+      "Calle Larios and Plaza de la Constitución",
+      "Atarazanas market",
+      "La Malagueta beach (bags left while swimming)",
+      "C-1 airport train",
+      "Feria and Semana Santa crowds"
+    ],
+    "scams": [
+      "Rosemary sprigs or 'free' bracelets pushed into your hand near the cathedral, followed by a demand for money",
+      "Airport taxis that do not start the meter",
+      "Beach masseurs and sellers who start before you agree a price"
+    ],
+    "areas_caution_night": [
+      "Unlit paths on the Gibralfaro hill after dark",
+      "The far ends of the beach promenade late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards nearly everywhere; cash helps at chiringuitos, markets and on buses.",
+    "tap_water": "Safe; some people dislike the mineral taste.",
+    "plug": "Type C/F",
+    "closures": "Most museums close on Mondays or Tuesdays (it varies; the Picasso Museum opens daily). Atarazanas market closes Sundays. Small shops close 2-5pm.",
+    "lgbtq": "Friendly; Torremolinos, 20 minutes away on the C-1 train, is one of Spain's main LGBTQ+ resorts.",
+    "accessibility": "Flat, smooth pedestrian center and accessible beaches with summer assistance points; the Alcazaba and Gibralfaro involve steep slopes."
+  },
+  "etiquette": [
+    "Dress fully once you leave the beach: no bare chests or bikinis in the streets",
+    "Keep noise down in the old town at night; people live above the bars",
+    "Order sardines by the espeto and eat them with your fingers",
+    "Do not ride scooters or bikes on pedestrian streets"
+  ],
+  "rules_and_fines_2026": [
+    "Walking around shirtless or in swimwear away from the beach, street drinking and night noise can be fined under the city's conduct ordinance",
+    "Scooters and bikes are banned from pavements and pedestrian streets",
+    "New EMT bus rules, approved in principle in 2026: no smoking or vaping on board, and only folded scooters in a bag",
+    "No tourist tax is charged; the city has asked the regional government for the power to introduce one"
+  ],
+  "whats_new_2026": [
+    "EMT fare ordinance approved in principle on 28 May 2026: single ticket to rise to EUR 1.50 and the 10-trip card to EUR 8.40 once it takes effect (airport line stays at EUR 4)",
+    "The city has frozen licenses for new tourist flats; check that a rental shows a registration number",
+    "The regional government again refused city tourist taxes in 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "beach",
+      "art",
+      "food",
+      "day-trips",
+      "nightlife"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Apr"
+    ],
+    "notes": "Best airport in Andalusia and a 12-minute train to the center, so it works as the entry point for Granada, Ronda and Córdoba. Boost May-June and September-October; warn about Feria week prices in mid-August."
+  },
+  "sources": [
+    {
+      "label": "Spain.info: Málaga airport train, bus and taxi fares",
+      "url": "https://www.spain.info/es/avion/aeropuerto-malaga",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "RedTransporte: Málaga ticket prices 2026",
+      "url": "https://www.redtransporte.com/malaga/precios-abonos.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "El Español: new EMT Málaga fare ordinance (7 July 2026)",
+      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20260707/malaga-avanza-nueva-ordenanza-emt-subira-billete-autobus-endurecen-normas-bordo/1003744312487_0.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GranadaDirect: Granada-Málaga buses and trains",
+      "url": "https://www.granadadirect.com/transporte/granada-malaga/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Moncloa.com: tourist tax in Andalusia needs regional approval (August 2026)",
+      "url": "https://www.moncloa.com/2026/08/06/tasa-turistica-sevilla-ayuntamiento-patronal-3411627/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "El Español: regional government refuses a tourist tax (18 September 2026)",
+      "url": "https://www.elespanol.com/sevilla/20260918/alcalde-sevilla-reune-nuevo-consejero-turismo-pedir-tasa-turistica/1003744388454_0.html",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Whether the EMT fare rise to EUR 1.50 has taken effect",
+      "C-1 first and last train times",
+      "Alcazaba, Gibralfaro, Picasso Museum and Pompidou prices and free Sunday slots",
+      "Conduct-ordinance fine amounts (press reports cite EUR 300 to EUR 750)",
+      "Freeze on new tourist-flat licenses (reported July 2026; article not opened)",
+      "Street-drinking fine amount",
+      "Night bus lines and metro hours",
+      "Contactless bank-card payment on EMT buses",
+      "Day-trip journey times",
+      "coffee shop list",
+      "venue list: only El Pimpi confirmed; Antigua Casa de Guardia (1840 wine bar) and ZZ Pub are candidates once confirmed open"
+    ]
+  }
+}

@@ -31,10 +31,20 @@ describe("the ten sample cities", () => {
     }
   });
 
-  it("match the seed file, apart from Florence's time zone", () => {
+  it("match the seed file, apart from Florence's time zone and two ticket prices filled in", () => {
+    // Rome and Amsterdam arrived with no priced transit ticket; research filled those in.
+    const filled = new Set(["rome", "amsterdam"]);
+    const strip = (r: Record<string, unknown>) => {
+      const { getting_around, sources, meta, ...rest } = r as { getting_around: Record<string, unknown>; sources: unknown; meta: unknown };
+      void sources;
+      void meta;
+      return { ...rest, getting_around: { ...getting_around, tickets: null } };
+    };
     for (const s of samples) {
       const fixed = s.id === "florence" ? { ...s, timezone: "Europe/Rome" } : s;
-      expect(json(`data/cities/${s.id}.json`)).toEqual(fixed);
+      const onDisk = json(`data/cities/${s.id}.json`);
+      if (filled.has(s.id)) expect(strip(onDisk), s.id).toEqual(strip(fixed as Record<string, unknown>));
+      else expect(onDisk, s.id).toEqual(fixed);
     }
   });
 

@@ -62,12 +62,12 @@ const toEur = (amount: number, currency: string) => convert(amount, currency, "E
  * hostel stay, airport transfers both ways at each end, and a daily figure
  * taken from the guide's own budget (its all-in day less the hostel bed).
  */
-export function guideExtras(home: City, city: City, days: number, nightlyEur: number): CostExtras {
+export function guideExtras(home: City, city: City, days: number, nightlyEur: number, date?: ISODate): CostExtras {
   const kb = city.kb;
   if (!kb) return {};
   const nights = Math.max(1, days - 1);
   const nightlyLocal = convert(nightlyEur, "EUR", kb.currency, RATES);
-  const tax = toEur(touristTax(kb.touristTax, { nights, nightlyRate: nightlyLocal, accommodationType: "hostel" }), kb.currency);
+  const tax = toEur(touristTax(kb.touristTax, { nights, nightlyRate: nightlyLocal, accommodationType: "hostel", date }), kb.currency);
   const there = kb.airportTransfer !== null ? 2 * toEur(kb.airportTransfer, kb.currency) : 0;
   const back = home.kb && home.kb.airportTransfer !== null ? 2 * toEur(home.kb.airportTransfer, home.kb.currency) : 0;
   // Never less than 40% of the day, in case the hostel range runs high.
@@ -87,7 +87,7 @@ export function planContext(s: PlanState): PlanContext | null {
   const costFor = (city: City, w: TravelWindow, lodgingId?: string) => {
     const bands = lodgingFor(city);
     const nightly = bands.find((b) => b.id === lodgingId)?.hostel ?? cheapestBed(bands);
-    return estimateTripCost(city, windowDays(w), fareFor(city, w), nightly, guideExtras(home, city, windowDays(w), nightly));
+    return estimateTripCost(city, windowDays(w), fareFor(city, w), nightly, guideExtras(home, city, windowDays(w), nightly, w.start));
   };
   const estimateFor = (trip: Trip) => {
     if (trip.estimatedCost !== undefined) return trip.estimatedCost;

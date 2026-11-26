@@ -18,7 +18,7 @@ describe("parseTouristTax on the sample cities", () => {
   });
 
   it("Edinburgh: 5%, capped at 5 nights", () => {
-    expect(ruleOf("edinburgh")).toEqual({ type: "percent_capped", percent: 5, max_nights: 5 });
+    expect(ruleOf("edinburgh")).toMatchObject({ type: "percent_capped", percent: 5, max_nights: 5 });
     expect(touristTax(ruleOf("edinburgh"), { nights: 7, nightlyRate: 30 })).toBe(7.5);
   });
 
@@ -63,5 +63,21 @@ describe("parseTouristTax", () => {
 
   it("says so when it cannot read the sentence", () => {
     expect(parseTouristTax("Varies by district; ask your host.")).toEqual({ kind: "unparsed" });
+  });
+});
+
+describe("a tax with a start date", () => {
+  it("reads the date and charges nothing before it (Glasgow)", () => {
+    const parsed = parseTouristTax(city("glasgow").costs.tourist_tax.summary);
+    expect(parsed).toMatchObject({ kind: "rule", rule: { type: "percent_of_room", percent: 5, starts_on: "2027-01-25" } });
+    if (parsed.kind !== "rule") return;
+    expect(touristTax(parsed.rule, { nights: 2, nightlyRate: 30, date: "2027-01-22" })).toBe(0);
+    expect(touristTax(parsed.rule, { nights: 2, nightlyRate: 30, date: "2027-02-05" })).toBe(3);
+    // With no date given, the tax is assumed to apply.
+    expect(touristTax(parsed.rule, { nights: 2, nightlyRate: 30 })).toBe(3);
+  });
+
+  it("keeps Edinburgh's 24 July 2026 start", () => {
+    expect(ruleOf("edinburgh")).toEqual({ type: "percent_capped", percent: 5, max_nights: 5, starts_on: "2026-07-24" });
   });
 });

@@ -50,9 +50,13 @@ const accommodationRates = z.record(z.string(), z.number().nonnegative());
  * A city's tourist tax as a rule the cost estimate can apply.
  * Amounts are in the city's currency, per person per night unless noted.
  */
+/** The day a tax comes into force, when the guide gives one. Stays before it pay nothing. */
+const starts_on = isoDate.optional();
+
 export const TouristTaxRule = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("per_person_night"),
+    starts_on,
     amount: z.number().nonnegative(),
     /** The tax stops after this many nights. */
     max_nights: z.number().int().positive().optional(),
@@ -61,12 +65,14 @@ export const TouristTaxRule = z.discriminatedUnion("type", [
   }),
   z.object({
     type: z.literal("percent_of_room"),
+    starts_on,
     /** Percent of the room price before tax, e.g. 12.5. */
     percent: z.number().positive().max(100),
     max_nights: z.number().int().positive().optional(),
   }),
   z.object({
     type: z.literal("percent_capped"),
+    starts_on,
     percent: z.number().positive().max(100),
     /** The most the tax can come to per person per night. */
     cap: z.number().positive().optional(),

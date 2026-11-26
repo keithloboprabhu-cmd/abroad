@@ -1,0 +1,686 @@
+{
+  "id": "marseille",
+  "name": "Marseille",
+  "country_code": "FR",
+  "region": "Western Europe",
+  "lat": 43.2965,
+  "lng": 5.3698,
+  "timezone": "Europe/Paris",
+  "currency": "EUR",
+  "languages": [
+    "French"
+  ],
+  "tagline": "France's oldest city and loudest port: the Vieux-Port, the Calanques by city bus, North African and Provençal food, and prices well below the Riviera.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Aix-Marseille Université (Saint-Charles, Luminy and Timone campuses)",
+      "KEDGE Business School (Luminy)",
+      "École Centrale Méditerranée"
+    ],
+    "note": "Most US programs in the area are based in Aix-en-Provence, 35 minutes away; Marseille is where those students come for the sea, football and nightlife."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MRS",
+        "name": "Marseille Provence (in Marignane; big Ryanair base)",
+        "km_to_center": 27
+      }
+    ],
+    "main_rail_stations": [
+      "Marseille Saint-Charles (TGV to Paris in a little over 3 hours, Lyon, Nice; TER to Aix, Cassis and Avignon)"
+    ],
+    "intercity_bus": "FlixBus and BlaBlaCar Bus use the bus station beside Saint-Charles train station; lecar line 50 to Aix-en-Provence leaves from the same place every few minutes."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MRS",
+      "mode": "bus",
+      "route": "Airport shuttle A1 (formerly line 91)",
+      "to": "Marseille Saint-Charles station (metro lines 1 and 2)",
+      "minutes": 30,
+      "price": 15,
+      "currency": "EUR",
+      "notes": "EUR 15 one way on 2026 rates; a local guide gives EUR 26 return and EUR 7 for ages 12-25 with ID, so ask for the youth fare. Older guides quote EUR 10. Every 10 minutes from 7am to 8pm and every 20 minutes otherwise; first bus from the airport 4:05am, last 1:50am. Allow up to 50 minutes in traffic. Buy online, at the desk or from the driver.",
+      "verification": "verified",
+      "sources": [
+        "https://www.marseille-tourisme.com/en/offers/navette-marseille-aeroport-ligne-91-marseille-1er-en-3382452",
+        "https://www.marseille-airport.com/access-car-parks/access/bus/marseille-st-charles-station",
+        "https://www.newsofmarseille.com/comment-aller-laeroport-marseille-centre-ville-navette-bus-00161262025.html"
+      ]
+    },
+    {
+      "from_iata": "MRS",
+      "mode": "bus + train",
+      "route": "Lebus L13+ to Vitrolles-Aéroport station, then TER",
+      "to": "Marseille Saint-Charles",
+      "minutes": 35,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The cheap way: the 5-minute bus to the station costs EUR 1.20 (pay on board by card or cash), then a TER ticket from about EUR 5. Trains run from about 6:30am to 10pm, so it does not work for late flights.",
+      "verification": "verified",
+      "sources": [
+        "https://www.marseille-airport.com/access-car-parks/access/trains",
+        "https://www.newsofmarseille.com/comment-aller-laeroport-marseille-centre-ville-navette-bus-00161262025.html"
+      ]
+    },
+    {
+      "from_iata": "MRS",
+      "mode": "taxi",
+      "route": "Taxi rank in front of Terminal 1",
+      "to": "Central Marseille",
+      "minutes": 30,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Metered, with higher night and Sunday rates; expect several times the shuttle fare. Uber and Bolt also pick up at the airport.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "RTM runs two metro lines, three tram lines and a big bus network, plus the little Vieux-Port ferry and summer sea shuttles. The center is walkable but hilly; the beaches and the Calanques need a bus. A new fare grid started on 1 November 2026.",
+    "tickets": [
+      {
+        "name": "Solo ticket (one trip, 1 hour)",
+        "price": 2,
+        "currency": "EUR",
+        "notes": "EUR 2 since 1 November 2026 (was EUR 1.80), or by tapping a bank card on the validator. EUR 1.60 per trip if you load credit on a rechargeable 'lacarte'; EUR 2.50 from a bus driver.",
+        "verification": "verified",
+        "sources": [
+          "https://madeinmarseille.net/actualite/212614-vers-un-ticket-a-2-euros-tarifs-sociaux-elargis-fin-de-la-gratuite-tout-savoir-sur-les-annonces-de-la-rtm/",
+          "https://www.economiematin.fr/?p=235262",
+          "https://www.rtm.fr/tarifs?page=3"
+        ]
+      },
+      {
+        "name": "10 trips",
+        "price": 16,
+        "currency": "EUR",
+        "verification": "verified",
+        "sources": [
+          "https://www.rtm.fr/tarifs?page=2",
+          "https://www.marseille-tourisme.com/en/organize-your-stay/practical-information/getting-around/public-transport-in-marseille/"
+        ]
+      },
+      {
+        "name": "24-hour pass",
+        "price": 6.7,
+        "currency": "EUR",
+        "notes": "Pays off from the fourth ride. The old 72-hour pass is not on the November 2026 grid; ask at an RTM desk.",
+        "verification": "verified",
+        "source": "https://www.rtm.fr/tarifs?page=3"
+      },
+      {
+        "name": "30-day student pass (ages 18-25)",
+        "price": 36.7,
+        "currency": "EUR",
+        "notes": "Marseille network only; needs proof of student status and a personal card. EUR 200 for the year.",
+        "verification": "verified",
+        "source": "https://www.rtm.fr/tarifs?page=3"
+      },
+      {
+        "name": "Vieux-Port ferry boat",
+        "price": 0.7,
+        "currency": "EUR",
+        "notes": "Two-minute crossing of the harbor between the town hall and Place aux Huiles.",
+        "verification": "verified",
+        "source": "https://www.rtm.fr/tarifs?page=4"
+      }
+    ],
+    "passes": [
+      "24-hour pass EUR 6.70",
+      "CityPass Marseille 24h EUR 36, 48h EUR 47, 72h EUR 55: transit, the island boat and museums",
+      "Student passes for ages 18-25: EUR 36.70 for 30 days or EUR 200 a year"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "RTM",
+      "La Métropole Mobilité",
+      "SNCF Connect"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Heetch"
+    ],
+    "bikes_scooters": "The Métropole's electric bike share, levélo, has docks across the center and along the seafront Corniche; shared e-scooters park in marked bays. Hills and traffic make riding harder than in most French cities.",
+    "night_transport": "The metro stops at 9:30pm Monday to Thursday while the fleet is being renewed (in place since October 2023; replacement buses run) and at 12:30am Friday to Sunday. Trams run to about 12:30am and evening buses cover the main routes until then. After that, taxi, Uber or Bolt."
+  },
+  "neighborhoods": [
+    {
+      "name": "Vieux-Port / Opéra",
+      "vibe": "The harbor, restaurants, ferries and late bars",
+      "stay_here_if": "You want to be in the middle of everything and accept the noise"
+    },
+    {
+      "name": "Le Panier",
+      "vibe": "The oldest quarter: stairs, street art, small squares, next to the MuCEM",
+      "stay_here_if": "You want character and quiet nights, and can manage hills with luggage"
+    },
+    {
+      "name": "Cours Julien / La Plaine",
+      "vibe": "Graffiti-covered streets, student bars, cheap eats, live music",
+      "stay_here_if": "You are here for the nightlife and a young crowd"
+    },
+    {
+      "name": "La Joliette",
+      "vibe": "Rebuilt docks, tram, chain hotels, walk to the MuCEM",
+      "stay_here_if": "You want modern, good-value rooms"
+    },
+    {
+      "name": "Saint-Charles",
+      "vibe": "Around the main station; hostels and budget hotels",
+      "stay_here_if": "You have early trains or the airport shuttle to catch"
+    },
+    {
+      "name": "Endoume / Catalans",
+      "vibe": "Seaside village streets, a city beach, Vallon des Auffes",
+      "stay_here_if": "You want to swim before breakfast and do not mind buses"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Notre-Dame de la Garde",
+      "category": "landmark",
+      "why": "The hilltop basilica that watches over the city, with a 360-degree view",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Bus 60 from the Vieux-Port saves a steep 30-minute climb"
+    },
+    {
+      "name": "Vieux-Port",
+      "category": "landmark",
+      "why": "The harbor the city grew around: morning fish stalls, the mirrored canopy, boats to the islands",
+      "price_note": "Free; the ferry across the harbor costs EUR 0.70",
+      "booking": "none"
+    },
+    {
+      "name": "MuCEM and Fort Saint-Jean",
+      "category": "museum",
+      "why": "Museum of Mediterranean civilizations in a concrete-lace cube tied to a medieval fort by footbridges",
+      "price_note": "The fort, footbridges and roof terrace are free; exhibitions are ticketed",
+      "booking": "none",
+      "student_tip": "Walk the free route from Le Panier over the bridges even if you skip the exhibitions"
+    },
+    {
+      "name": "Calanques National Park",
+      "category": "outdoors",
+      "why": "White limestone cliffs and turquoise inlets, reached by city bus and a hike",
+      "price_note": "Free. Calanque de Sugiton needs a free online reservation on peak summer days (in 2026: 20-21 June, daily 27 June to 30 August, and the first two September weekends).",
+      "booking": "recommended",
+      "student_tip": "In summer, check the day before whether the massif is open (fire risk), carry two liters of water each and wear real shoes",
+      "verification": "verified",
+      "source": "https://calanques-parcnational.fr/actualites/reservation-sugiton-les-dates-du-dispositif-2026"
+    },
+    {
+      "name": "Château d'If and the Frioul islands",
+      "category": "history",
+      "why": "The island prison of The Count of Monte Cristo, plus swimming coves on Frioul",
+      "price_note": "Castle EUR 7; free for under-18s, for EU nationals and French residents aged 18-25, and on first Sundays from November to March. The boat from the Vieux-Port is extra (fares from EUR 5.60 to EUR 26 depending on route) and does not sail in strong wind. Closed Mondays from October to March.",
+      "booking": "recommended",
+      "student_tip": "A French student visa or residence permit plus ID should get 18-25s into the castle free",
+      "verification": "verified",
+      "sources": [
+        "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/chateau-dif-marseille-7eme-fr-2799638/",
+        "https://www.marseille-tourisme.com/en/offers/frioul-if-express-marseille-1er-en-3381842/"
+      ]
+    },
+    {
+      "name": "Le Panier and the Vieille Charité",
+      "category": "neighborhood",
+      "why": "The old Greek-founded hill town: lanes, workshops and a baroque almshouse courtyard",
+      "price_note": "Free to wander",
+      "booking": "none"
+    },
+    {
+      "name": "Corniche Kennedy and Vallon des Auffes",
+      "category": "viewpoint",
+      "why": "Seafront road with a tiny fishing harbor tucked under a bridge",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Cours Julien street art",
+      "category": "neighborhood",
+      "why": "Whole streets of murals around the city's alternative hub",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Cathédrale de la Major",
+      "category": "landmark",
+      "why": "Huge striped cathedral above the docks",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Cosquer Méditerranée",
+      "category": "museum",
+      "why": "Full-size replica of a prehistoric painted cave whose entrance is now under the sea",
+      "price_note": "Paid, timed tickets",
+      "booking": "recommended"
+    },
+    {
+      "name": "Olympique de Marseille at the Stade Vélodrome",
+      "category": "sports",
+      "why": "The loudest football crowd in France",
+      "price_note": "Ticket prices vary by match; big games sell out",
+      "booking": "required",
+      "student_tip": "Buy only from the club's site and do not wear a rival team's colors"
+    }
+  ],
+  "free_and_cheap": [
+    "Notre-Dame de la Garde and its view",
+    "Fort Saint-Jean and the MuCEM roof terrace",
+    "City beaches: Catalans, Prophète and Prado",
+    "A Calanques hike for the price of a bus ticket",
+    "Palais Longchamp fountains and park",
+    "The EUR 0.70 ferry across the Vieux-Port",
+    "Château d'If is free on first Sundays from November to March"
+  ],
+  "student_discounts": [
+    "Château d'If is free for EU nationals and French residents aged 18-25",
+    "Airport shuttle youth fare for ages 12-25 (about half the adult price)",
+    "RTM 30-day student pass EUR 36.70 for ages 18-25",
+    "SNCF Carte Avantage Jeune (ages 12-27) for 30% off trains"
+  ],
+  "hidden_gems": [
+    "Malmousque swimming rocks",
+    "The roof of Le Corbusier's Cité Radieuse",
+    "Les Goudes fishing village and the walk to Callelongue (summer sea shuttle from the Vieux-Port, EUR 10)",
+    "L'Estaque for chichi frégi and panisses by the harbor",
+    "Noailles market streets, the 'belly of Marseille'",
+    "La Friche la Belle de Mai, a tobacco factory turned arts complex"
+  ],
+  "day_trips": [
+    {
+      "name": "Cassis",
+      "minutes": 40,
+      "mode": "TER train, then a bus or walk down to the port",
+      "why": "Pastel harbor and the Calanque d'En-Vau hike"
+    },
+    {
+      "name": "Aix-en-Provence",
+      "minutes": 35,
+      "mode": "lecar bus line 50 (or TER train)",
+      "why": "Markets, fountains and Cézanne"
+    },
+    {
+      "name": "Frioul islands",
+      "minutes": 30,
+      "mode": "boat from the Vieux-Port",
+      "why": "Rocky coves and clear water"
+    },
+    {
+      "name": "Avignon",
+      "minutes": 35,
+      "mode": "TGV (slower TER trains are cheaper)",
+      "why": "Papal palace and the bridge"
+    },
+    {
+      "name": "Arles",
+      "minutes": 50,
+      "mode": "TER train",
+      "why": "Roman arena and Van Gogh sites"
+    },
+    {
+      "name": "La Ciotat",
+      "minutes": 35,
+      "mode": "TER train, then a local bus",
+      "why": "Sandy beaches and the Calanque de Figuerolles"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "nice",
+    "lyon",
+    "montpellier",
+    "barcelona",
+    "paris",
+    "toulouse",
+    "marrakech",
+    "fez"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Bouillabaisse (the real thing is expensive and often ordered ahead; cheap versions are not it)",
+      "Panisses (chickpea fries) and chichi frégi (fried dough) at L'Estaque",
+      "Marseille-style wood-fired pizza, half cheese and half anchovy",
+      "Navettes (orange-blossom biscuits)",
+      "Aïoli with cod and vegetables",
+      "Couscous and North African pastries in Noailles",
+      "Pastis, diluted with cold water"
+    ],
+    "cheap_eats": [
+      "Noailles street food: flatbreads, soups, Tunisian sandwiches",
+      "Pizza trucks and pizza by the slice",
+      "Lunch menus around Cours Julien",
+      "Picnic from the Noailles market on the beach"
+    ],
+    "coffee": [
+      "Terraces on Cours Julien and Place Jean-Jaurès",
+      "Specialty coffee shops in Le Panier and around the Opéra"
+    ],
+    "markets": [
+      "Marché de Noailles (daily except Sunday)",
+      "Vieux-Port fish market (mornings on Quai des Belges)",
+      "Marché de la Plaine on Place Jean-Jaurès",
+      "Marché du Prado"
+    ],
+    "typical_prices": {
+      "coffee": 2,
+      "beer": 6,
+      "cheap_meal": 11,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Cours Julien / La Plaine",
+        "vibe": "Student bars, live music, drinks on the square"
+      },
+      {
+        "name": "Vieux-Port / Opéra",
+        "vibe": "Pubs, cocktail bars and clubs around the harbor"
+      },
+      {
+        "name": "La Friche la Belle de Mai",
+        "vibe": "Concerts, club nights and summer rooftop parties"
+      },
+      {
+        "name": "Prado beaches",
+        "vibe": "Summer beach bars and open-air clubs"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Espace Julien",
+        "type": "concert hall",
+        "note": "Long-running venue on Cours Julien: rap, rock and electro most nights"
+      },
+      {
+        "name": "La Friche la Belle de Mai",
+        "type": "arts complex",
+        "note": "Former tobacco factory with exhibitions, a restaurant and the Cabaret Aléatoire concert club"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to about 2am; clubs to 5 or 6am.",
+    "dress_code_note": "Casual around Cours Julien; harbor clubs want smart-casual.",
+    "student_nights": "Thursday is student night around Cours Julien; early-evening pastis and happy hours are the cheap way to drink."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Use is a criminal offence; police usually issue a EUR 200 fixed fine on the spot (EUR 150 if paid within 15 days, EUR 450 if late).",
+    "verification": "verified",
+    "source": "https://www.justice.fr/fiche/risque-on-usage-drogues"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Tolerated for picnics, but local orders ban street drinking and late takeaway sales in parts of the center, and around the stadium on match days (posted locally).",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Candlemas at Saint-Victor Abbey with fresh navettes (2 February)"
+    ],
+    "Jun": [
+      "Marsatac music festival",
+      "Fête de la Musique (21 June)",
+      "Festival de Marseille (dance and performance, into July)"
+    ],
+    "Jul": [
+      "Bastille Day fireworks over the Vieux-Port (14 July)",
+      "Marseille Pride"
+    ],
+    "Aug": [
+      "Football season starts at the Vélodrome"
+    ],
+    "Sep": [
+      "Foire Internationale de Marseille",
+      "Sugiton reservations end mid-September"
+    ],
+    "Oct": [
+      "Fiesta des Suds world-music festival",
+      "Marseille-Cassis road race"
+    ],
+    "Dec": [
+      "Santon fair and Christmas market at the Vieux-Port"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Apr",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Heat, crowded beaches, Calanques closures on high fire-risk days and Sugiton by reservation only"
+      },
+      {
+        "month": "Nov-Mar",
+        "why": "The mistral wind can blow hard for days and cancels island boats"
+      }
+    ],
+    "weather_summary": "Hot, dry summers and mild, bright winters; the mistral brings cold, clear, windy spells."
+  },
+  "costs": {
+    "hostel_bed": [
+      22,
+      45
+    ],
+    "budget_hotel": [
+      65,
+      120
+    ],
+    "mid_hotel": [
+      110,
+      200
+    ],
+    "daily_budget": 52,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hostels and 1-star EUR 1.09, 2-star EUR 1.30, 3-star EUR 2.16, 4-star EUR 3.25; unclassified rentals 5.76% of the nightly price per person, capped at EUR 5.76. Under-18s are exempt.",
+      "verification": "verified",
+      "source": "https://emetexpertise.fr/observatoire/taxe-de-sejour/commune/13055-marseille"
+    }
+  },
+  "safety": {
+    "overall": "Visitor areas are fine by day and evening with normal big-city care; pickpocketing and phone or necklace snatching are the realistic risks. Gang violence is concentrated in housing estates far from where visitors go.",
+    "pickpocket_hotspots": [
+      "Saint-Charles station and its big staircase",
+      "Metro and Noailles station",
+      "Vieux-Port and La Canebière",
+      "Stade Vélodrome on match days",
+      "Beaches: bags taken while you swim"
+    ],
+    "scams": [
+      "Unlicensed taxi touts at Saint-Charles and the airport",
+      "Three-card and shell games near the port",
+      "Fake petition signers",
+      "Cheap 'bouillabaisse' tourist menus on the harbor"
+    ],
+    "areas_caution_night": [
+      "Around Saint-Charles station and the streets between it and La Canebière late at night",
+      "Empty beaches and the Calanques after dark (no lighting, weak phone signal)"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely; carry cash for Noailles market stalls, pizza trucks and some boats.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type C/E",
+    "closures": "Most museums close Mondays; the metro shuts at 9:30pm Monday to Thursday; many restaurants close Sunday evening and Monday.",
+    "lgbtq": "Friendly, with a low-key scene around Cours Julien and the Opéra; Pride is in early July.",
+    "accessibility": "Trams and newer buses are step-free, but many metro stations still lack lifts. Le Panier and the climb to Notre-Dame de la Garde are steep (bus 60 goes up)."
+  },
+  "etiquette": [
+    "Say 'Bonjour' first; people here are direct and chatty",
+    "Olympique de Marseille is close to a religion: do not wear Paris Saint-Germain colors",
+    "Pastis is drunk long, about five parts water to one",
+    "In the Calanques: no fires, no smoking, take all rubbish back out"
+  ],
+  "rules_and_fines_2026": [
+    "Calanque de Sugiton: free reservation compulsory on peak summer days",
+    "Access to the Calanques and other hills can close on high fire-risk days from June to September; smoking and fires are banned there",
+    "Riding RTM without a validated ticket: EUR 50 fine, more if paid late",
+    "Cannabis use brings a EUR 200 on-the-spot fine",
+    "Smoking is banned on beaches, in parks and at bus shelters across France since 29 June 2025"
+  ],
+  "whats_new_2026": [
+    "New RTM fares from 1 November 2026: Solo ticket EUR 2, EUR 1.60 on a rechargeable card, EUR 2.50 on board, 10 trips EUR 16, 24-hour pass EUR 6.70",
+    "Airport shuttles are now lines A1 (Marseille) and A2 (Aix); the A1 fare is EUR 15 on 2026 rates",
+    "Frioul and Château d'If boat fares changed on 1 July 2026",
+    "Sugiton reservation dates for 2026: 20-21 June, daily 27 June to 30 August, 5-6 and 12-13 September",
+    "The metro still closes at 9:30pm Monday to Thursday during fleet renewal"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "beach",
+      "hiking",
+      "coast",
+      "food",
+      "street-art",
+      "nightlife",
+      "football"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Cheapest big city on the French Mediterranean and a cheap-flight hub for Morocco; penalize July-August for heat and Calanques closures, and flag the early weekday metro closing when planning evenings."
+  },
+  "sources": [
+    {
+      "label": "Marseille tourist office: airport shuttle (2026 rates)",
+      "url": "https://www.marseille-tourisme.com/en/offers/navette-marseille-aeroport-ligne-91-marseille-1er-en-3382452",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Marseille airport: A1 shuttle to Saint-Charles",
+      "url": "https://www.marseille-airport.com/access-car-parks/access/bus/marseille-st-charles-station",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Marseille airport: trains",
+      "url": "https://www.marseille-airport.com/access-car-parks/access/trains",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "News of Marseille: airport to city guide",
+      "url": "https://www.newsofmarseille.com/comment-aller-laeroport-marseille-centre-ville-navette-bus-00161262025.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "RTM fares in force from 1 November 2026 (tickets)",
+      "url": "https://www.rtm.fr/tarifs?page=2",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "RTM fares in force from 1 November 2026 (passes)",
+      "url": "https://www.rtm.fr/tarifs?page=3",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "RTM fares in force from 1 November 2026 (ferry boat)",
+      "url": "https://www.rtm.fr/tarifs?page=4",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Made in Marseille: RTM fare reform",
+      "url": "https://madeinmarseille.net/actualite/212614-vers-un-ticket-a-2-euros-tarifs-sociaux-elargis-fin-de-la-gratuite-tout-savoir-sur-les-annonces-de-la-rtm/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Economie Matin: RTM fares from 1 November 2026",
+      "url": "https://www.economiematin.fr/?p=235262",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Mediaterranée: RTM fares, zones and fines",
+      "url": "https://www.mediaterranee.com/guides/tarifs-rtm-marseille-ticket-abonnements-reductions-et-amendes",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Marseille tourist office: public transport",
+      "url": "https://www.marseille-tourisme.com/en/organize-your-stay/practical-information/getting-around/public-transport-in-marseille/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Marseille tourist tax (from government open data)",
+      "url": "https://emetexpertise.fr/observatoire/taxe-de-sejour/commune/13055-marseille",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Calanques National Park: Sugiton reservation dates 2026",
+      "url": "https://calanques-parcnational.fr/actualites/reservation-sugiton-les-dates-du-dispositif-2026",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Marseille tourist office: Château d'If",
+      "url": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/chateau-dif-marseille-7eme-fr-2799638/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Marseille tourist office: Frioul If Express boat",
+      "url": "https://www.marseille-tourisme.com/en/offers/frioul-if-express-marseille-1er-en-3381842/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Justice.fr: penalties for drug use",
+      "url": "https://www.justice.fr/fiche/risque-on-usage-drogues",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Paris: national smoking ban in public places",
+      "url": "https://www.paris.fr/pages/interdiction-de-fumer-dans-les-lieux-publics-tout-ce-qui-change-cet-ete-31740",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Espace Julien programme",
+      "url": "https://www.espace-julien.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "La Friche la Belle de Mai",
+      "url": "https://www.lafriche.org/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "A1 airport shuttle youth and return fares (from a local guide; the Métropole fare page blocked access)",
+      "Solo ticket price: press says EUR 2, RTM's listing shows EUR 1.60 for one trip (the rechargeable-card rate)",
+      "Tourist tax: rates come from the 2019 deliberation in government open data; the city's own portal is not live, and sources disagree on the unclassified-rental rate",
+      "TER fare from Vitrolles-Aéroport to Saint-Charles",
+      "Airport taxi fare",
+      "Whether the 9:30pm weekday metro closing still applies",
+      "MuCEM and Cosquer ticket prices",
+      "Standard Frioul and If boat fares",
+      "Fire-risk closure rules for the Calanques",
+      "Street-drinking by-laws",
+      "venue list",
+      "Recurring event dates for 2027"
+    ]
+  }
+}

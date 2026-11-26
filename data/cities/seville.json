@@ -1,0 +1,582 @@
+{
+  "id": "seville",
+  "name": "Seville",
+  "country_code": "ES",
+  "region": "Southern Europe",
+  "lat": 37.3891,
+  "lng": -5.9845,
+  "timezone": "Europe/Madrid",
+  "currency": "EUR",
+  "languages": [
+    "Spanish"
+  ],
+  "tagline": "Andalusia's capital: orange trees, flamenco, Moorish palaces and the best-value tapas of any big Spanish city.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Universidad de Sevilla",
+      "Universidad Pablo de Olavide",
+      "CIEE Seville",
+      "CEA CAPA, API, ISA and SIT program centers",
+      "CLIC International House (language school)"
+    ],
+    "note": "One of the most popular US study-abroad cities in Spain, known for homestays and Spanish-language immersion."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SVQ",
+        "name": "Seville San Pablo",
+        "km_to_center": 10
+      }
+    ],
+    "main_rail_stations": [
+      "Sevilla Santa Justa (high-speed trains to Madrid in about 2h30, Córdoba, Málaga, Cádiz)"
+    ],
+    "intercity_bus": "Plaza de Armas (Alsa, FlixBus; Lisbon, the Algarve, Madrid, Granada) and Prado de San Sebastián (Cádiz, Jerez, Ronda and Andalusian towns)"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SVQ",
+      "mode": "bus",
+      "route": "Tussam EA (Especial Aeropuerto) via Santa Justa station, San Bernardo and Prado de San Sebastián",
+      "to": "Plaza de Armas bus station",
+      "minutes": 35,
+      "price": 6,
+      "currency": "EUR",
+      "notes": "EUR 6 single, EUR 8 return; pay on board. From the airport about 5:20am to 1:00am, every 15-30 minutes. Older guides still quote EUR 4 or EUR 5; the fare rose in 2025.",
+      "verification": "verified",
+      "sources": [
+        "https://www.spain.info/es/avion/aeropuerto-sevilla",
+        "https://sevillasecreta.co/precios-tussam-descuentos-sevilla-2026/"
+      ]
+    },
+    {
+      "from_iata": "SVQ",
+      "mode": "taxi",
+      "route": "Official taxi, fixed airport tariff",
+      "to": "Anywhere in the city",
+      "minutes": 20,
+      "price": 24.98,
+      "currency": "EUR",
+      "notes": "Flat EUR 24.98 Monday-Friday 7am-9pm; EUR 27.84 at night, weekends and holidays; EUR 34.79 at night during Semana Santa and the Feria. Luggage is included, so refuse any extras.",
+      "verification": "verified",
+      "source": "https://www.spain.info/es/avion/aeropuerto-sevilla"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The old town is flat and best on foot or by bike. Tussam buses and one tram (T1) cover the rest; the single metro line mostly serves the suburbs and the university campuses.",
+    "tickets": [
+      {
+        "name": "Tussam bus/tram single (univiaje)",
+        "price": 1.4,
+        "currency": "EUR",
+        "notes": "Fares frozen for 2026. Pay the driver; small notes only.",
+        "verification": "verified",
+        "sources": [
+          "https://sevillasecreta.co/precios-tussam-descuentos-sevilla-2026/",
+          "https://www.redtransporte.com/sevilla/precios-abonos.html"
+        ]
+      },
+      {
+        "name": "Tussam multiviaje card, per trip",
+        "price": 0.41,
+        "currency": "EUR",
+        "notes": "Rechargeable card sold at kiosks and tobacconists; EUR 0.46 with a free transfer. Price includes the 40% discount kept through 2026.",
+        "verification": "verified",
+        "sources": [
+          "https://sevillasecreta.co/precios-tussam-descuentos-sevilla-2026/",
+          "https://www.redtransporte.com/sevilla/precios-abonos.html"
+        ]
+      },
+      {
+        "name": "Tussam tourist card, 1 day",
+        "price": 5,
+        "currency": "EUR",
+        "notes": "EUR 10 for 3 days; unlimited bus and tram, not the airport bus.",
+        "verification": "verified",
+        "source": "https://www.redtransporte.com/sevilla/precios-abonos.html"
+      },
+      {
+        "name": "Metro single (one zone)",
+        "price": 1.35,
+        "currency": "EUR",
+        "notes": "EUR 1.60 and EUR 1.80 for trips crossing one or two zone 'jumps'.",
+        "verification": "verified",
+        "source": "https://www.redtransporte.com/sevilla/precios-abonos.html"
+      }
+    ],
+    "passes": [
+      "Tussam multiviaje card (best value for a week or a semester)",
+      "Tussam 30-day and student monthly cards for long stays",
+      "Sevici bike-share weekly pass"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "AppTussam",
+      "Metro de Sevilla",
+      "Sevici",
+      "Renfe",
+      "Cabify",
+      "Moovit"
+    ],
+    "rideshare": [
+      "Uber",
+      "Cabify",
+      "Bolt",
+      "FREENOW (taxis)"
+    ],
+    "bikes_scooters": "Flat, with a large protected bike-lane network. Sevici is the public bike share with short-term passes; private rentals are cheap. Ride scooters and bikes in the lanes, not on pavements.",
+    "night_transport": "Tussam night buses leave Prado de San Sebastián from midnight (more on Friday and Saturday); the metro runs later on weekend nights. Most night spots are a walk or a short taxi from the center."
+  },
+  "neighborhoods": [
+    {
+      "name": "Santa Cruz",
+      "vibe": "Whitewashed lanes of the old Jewish quarter beside the cathedral",
+      "stay_here_if": "It is your first visit and you want the postcard"
+    },
+    {
+      "name": "Centro / Alfalfa",
+      "vibe": "Shopping streets, tapas bars, small plazas",
+      "stay_here_if": "You want everything within ten minutes on foot"
+    },
+    {
+      "name": "Alameda de Hércules",
+      "vibe": "Long plaza of terraces and bars; young, alternative, LGBTQ+ friendly",
+      "stay_here_if": "You want nightlife and cheaper beds"
+    },
+    {
+      "name": "Triana",
+      "vibe": "Across the river: ceramics, flamenco roots, local bars",
+      "stay_here_if": "You want neighborhood life with a view of the old town"
+    },
+    {
+      "name": "Macarena / San Luis",
+      "vibe": "Working-class streets, markets and convents north of the center",
+      "stay_here_if": "You are staying longer and want local prices"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Real Alcázar",
+      "category": "landmark",
+      "why": "A working royal palace in Mudéjar style with huge gardens; the star of the city",
+      "price_note": "Paid; the city's 2025 price ordinance set general entry at EUR 15.50, but resellers show other figures, so check the official site. Reduced student tickets exist. Timed tickets sell out days ahead in spring.",
+      "booking": "required",
+      "student_tip": "Book the first slot of the day on the official site and bring the ID you booked with"
+    },
+    {
+      "name": "Cathedral & La Giralda",
+      "category": "landmark",
+      "why": "The world's largest Gothic cathedral, Columbus's tomb and a ramp climb up the old minaret",
+      "price_note": "EUR 13 online or EUR 14 at the door; students up to 25 pay EUR 7 online or EUR 8. Free Sunday-afternoon tickets are given out in person from 5pm, limited numbers.",
+      "booking": "recommended",
+      "student_tip": "Buy online for the cheaper price and bring your student ID",
+      "verification": "verified",
+      "source": "https://www.catedraldesevilla.es/en/cultural-visit/schedules-and-rates/"
+    },
+    {
+      "name": "Plaza de España & María Luisa Park",
+      "category": "landmark",
+      "why": "The sweeping tiled semicircle built for the 1929 fair, with rowing boats on its canal",
+      "price_note": "Free. The mayor has proposed charging non-residents; no fee was in force as of this research.",
+      "booking": "none"
+    },
+    {
+      "name": "Barrio Santa Cruz",
+      "category": "neighborhood",
+      "why": "Shaded lanes, patios and orange trees",
+      "price_note": "Free to wander",
+      "booking": "none"
+    },
+    {
+      "name": "Setas de Sevilla (Metropol Parasol)",
+      "category": "viewpoint",
+      "why": "Giant wooden canopy with a rooftop walkway; best at sunset",
+      "price_note": "Paid walkway; the plaza and market underneath are free",
+      "booking": "recommended"
+    },
+    {
+      "name": "Triana & its market",
+      "category": "neighborhood",
+      "why": "Ceramic workshops, the riverside Calle Betis and a market built over a castle",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Flamenco",
+      "category": "experience",
+      "why": "Seville is one of the birthplaces of flamenco; small tablaos and peñas are the way to see it",
+      "price_note": "Tablao shows are paid (about an hour); peñas and some bars have cheaper or free nights",
+      "booking": "recommended"
+    },
+    {
+      "name": "Casa de Pilatos",
+      "category": "landmark",
+      "why": "A noble palace mixing Mudéjar, Gothic and Renaissance, far quieter than the Alcázar",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Museo de Bellas Artes",
+      "category": "museum",
+      "why": "Spain's best collection of Seville's golden-age painters, in a former convent",
+      "price_note": "Very cheap; free for EU citizens. Closed Mondays.",
+      "booking": "none"
+    },
+    {
+      "name": "Torre del Oro & the river",
+      "category": "landmark",
+      "why": "13th-century watchtower on the Guadalquivir promenade",
+      "price_note": "Small fee for the tower; the riverside walk is free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Plaza de España and María Luisa Park",
+    "Cathedral free Sunday-afternoon slot (queue for tickets from 5pm)",
+    "Archivo de Indias (free, UNESCO-listed)",
+    "Sunset from the Triana bridge",
+    "Thursday flea market on Calle Feria",
+    "Tapas at EUR 3-4 a plate in Macarena and Triana bars"
+  ],
+  "student_discounts": [
+    "Cathedral and Giralda: EUR 7 online for students up to 25",
+    "Reduced student ticket at the Real Alcázar (check the age limit)",
+    "Tussam student monthly card for enrolled students"
+  ],
+  "hidden_gems": [
+    "Hospital de los Venerables, a Baroque gem in Santa Cruz",
+    "Palacio de las Dueñas, the Duchess of Alba's house",
+    "Convent sweets sold through a turntable at San Leandro or Santa Paula",
+    "Mercado de Feria and its tapas stalls",
+    "Roman ruins of Itálica, 30 minutes by bus",
+    "CAAC contemporary art center in the La Cartuja monastery"
+  ],
+  "day_trips": [
+    {
+      "name": "Córdoba",
+      "minutes": 45,
+      "mode": "high-speed train",
+      "why": "The Mezquita and the flower-filled patios"
+    },
+    {
+      "name": "Cádiz",
+      "minutes": 100,
+      "mode": "regional train",
+      "why": "Old port city on a peninsula, with city beaches"
+    },
+    {
+      "name": "Jerez de la Frontera",
+      "minutes": 65,
+      "mode": "regional train",
+      "why": "Sherry bodegas and horse shows"
+    },
+    {
+      "name": "Itálica (Santiponce)",
+      "minutes": 30,
+      "mode": "bus from Plaza de Armas",
+      "why": "Roman amphitheater and mosaics; free for EU citizens, very cheap otherwise"
+    },
+    {
+      "name": "Ronda",
+      "minutes": 120,
+      "mode": "bus from Prado de San Sebastián",
+      "why": "Clifftop town split by a gorge"
+    },
+    {
+      "name": "Carmona",
+      "minutes": 45,
+      "mode": "bus",
+      "why": "Hill town with a Roman necropolis"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "granada",
+    "malaga",
+    "madrid",
+    "lisbon",
+    "lagos",
+    "marrakech",
+    "barcelona",
+    "porto"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Salmorejo (thick cold tomato soup)",
+      "Espinacas con garbanzos (spinach and chickpeas)",
+      "Montadito de pringá (slow-cooked meat in a small roll)",
+      "Pescaíto frito (fried fish)",
+      "Solomillo al whisky",
+      "Jamón ibérico",
+      "Tinto de verano or rebujito (sherry and lemonade, the Feria drink)",
+      "Torrijas at Easter"
+    ],
+    "cheap_eats": [
+      "Tapas crawl: most plates EUR 3-5, so three make a meal",
+      "Montaditos and a beer for under EUR 5 in old-school bars",
+      "Mercado de Feria and Triana market stalls",
+      "Menú del día lunch (about EUR 11-14)"
+    ],
+    "coffee": [
+      "Torch Coffee Roasters (specialty)",
+      "Virgin Coffee by Las Setas (takeaway specialty)"
+    ],
+    "markets": [
+      "Mercado de Triana",
+      "Mercado de Feria",
+      "Mercado de la Encarnación (under Las Setas)"
+    ],
+    "typical_prices": {
+      "coffee": 1.5,
+      "beer": 2,
+      "cheap_meal": 11,
+      "sit_down_meal": 24,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Alameda de Hércules",
+        "vibe": "Terraces, cocktail bars and small clubs; the main student night out"
+      },
+      {
+        "name": "Alfalfa / Calle Pérez Galdós",
+        "vibe": "Cheap packed bars spilling into the street"
+      },
+      {
+        "name": "Triana (Calle Betis)",
+        "vibe": "Riverside bars, popular with international students"
+      },
+      {
+        "name": "El Arenal",
+        "vibe": "Traditional bars and flamenco venues near the bullring"
+      }
+    ],
+    "venues": [
+      {
+        "name": "El Rinconcillo",
+        "type": "historic bar",
+        "note": "Tapas bar trading since 1670, the oldest in the city; your tab is chalked on the counter"
+      },
+      {
+        "name": "Sala Malandar",
+        "type": "live music club",
+        "note": "Concert venue and club on Calle Torneo with indie, funk and electronic nights"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Tapas 9-11pm; bars to 2-3am; clubs from 2am to 6-7am. In summer the open-air riverside terraces take over.",
+    "dress_code_note": "Sevillanos dress up to go out; clubs may refuse shorts and flip-flops on men. For the Feria, wear a jacket or a proper dress.",
+    "student_nights": "Erasmus and study-abroad nights run mid-week around Alameda and Calle Betis, with guest lists through student groups."
+  },
+  "cannabis": {
+    "status": "decriminalized in private; fined in public",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Street drinking (botellón) is banned under Andalusian law and fined; drinking on a bar's licensed terrace is fine. Rules are relaxed inside the Feria grounds.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Three Kings parade (5 January)"
+    ],
+    "Mar": [
+      "Semana Santa (Holy Week), Palm Sunday to Easter Sunday, in March or April: dozens of brotherhoods carry floats through the center day and night; in 2027 it falls on 21-28 March"
+    ],
+    "Apr": [
+      "Feria de Abril, about two weeks after Easter: a week of casetas (tents), sevillanas dancing, horses and rebujito in Los Remedios"
+    ],
+    "May": [
+      "Pilgrim brotherhoods leave for El Rocío (around Pentecost)"
+    ],
+    "Jun": [
+      "Corpus Christi procession"
+    ],
+    "Jul": [
+      "Velá de Santa Ana street festival in Triana (late July)"
+    ],
+    "Sep": [
+      "Bienal de Flamenco in even-numbered years (September-October)"
+    ],
+    "Dec": [
+      "Immaculate Conception celebrations (7-8 December)",
+      "Christmas lights and nativity-scene market by the cathedral"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates). Semana Santa 2027 dates follow from Easter on 28 March 2027; Feria dates are set by the city each year.",
+  "seasonality": {
+    "best_months": [
+      "Mar",
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Feb",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "The hottest big city in Europe: 40°C and above is routine and the city names its heatwaves. Sightsee before 11am, stay indoors 2-7pm, carry water. Many bars close for August."
+      },
+      {
+        "month": "Mar-Apr",
+        "why": "Semana Santa and the Feria are spectacular but beds cost two to three times more and sell out months ahead; processions close streets and reroute buses."
+      }
+    ],
+    "weather_summary": "Very hot dry summers, mild sunny winters, and a perfect spring scented with orange blossom."
+  },
+  "costs": {
+    "hostel_bed": [
+      18,
+      45
+    ],
+    "budget_hotel": [
+      70,
+      130
+    ],
+    "mid_hotel": [
+      120,
+      220
+    ],
+    "daily_budget": 50,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Seville as of this research.",
+      "verification": "verified",
+      "sources": [
+        "https://www.elespanol.com/sevilla/20260918/alcalde-sevilla-reune-nuevo-consejero-turismo-pedir-tasa-turistica/1003744388454_0.html",
+        "https://www.moncloa.com/2026/08/06/tasa-turistica-sevilla-ayuntamiento-patronal-3411627/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; the usual tourist-zone pickpocketing and a few persistent street hustles.",
+    "pickpocket_hotspots": [
+      "Around the cathedral and Avenida de la Constitución",
+      "Santa Cruz lanes",
+      "Plaza de España",
+      "Semana Santa and Feria crowds",
+      "The EA airport bus and the tram"
+    ],
+    "scams": [
+      "Women offering a sprig of rosemary or a palm reading by the cathedral, then demanding money",
+      "Horse-carriage drivers quoting above the posted official tariff; agree the price before you get in",
+      "Taxi 'extras' on the fixed airport fare",
+      "Bars near the sights with no prices on the menu"
+    ],
+    "areas_caution_night": [
+      "María Luisa Park and unlit stretches of the riverbank after dark"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely accepted; old tapas bars, market stalls and the airport bus are easier with small cash.",
+    "tap_water": "Safe to drink. Refill often in summer; there are public fountains.",
+    "plug": "Type C/F",
+    "closures": "Many shops close 2-5pm, longer in summer. Kitchens close between about 4pm and 8:30pm. State museums close Mondays. Some restaurants shut for August.",
+    "lgbtq": "Friendly; the scene centers on Alameda de Hércules and Pride is in late June.",
+    "accessibility": "Flat, with level trams and low-floor buses, but Santa Cruz has narrow cobbled lanes. The Giralda is climbed by ramps, not stairs."
+  },
+  "etiquette": [
+    "Cover shoulders and avoid beachwear in the cathedral and churches",
+    "During Semana Santa, never cut through a procession or touch the floats; stay quiet when a paso goes by",
+    "Most Feria casetas are private: go to the public ones unless you are invited",
+    "Say 'buenas' when you walk into a bar and expect to order at the counter"
+  ],
+  "rules_and_fines_2026": [
+    "Street drinking is banned and fined",
+    "No tourist tax is charged; the city keeps asking the regional government for permission to introduce one",
+    "Semana Santa: the city restricts folding chairs and blocking of procession routes; follow police directions",
+    "City conduct rules target rowdy stag and hen parties, including going about in underwear or obscene costumes (check current fines)"
+  ],
+  "whats_new_2026": [
+    "Airport bus EA costs EUR 6 single and EUR 8 return",
+    "Tussam bus and tram fares frozen for 2026, with the 40% discount on multi-trip cards kept",
+    "Cathedral and Giralda prices updated from 1 January 2026 (EUR 13 online)",
+    "The mayor asked the new regional tourism chief for a tourist tax in August-September 2026; the regional government said no"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "architecture",
+      "food",
+      "flamenco",
+      "festivals",
+      "history"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Apr",
+      "May",
+      "Oct"
+    ],
+    "notes": "Boost March to May and October; penalize July-August heavily for heat. Flag Semana Santa and Feria weeks as high-price, book-early dates. Córdoba is 45 minutes away by train."
+  },
+  "sources": [
+    {
+      "label": "Spain.info: Seville airport bus and taxi fares",
+      "url": "https://www.spain.info/es/avion/aeropuerto-sevilla",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Sevilla Secreta: Tussam fares for 2026",
+      "url": "https://sevillasecreta.co/precios-tussam-descuentos-sevilla-2026/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "RedTransporte: Seville ticket prices 2026",
+      "url": "https://www.redtransporte.com/sevilla/precios-abonos.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Seville Cathedral: schedules and rates from 1 January 2026",
+      "url": "https://www.catedraldesevilla.es/en/cultural-visit/schedules-and-rates/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "El Español: mayor asks for a tourist tax, regional government refuses (18 September 2026)",
+      "url": "https://www.elespanol.com/sevilla/20260918/alcalde-sevilla-reune-nuevo-consejero-turismo-pedir-tasa-turistica/1003744388454_0.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Moncloa.com: Seville tourist tax needs regional approval (August 2026)",
+      "url": "https://www.moncloa.com/2026/08/06/tasa-turistica-sevilla-ayuntamiento-patronal-3411627/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Real Alcázar 2026 prices, student age band and free Monday slots (official site not reachable)",
+      "Street-drinking fine amount",
+      "Stag-party conduct ordinance and fines",
+      "Semana Santa chair restrictions",
+      "Plaza de España entry-fee proposal status",
+      "Feria de Abril 2027 dates",
+      "Bienal de Flamenco schedule",
+      "Contactless bank-card payment on Tussam buses",
+      "Night bus and metro closing times",
+      "Day-trip journey times",
+      "coffee shop list",
+      "venue list"
+    ]
+  }
+}

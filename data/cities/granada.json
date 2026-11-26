@@ -1,0 +1,596 @@
+{
+  "id": "granada",
+  "name": "Granada",
+  "country_code": "ES",
+  "region": "Southern Europe",
+  "lat": 37.1773,
+  "lng": -3.5986,
+  "timezone": "Europe/Madrid",
+  "currency": "EUR",
+  "languages": [
+    "Spanish"
+  ],
+  "tagline": "The Alhambra above a student city where a free tapa still comes with every drink, with ski slopes an hour away.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universidad de Granada (Centro de Lenguas Modernas)",
+      "IES Abroad Granada",
+      "API, ISA, AIFS, Arcadia and CEA CAPA programs"
+    ],
+    "note": "A true university town: about one resident in five is a student, and it is among Europe's top Erasmus destinations, which keeps prices low."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "GRX",
+        "name": "Federico García Lorca Granada-Jaén (few routes, mostly domestic)",
+        "km_to_center": 17
+      },
+      {
+        "iata": "AGP",
+        "name": "Málaga-Costa del Sol (far more flights, including budget airlines)",
+        "km_to_center": 130
+      }
+    ],
+    "main_rail_stations": [
+      "Granada (high-speed trains to Madrid, Córdoba, Seville and Málaga)"
+    ],
+    "intercity_bus": "Alsa from the Estación de Autobuses, 3 km north of the center (city bus 33 or the metro)"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "GRX",
+      "mode": "bus",
+      "route": "Alsa line 245, timed to flights",
+      "to": "Gran Vía / Cathedral, then Palacio de Congresos",
+      "minutes": 50,
+      "price": 3.1,
+      "currency": "EUR",
+      "notes": "Leaves about 30 minutes after each arrival; last bus from the airport around 10:30pm. Buy from the driver. It also stops at the bus station. Check times on alsa.es, as the timetable follows the flight schedule.",
+      "verification": "verified",
+      "source": "https://www.granadadirect.com/transporte/autobuses-aeropuerto-granada/"
+    },
+    {
+      "from_iata": "GRX",
+      "mode": "taxi",
+      "route": "Metered taxi",
+      "to": "City center",
+      "minutes": 25,
+      "price": null,
+      "currency": "EUR",
+      "notes": "About EUR 25-30 on weekdays by day and EUR 30-35 at night and on weekends, according to a local guide; no official flat fare found.",
+      "verification": "verified",
+      "source": "https://www.granadadirect.com/transporte/autobuses-aeropuerto-granada/"
+    },
+    {
+      "from_iata": "AGP",
+      "mode": "bus",
+      "route": "Alsa direct coach from the airport bus stops",
+      "to": "Granada bus station",
+      "minutes": 135,
+      "price": 12,
+      "currency": "EUR",
+      "notes": "About EUR 12 one way (EUR 14 for the Supra class), the same price as from Málaga bus station; Alsa adds EUR 2.90 for online purchases. Around 15 direct buses a day, taking 2h to 2h30. If none fits, take the C-1 train to Málaga María Zambrano (the bus station is next door), where buses to Granada leave at least hourly.",
+      "verification": "verified",
+      "sources": [
+        "https://www.granadadirect.com/transporte/granada-malaga/",
+        "https://www.granadadirect.com/transporte/autobuses-granada/"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Compact but hilly. You will walk almost everywhere; small red minibuses climb to the Alhambra, Albaicín and Sacromonte, and one metro line links the bus and train stations with the south of the city.",
+    "tickets": [
+      {
+        "name": "City bus single",
+        "price": 1.6,
+        "currency": "EUR",
+        "notes": "Pay the driver; one free transfer within 60 minutes. The Alhambra and Albaicín minibuses (C30, C31, C32, C34) cost the same.",
+        "verification": "verified",
+        "source": "https://www.granadadirect.com/transporte/tarifas-autobuses-granada/"
+      },
+      {
+        "name": "Credibús card, per trip",
+        "price": 0.54,
+        "currency": "EUR",
+        "notes": "Rechargeable card bought and topped up on the bus (EUR 2 for the card, top-ups of EUR 5, 10 or 20); can be shared. Worth it from about five rides.",
+        "verification": "verified",
+        "source": "https://www.granadadirect.com/transporte/tarifas-autobuses-granada/"
+      },
+      {
+        "name": "Metro single",
+        "price": null,
+        "currency": "EUR",
+        "notes": "Price not confirmed in this research; tickets are sold at platform machines.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "Credibús rechargeable card",
+      "30-day bus pass (about EUR 25) for long stays",
+      "Granada Card tourist pass, which bundles Alhambra entry with bus rides"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Transportes Rober / Granada bus app",
+      "Moovit",
+      "Alsa",
+      "Renfe",
+      "PideTaxi"
+    ],
+    "rideshare": [
+      "Uber (limited)",
+      "PideTaxi (local taxi app)"
+    ],
+    "bikes_scooters": "Too hilly and cobbled for casual cycling in the old quarters; bikes work on the flat south side and along the river Genil.",
+    "night_transport": "Two 'búho' night bus lines run on weekend nights; otherwise walk or take a taxi, which is cheap. Take a taxi rather than walking up through the Albaicín or Sacromonte late at night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Centro (Cathedral / Plaza Nueva)",
+      "vibe": "Shops, tapas bars and the foot of the Alhambra hill",
+      "stay_here_if": "You want flat streets and everything close"
+    },
+    {
+      "name": "Albaicín",
+      "vibe": "Whitewashed Moorish quarter of steep lanes and Alhambra views",
+      "stay_here_if": "You want atmosphere and do not mind hills and cobbles"
+    },
+    {
+      "name": "Realejo",
+      "vibe": "Old Jewish quarter: street art, local tapas bars, students",
+      "stay_here_if": "You want local life near the center"
+    },
+    {
+      "name": "Sacromonte",
+      "vibe": "Cave houses and flamenco on the hillside",
+      "stay_here_if": "You want something unusual and can handle the climb home"
+    },
+    {
+      "name": "Pedro Antonio de Alarcón / Camino de Ronda",
+      "vibe": "Modern student district of cheap bars and flats",
+      "stay_here_if": "You are here for the student nightlife and the lowest prices"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Alhambra & Generalife",
+      "category": "landmark",
+      "why": "The finest Moorish palace complex in Europe: the Nasrid Palaces, the Alcazaba fortress and the Generalife gardens",
+      "price_note": "Alhambra General EUR 22.27 online (EUR 21 plus a booking fee). Gardens, Generalife and Alcazaba without the palaces EUR 12.73; night visit to the Nasrid Palaces EUR 12.73. EU youth-card holders pay EUR 14.85; under-12s are free but need a ticket. No separate non-EU price.",
+      "booking": "required",
+      "student_tip": "Buy only from the official Patronato site as soon as your dates are fixed (sales open up to three months ahead and spring weekends sell out weeks before). Your Nasrid Palaces time is fixed and cannot be changed: miss it and you lose the palaces. Bring the passport you booked with.",
+      "verification": "verified",
+      "sources": [
+        "https://www.granadadirect.com/alhambra/precios/",
+        "https://www.spain.info/en/top/how-to-buy-tickets-visit-alhambra/"
+      ]
+    },
+    {
+      "name": "Albaicín & Mirador de San Nicolás",
+      "category": "viewpoint",
+      "why": "The classic view of the Alhambra against the Sierra Nevada, at its best at sunset",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "San Nicolás is packed at sunset; Mirador de San Miguel Alto, higher up, is quieter"
+    },
+    {
+      "name": "Granada Cathedral & Royal Chapel",
+      "category": "landmark",
+      "why": "Renaissance cathedral and the tombs of Ferdinand and Isabella",
+      "price_note": "Two separate paid tickets; student reductions",
+      "booking": "none"
+    },
+    {
+      "name": "Sacromonte",
+      "category": "neighborhood",
+      "why": "Cave dwellings, the cave museum and the abbey above the valley",
+      "price_note": "Free to walk; museum and abbey are paid",
+      "booking": "none"
+    },
+    {
+      "name": "Carrera del Darro & Paseo de los Tristes",
+      "category": "neighborhood",
+      "why": "The prettiest street in town, along the river under the Alhambra walls",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Flamenco in the caves (zambra)",
+      "category": "experience",
+      "why": "Sacromonte's own style of flamenco, performed in whitewashed caves",
+      "price_note": "Paid shows, usually with a drink; peñas are cheaper than the tourist caves",
+      "booking": "recommended"
+    },
+    {
+      "name": "Alcaicería & Plaza Bib-Rambla",
+      "category": "neighborhood",
+      "why": "The old silk market lanes, now a souvenir bazaar, beside a square of cafes",
+      "price_note": "Free; haggle in the bazaar",
+      "booking": "none"
+    },
+    {
+      "name": "Andalusi monuments of the Albaicín (El Bañuelo baths, Dar al-Horra palace)",
+      "category": "history",
+      "why": "Eleventh-century Arab baths and a Nasrid queen's palace",
+      "price_note": "Combined Monumentos Andalusíes ticket EUR 8.48; also included in the Dobla de Oro Alhambra ticket",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.granadadirect.com/alhambra/precios/"
+    },
+    {
+      "name": "Hammam Al Ándalus",
+      "category": "experience",
+      "why": "Candlelit Arab-style baths at the foot of the Alhambra",
+      "price_note": "Paid by session; book a slot",
+      "booking": "required"
+    },
+    {
+      "name": "Monasterio de la Cartuja",
+      "category": "landmark",
+      "why": "A plain exterior hiding one of Spain's wildest Baroque sacristies",
+      "price_note": "Paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "A free tapa with every drink in most bars: three rounds is dinner",
+    "Palace of Charles V and the Alhambra Museum inside the Alhambra grounds, free without a ticket",
+    "Sunset at Mirador de San Nicolás or San Miguel Alto",
+    "Carmen de los Mártires gardens (free)",
+    "Walking the Albaicín and the Darro valley",
+    "Street art by El Niño de las Pinturas in Realejo"
+  ],
+  "student_discounts": [
+    "Alhambra reduced ticket (EUR 14.85) for holders of the European Youth Card",
+    "Student prices at the Cathedral and Royal Chapel",
+    "Bono Joven de Andalucía transit discount for under-30s resident in Andalusia"
+  ],
+  "hidden_gems": [
+    "Mirador de San Miguel Alto, the highest viewpoint",
+    "Carmen de los Mártires gardens and peacocks",
+    "Fundación Rodríguez-Acosta, a painter's hillside studio-garden",
+    "Corral del Carbón, a 14th-century merchants' inn",
+    "Tea houses (teterías) on Calle Calderería Nueva",
+    "Basilica of San Juan de Dios"
+  ],
+  "day_trips": [
+    {
+      "name": "Sierra Nevada (Pradollano)",
+      "minutes": 50,
+      "mode": "bus from the bus station",
+      "why": "Europe's southernmost ski resort in winter, hiking in summer"
+    },
+    {
+      "name": "Las Alpujarras (Pampaneira, Bubión, Capileira)",
+      "minutes": 120,
+      "mode": "Alsa bus",
+      "why": "White villages on the south slope of the Sierra Nevada"
+    },
+    {
+      "name": "Costa Tropical (Salobreña, Almuñécar)",
+      "minutes": 70,
+      "mode": "Alsa bus",
+      "why": "The nearest beaches"
+    },
+    {
+      "name": "Córdoba",
+      "minutes": 95,
+      "mode": "high-speed train",
+      "why": "The Mezquita"
+    },
+    {
+      "name": "Guadix",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "A whole district of inhabited cave houses"
+    },
+    {
+      "name": "Nerja & Frigiliana",
+      "minutes": 105,
+      "mode": "Alsa bus",
+      "why": "Caves, coves and a white hill village"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "seville",
+    "malaga",
+    "madrid",
+    "valencia",
+    "barcelona",
+    "marrakech"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Free tapas with each drink (you rarely choose; the tapa improves with each round)",
+      "Habas con jamón (broad beans with ham)",
+      "Remojón granadino (orange and salt-cod salad)",
+      "Plato alpujarreño (sausage, egg, potatoes and peppers)",
+      "Piononos, small cream pastries from Santa Fe",
+      "Moorish-style tea and pastries in a tetería",
+      "Tortilla del Sacromonte, for the adventurous"
+    ],
+    "cheap_eats": [
+      "Bar-hopping for free tapas: a beer or tinto de verano costs about EUR 2.50-3.50 with food included",
+      "Shawarma and falafel on Calle Elvira",
+      "Menú del día lunch (about EUR 10-13)"
+    ],
+    "coffee": [
+      "La Finca Coffee (specialty, near the cathedral)",
+      "Café Fútbol (classic churros and chocolate)"
+    ],
+    "markets": [
+      "Mercado de San Agustín",
+      "Alcaicería (souvenirs)"
+    ],
+    "typical_prices": {
+      "coffee": 1.5,
+      "beer": 2.8,
+      "cheap_meal": 9,
+      "sit_down_meal": 20,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Calle Elvira & Plaza Nueva",
+        "vibe": "Tapas bars, pubs and shisha lounges; the tourist-and-student mix"
+      },
+      {
+        "name": "Calle Navas & Realejo",
+        "vibe": "Dense tapas streets, local crowd"
+      },
+      {
+        "name": "Pedro Antonio de Alarcón",
+        "vibe": "Cheap student bars and shots"
+      },
+      {
+        "name": "Sacromonte",
+        "vibe": "Flamenco caves and late cave clubs with Alhambra views"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Bodegas Castañeda",
+        "type": "historic bar",
+        "note": "Barrel-lined tavern off Plaza Nueva known for vermouth on tap and generous tapas"
+      },
+      {
+        "name": "Sala Planta Baja",
+        "type": "live music club",
+        "note": "Long-running indie concert venue and club in the center"
+      },
+      {
+        "name": "Peña La Platería",
+        "type": "flamenco club",
+        "note": "One of Spain's oldest flamenco peñas, in the Albaicín, with recitals open to non-members on some nights"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Tapas 8:30-11pm; bars to 3am; clubs 2-6am.",
+    "dress_code_note": "Casual everywhere; wear shoes that can handle cobbles.",
+    "student_nights": "Erasmus nights run most of the week during term, with wristband deals from student associations. Thursday is the big university night."
+  },
+  "cannabis": {
+    "status": "decriminalized in private; fined in public",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Street drinking (botellón) is banned under Andalusian law and fined, including at the viewpoints.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Día de la Toma (2 January)",
+      "Ski season at Sierra Nevada (roughly December to April)"
+    ],
+    "Mar": [
+      "Semana Santa (March or April): the Sacromonte brotherhood's Wednesday-night procession past bonfires is the one to see"
+    ],
+    "May": [
+      "Día de la Cruz, flower crosses and street parties (3 May)"
+    ],
+    "Jun": [
+      "Feria del Corpus Christi, the city's main fair (late May or June)",
+      "International Festival of Music and Dance, with concerts in the Alhambra (June-July)"
+    ],
+    "Sep": [
+      "Virgen de las Angustias procession and autumn fruit fair (last Sunday)"
+    ],
+    "Nov": [
+      "Granada Jazz Festival"
+    ],
+    "Dec": [
+      "Sierra Nevada ski season opens"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Dry heat of 35-38°C with little shade on the Alhambra hill; book the earliest palace slot. Nights cool down."
+      },
+      {
+        "month": "Dec-Feb",
+        "why": "Cold, with nights near freezing; fine for sightseeing in a coat, and it is ski season."
+      }
+    ],
+    "weather_summary": "Continental for Andalusia: hot dry summers, cold clear winters, snow on the mountains behind the city until late spring."
+  },
+  "costs": {
+    "hostel_bed": [
+      15,
+      35
+    ],
+    "budget_hotel": [
+      55,
+      110
+    ],
+    "mid_hotel": [
+      100,
+      180
+    ],
+    "daily_budget": 42,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Granada as of this research.",
+      "verification": "verified",
+      "sources": [
+        "https://www.moncloa.com/2026/08/06/tasa-turistica-sevilla-ayuntamiento-patronal-3411627/",
+        "https://www.elespanol.com/sevilla/20260918/alcalde-sevilla-reune-nuevo-consejero-turismo-pedir-tasa-turistica/1003744388454_0.html"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe and easygoing; watch your bag in the tourist bottlenecks.",
+    "pickpocket_hotspots": [
+      "Mirador de San Nicolás at sunset",
+      "Alcaicería and around the cathedral",
+      "Alhambra minibuses C30 and C32",
+      "Plaza Nueva"
+    ],
+    "scams": [
+      "Women pressing a sprig of rosemary into your hand around the cathedral and Royal Chapel, then asking for money for a 'fortune'",
+      "Unofficial Alhambra ticket sites and street touts charging well above face value or selling tickets with no Nasrid Palaces slot",
+      "Sacromonte flamenco packages with hotel pick-up that cost double a peña or small tablao"
+    ],
+    "areas_caution_night": [
+      "Unlit upper paths of Sacromonte and the track to San Miguel Alto after dark",
+      "Quiet Albaicín back lanes late at night; stick to the main routes or take a taxi"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards are fine in most places; carry coins for buses, small tapas bars and the Credibús card.",
+    "tap_water": "Safe and good, fed by the Sierra Nevada.",
+    "plug": "Type C/F",
+    "closures": "Shops close about 2-5pm and on Sundays. The Alhambra is open daily except 25 December and 1 January. Many bars stop serving food between 4pm and 8pm.",
+    "lgbtq": "Friendly, relaxed student city with a small scene.",
+    "accessibility": "Difficult in the Albaicín and Sacromonte (steep cobbles and steps). The Alhambra has a partly adapted route; minibuses reach the main gates."
+  },
+  "etiquette": [
+    "You get the tapa the bar is serving; ask politely if you have a dietary need",
+    "Do not walk into people's patios (cármenes) in the Albaicín; they are private homes",
+    "Keep noise down at the viewpoints at night; residents live right behind them",
+    "Order a drink before expecting a tapa, and stay for more than one"
+  ],
+  "rules_and_fines_2026": [
+    "Alhambra tickets are personal: you must show the passport or ID used to book, and tickets cannot be changed or refunded",
+    "Arrive at the Nasrid Palaces at the time on your ticket; late arrivals are refused entry",
+    "Street drinking is banned and fined, including at the viewpoints",
+    "No tourist tax is charged in Andalusia"
+  ],
+  "whats_new_2026": [
+    "The Alhambra began rolling out wireless headsets for guided groups in May 2026 to cut noise in the Nasrid Palaces",
+    "Alhambra General ticket is EUR 22.27 online in 2026",
+    "The Andalusian government again refused to allow city tourist taxes in 2026, so Granada has none"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "history",
+      "architecture",
+      "food",
+      "student-life",
+      "hiking",
+      "skiing"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "notes": "Plan the trip around the Alhambra slot: check ticket availability before fixing dates. Reached most easily via Málaga airport (about 2h by direct coach). Good pairing with Seville or Málaga on a long weekend."
+  },
+  "sources": [
+    {
+      "label": "GranadaDirect: airport bus line 245",
+      "url": "https://www.granadadirect.com/transporte/autobuses-aeropuerto-granada/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GranadaDirect: Granada-Málaga buses and trains",
+      "url": "https://www.granadadirect.com/transporte/granada-malaga/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GranadaDirect: intercity buses, including Málaga airport",
+      "url": "https://www.granadadirect.com/transporte/autobuses-granada/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GranadaDirect: city bus fares",
+      "url": "https://www.granadadirect.com/transporte/tarifas-autobuses-granada/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GranadaDirect: Alhambra prices 2026",
+      "url": "https://www.granadadirect.com/alhambra/precios/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Spain.info: how to buy Alhambra tickets",
+      "url": "https://www.spain.info/en/top/how-to-buy-tickets-visit-alhambra/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "El Debate: Alhambra headset system (22 May 2026)",
+      "url": "https://www.eldebate.com/espana/andalucia/20260522/alhambra-estrena-auriculares-reducir-ruido-recuperar-silencio-palacios-nazaries_420067.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Moncloa.com: tourist tax in Andalusia needs regional approval (August 2026)",
+      "url": "https://www.moncloa.com/2026/08/06/tasa-turistica-sevilla-ayuntamiento-patronal-3411627/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "El Español: regional government refuses a tourist tax (18 September 2026)",
+      "url": "https://www.elespanol.com/sevilla/20260918/alcalde-sevilla-reune-nuevo-consejero-turismo-pedir-tasa-turistica/1003744388454_0.html",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Alhambra prices and sale window on the official Patronato site (it blocked automated access; figures come from a local guide and Spain.info)",
+      "Airport bus fare and timetable on alsa.es",
+      "Málaga airport to Granada coach fare",
+      "City bus fare on the operator's site",
+      "Metro single price",
+      "30-day bus pass price",
+      "Contactless bank-card payment on city buses",
+      "Night bus lines",
+      "Uber availability",
+      "Street-drinking fine amount",
+      "Cathedral and Royal Chapel prices",
+      "Day-trip journey times",
+      "coffee shop list",
+      "venue list"
+    ]
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "id": "aix-en-provence",
+  "name": "Aix-en-Provence",
+  "country_code": "FR",
+  "region": "Western Europe",
+  "lat": 43.5297,
+  "lng": 5.4474,
+  "timezone": "Europe/Paris",
+  "currency": "EUR",
+  "languages": [
+    "French"
+  ],
+  "tagline": "A golden-stone university town of fountains, markets and Cézanne, with Marseille and the sea half an hour away.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "IAU / The American College of the Mediterranean",
+      "Aix-Marseille Université (including its French-language institute for foreign students)",
+      "Sciences Po Aix",
+      "CEA CAPA Aix-en-Provence",
+      "Wellesley-in-Aix",
+      "Vanderbilt in France",
+      "American University Center of Provence (AUCP)"
+    ],
+    "note": "One of the classic US study-abroad towns in France: small, safe, and full of students, with several American program centers in the old town."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MRS",
+        "name": "Marseille Provence (shared with Marseille; direct A2 coach to Aix)",
+        "km_to_center": 25
+      }
+    ],
+    "main_rail_stations": [
+      "Aix-en-Provence TGV (15 km out of town; Paris in about 3 hours, Lyon, Nice; A2 coach to the center)",
+      "Aix-en-Provence Centre (TER trains to Marseille Saint-Charles)"
+    ],
+    "intercity_bus": "The bus station (gare routière) on the edge of the center has lecar line 50 to Marseille every few minutes, the A2 coach to the TGV station and airport, and FlixBus and BlaBlaCar Bus services (some long-distance buses stop at Aix TGV instead)."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MRS",
+      "mode": "bus",
+      "route": "Airport coach A2 (formerly line 40)",
+      "to": "Aix-en-Provence bus station, via Aix TGV",
+      "minutes": 30,
+      "price": 15,
+      "currency": "EUR",
+      "notes": "EUR 15 one way since 1 July 2026 (EUR 10 before, as older guides say); EUR 25 for two trips; EUR 7 for ages 12-25 with ID, so most students pay the youth fare. Runs daily every 25-30 minutes: first coach from the airport 5:35am, last regular one 11:05pm, plus late runs at 11:40pm and 12:25am. Buy online, at the airport desk or by contactless card on board.",
+      "verification": "verified",
+      "sources": [
+        "https://www.lecaraixmarseille.com/ligne-a2",
+        "https://www.marseille.aeroport.fr/parkings-et-acces/acces/bus/aix-en-provence"
+      ]
+    },
+    {
+      "from_iata": "MRS",
+      "mode": "taxi",
+      "route": "Taxi rank in front of Terminal 1",
+      "to": "Central Aix",
+      "minutes": 30,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Metered and several times the coach fare; worth it only for a group or after the last coach. Uber also serves the airport.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "MRS",
+      "mode": "bus + bus",
+      "route": "A1 shuttle to Marseille Saint-Charles, then lecar line 50",
+      "to": "Aix-en-Provence bus station",
+      "minutes": 90,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Only useful late at night when the A2 has stopped: the Marseille shuttle runs until about 1:50am. Slower and no cheaper than the direct coach.",
+      "verification": "knowledge",
+      "source": "https://www.marseille-airport.com/access-car-parks/access/bus/marseille-st-charles-station"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The old town is pedestrianized and 15 minutes across on foot, so most students never need a bus in the center. Aix en Bus runs city buses, the Aixpress rapid line toward the university quarter and tiny electric 'Diabline' shuttles through the old streets (Monday to Saturday, 8:30am-7:30pm). 'lecar' coaches to Marseille, the TGV station and the airport leave from the bus station.",
+    "tickets": [
+      {
+        "name": "Aix en Bus single ticket (1 hour)",
+        "price": 1.4,
+        "currency": "EUR",
+        "notes": "EUR 1.40 under the Métropole's new fare grid from 1 November 2026, per local press; it was EUR 1.20 (10 trips EUR 9) until then. Transfers included for an hour. Confirm on the operator's site.",
+        "verification": "verified",
+        "sources": [
+          "https://madeinmarseille.net/actualite/212614-vers-un-ticket-a-2-euros-tarifs-sociaux-elargis-fin-de-la-gratuite-tout-savoir-sur-les-annonces-de-la-rtm/",
+          "https://www.aix.fr/pratique/transports/"
+        ]
+      },
+      {
+        "name": "A2 coach: Aix bus station to Aix TGV",
+        "price": 9,
+        "currency": "EUR",
+        "notes": "EUR 4.20 for ages 12-25; EUR 14.50 for two trips. About 20 minutes; an extra 1am departure from the TGV station was added in August 2026.",
+        "verification": "verified",
+        "source": "https://www.lecaraixmarseille.com/ligne-a2"
+      },
+      {
+        "name": "A2 coach: Aix to Marseille airport",
+        "price": 15,
+        "currency": "EUR",
+        "notes": "EUR 7 for ages 12-25; EUR 25 for two trips.",
+        "verification": "verified",
+        "source": "https://www.lecaraixmarseille.com/ligne-a2"
+      },
+      {
+        "name": "lecar line 50: Aix to Marseille Saint-Charles",
+        "price": null,
+        "currency": "EUR",
+        "notes": "Motorway coach every few minutes at peak, about 35 minutes; single tickets are sold on board. Fares were being harmonized across the Métropole from 1 November 2026.",
+        "verification": "knowledge"
+      },
+      {
+        "name": "Pass Métropole student, 30 days (ages 18-25)",
+        "price": 45,
+        "currency": "EUR",
+        "notes": "Covers the Aix and Marseille networks, including line 50; EUR 300 for the year. Needs proof of student status.",
+        "verification": "verified",
+        "source": "https://www.rtm.fr/tarifs?page=1"
+      }
+    ],
+    "passes": [
+      "Pass Métropole for students aged 18-25: EUR 45 for 30 days or EUR 300 a year, valid in both Aix and Marseille",
+      "10-trip tickets on Aix en Bus (EUR 9 before the November 2026 change)",
+      "Park-and-ride package: parking plus a return bus ride for everyone in the car"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "La Métropole Mobilité",
+      "Aix en Bus",
+      "SNCF Connect"
+    ],
+    "rideshare": [
+      "Uber (fewer cars late at night)",
+      "Local taxis from the rank at La Rotonde"
+    ],
+    "bikes_scooters": "The center is too small and cobbled to need a bike; an e-bike helps for the Cézanne sites and the hills toward campus. Check the Métropole app for the current bike-share and scooter operators.",
+    "night_transport": "City buses thin out after about 9pm and mostly stop by midnight; the A2 coach to the TGV station and airport runs later. The center is walkable at night; for residences on the outskirts, book a taxi ahead on weekends."
+  },
+  "neighborhoods": [
+    {
+      "name": "Vieil Aix (old town)",
+      "vibe": "Market squares, fountains, narrow lanes, bars; lively until late",
+      "stay_here_if": "You want everything on foot and can sleep through street noise"
+    },
+    {
+      "name": "Quartier Mazarin",
+      "vibe": "Elegant 17th-century grid south of Cours Mirabeau; quiet, near the Granet museum",
+      "stay_here_if": "You want calm and beautiful streets two minutes from the center"
+    },
+    {
+      "name": "Cours Mirabeau / La Rotonde",
+      "vibe": "The plane-tree boulevard and big fountain; hotels, cafes, the tourist office",
+      "stay_here_if": "You want central and close to the bus station"
+    },
+    {
+      "name": "Sextius-Mirabeau / Allées Provençales",
+      "vibe": "Modern quarter with shops, apartments and chain hotels",
+      "stay_here_if": "You want newer, cheaper rooms next to the bus station"
+    },
+    {
+      "name": "Quartier des Facultés",
+      "vibe": "University district south of the center; student residences and cheap food",
+      "stay_here_if": "You are visiting friends on campus or want the lowest prices"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Cours Mirabeau and the fountains",
+      "category": "landmark",
+      "why": "The plane-shaded main boulevard, lined with mansions and mossy fountains",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Vieil Aix and its markets",
+      "category": "neighborhood",
+      "why": "A daily produce market on Place Richelme and big markets three mornings a week",
+      "price_note": "Free; big markets on Tuesday, Thursday and Saturday mornings",
+      "booking": "none",
+      "student_tip": "Go before 11am; stalls pack up by 1pm"
+    },
+    {
+      "name": "Musée Granet",
+      "category": "museum",
+      "why": "Cézanne, Ingres and a strong modern collection in the Mazarin quarter",
+      "price_note": "EUR 7 (reduced EUR 6) outside big exhibitions; EUR 14 (reduced EUR 12) from 4 July to 1 November 2026 during the summer show. Free for students under 26, under-18s, and on the first Sunday of the month (not temporary exhibitions).",
+      "booking": "none",
+      "student_tip": "Bring your student card: under-26 students get in free",
+      "verification": "verified",
+      "source": "https://www.aixenprovencetourism.com/en/fiche/musee-granet-5538995"
+    },
+    {
+      "name": "Atelier de Cézanne (Les Lauves studio)",
+      "category": "museum",
+      "why": "The painter's last studio, with his props still on the shelves; restored for the 2025 Cézanne year",
+      "price_note": "Paid; timed entry sold through the tourist office",
+      "booking": "required"
+    },
+    {
+      "name": "Terrain des Peintres",
+      "category": "viewpoint",
+      "why": "The hillside spot where Cézanne painted Mont Sainte-Victoire again and again",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "A 10-minute walk uphill from the studio; best in late-afternoon light"
+    },
+    {
+      "name": "Cathédrale Saint-Sauveur",
+      "category": "landmark",
+      "why": "A cathedral built in three styles over a Roman forum, with a quiet cloister",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Hôtel de Caumont",
+      "category": "culture",
+      "why": "An 18th-century mansion turned art centre with major temporary shows and a garden cafe",
+      "price_note": "Paid; reduced rate for students",
+      "booking": "recommended"
+    },
+    {
+      "name": "Montagne Sainte-Victoire",
+      "category": "outdoors",
+      "why": "The limestone ridge from the paintings; half-day hikes to the Croix de Provence",
+      "price_note": "Free; local buses reach the trailheads. Access can close on high fire-risk days from June to September.",
+      "booking": "none",
+      "student_tip": "No shade and no water on the ridge: start early and carry two liters"
+    },
+    {
+      "name": "Fondation Vasarely",
+      "category": "museum",
+      "why": "Giant op-art works in a building designed by the artist",
+      "price_note": "Paid; reduced rate for students",
+      "booking": "none"
+    },
+    {
+      "name": "Camp des Milles memorial",
+      "category": "history",
+      "why": "A preserved Second World War internment and deportation camp, now a museum",
+      "price_note": "Paid; reduced rate for students. Reached by city bus.",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Musée Granet is free for students under 26 and on first Sundays",
+    "The morning markets and the fountain walk",
+    "Cézanne's view from the Terrain des Peintres",
+    "Picnic in Parc Jourdan",
+    "Hiking Sainte-Victoire for the price of a bus ticket",
+    "Follow the brass 'C' studs of the Cézanne trail through town"
+  ],
+  "student_discounts": [
+    "Students under 26 enter the Musée Granet free",
+    "A2 coach youth fares for ages 12-25: EUR 7 to the airport, EUR 4.20 to the TGV station",
+    "Pass Métropole student: EUR 45 for 30 days in Aix and Marseille",
+    "Student rates at the old-town cinemas",
+    "SNCF Carte Avantage Jeune (ages 12-27) for 30% off trains"
+  ],
+  "hidden_gems": [
+    "Place d'Albertas, a tiny baroque square",
+    "Pavillon de Vendôme and its garden",
+    "Fontaine des Quatre-Dauphins in the Mazarin quarter",
+    "Parc de la Torse, where students run and picnic",
+    "Oppidum d'Entremont, the Celtic hill town that came before Aix",
+    "Bibémus quarries (guided visits only)"
+  ],
+  "day_trips": [
+    {
+      "name": "Marseille",
+      "minutes": 35,
+      "mode": "lecar bus line 50",
+      "why": "The Vieux-Port, MuCEM and city beaches"
+    },
+    {
+      "name": "Cassis and the Calanques",
+      "minutes": 75,
+      "mode": "bus to Marseille, then TER train",
+      "why": "Harbor town and cliff-lined inlets"
+    },
+    {
+      "name": "Sainte-Victoire trailheads",
+      "minutes": 25,
+      "mode": "local bus",
+      "why": "Cézanne's mountain"
+    },
+    {
+      "name": "Lourmarin and the Luberon villages",
+      "minutes": 45,
+      "mode": "car or infrequent bus",
+      "why": "Hill villages, Friday market, vineyards"
+    },
+    {
+      "name": "Avignon",
+      "minutes": 60,
+      "mode": "coach to Aix TGV, then TGV",
+      "why": "Papal palace and the bridge"
+    },
+    {
+      "name": "Valensole lavender plateau",
+      "minutes": 60,
+      "mode": "car or organized tour",
+      "why": "Lavender fields in bloom from late June to mid-July"
+    },
+    {
+      "name": "Gorges du Verdon",
+      "minutes": 110,
+      "mode": "car or organized tour",
+      "why": "Turquoise canyon; kayak or pedal-boat from the lake"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "marseille",
+    "nice",
+    "lyon",
+    "montpellier",
+    "paris",
+    "barcelona",
+    "marrakech"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Calissons d'Aix (almond and candied-melon sweets)",
+      "Provençal rosé from Coteaux d'Aix or Sainte-Victoire",
+      "Tapenade and anchoïade from the market",
+      "Daube provençale (beef stewed in wine)",
+      "Fougasse bread",
+      "Goat cheese with lavender honey"
+    ],
+    "cheap_eats": [
+      "Market picnic from Place Richelme: bread, cheese, olives, roast chicken",
+      "Pizza slices and crêpes around Place des Cardeurs",
+      "Weekday lunch menus ('formule midi')",
+      "University cafeterias (CROUS) if you are enrolled"
+    ],
+    "coffee": [
+      "Cours Mirabeau terraces (iconic; you pay for the seat)",
+      "Small specialty coffee shops in the old-town lanes"
+    ],
+    "markets": [
+      "Place Richelme (produce, every morning)",
+      "Place des Prêcheurs and Place de Verdun (big market Tuesday, Thursday and Saturday mornings)",
+      "Flower market on Place de l'Hôtel de Ville (Tuesday, Thursday, Saturday)",
+      "Crafts and textiles on Cours Mirabeau (Tuesday, Thursday, Saturday)"
+    ],
+    "typical_prices": {
+      "coffee": 2.2,
+      "beer": 7,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Rue de la Verrerie and Place des Cardeurs",
+        "vibe": "The student bar streets: pubs, cheap pints, packed terraces"
+      },
+      {
+        "name": "Place Richelme and the Hôtel de Ville squares",
+        "vibe": "Wine bars and terraces under the plane trees"
+      },
+      {
+        "name": "Cours Mirabeau",
+        "vibe": "Grand cafes for a pricier drink and people-watching"
+      }
+    ],
+    "venues": [
+      {
+        "name": "6MIC",
+        "type": "concert hall",
+        "note": "The city's big rock, pop and electronic venue, a bus ride west of the center"
+      },
+      {
+        "name": "Grand Théâtre de Provence",
+        "type": "concert hall",
+        "note": "Classical concerts, opera and dance; a main stage of the summer Festival d'Aix"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Student bars and clubs could not be confirmed open for this research, so none are named.",
+    "typical_hours": "Bars close between 12:30am and 2am; the few clubs run to about 5am.",
+    "dress_code_note": "Aix dresses up a little; clubs expect smart-casual and doors can be picky.",
+    "student_nights": "Thursday is the student night; happy hours on Rue de la Verrerie run from about 6 to 8pm, and American program students gather in the pubs there."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Use is a criminal offence; police usually issue a EUR 200 fixed fine on the spot (EUR 150 if paid within 15 days, EUR 450 if late).",
+    "verification": "verified",
+    "source": "https://www.justice.fr/fiche/risque-on-usage-drogues"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Local orders restrict drinking in the streets of the center at night, and police enforce noise rules in the old town; drink on a terrace.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Festival de Pâques (classical music, around Easter)"
+    ],
+    "Jun": [
+      "Fête de la Musique (21 June)",
+      "Lavender starts to bloom on the Valensole plateau (late June)"
+    ],
+    "Jul": [
+      "Festival d'Aix-en-Provence (opera)",
+      "Lavender season peaks, then harvest from mid-July"
+    ],
+    "Sep": [
+      "European Heritage Days: free entry to mansions and museums",
+      "Students return; bars fill up again"
+    ],
+    "Nov": [
+      "Christmas chalets go up on Cours Mirabeau (late November)"
+    ],
+    "Dec": [
+      "Christmas market and santon fair"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Apr",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Very hot, festival prices, and hills closed on fire-risk days; most students are away and some bars shut in August"
+      }
+    ],
+    "weather_summary": "Hot, dry summers; crisp, sunny winters; the mistral wind brings cold clear spells."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      55
+    ],
+    "budget_hotel": [
+      75,
+      130
+    ],
+    "mid_hotel": [
+      130,
+      230
+    ],
+    "daily_budget": 62,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in 2026: hostels and 1-star EUR 1.11, 2-star EUR 1.24, 3-star EUR 2.16, 4-star EUR 3.27; unclassified rentals 7.2% of the nightly price per person, capped at EUR 5.76. Under-18s are exempt.",
+      "verification": "verified",
+      "sources": [
+        "https://aixenprovence.taxesejour.fr/portail/292171/download",
+        "https://aixenprovence.taxesejour.fr/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; the usual risks are phones lifted from cafe tables and bags at the markets.",
+    "pickpocket_hotspots": [
+      "Big market mornings on Place des Prêcheurs and Cours Mirabeau",
+      "The bus station and line 50 to Marseille",
+      "Aix TGV station",
+      "Cafe terraces: phones left on tables"
+    ],
+    "scams": [
+      "Fake petition signers around La Rotonde",
+      "Unlicensed drivers offering rides at Aix TGV",
+      "Fake apartment listings asking students for a deposit before a viewing",
+      "Terrace drinks with no posted prices"
+    ],
+    "areas_caution_night": [
+      "Parc Jourdan and unlit paths toward the university residences late at night",
+      "The bus station area after the last buses"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards nearly everywhere; bring cash for market stalls.",
+    "tap_water": "Safe; many of the town's fountains are decorative, so drink only where marked 'eau potable'.",
+    "plug": "Type C/E",
+    "closures": "The Musée Granet closes Mondays; the big markets run only Tuesday, Thursday and Saturday mornings; many shops close Sundays and many restaurants Sunday and Monday.",
+    "lgbtq": "Friendly and low-key; the bigger scene is in Marseille.",
+    "accessibility": "The center is flat and car-free, but old-town lanes are cobbled and narrow. City buses and the Diabline shuttles take wheelchairs; Aix TGV is step-free."
+  },
+  "etiquette": [
+    "Say 'Bonjour' in every shop and to market vendors",
+    "At the market, ask the vendor to pick your fruit instead of handling it",
+    "Keep your voice down in old-town streets at night; residents call the police over noise",
+    "Dress a notch smarter than you would in Marseille"
+  ],
+  "rules_and_fines_2026": [
+    "Sainte-Victoire and other hills can close on high fire-risk days from June to September; smoking and fires are banned there",
+    "Cannabis use brings a EUR 200 on-the-spot fine",
+    "Smoking is banned in parks and at bus shelters across France since 29 June 2025",
+    "Street drinking and late-night noise in the old town are policed",
+    "Validate your bus ticket on every boarding"
+  ],
+  "whats_new_2026": [
+    "The A2 airport coach costs EUR 15 since 1 July 2026 (was EUR 10); ages 12-25 still pay EUR 7",
+    "The Métropole's new fare grid started on 1 November 2026: Aix single ticket EUR 1.40, student Pass Métropole EUR 45 for 30 days",
+    "An extra 1am A2 departure from Aix TGV was added in August 2026",
+    "Tourist tax rises on 1 January 2027: hostels and 1-star EUR 1.15, 2-star EUR 1.44, 3-star EUR 2.45 per person per night",
+    "Musée Granet charged EUR 14 from 4 July to 1 November 2026 for its summer exhibition"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "markets",
+      "art",
+      "food",
+      "wine",
+      "student-city",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "One full day covers the town; add days to use it as a Provence base. Very few true hostels, so lodging costs more than in Marseille. Time a visit for a Tuesday, Thursday or Saturday market morning; boost late June to mid-July for lavender."
+  },
+  "sources": [
+    {
+      "label": "lecar (RTM Interurbain): line A2 fares from 1 July 2026",
+      "url": "https://www.lecaraixmarseille.com/ligne-a2",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Marseille airport: A2 coach to Aix-en-Provence",
+      "url": "https://www.marseille.aeroport.fr/parkings-et-acces/acces/bus/aix-en-provence",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Marseille airport: A1 shuttle to Saint-Charles",
+      "url": "https://www.marseille-airport.com/access-car-parks/access/bus/marseille-st-charles-station",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Made in Marseille: Métropole fare reform (Aix zone)",
+      "url": "https://madeinmarseille.net/actualite/212614-vers-un-ticket-a-2-euros-tarifs-sociaux-elargis-fin-de-la-gratuite-tout-savoir-sur-les-annonces-de-la-rtm/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Aix.fr local guide: transport and fares",
+      "url": "https://www.aix.fr/pratique/transports/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Métropole fare annex (October 2025): earlier Aix and airport fares",
+      "url": "https://deliberations.ampmetropole.fr/documents/metropole/deliberations/2025/10/06/ANNEXE/141588_142477_141588_ANNEXE%20TARIFAIRE.pdf",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "RTM fares in force from 1 November 2026 (Métropole passes)",
+      "url": "https://www.rtm.fr/tarifs?page=1",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Aix-en-Provence tourist tax poster, 2026 rates",
+      "url": "https://aixenprovence.taxesejour.fr/portail/292171/download",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Aix-en-Provence tourist tax portal",
+      "url": "https://aixenprovence.taxesejour.fr/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Aix city council decision on 2027 tourist tax (29 June 2026)",
+      "url": "https://aixenprovence.taxesejour.fr/portail/document/49315041/download",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Aix tourist office: Musée Granet",
+      "url": "https://www.aixenprovencetourism.com/en/fiche/musee-granet-5538995",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Aix tourist office: arriving by plane",
+      "url": "https://www.aixenprovencetourism.com/en/plan-your-stay/getting-here/by-plane/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Justice.fr: penalties for drug use",
+      "url": "https://www.justice.fr/fiche/risque-on-usage-drogues",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Paris: national smoking ban in public places",
+      "url": "https://www.paris.fr/pages/interdiction-de-fumer-dans-les-lieux-publics-tout-ce-qui-change-cet-ete-31740",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "6MIC concert hall programme",
+      "url": "https://www.6mic-aix.fr/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Aix en Bus single fare after 1 November 2026 (EUR 1.40 from press; the operator's fare page blocked access)",
+      "lecar line 50 Aix-Marseille fare",
+      "Airport taxi fare",
+      "Atelier de Cézanne, Hôtel de Caumont, Fondation Vasarely and Camp des Milles prices",
+      "Musée Granet closing day and hours",
+      "Street-drinking by-law",
+      "Fire-risk closure rules for Sainte-Victoire",
+      "Hostel price band (very few hostels in Aix)",
+      "venue list: no student bar or club was confirmed open",
+      "Recurring event dates for 2027"
+    ]
+  }
+}

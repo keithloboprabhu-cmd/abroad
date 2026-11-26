@@ -1,0 +1,566 @@
+{
+  "id": "verona",
+  "name": "Verona",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 45.4384,
+  "lng": 10.9916,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian"
+  ],
+  "tagline": "A Roman arena that still stages opera, Juliet's balcony, pink-marble streets and Valpolicella wine, halfway between Milan and Venice.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Università degli Studi di Verona",
+      "USAC Verona"
+    ],
+    "note": "Few US programs are based here; most students visit for a day or a weekend from Milan, Venice, Bologna or Florence."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "VRN",
+        "name": "Verona Villafranca (Valerio Catullo)",
+        "km_to_center": 12
+      }
+    ],
+    "main_rail_stations": [
+      "Verona Porta Nuova (on the Milan-Venice and Brenner lines; 20 minutes on foot to Piazza Bra)"
+    ],
+    "intercity_bus": "FlixBus and Itabus stop beside Porta Nuova station"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "VRN",
+      "mode": "bus",
+      "route": "Verona Airlink (ATV line 199)",
+      "to": "Verona Porta Nuova station",
+      "minutes": 15,
+      "price": 7,
+      "currency": "EUR",
+      "notes": "Every 20 minutes, every day. Same price from the driver (cards accepted). The ticket is also valid on city buses for 75 minutes, so it covers the ride on to Piazza Bra. Not covered by the Verona Card.",
+      "verification": "verified",
+      "source": "https://www.atv.verona.it/Autobus_per_aeroporto_Catullo"
+    },
+    {
+      "from_iata": "VRN",
+      "mode": "taxi",
+      "route": "Metered taxi",
+      "to": "Historic center",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "No fixed airport fare; ask for an estimate before setting off. Expect roughly EUR 30.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The old town sits in a loop of the Adige and is fully walkable; you only need ATV buses between the station and the center, or out to San Zeno and Veronetta.",
+    "tickets": [
+      {
+        "name": "Urban ticket (90 minutes)",
+        "price": 1.5,
+        "currency": "EUR",
+        "notes": "EUR 2 if bought from the driver.",
+        "verification": "verified",
+        "source": "https://www.atv.verona.it/biglietti-abbonamenti/urbano-verona"
+      },
+      {
+        "name": "Day ticket (24 hours)",
+        "price": 5,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.atv.verona.it/biglietti-abbonamenti/urbano-verona"
+      },
+      {
+        "name": "Carnet of 10 rides",
+        "price": 13.5,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.atv.verona.it/biglietti-abbonamenti/urbano-verona"
+      }
+    ],
+    "passes": [
+      "Verona Card with city buses: EUR 33 for 24 hours, EUR 38 for 48 hours (from 1 September 2026); covers the Arena, Juliet's House, Lamberti Tower and most churches and museums",
+      "ATV network day ticket (EUR 11) if you are also taking buses to Lake Garda"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Ticket Bus Verona (ATV)",
+      "Trenitalia",
+      "Italo",
+      "Verona Bike",
+      "Radiotaxi Verona"
+    ],
+    "rideshare": [
+      "Radiotaxi Verona (app or phone)",
+      "itTaxi"
+    ],
+    "bikes_scooters": "Verona Bike docked bike share and app-based e-scooters; the flat riverside paths are pleasant, the marble streets are slippery when wet.",
+    "night_transport": "Evening bus lines run on reduced routes until around midnight; after that walk or book a taxi."
+  },
+  "neighborhoods": [
+    {
+      "name": "Città Antica (Piazza Erbe / Piazza Bra)",
+      "vibe": "The Roman and medieval core, all sights within 10 minutes",
+      "stay_here_if": "You have one night and want to walk everywhere"
+    },
+    {
+      "name": "Veronetta",
+      "vibe": "University quarter across the river: cheaper bars, hostels, a bit scruffy",
+      "stay_here_if": "You are on a budget and want the student side of town"
+    },
+    {
+      "name": "San Zeno",
+      "vibe": "Village feel around the great basilica, good trattorias",
+      "stay_here_if": "You want quiet and local"
+    },
+    {
+      "name": "Cittadella / Porta Nuova",
+      "vibe": "Between the station and the Arena, practical hotels",
+      "stay_here_if": "You have early trains or are using Verona as a rail base"
+    },
+    {
+      "name": "Borgo Trento",
+      "vibe": "Residential, leafy, just over Ponte della Vittoria",
+      "stay_here_if": "You want calm and lower prices a short walk from the center"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Arena di Verona",
+      "category": "landmark",
+      "why": "A first-century Roman amphitheater, still used for opera and concerts",
+      "price_note": "Paid by day; included in the Verona Card with priority entry. It closes early on performance days.",
+      "booking": "recommended",
+      "student_tip": "Unreserved stone-step seats are the cheap way into the summer opera: bring a cushion and arrive early"
+    },
+    {
+      "name": "Juliet's House and balcony (Casa di Giulietta)",
+      "category": "landmark",
+      "why": "The courtyard, statue and balcony that Verona attached to Shakespeare's story",
+      "price_note": "Since 1 April 2026 the courtyard is no longer free: EUR 5 for courtyard and Teatro Nuovo, EUR 12 with the house interior. Timed tickets are sold online only; there is no ticket office.",
+      "booking": "required",
+      "student_tip": "Entry is now through the Teatro Nuovo on Piazzetta Navona, not the old archway on Via Cappello. Verona Card holders get in free but must still book a slot.",
+      "verification": "verified",
+      "source": "https://www.visitverona.it/it/luoghi/casa-museo-di-giulietta"
+    },
+    {
+      "name": "Piazza delle Erbe and Piazza dei Signori",
+      "category": "neighborhood",
+      "why": "The old Roman forum, now a market square ringed by frescoed houses, next to Dante's piazza",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Torre dei Lamberti",
+      "category": "viewpoint",
+      "why": "84-meter medieval tower over Piazza delle Erbe",
+      "price_note": "Paid; in the Verona Card (the lift costs EUR 1 extra)",
+      "booking": "recommended"
+    },
+    {
+      "name": "Castelvecchio and Ponte Scaligero",
+      "category": "museum",
+      "why": "A 14th-century castle with an art museum, and a fortified red-brick bridge you can walk for free",
+      "price_note": "Bridge free; museum paid, in the Verona Card",
+      "booking": "none"
+    },
+    {
+      "name": "Ponte Pietra and the Roman Theatre",
+      "category": "history",
+      "why": "A Roman bridge rebuilt stone by stone after 1945, and a theater cut into the hillside above it",
+      "price_note": "Bridge free; theater and museum paid, in the Verona Card",
+      "booking": "none"
+    },
+    {
+      "name": "Castel San Pietro",
+      "category": "viewpoint",
+      "why": "The postcard view over the river bend and rooftops",
+      "price_note": "Free on foot up the steps; small fee for the funicular",
+      "booking": "none",
+      "student_tip": "Go at sunset with a takeaway spritz"
+    },
+    {
+      "name": "Basilica di San Zeno Maggiore",
+      "category": "landmark",
+      "why": "A Romanesque masterpiece with bronze doors and a Mantegna altarpiece",
+      "price_note": "Small fee; a combined ticket covers Verona's four main churches; in the Verona Card",
+      "booking": "none"
+    },
+    {
+      "name": "Giardino Giusti",
+      "category": "outdoors",
+      "why": "A Renaissance garden with cypress avenues and a hedge maze",
+      "price_note": "Paid; reduced with the Verona Card",
+      "booking": "none"
+    },
+    {
+      "name": "Arche Scaligere and Sant'Anastasia",
+      "category": "history",
+      "why": "The Gothic tombs of Verona's medieval rulers and the city's largest church",
+      "price_note": "Tombs visible free from the street; church has a small fee",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walk across Ponte Pietra and climb the steps to Castel San Pietro",
+    "Ponte Scaligero and the riverside path along the Adige",
+    "Piazza delle Erbe market and the whale rib hanging under the Arco della Costa",
+    "Arche Scaligere tombs from the street",
+    "Porta Borsari and Porta Leoni, two Roman city gates in the middle of shopping streets",
+    "First Sunday of the month from October to May: civic museums at a token price for everyone (confirm the current offer)"
+  ],
+  "student_discounts": [
+    "Verona Card (EUR 33 for 24 hours with buses) pays off after the Arena, Juliet's House and one more sight",
+    "Reduced tickets at civic museums and the Arena for students aged 14-30 with ID",
+    "Hotel tourist tax is 20% lower for guests aged 15-25",
+    "Reduced opera tickets for under-30s on selected nights"
+  ],
+  "hidden_gems": [
+    "Sottoriva, a riverside arcade of old osterie",
+    "Santuario della Madonna di Lourdes (free hilltop view north of the center)",
+    "San Fermo Maggiore (two churches stacked on top of each other)",
+    "Biblioteca Capitolare (one of the oldest working libraries in the world)",
+    "Juliet's Tomb and the fresco museum, usually empty",
+    "Veronetta's street art and student bars"
+  ],
+  "day_trips": [
+    {
+      "name": "Lake Garda (Peschiera, Sirmione, Lazise)",
+      "minutes": 15,
+      "mode": "regional train to Peschiera del Garda, then lake ferry or bus",
+      "why": "Italy's largest lake: castles, beaches and ferries"
+    },
+    {
+      "name": "Valpolicella wine country",
+      "minutes": 30,
+      "mode": "ATV bus or tour",
+      "why": "Amarone tastings in hill villages"
+    },
+    {
+      "name": "Mantua",
+      "minutes": 45,
+      "mode": "regional train",
+      "why": "Gonzaga palaces and Mantegna's frescoed room"
+    },
+    {
+      "name": "Vicenza",
+      "minutes": 30,
+      "mode": "regional or fast train",
+      "why": "Palladio's Teatro Olimpico"
+    },
+    {
+      "name": "Padua",
+      "minutes": 45,
+      "mode": "Frecciarossa or regional train",
+      "why": "Giotto's Scrovegni Chapel"
+    },
+    {
+      "name": "Venice",
+      "minutes": 70,
+      "mode": "Frecciarossa / Italo (regional trains are slower and cheaper)",
+      "why": "A long but easy day; check the access-fee calendar in spring and summer"
+    },
+    {
+      "name": "Bolzano and the Dolomites",
+      "minutes": 90,
+      "mode": "Brenner-line train",
+      "why": "Ötzi the Iceman and cable cars into the mountains"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "venice",
+    "milan",
+    "bologna",
+    "florence",
+    "como",
+    "innsbruck",
+    "munich",
+    "turin",
+    "cinque-terre"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Risotto all'Amarone",
+      "Bigoli with duck or donkey ragù",
+      "Pastissada de caval (slow-cooked horse stew, a local classic)",
+      "Gnocchi (the Carnival dish)",
+      "Bollito with pearà (peppery bread sauce)",
+      "Valpolicella, Amarone and Soave wines",
+      "Pandoro (Verona's Christmas cake)"
+    ],
+    "cheap_eats": [
+      "Osterie on Via Sottoriva with wine by the glass and small plates",
+      "Bakery focaccia and pizza al taglio around Piazza Erbe",
+      "Student trattorias and kebab or piadina spots in Veronetta",
+      "Fruit cups and snacks from the Piazza delle Erbe stalls"
+    ],
+    "coffee": [
+      "Caffè Borsari (tiny historic coffee shop on Corso Porta Borsari)",
+      "Caffè Tubino (old-school roaster and bar on Corso Porta Borsari)"
+    ],
+    "markets": [
+      "Piazza delle Erbe daily stalls",
+      "Mercato dello Stadio (big Saturday market)",
+      "San Zeno antiques market (first Sunday of the month)"
+    ],
+    "typical_prices": {
+      "coffee": 1.3,
+      "beer": 5.5,
+      "cheap_meal": 11,
+      "sit_down_meal": 30,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Piazza delle Erbe",
+        "vibe": "Spritz at outdoor tables under the frescoes; where everyone starts"
+      },
+      {
+        "name": "Via Sottoriva and Ponte Pietra",
+        "vibe": "Old osterie, wine and cicchetti by the river"
+      },
+      {
+        "name": "Veronetta",
+        "vibe": "University bars, cheaper drinks, live music"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Antica Bottega del Vino",
+        "type": "historic wine bar",
+        "note": "Verona's best-known wine bar, open daily; drink at the counter to keep it affordable"
+      },
+      {
+        "name": "Osteria Sottoriva",
+        "type": "osteria",
+        "note": "Old-style osteria under the Sottoriva arcade; simple food and house wine"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Aperitivo 6-9pm; bars to about 1am. Verona is a wine-bar town with very few clubs, and those are out of the center.",
+    "dress_code_note": "Smart-casual; people dress up for the opera, but the cheap stone steps have no dress code.",
+    "student_nights": "Wednesday is the university night in Veronetta; ESN Verona runs events for international students."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Allowed in general. The city issues temporary bans on glass bottles and takeaway alcohol in the historic center around big events (Carnival, concerts, Christmas markets).",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Carnival: the Venerdì Gnocolar parade and free gnocchi in San Zeno (Friday before Lent)",
+      "Verona in Love (around Valentine's Day)"
+    ],
+    "Apr": [
+      "Vinitaly wine fair (11-14 April 2027) and Vinitaly and the City tastings in the center; beds are scarce and expensive"
+    ],
+    "Jun": [
+      "Arena di Verona Opera Festival opens (12 June to 11 September in 2027)"
+    ],
+    "Jul": [
+      "Opera and big pop concerts in the Arena most nights"
+    ],
+    "Sep": [
+      "Tocatì festival of traditional street games (mid-September)"
+    ],
+    "Dec": [
+      "Christmas market in Piazza dei Signori",
+      "Santa Lucia fair in Piazza Bra (10-13 December) and the giant comet star at the Arena"
+    ]
+  },
+  "events_verification": "Vinitaly 2027 and Opera Festival 2027 dates verified on the organizers' sites; the rest is knowledge (recurring; confirm yearly dates)",
+  "events_sources": [
+    "https://www.vinitaly.com/en",
+    "https://www.arena.it/en/arena-verona-opera-festival/spettacoli-2026"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Apr",
+      "Nov",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot and humid, with opera crowds pushing up room prices"
+      },
+      {
+        "month": "Apr",
+        "why": "Vinitaly week (11-14 April 2027) fills every bed in and around the city"
+      }
+    ],
+    "weather_summary": "Hot humid summers, cold foggy winters, mild spring and fall."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      50
+    ],
+    "budget_hotel": [
+      80,
+      150
+    ],
+    "mid_hotel": [
+      140,
+      250
+    ],
+    "daily_budget": 60,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in 2026: hostels EUR 2, 1-star EUR 1.50, 2-star EUR 2, 3-star EUR 3.50, 4-star EUR 4.50, 5-star EUR 5; short-term rentals EUR 3.50. Charged for up to 4 nights per person per month. In hotels, guests aged 15-25 and over 70 pay 20% less.",
+      "verification": "verified",
+      "source": "https://chekin.com/it/blog/tassa-di-soggiorno-verona/"
+    }
+  },
+  "safety": {
+    "overall": "Very safe and calm; watch your bag in the tourist crush.",
+    "pickpocket_hotspots": [
+      "Juliet's courtyard and Via Cappello",
+      "Via Mazzini shopping street",
+      "Piazza Bra on opera and concert nights",
+      "Porta Nuova station"
+    ],
+    "scams": [
+      "Resale sites charging EUR 18 or more for Juliet's House tickets that cost EUR 5-12 on the official site",
+      "Costumed 'gladiators' outside the Arena who expect payment for photos",
+      "Ticket touts on opera nights"
+    ],
+    "areas_caution_night": [
+      "Around Porta Nuova station and its gardens late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely, including on buses; small cash for market stalls and old osterie.",
+    "tap_water": "Safe; public fountains in the squares.",
+    "plug": "Type F/L",
+    "closures": "Civic museums open late on Mondays or close; the Arena shuts early on performance days. Many restaurants close one day midweek and some in early January.",
+    "lgbtq": "Generally welcoming though more conservative than Bologna or Milan; a small scene, with Verona Pride most summers.",
+    "accessibility": "Flat, largely pedestrian center with smooth marble paving (slippery in rain). Castel San Pietro has a funicular; the Arena's upper tiers and tower climbs involve many steps."
+  },
+  "etiquette": [
+    "Do not stick notes or chewing gum on the walls at Juliet's House; it is banned and fined",
+    "Cover shoulders and knees in churches",
+    "At the opera, stay quiet during arias and do not leave before the curtain calls",
+    "A spritz at the bar counter is cheaper than at a table on Piazza delle Erbe"
+  ],
+  "rules_and_fines_2026": [
+    "Juliet's courtyard is ticketed and capped since 1 April 2026: EUR 5 (courtyard) or EUR 12 (with the house), online only, entry through the Teatro Nuovo on Piazzetta Navona",
+    "Writing on or sticking anything to the walls of Juliet's House is fined",
+    "Temporary bans on glass and takeaway alcohol in the center around big events",
+    "Validate bus tickets on boarding; the Airlink needs its own EUR 7 ticket",
+    "Paper regional train tickets must be validated before boarding"
+  ],
+  "whats_new_2026": [
+    "Juliet's courtyard stopped being free: a trial ticket in December 2025 became a permanent timed-entry system on 1 April 2026",
+    "Verona Card rose to EUR 33 (24 hours) and EUR 38 (48 hours) with city buses included, from 1 September 2026",
+    "The 2027 Arena Opera Festival runs 12 June to 11 September; Vinitaly 2027 is 11-14 April"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "romance",
+      "history",
+      "wine",
+      "opera",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "An easy day trip: 70 minutes from Venice, 75 from Milan, 50 from Bologna, and the whole center can be seen in six hours. Stay a night to see an Arena opera (June to September) or to add Lake Garda, which is 15 minutes away by train. Book a Juliet's House slot ahead on weekends. Works well as a stop between Milan and Venice. Penalize Vinitaly week and opera weekends for bed prices."
+  },
+  "sources": [
+    {
+      "label": "ATV Verona Airlink airport bus (official)",
+      "url": "https://www.atv.verona.it/Autobus_per_aeroporto_Catullo",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ATV Verona urban tickets (official)",
+      "url": "https://www.atv.verona.it/biglietti-abbonamenti/urbano-verona",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Juliet's House: tickets and rules from 1 April 2026 (Visit Verona, official)",
+      "url": "https://www.visitverona.it/it/luoghi/casa-museo-di-giulietta",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "New visiting rules for Juliet's courtyard (Finestre sull'Arte)",
+      "url": "https://www.finestresullarte.info/attualita/da-1-aprile-2026-nuove-modalita-di-visita-cortile-e-casa-giulietta-a-verona",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Verona Card prices from 1 September 2026 (Visit Verona, official)",
+      "url": "https://www.visitverona.it/veronacard",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Verona tourist tax 2026 (Chekin)",
+      "url": "https://chekin.com/it/blog/tassa-di-soggiorno-verona/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Vinitaly 2027 dates (official)",
+      "url": "https://www.vinitaly.com/en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Arena di Verona Opera Festival programme (official)",
+      "url": "https://www.arena.it/en/arena-verona-opera-festival/spettacoli-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Verona airport transfers, checked October 2026",
+      "url": "https://www.airporttransferportal.com/it/airport-guides/vrn",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: rates come from an industry guide dated June 2026; the official Comune di Verona tariff PDF could not be read. A city resolution appears to apply the tax all year from 2026; not opened",
+      "Airlink first and last departures; airport taxi fare",
+      "Arena daytime ticket price and student reductions",
+      "First-Sunday civic museum offer",
+      "Under-30 opera offers and cheapest stone-step prices for 2027",
+      "Fine amount for defacing Juliet's House",
+      "A July 2026 plan to stop new short-term rentals in the historic center (adopted, status unclear)",
+      "Night bus hours",
+      "venue list",
+      "Carnival, Tocatì and Christmas market dates"
+    ]
+  }
+}

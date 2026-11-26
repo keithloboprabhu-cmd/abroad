@@ -1,0 +1,572 @@
+{
+  "id": "siena",
+  "name": "Siena",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 43.3188,
+  "lng": 11.3308,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian"
+  ],
+  "tagline": "A brick-red medieval hill town built around a shell-shaped square, a striped cathedral and a horse race that splits the city into 17 rival districts.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Università di Siena",
+      "Università per Stranieri di Siena",
+      "Siena Italian Studies",
+      "IES Abroad Siena",
+      "CET Siena",
+      "Siena School for Liberal Arts"
+    ],
+    "note": "A small university town with a real student population and several US programs built around Italian-language immersion; far quieter than Florence."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "FLR",
+        "name": "Florence Peretola (nearest; tram into Florence, then bus or train)",
+        "km_to_center": 80
+      },
+      {
+        "iata": "PSA",
+        "name": "Pisa Galileo Galilei (more budget flights; train via Empoli)",
+        "km_to_center": 120
+      }
+    ],
+    "main_rail_stations": [
+      "Siena (in the valley about 2 km below the old town; escalators and local buses climb to the walls)"
+    ],
+    "intercity_bus": "Autolinee Toscane 131R 'Rapida' from Florence arrives at Via Tozzi, beside Piazza Gramsci on the edge of the old town, which beats the train station for location. Long-distance coaches (FlixBus, Itabus) use stops outside the walls; check which one."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "FLR",
+      "mode": "tram + bus",
+      "route": "T2 tram to Santa Maria Novella, then Autolinee Toscane 131R 'Rapida' from the bus station on Via Santa Caterina da Siena",
+      "to": "Siena, Via Tozzi / Piazza Gramsci",
+      "minutes": 120,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The best route: the bus takes about 75 minutes and drops you at the old town. From 1 August 2026 the fast-route single falls in a band of EUR 8.10-10.90 (the at bus app shows the exact fare); add EUR 2 for the tram. Buying from the driver costs more. Weekdays have 20-plus departures until about 20:15; Sundays only six, the last at 19:10. Avoid the slow 131 that stops in every town.",
+      "verification": "verified",
+      "sources": [
+        "https://www.florencetourism.org/?p=1364",
+        "https://www.at-bus.it/en/ticket"
+      ]
+    },
+    {
+      "from_iata": "FLR",
+      "mode": "tram + train",
+      "route": "T2 tram to Santa Maria Novella, then direct regional train",
+      "to": "Siena station (then escalators or a local bus up to the old town)",
+      "minutes": 135,
+      "price": 12.8,
+      "currency": "EUR",
+      "notes": "EUR 2 tram plus EUR 10.80 fixed regional fare. Direct trains leave Florence hourly and take about 1 hour 30 minutes; the station is in the valley, so allow 20 more minutes to reach the center. Useful when the Sunday bus timetable is thin.",
+      "verification": "verified",
+      "sources": [
+        "https://www.florencetourism.org/?p=1364",
+        "https://www.at-bus.it/en/ticket"
+      ]
+    },
+    {
+      "from_iata": "PSA",
+      "mode": "people mover + train",
+      "route": "PisaMover to Pisa Centrale, then regional train with a change at Empoli",
+      "to": "Siena station",
+      "minutes": 140,
+      "price": null,
+      "currency": "EUR",
+      "notes": "PisaMover is EUR 6.50; the regional train fare is extra and was not confirmed. Check the last connection at Empoli before booking a late flight.",
+      "verification": "knowledge",
+      "source": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/collegamenti-con-l-aeroporto-galileo-galilei-di-pisa.html"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The walled center is closed to most traffic and everything is within 15 minutes on foot, though steeply up and down. Small 'pollicino' buses loop the old town and link the railway station; free escalators climb from the station and the car parks.",
+    "tickets": [
+      {
+        "name": "Urban single ticket (Autolinee Toscane)",
+        "price": 2,
+        "currency": "EUR",
+        "notes": "From 1 August 2026 (was EUR 1.70); EUR 3 if bought from the driver. Tickets bought before the rise stay valid until 31 January 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://www.at-bus.it/en/ticket",
+          "https://www.at-bus.it/en/faq/tickets"
+        ]
+      },
+      {
+        "name": "10-ride urban carnet",
+        "price": 18.2,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.at-bus.it/en/ticket"
+      },
+      {
+        "name": "Regional train Siena to Florence (single)",
+        "price": 10.8,
+        "currency": "EUR",
+        "notes": "Fixed fare, no need to book ahead; stamp paper tickets before boarding.",
+        "verification": "verified",
+        "source": "https://www.florencetourism.org/?p=1364"
+      },
+      {
+        "name": "131R fast bus Siena to Florence (single)",
+        "price": null,
+        "currency": "EUR",
+        "notes": "Needs the 'fast routes' ticket: EUR 8.10-10.90 band from August 2026; the four-ride carnet is not valid on fast buses.",
+        "verification": "verified",
+        "source": "https://www.florencetourism.org/?p=1364"
+      }
+    ],
+    "passes": [
+      "No visitor transit pass worth buying; you will walk",
+      "OPA SI Pass covers the whole cathedral complex for three days"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "at bus (Autolinee Toscane tickets and trip planner)",
+      "Trenitalia",
+      "Moovit"
+    ],
+    "rideshare": [
+      "No Uber; licensed taxis from the ranks at Piazza Matteotti and the railway station"
+    ],
+    "bikes_scooters": "The old town is too steep and stony for casual cycling. E-bike rentals are for the Chianti and Crete Senesi countryside.",
+    "night_transport": "Local buses thin out after about 9pm. The last fast bus to Florence leaves around 20:45 on weekdays and 19:10 on Sundays; the last direct train is about 21:40. Miss them and you are staying the night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Around Piazza del Campo",
+      "vibe": "The medieval core: the square, the Duomo and the main shopping streets",
+      "stay_here_if": "You have one night and want to see the square empty at dawn"
+    },
+    {
+      "name": "Camollia (north of the center)",
+      "vibe": "Local street running to the northern gate, near the Florence bus stop and the station escalators",
+      "stay_here_if": "You arrive by bus and want lower prices five minutes from the sights"
+    },
+    {
+      "name": "San Martino and Via Pantaneto",
+      "vibe": "University buildings, student bars and cheap food east of the Campo",
+      "stay_here_if": "You want the evening crowd nearby"
+    },
+    {
+      "name": "Outside the walls (station, San Prospero, Fortezza)",
+      "vibe": "Modern hotels, parking and chain budget rooms",
+      "stay_here_if": "You are on a tight budget or have a car, and do not mind a walk or escalator ride in"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Piazza del Campo",
+      "category": "landmark",
+      "why": "The sloping, shell-shaped square where the Palio is run; one of Europe's great public spaces",
+      "price_note": "Free; sitting on the bricks is the local habit",
+      "booking": "none",
+      "student_tip": "Bring a takeaway slice and sit in the middle; the front-row cafes charge heavily for the view"
+    },
+    {
+      "name": "Siena Cathedral complex (Duomo, Piccolomini Library, Baptistery, Crypt, Museo dell'Opera)",
+      "category": "landmark",
+      "why": "Black-and-white striped Gothic cathedral with an inlaid marble floor and a frescoed library",
+      "price_note": "Paid; the OPA SI Pass covers every part of the complex and is valid three days. The cathedral ticket costs more when the marble floor is uncovered (in 2026: 27 June-31 July and 18 August-15 November). On Sundays the cathedral opens to visitors only from 1:30pm.",
+      "booking": "recommended",
+      "student_tip": "The pass includes the 'Facciatone', the unfinished facade you can climb for a view over the Campo",
+      "verification": "verified",
+      "source": "https://operaduomo.siena.it/en/"
+    },
+    {
+      "name": "Porta del Cielo (cathedral rooftop walk)",
+      "category": "experience",
+      "why": "A guided walk under the roof and along the galleries, looking down into the nave",
+      "price_note": "Paid add-on with a timed slot; open from 1 March to 6 January",
+      "booking": "required",
+      "verification": "verified",
+      "source": "https://operaduomo.siena.it/en/"
+    },
+    {
+      "name": "Torre del Mangia",
+      "category": "viewpoint",
+      "why": "About 400 steps up the town hall tower for the view over the Campo and the hills",
+      "price_note": "Paid; numbers are limited and tickets are for same-day time slots",
+      "booking": "none",
+      "student_tip": "Queue at opening time; slots sell out by late morning in season"
+    },
+    {
+      "name": "Palazzo Pubblico and Museo Civico",
+      "category": "museum",
+      "why": "The town hall rooms with Lorenzetti's Allegory of Good and Bad Government",
+      "price_note": "Paid; combined tickets with the tower are sold",
+      "booking": "none"
+    },
+    {
+      "name": "Santa Maria della Scala",
+      "category": "museum",
+      "why": "A thousand-year-old hospital opposite the cathedral, now a museum of frescoed wards and underground passages",
+      "price_note": "Paid; student rate",
+      "booking": "none"
+    },
+    {
+      "name": "Basilica of San Domenico",
+      "category": "landmark",
+      "why": "Vast brick church holding the relics of St Catherine of Siena, with the classic view across to the Duomo",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Fortezza Medicea",
+      "category": "viewpoint",
+      "why": "Walk the ramparts of the Medici fortress at sunset",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Contrada life and museums",
+      "category": "culture",
+      "why": "Each of the 17 districts has its own flag, fountain, church and museum of Palio trophies",
+      "price_note": "Spotting the flags and fountains is free; contrada museums open by appointment for a small fee",
+      "booking": "recommended"
+    },
+    {
+      "name": "Pinacoteca Nazionale",
+      "category": "museum",
+      "why": "Gold-ground Sienese painting by Duccio, Simone Martini and the Lorenzetti brothers",
+      "price_note": "Paid state museum; EUR 2 for EU citizens aged 18-25; free on the first Sunday of the month",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "An evening sitting on Piazza del Campo",
+    "Sunset from the Fortezza Medicea ramparts",
+    "San Domenico and the view back to the Duomo",
+    "Fontebranda, the medieval fountain house below San Domenico",
+    "Orto de' Pecci, a green valley with a small farm five minutes below the Campo",
+    "The big Wednesday morning market by the Fortezza"
+  ],
+  "student_discounts": [
+    "EU citizens aged 18-25 pay EUR 2 at the Pinacoteca Nazionale and other state museums",
+    "Students enrolled at Siena's universities are exempt from the city tourist tax when staying for study",
+    "Enrolled and exchange students can eat at the regional university canteens (mense) at subsidised prices",
+    "Santa Maria della Scala and the civic museums have student rates with ID"
+  ],
+  "hidden_gems": [
+    "Orto de' Pecci, the valley garden under the town hall",
+    "The Facciatone panorama (inside the cathedral pass)",
+    "The 'bottini', medieval underground aqueducts, on guided visits booked ahead",
+    "Via di Fontebranda and the dyers' quarter below the Duomo",
+    "Basilica dei Servi, for a quiet view of the skyline from the south"
+  ],
+  "day_trips": [
+    {
+      "name": "Florence",
+      "minutes": 75,
+      "mode": "131R fast bus (or train, 90 minutes)",
+      "why": "Uffizi, Duomo and a bigger night out; watch the early last bus back"
+    },
+    {
+      "name": "San Gimignano",
+      "minutes": 75,
+      "mode": "bus (some services change at Poggibonsi)",
+      "why": "Hill town of medieval towers and Vernaccia wine"
+    },
+    {
+      "name": "Monteriggioni",
+      "minutes": 25,
+      "mode": "bus",
+      "why": "A tiny walled village you can walk around in an hour"
+    },
+    {
+      "name": "Montalcino",
+      "minutes": 75,
+      "mode": "bus",
+      "why": "Brunello wine country and a fortress with tastings"
+    },
+    {
+      "name": "Val d'Orcia (Pienza, Bagno Vignoni)",
+      "minutes": 60,
+      "mode": "car or guided tour; buses are sparse",
+      "why": "The cypress-lined Tuscan landscape of the postcards"
+    },
+    {
+      "name": "Chianti (Castellina, Radda)",
+      "minutes": 45,
+      "mode": "bus or wine tour",
+      "why": "Vineyards and tastings between Siena and Florence"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "florence",
+    "pisa",
+    "rome",
+    "bologna",
+    "cinque-terre"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pici (thick hand-rolled pasta) with garlic-tomato 'aglione' or cacio e pepe",
+      "Wild boar (cinghiale) ragù",
+      "Ribollita (bread and vegetable soup)",
+      "Panforte and ricciarelli (almond sweets)",
+      "Crostini with chicken-liver pâté",
+      "Chianti Classico, Brunello di Montalcino and Vernaccia di San Gimignano"
+    ],
+    "cheap_eats": [
+      "Pizza by the slice and filled focaccia in the lanes off the Campo",
+      "Deli sandwiches of finocchiona salami or porchetta",
+      "Student places along Via Pantaneto",
+      "University canteens if you are enrolled"
+    ],
+    "coffee": [
+      "Nannini on Banchi di Sopra, the historic pastry bar, for coffee and ricciarelli at the counter",
+      "Counter prices are normal; a table facing the Campo costs several times more"
+    ],
+    "markets": [
+      "Wednesday morning market at La Lizza, beside the Fortezza",
+      "Mercato nel Campo, a medieval-style food market on the square in early December"
+    ],
+    "typical_prices": {
+      "coffee": 1.3,
+      "beer": 5.5,
+      "cheap_meal": 9,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Piazza del Campo",
+        "vibe": "Aperitivo on the square, then people sit on the bricks with a drink until late"
+      },
+      {
+        "name": "Via Pantaneto and San Martino",
+        "vibe": "Student bars, cheap beer and late kebabs near the university"
+      },
+      {
+        "name": "Piazza del Mercato",
+        "vibe": "Quieter bars behind the town hall"
+      }
+    ],
+    "venues": [
+      {
+        "name": "San Paolo Pub",
+        "type": "pub",
+        "note": "Long-running student pub in an alley off Piazza del Campo, known for beer and sandwiches"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Siena's nightlife is small; area-level guidance is more reliable than names.",
+    "typical_hours": "Aperitivo 7-9pm; bars close around 1-2am. The few clubs are outside the walls.",
+    "dress_code_note": "Casual.",
+    "student_nights": "Liveliest during university terms (October to May); in summer the contrade hold open-air dinners and parties, some open to outsiders with a ticket."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking on the Campo is tolerated, but glass bottles and takeaway alcohol are restricted around the square on Palio days and during big events.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Strade Bianche pro cycling race, finishing in Piazza del Campo (early March)"
+    ],
+    "Jun": [
+      "Cathedral floor uncovered from 27 June (2026)",
+      "Contrada flags and drummers in the streets as Palio season starts"
+    ],
+    "Jul": [
+      "Palio di Provenzano (2 July), with trial races on the three days before",
+      "Chigiana International Festival of classical music (July-August)"
+    ],
+    "Aug": [
+      "Palio dell'Assunta (16 August), with trial races from 13 August"
+    ],
+    "Oct": [
+      "L'Eroica vintage bike ride in nearby Gaiole in Chianti (first Sunday)"
+    ],
+    "Dec": [
+      "Mercato nel Campo food market on the square",
+      "Santa Lucia fair (13 December)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates); 2026 cathedral floor dates verified",
+  "events_sources": [
+    "https://operaduomo.siena.it/en/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "2 July",
+        "why": "Palio day: unforgettable, but rooms cost two to three times more, the square is sealed for hours in the heat and you cannot leave once it fills"
+      },
+      {
+        "month": "16 August",
+        "why": "Second Palio: same crowds and prices, plus Ferragosto closures"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Hot, with day-trip coaches filling the center from 10am to 5pm"
+      }
+    ],
+    "weather_summary": "Warm, dry summers a little cooler than Florence thanks to the hill; cold, damp winters with early sunsets."
+  },
+  "costs": {
+    "hostel_bed": [
+      28,
+      50
+    ],
+    "budget_hotel": [
+      80,
+      140
+    ],
+    "mid_hotel": [
+      130,
+      220
+    ],
+    "daily_budget": 60,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in high season (1 March-31 October): hostels EUR 1.50, hotels EUR 3, 5-star EUR 5; short-term rentals EUR 3. Low season: hostels EUR 1, hotels EUR 1.50. Charged for up to 4 nights; children up to 12 are exempt.",
+      "verification": "verified",
+      "source": "https://www.holidu.it/magazine/tassa-di-soggiorno-siena-guida-per-host-e-gestori"
+    }
+  },
+  "safety": {
+    "overall": "Very safe, day and night. Crowds on Palio days and steep, slippery stone streets are the main things to watch.",
+    "pickpocket_hotspots": [
+      "Piazza del Campo during the Palio and big events",
+      "Buses and the bus station on the Florence route"
+    ],
+    "scams": [
+      "Unofficial sellers of Palio balcony and grandstand seats: book only through known agencies or your program",
+      "Cafes on the Campo with high table charges: check the menu before sitting"
+    ],
+    "areas_caution_night": [
+      "The unlit walk between the railway station and the old town late at night; take the escalators or a bus"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards are accepted almost everywhere; keep coins for market stalls and small bars.",
+    "tap_water": "Safe; refill at public fountains marked as drinkable.",
+    "plug": "Type F/L",
+    "closures": "Many shops close from about 1pm to 3:30pm and on Sundays. The cathedral opens to visitors only in the afternoon on Sundays and holidays, and hours shorten from November to March.",
+    "lgbtq": "Friendly and low-key; a small university-town scene.",
+    "accessibility": "Difficult: steep lanes and uneven stone paving. Escalators link the station and car parks to the walls, and small buses run through the center."
+  },
+  "etiquette": [
+    "The Palio is a deeply felt local rite, not a show for tourists: do not mock a losing contrada or wear a contrada scarf as a costume",
+    "Do not picnic on church steps or fountains",
+    "Keep voices down at night in the residential lanes",
+    "Cover shoulders and knees in the cathedral"
+  ],
+  "rules_and_fines_2026": [
+    "The walled center is a camera-enforced limited traffic zone: rental cars that drive in are fined by post",
+    "Bus tickets cost more from the driver (EUR 3 instead of EUR 2) and must be validated on boarding",
+    "On Palio days the center of the Campo is closed off hours before the race and you cannot leave until it is over; no chairs, large bags or small children",
+    "Tourist tax is charged for at most four nights"
+  ],
+  "whats_new_2026": [
+    "Tuscany's bus fares rose on 1 August 2026: the urban single went from EUR 1.70 to EUR 2, and the Florence fast bus now costs EUR 8.10-10.90",
+    "The cathedral's marble floor was uncovered for longer in 2026, until 15 November"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "medieval",
+      "art",
+      "wine",
+      "food",
+      "small-city",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Works well as a day trip from Florence (75 minutes by 131R bus), but check the last bus back: about 20:45 on weekdays and 19:10 on Sundays. One night shows the city after the coaches leave. Too far for a comfortable day trip from Rome (about three hours each way). The countryside (Val d'Orcia, Chianti) needs a car or tour. Treat 2 July and 16 August as special: boost for festival-seekers, penalize for cost and crowds."
+  },
+  "sources": [
+    {
+      "label": "Autolinee Toscane: tickets and fares",
+      "url": "https://www.at-bus.it/en/ticket",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Autolinee Toscane: ticket FAQ (1 August 2026 fare change, 131R)",
+      "url": "https://www.at-bus.it/en/faq/tickets",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Florence to Siena by bus and train (Florence Tourism)",
+      "url": "https://www.florencetourism.org/?p=1364",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Trenitalia: Pisa airport link (PisaMover)",
+      "url": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/collegamenti-con-l-aeroporto-galileo-galilei-di-pisa.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Siena tourist tax 2026 (Holidu)",
+      "url": "https://www.holidu.it/magazine/tassa-di-soggiorno-siena-guida-per-host-e-gestori",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Opera della Metropolitana di Siena: hours and floor dates",
+      "url": "https://operaduomo.siena.it/en/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Siena bus fare rise (La Nazione, 17 June 2026)",
+      "url": "https://www.lanazione.it/siena/cronaca/rincari-bus-v48b5omy",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Tourist tax: figures come from a February 2026 Holidu guide, not the city's own tariff page (which could not be found); confirm the hostel and hotel rates",
+      "Exact 131R fast-bus fare Florence-Siena (only the EUR 8.10-10.90 band was found)",
+      "Pisa-Siena train fare and last evening connection",
+      "Cathedral, OPA SI Pass and Porta del Cielo prices (the official price page was unreachable)",
+      "Torre del Mangia, Museo Civico and Santa Maria della Scala prices and booking rules",
+      "Whether the Lorenzetti frescoes in the Museo Civico are fully visible after restoration",
+      "Palio-day rules on glass and alcohol around the Campo",
+      "Where FlixBus and Itabus stop",
+      "Nannini and the venue list",
+      "event dates"
+    ]
+  }
+}

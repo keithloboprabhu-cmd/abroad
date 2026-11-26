@@ -98,10 +98,27 @@
     "tickets": [
       {
         "name": "BIT 100-minute ticket",
-        "price": null,
+        "price": 1.5,
         "currency": "EUR",
-        "notes": "Contactless tap-in on metro and many buses; verify current price.",
-        "verification": "knowledge"
+        "notes": "Valid 100 minutes from first validation. Contactless Tap&Go on metro turnstiles and surface vehicles. Unchanged in 2026; only the timed tickets went up.",
+        "verification": "verified",
+        "source": "https://www.atac.roma.it/en/tickets-and-passes"
+      },
+      {
+        "name": "Roma 24H ticket",
+        "price": 8.5,
+        "currency": "EUR",
+        "notes": "Valid 24 hours from first validation.",
+        "verification": "verified",
+        "source": "https://www.atac.roma.it/en/tickets-and-passes"
+      },
+      {
+        "name": "Roma 48H ticket",
+        "price": 15,
+        "currency": "EUR",
+        "notes": "Valid 48 hours from first validation. The 72-hour ticket is EUR 22 and the weekly CIS EUR 29.",
+        "verification": "verified",
+        "source": "https://www.atac.roma.it/en/tickets-and-passes"
       }
     ],
     "passes": [
@@ -520,6 +537,11 @@
     "notes": "Penalize July-August heat; boost spring and October."
   },
   "sources": [
+    {
+      "label": "ATAC tickets and passes (official fares)",
+      "url": "https://www.atac.roma.it/en/tickets-and-passes",
+      "accessed": "2026-11-25"
+    },
     {
       "label": "Trevi Fountain fee (Turismo Roma)",
       "url": "https://www.turismoroma.it/en/news/trevi-fountain-new-entry-fee-one-romes-symbols",

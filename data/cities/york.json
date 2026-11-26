@@ -1,0 +1,665 @@
+{
+  "id": "york",
+  "name": "York",
+  "country_code": "GB",
+  "region": "Western Europe",
+  "lat": 53.96,
+  "lng": -1.0873,
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English"
+  ],
+  "tagline": "England's best-preserved medieval city: a vast Gothic minster, a full circuit of walls and crooked lanes, all walkable in a weekend.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of York",
+      "York St John University"
+    ],
+    "note": "A small exchange destination, but one of the most popular weekend trips for students based in London, Edinburgh, Manchester or Leeds: it sits on the main London to Edinburgh rail line."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "LBA",
+        "name": "Leeds Bradford Airport (nearest; no rail link)",
+        "km_to_center": 45
+      },
+      {
+        "iata": "MAN",
+        "name": "Manchester Airport (long-haul; direct trains to York)",
+        "km_to_center": 130
+      }
+    ],
+    "main_rail_stations": [
+      "York (London King's Cross in about 2 hours, Edinburgh in 2h30, Leeds in 25 minutes, Manchester in about 1h20)"
+    ],
+    "intercity_bus": "National Express, FlixBus and Megabus coaches stop on the streets beside the railway station; there is no coach station"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "LBA",
+      "mode": "bus (first leg)",
+      "route": "Flyer A1 to Leeds city centre and rail station",
+      "to": "Leeds station, for the train to York",
+      "minutes": 45,
+      "price": 3,
+      "currency": "GBP",
+      "notes": "York has no airport and Leeds Bradford has no station. The Flyer A1 runs from about 6am to 10pm; pay the driver by contactless. GBP 3 comes from a June 2026 travel guide and other sources say GBP 2.50, because the operator's fare page could not be opened; English bus singles are due to be capped at GBP 2 from 1 January 2027. The train from Leeds to York is extra (see next entry).",
+      "verification": "verified",
+      "sources": [
+        "https://way4i.com/?p=9094",
+        "https://www.leedsbradfordairport.co.uk/getting-to-and-from"
+      ]
+    },
+    {
+      "from_iata": "LBA",
+      "mode": "bus + train",
+      "route": "Flyer A1 to Leeds station, then any train to York",
+      "to": "York station",
+      "minutes": 90,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Leeds to York trains run several times an hour and take about 25 minutes. Through bus-and-rail tickets to the airport are sold by rail retailers. The Flyer A2 to Harrogate plus the York train is an alternative of similar length. A late landing (after about 10pm) means a taxi to Leeds or York.",
+      "verification": "knowledge",
+      "source": "https://www.leedsbradfordairport.co.uk/getting-to-and-from"
+    },
+    {
+      "from_iata": "MAN",
+      "mode": "train",
+      "route": "Direct TransPennine Express from Manchester Airport station",
+      "to": "York station",
+      "minutes": 115,
+      "price": null,
+      "currency": "GBP",
+      "notes": "The easiest route for transatlantic arrivals: roughly hourly direct trains via Manchester and Leeds, no changes. Advance tickets booked a few days ahead are far cheaper than walk-up fares, and a 16-25 Railcard takes a third off.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "LBA",
+      "mode": "taxi",
+      "route": "Arrow Cars (the airport's official firm) from the terminal front",
+      "to": "York city centre",
+      "minutes": 55,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Check the fixed fare in the Arrow Cars app or at its airport office before you ride; only sensible for a group or a late arrival.",
+      "verification": "knowledge",
+      "source": "https://www.leedsbradfordairport.co.uk/getting-to-and-from"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Everything inside the walls is within 15 minutes on foot, and most of the centre is closed to cars in the daytime. Visitors rarely need a bus except to reach the University of York, the racecourse or the Park & Ride sites.",
+    "tickets": [
+      {
+        "name": "First York bus single (contactless Tap On Tap Off)",
+        "price": 3,
+        "currency": "GBP",
+        "notes": "Singles are charged by distance at GBP 1.50, GBP 2.60 or a maximum of GBP 3.00; tap when you board and again when you get off.",
+        "verification": "verified",
+        "source": "https://www.firstbus.co.uk/york/tickets/tap-tap"
+      },
+      {
+        "name": "First York daily cap (Tap On Tap Off)",
+        "price": 6,
+        "currency": "GBP",
+        "notes": "The weekly cap is GBP 24.",
+        "verification": "verified",
+        "source": "https://www.firstbus.co.uk/york/tickets/tap-tap"
+      }
+    ],
+    "passes": [
+      "No pass is needed for a visit: walk",
+      "Use the same card or phone on First buses so the GBP 6 daily cap applies",
+      "16-25 Railcard: a third off trains to Leeds, Durham, Scarborough, Edinburgh and London"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "First Bus",
+      "Trainline",
+      "LNER",
+      "Uber"
+    ],
+    "rideshare": [
+      "Uber (fewer cars than in big cities)",
+      "Local taxi firms such as Streamline and York Cars",
+      "Black cabs at the station rank"
+    ],
+    "bikes_scooters": "York is flat and one of England's main cycling cities, but check locally whether a hire scheme is running; none could be confirmed. Privately owned e-scooters are illegal on public roads and pavements.",
+    "night_transport": "Most buses finish around 11pm to midnight. The centre is small enough to walk home; for the university or outlying areas after that, book a taxi, and expect a wait at closing time on Saturdays."
+  },
+  "neighborhoods": [
+    {
+      "name": "Inside the walls (Minster Quarter & Stonegate)",
+      "vibe": "Medieval lanes, the Minster, tearooms and old pubs",
+      "stay_here_if": "You want to step out into the sights and will pay the most for it"
+    },
+    {
+      "name": "Micklegate & the station side",
+      "vibe": "Hostels and chain hotels between the station and the river; the main pub-crawl street",
+      "stay_here_if": "You arrive by train and want budget beds, and can cope with weekend noise"
+    },
+    {
+      "name": "Bootham & Gillygate",
+      "vibe": "Georgian guesthouses just outside the north gate, five minutes from the Minster",
+      "stay_here_if": "You want a quiet B&B close to everything"
+    },
+    {
+      "name": "Fossgate & Walmgate",
+      "vibe": "Independent restaurants, bars and coffee shops on the east side",
+      "stay_here_if": "You care about food and want fewer tour groups"
+    },
+    {
+      "name": "Bishopthorpe Road & South Bank",
+      "vibe": "'Bishy Road' delis and cafes, terraced streets, near the racecourse and Rowntree Park",
+      "stay_here_if": "You want a local feel and cheaper rooms a 15-minute walk out"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "York Minster",
+      "category": "landmark",
+      "why": "One of the largest Gothic cathedrals in northern Europe, with Britain's greatest collection of medieval stained glass and a 275-step tower",
+      "price_note": "GBP 20 adult, GBP 16 students; with the Central Tower GBP 26 or GBP 22. The ticket is valid for 12 months. Free for York residents and students at York universities with proof.",
+      "booking": "recommended",
+      "student_tip": "Choral evensong is a free way to hear the choir and see the nave; arrive 15 minutes early",
+      "verification": "verified",
+      "source": "https://yorkminster.org/visit/plan-your-visit/"
+    },
+    {
+      "name": "City Walls",
+      "category": "viewpoint",
+      "why": "The longest medieval town walls in England: a 3.4 km circuit over four fortified gates with Minster views",
+      "price_note": "Free; open from about 8am to dusk, closed in ice or high wind",
+      "booking": "none",
+      "student_tip": "The stretch from Bootham Bar to Monk Bar behind the Minster is the best 15 minutes"
+    },
+    {
+      "name": "The Shambles & Shambles Market",
+      "category": "neighborhood",
+      "why": "An overhanging timber-framed butchers' street from the 1300s, often named as an inspiration for Diagon Alley",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Go before 9am or after 6pm; by midday it is shoulder to shoulder"
+    },
+    {
+      "name": "National Railway Museum",
+      "category": "museum",
+      "why": "The world's fastest steam locomotive (Mallard), royal carriages and a Japanese bullet train",
+      "price_note": "Free; booking a free ticket online is recommended. Open daily 10am to 5pm.",
+      "booking": "recommended",
+      "verification": "verified",
+      "source": "https://www.railwaymuseum.org.uk/visit"
+    },
+    {
+      "name": "JORVIK Viking Centre",
+      "category": "museum",
+      "why": "A ride through a reconstructed Viking-age street, built on the dig that uncovered it, smells included",
+      "price_note": "Adult tickets from GBP 17.50, valid for 12 months; discounted tickets must be pre-booked",
+      "booking": "recommended",
+      "verification": "verified",
+      "source": "https://www.jorvikvikingcentre.co.uk/visit/"
+    },
+    {
+      "name": "Clifford's Tower",
+      "category": "history",
+      "why": "The keep of York Castle on its mound, with a roof deck over the city and the story of the 1190 massacre of York's Jews",
+      "price_note": "Paid (English Heritage); booking online by the day before saves up to 15%",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.english-heritage.org.uk/visit/places/cliffords-tower-york/prices-and-opening-times/"
+    },
+    {
+      "name": "York Castle Museum",
+      "category": "museum",
+      "why": "A full Victorian street rebuilt indoors, plus the prison cells that held Dick Turpin",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Museum Gardens & St Mary's Abbey",
+      "category": "outdoors",
+      "why": "Ruined abbey arches, Roman walls and lawns by the river",
+      "price_note": "Gardens free; the Yorkshire Museum inside is paid",
+      "booking": "none"
+    },
+    {
+      "name": "Bettys Café Tea Rooms",
+      "category": "food",
+      "why": "The classic Yorkshire tearoom since 1936; try a Fat Rascal scone",
+      "price_note": "Afternoon tea is expensive; tea and a Fat Rascal is the budget way in. Expect a queue.",
+      "booking": "none"
+    },
+    {
+      "name": "Evening ghost walk",
+      "category": "experience",
+      "why": "York sells itself as Europe's most haunted city; guides lead story walks through the lanes every night",
+      "price_note": "Paid, usually cheap; most just turn up at the meeting point",
+      "booking": "none"
+    },
+    {
+      "name": "Merchant Adventurers' Hall & Barley Hall",
+      "category": "history",
+      "why": "Two surviving medieval halls: a 1350s guildhall and a reconstructed townhouse down a snickelway",
+      "price_note": "Paid; small and quick",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walk the full circuit of the walls (about 2 hours)",
+    "National Railway Museum",
+    "Museum Gardens and the abbey ruins",
+    "Evensong at the Minster",
+    "The daily free walking tour run by volunteer guides from Exhibition Square",
+    "Hunt the 'snickelways', the narrow medieval alleys between streets",
+    "Riverside path to Rowntree Park and the Millennium Bridge",
+    "The Christmas Market is free to enter"
+  ],
+  "student_discounts": [
+    "York Minster student ticket GBP 16 (free if you study at a York university)",
+    "JORVIK and other attractions have student rates when pre-booked",
+    "16-25 Railcard on the trains that get you here",
+    "UNiDAYS and Student Beans at chain shops and restaurants"
+  ],
+  "hidden_gems": [
+    "Holy Trinity Church, Goodramgate, with its wonky box pews",
+    "The Bar Convent, England's oldest living convent, with a hidden chapel",
+    "York Cold War Bunker",
+    "Bishopthorpe Road's independent shops",
+    "The cat statues on rooftops and walls around the centre",
+    "Dick Turpin's grave off George Street",
+    "Treasurer's House garden behind the Minster"
+  ],
+  "day_trips": [
+    {
+      "name": "Leeds",
+      "minutes": 25,
+      "mode": "train",
+      "why": "Victorian arcades, Royal Armouries (free) and a bigger night out"
+    },
+    {
+      "name": "Harrogate & Knaresborough",
+      "minutes": 35,
+      "mode": "train",
+      "why": "Spa town tearooms and a viaduct over a river gorge"
+    },
+    {
+      "name": "Castle Howard",
+      "minutes": 40,
+      "mode": "bus",
+      "why": "The stately home from Brideshead Revisited and Bridgerton"
+    },
+    {
+      "name": "Scarborough",
+      "minutes": 50,
+      "mode": "train",
+      "why": "Old-fashioned seaside resort with a castle on the headland"
+    },
+    {
+      "name": "Durham",
+      "minutes": 50,
+      "mode": "train",
+      "why": "Norman cathedral and castle on a river loop"
+    },
+    {
+      "name": "Whitby & the North York Moors",
+      "minutes": 135,
+      "mode": "Coastliner bus",
+      "why": "A clifftop abbey, Dracula connections and fish and chips, reached across open moorland"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "edinburgh",
+    "london",
+    "manchester",
+    "liverpool",
+    "glasgow",
+    "cambridge"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Yorkshire pudding, ideally as a roast-dinner wrap",
+      "A Fat Rascal (fruity scone) with tea",
+      "Yorkshire curd tart",
+      "Parkin (sticky ginger cake)",
+      "Wensleydale cheese",
+      "Chocolate: KitKat and Terry's Chocolate Orange were both created in York",
+      "Yorkshire real ale"
+    ],
+    "cheap_eats": [
+      "Shambles Market food court stalls",
+      "Yorkshire pudding wraps from the York Roast Co.",
+      "Pie shops and bakeries around the Shambles",
+      "Pub lunch deals",
+      "Supermarket meal deals eaten in Museum Gardens"
+    ],
+    "coffee": [
+      "Spring Espresso",
+      "Gatehouse Coffee (inside Walmgate Bar)",
+      "Brew & Brownie"
+    ],
+    "markets": [
+      "Shambles Market (daily)",
+      "York Christmas Market on Parliament Street (mid-November to just before Christmas)"
+    ],
+    "typical_prices": {
+      "coffee": 3.5,
+      "pint": 5.2,
+      "cheap_meal": 10,
+      "sit_down_meal": 24,
+      "currency": "GBP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Micklegate",
+        "vibe": "The 'Micklegate Run' pub crawl; loud, with stag and hen groups at weekends"
+      },
+      {
+        "name": "Swinegate & Grape Lane",
+        "vibe": "Cocktail bars in the lanes"
+      },
+      {
+        "name": "Fossgate & Walmgate",
+        "vibe": "Independent bars, craft beer and late restaurants"
+      },
+      {
+        "name": "Stonegate & Goodramgate",
+        "vibe": "Centuries-old pubs with low beams and open fires"
+      }
+    ],
+    "venues": [
+      {
+        "name": "House of the Trembling Madness",
+        "type": "pub",
+        "note": "Beer hall above a bottle shop on Stonegate, in a medieval timbered room; a second branch is on Lendal"
+      },
+      {
+        "name": "Evil Eye Lounge",
+        "type": "cocktail bar",
+        "note": "Long-running Stonegate bar behind a gin shop, with a huge cocktail list"
+      },
+      {
+        "name": "The Fulford Arms",
+        "type": "live music pub",
+        "note": "Grassroots gig venue a 15-minute walk south of the walls"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs close 11pm to midnight; bars 1-2am; the few clubs run to 3-4am.",
+    "dress_code_note": "Casual. Many pubs turn away large stag and hen groups and fancy dress; race days bring smart crowds.",
+    "student_nights": "Two universities keep midweek club nights going in term time, usually Wednesdays; weekends belong to visitors."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Class B: police can give a warning or an on-the-spot fine of up to GBP 90 for possession, and the maximum penalty is 5 years in prison.",
+    "verification": "verified",
+    "source": "https://www.gov.uk/penalties-drug-possession-dealing"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Inside the city walls, a Public Spaces Protection Order in force from 12 November 2026 lets police and council officers tell anyone to stop drinking and hand over alcohol; refusing is an offence with a GBP 100 fixed penalty (GBP 75 if paid within 14 days). York station bans alcohol on Saturdays from 6pm to 1am.",
+    "verification": "verified",
+    "sources": [
+      "https://www.york.gov.uk/community-safety/public-space-protection-orders/4",
+      "https://www.lner.co.uk/destinations/travel-inspiration/christmas-markets-and-festive-events/trains-to-the-york-christmas-market/",
+      "https://www.gov.uk/alcohol-young-people-law"
+    ]
+  },
+  "events_by_month": {
+    "Feb": [
+      "JORVIK Viking Festival (February half-term week)",
+      "York Ice Trail"
+    ],
+    "Apr": [
+      "York Chocolate Festival (Easter)"
+    ],
+    "May": [
+      "Dante Festival at York Racecourse"
+    ],
+    "Jun": [
+      "York Pride"
+    ],
+    "Jul": [
+      "York Early Music Festival"
+    ],
+    "Aug": [
+      "Ebor Festival, the year's biggest race meeting"
+    ],
+    "Sep": [
+      "York Food and Drink Festival"
+    ],
+    "Nov": [
+      "York Christmas Market opens (12 November to 21 December 2026; closed Tuesdays)",
+      "Aesthetica Short Film Festival"
+    ],
+    "Dec": [
+      "Christmas Market until 21 December",
+      "Carol services at the Minster"
+    ]
+  },
+  "events_verification": "Christmas Market 2026 dates verified; others recurring (knowledge; confirm yearly dates)",
+  "events_sources": [
+    "https://www.lner.co.uk/destinations/travel-inspiration/christmas-markets-and-festive-events/trains-to-the-york-christmas-market/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Mar",
+      "Apr",
+      "Jul",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Dec",
+        "why": "Christmas Market Saturdays pack the narrow streets and push room prices to their peak; come on a weekday (not Tuesday, when the market is shut)"
+      },
+      {
+        "month": "Aug",
+        "why": "School holidays and Ebor race week fill hotels and trains"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, short days, and the River Ouse often floods riverside paths and pubs"
+      }
+    ],
+    "weather_summary": "Drier than western England but cool: mild summers, cold damp winters, and river flooding after heavy rain."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      45
+    ],
+    "budget_hotel": [
+      70,
+      130
+    ],
+    "mid_hotel": [
+      130,
+      220
+    ],
+    "daily_budget": 52,
+    "currency": "GBP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in York as of this research. A report for the York and North Yorkshire mayor in September 2026 proposed a flat GBP 1 a night, but no decision or start date has been made.",
+      "verification": "verified",
+      "source": "https://yorknorthyorks-ca.gov.uk/?p=103457"
+    }
+  },
+  "safety": {
+    "overall": "One of the safest cities in the UK for visitors; the real hazards are crowds, drunken weekend groups and the rivers at night.",
+    "pickpocket_hotspots": [
+      "The Shambles at midday",
+      "Christmas Market crowds on Parliament Street",
+      "York station and trains on race days",
+      "Micklegate pubs on Saturday nights"
+    ],
+    "scams": [
+      "Street collectors or beggars who follow you or block your way after you say no; this is now an offence in the city centre",
+      "Anyone selling 'tickets' to the Christmas Market: it is free",
+      "Overpriced taxis on race days: use the station rank or a car you booked"
+    ],
+    "areas_caution_night": [
+      "Riverside paths along the Ouse and Foss after drinking: unfenced, fast water",
+      "Micklegate late on Saturday nights (rowdy groups)"
+    ],
+    "emergency": "999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone nearly everywhere; some market stalls and ghost-walk guides prefer cash.",
+    "tap_water": "Safe.",
+    "plug": "Type G",
+    "sim_esim": "See country rules.",
+    "closures": "The walls close at dusk and in icy weather. The Minster limits sightseeing on Sunday mornings and during services. The Christmas Market is closed on Tuesdays. The National Railway Museum closes 24-26 December.",
+    "lgbtq": "Friendly, with a small scene and a Pride parade each June.",
+    "accessibility": "Flat, but with cobbles, narrow pavements and stepped, unfenced walls. Most of the centre is traffic-free in the daytime. The Minster's ground floor is step-free; the tower is not."
+  },
+  "etiquette": [
+    "Do not stop dead for photos in the Shambles; step into a doorway",
+    "Queue patiently for Bettys and for the bar; order drinks at the bar in pubs",
+    "Yorkshire people are proud and plain-spoken: 'love' and 'duck' are friendly, not forward",
+    "Keep stag and hen noise out of the Minster precinct and residential lanes"
+  ],
+  "rules_and_fines_2026": [
+    "City Centre order (from 12 November 2026): refusing to stop drinking or hand over alcohol inside the walls is a GBP 100 fixed penalty, GBP 75 if paid within 14 days",
+    "The same order lets officers send rowdy groups of three or more out of the centre for 4 hours, and bans following or pressuring people for money",
+    "No alcohol at York station on Saturdays from 6pm to 1am",
+    "Privately owned e-scooters are illegal on public roads and pavements",
+    "UK ETA (GBP 20) required before boarding a flight to the UK"
+  ],
+  "whats_new_2026": [
+    "New City Centre Public Spaces Protection Order in force from 12 November 2026, covering alcohol, unruly groups and aggressive begging inside the walls",
+    "A flat GBP 1-a-night visitor levy for York and North Yorkshire was proposed in a mayoral report in September 2026; nothing is in force and no date is set",
+    "Single bus fares in England outside London are due to be capped at GBP 2 from 1 January to 31 December 2027; York's top single is GBP 3 until then",
+    "Walking routes to the National Railway Museum have changed because of building work around the station",
+    "York Christmas Market 2026 runs 12 November to 21 December and is closed on Tuesdays"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "history",
+      "medieval",
+      "walkable",
+      "christmas-markets",
+      "pubs",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Nov",
+      "Dec"
+    ],
+    "notes": "Works as a day trip from Leeds or Manchester, or as a stop between London and Edinburgh (2 hours and 2.5 hours by train). Rooms are scarce and expensive on Saturdays, race days and Christmas Market weekends; midweek is much cheaper. No transport budget needed once there."
+  },
+  "sources": [
+    {
+      "label": "First York: Tap On Tap Off fares and caps",
+      "url": "https://www.firstbus.co.uk/york/tickets/tap-tap",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Leeds Bradford Airport: getting to and from",
+      "url": "https://www.leedsbradfordairport.co.uk/getting-to-and-from",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "way4i: Leeds Bradford Airport guide (Flyer A1 fare)",
+      "url": "https://way4i.com/?p=9094",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "York Minster: plan your visit",
+      "url": "https://yorkminster.org/visit/plan-your-visit/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "JORVIK Viking Centre: visit",
+      "url": "https://www.jorvikvikingcentre.co.uk/visit/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "National Railway Museum: visit",
+      "url": "https://www.railwaymuseum.org.uk/visit",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "English Heritage: Clifford's Tower",
+      "url": "https://www.english-heritage.org.uk/visit/places/cliffords-tower-york/prices-and-opening-times/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "City of York Council: City Centre PSPO, 12 November 2026",
+      "url": "https://www.york.gov.uk/community-safety/public-space-protection-orders/4",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "York and North Yorkshire Combined Authority: visitor levy report",
+      "url": "https://yorknorthyorks-ca.gov.uk/?p=103457",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "LNER: York Christmas Market 2026",
+      "url": "https://www.lner.co.uk/destinations/travel-inspiration/christmas-markets-and-festive-events/trains-to-the-york-christmas-market/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "GOV.UK: GBP 2 bus fares from January 2027",
+      "url": "https://www.gov.uk/government/speeches/2-bus-fares-from-january-2027",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GOV.UK: drug possession penalties",
+      "url": "https://www.gov.uk/penalties-drug-possession-dealing",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GOV.UK: alcohol and young people",
+      "url": "https://www.gov.uk/alcohol-young-people-law",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "House of the Trembling Madness",
+      "url": "https://www.tremblingmadness.co.uk/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Fulford Arms",
+      "url": "https://www.thefulfordarms.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Flyer A1 fare from Leeds Bradford Airport: GBP 3 per a June 2026 travel guide, GBP 2.50 per West Yorkshire's 2025 fare cap; the operator's page was blocked",
+      "Flyer first and last bus times, and whether the A2 to Harrogate still runs",
+      "Leeds to York and Manchester Airport to York train fares and journey times",
+      "Leeds Bradford Airport to York taxi fare",
+      "Whether Uber and any bike or e-scooter hire scheme operate in York",
+      "Late-night buses to the University of York",
+      "Castle Howard bus (seasonal) and Whitby Coastliner journey times",
+      "Clifford's Tower, York Castle Museum, ghost walk and JORVIK student prices",
+      "City walls opening hours and the free volunteer walking tour times",
+      "JORVIK Viking Festival, York Pride, Ebor Festival and other event dates for the study year (the tourism board site was blocked)",
+      "Coach stop locations near the station",
+      "Cafe and food stall names; Evil Eye Lounge confirmed only by its own site showing it open",
+      "Safety section is general knowledge, not sourced"
+    ]
+  }
+}

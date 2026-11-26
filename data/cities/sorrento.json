@@ -1,0 +1,619 @@
+{
+  "id": "sorrento",
+  "name": "Sorrento and the Amalfi Coast",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 40.6263,
+  "lng": 14.3758,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian"
+  ],
+  "tagline": "A clifftop base with trains to Pompeii, boats to Capri and buses along Italy's most famous coast road; glorious from May to October, half shut in winter.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Sant'Anna Institute (Sorrento), which hosts programs for several US universities"
+    ],
+    "note": "A small study-abroad presence in Sorrento itself; for most students this is a two- to four-night trip from Rome, Florence or Naples."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "NAP",
+        "name": "Naples Capodichino (the airport to use; Sorrento has none)",
+        "km_to_center": 50
+      },
+      {
+        "iata": "QSR",
+        "name": "Salerno Costa d'Amalfi (small, a few low-cost routes; handier for Amalfi and Positano than for Sorrento)",
+        "km_to_center": 75
+      }
+    ],
+    "main_rail_stations": [
+      "Sorrento (end of the Circumvesuviana line from Naples; no Trenitalia trains)",
+      "Napoli Centrale / Napoli Garibaldi (change here from high-speed trains)",
+      "Salerno (high-speed trains; ferries and buses to Amalfi and Positano)"
+    ],
+    "intercity_bus": "Curreri Viaggi coaches from Naples airport; SITA Sud buses along the coast to Positano and Amalfi."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "NAP",
+      "mode": "bus",
+      "route": "Curreri Viaggi direct coach",
+      "to": "Sorrento station (stops at Vico Equense, Meta, Piano di Sorrento and Sant'Agnello)",
+      "minutes": 75,
+      "price": 13,
+      "currency": "EUR",
+      "notes": "The easy option with luggage. Six departures a day from the airport, 9:00 to 19:30 (9:00, 11:00, 13:00, 14:30, 16:30, 19:30); book online up to 4 hours ahead. Returns from Sorrento run 6:30 to 16:30 and take about 90 minutes. No service on 25 December and 1 January.",
+      "verification": "verified",
+      "source": "https://www.curreriviaggi.it/en/naples-airport-shuttle"
+    },
+    {
+      "from_iata": "NAP",
+      "mode": "bus + train",
+      "route": "Alibus to Napoli Centrale, then Circumvesuviana from Napoli Garibaldi (downstairs)",
+      "to": "Sorrento station",
+      "minutes": 110,
+      "price": 9.6,
+      "currency": "EUR",
+      "notes": "The cheapest way: EUR 5 Alibus plus EUR 4.60 train. Trains run about every 30 minutes, the last around 10pm; they are crowded, have no luggage space or air conditioning, and pickpockets work them. The Campania Express tourist train on the same line has reserved seats and air conditioning for EUR 15 one way (four a day from 28 March 2026).",
+      "verification": "verified",
+      "sources": [
+        "https://www.trenitalia.com/it/regionale/collegamenti-regionale/napoli-air-port-link.html",
+        "https://everyrail.com/it/italia/sorrento/"
+      ]
+    },
+    {
+      "from_iata": "NAP",
+      "mode": "bus + ferry",
+      "route": "Alibus to the port (Molo Beverello), then hydrofoil",
+      "to": "Sorrento Marina Piccola (lift or steps up to town)",
+      "minutes": 90,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The scenic route; the crossing takes about 40 minutes. Fares vary by operator and boats are cancelled in rough seas. Check times before leaving the airport.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Sorrento town is small and walkable. Everything else runs on three systems: the Circumvesuviana train (Pompeii, Herculaneum, Naples), SITA buses along the coast road (Positano, Amalfi, then a change for Ravello), and ferries (Capri all year; Positano and Amalfi from spring to autumn). No single pass covers all three.",
+    "tickets": [
+      {
+        "name": "Circumvesuviana Sorrento to Naples (single)",
+        "price": 4.6,
+        "currency": "EUR",
+        "notes": "About 70 minutes; Pompei Scavi is about 30 minutes from Sorrento and costs less. Buy at the station or in the GoEav app, or tap a contactless card in and out at the gates.",
+        "verification": "verified",
+        "source": "https://everyrail.com/it/italia/sorrento/"
+      },
+      {
+        "name": "Campania Express Sorrento to Naples (single, reserved seat)",
+        "price": 15,
+        "currency": "EUR",
+        "notes": "Seasonal tourist train with air conditioning; four departures a day each way in 2026.",
+        "verification": "verified",
+        "source": "https://everyrail.com/it/italia/sorrento/"
+      },
+      {
+        "name": "COSTIERASITA 24-hour bus ticket",
+        "price": 10,
+        "currency": "EUR",
+        "notes": "Unlimited SITA Sud rides between Sorrento, Positano, Amalfi, Ravello and Salerno for 24 hours from first stamp. A EUR 12 version adds Positano's local buses. SITA tickets are not sold on board: buy at tobacconists, bars, newsstands or the kiosk at Sorrento station.",
+        "verification": "verified",
+        "source": "https://www.positano.com/it/orari-autobus"
+      },
+      {
+        "name": "SITA single ticket (Sorrento to Positano or Amalfi)",
+        "price": null,
+        "currency": "EUR",
+        "notes": "A few euros, priced by distance; the seller will give the right fare for your stop. If you plan two or more rides in a day, the 24-hour ticket is simpler.",
+        "verification": "knowledge"
+      },
+      {
+        "name": "Ferry Positano to Capri (single)",
+        "price": 27.5,
+        "currency": "EUR",
+        "notes": "EUR 27.50-29 depending on the operator; April to October only. Sorrento to Capri is a shorter crossing and runs all year. Capri's landing fee is included in ferry tickets.",
+        "verification": "verified",
+        "source": "https://www.positano.com/en/ferry-schedule"
+      }
+    ],
+    "passes": [
+      "COSTIERASITA 24-hour bus ticket (EUR 10, or EUR 12 with Positano local buses)",
+      "No pass covers ferries; buy each crossing separately and book ahead in July and August"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "GoEav (Circumvesuviana tickets and times)",
+      "UnicoCampania",
+      "Moovit",
+      "Trenitalia (for trains to Naples and Salerno)"
+    ],
+    "rideshare": [
+      "No Uber or Bolt; licensed local taxis only, and they are expensive (agree the price before you get in)"
+    ],
+    "bikes_scooters": "Scooter rental is everywhere, but the coast road is narrow, twisting and full of buses; it is not the place to learn. Walking on the main road between towns is dangerous because there is no sidewalk.",
+    "night_transport": "Thin. The last Circumvesuviana leaves Naples around 10pm, SITA buses stop before 10pm and ferries run in daylight only. After that it is a costly taxi, so sleep in the town where you plan to spend the evening."
+  },
+  "neighborhoods": [
+    {
+      "name": "Sorrento center (Piazza Tasso and Corso Italia)",
+      "vibe": "The transport hub: station, bus stops, bars and the lanes of the old town",
+      "stay_here_if": "You want the best base for Pompeii, Capri and the coast without a car"
+    },
+    {
+      "name": "Sant'Agnello and Piano di Sorrento",
+      "vibe": "Quieter neighboring towns one or two train stops away, with the area's hostels and cheaper rooms",
+      "stay_here_if": "You are on a budget and happy to ride the train or walk 20-30 minutes"
+    },
+    {
+      "name": "Marina Grande (Sorrento)",
+      "vibe": "Old fishing harbor below the town, seafood restaurants on the water",
+      "stay_here_if": "You want a village feel and do not mind the climb"
+    },
+    {
+      "name": "Positano",
+      "vibe": "The postcard: houses stacked up a cliff, boutiques, beach clubs and hundreds of steps",
+      "stay_here_if": "You want the view and can pay for it; rooms cost far more than in Sorrento"
+    },
+    {
+      "name": "Amalfi and Atrani",
+      "vibe": "The coast's main bus and ferry junction, with a cathedral square; Atrani next door is tiny and calmer",
+      "stay_here_if": "You want to explore Ravello and the eastern coast"
+    },
+    {
+      "name": "Agerola (Bomerano)",
+      "vibe": "Farming village high above the coast at the start of the Path of the Gods",
+      "stay_here_if": "You are here to hike and want the lowest prices on the coast"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Pompeii",
+      "category": "history",
+      "why": "The Roman city buried in AD 79, half an hour from Sorrento by train",
+      "price_note": "EUR 20 for the city or EUR 25 with the suburban villas from 12 January 2026; EUR 2 for EU citizens aged 18-24; free on the first Sunday of the month. Named tickets, ID checked, 20,000 visitors a day at most.",
+      "booking": "recommended",
+      "student_tip": "Get off at Pompei Scavi-Villa dei Misteri; the entrance is steps from the platform. Ignore the touts outside selling 'skip the line' tours",
+      "verification": "verified",
+      "source": "https://pompeiisites.org/en/visitor-information/timetables-and-tickets/"
+    },
+    {
+      "name": "Capri",
+      "category": "outdoors",
+      "why": "Blue Grotto, the chairlift up Monte Solaro, Anacapri and cliff paths",
+      "price_note": "Ferry fares are the main cost; a landing fee of EUR 5 per person (EUR 2.50 from November to March) is already inside the ferry ticket. The Blue Grotto and the chairlift charge separately.",
+      "booking": "recommended",
+      "student_tip": "Take the first boat, walk to the Arco Naturale and Villa Jovis for free views, and bring lunch: the island is the most expensive stop of the trip",
+      "verification": "verified",
+      "source": "https://www.capri.com/en/ferry-schedule"
+    },
+    {
+      "name": "Positano",
+      "category": "neighborhood",
+      "why": "The cliffside village everyone pictures when they say 'Amalfi Coast'",
+      "price_note": "Free to wander; the public strip of Spiaggia Grande is free, loungers at beach clubs are costly",
+      "booking": "none",
+      "student_tip": "Get off the SITA bus at the upper 'Chiesa' stop and walk down; go back up by the local bus"
+    },
+    {
+      "name": "Path of the Gods (Sentiero degli Dei)",
+      "category": "outdoors",
+      "why": "A cliff-top trail from Bomerano to Nocelle with the whole coast below",
+      "price_note": "Free; about 7 km and 2.5-3 hours one way, then 1,700 steps down to Positano or a local bus",
+      "booking": "none",
+      "student_tip": "Walk it west toward Positano so the view is in front of you; carry water and real shoes, and skip it in rain or midday heat"
+    },
+    {
+      "name": "Amalfi town and cathedral",
+      "category": "landmark",
+      "why": "Former sea republic with a striped cathedral at the top of a long staircase",
+      "price_note": "The town and cathedral steps are free; small fee for the cloister and crypt",
+      "booking": "none"
+    },
+    {
+      "name": "Ravello (Villa Rufolo and Villa Cimbrone)",
+      "category": "viewpoint",
+      "why": "Hilltop gardens with the coast's most famous terrace views",
+      "price_note": "Each villa garden charges entry; the town square and lanes are free",
+      "booking": "none",
+      "student_tip": "Change buses in Amalfi; allow a full day from Sorrento or sleep on the Amalfi side"
+    },
+    {
+      "name": "Sorrento old town and Marina Grande",
+      "category": "neighborhood",
+      "why": "Lemon-scented lanes, the Villa Comunale cliff terrace and a working fishing harbor",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Bagni della Regina Giovanna",
+      "category": "outdoors",
+      "why": "A natural sea pool inside the ruins of a Roman villa on the cape west of Sorrento",
+      "price_note": "Free; no facilities",
+      "booking": "none",
+      "student_tip": "Take the local bus toward Capo di Sorrento and walk 15 minutes down; go early in summer"
+    },
+    {
+      "name": "Herculaneum",
+      "category": "history",
+      "why": "Smaller and better preserved than Pompeii, on the same train line",
+      "price_note": "Paid state site; reduced for EU citizens aged 18-25; free on the first Sunday of the month",
+      "booking": "recommended"
+    },
+    {
+      "name": "Boat day along the coast",
+      "category": "experience",
+      "why": "The cliffs, sea caves and villages are best seen from the water",
+      "price_note": "A public ferry between Positano and Amalfi is the cheap version; shared small-boat tours cost many times more",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset from the Villa Comunale terrace in Sorrento",
+    "Swimming at Bagni della Regina Giovanna or the free strips of beach in Positano and Amalfi",
+    "The Path of the Gods",
+    "Pompeii and Herculaneum on the first Sunday of the month (free, crowded)",
+    "A picnic of deli sandwiches and fruit from Sorrento's Via San Cesareo shops",
+    "Walking Amalfi to Atrani in ten minutes for a quieter beach"
+  ],
+  "student_discounts": [
+    "EU citizens aged 18-25 pay EUR 2 at Pompeii and Herculaneum; most US students pay full price",
+    "Ferries and SITA buses have no student fares; the 24-hour bus ticket is the main saving",
+    "Under-18s are exempt from Sorrento's tourist tax"
+  ],
+  "hidden_gems": [
+    "Atrani, the tiny village beside Amalfi",
+    "Nocelle, the hamlet at the end of the Path of the Gods, with lemon-granita stands",
+    "Marina del Cantone and Nerano, for a swim and zucchini pasta",
+    "Punta Campanella headland walk, with Capri straight ahead",
+    "Minori, a flatter, cheaper coast town known for its pastry shops",
+    "Vallone dei Mulini, the ruined mill in a gorge seen from the street behind Piazza Tasso"
+  ],
+  "day_trips": [
+    {
+      "name": "Pompeii",
+      "minutes": 30,
+      "mode": "Circumvesuviana train to Pompei Scavi",
+      "why": "The easiest big trip from Sorrento"
+    },
+    {
+      "name": "Capri",
+      "minutes": 25,
+      "mode": "hydrofoil from Marina Piccola",
+      "why": "A full day; first boat out, late boat back"
+    },
+    {
+      "name": "Positano",
+      "minutes": 50,
+      "mode": "SITA bus (or ferry from spring to autumn)",
+      "why": "Sit on the right side of the bus for the view; queues are long in summer"
+    },
+    {
+      "name": "Amalfi",
+      "minutes": 100,
+      "mode": "SITA bus via Positano (or ferry in season)",
+      "why": "Cathedral, then a second bus up to Ravello"
+    },
+    {
+      "name": "Herculaneum",
+      "minutes": 50,
+      "mode": "Circumvesuviana train to Ercolano Scavi",
+      "why": "Pair with Vesuvius by shuttle bus"
+    },
+    {
+      "name": "Naples",
+      "minutes": 70,
+      "mode": "Circumvesuviana train",
+      "why": "Pizza, the Archaeological Museum and the old town"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "naples",
+    "rome",
+    "florence"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Gnocchi alla sorrentina (baked with tomato and mozzarella)",
+      "Spaghetti alla Nerano (fried zucchini and provolone)",
+      "Scialatielli ai frutti di mare (thick fresh pasta with seafood)",
+      "Delizia al limone (lemon cream cake)",
+      "Limoncello made from Sorrento lemons",
+      "Caprese salad and torta caprese (chocolate-almond cake)",
+      "Lemon granita from a roadside stand"
+    ],
+    "cheap_eats": [
+      "Deli sandwiches and pizza by the slice in Sorrento's back lanes",
+      "Paper cones of fried seafood in Amalfi",
+      "Supermarket picnics for beach and boat days",
+      "Eat your main meals in Sorrento, Sant'Agnello or Minori; Positano and Capri cost roughly double"
+    ],
+    "coffee": [
+      "Drink it standing at the bar; a table on Piazza Tasso or Capri's Piazzetta multiplies the price"
+    ],
+    "markets": [
+      "Via San Cesareo in Sorrento, a lane of delis, fruit stalls and limoncello shops",
+      "Small daily fruit and fish stalls in Amalfi and Minori"
+    ],
+    "typical_prices": {
+      "coffee": 1.5,
+      "beer": 6,
+      "cheap_meal": 10,
+      "sit_down_meal": 35,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Sorrento (Piazza Tasso and Corso Italia)",
+        "vibe": "The liveliest town on the peninsula: pubs, cocktail bars, karaoke and one club; busy with British and American visitors"
+      },
+      {
+        "name": "Positano",
+        "vibe": "Sunset drinks, then one cliffside club on the beach; summer only and expensive"
+      },
+      {
+        "name": "Amalfi and Praiano",
+        "vibe": "Quiet piazza bars; Praiano has a famous cave club in summer"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Fauno Notte Club",
+        "type": "club",
+        "note": "Sorrento's long-running club just below Piazza Tasso"
+      },
+      {
+        "name": "Music on the Rocks",
+        "type": "club",
+        "note": "Cut into the cliff on Positano's beach and open for more than 40 years; closed roughly November to March"
+      },
+      {
+        "name": "Africana Famous Club",
+        "type": "club",
+        "note": "Cave club at sea level in Praiano, first opened in 1962; summer season only"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Coast clubs are seasonal and their opening dates change every year.",
+    "typical_hours": "Aperitivo at sunset, dinner 8-10pm, bars until about 1-2am; clubs from midnight in summer.",
+    "dress_code_note": "Smart-casual. Clubs in Positano and Praiano turn away beachwear and flip-flops.",
+    "student_nights": "No student nights as such. From November to March most bars outside Sorrento are closed."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "No blanket ban, but each town issues summer ordinances on glass bottles, noise and drinking on beaches at night. Follow posted signs.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Holy Week processions of hooded confraternities through Sorrento (Thursday night and Good Friday)",
+      "Ferries to Positano and Amalfi restart for the season"
+    ],
+    "Jun": [
+      "Feast of Sant'Andrea in Amalfi (27 June), with a run up the cathedral steps carrying the saint's statue"
+    ],
+    "Jul": [
+      "Ravello Festival concerts on the cliff-edge stage at Villa Rufolo (July to early September)"
+    ],
+    "Aug": [
+      "Luminaria di San Domenico in Praiano (first days of August), thousands of candles",
+      "Ferragosto (15 August): Assumption procession and fireworks in Positano; the busiest day of the year"
+    ],
+    "Sep": [
+      "Sea still warm, crowds thinner after mid-month"
+    ],
+    "Nov": [
+      "Second feast of Sant'Andrea in Amalfi (30 November)"
+    ],
+    "Dec": [
+      "Christmas lights and New Year's Eve concert in Sorrento's Piazza Tasso"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak prices, full buses that drive past stops, hour-long queues for boats and heat on the trails"
+      },
+      {
+        "month": "Nov-Mar",
+        "why": "Ferries to Positano and Amalfi stop, and many hotels, restaurants, beach clubs and bars on the coast and Capri close. Sorrento stays open but quiet; Pompeii and Capri are still reachable"
+      }
+    ],
+    "weather_summary": "Hot, dry summers; warm sea from June to early October; mild, wet winters with rough seas that cancel boats."
+  },
+  "costs": {
+    "hostel_bed": [
+      35,
+      70
+    ],
+    "budget_hotel": [
+      110,
+      200
+    ],
+    "mid_hotel": [
+      200,
+      350
+    ],
+    "daily_budget": 85,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hotels about EUR 4, 5-star EUR 5 (guesthouses and B&Bs are charged like hotels). Charged in Sorrento from 1 April to 31 October only, for up to 7 consecutive nights; under-18s are exempt. Positano, Amalfi and Capri set their own rates.",
+      "verification": "knowledge",
+      "source": "https://comune.sorrento.na.it/it/servizi/page/turismo-imposta-di-soggiorno"
+    }
+  },
+  "safety": {
+    "overall": "Very safe. The real hazards are the road (no sidewalks between towns, fast scooters and buses), heat and drop-offs on the trails, and rough seas.",
+    "pickpocket_hotspots": [
+      "Circumvesuviana trains between Naples, Pompeii and Sorrento",
+      "Pompei Scavi station and the site entrance",
+      "Ferry queues at Sorrento, Capri and Positano"
+    ],
+    "scams": [
+      "Touts at Pompei Scavi station selling overpriced tours and 'skip the line' tickets; buy only from the park's own ticket office or official site",
+      "Taxis without a meter on the coast: agree the fare first",
+      "Beach clubs that add a minimum spend to the lounger price; ask before you sit",
+      "Blue Grotto rowers pressing for large tips on top of the ticket",
+      "Boat-tour touts at the harbors; compare prices and check what is included"
+    ],
+    "areas_caution_night": [
+      "Do not walk the unlit coast road between towns after dark; there is no shoulder"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in hotels, restaurants and ferry offices; carry cash for SITA tickets from tobacconists, beach kiosks and small bars.",
+    "tap_water": "Safe to drink; refill at public fountains.",
+    "plug": "Type F/L",
+    "closures": "Much of the coast shuts from November to March: ferries to Positano and Amalfi, most beach clubs and many hotels and restaurants. Pompeii closes on 25 December and 1 January. Boats are cancelled in bad weather at any time of year.",
+    "lgbtq": "Friendly and used to international visitors; the scene is low-key.",
+    "accessibility": "Hard. Positano and Amalfi are built on stairs, buses are crowded and boats need steps. Sorrento's center is fairly level, with a lift down to the port."
+  },
+  "etiquette": [
+    "Cover up away from the beach: swimwear in town streets is frowned on and can be fined",
+    "Queue for SITA buses and have your ticket ready; drivers do not sell them",
+    "Keep to the right on narrow stairways and let residents pass",
+    "Dress modestly in churches"
+  ],
+  "rules_and_fines_2026": [
+    "Capri: from summer 2026 tour groups are capped at 40 people, groups over 20 must use headsets instead of loudspeakers, and guides may not wave umbrellas or flags",
+    "Capri landing fee: EUR 5 per person from 1 April to 31 October and EUR 2.50 in winter, built into the ferry ticket",
+    "Pompeii: named tickets checked against ID and a 20,000-a-day cap; in season, book the morning slot early",
+    "SITA bus tickets must be bought before boarding and stamped on board",
+    "Coast road (SS163): alternating number-plate days for non-residents' cars, 10am-6pm, over Easter and the late-April holidays in 2026; it affects rental cars, not buses",
+    "Sorrento's tourist tax applies only from 1 April to 31 October"
+  ],
+  "whats_new_2026": [
+    "Pompeii prices rose on 12 January 2026 to EUR 20 (Express) and EUR 25 (Plus)",
+    "Capri's new limits on tour groups took effect for the 2026 season",
+    "The Campania Express tourist train ran four times a day each way from 28 March 2026",
+    "Amalfi launched a traffic-management scheme with extra control points from 1 April 2026, 9am-7pm",
+    "Salerno Costa d'Amalfi airport is adding routes: easyJet has returned with flights to London, Paris and Basel, and Aeroitalia has opened a base"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "coast",
+      "beach",
+      "hiking",
+      "islands",
+      "archaeology",
+      "scenic"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Not a day trip from Rome or Florence: allow three nights for Pompeii, Capri and one coast day. From Naples, Sorrento alone works as a day trip (70 minutes each way), but Positano and Amalfi do not. Base in Sorrento for transport and prices. Penalize November to March heavily (no coast ferries, widespread closures) and July-August for crowds and cost; best value is May, early June and late September."
+  },
+  "sources": [
+    {
+      "label": "Curreri Viaggi: Naples airport shuttle to Sorrento",
+      "url": "https://www.curreriviaggi.it/en/naples-airport-shuttle",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Trenitalia: Napoli Air&Port Link (Alibus fare)",
+      "url": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/napoli-air-port-link.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Circumvesuviana and Campania Express fares (EveryRail, revised November 2026)",
+      "url": "https://everyrail.com/it/italia/sorrento/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Circumvesuviana Naples-Sorrento timetable 2026 (Sorrento Insider)",
+      "url": "https://www.sorrentoinsider.com/it/orari-vesuviana-napoli-sorrento",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "SITA bus timetables and tickets (Positano.com)",
+      "url": "https://www.positano.com/it/orari-autobus",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Ferry schedules and prices from Positano (Positano.com)",
+      "url": "https://www.positano.com/en/ferry-schedule",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Capri ferry schedule and landing fee (Capri.com)",
+      "url": "https://www.capri.com/en/ferry-schedule",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Pompeii Archaeological Park: timetables and tickets",
+      "url": "https://pompeiisites.org/en/visitor-information/timetables-and-tickets/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Comune di Sorrento: tourist tax page and multilingual notice",
+      "url": "https://comune.sorrento.na.it/it/servizi/page/turismo-imposta-di-soggiorno",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Capri's 2026 rules for tour groups (Euronews)",
+      "url": "https://it.euronews.com/2026/02/11/numeri-limitati-e-ombrelli-vietati-capri-stringe-sui-gruppi-turistici-questestate",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Amalfi Coast alternating number plates 2026 (Napolike)",
+      "url": "https://www.napolike.it/costiera-amalfitana-targhe-alterne-2026-date-e-orari-ecco-cosa-cambia",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Salerno Costa d'Amalfi airport",
+      "url": "https://www.aeroportosalerno.it/en/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Sorrento tourist tax amounts: the city's notice confirms the season (1 April-31 October), the 7-night cap and the under-18 exemption but gives no rates; EUR 4 (hotels and guesthouses) and EUR 5 (5-star) come from hotel booking listings, and no hostel rate was found",
+      "Tourist tax rates in Positano, Amalfi, Sant'Agnello and Capri",
+      "SITA single fares Sorrento-Positano and Sorrento-Amalfi",
+      "Sorrento-Capri and Naples-Sorrento ferry prices and winter timetables",
+      "2027 ferry season start dates and Campania Express dates",
+      "Summer 2026 alternating-plate dates on the SS163 (one source reports daily restrictions in August and September)",
+      "Fines for swimwear in town (Sorrento ordinance)",
+      "Prices for the Blue Grotto, Monte Solaro chairlift, Ravello villas and Herculaneum",
+      "Salerno airport routes and ground transport",
+      "venue list and club season dates",
+      "event dates"
+    ]
+  }
+}

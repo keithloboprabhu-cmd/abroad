@@ -11,6 +11,8 @@ export interface Stay {
   nightlyRate: number;
   /** "hostel", "hotel_3", "rental", ... Matches keys in `by_accommodation_type`. */
   accommodationType?: string;
+  /** First night, as YYYY-MM-DD. A tax not yet in force on that day is not charged. */
+  date?: string;
 }
 
 type PerNightRule = Extract<TouristTaxRule, { type: "per_person_night" }>;
@@ -26,6 +28,7 @@ const round2 = (x: number) => Math.round(x * 100) / 100;
 /** Total tourist tax for the stay. */
 export function touristTax(rule: TouristTaxRule | null | undefined, stay: Stay): number {
   if (!rule || stay.nights <= 0) return 0;
+  if (rule.starts_on && stay.date && stay.date < rule.starts_on) return 0;
   const people = stay.people ?? 1;
   const nights = Math.min(stay.nights, rule.max_nights ?? stay.nights);
 

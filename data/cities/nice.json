@@ -1,0 +1,648 @@
+{
+  "id": "nice",
+  "name": "Nice",
+  "country_code": "FR",
+  "region": "Western Europe",
+  "lat": 43.7102,
+  "lng": 7.262,
+  "timezone": "Europe/Paris",
+  "currency": "EUR",
+  "languages": [
+    "French"
+  ],
+  "tagline": "The Riviera's big city: a pebble beach, an Italian-flavored old town, and coastal trains to Monaco, Cannes and Italy.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Université Côte d'Azur",
+      "IES Abroad Nice",
+      "EDHEC Business School (Nice campus)",
+      "SKEMA Business School (Sophia Antipolis)",
+      "CEA CAPA French Riviera (Antibes / Sophia Antipolis)"
+    ],
+    "note": "A smaller US crowd than Paris or Aix-en-Provence; popular for French-language and business programs."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "NCE",
+        "name": "Nice Côte d'Azur",
+        "km_to_center": 7
+      }
+    ],
+    "main_rail_stations": [
+      "Nice-Ville (TGV to Marseille and Paris, TER along the coast, trains to Ventimiglia in Italy)",
+      "Nice Riquier (east side, coastal TER toward Monaco)",
+      "Nice Saint-Augustin (short walk from Terminal 1; coastal TER)"
+    ],
+    "intercity_bus": "FlixBus and BlaBlaCar Bus stop at the airport and in town; ZOU! regional express buses leave from Terminal 2 for Monaco, Cannes and Antibes."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "NCE",
+      "mode": "tram",
+      "route": "Tram line 2",
+      "to": "Jean Médecin (center) / Port Lympia",
+      "minutes": 30,
+      "price": 1.7,
+      "currency": "EUR",
+      "notes": "A normal Solo ticket (EUR 1.70) loaded on a EUR 2 rechargeable card covers it; buy it at the Selectour desks in either terminal or in the Lignes d'Azur Tickets app (Android). The machines at the terminal tram stops sell only the EUR 10 Aéro return (open return date) and the Pass SudAzur. Trams every 7-8 minutes; rides between Terminal 2, Terminal 1 and Grand Arénas are free.",
+      "verification": "verified",
+      "sources": [
+        "https://www.nice.aeroport.fr/en/directions/public-transport",
+        "https://www.explorenicecotedazur.com/informations-pratiques/se-deplacer/bus-et-tram/"
+      ]
+    },
+    {
+      "from_iata": "NCE",
+      "mode": "train",
+      "route": "Walk to Nice Saint-Augustin station, then coastal TER",
+      "to": "Nice-Ville station (or direct to Antibes, Cannes, Monaco)",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Handy if you are heading straight along the coast; buy on SNCF Connect or at the station machine.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "NCE",
+      "mode": "express bus",
+      "route": "ZOU! bus 80 (Monaco), 81 (Cannes), 82 (Antibes)",
+      "to": "Monaco, Cannes or Antibes without going through Nice",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Leaves from Terminal 2 (Terminal 1 on request). Buy before boarding at the Terminal 2 service centre or online; bus 80 also takes a tapped bank card. Buying from the driver adds EUR 0.40. The airport site lists no fares.",
+      "verification": "verified",
+      "source": "https://www.nice.aeroport.fr/webview-pax-fre/acces/transports-en-commun"
+    },
+    {
+      "from_iata": "NCE",
+      "mode": "taxi",
+      "route": "Official taxi rank",
+      "to": "Central Nice",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "A regulated flat fare applies between the airport and central Nice; ask for it before you set off. Uber and Bolt pick up at the airport too.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Lignes d'Azur runs three tram lines (line 1 through the center, line 2 from the airport to the port, line 3 to the stadium) plus buses, all on one ticket. There are no paper tickets: fares load onto a EUR 2 rechargeable card or the app. Coastal TER trains link Nice to Monaco, Antibes and Cannes.",
+    "tickets": [
+      {
+        "name": "Solo (one ride with transfers)",
+        "price": 1.7,
+        "currency": "EUR",
+        "notes": "Loaded on the EUR 2 rechargeable card or bought in the app; tap at every boarding, including transfers.",
+        "verification": "verified",
+        "sources": [
+          "https://www.explorenicecotedazur.com/informations-pratiques/se-deplacer/bus-et-tram/",
+          "https://cotedazurfrance.fr/offres/tramway-lignes-dazur-nice-fr-3032977/"
+        ]
+      },
+      {
+        "name": "Aéro airport return",
+        "price": 10,
+        "currency": "EUR",
+        "notes": "Return ticket with an open return date, sold at the airport tram-stop machines. Skip it if you can buy a Solo instead.",
+        "verification": "verified",
+        "source": "https://www.nice.aeroport.fr/en/directions/public-transport"
+      },
+      {
+        "name": "Pass 1 day",
+        "price": 7,
+        "currency": "EUR",
+        "notes": "2 days EUR 13, 7 days EUR 20; each person needs their own card. Prices from a local 2026 guide because the operator's site blocked access; confirm.",
+        "verification": "verified",
+        "source": "https://www.bestofniceblog.com/transport-in-nice/tramway/"
+      },
+      {
+        "name": "Pass SudAzur Explore (3 days)",
+        "price": 35,
+        "currency": "EUR",
+        "notes": "Trains, trams and buses across the Alpes-Maritimes and Monaco; 7 days EUR 50, 14 days EUR 80. Worth it for back-to-back coastal day trips.",
+        "verification": "verified",
+        "source": "https://www.bestofniceblog.com/transport-in-nice/tramway/"
+      }
+    ],
+    "passes": [
+      "Pass 1, 2 or 7 days on Lignes d'Azur (EUR 7 / 13 / 20)",
+      "Pass SudAzur Explore for 3, 7 or 14 days of trains, trams and buses on the whole coast",
+      "Bulk rides on the rechargeable card get cheaper per trip"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Lignes d'Azur",
+      "Lignes d'Azur Tickets (Android)",
+      "SNCF Connect",
+      "ZOU!"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Heetch"
+    ],
+    "bikes_scooters": "Dockless Lime and Pony e-bikes replaced the old Vélo Bleu docks in February 2024; unlock them by app. A flat cycle path runs the full length of the Promenade des Anglais.",
+    "night_transport": "Tram line 1 runs from about 4:30am to 1:30am and line 2 until just after midnight; the main bus lines stop around 12:30am. After that it is a taxi, Uber or Bolt."
+  },
+  "neighborhoods": [
+    {
+      "name": "Vieux Nice (old town)",
+      "vibe": "Ochre lanes, Cours Saleya market, pubs and socca stands",
+      "stay_here_if": "You want the beach and the bars on your doorstep and can sleep through noise"
+    },
+    {
+      "name": "Jean-Médecin / Carré d'Or",
+      "vibe": "Main shopping avenue, tram hub, a short walk to the sea",
+      "stay_here_if": "You want central and convenient for the station and airport tram"
+    },
+    {
+      "name": "Le Port / Garibaldi",
+      "vibe": "Harbor, Place Garibaldi terraces, cocktail bars on Rue Bonaparte",
+      "stay_here_if": "You want a local evening scene and the end of tram line 2"
+    },
+    {
+      "name": "Musiciens / Gare",
+      "vibe": "Belle Époque blocks near Nice-Ville station; most hostels and budget hotels",
+      "stay_here_if": "You are on a budget or taking early trains along the coast"
+    },
+    {
+      "name": "Libération",
+      "vibe": "Residential, big daily produce market, tram line 1",
+      "stay_here_if": "You want cheaper rooms and a neighborhood feel 15 minutes from the beach"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Promenade des Anglais and the beaches",
+      "category": "outdoors",
+      "why": "Seven kilometers of seafront walk and bike path above a long pebble beach",
+      "price_note": "Public beaches are free; private beach clubs charge for loungers",
+      "booking": "none",
+      "student_tip": "The stones hurt: bring a mat or water shoes"
+    },
+    {
+      "name": "Vieux Nice and Cours Saleya market",
+      "category": "neighborhood",
+      "why": "Baroque churches, narrow lanes and the flower and produce market",
+      "price_note": "Free; food and flower market Tuesday to Sunday mornings, antiques on Mondays",
+      "booking": "none"
+    },
+    {
+      "name": "Colline du Château (Castle Hill)",
+      "category": "viewpoint",
+      "why": "The classic view over the bay, the old town roofs and the port",
+      "price_note": "Free; climb the stairs from the seafront or take the free lift",
+      "booking": "none",
+      "student_tip": "Go for sunset, but note the park gates close at dusk"
+    },
+    {
+      "name": "Musée Matisse",
+      "category": "museum",
+      "why": "Matisse's own collection in a red villa among the olive trees of Cimiez",
+      "price_note": "EUR 10; EUR 15 for a 4-day pass to all city museums. Free for students and under-18s with ID. Closed Tuesdays.",
+      "booking": "none",
+      "student_tip": "Show your student card: all of Nice's municipal museums are free for students",
+      "verification": "verified",
+      "source": "https://www.nice.fr/fr/culture/musees-et-galeries/musee-matisse"
+    },
+    {
+      "name": "Musée National Marc Chagall",
+      "category": "museum",
+      "why": "The Biblical Message cycle, in a museum built for it",
+      "price_note": "EUR 10 (EUR 12 during temporary exhibitions), reduced EUR 8; free on the first Sunday of the month and for under-18s. Closed Tuesdays.",
+      "booking": "none",
+      "student_tip": "It is a national museum, so EU residents under 26 usually get in free; bring your French residence permit or long-stay visa",
+      "verification": "verified",
+      "source": "https://www.explorenicecotedazur.com/en/fiche/musee-national-marc-chagall/"
+    },
+    {
+      "name": "Place Masséna and Promenade du Paillon",
+      "category": "landmark",
+      "why": "The red-arcaded main square and a long park of fountains and mist jets",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Cathédrale Saint-Nicolas (Russian Orthodox cathedral)",
+      "category": "landmark",
+      "why": "Onion domes built for the Russian aristocracy who wintered here",
+      "price_note": "Free entry; cover shoulders and knees",
+      "booking": "none"
+    },
+    {
+      "name": "Cimiez: Roman arena and monastery gardens",
+      "category": "history",
+      "why": "Roman ruins, an olive grove and a quiet garden with a sea view",
+      "price_note": "Arena park and gardens free; the archaeology museum is a paid city museum (free for students)",
+      "booking": "none"
+    },
+    {
+      "name": "Mont Boron and Fort du Mont Alban",
+      "category": "viewpoint",
+      "why": "Forest trails with views to both Nice and Villefranche bay",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "MAMAC (modern and contemporary art museum)",
+      "category": "museum",
+      "why": "Nice School and pop art; listed in every older guide",
+      "price_note": "Closed for renovation until 2028",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.bestofniceblog.com/transport-in-nice/tramway/"
+    }
+  ],
+  "free_and_cheap": [
+    "Public beaches all along the Promenade (free showers in summer)",
+    "Sunset from Castle Hill",
+    "City museums are free with a student card (Matisse, Masséna, Beaux-Arts and others)",
+    "First Sunday of the month free at the Chagall museum",
+    "Coastal path from Coco Beach around Cap de Nice",
+    "Promenade du Paillon fountains and Cours Saleya market browsing",
+    "Free Carnival parade viewing areas in February (grandstand seats are paid)"
+  ],
+  "student_discounts": [
+    "Students enter Nice's municipal museums free with ID",
+    "EU residents under 26 are usually free at national museums such as Chagall (carry your residence permit)",
+    "SNCF Carte Avantage Jeune (ages 12-27) for 30% off longer train trips",
+    "Pass SudAzur Explore pays off after two or three coastal day trips"
+  ],
+  "hidden_gems": [
+    "Cimiez monastery gardens",
+    "Palais Lascaris, a baroque palace hidden in an old-town lane",
+    "Marché de la Libération, the locals' produce market",
+    "Coco Beach and the swimming rocks east of the port",
+    "Villa Masséna's seafront garden",
+    "Cascade de Gairaut, a hillside waterfall with a city view"
+  ],
+  "day_trips": [
+    {
+      "name": "Monaco",
+      "minutes": 22,
+      "mode": "coastal TER train (or bus 600 along the corniche)",
+      "why": "Casino square, the old town on the rock, the harbor"
+    },
+    {
+      "name": "Villefranche-sur-Mer",
+      "minutes": 7,
+      "mode": "TER train",
+      "why": "Sandy-ish beach and a pastel harbor one stop away"
+    },
+    {
+      "name": "Èze",
+      "minutes": 30,
+      "mode": "bus to Èze Village, or train to Èze-sur-Mer and hike up the Nietzsche path",
+      "why": "Clifftop village with the best view on the coast"
+    },
+    {
+      "name": "Antibes",
+      "minutes": 25,
+      "mode": "TER train",
+      "why": "Ramparts, Picasso museum, sandy beaches"
+    },
+    {
+      "name": "Cannes",
+      "minutes": 40,
+      "mode": "TER train",
+      "why": "La Croisette and the Lérins islands by boat"
+    },
+    {
+      "name": "Menton",
+      "minutes": 35,
+      "mode": "TER train",
+      "why": "Lemon town on the Italian border; Lemon Festival in February"
+    },
+    {
+      "name": "Ventimiglia (Italy)",
+      "minutes": 50,
+      "mode": "TER train",
+      "why": "Friday street market and a cheap Italian lunch; carry your passport"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "marseille",
+    "aix-en-provence",
+    "milan",
+    "turin",
+    "cinque-terre",
+    "lyon",
+    "florence",
+    "paris"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Socca (chickpea pancake, eaten hot with pepper)",
+      "Pan bagnat (the salade niçoise sandwich)",
+      "Salade niçoise the local way: raw vegetables, tuna or anchovies, no potatoes",
+      "Pissaladière (onion and anchovy tart)",
+      "Petits farcis (stuffed vegetables)",
+      "Tourte de blettes (sweet chard pie)",
+      "Daube niçoise with ravioli"
+    ],
+    "cheap_eats": [
+      "Socca and pissaladière by the slice from old-town stands",
+      "Pan bagnat from a bakery as a beach lunch",
+      "Weekday 'plat du jour' lunch menus away from the seafront",
+      "Picnic from the Libération or Cours Saleya markets"
+    ],
+    "coffee": [
+      "Terraces on Cours Saleya and Place Garibaldi (you pay for the seat)",
+      "Specialty coffee shops around the port and Rue Bonaparte"
+    ],
+    "markets": [
+      "Cours Saleya (flowers and produce Tuesday to Sunday mornings; antiques Monday)",
+      "Marché de la Libération (produce, mornings except Monday)",
+      "Fish stalls on Place Saint-François"
+    ],
+    "typical_prices": {
+      "coffee": 2,
+      "beer": 7,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Vieux Nice",
+        "vibe": "Pubs, live music and the student and backpacker crowd"
+      },
+      {
+        "name": "Le Port / Rue Bonaparte",
+        "vibe": "Cocktail bars and terraces; the LGBTQ+ friendly 'Petit Marais'"
+      },
+      {
+        "name": "Promenade des Anglais",
+        "vibe": "Clubs and summer beach bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Wayne's Bar",
+        "type": "pub with live music",
+        "note": "Old-town institution since 1991; bands nightly and dancing on the tables"
+      },
+      {
+        "name": "Ma Nolan's",
+        "type": "Irish pub",
+        "note": "Two branches (old town and port); sports screens and live music"
+      },
+      {
+        "name": "High Club",
+        "type": "club",
+        "note": "Big club on the Promenade des Anglais, Thursday to Saturday from about midnight"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to about 2am; clubs to 5am.",
+    "dress_code_note": "Smart-casual for clubs; no beachwear or sportswear.",
+    "student_nights": "Erasmus and student nights rotate through the old-town pubs midweek; happy hours run roughly 5-8pm."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Use is a criminal offence; police usually issue a EUR 200 fixed fine on the spot (EUR 150 if paid within 15 days, EUR 450 if late).",
+    "verification": "verified",
+    "source": "https://www.justice.fr/fiche/risque-on-usage-drogues"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Local orders ban drinking in the street and on the beach in much of central Nice, especially at night, and police do fine. Drink on a terrace instead.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Nice Carnival (9-28 February 2027, theme 'Vive l'Amour')",
+      "Menton Lemon Festival (mid to late February)"
+    ],
+    "May": [
+      "Cannes Film Festival and the Monaco Grand Prix fill hotels along the whole coast"
+    ],
+    "Jun": [
+      "Fête de la Musique (21 June)",
+      "Ironman France triathlon"
+    ],
+    "Jul": [
+      "Nice Jazz Fest (late July, Place Masséna)",
+      "Bastille Day fireworks (14 July)"
+    ],
+    "Aug": [
+      "Assumption fireworks over the bay (15 August)"
+    ],
+    "Nov": [
+      "Nice-Cannes Marathon (early November)"
+    ],
+    "Dec": [
+      "Christmas village and Ferris wheel on Place Masséna"
+    ]
+  },
+  "events_verification": "Carnival 2027 dates verified; the rest knowledge (recurring; confirm yearly dates)",
+  "events_sources": [
+    "https://www.explorenicecotedazur.com/en/nice-carnival-2027-vive-lamour/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Feb",
+      "Mar",
+      "Apr",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak prices, packed beaches and trains, humid heat"
+      },
+      {
+        "month": "May",
+        "why": "Hotel prices spike in the weeks of the Cannes Film Festival and the Monaco Grand Prix"
+      }
+    ],
+    "weather_summary": "Mild, sunny winters; hot, humid summers; short but violent rainstorms in autumn."
+  },
+  "costs": {
+    "hostel_bed": [
+      28,
+      60
+    ],
+    "budget_hotel": [
+      80,
+      150
+    ],
+    "mid_hotel": [
+      140,
+      260
+    ],
+    "daily_budget": 62,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in 2026: hostels and 1-star EUR 1.07, 2-star EUR 1.34, 3-star EUR 2.28, 4-star EUR 3.48; unclassified rentals 6.70% of the nightly price per person, capped at EUR 6.43. Under-18s are exempt.",
+      "verification": "verified",
+      "source": "https://taxedesejour.ofeaweb.fr/Content/configuration/metropole-nca/ImprimesDeclaratif/Tarifs%202026%20Taxe%20de%20S%C3%A9jour%20M%C3%A9tropole%20Nice%20C%C3%B4te%20d%27Azur.pdf"
+    }
+  },
+  "safety": {
+    "overall": "Safe in the center; petty theft is the main risk, especially in summer and on the beach.",
+    "pickpocket_hotspots": [
+      "Tram lines 1 and 2 (the airport line)",
+      "Nice-Ville station and Avenue Jean Médecin",
+      "Cours Saleya and the old-town lanes",
+      "The beach: bags taken while you swim",
+      "Carnival and fireworks crowds"
+    ],
+    "scams": [
+      "Unlicensed taxi touts at the airport and station",
+      "Fake petition signers",
+      "'Found' gold ring",
+      "Terraces with no posted prices; check the menu before ordering"
+    ],
+    "areas_caution_night": [
+      "Streets right around Nice-Ville station late at night",
+      "The beach after dark"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards nearly everywhere; keep coins for socca stands and small market stalls.",
+    "tap_water": "Safe; drinking fountains along the Promenade and in the old town.",
+    "plug": "Type C/E",
+    "closures": "The Matisse and Chagall museums close on Tuesdays; many shops close Sundays; no food market on Cours Saleya on Mondays.",
+    "lgbtq": "Friendly; the 'Petit Marais' around Rue Bonaparte near the port is the hub.",
+    "accessibility": "Trams and most buses are step-free and the Promenade is flat; the old town is cobbled. Castle Hill has a free lift."
+  },
+  "etiquette": [
+    "Say 'Bonjour' when you walk into any shop or cafe",
+    "Beachwear stays on the beach: cover up before walking into town",
+    "Ask for the bill ('l'addition, s'il vous plaît'); it will not come on its own",
+    "Locals are proudly Niçois: the food is its own cuisine, not just 'French'"
+  ],
+  "rules_and_fines_2026": [
+    "Cannabis use brings a EUR 200 on-the-spot fine",
+    "Smoking is banned on beaches, in parks and at bus and tram shelters across France since 29 June 2025",
+    "Walking through town shirtless or in swimwear can be fined",
+    "Tap your transit card on every boarding, including transfers; inspectors fine on the spot",
+    "Street and beach drinking is banned in much of the center at night"
+  ],
+  "whats_new_2026": [
+    "Nice Carnival 2027 is set for 9-28 February with the theme 'Vive l'Amour'",
+    "The Métropole's tourist tax table is unchanged for 2027",
+    "MAMAC stays closed for renovation until 2028",
+    "Dockless Lime and Pony e-bikes have replaced the Vélo Bleu bike share",
+    "From 1 September 2026 Lignes d'Azur is free for Métropole residents over 65 (visitors still pay)"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "beach",
+      "coast",
+      "food",
+      "art",
+      "day-trips",
+      "nightlife"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Feb",
+      "May",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Best as a base for the coast by train; penalize July-August prices and mid-May (Cannes festival, Monaco Grand Prix); boost February for Carnival."
+  },
+  "sources": [
+    {
+      "label": "Nice airport public transport (English)",
+      "url": "https://www.nice.aeroport.fr/en/directions/public-transport",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Nice airport public transport (French)",
+      "url": "https://www.nice.aeroport.fr/webview-pax-fre/acces/transports-en-commun",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Nice tourist office: buses and trams",
+      "url": "https://www.explorenicecotedazur.com/informations-pratiques/se-deplacer/bus-et-tram/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Côte d'Azur France: Lignes d'Azur tramway",
+      "url": "https://cotedazurfrance.fr/offres/tramway-lignes-dazur-nice-fr-3032977/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Best of Nice: tramway guide 2026",
+      "url": "https://www.bestofniceblog.com/transport-in-nice/tramway/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Métropole Nice Côte d'Azur tourist tax 2026",
+      "url": "https://taxedesejour.ofeaweb.fr/Content/configuration/metropole-nca/ImprimesDeclaratif/Tarifs%202026%20Taxe%20de%20S%C3%A9jour%20M%C3%A9tropole%20Nice%20C%C3%B4te%20d%27Azur.pdf",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Métropole Nice Côte d'Azur tourist tax portal",
+      "url": "https://taxedesejour.ofeaweb.fr/ts/metropole-nca",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Nice: Musée Matisse",
+      "url": "https://www.nice.fr/fr/culture/musees-et-galeries/musee-matisse",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Nice tourist office: Musée National Marc Chagall",
+      "url": "https://www.explorenicecotedazur.com/en/fiche/musee-national-marc-chagall/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Nice Carnival 2027",
+      "url": "https://www.explorenicecotedazur.com/en/nice-carnival-2027-vive-lamour/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Nice: public transport",
+      "url": "https://www.nice.fr/mobilite/se-deplacer/en-transports-en-commun/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Justice.fr: penalties for drug use",
+      "url": "https://www.justice.fr/fiche/risque-on-usage-drogues",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Paris: national smoking ban in public places",
+      "url": "https://www.paris.fr/pages/interdiction-de-fumer-dans-les-lieux-publics-tout-ce-qui-change-cet-ete-31740",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Lignes d'Azur pass prices (operator site blocked; taken from a local guide)",
+      "Whether a bank card can be tapped on city trams and buses",
+      "Airport taxi flat fare",
+      "Express bus 80/81/82 fares",
+      "Street-drinking and swimwear by-laws and fine amounts",
+      "Fine amount for the national smoking ban",
+      "venue list",
+      "Recurring event dates for 2027"
+    ]
+  }
+}

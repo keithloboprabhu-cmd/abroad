@@ -1,0 +1,637 @@
+{
+  "id": "naples",
+  "name": "Naples",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 40.8518,
+  "lng": 14.2681,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian",
+    "Neapolitan (heard everywhere; everyone also speaks Italian)"
+  ],
+  "tagline": "Loud, cheap and unforgettable: the birthplace of pizza, with Pompeii, Vesuvius and Capri less than an hour away.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Università degli Studi di Napoli Federico II",
+      "Università di Napoli L'Orientale",
+      "Università Suor Orsola Benincasa"
+    ],
+    "note": "A huge Italian university city with plenty of Erasmus students but few US programs; most American students come for a weekend from Rome or Florence."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "NAP",
+        "name": "Naples Capodichino",
+        "km_to_center": 6
+      },
+      {
+        "iata": "FCO",
+        "name": "Rome Fiumicino (more long-haul flights; Rome to Naples is about 70 minutes by high-speed train)",
+        "km_to_center": 225
+      }
+    ],
+    "main_rail_stations": [
+      "Napoli Centrale (Piazza Garibaldi): high-speed trains, metro Lines 1 and 2, Circumvesuviana downstairs",
+      "Napoli Afragola (a few high-speed trains stop here, far outside the city; avoid if you can)"
+    ],
+    "intercity_bus": "FlixBus and Itabus use the Metropark terminal behind Napoli Centrale."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "NAP",
+      "mode": "bus",
+      "route": "Alibus (ANM airport shuttle)",
+      "to": "Napoli Centrale (Piazza Garibaldi), then the port at Molo Beverello",
+      "minutes": 20,
+      "price": 5,
+      "currency": "EUR",
+      "notes": "The only public link: ordinary ANM tickets are not valid on it. Buy at the airport machines, in the app or on board. Allow 35 minutes to the port in traffic. The metro Line 1 station at the airport was still not served by trains at the time of research.",
+      "verification": "verified",
+      "source": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/napoli-air-port-link.html"
+    },
+    {
+      "from_iata": "NAP",
+      "mode": "taxi",
+      "route": "Official white taxi, fixed fare (tariffa predeterminata)",
+      "to": "Napoli Centrale or the historic center",
+      "minutes": 20,
+      "price": 21,
+      "currency": "EUR",
+      "notes": "Fixed fares set by the city: EUR 21 to the station or the old town, EUR 24 to the port (Molo Beverello) and the archaeological museum, EUR 28.50 to the seafront or Mergellina. Ask for the fixed fare before the car moves; otherwise the meter runs. One 2026 source lists lower daytime fares, so check the fare card inside the cab.",
+      "verification": "verified",
+      "source": "https://www.sicurauto.it/news/traffico-e-viabilita/taxi-napoli-aeroporto-numero-e-tariffe/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The old town is best on foot. Metro Line 1 (the 'art stations'), Line 2, Line 6 and four funiculars cover the hills and the seafront; buses are slow and unreliable. The Circumvesuviana train to Pompeii and Sorrento leaves from under Napoli Centrale.",
+    "tickets": [
+      {
+        "name": "ANM single ticket, metro (100 minutes)",
+        "price": 1.5,
+        "currency": "EUR",
+        "notes": "One metro entry plus buses within 100 minutes. A regional fare rise on 1 October 2026 changed the integrated and daily tickets; ANM's own tickets were reported as unchanged.",
+        "verification": "verified",
+        "sources": [
+          "https://www.napolike.it/biglietti-abbonamenti-trasporti-napoli",
+          "https://www.napolike.it/tariffe-trasporti-campania-ottobre-2026"
+        ]
+      },
+      {
+        "name": "ANM single ticket, bus, tram or funicular",
+        "price": 1.3,
+        "currency": "EUR",
+        "notes": "Validate on board or at the funicular gate.",
+        "verification": "verified",
+        "source": "https://www.napolike.it/biglietti-abbonamenti-trasporti-napoli"
+      },
+      {
+        "name": "TIC integrated ticket (90 minutes, all operators including Line 2 and the Circumvesuviana inside the city)",
+        "price": null,
+        "currency": "EUR",
+        "notes": "EUR 1.70 until 30 September 2026; repriced on 1 October 2026 and the new amount was not found. The same applies to the daily tickets (EUR 4.50 ANM only, EUR 5.40 integrated before October).",
+        "verification": "knowledge",
+        "source": "https://www.napolike.it/tariffe-trasporti-campania-ottobre-2026"
+      },
+      {
+        "name": "Circumvesuviana Naples to Sorrento (single)",
+        "price": 4.6,
+        "currency": "EUR",
+        "notes": "About 70 minutes; Pompei Scavi is roughly halfway and costs less. Not sold online: buy at the station, in the GoEav app, or tap a contactless card in and out at the gates.",
+        "verification": "verified",
+        "source": "https://everyrail.com/it/italia/sorrento/"
+      }
+    ],
+    "passes": [
+      "Daily and 3-day tickets exist for ANM only or for all operators; prices changed on 1 October 2026, so check the UnicoCampania app",
+      "Campania Artecard bundles museum entries with transport and suits a packed 3-day visit"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "UnicoCampania (tickets)",
+      "GoEav (Circumvesuviana)",
+      "Moovit",
+      "Trenitalia",
+      "Italo",
+      "FREENOW"
+    ],
+    "rideshare": [
+      "FREENOW (licensed taxis)",
+      "itTaxi",
+      "Uber (taxi and Black only)"
+    ],
+    "bikes_scooters": "Hills, cobbles, scooters and impatient drivers make cycling hard work. Walk and use the metro and funiculars instead.",
+    "night_transport": "The metro and funiculars wind down around 11pm on most nights and buses become rare. After midnight, plan on a licensed taxi booked by app or from a rank."
+  },
+  "neighborhoods": [
+    {
+      "name": "Centro Storico (Decumani and Spaccanapoli)",
+      "vibe": "Narrow Greek-Roman street grid, churches, pizzerias and student bars",
+      "stay_here_if": "You want to walk to almost everything and do not mind noise"
+    },
+    {
+      "name": "Via Toledo and the Quartieri Spagnoli",
+      "vibe": "Shopping street beside a steep grid of lanes with laundry lines, trattorias and the Maradona mural",
+      "stay_here_if": "You want cheap rooms and food in the middle of it all"
+    },
+    {
+      "name": "Chiaia and the Lungomare",
+      "vibe": "Seafront promenade, smarter shops and the 'baretti' bar streets",
+      "stay_here_if": "You want a calmer, polished base near the water"
+    },
+    {
+      "name": "Vomero",
+      "vibe": "Hilltop residential district with views, reached by funicular",
+      "stay_here_if": "You want quiet nights and local life"
+    },
+    {
+      "name": "Piazza Garibaldi and the station area",
+      "vibe": "Hostels, budget hotels and every train and bus on the doorstep; scruffy and busy",
+      "stay_here_if": "You have early trains to Pompeii or late arrivals and want the lowest prices"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "National Archaeological Museum (MANN)",
+      "category": "museum",
+      "why": "The mosaics, frescoes and statues taken out of Pompeii and Herculaneum, plus the Farnese marbles",
+      "price_note": "EUR 20; EUR 2 for EU citizens aged 18-25; free on the first Sunday of the month. Closed Tuesdays.",
+      "booking": "recommended",
+      "student_tip": "See it before Pompeii: the ruins make far more sense once you have seen what was inside them",
+      "verification": "verified",
+      "source": "https://www.coopculture.it/en/products/biglietto-mann-museo-archeologico-nazionale-di-napoli"
+    },
+    {
+      "name": "Pompeii",
+      "category": "history",
+      "why": "A whole Roman city frozen by the eruption of AD 79",
+      "price_note": "EUR 20 for the city (Pompeii Express) or EUR 25 with the suburban villas (Pompeii Plus) from 12 January 2026; EUR 2 for EU citizens aged 18-24; free on the first Sunday of the month. Tickets carry your name and the park stops at 20,000 visitors a day.",
+      "booking": "recommended",
+      "student_tip": "Bring ID, water and a hat; there is almost no shade. Take the Circumvesuviana to Pompei Scavi, not the Pompei town station",
+      "verification": "verified",
+      "source": "https://pompeiisites.org/en/visitor-information/timetables-and-tickets/"
+    },
+    {
+      "name": "Sansevero Chapel (Veiled Christ)",
+      "category": "museum",
+      "why": "A marble Christ under a carved veil that looks like real cloth",
+      "price_note": "EUR 12; EUR 8 for ages 18-26. Advance booking is compulsory; tickets open 60 days ahead. Closed Tuesdays.",
+      "booking": "required",
+      "student_tip": "A second batch of tickets is released two days before each date if the first has sold out",
+      "verification": "verified",
+      "source": "https://www.museosansevero.it/en/opening-hours-and-fees"
+    },
+    {
+      "name": "Spaccanapoli and the historic center",
+      "category": "neighborhood",
+      "why": "The straight street that splits the UNESCO-listed old town, lined with churches, shrines and food",
+      "price_note": "Free to walk; most churches are free, cloisters and treasuries charge a few euros",
+      "booking": "none"
+    },
+    {
+      "name": "Napoli Sotterranea (Naples Underground)",
+      "category": "experience",
+      "why": "Greek quarries, Roman cisterns and wartime shelters 40 meters under the old town",
+      "price_note": "Paid guided tour with a student rate; tours in English run several times a day",
+      "booking": "recommended"
+    },
+    {
+      "name": "Herculaneum (Ercolano)",
+      "category": "history",
+      "why": "Smaller than Pompeii but better preserved, with upper floors and carbonized wood",
+      "price_note": "Paid state site; reduced for EU citizens aged 18-25 and free on the first Sunday of the month",
+      "booking": "recommended",
+      "student_tip": "Twenty minutes from Naples on the same train; doable in two hours if Pompeii feels too big"
+    },
+    {
+      "name": "Mount Vesuvius crater",
+      "category": "outdoors",
+      "why": "Walk the rim of the volcano that buried Pompeii",
+      "price_note": "Paid park entry with a timed slot, sold online only; there is no ticket office at the top",
+      "booking": "required"
+    },
+    {
+      "name": "Certosa di San Martino and Castel Sant'Elmo",
+      "category": "viewpoint",
+      "why": "The best view over the city, the bay and Vesuvius, from the Vomero hilltop",
+      "price_note": "The viewpoint terrace outside is free; the monastery museum and castle charge entry",
+      "booking": "none",
+      "student_tip": "Ride a funicular up and walk down the Pedamentina steps into the old town"
+    },
+    {
+      "name": "Capodimonte Museum and park",
+      "category": "museum",
+      "why": "Caravaggio, Titian and Raphael in a Bourbon palace on a hill",
+      "price_note": "Paid state museum; the large park around it is free",
+      "booking": "none"
+    },
+    {
+      "name": "Quartieri Spagnoli and the Maradona mural",
+      "category": "neighborhood",
+      "why": "The city's football shrine in the middle of its most photographed lanes",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Catacombs of San Gennaro",
+      "category": "history",
+      "why": "Early Christian burial halls under the Sanità district, run by a local youth cooperative",
+      "price_note": "Paid guided visit; student rate",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "First Sunday of the month: free entry at the Archaeological Museum, Pompeii, Herculaneum and other state sites (expect crowds)",
+    "Metro Line 1 'art stations' such as Toledo, for the price of a ticket",
+    "Sunset walk along the Lungomare to Castel dell'Ovo",
+    "Churches of Gesù Nuovo and the Duomo",
+    "Via San Gregorio Armeno, the street of nativity-figure workshops",
+    "A folded 'pizza a portafoglio' from a street window for a few euros"
+  ],
+  "student_discounts": [
+    "EU citizens aged 18-25 pay EUR 2 at state museums and sites, including the Archaeological Museum and Pompeii; most US students pay full price unless they hold an Italian residence permit",
+    "Sansevero Chapel charges EUR 8 for anyone aged 18-26",
+    "Underground tours and the catacombs have student rates with ID"
+  ],
+  "hidden_gems": [
+    "Pio Monte della Misericordia, for Caravaggio's Seven Works of Mercy",
+    "The tiled cloister of Santa Chiara",
+    "Galleria Borbonica, a Bourbon escape tunnel turned air-raid shelter",
+    "Pedamentina steps from San Martino down to the old town",
+    "Procida, the small pastel island that most day-trippers skip for Capri"
+  ],
+  "day_trips": [
+    {
+      "name": "Pompeii",
+      "minutes": 35,
+      "mode": "Circumvesuviana train to Pompei Scavi",
+      "why": "The essential trip; allow at least half a day on site"
+    },
+    {
+      "name": "Herculaneum",
+      "minutes": 20,
+      "mode": "Circumvesuviana train to Ercolano Scavi",
+      "why": "Compact, better preserved Roman town"
+    },
+    {
+      "name": "Mount Vesuvius",
+      "minutes": 90,
+      "mode": "train to Ercolano or Pompeii, then shuttle bus",
+      "why": "Crater walk; pair it with Herculaneum"
+    },
+    {
+      "name": "Capri",
+      "minutes": 50,
+      "mode": "hydrofoil from Molo Beverello (slow ferry 85 minutes from Calata Porta di Massa)",
+      "why": "Blue Grotto, Anacapri and cliff walks; go early and expect a pricey day"
+    },
+    {
+      "name": "Procida",
+      "minutes": 40,
+      "mode": "hydrofoil",
+      "why": "Colorful fishing harbor without the Capri prices"
+    },
+    {
+      "name": "Sorrento",
+      "minutes": 70,
+      "mode": "Circumvesuviana train",
+      "why": "Clifftop town and the gateway to the Amalfi Coast"
+    },
+    {
+      "name": "Royal Palace of Caserta",
+      "minutes": 40,
+      "mode": "regional train",
+      "why": "Italy's answer to Versailles, with a long park of fountains"
+    },
+    {
+      "name": "Amalfi Coast (Positano, Amalfi)",
+      "minutes": 150,
+      "mode": "train to Sorrento then SITA bus, or seasonal ferry",
+      "why": "Possible but a long, crowded day; much better as an overnight"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "sorrento",
+    "rome",
+    "florence",
+    "palermo"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pizza margherita or marinara in the city that invented them",
+      "Pizza fritta (deep-fried, stuffed pizza)",
+      "Sfogliatella, riccia (flaky) or frolla (shortcrust)",
+      "Babà soaked in rum",
+      "Pasta alla genovese (slow-cooked onion and beef sauce)",
+      "Cuoppo, a paper cone of fried seafood or vegetables",
+      "Neapolitan espresso, short and strong"
+    ],
+    "cheap_eats": [
+      "Pizzerias on Via dei Tribunali: a whole margherita often costs less than a sandwich elsewhere",
+      "Friggitorie (fry shops) for pizza fritta, arancini and crocchè",
+      "Pignasecca market street food",
+      "Pizza a portafoglio from street-front windows"
+    ],
+    "coffee": [
+      "Stand at the bar like locals; sitting at a table costs more",
+      "Gran Caffè Gambrinus (historic 1860 cafe on Piazza Trieste e Trento; pricey at the tables)"
+    ],
+    "markets": [
+      "Pignasecca (food market street off Via Toledo)",
+      "Porta Nolana fish market",
+      "Antignano market in Vomero"
+    ],
+    "typical_prices": {
+      "coffee": 1.2,
+      "beer": 5,
+      "cheap_meal": 7,
+      "sit_down_meal": 22,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Piazza Bellini and the Centro Storico",
+        "vibe": "Students drinking outdoors, cheap spritz, live music bars"
+      },
+      {
+        "name": "Chiaia 'baretti'",
+        "vibe": "Small bars packed into a few lanes; dressier, older crowd"
+      },
+      {
+        "name": "Quartieri Spagnoli",
+        "vibe": "Street-side spritz and limoncello stands, very cheap"
+      },
+      {
+        "name": "Vomero",
+        "vibe": "Local bars around Piazza Vanvitelli"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Intra Moenia",
+        "type": "literary cafe and bar",
+        "note": "Cafe, bar and small publisher that has anchored Piazza Bellini since 1989"
+      },
+      {
+        "name": "Gran Caffè Gambrinus",
+        "type": "historic cafe",
+        "note": "The city's grand 19th-century cafe; good for one coffee or an aperitivo, not a cheap night"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Dinner from 8:30pm; bars are busiest 11pm-2am. Under the autumn 2026 ordinance, venues in the nightlife zones closed at 1am Sunday to Thursday, 2am on Friday and 3am on Saturday.",
+    "dress_code_note": "Casual in the old town; Chiaia bars and clubs are smarter.",
+    "student_nights": "Thursday to Saturday around Piazza Bellini and Largo San Giovanni Maggiore, where the university crowd gathers."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Street drinking is common, but the city issues rolling ordinances. The one in force from 16 October to 16 November 2026 banned takeaway alcohol sales from midnight to 6am in the old town, the Quartieri Spagnoli, Chiaia, Vomero and other nightlife zones, with fines of EUR 25-500 for sellers. Expect it to be renewed in some form.",
+    "verification": "verified",
+    "source": "https://www.napolike.it/napoli-ordinanza-movida-orari-e-alcolici"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Carnival sweets (chiacchiere and sanguinaccio) in every bakery"
+    ],
+    "Apr": [
+      "Easter: pastiera cake, processions and Easter Monday picnics"
+    ],
+    "May": [
+      "Maggio dei Monumenti: a month of special openings and free events",
+      "First 'miracle' of San Gennaro (the Saturday before the first Sunday of May)"
+    ],
+    "Jun": [
+      "Campania Teatro Festival"
+    ],
+    "Sep": [
+      "Feast of San Gennaro (19 September)",
+      "Pizza festival on the seafront in some years"
+    ],
+    "Dec": [
+      "Nativity-scene season on Via San Gregorio Armeno",
+      "New Year's Eve concert and fireworks on the seafront"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot and humid; Pompeii has almost no shade and island ferries are packed"
+      },
+      {
+        "month": "Aug",
+        "why": "Many family-run restaurants close around Ferragosto (15 August)"
+      }
+    ],
+    "weather_summary": "Hot, dry summers; mild, rainy winters. Spring and early autumn are warm enough for the islands."
+  },
+  "costs": {
+    "hostel_bed": [
+      22,
+      45
+    ],
+    "budget_hotel": [
+      70,
+      120
+    ],
+    "mid_hotel": [
+      110,
+      190
+    ],
+    "daily_budget": 50,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hostels EUR 5.50, 1-star EUR 4, 2-star EUR 4.50, 3-star EUR 5.50, 4-star EUR 6, 5-star EUR 6; short-term rentals EUR 6. Charged for up to 14 consecutive nights; under-14s are exempt.",
+      "verification": "knowledge",
+      "sources": [
+        "https://chekin.com/it/blog/tassa-di-soggiorno-napoli/",
+        "https://www.partitaiva.it/?p=91104",
+        "https://www.holidu.it/magazine/tassa-di-soggiorno-napoli-tariffe-attuali-e-come-pagarla"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safer than its reputation. The real risks are pickpockets, bag and phone snatching from scooters, and traffic; violent crime rarely involves visitors.",
+    "pickpocket_hotspots": [
+      "Piazza Garibaldi and Napoli Centrale",
+      "Circumvesuviana trains to Pompeii and Sorrento",
+      "The Alibus",
+      "Via Toledo and Spaccanapoli in the crush",
+      "Ferry queues at Molo Beverello"
+    ],
+    "scams": [
+      "Taxi drivers who 'forget' the fixed fare or the meter: agree the fixed fare before setting off",
+      "Boxed phones and tablets sold on the street near the station (the box holds a brick)",
+      "Shell games around Piazza Garibaldi",
+      "'Helpers' at ticket machines who want a tip or sell the wrong ticket",
+      "Bills padded with bread, cover and service you did not order: check the menu for 'coperto' and 'servizio'"
+    ],
+    "areas_caution_night": [
+      "Piazza Garibaldi and the streets around the station late at night",
+      "Empty back lanes away from the busy streets after the bars close; keep your phone out of reach of passing scooters"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in most places, but small pizzerias, fry shops and market stalls often want cash.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type F/L",
+    "closures": "The Archaeological Museum and the Sansevero Chapel close on Tuesdays. Many shops shut on Sunday and for a long lunch. Pompeii closes on 25 December and 1 January.",
+    "lgbtq": "Generally friendly and relaxed; Piazza Bellini is the long-standing hub.",
+    "accessibility": "Difficult: steep hills, broken paving, scooters on sidewalks. Newer metro Line 1 stations have lifts. Pompeii has a signed step-free route through part of the site."
+  },
+  "etiquette": [
+    "Pizza is eaten with a knife and fork at the table, or folded in the street",
+    "Order and drink coffee at the bar; pay first where there is a till by the door",
+    "Cross the road with confidence at a steady pace; drivers steer around you",
+    "Dress modestly in churches (shoulders and knees covered)"
+  ],
+  "rules_and_fines_2026": [
+    "Pompeii tickets are issued in your name and checked against ID; the site caps entries at 20,000 a day with morning and afternoon slots from mid-March to mid-October",
+    "Takeaway alcohol was banned from midnight to 6am in nightlife zones under the autumn 2026 ordinance (fines EUR 25-500 for sellers)",
+    "Paper train and bus tickets must be stamped before travel; inspectors fine on the spot",
+    "Airport taxis: the fixed fare applies only if you ask for it at the start of the ride",
+    "The city council voted on 15 September 2026 to keep at least 70% of each historic-center building for long-term housing, which will shrink the supply of short-term rentals"
+  ],
+  "whats_new_2026": [
+    "Pompeii prices rose on 12 January 2026 (EUR 20 Express, EUR 25 Plus) and tickets are sold only through the official Vivaticket channel and the park's own ticket offices",
+    "Naples raised its tourist tax in 2026; hostels and B&Bs now pay around EUR 5.50 per person per night",
+    "Campania raised integrated and daily transport fares on 1 October 2026",
+    "The airport metro link has slipped again: trains to Capodichino were not running at the time of research",
+    "Naples hosts the 38th America's Cup in 2027; expect higher prices and fuller hotels around the race dates"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "food",
+      "history",
+      "archaeology",
+      "street-life",
+      "day-trips",
+      "budget"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "One day for the city, one for Pompeii, a third for Capri, Procida or Vesuvius. Works as a long day trip from Rome (70 minutes by high-speed train) for the city or Pompeii, not both. Not a day trip from Florence. The Amalfi Coast from Naples is a stretch in a day; route it through Sorrento as an overnight. Penalize July-August heat; add the high tourist tax to hostel costs."
+  },
+  "sources": [
+    {
+      "label": "Trenitalia: Napoli Air&Port Link (Alibus fare)",
+      "url": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/napoli-air-port-link.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Naples airport taxi fixed fares 2026 (Sicurauto)",
+      "url": "https://www.sicurauto.it/news/traffico-e-viabilita/taxi-napoli-aeroporto-numero-e-tariffe/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Naples transport tickets, July 2026 (Napolike)",
+      "url": "https://www.napolike.it/biglietti-abbonamenti-trasporti-napoli",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Campania fare changes from 1 October 2026 (Napolike)",
+      "url": "https://www.napolike.it/tariffe-trasporti-campania-ottobre-2026",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Circumvesuviana fares and times (EveryRail, revised November 2026)",
+      "url": "https://everyrail.com/it/italia/sorrento/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "MANN tickets (CoopCulture, official seller)",
+      "url": "https://www.coopculture.it/en/products/biglietto-mann-museo-archeologico-nazionale-di-napoli",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Pompeii Archaeological Park: timetables and tickets",
+      "url": "https://pompeiisites.org/en/visitor-information/timetables-and-tickets/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Sansevero Chapel Museum: hours and fees",
+      "url": "https://www.museosansevero.it/en/opening-hours-and-fees",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Naples nightlife ordinance, October 2026 (Napolike)",
+      "url": "https://www.napolike.it/napoli-ordinanza-movida-orari-e-alcolici",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Naples tourist tax 2026 (Chekin)",
+      "url": "https://chekin.com/it/blog/tassa-di-soggiorno-napoli/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Tourist tax table, updated 12 March 2026 (Partitaiva.it)",
+      "url": "https://www.partitaiva.it/?p=91104",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Naples tourist tax guide, February 2026 (Holidu)",
+      "url": "https://www.holidu.it/magazine/tassa-di-soggiorno-napoli-tariffe-attuali-e-come-pagarla",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Naples historic-center rental limits and America's Cup (Quality Travel)",
+      "url": "https://www.qualitytravel.it/napoli-limita-gli-affitti-brevi-nel-centro-storico-cosa-cambia-per-il-turismo-in-vista-dellamericas-cup/193011",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Tourist tax: sources conflict. Chekin lists the 1 January 2026 table (hostels and B&Bs EUR 4.50, top hotels EUR 5); a later increase of EUR 1 per category was reported by Fanpage (page could not be opened) and matches the EUR 5.50-6 range in Partitaiva's March 2026 table. The recorded figures are the January table plus EUR 1; confirm against the city's own tariff table, including the hostel rate",
+      "TIC integrated single and daily ticket prices after the 1 October 2026 rise",
+      "Whether ANM's own EUR 1.50 and EUR 1.30 singles really stayed unchanged in October 2026",
+      "Airport taxi fixed fares (EUR 21 station or old town per Sicurauto, June 2026; another 2026 source gives EUR 16 by day)",
+      "Alibus timetable and whether the ticket also covers city transport",
+      "Opening date of metro Line 1 to Capodichino airport (reported as 2027)",
+      "Whether the October-November 2026 nightlife ordinance was renewed",
+      "America's Cup 2027 race dates",
+      "Prices for Napoli Sotterranea, Herculaneum, Vesuvius, Capodimonte and the catacombs",
+      "Castel dell'Ovo interior access",
+      "venue list",
+      "event dates"
+    ]
+  }
+}

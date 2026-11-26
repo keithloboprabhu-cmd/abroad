@@ -1,0 +1,664 @@
+{
+  "id": "lyon",
+  "name": "Lyon",
+  "country_code": "FR",
+  "region": "Western Europe",
+  "lat": 45.764,
+  "lng": 4.8357,
+  "timezone": "Europe/Paris",
+  "currency": "EUR",
+  "languages": [
+    "French"
+  ],
+  "tagline": "France's food capital: two rivers, a Renaissance old town, bouchons, and fast trains to Paris, the Alps and the Mediterranean.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Université Lumière Lyon 2",
+      "Université Jean Moulin Lyon 3",
+      "Sciences Po Lyon",
+      "emlyon business school",
+      "Université Catholique de Lyon (UCLy, French-language institute)",
+      "USAC and University of California Education Abroad programs"
+    ],
+    "note": "One of France's biggest student cities, with far fewer Americans than Paris or Aix, so you will speak more French."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "LYS",
+        "name": "Lyon-Saint Exupéry",
+        "km_to_center": 25
+      },
+      {
+        "iata": "GVA",
+        "name": "Geneva (more budget and long-haul flights)",
+        "km_to_center": 150
+      }
+    ],
+    "main_rail_stations": [
+      "Lyon Part-Dieu (main TGV hub: Paris in about 2 hours, Marseille, Geneva)",
+      "Lyon Perrache (on the Presqu'île; some TGVs and regional trains)",
+      "Lyon Saint-Exupéry TGV (at the airport)"
+    ],
+    "intercity_bus": "FlixBus and BlaBlaCar Bus from Perrache bus station; some services also stop at Part-Dieu and the airport."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "LYS",
+      "mode": "tram-train",
+      "route": "Rhônexpress",
+      "to": "Lyon Part-Dieu station (metro B)",
+      "minutes": 30,
+      "price": 16.3,
+      "currency": "EUR",
+      "notes": "EUR 16.30 one way online or in the app, EUR 17.40 at the machine, and EUR 4 extra if you buy on board. Ages 12-25 pay EUR 10.70 one way or EUR 20.30 return, valid until the day before your 26th birthday, so most students get the youth fare. Adult return EUR 28.50 online. Runs about every 15 minutes, stopping at Meyzieu Z.I. and Vaulx-en-Velin La Soie.",
+      "verification": "verified",
+      "sources": [
+        "https://rhonexpress.fr/en_GB/all-our-prices",
+        "https://rhonexpress.fr/en_GB/timetable"
+      ]
+    },
+    {
+      "from_iata": "LYS",
+      "mode": "bus + metro",
+      "route": "TCL bus C200 to Vaulx-en-Velin La Soie, then metro A or tram T3",
+      "to": "City center",
+      "minutes": 70,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The cheap way: a city bus from the airport bus station on an ordinary TCL ticket instead of the Rhônexpress fare. Slower and exposed to traffic. Check in the TCL app which ticket zone the airport stop needs.",
+      "verification": "knowledge",
+      "source": "https://www.lyonaeroports.com/en/lyon-airport-to-city-center-transport"
+    },
+    {
+      "from_iata": "LYS",
+      "mode": "taxi",
+      "route": "Taxi rank outside the terminals",
+      "to": "City center",
+      "minutes": 35,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Metered and several times the Rhônexpress fare; only worth it for a group or a very late arrival. Uber and Bolt also serve the airport.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "GVA",
+      "mode": "train",
+      "route": "Train from Geneva Airport via Genève-Cornavin",
+      "to": "Lyon Part-Dieu",
+      "minutes": 130,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Direct regional trains run from Geneva's main station; book ahead on SNCF Connect for the low fares. FlixBus and BlaBlaCar Bus also run from the airport.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "TCL runs four metro lines, two funiculars up to Fourvière and Saint-Just, trams and buses, all on one ticket. The center (Presqu'île and Vieux Lyon) is flat and walkable; Fourvière and Croix-Rousse are steep. Lines were renumbered on 31 August 2026, so older maps and blog posts may show old bus numbers.",
+    "tickets": [
+      {
+        "name": "Single ticket (1 hour, zones 1-2)",
+        "price": 2.1,
+        "currency": "EUR",
+        "notes": "Transfers included within the hour; EUR 2.60 from a bus driver. Covers the funiculars. Read from a 2026 fare summary that cites the TCL grid, because TCL's own site blocked access.",
+        "verification": "verified",
+        "source": "https://lyon-mobilite.fr/tarifs-de-transport"
+      },
+      {
+        "name": "10-trip carnet",
+        "price": 20.5,
+        "currency": "EUR",
+        "notes": "Price since 1 September 2026.",
+        "verification": "verified",
+        "sources": [
+          "https://lebonbon.fr/lyon/news/tcl-commerces-ecole-urbanisme-changements-rentree-septembre-2026-lyon/",
+          "https://lyon-mobilite.fr/tarifs-de-transport"
+        ]
+      },
+      {
+        "name": "24-hour pass",
+        "price": 7.1,
+        "currency": "EUR",
+        "notes": "48 hours EUR 13.20, 72 hours EUR 18.50.",
+        "verification": "verified",
+        "source": "https://lyon-mobilite.fr/tarifs-de-transport"
+      },
+      {
+        "name": "Monthly pass, ages 18-25",
+        "price": 26,
+        "currency": "EUR",
+        "notes": "Rose from EUR 25 on 1 September 2026; needs a personal TCL card.",
+        "verification": "verified",
+        "sources": [
+          "https://lebonbon.fr/lyon/news/tcl-commerces-ecole-urbanisme-changements-rentree-septembre-2026-lyon/",
+          "https://lyon-mobilite.fr/tarifs-de-transport"
+        ]
+      }
+    ],
+    "passes": [
+      "24, 48 and 72-hour passes (EUR 7.10 / 13.20 / 18.50)",
+      "Monthly pass for ages 18-25: EUR 26",
+      "Lyon City Card (1-4 days): transit plus museums; students already get several museums free, so check the math"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "TCL",
+      "Citymapper",
+      "SNCF Connect",
+      "Vélo'v",
+      "Rhônexpress"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Heetch"
+    ],
+    "bikes_scooters": "Vélo'v docked bike share (classic and electric) is cheap and everywhere, and the Rhône riverbank path is flat and car-free. Shared e-scooters park in marked bays; in next-door Villeurbanne a helmet is compulsory on e-scooters from September 2026 (EUR 150 fine).",
+    "night_transport": "Metro and trams run from about 5am to 12:30am, later on Friday and Saturday nights; night buses cover the center and campuses on weekend nights. Check the TCL app, since lines were renumbered in 2026."
+  },
+  "neighborhoods": [
+    {
+      "name": "Presqu'île (Bellecour to Terreaux)",
+      "vibe": "The center between the two rivers: shops, squares, restaurants, every metro line",
+      "stay_here_if": "You want to walk everywhere"
+    },
+    {
+      "name": "Vieux Lyon",
+      "vibe": "Renaissance lanes, traboules and bouchons under Fourvière hill",
+      "stay_here_if": "You want postcard Lyon and do not mind tour groups"
+    },
+    {
+      "name": "Croix-Rousse and its slopes",
+      "vibe": "Old silk-weavers' hill: bars, small venues, a big market, steep stairs",
+      "stay_here_if": "You want the best evenings and a village feel"
+    },
+    {
+      "name": "Guillotière (7th)",
+      "vibe": "Student quarter by the universities; multicultural cheap eats",
+      "stay_here_if": "You are on a budget or visiting friends at Lyon 2 or Lyon 3"
+    },
+    {
+      "name": "Part-Dieu (3rd)",
+      "vibe": "Station, mall and office towers; chain hotels and hostels",
+      "stay_here_if": "You have early trains or a Rhônexpress to catch"
+    },
+    {
+      "name": "Confluence",
+      "vibe": "Rebuilt docklands with the Confluences museum and riverside walks",
+      "stay_here_if": "You want modern and quiet, a tram ride from the center"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Vieux Lyon and the traboules",
+      "category": "neighborhood",
+      "why": "A UNESCO-listed Renaissance quarter threaded with hidden passageways through courtyards",
+      "price_note": "Free; the open traboules are marked and usable in daytime",
+      "booking": "none",
+      "student_tip": "People live here: push the door, walk through quietly"
+    },
+    {
+      "name": "Basilique Notre-Dame de Fourvière",
+      "category": "landmark",
+      "why": "Hilltop basilica with mosaics inside and the best view over the city",
+      "price_note": "Free entry; the funicular up takes a normal TCL ticket",
+      "booking": "none"
+    },
+    {
+      "name": "Roman theatres of Fourvière and Lugdunum museum",
+      "category": "history",
+      "why": "Two Roman theatres on the hill where Lyon began",
+      "price_note": "The theatres are free to walk around; the museum is paid",
+      "booking": "none"
+    },
+    {
+      "name": "Musée des Confluences",
+      "category": "museum",
+      "why": "Science and anthropology in a steel-and-glass cloud where the rivers meet",
+      "price_note": "EUR 12; EUR 7 for ages 18-25; free for students aged 18-25 and under-18s with ID. Closed Mondays; open late on the first Thursday of the month.",
+      "booking": "recommended",
+      "student_tip": "A student card gets you in free",
+      "verification": "verified",
+      "source": "https://museedesconfluences.fr/en/plan-my-visit/prices-and-tickets"
+    },
+    {
+      "name": "Musée des Beaux-Arts",
+      "category": "museum",
+      "why": "One of France's best art collections outside Paris, in a former abbey on Place des Terreaux",
+      "price_note": "Paid, with a reduced rate for ages 18-25; closed Tuesdays",
+      "booking": "none",
+      "student_tip": "The cloister garden is free and a calm place to sit"
+    },
+    {
+      "name": "Parc de la Tête d'Or",
+      "category": "outdoors",
+      "why": "Huge park with a lake, botanical garden and a free zoo",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Croix-Rousse and the Mur des Canuts",
+      "category": "neighborhood",
+      "why": "Silk-workers' hill with a giant trompe-l'oeil mural and a daily market",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Les Halles de Lyon Paul Bocuse",
+      "category": "food",
+      "why": "Covered market of cheese, charcuterie and oyster counters",
+      "price_note": "Free entry; pricey to eat in, cheap to graze",
+      "booking": "none"
+    },
+    {
+      "name": "Fresque des Lyonnais and the painted walls",
+      "category": "culture",
+      "why": "Building-sized murals of famous Lyonnais; dozens more around the city",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Institut Lumière",
+      "category": "museum",
+      "why": "The Lumière brothers' villa, where cinema was invented",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Rhône and Saône riverbanks",
+      "category": "outdoors",
+      "why": "Kilometers of car-free quays, lawns and boat bars",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Fourvière basilica and its terrace view",
+    "The free zoo and botanical garden in Parc de la Tête d'Or",
+    "Traboule-hunting in Vieux Lyon and Croix-Rousse",
+    "Musée des Confluences is free with a student card",
+    "Picnic on the Rhône riverbank steps at sunset",
+    "The painted walls trail",
+    "Fête des Lumières light shows in December are free"
+  ],
+  "student_discounts": [
+    "Students aged 18-25 enter the Musée des Confluences free; other 18-25s pay EUR 7",
+    "Rhônexpress youth fare (ages 12-25): EUR 10.70 one way",
+    "TCL monthly pass for ages 18-25: EUR 26",
+    "CROUS student restaurants: EUR 1 meals for every student with an Izly account since September 2026",
+    "SNCF Carte Avantage Jeune (ages 12-27) for 30% off trains"
+  ],
+  "hidden_gems": [
+    "Cour des Voraces, the grandest traboule staircase, on the Croix-Rousse slopes",
+    "Amphithéâtre des Trois Gaules",
+    "Jardin Rosa Mir, a shell-and-stone folk-art garden (limited opening hours)",
+    "Passerelle des Quatre-Vents and the Parc des Hauteurs walk",
+    "Île Barbe on the Saône",
+    "Gratte-Ciel, the 1930s skyscraper district in Villeurbanne"
+  ],
+  "day_trips": [
+    {
+      "name": "Annecy",
+      "minutes": 120,
+      "mode": "TER train or bus",
+      "why": "Alpine lake, canals and an old town"
+    },
+    {
+      "name": "Pérouges",
+      "minutes": 45,
+      "mode": "train to Meximieux-Pérouges, then a 20-minute walk",
+      "why": "Walled medieval village; eat the sugar galette"
+    },
+    {
+      "name": "Vienne",
+      "minutes": 20,
+      "mode": "TER train",
+      "why": "Roman temple and theatre; jazz festival in early July"
+    },
+    {
+      "name": "Beaujolais villages",
+      "minutes": 45,
+      "mode": "car or wine tour (trains reach Villefranche-sur-Saône)",
+      "why": "Golden-stone villages and wine tastings"
+    },
+    {
+      "name": "Grenoble",
+      "minutes": 85,
+      "mode": "TER train",
+      "why": "Cable car to the Bastille fort, gateway to the Alps"
+    },
+    {
+      "name": "Geneva",
+      "minutes": 120,
+      "mode": "train",
+      "why": "Lake Geneva and the old town (bring your passport; Swiss prices)"
+    },
+    {
+      "name": "Avignon",
+      "minutes": 65,
+      "mode": "TGV",
+      "why": "Papal palace and the famous bridge"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "paris",
+    "geneva",
+    "marseille",
+    "aix-en-provence",
+    "nice",
+    "turin",
+    "milan",
+    "montpellier",
+    "strasbourg"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Quenelles de brochet (pike dumplings in crayfish sauce)",
+      "Saucisson brioché and rosette de Lyon",
+      "Salade lyonnaise (bacon, croutons, poached egg)",
+      "Cervelle de canut (herbed fresh cheese)",
+      "Tarte aux pralines roses",
+      "Saint-Marcellin cheese",
+      "A 'pot' (46 cl bottle) of Beaujolais or Côtes du Rhône in a bouchon"
+    ],
+    "cheap_eats": [
+      "Weekday lunch menus ('formule midi') in bouchons",
+      "Guillotière for Asian, North African and kebab spots",
+      "CROUS student restaurants (EUR 1 meals with an Izly account)",
+      "Market snacks at Croix-Rousse or Quai Saint-Antoine",
+      "French tacos, the grilled wrap that started in the Lyon suburbs"
+    ],
+    "coffee": [
+      "Specialty roasters on the Croix-Rousse slopes and the Presqu'île",
+      "Terraces on Place des Terreaux and Place des Jacobins"
+    ],
+    "markets": [
+      "Marché Saint-Antoine (Saône quay, mornings except Monday)",
+      "Marché de la Croix-Rousse (boulevard market, mornings except Monday)",
+      "Les Halles de Lyon Paul Bocuse (covered)",
+      "Booksellers on Quai de la Pêcherie"
+    ],
+    "typical_prices": {
+      "coffee": 2,
+      "beer": 6.5,
+      "cheap_meal": 12,
+      "sit_down_meal": 27,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Croix-Rousse slopes (Les Pentes)",
+        "vibe": "Student bars, craft beer and small live venues"
+      },
+      {
+        "name": "Vieux Lyon (Saint-Jean)",
+        "vibe": "Pubs popular with international students"
+      },
+      {
+        "name": "Rhône riverbanks",
+        "vibe": "Boat bars and boat clubs moored along the quay"
+      },
+      {
+        "name": "Guillotière",
+        "vibe": "Cheap, loud student bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Le Sucre",
+        "type": "club",
+        "note": "Rooftop club and concert space on top of La Sucrière in Confluence; electronic nights and gigs"
+      },
+      {
+        "name": "Le Transbordeur",
+        "type": "concert hall",
+        "note": "Lyon's main rock and rap venue, in a former water plant in Villeurbanne"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Ninkasi Gerland, listed in older guides, closed in 2023.",
+    "typical_hours": "Bars to about 1am, late-licence bars to 4am; clubs to 5am or later.",
+    "dress_code_note": "Casual in bars; clubs want smart-casual and may turn away sportswear.",
+    "student_nights": "Thursday is the big student night; bars on the Croix-Rousse slopes and in Guillotière run happy hours from about 6 to 9pm."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Use is a criminal offence; police usually issue a EUR 200 fixed fine on the spot (EUR 150 if paid within 15 days, EUR 450 if late).",
+    "verification": "verified",
+    "source": "https://www.justice.fr/fiche/risque-on-usage-drogues"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Riverbank picnics with a drink are normal, but local orders ban street drinking and late takeaway alcohol sales in parts of the center, mostly at night and in summer (posted locally).",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Quais du Polar crime-fiction festival"
+    ],
+    "May": [
+      "Nuits Sonores electronic music festival (mid-May)"
+    ],
+    "Jun": [
+      "Nuits de Fourvière in the Roman theatres (June and July)",
+      "Fête de la Musique (21 June)"
+    ],
+    "Jul": [
+      "Nuits de Fourvière continues",
+      "Bastille Day fireworks from Fourvière (14 July)"
+    ],
+    "Sep": [
+      "Lyon Biennale opens (contemporary art in even years, dance in odd years)",
+      "European Heritage Days"
+    ],
+    "Oct": [
+      "Festival Lumière film festival"
+    ],
+    "Nov": [
+      "Beaujolais Nouveau release (third Thursday)"
+    ],
+    "Dec": [
+      "Fête des Lumières (5-8 December 2026): free light installations across the city"
+    ]
+  },
+  "events_verification": "Fête des Lumières 2026 dates verified; the rest knowledge (recurring; confirm yearly dates)",
+  "events_sources": [
+    "https://www.lyon.fr/node/952681"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Apr",
+      "Nov",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot and sticky; many bouchons and small shops close for part of August"
+      },
+      {
+        "month": "Dec",
+        "why": "Fête des Lumières weekend (5-8 December 2026) sells out hotels months ahead and packs the center"
+      }
+    ],
+    "weather_summary": "Hot summers, cold and often foggy winters, pleasant spring and fall."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      50
+    ],
+    "budget_hotel": [
+      70,
+      130
+    ],
+    "mid_hotel": [
+      120,
+      220
+    ],
+    "daily_budget": 58,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in 2026: hostels and 1-star EUR 0.88, 2-star EUR 1.10, 3-star EUR 1.87, 4-star EUR 2.86; unclassified rentals 5.5% of the nightly price per person, capped at EUR 5.39. Under-18s are exempt.",
+      "verification": "verified",
+      "source": "https://emetexpertise.fr/observatoire/taxe-de-sejour/commune/69123-lyon"
+    }
+  },
+  "safety": {
+    "overall": "Safe for a big city; pickpocketing in stations and on the metro is the main risk.",
+    "pickpocket_hotspots": [
+      "Part-Dieu station and shopping mall",
+      "Metro lines A and D",
+      "Place Bellecour and Rue de la République",
+      "Vieux Lyon and the Fourvière funicular",
+      "Fête des Lumières crowds"
+    ],
+    "scams": [
+      "Clipboard petition signers at Part-Dieu and Bellecour",
+      "Unlicensed taxi touts at Part-Dieu and the airport",
+      "Shell games on the main shopping streets",
+      "Street sellers of cigarettes: buying is illegal"
+    ],
+    "areas_caution_night": [
+      "Place Gabriel-Péri (Guillotière metro) late at night",
+      "Around Part-Dieu and Perrache stations after midnight"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards nearly everywhere; a little cash helps at markets.",
+    "tap_water": "Safe; drinking fountains in parks and squares.",
+    "plug": "Type C/E",
+    "closures": "Confluences closes Mondays and the Beaux-Arts on Tuesdays; many bouchons close Sundays and for part of August.",
+    "lgbtq": "Friendly; bars cluster on the lower Croix-Rousse slopes near Terreaux, and Pride is in June.",
+    "accessibility": "Trams are step-free and most metro stations have lifts; Vieux Lyon is cobbled and Fourvière and Croix-Rousse are steep, but funiculars and metro C climb them."
+  },
+  "etiquette": [
+    "Say 'Bonjour' when entering a shop or bouchon",
+    "Bouchon food is heavy and set: do not ask for substitutions",
+    "Keep quiet in the traboules; they are residents' hallways",
+    "Kitchens close between lunch (12-2) and dinner (from 7:30pm); eat on local time"
+  ],
+  "rules_and_fines_2026": [
+    "Validate your ticket or bank card on every boarding, including transfers; inspectors fine on the spot",
+    "Buying a Rhônexpress ticket on board adds EUR 4",
+    "Villeurbanne: helmet compulsory on e-scooters from September 2026, EUR 150 fine",
+    "Cannabis use brings a EUR 200 on-the-spot fine",
+    "Smoking is banned in parks and at bus and tram shelters across France since 29 June 2025"
+  ],
+  "whats_new_2026": [
+    "TCL renumbered its bus network on 31 August 2026; older maps are out of date",
+    "TCL fares rose on 1 September 2026: 10-trip carnet EUR 20.50, youth monthly pass EUR 26",
+    "Tourist tax rose 10% on 1 January 2026",
+    "CROUS EUR 1 meals opened to all students with an Izly account in September 2026",
+    "Metro D has evening works on Mondays and Tuesdays from 14 September to 22 December 2026, with replacement buses from about 9:30pm",
+    "Fête des Lumières runs 5-8 December 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "food",
+      "history",
+      "nightlife",
+      "student-city",
+      "festivals",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "notes": "Boost early December for the Fête des Lumières but warn about hotel prices; penalize August closures. Two hours from Paris by TGV, so it pairs well with Paris or the Alps."
+  },
+  "sources": [
+    {
+      "label": "Rhônexpress fares",
+      "url": "https://rhonexpress.fr/en_GB/all-our-prices",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Rhônexpress timetable and stops",
+      "url": "https://rhonexpress.fr/en_GB/timetable",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Lyon airport: getting to the city center",
+      "url": "https://www.lyonaeroports.com/en/lyon-airport-to-city-center-transport",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "TCL fares 2026 (unofficial summary of the TCL grid)",
+      "url": "https://lyon-mobilite.fr/tarifs-de-transport",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Le Bonbon: what changed in Lyon in September 2026",
+      "url": "https://lebonbon.fr/lyon/news/tcl-commerces-ecole-urbanisme-changements-rentree-septembre-2026-lyon/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "TCL fares 2025-2026 (Economie Matin)",
+      "url": "https://www.economiematin.fr/?p=201027",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Lyon tourist tax 2026 (from government open data)",
+      "url": "https://emetexpertise.fr/observatoire/taxe-de-sejour/commune/69123-lyon",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Musée des Confluences prices",
+      "url": "https://museedesconfluences.fr/en/plan-my-visit/prices-and-tickets",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Lyon: Fête des Lumières 2026",
+      "url": "https://www.lyon.fr/node/952681",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Justice.fr: penalties for drug use",
+      "url": "https://www.justice.fr/fiche/risque-on-usage-drogues",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Paris: national smoking ban in public places",
+      "url": "https://www.paris.fr/pages/interdiction-de-fumer-dans-les-lieux-publics-tout-ce-qui-change-cet-ete-31740",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "TCL fares against tcl.fr (the official site blocked access; prices come from an unofficial summary and local press)",
+      "Bank-card daily cap on TCL (EUR 7.10 per search results; not opened)",
+      "Ticket zone and fare for the C200 airport bus",
+      "That the 2026 tourist tax rates are a 10% rise on 2025 (press article not opened; the rates themselves are verified)",
+      "Airport taxi fare",
+      "Geneva to Lyon train fares",
+      "Musée des Beaux-Arts and Institut Lumière prices",
+      "Night bus lines after the 2026 renumbering",
+      "Street-drinking by-laws",
+      "venue list",
+      "Recurring event dates for 2027"
+    ]
+  }
+}
