@@ -1,0 +1,584 @@
+{
+  "id": "reykjavik",
+  "name": "Reykjavík",
+  "country_code": "IS",
+  "region": "Northern Europe",
+  "lat": 64.1466,
+  "lng": -21.9426,
+  "timezone": "Atlantic/Reykjavik",
+  "currency": "ISK",
+  "languages": [
+    "Icelandic",
+    "English spoken almost universally"
+  ],
+  "tagline": "The world's northernmost capital: geothermal pools on every corner, volcanoes an hour away and some of Europe's highest prices.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Iceland (Háskóli Íslands)",
+      "Reykjavík University",
+      "SIT Iceland (climate change and the Arctic)",
+      "Iceland University of the Arts"
+    ],
+    "note": "Small numbers of US students, mostly in renewable energy, geology, climate and Nordic studies. Most visitors use Reykjavík as a base for road trips and tours rather than staying in the city."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "KEF",
+        "name": "Keflavík International (all international flights)",
+        "km_to_center": 50
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "No railway. BSÍ bus terminal serves the Flybus and tour buses; Strætó regional buses leave from Mjódd and Hlemmur for the countryside. Domestic flights use Reykjavík City Airport (RKV), near the center."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "KEF",
+      "mode": "bus",
+      "route": "Flybus (Icelandia)",
+      "to": "BSÍ bus terminal (hotel drop-off by shuttle for extra)",
+      "minutes": 45,
+      "price": 3999,
+      "currency": "ISK",
+      "notes": "ISK 3,999 to BSÍ, ISK 5,299 with hotel drop-off; youth 6-15 half price; discount for return bookings. Timed to every arriving flight. Card, Apple Pay and Google Pay; cash in krónur only at the airport counter. The airportdirect.is address now redirects to Flybus. Journey time about 45 minutes (background knowledge).",
+      "verification": "verified",
+      "sources": [
+        "https://flybus.is/plan-your-trip/prices/",
+        "https://flybus.is/"
+      ]
+    },
+    {
+      "from_iata": "KEF",
+      "mode": "bus",
+      "route": "Strætó regional route 55",
+      "to": "Reykjavík (BSÍ on some trips; Fjörður in Hafnarfjörður on weekends)",
+      "minutes": null,
+      "price": 2400,
+      "currency": "ISK",
+      "notes": "The cheapest option: ISK 2,400 to Reykjavík or Garðabær (ISK 1,800 to Hafnarfjörður), half price for 12-17 and 67+. Pay on board by card or cash; no advance booking. Leave from the Strætó stop at the outer bus parking on the arrivals side. Infrequent; check the timetable.",
+      "verification": "verified",
+      "source": "https://beta.straeto.is/en/route-planner/to-and-from-kef-airport"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The center (101) is compact and walkable. Strætó yellow buses cover the capital area; there is no metro or tram. Most sights outside the city need a tour or rental car.",
+    "tickets": [
+      {
+        "name": "Single fare, capital area (adult)",
+        "price": 690,
+        "currency": "ISK",
+        "notes": "Tap a contactless card or phone, use the Klapp app or a Klapp card. Fares cap automatically at 3 rides a day and 9 a week on the same card or app. Youths 12-17 half price; night bus same fare.",
+        "verification": "verified",
+        "sources": [
+          "https://beta.straeto.is/en/fares/pricing",
+          "https://beta.straeto.is/en/fares/capping"
+        ]
+      },
+      {
+        "name": "30-day pass, students 18+",
+        "price": 6000,
+        "currency": "ISK",
+        "notes": "Half the adult 30-day price of ISK 12,000. A 10-ride Klapp ten costs ISK 6,900.",
+        "verification": "verified",
+        "source": "https://beta.straeto.is/en/fares/pricing"
+      }
+    ],
+    "passes": [
+      "Daily and weekly fare caps on contactless (3 and 9 rides)",
+      "30-day pass ISK 12,000 (students ISK 6,000)",
+      "Reykjavík City Card: buses, pools and museums for 24-72 hours"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Klapp (Strætó tickets)",
+      "Strætó (journey planner)",
+      "Hopp (taxis and e-scooters)",
+      "SafeTravel and Vegagerðin / umferdin.is (road conditions)",
+      "Veður (Met Office weather and aurora forecast)"
+    ],
+    "rideshare": [
+      "Hopp (books licensed taxis)",
+      "Hreyfill and BSR taxi apps"
+    ],
+    "bikes_scooters": "Hopp and other e-scooters are everywhere in the capital area; there is no public city bike scheme. Wind and ice make winter riding tricky.",
+    "night_transport": "Buses stop around midnight; limited night buses run on weekend nights. Taxis are expensive, with long queues downtown after 3am."
+  },
+  "neighborhoods": [
+    {
+      "name": "Miðborg (101, downtown)",
+      "vibe": "Laugavegur shopping street, bars, Hallgrímskirkja and the harbor",
+      "stay_here_if": "You want everything walkable and the nightlife on your doorstep"
+    },
+    {
+      "name": "Vesturbær",
+      "vibe": "Residential west side near the university and Vesturbæjarlaug pool",
+      "stay_here_if": "You want calm, local and student-friendly"
+    },
+    {
+      "name": "Hlíðar / Hlemmur",
+      "vibe": "Around the Hlemmur food hall and bus hub, slightly cheaper",
+      "stay_here_if": "You want good bus links on a budget"
+    },
+    {
+      "name": "Laugardalur",
+      "vibe": "Big park, Laugardalslaug pool, campsite and hostels",
+      "stay_here_if": "You want the cheapest beds and space"
+    },
+    {
+      "name": "Grandi (Old Harbour)",
+      "vibe": "Converted fish warehouses, food hall, museums, whale-watching boats",
+      "stay_here_if": "You want harbor views and tour departures"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Hallgrímskirkja",
+      "category": "landmark",
+      "why": "The basalt-column church; the tower gives the best city view",
+      "price_note": "Church free; tower lift paid",
+      "booking": "none"
+    },
+    {
+      "name": "Harpa concert hall",
+      "category": "landmark",
+      "why": "Glass honeycomb facade on the harbor",
+      "price_note": "Free to enter the foyers",
+      "booking": "none"
+    },
+    {
+      "name": "Golden Circle (Þingvellir, Geysir, Gullfoss)",
+      "category": "outdoors",
+      "why": "Rift valley between two tectonic plates, an erupting geyser and a huge waterfall in one loop",
+      "price_note": "The sights are free; parking fees at Þingvellir and tour or car hire are the cost",
+      "booking": "recommended",
+      "student_tip": "Splitting a rental car between four is usually cheaper than four bus-tour tickets"
+    },
+    {
+      "name": "Blue Lagoon",
+      "category": "experience",
+      "why": "Milky-blue geothermal spa in a lava field near the airport",
+      "price_note": "Comfort from about ISK 11,990 with dynamic pricing; Premium from about ISK 14,990. Pre-booked time slot required.",
+      "booking": "required",
+      "student_tip": "Go straight from or to the airport (Flybus connects). It sits in the Reykjanes volcanic zone and closes during eruptions, so check status the day before.",
+      "verification": "verified",
+      "sources": [
+        "https://guidetoiceland.is/best-of-iceland/blue-lagoon-vs-sky-lagoon",
+        "https://icelandia.com/inspiration/iceland-volcano-eruption-latest-updates"
+      ]
+    },
+    {
+      "name": "Sky Lagoon",
+      "category": "experience",
+      "why": "Infinity-edge geothermal lagoon 13 minutes from downtown, with a seven-step sauna ritual",
+      "price_note": "From about ISK 14,990 (Saman pass); minimum age 12",
+      "booking": "required",
+      "verification": "verified",
+      "source": "https://guidetoiceland.is/best-of-iceland/blue-lagoon-vs-sky-lagoon"
+    },
+    {
+      "name": "City swimming pools (Sundhöllin, Vesturbæjarlaug, Laugardalslaug)",
+      "category": "culture",
+      "why": "Hot tubs are Iceland's social life; the cheapest geothermal soak there is",
+      "price_note": "Adult single ISK 1,500 since 5 May 2026; towel and swimsuit rental extra",
+      "booking": "none",
+      "student_tip": "A 10-visit pass (ISK 7,000) halves the cost if you swim often",
+      "verification": "verified",
+      "source": "https://reykjavik.is/en/swimming-pools/fees"
+    },
+    {
+      "name": "Perlan",
+      "category": "museum",
+      "why": "Glacier and volcano exhibits, an ice cave and a 360° viewing deck",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "National Museum of Iceland",
+      "category": "museum",
+      "why": "From Viking settlement to today",
+      "price_note": "Paid; student discount",
+      "booking": "none"
+    },
+    {
+      "name": "Sun Voyager and the harbor walk",
+      "category": "viewpoint",
+      "why": "Steel Viking-ship sculpture facing Mount Esja; sunsets and aurora on clear nights",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Whale watching and puffin tours",
+      "category": "outdoors",
+      "why": "Boats from the Old Harbour; puffins nest on nearby islands in summer",
+      "price_note": "Paid tours",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "Harpa foyers and the harbor walk to the Sun Voyager",
+    "Grótta lighthouse at sunset or for aurora on dark nights",
+    "Nauthólsvík geothermal beach (small fee in winter)",
+    "Tjörnin pond and City Hall's 3D map of Iceland",
+    "Hiking Mount Esja (bus to the trailhead)",
+    "City pools at ISK 1,500"
+  ],
+  "student_discounts": [
+    "Strætó 30-day student pass ISK 6,000",
+    "Museums give student prices with ISIC or university ID",
+    "Bar happy hours (roughly 4pm to 7pm) halve drink prices"
+  ],
+  "hidden_gems": [
+    "Reykjadalur hot river hike near Hveragerði",
+    "Viðey island ferry from Skarfabakki",
+    "Hlemmur Mathöll food hall in the old bus station",
+    "Seltjarnarnes foot bath (Kvika) by the sea",
+    "Elliðaárdalur valley with salmon river and waterfalls inside the city"
+  ],
+  "day_trips": [
+    {
+      "name": "Golden Circle",
+      "minutes": 45,
+      "mode": "car or tour (Þingvellir is first; the full loop takes most of a day)",
+      "why": "Þingvellir rift, Geysir/Strokkur and Gullfoss"
+    },
+    {
+      "name": "South Coast (Seljalandsfoss, Skógafoss, Vík)",
+      "minutes": 150,
+      "mode": "car or tour",
+      "why": "Waterfalls you can walk behind, black-sand beaches (beware sneaker waves at Reynisfjara)"
+    },
+    {
+      "name": "Reykjanes Peninsula and Blue Lagoon",
+      "minutes": 50,
+      "mode": "car, Flybus or tour",
+      "why": "Lava fields, geothermal areas and recent eruption sites (check closures)"
+    },
+    {
+      "name": "Snæfellsnes Peninsula",
+      "minutes": 120,
+      "mode": "car or tour",
+      "why": "Kirkjufell mountain and a glacier-capped volcano"
+    },
+    {
+      "name": "Reykjadalur hot river",
+      "minutes": 45,
+      "mode": "car or Strætó bus 51 to Hveragerði",
+      "why": "Hike up a steaming valley and bathe in a warm river"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "oslo",
+    "bergen",
+    "copenhagen",
+    "tromso",
+    "stockholm"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pylsur (Icelandic hot dog with everything, 'eina með öllu')",
+      "Plokkfiskur (fish and potato stew)",
+      "Kjötsúpa (lamb soup)",
+      "Skyr",
+      "Rúgbrauð (geothermal rye bread)",
+      "Fermented shark (hákarl) with Brennivín, once"
+    ],
+    "cheap_eats": [
+      "Bæjarins Beztu hot dog stand",
+      "Bónus and Krónan supermarkets",
+      "Hlemmur and Grandi food halls",
+      "Lunch soup deals with free refills"
+    ],
+    "coffee": [
+      "Reykjavík Roasters",
+      "Kaffitár",
+      "Te & Kaffi"
+    ],
+    "markets": [
+      "Kolaportið flea market (weekends, harbor)",
+      "Hlemmur Mathöll",
+      "Grandi Mathöll"
+    ],
+    "typical_prices": {
+      "coffee": 750,
+      "beer": 1800,
+      "cheap_meal": 3000,
+      "sit_down_meal": 7500,
+      "currency": "ISK",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Laugavegur and Bankastræti",
+        "vibe": "The main bar crawl (the 'rúntur'), busiest after midnight on Friday and Saturday"
+      },
+      {
+        "name": "Austurstræti / Ingólfstorg",
+        "vibe": "Late clubs and crowds at closing time"
+      },
+      {
+        "name": "Grandi",
+        "vibe": "Breweries and food halls, earlier evenings"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Kaffibarinn",
+        "type": "bar",
+        "note": "Café by day, DJ bar by night in a small red house on Bergstaðastræti since 1993"
+      },
+      {
+        "name": "Prikið",
+        "type": "café-bar",
+        "note": "Reykjavík's oldest café (1951) on Bankastræti; hip-hop nights, open to 03:00 on Friday and Saturday"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Weekend bars stay open until about 03:00-04:30; things start late, rarely before 23:00.",
+    "dress_code_note": "Casual but warm; doors may check ID because the drinking age is 20.",
+    "student_nights": "Happy hours (roughly 4pm to 7pm) are how students afford drinks; buy at duty free on arrival and pre-drink. Use an app that lists current happy hours."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "20",
+    "public_drinking": "Drinking in public is not illegal in itself, but police can intervene with drunk or disorderly behaviour. Takeaway alcohol over 2.25% is sold only at Vínbúðin (closed Sundays) and duty free at Keflavík; private online shops operate in a disputed legal gray area.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Þorrablót midwinter feasts (late January to February)"
+    ],
+    "Feb": [
+      "Winter Lights Festival",
+      "Food and Fun festival"
+    ],
+    "Jun": [
+      "Icelandic National Day (17 June)",
+      "Secret Solstice festival"
+    ],
+    "Aug": [
+      "Reykjavík Pride",
+      "Culture Night (Menningarnótt) and the Reykjavík Marathon"
+    ],
+    "Oct": [
+      "Imagine Peace Tower lit (9 October)"
+    ],
+    "Nov": [
+      "Iceland Airwaves music festival"
+    ],
+    "Dec": [
+      "New Year's Eve bonfires and city-wide fireworks"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "May",
+      "Oct",
+      "Feb",
+      "Mar"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec-Jan",
+        "why": "Four to five hours of daylight, storms that close roads, icy pavements; good for aurora but plan flexible days"
+      },
+      {
+        "month": "Jul",
+        "why": "Peak prices and crowds at Golden Circle and South Coast sights"
+      }
+    ],
+    "weather_summary": "Cool and windy all year: mild winters for the latitude but frequent storms; cool summers with nearly 24-hour daylight in June. Northern lights from about September to April."
+  },
+  "costs": {
+    "hostel_bed": [
+      6000,
+      12000
+    ],
+    "budget_hotel": [
+      20000,
+      35000
+    ],
+    "mid_hotel": [
+      35000,
+      55000
+    ],
+    "daily_budget": 16000,
+    "currency": "ISK",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "ISK 800 per night per room or unit at hotels, guesthouses and hostels (ISK 400 at campsites); a national lodging tax charged per unit sold, not per person.",
+      "verification": "verified",
+      "source": "https://www.skatturinn.is/english/companies/tax-issues/lodging-tax"
+    }
+  },
+  "safety": {
+    "overall": "One of the safest cities in the world for crime; nature and weather are the real risks.",
+    "pickpocket_hotspots": [
+      "Laugavegur and bars at closing time",
+      "Keflavík airport and the BSÍ terminal",
+      "Tour pickup points"
+    ],
+    "scams": [
+      "Overpriced unofficial aurora tours that run in cloudy weather; good operators offer a free rebooking if you see nothing",
+      "Dynamic-priced lagoon and tour tickets resold at a markup; book direct"
+    ],
+    "areas_caution_night": [
+      "Austurstræti and Lækjartorg at bar closing time, when crowds and taxi queues get rowdy"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards for everything, even a hot dog; some places are card-only.",
+    "tap_water": "Safe and excellent; hot water smells of sulphur but the cold tap is pure.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming rules apply (Iceland is in the EEA).",
+    "closures": "Vínbúðin closes on Sundays; many tours run reduced schedules in winter.",
+    "lgbtq": "Among the most LGBTQ+-friendly places anywhere; Reykjavík Pride is a national celebration.",
+    "accessibility": "Downtown is compact; icy and windy sidewalks in winter, and many nature sites have rough paths."
+  },
+  "etiquette": [
+    "Shower naked and without a swimsuit before entering any pool; staff will send you back",
+    "Never walk on moss or drive off-road (heavy fines)",
+    "Don't stop on the road for photos or aurora; pull fully off at a parking area",
+    "Take off your shoes when entering homes"
+  ],
+  "rules_and_fines_2026": [
+    "Off-road driving is illegal and fined",
+    "Respect closures around Grindavík and eruption sites; crevasses can open and gas can build up",
+    "Do not stop or park along Reykjanesbraut (road 41) to watch eruptions",
+    "National lodging tax ISK 800 per unit per night"
+  ],
+  "whats_new_2026": [
+    "Reykjavík pool fees changed on 5 May 2026: adult single ISK 1,500, cheaper annual passes for residents",
+    "Strætó cuts some routes and frequencies from 1 December 2026, with reduced service 21 December to 5 January",
+    "Magma keeps accumulating under Svartsengi; no eruption since July-August 2025 and the IMO considers a new intrusion the most likely scenario",
+    "A district court ruled on 8 April 2026 that private online alcohol sales break the state monopoly"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "nature",
+      "hot-springs",
+      "northern-lights",
+      "volcanoes",
+      "road-trip"
+    ],
+    "budget_tier": 5,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Base for Golden Circle, South Coast and Reykjanes day trips; most of the cost is tours or car hire. Volcanic activity can close the Blue Lagoon and Reykjanes roads at short notice; keep a flexible day."
+  },
+  "sources": [
+    {
+      "label": "Flybus price list",
+      "url": "https://flybus.is/plan-your-trip/prices/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Flybus home page and booking",
+      "url": "https://flybus.is/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Strætó: to and from KEF airport (route 55)",
+      "url": "https://beta.straeto.is/en/route-planner/to-and-from-kef-airport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Strætó fares",
+      "url": "https://beta.straeto.is/en/fares/pricing",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Strætó fare capping",
+      "url": "https://beta.straeto.is/en/fares/capping",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Strætó service changes December 2026",
+      "url": "https://www.straeto.is/en/user-information/news/changes-to-straeto-bus-services",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Skatturinn: lodging tax",
+      "url": "https://www.skatturinn.is/english/companies/tax-issues/lodging-tax",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Reykjavík pool fees (from 5 May 2026)",
+      "url": "https://reykjavik.is/en/swimming-pools/fees",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Reykjavík: updated fee schedule news (April 2026)",
+      "url": "https://reykjavik.is/en/news/2026/updated-fee-schedule-swimming-pools-geothermal-beach-and-reykjavik-family-park-zoo",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Guide to Iceland: Blue Lagoon vs Sky Lagoon prices",
+      "url": "https://guidetoiceland.is/best-of-iceland/blue-lagoon-vs-sky-lagoon",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Icelandia: Reykjanes volcano status (2 November 2026)",
+      "url": "https://icelandia.com/inspiration/iceland-volcano-eruption-latest-updates",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Iceland Review: one year after the last eruption",
+      "url": "https://www.icelandreview.com/news/one-year-after-last-eruption-iceland-still-expects-more-volcanic-activity/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Nordic Alcohol: court rules online alcohol sales illegal",
+      "url": "https://www.nordicalcohol.org/post/icelandic-court-rules-online-alcohol-sales-illegal",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Kaffibarinn",
+      "url": "https://www.kaffibarinn.is/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Prikið",
+      "url": "https://prikid.is/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Flybus journey time",
+      "route 55 journey time",
+      "Hallgrímskirkja tower, Perlan and National Museum prices",
+      "Þingvellir parking fee",
+      "Blue Lagoon and Sky Lagoon prices on the operators' own sites (dynamic pricing)",
+      "volcanic status and Grindavík access on the day of travel",
+      "public drinking rules",
+      "venue list",
+      "event dates"
+    ]
+  }
+}

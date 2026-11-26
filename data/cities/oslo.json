@@ -1,0 +1,644 @@
+{
+  "id": "oslo",
+  "name": "Oslo",
+  "country_code": "NO",
+  "region": "Northern Europe",
+  "lat": 59.9139,
+  "lng": 10.7522,
+  "timezone": "Europe/Oslo",
+  "currency": "NOK",
+  "languages": [
+    "Norwegian",
+    "English widely spoken"
+  ],
+  "tagline": "A compact fjord capital with world-class free architecture, forest on the metro line and Europe's priciest beer.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Oslo (incl. the International Summer School)",
+      "BI Norwegian Business School",
+      "Oslo Metropolitan University (OsloMet)",
+      "Norwegian School of Economics partner programs"
+    ],
+    "note": "Smaller US study-abroad presence than the Mediterranean hubs, but strong in exchange programs, especially business, sustainability and Nordic studies. A semester over 90 days needs a UDI student residence permit."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "OSL",
+        "name": "Oslo Airport Gardermoen (main airport)",
+        "km_to_center": 50
+      },
+      {
+        "iata": "TRF",
+        "name": "Sandefjord Torp (some Ryanair, Wizz Air and charters)",
+        "km_to_center": 119
+      }
+    ],
+    "main_rail_stations": [
+      "Oslo S (Oslo Central: trains to Bergen, Trondheim, Stockholm and Gothenburg; Flytoget)",
+      "Nationaltheatret"
+    ],
+    "intercity_bus": "Oslo Bus Terminal (Oslo bussterminal) next to Oslo S: Vy Express, NOR-WAY Bussekspress and FlixBus to Gothenburg, Stockholm, Copenhagen and Norwegian cities"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "OSL",
+      "mode": "train",
+      "route": "Flytoget Airport Express",
+      "to": "Oslo S (continues to Nationaltheatret and beyond)",
+      "minutes": 19,
+      "price": 276,
+      "currency": "NOK",
+      "notes": "Every 10 minutes. Student, youth and senior tickets NOK 138 (students should carry proof). Ruter tickets and passes are not valid. Tap a contactless card at the gate or buy in the Flytoget app.",
+      "verification": "verified",
+      "sources": [
+        "https://flytoget.no/en/tickets/",
+        "https://flytoget.no/en/"
+      ]
+    },
+    {
+      "from_iata": "OSL",
+      "mode": "train",
+      "route": "Vy regional train (R10/RE10 and others)",
+      "to": "Oslo S",
+      "minutes": 23,
+      "price": null,
+      "currency": "NOK",
+      "notes": "The cheapest fast option: about 3-4 minutes slower than Flytoget and, Vy says, usually about half the price. Buy a Ruter ticket from zone 1 to Oslo lufthavn in the Ruter or Vy app before boarding. Travel blogs quote about NOK 124-134 for 2026; not confirmed on an official fare page.",
+      "verification": "verified",
+      "source": "https://www.vy.no/en/travelling-with-vy/to-and-from-airport/gardermoen"
+    },
+    {
+      "from_iata": "OSL",
+      "mode": "bus",
+      "route": "Flybussen FB1/FB3/FB5",
+      "to": "Oslo city centre, Majorstuen, Radiumhospitalet",
+      "minutes": 45,
+      "price": null,
+      "currency": "NOK",
+      "notes": "Every 20 minutes. A Ruter period ticket valid in all zones rides free; a zone-1 Ruter ticket gives a discount equal to one single ticket. Slower than the train (45-70 minutes with traffic).",
+      "verification": "verified",
+      "sources": [
+        "https://ruter.no/en/about-our-tickets/single-ticket.md",
+        "https://avinor.no/en/airport/oslo/info/public-transportation/"
+      ]
+    },
+    {
+      "from_iata": "TRF",
+      "mode": "bus",
+      "route": "Torp-Ekspressen",
+      "to": "Oslo Bus Terminal",
+      "minutes": 90,
+      "price": null,
+      "currency": "NOK",
+      "notes": "Timed to flights. The operator advertises adult web fares from NOK 289 and student web fares from NOK 242 when booked as a return; cheapest bought online the day before. Alternative: shuttle bus (NOK 55) to Torp station, then a Vy train to Oslo in about 1.5 hours. The terminal closes at night.",
+      "verification": "verified",
+      "sources": [
+        "https://www.torpekspressen.no/billetter-og-priser/",
+        "https://www.torp.no/en/transport/train"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Ruter runs metro (T-bane), trams, buses and island ferries on one zone system; the whole city center and most sights are in zone 1. The metro climbs straight into the forest (Holmenkollen, Frognerseteren, Sognsvann).",
+    "tickets": [
+      {
+        "name": "Single ticket, zone 1 (60 minutes, transfers allowed)",
+        "price": 46,
+        "currency": "NOK",
+        "notes": "Buy in the Ruter app or on a travel card before boarding; buying on a bus or boat adds NOK 20 and is cash only. No student or youth discount on singles. Also valid on Vy trains within the zone.",
+        "verification": "verified",
+        "sources": [
+          "https://ruter.no/billetter/enkeltbillett",
+          "https://ruter.no/en/about-our-tickets/single-ticket.md"
+        ]
+      },
+      {
+        "name": "30-day ticket, zone 1 (adult)",
+        "price": 495,
+        "currency": "NOK",
+        "notes": "Cut from NOK 655 on 1 November 2026. Full-time students under 30 with a Norwegian student card pay NOK 293; 18-19-year-olds NOK 199 for all zones.",
+        "verification": "verified",
+        "sources": [
+          "https://ruter.no/billetter/maanedskort",
+          "https://www.vy.no/en/news/billigere-ruter-manedskort-november"
+        ]
+      }
+    ],
+    "passes": [
+      "24-hour and 7-day Ruter tickets (zone 1 covers the center)",
+      "30-day ticket NOK 495 (NOK 293 for students with a Norwegian student card)",
+      "Oslo Pass (24/48/72 hours): transit including the airport, plus free entry to many museums"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Ruter (tickets, journey planner, city bikes, scooters)",
+      "Entur (national journey planner)",
+      "Vy (trains)",
+      "Flytoget",
+      "Oslo Bysykkel"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Oslo Taxi and Norgestaxi apps"
+    ],
+    "bikes_scooters": "Oslo Bysykkel city bikes (seasonal, roughly April to November) can be rented in the Ruter app. Rental e-scooters (Voi, Ryde and others) are capped in number and banned from late evening to early morning; scooter rules are enforced with fines.",
+    "night_transport": "Metro and trams run until about 00:30-01:00; night buses run on Friday and Saturday nights. Taxis and Uber otherwise."
+  },
+  "neighborhoods": [
+    {
+      "name": "Grünerløkka",
+      "vibe": "Former working-class district turned café, vintage and bar hub along the Akerselva river",
+      "stay_here_if": "You want the best student-priced nightlife and brunch"
+    },
+    {
+      "name": "Grønland / Tøyen",
+      "vibe": "Multicultural, cheapest food in town, close to the Munch and the botanical garden",
+      "stay_here_if": "You want budget eats and quick metro links"
+    },
+    {
+      "name": "Sentrum / Kvadraturen",
+      "vibe": "Karl Johans gate, Oslo S, the castle and Akershus Fortress",
+      "stay_here_if": "You have a short stay and want everything walkable"
+    },
+    {
+      "name": "Majorstuen / Frogner",
+      "vibe": "Elegant residential blocks near Vigeland Park, quieter evenings",
+      "stay_here_if": "You want calm, safe and well connected"
+    },
+    {
+      "name": "Bjørvika / Gamle Oslo",
+      "vibe": "New waterfront: Opera House, Munch, Deichman library, harbor baths",
+      "stay_here_if": "You want modern Oslo and the fjord on your doorstep"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Oslo Opera House",
+      "category": "landmark",
+      "why": "Walk up the sloping marble roof for harbor views",
+      "price_note": "Roof and foyer free; performances paid with cheap youth tickets",
+      "booking": "none",
+      "student_tip": "Sunset from the roof, then the free Deichman library next door"
+    },
+    {
+      "name": "MUNCH",
+      "category": "museum",
+      "why": "The Scream and the world's largest Munch collection in a 13-floor tower",
+      "price_note": "Adults NOK 220; under 25 NOK 100; under 18 free",
+      "booking": "recommended",
+      "student_tip": "Under-25 ticket is less than half price; open until 21:00 Wednesday to Saturday",
+      "verification": "verified",
+      "source": "https://www.munchmuseet.no/en/visit/"
+    },
+    {
+      "name": "National Museum (Nasjonalmuseet)",
+      "category": "museum",
+      "why": "Norway's art, design and architecture under one roof, including a version of The Scream",
+      "price_note": "Paid; reduced price for students and young people",
+      "booking": "recommended"
+    },
+    {
+      "name": "Vigeland Park (Frogner Park)",
+      "category": "outdoors",
+      "why": "Over 200 Gustav Vigeland sculptures in a huge park",
+      "price_note": "Free, open all hours",
+      "booking": "none"
+    },
+    {
+      "name": "Akershus Fortress",
+      "category": "history",
+      "why": "Medieval castle and fortress over the harbor",
+      "price_note": "Grounds free; castle interior paid",
+      "booking": "none"
+    },
+    {
+      "name": "Fram Museum (Bygdøy)",
+      "category": "museum",
+      "why": "Board the polar ship used by Nansen and Amundsen",
+      "price_note": "Adults NOK 180; open every day 10:00-17:00",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://frammuseum.no/visit/opening-hours-and-prices/"
+    },
+    {
+      "name": "Norsk Folkemuseum (Bygdøy)",
+      "category": "culture",
+      "why": "Open-air museum with a 13th-century stave church",
+      "price_note": "Paid; student discount",
+      "booking": "none",
+      "student_tip": "Take the seasonal ferry from City Hall pier or bus 30 to Bygdøy and combine with Fram and Kon-Tiki"
+    },
+    {
+      "name": "Holmenkollen Ski Jump and Ski Museum",
+      "category": "sports",
+      "why": "Iconic jump with a view over the whole fjord, 25 minutes by metro",
+      "price_note": "Paid for the museum and jump tower; walking around the arena is free",
+      "booking": "none"
+    },
+    {
+      "name": "Oslo City Hall (Rådhuset)",
+      "category": "landmark",
+      "why": "Murals and the hall where the Nobel Peace Prize is presented",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Mathallen and the Akerselva river walk",
+      "category": "food",
+      "why": "Food hall in Vulkan, then follow the river's waterfalls up through Grünerløkka",
+      "price_note": "Free entry",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Opera House roof and the Deichman Bjørvika library",
+    "Vigeland Park and Frogner Park",
+    "Metro line 5 to Sognsvann lake for a forest walk (zone 1 ticket)",
+    "Akershus Fortress grounds",
+    "Harbor swimming at Sørenga sjøbad in summer",
+    "City Hall murals"
+  ],
+  "student_discounts": [
+    "MUNCH under-25 ticket NOK 100",
+    "Flytoget student fare NOK 138",
+    "Most museums give a student price on ISIC or university ID",
+    "Ruter 30-day student ticket NOK 293 with a Norwegian student card (exchange students qualify once enrolled)"
+  ],
+  "hidden_gems": [
+    "Ekebergparken sculpture park and the view that inspired The Scream",
+    "Vippa street-food hall on the Vippetangen pier",
+    "Island-hopping on Ruter ferries (Hovedøya, Gressholmen) on a normal ticket",
+    "Damstredet and Telthusbakken wooden houses",
+    "Frognerseteren café at the top of metro line 1"
+  ],
+  "day_trips": [
+    {
+      "name": "Drøbak",
+      "minutes": 60,
+      "mode": "bus or summer boat",
+      "why": "Wooden fjord village and the Oscarsborg fortress"
+    },
+    {
+      "name": "Fredrikstad",
+      "minutes": 60,
+      "mode": "train",
+      "why": "Best-preserved fortified old town in Scandinavia"
+    },
+    {
+      "name": "Lillehammer",
+      "minutes": 130,
+      "mode": "train",
+      "why": "1994 Olympic town, Maihaugen open-air museum, winter skiing"
+    },
+    {
+      "name": "Nordmarka forest",
+      "minutes": 25,
+      "mode": "metro to Frognerseteren or Sognsvann",
+      "why": "Hiking, swimming lakes and cross-country skiing on the city's edge"
+    },
+    {
+      "name": "Tønsberg",
+      "minutes": 90,
+      "mode": "train",
+      "why": "Norway's oldest town and summer seaside"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "bergen",
+    "stockholm",
+    "copenhagen",
+    "tromso",
+    "helsinki",
+    "reykjavik"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Brown cheese (brunost) on waffles",
+      "Shrimp sandwich (rekesmørbrød)",
+      "Fiskesuppe (creamy fish soup)",
+      "Pølse i lompe (hot dog in a potato flatbread)",
+      "Skillingsbolle and cinnamon buns",
+      "Fårikål (mutton and cabbage, autumn)",
+      "Aquavit"
+    ],
+    "cheap_eats": [
+      "Grønland kebab, falafel and Pakistani/Turkish restaurants",
+      "Supermarket lunches (Rema 1000, Kiwi, Coop Extra)",
+      "7-Eleven and Narvesen pølse",
+      "Vippa and Oslo Street Food halls"
+    ],
+    "coffee": [
+      "Tim Wendelboe (Grünerløkka, world-famous roaster)",
+      "Fuglen (vintage design café)",
+      "Supreme Roastworks"
+    ],
+    "markets": [
+      "Mathallen Oslo",
+      "Vippa",
+      "Birkelunden Sunday flea market (Grünerløkka)"
+    ],
+    "typical_prices": {
+      "coffee": 45,
+      "beer": 110,
+      "cheap_meal": 180,
+      "sit_down_meal": 400,
+      "currency": "NOK",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Grünerløkka and Vulkan",
+        "vibe": "Bars, live music by the river, student crowd"
+      },
+      {
+        "name": "Youngstorget / Torggata",
+        "vibe": "Dense strip of bars, clubs and Kulturhuset"
+      },
+      {
+        "name": "Aker Brygge and Tjuvholmen",
+        "vibe": "Pricey waterfront bars and terraces"
+      },
+      {
+        "name": "Grønland",
+        "vibe": "Cheaper bars and late kebabs"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Blå",
+        "type": "club and live venue",
+        "note": "Jazz, hip-hop and club nights in an old riverside building on Brenneriveien since the late 1990s"
+      },
+      {
+        "name": "Jaeger",
+        "type": "club",
+        "note": "Small basement club on Grensen known for house and techno DJs; Monday club nights"
+      },
+      {
+        "name": "Kulturhuset",
+        "type": "bar",
+        "note": "Three-floor bar near Youngstorget with games rooms, cheap-ish drinks and events"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars until 01:00-03:00; clubs to 03:00. Spirits cannot be served after 03:00.",
+    "dress_code_note": "Casual is fine almost everywhere. Age limits are common: many bars and clubs set 20 or 23 at the door, so bring your passport.",
+    "student_nights": "Pre-drinking at home (vorspiel) is the norm because bar prices are high. Look for happy hours and student nights run by the student societies (Chateau Neuf, the student union house at Majorstuen)."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18 (20 for spirits)",
+    "public_drinking": "Drinking in public streets and squares is banned under the city's police regulations and can bring a fine, though a quiet beer in a park is often tolerated in summer. Supermarket beer sales stop at 20:00 on weekdays and 18:00 on Saturdays, none on Sundays; wine and spirits only from Vinmonopolet.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Holmenkollen ski events and winter festivals"
+    ],
+    "Mar": [
+      "Holmenkollen Ski Festival (World Cup ski jumping and cross-country)"
+    ],
+    "May": [
+      "17 May Constitution Day parades and russ graduate celebrations"
+    ],
+    "Jun": [
+      "Norwegian Wood and Piknik i Parken festivals",
+      "Oslo Pride (late June)"
+    ],
+    "Aug": [
+      "Øya Festival (one of Scandinavia's biggest music festivals)",
+      "Oslo Jazz Festival"
+    ],
+    "Dec": [
+      "Nobel Peace Prize ceremony (10 December)",
+      "Christmas markets (Spikersuppa ice rink, Norsk Folkemuseum)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "shoulder": [
+      "Apr",
+      "Sep",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Jan",
+        "why": "About six hours of daylight in December, cold and slushy; fine for Christmas markets and skiing but plan indoor days"
+      }
+    ],
+    "weather_summary": "Mild summers with very long days; cold, dark, snowy winters. Light all night around midsummer."
+  },
+  "costs": {
+    "hostel_bed": [
+      350,
+      600
+    ],
+    "budget_hotel": [
+      900,
+      1500
+    ],
+    "mid_hotel": [
+      1500,
+      2500
+    ],
+    "daily_budget": 1000,
+    "currency": "NOK",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Oslo as of this research. Oslo has not applied for Norway's new 3% municipal visitor levy; a separate cruise-passenger levy is planned from 2027.",
+      "verification": "verified",
+      "sources": [
+        "https://www.visitnorway.com/travel-trade/visitor-contribution-accommodation-tax/",
+        "https://kommunikasjon.ntb.no/pressemelding/19121605/tromso-kommune-far-innfore-besoksbidrag?publisherId=14943704"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; petty theft around the station and nightlife streets.",
+    "pickpocket_hotspots": [
+      "Oslo S and the bus terminal",
+      "Karl Johans gate",
+      "Crowded trams and metro at rush hour",
+      "Aker Brygge in summer"
+    ],
+    "scams": [
+      "Unlicensed taxis outside clubs at closing time; use an app or the official taxi rank",
+      "Fake charity petitions on Karl Johans gate"
+    ],
+    "areas_caution_night": [
+      "Around Oslo S, Brugata and the lower Akerselva at night, where drug dealing is visible"
+    ],
+    "emergency": "112 (police), 113 (ambulance), 110 (fire)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards everywhere; many places are cashless. Bus drivers only take cash for on-board tickets, so use the app instead.",
+    "tap_water": "Excellent; refill everywhere.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming rules apply; EU eSIMs work.",
+    "closures": "Shops close on Sundays except small grocery stores; museums often close on Mondays outside summer.",
+    "lgbtq": "Very friendly; Oslo Pride is a major event and same-sex marriage has been legal since 2009.",
+    "accessibility": "Metro and trams are mostly step-free; the center has hills and icy pavements in winter."
+  },
+  "etiquette": [
+    "Queue patiently and keep your voice down on public transport",
+    "Take your shoes off when entering someone's home",
+    "Be on time; Norwegians are punctual",
+    "Leave no trace in the forest; the right to roam (allemannsretten) comes with responsibilities"
+  ],
+  "rules_and_fines_2026": [
+    "Single ticket bought on board a bus or boat costs NOK 20 extra",
+    "Ticket inspectors fine fare dodgers on the spot",
+    "Rental e-scooters are banned at night and fines apply for riding drunk",
+    "Spirits cannot be served after 03:00 and shops stop selling beer at 20:00 (18:00 on Saturdays)"
+  ],
+  "whats_new_2026": [
+    "Ruter's adult 30-day zone 1 ticket cut from NOK 655 to NOK 495 on 1 November 2026",
+    "The Museum of the Viking Age on Bygdøy will not open until 2028 (announced 23 November 2026); see Viking finds at the Historical Museum meanwhile",
+    "Norway's municipal visitor levy law took effect on 1 July 2026; Oslo has not adopted an overnight levy"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "architecture",
+      "museums",
+      "outdoors",
+      "fjords",
+      "design"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Expensive; favor May-August for daylight. Good gateway for the Oslo-Bergen railway and night trains north; pair with Bergen."
+  },
+  "sources": [
+    {
+      "label": "Flytoget tickets and fares",
+      "url": "https://flytoget.no/en/tickets/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Flytoget frequency and travel time",
+      "url": "https://flytoget.no/en/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Vy: Oslo Airport to the city centre",
+      "url": "https://www.vy.no/en/travelling-with-vy/to-and-from-airport/gardermoen",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Avinor: public transport to Oslo Airport",
+      "url": "https://avinor.no/en/airport/oslo/info/public-transportation/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ruter single ticket prices",
+      "url": "https://ruter.no/billetter/enkeltbillett",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ruter single ticket rules (English)",
+      "url": "https://ruter.no/en/about-our-tickets/single-ticket.md",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ruter period ticket prices",
+      "url": "https://ruter.no/billetter/maanedskort",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Vy: Ruter 30-day ticket cheaper from 1 November",
+      "url": "https://www.vy.no/en/news/billigere-ruter-manedskort-november",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Torp-Ekspressen fares",
+      "url": "https://www.torpekspressen.no/billetter-og-priser/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Torp airport train shuttle",
+      "url": "https://www.torp.no/en/transport/train",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MUNCH admission",
+      "url": "https://www.munchmuseet.no/en/visit/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Fram Museum hours and prices",
+      "url": "https://frammuseum.no/visit/opening-hours-and-prices/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Museum of the Viking Age opening postponed to 2028",
+      "url": "https://www.khm.uio.no/english/visit-us/viking-ship-museum/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Norway: visitor contribution status",
+      "url": "https://www.visitnorway.com/travel-trade/visitor-contribution-accommodation-tax/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Government approves first visitor levy plans (NTB)",
+      "url": "https://kommunikasjon.ntb.no/pressemelding/19121605/tromso-kommune-far-innfore-besoksbidrag?publisherId=14943704",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Jaeger programme",
+      "url": "https://jaegeroslo.no/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Songkick: upcoming Blå concerts",
+      "url": "https://www.songkick.com/venues/32625-bla",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Kulturhuset i Oslo",
+      "url": "https://www.kulturhusetioslo.no/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Vy regional train fare from the airport (blogs say NOK 124-134)",
+      "Flybussen fare",
+      "Torp-Ekspressen one-way fare (operator lists return-based web fares)",
+      "National Museum and Folkemuseum prices",
+      "Oslo Pass prices",
+      "e-scooter night-ban hours",
+      "03:00 serving limit for spirits",
+      "public drinking rules",
+      "venue list",
+      "event dates"
+    ]
+  }
+}

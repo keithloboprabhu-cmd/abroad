@@ -1,0 +1,76 @@
+{
+  "code": "NO",
+  "name": "Norway",
+  "schengen": true,
+  "eu": false,
+  "currency": "NOK (Norwegian krone)",
+  "languages": [
+    "Norwegian (Bokmål and Nynorsk written forms)",
+    "Sámi languages in the north",
+    "English spoken almost universally"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Norway is not in the EU but is a full Schengen member, so days in Norway count toward the same 90-in-180-day limit as the rest of the Schengen area. The Norwegian Directorate of Immigration (UDI) says US citizens can visit without a visa for up to 90 days in any 180-day period, need a passport valid at least three months beyond the day they plan to leave Norway, and must be able to show they can pay for the stay (cash, a credit card, or prepaid lodging and transport) and travel home. A semester of study longer than 90 days needs a UDI student residence permit arranged before arrival.",
+    "cost": "No fee",
+    "verification": "verified",
+    "sources": [
+      "https://www.udi.no/en/want-to-apply/visit-and-holiday/to-visit-norway-without-a-visa/?c=usa"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed on the UDI page: the EU Entry/Exit System (EES) biometric registration applies at Norwegian external borders (Oslo Gardermoen and other airports with non-Schengen flights) as elsewhere in Schengen; ETIAS is not running yet. The student residence permit requirement for stays over 90 days is general knowledge of Schengen national rules.",
+  "drinking_age": "18 for beer, wine, cider and anything under 22% ABV; 20 for spirits and anything 22% ABV or stronger. The same limits apply in shops, bars and restaurants.",
+  "alcohol_retail": "Supermarkets may only sell drinks up to 4.7% ABV (beer, cider, ready-mixed drinks), and only from 09:00 to 20:00 on weekdays and 09:00 to 18:00 on Saturdays; municipalities can set earlier cut-offs, and there are no sales on Sundays or public holidays. Wine, strong beer and spirits are sold only at the state monopoly Vinmonopolet, usually open 10:00-18:00 on weekdays and 10:00-16:00 on Saturdays, closed on Sundays, public holidays, Christmas Eve, 1 May and 17 May. Staff ask anyone who looks under 25 for ID; a passport works. Alcohol is heavily taxed, so a pint in a bar is one of the most expensive in Europe; buying your allowance at the arrivals duty-free shop is the standard local trick.",
+  "alcohol_retail_sources": [
+    "https://www.vinmonopolet.no/english/buying-alcohol-in-norway"
+  ],
+  "cannabis": {
+    "status": "illegal (small personal amounts usually fined)",
+    "summary": "Cannabis is illegal for recreational use. Possessing up to about 15 g counts as a personal-use amount and first offences usually end in a fine, which is a criminal-category fine that appears on your police record and can matter for future visa or job applications; larger amounts bring prison terms. Young first-time offenders are often offered supervised drug testing instead of prosecution. Since 2022 prosecutors' guidelines say people with a drug addiction should not be punished for small personal amounts, but this does not make cannabis legal for anyone else. A 2021 bill to decriminalise personal use was voted down and no later reform has passed. Medical cannabis is available only to a very small number of patients by prescription.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Norway",
+      "https://sciencenorway.no/addiction-cannabis-crime/no-decriminalisation-of-drugs-in-norway-yet-being-caught-with-a-joint-can-still-have-major-consequences/2054646"
+    ]
+  },
+  "cannabis_note": "Penalty structure and the 15 g personal-use amount come from Wikipedia (edited September 2026, latest dated material 2023) and a 2022 sciencenorway.no article. No 2024-2026 change was found. Fine amounts vary and are not stated here.",
+  "emergency": {
+    "general": "112",
+    "police": "112",
+    "ambulance": "113",
+    "fire": "110",
+    "non_emergency_police": "02800",
+    "medical_helpline": "116 117 (legevakt, out-of-hours doctor)"
+  },
+  "emergency_note": "112 (police), 113 (ambulance) and 110 (fire) are the long-standing Norwegian numbers; 112 also connects from any phone. Background knowledge.",
+  "plugs": "Type C/F, 230V",
+  "tipping": "Service is included and staff are well paid, so tipping is not expected. Rounding up or leaving 5-10% for very good table service is a nice gesture, never an obligation; nothing at bars or cafes.",
+  "tap_water": "Safe and excellent everywhere; ask for tap water (springvann) in restaurants, usually free. Bottled water is a waste of money.",
+  "payments": "Norway is close to cashless: cards and phone payments work almost everywhere, including market stalls, toilets and buses. Vipps is the national payment app but needs a Norwegian bank account or ID number, so visitors rely on cards. Keep a little cash only for rare rural exceptions. Choose to pay in NOK, not dollars, when a terminal asks.",
+  "rideshare_apps": [
+    "Uber (Oslo and other large cities)",
+    "Bolt (Oslo)",
+    "Taxi company apps (Oslo Taxi, Norgestaxi)"
+  ],
+  "rideshare_note": "Background knowledge: Uber returned to the big cities after the 2020 taxi law change and Bolt runs in Oslo; in smaller towns like Tromsø you mostly use regular taxis, which are very expensive. Public transport, airport trains and buses are usually the better deal.",
+  "transit_note": "Each region runs its own transit company and app (Ruter in Oslo, Skyss in Bergen, Svipper in Tromsø), so tickets do not carry over between cities. Long-distance trains are run by Vy, SJ Norge and Go-Ahead Nordic under the Entur journey planner; cheap 'minipris' train tickets sell out early. Norwegian and Widerøe fly the long distances, and Hurtigruten/Havila coastal ships link Bergen to the far north. Many regional companies give a youth discount (often under 20) and some offer student discounts to holders of a Norwegian student ID.",
+  "health_notes": "No special vaccinations are needed beyond routine ones. Healthcare is excellent but visitors without Norwegian or EEA coverage pay full price, so carry travel or student health insurance that covers Norway, including search and rescue if you hike. For minor illness go to a pharmacy (apotek) or the municipal out-of-hours clinic (legevakt, phone 116 117); call 113 for an ambulance. Ticks carrying Lyme disease and tick-borne encephalitis are common along the southern coast and in grassy areas from spring to autumn. Weather in the mountains and the Arctic changes fast: hypothermia, avalanches and landslides are the real hazards, and the State Department's advisory also flags quick-clay ground collapse in some areas. Winter darkness in the north can affect mood and sleep; daylight lamps and a regular routine help.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nor.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 5 July 2026 (US Eastern time). The advisory calls Norway generally safe and mentions landslides, avalanches, quick clay and petty theft at hotels and transit stations. Read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches.",
+  "tourist_tax_note": "Norway has no nationwide tourist tax. Under the Visitor Contribution Act (in force 1 July 2026), municipalities with heavy tourism can apply to charge an overnight levy of 3% of the accommodation price excluding VAT, collected from 1 January 2027 at the earliest. On 28 October 2026 the government approved the plans of Tromsø, Vågan (Lofoten) and Stranda, the first three municipalities cleared. Bergen's city government aims to introduce the levy during 2027 but had not submitted an approved plan as of September 2026. Oslo has no overnight levy.",
+  "tourist_tax_sources": [
+    "https://kommunikasjon.ntb.no/pressemelding/19121605/tromso-kommune-far-innfore-besoksbidrag?publisherId=14943704",
+    "https://www.visitnorway.com/travel-trade/visitor-contribution-accommodation-tax/",
+    "https://www.bergen.kommune.no/hvaskjer/samfunn/hvordan-skal-bergen-bruke-inntektene-fra-besoksbidrag"
+  ],
+  "sim": "Norway is in the EEA, so EU roaming rules cover it and most EU SIMs and eSIMs work at home prices. Local prepaid SIMs from Telia, Telenor or Ice are sold in convenience stores (Narvesen, 7-Eleven). Coverage is excellent even along the fjords.",
+  "driving_side": "right",
+  "student_cards": "Museums and attractions usually give a student price on an ISIC or university ID. Transit student discounts often require a Norwegian student ID, but youth fares by age are open to all.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "verification": "knowledge"
+}

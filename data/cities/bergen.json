@@ -1,0 +1,544 @@
+{
+  "id": "bergen",
+  "name": "Bergen",
+  "country_code": "NO",
+  "region": "Northern Europe",
+  "lat": 60.3913,
+  "lng": 5.3221,
+  "timezone": "Europe/Oslo",
+  "currency": "NOK",
+  "languages": [
+    "Norwegian (Bergen dialect)",
+    "English widely spoken"
+  ],
+  "tagline": "Seven mountains, a UNESCO wharf and the gateway to the fjords; bring a raincoat, not an umbrella.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of Bergen (UiB)",
+      "Norwegian School of Economics (NHH)",
+      "Western Norway University of Applied Sciences (HVL)"
+    ],
+    "note": "A big student city (roughly one resident in ten is a student) with exchange places at UiB and NHH; US students mostly come via direct exchanges rather than program centers. Stays over 90 days need a UDI student residence permit."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BGO",
+        "name": "Bergen Airport Flesland",
+        "km_to_center": 18
+      }
+    ],
+    "main_rail_stations": [
+      "Bergen stasjon (Bergen Line to Oslo, about 7 hours; Voss and Myrdal for the Flåm Railway)"
+    ],
+    "intercity_bus": "Bergen bus station (Bergen busstasjon) next to the railway station: express buses to Stavanger, Ålesund and the fjords. Hurtigruten and Havila coastal ships leave from the Nøstet terminal; ferries to Denmark leave from the harbor."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BGO",
+      "mode": "light rail",
+      "route": "Bybanen line 1",
+      "to": "Byparken (city center), via Bergen bus station",
+      "minutes": 45,
+      "price": 51,
+      "currency": "NOK",
+      "notes": "The cheapest option; a normal one-zone Skyss ticket. Students NOK 30 with valid student ID. Buy in the Skyss app or at the stop machine before boarding. Free with the Bergen Card.",
+      "verification": "verified",
+      "sources": [
+        "https://www.skyss.no/en/travel/Airports/",
+        "https://en.visitbergen.com/visitor-information/transport-bergen-airport-to-city-centre"
+      ]
+    },
+    {
+      "from_iata": "BGO",
+      "mode": "bus",
+      "route": "Flybussen FB51",
+      "to": "City center (stops include Bryggen and the bus station)",
+      "minutes": 30,
+      "price": 189,
+      "currency": "NOK",
+      "notes": "NOK 189 bought online in advance, NOK 220 on board. Student fare reported as NOK 139 with a student ID showing a paid semester fee; children travel for NOK 9.",
+      "verification": "verified",
+      "sources": [
+        "https://en.visitbergen.com/visitor-information/transport-bergen-airport-to-city-centre"
+      ]
+    },
+    {
+      "from_iata": "BGO",
+      "mode": "taxi",
+      "route": "Fixed fare (Bergen Taxi)",
+      "to": "City center",
+      "minutes": 25,
+      "price": 580,
+      "currency": "NOK",
+      "notes": "Visit Bergen lists a fixed rate of NOK 580 to 890 with Bergen Taxi (as of August 2026), depending on time and group size. Agree the price before departure.",
+      "verification": "verified",
+      "source": "https://en.visitbergen.com/visitor-information/transport-bergen-airport-to-city-centre"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The compact center around Vågen harbor is walkable (and hilly). Skyss runs the Bybanen light rail (airport and south, plus a new line west to Fyllingsdalen) and buses on a zone system; the center is zone A.",
+    "tickets": [
+      {
+        "name": "Single ticket, one zone (bus and Bybanen)",
+        "price": 51,
+        "currency": "NOK",
+        "notes": "Prices valid from 1 November 2026. Students get 40% off (NOK 30) on singles and passes with valid ID. Buy in the Skyss app before boarding.",
+        "verification": "verified",
+        "source": "https://www.skyss.no/en/tickets-and-prices/prices/bus-light-rail-and--some-boat-connections/"
+      },
+      {
+        "name": "24-hour ticket, one zone",
+        "price": 136,
+        "currency": "NOK",
+        "notes": "Student NOK 81.",
+        "verification": "verified",
+        "source": "https://www.skyss.no/en/tickets-and-prices/prices/bus-light-rail-and--some-boat-connections/"
+      },
+      {
+        "name": "30-day ticket, one zone",
+        "price": 504,
+        "currency": "NOK",
+        "notes": "Student NOK 302; 7-day NOK 315 (student NOK 189). Under-21s can buy a 30-day youth ticket valid across all of Vestland for NOK 252.",
+        "verification": "verified",
+        "source": "https://www.skyss.no/en/tickets-and-prices/prices/bus-light-rail-and--some-boat-connections/"
+      }
+    ],
+    "passes": [
+      "Skyss 24-hour, 7-day and 30-day tickets (40% student discount)",
+      "Bergen Card (24-72 hours): city transit including the airport light rail, plus free or discounted museums and sights"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Skyss (tickets and journey planner)",
+      "Entur",
+      "Vy (Bergen Line trains)",
+      "Fløibanen app"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bergen Taxi and Norgestaxi apps"
+    ],
+    "bikes_scooters": "Bergen Bysykkel city bikes in the center (seasonal); rental e-scooters are available but the steep, wet streets make them slippery.",
+    "night_transport": "Bybanen and main buses run until about 00:30-01:00; weekend night buses on main routes. Taxis otherwise."
+  },
+  "neighborhoods": [
+    {
+      "name": "Bryggen / Sentrum",
+      "vibe": "UNESCO wharf, fish market, Fløibanen; tourist core",
+      "stay_here_if": "You want to walk to everything on a short trip"
+    },
+    {
+      "name": "Nordnes",
+      "vibe": "Wooden houses on a peninsula, the aquarium and a park with fjord views",
+      "stay_here_if": "You want quiet, scenic and still central"
+    },
+    {
+      "name": "Nygårdshøyden / Møhlenpris",
+      "vibe": "University district, student cafés and Kvarteret",
+      "stay_here_if": "You want student life and cheaper eats"
+    },
+    {
+      "name": "Sandviken",
+      "vibe": "Old wooden houses climbing the hill north of Bryggen",
+      "stay_here_if": "You want a local feel 10 minutes from the center"
+    },
+    {
+      "name": "Around the railway station / Lille Lungegårdsvann",
+      "vibe": "Lake, KODE museums, transport hub",
+      "stay_here_if": "You arrive by train or bus or leave early for the airport"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Bryggen",
+      "category": "history",
+      "why": "UNESCO-listed Hanseatic wharf of leaning wooden warehouses and narrow passages",
+      "price_note": "Free to wander the alleys",
+      "booking": "none",
+      "student_tip": "Go early morning or after 6pm to avoid cruise crowds"
+    },
+    {
+      "name": "Fløibanen funicular and Mount Fløyen",
+      "category": "viewpoint",
+      "why": "Eight minutes up to the classic view over the city and harbor, with forest trails and lakes on top",
+      "price_note": "Adult return NOK 145 in the off-season (October to March) and NOK 200 online in summer (April to September); one way NOK 80 / NOK 105. Free if you walk up (about 45 minutes).",
+      "booking": "none",
+      "student_tip": "Walk up and ride down to halve the cost",
+      "verification": "verified",
+      "source": "https://www.floyen.no/en/floibanen/prices-and-ticket-types"
+    },
+    {
+      "name": "Mount Ulriken (Ulriken643 cable car)",
+      "category": "outdoors",
+      "why": "Bergen's highest mountain; start of the Vidden ridge hike to Fløyen",
+      "price_note": "Cable car paid; hiking is free",
+      "booking": "none"
+    },
+    {
+      "name": "Fish Market (Fisketorget)",
+      "category": "food",
+      "why": "Harborside seafood stalls and the indoor Mathallen",
+      "price_note": "Free entry; food is pricey",
+      "booking": "none"
+    },
+    {
+      "name": "KODE art museums",
+      "category": "museum",
+      "why": "Munch, Norwegian painters and Grieg's home at Troldhaugen under one ticket",
+      "price_note": "Paid; student discount",
+      "booking": "none"
+    },
+    {
+      "name": "Hanseatic Museum and Schøtstuene",
+      "category": "museum",
+      "why": "The German merchants' assembly halls; the main Finnegården building is closed for restoration",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Bergenhus Fortress and Haakon's Hall",
+      "category": "history",
+      "why": "13th-century royal hall and the Rosenkrantz Tower by the harbor",
+      "price_note": "Fortress grounds free; hall and tower paid",
+      "booking": "none"
+    },
+    {
+      "name": "Troldhaugen",
+      "category": "culture",
+      "why": "Edvard Grieg's villa and lakeside concert hall",
+      "price_note": "Paid; lunchtime summer concerts",
+      "booking": "recommended"
+    },
+    {
+      "name": "Bergen Aquarium",
+      "category": "experience",
+      "why": "Penguins, sea lions and North Atlantic fish on Nordnes",
+      "price_note": "Paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Hike up Fløyen via the Fjellveien road and the zigzag path",
+    "Nordnes park and the outdoor seawater pool (Nordnesbadet) in summer",
+    "Wander Bryggen and the wooden lanes of Sandviken and Nordnes",
+    "Bergenhus Fortress grounds",
+    "Lille Lungegårdsvann lake and the Byparken bandstand"
+  ],
+  "student_discounts": [
+    "Skyss gives students 40% off singles and passes (NOK 30 single)",
+    "Flybussen student fare with student ID",
+    "KODE and most museums give a student price"
+  ],
+  "hidden_gems": [
+    "Fjellveien, a flat panorama road above the city",
+    "Skomakerdiket lake on Fløyen",
+    "The Vidden hike from Ulriken to Fløyen on a clear day",
+    "Gamle Bergen open-air museum in Sandviken",
+    "Bergen Public Library's music department"
+  ],
+  "day_trips": [
+    {
+      "name": "Norway in a Nutshell (Flåm, Nærøyfjord, Flåm Railway)",
+      "minutes": 150,
+      "mode": "train via Voss and Myrdal, fjord boat, bus",
+      "why": "The classic fjord loop; a very long day or better as an overnight"
+    },
+    {
+      "name": "Voss",
+      "minutes": 75,
+      "mode": "train",
+      "why": "Adventure sports, waterfalls and skiing"
+    },
+    {
+      "name": "Hardangerfjord (Norheimsund)",
+      "minutes": 75,
+      "mode": "bus",
+      "why": "Orchards, Steinsdalsfossen waterfall you can walk behind"
+    },
+    {
+      "name": "Mostraumen fjord cruise",
+      "minutes": 180,
+      "mode": "boat (round trip)",
+      "why": "Narrow fjord and waterfalls without leaving the city"
+    },
+    {
+      "name": "Lysefjord / Stavanger",
+      "minutes": 270,
+      "mode": "express boat or bus",
+      "why": "Preikestolen (Pulpit Rock); best as a weekend"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "oslo",
+    "stockholm",
+    "copenhagen",
+    "tromso",
+    "reykjavik"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Bergen fish soup (Bergensk fiskesuppe)",
+      "Skillingsbolle (Bergen cinnamon bun)",
+      "Fresh shrimp from the boats at the harbor",
+      "Persetorsk or bacalao",
+      "Raspeballer (potato dumplings, Thursdays)",
+      "Brown cheese on waffles"
+    ],
+    "cheap_eats": [
+      "Supermarket picnics (Rema 1000, Kiwi)",
+      "Pølse stands and bakeries",
+      "Student cafés around Nygårdshøyden"
+    ],
+    "coffee": [
+      "Kaffemisjonen",
+      "Det Lille Kaffekompaniet",
+      "Godt Brød bakery"
+    ],
+    "markets": [
+      "Fisketorget fish market",
+      "Bergen Christmas market (Festplassen, December)"
+    ],
+    "typical_prices": {
+      "coffee": 45,
+      "beer": 105,
+      "cheap_meal": 170,
+      "sit_down_meal": 380,
+      "currency": "NOK",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Nygårdshøyden and Olav Kyrres gate",
+        "vibe": "Student venues and cheaper bars near the university"
+      },
+      {
+        "name": "Ole Bulls plass and Vaskerelven",
+        "vibe": "Clubs and late bars in the center"
+      },
+      {
+        "name": "Bryggen and Vågen",
+        "vibe": "Pubs and pricier waterfront bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Hulen",
+        "type": "club and live venue",
+        "note": "Student-run rock club in a former air-raid shelter, open since 1969"
+      },
+      {
+        "name": "Det Akademiske Kvarter (Kvarteret)",
+        "type": "student culture house",
+        "note": "Student-run house on Olav Kyrres gate with several bars, concerts and quiz nights"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to about 01:00-02:30; clubs to 03:00.",
+    "dress_code_note": "Casual; many bars and clubs set age limits of 20 or more, so carry your passport.",
+    "student_nights": "Hulen and Kvarteret are run by students and are the cheapest places for a night out; the student societies post events on their pages."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18 (20 for spirits)",
+    "public_drinking": "Drinking in public places is banned under local police rules and can be fined. Supermarket beer sales end at 20:00 on weekdays and 18:00 on Saturdays; wine and spirits only from Vinmonopolet.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "May": [
+      "17 May Constitution Day parades with the buekorps marching brigades",
+      "Bergen International Festival (Festspillene) starts late May"
+    ],
+    "Jun": [
+      "Bergenfest music festival",
+      "Nattjazz"
+    ],
+    "Aug": [
+      "Bergen Pride"
+    ],
+    "Sep": [
+      "Bergen Food Festival",
+      "Bergen International Film Festival (late September)"
+    ],
+    "Nov": [
+      "Pepperkakebyen, the world's largest gingerbread town, opens (mid-November)"
+    ],
+    "Dec": [
+      "Christmas market at Festplassen"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Oct-Nov",
+        "why": "Wettest, darkest stretch; many fjord tours run reduced schedules"
+      },
+      {
+        "month": "Jul",
+        "why": "Cruise-ship crowds at Bryggen and Fløyen; book early"
+      }
+    ],
+    "weather_summary": "One of Europe's rainiest cities: mild winters, cool summers, rain in every season."
+  },
+  "costs": {
+    "hostel_bed": [
+      350,
+      550
+    ],
+    "budget_hotel": [
+      900,
+      1400
+    ],
+    "mid_hotel": [
+      1400,
+      2300
+    ],
+    "daily_budget": 950,
+    "currency": "NOK",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Bergen as of this research. The city government aims to introduce Norway's 3% municipal visitor levy during 2027, but no approved plan or start date existed as of September 2026.",
+      "verification": "verified",
+      "sources": [
+        "https://www.bergen.kommune.no/hvaskjer/samfunn/hvordan-skal-bergen-bruke-inntektene-fra-besoksbidrag",
+        "https://www.visitnorway.com/travel-trade/visitor-contribution-accommodation-tax/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; the main hazards are slippery streets and changing mountain weather.",
+    "pickpocket_hotspots": [
+      "Fish market and Bryggen on cruise days",
+      "Fløibanen queue",
+      "Bus station"
+    ],
+    "scams": [
+      "Overpriced seafood at harbor stalls; check prices per 100 g before ordering",
+      "Unlicensed taxis at closing time"
+    ],
+    "areas_caution_night": [
+      "Around Nygårdsparken and the bus station late at night"
+    ],
+    "emergency": "112 (police), 113 (ambulance), 110 (fire)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards everywhere; cash rarely needed.",
+    "tap_water": "Excellent.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming rules apply.",
+    "closures": "Shops close on Sundays; some museums and the Ulriken cable car have shorter winter hours.",
+    "lgbtq": "Friendly; Bergen Pride each summer.",
+    "accessibility": "Steep, cobbled streets around Bryggen; Bybanen and Fløibanen are step-free."
+  },
+  "etiquette": [
+    "Rain is no excuse: locals hike in all weather, so pack waterproofs",
+    "Don't feed the gulls at the fish market",
+    "Respect residents in Bryggen's working buildings",
+    "Take shoes off indoors in homes"
+  ],
+  "rules_and_fines_2026": [
+    "Ticket inspectors on Bybanen and buses fine passengers without a valid ticket",
+    "Discounted student tickets require proof of eligibility on inspection",
+    "Drinking in public places can be fined"
+  ],
+  "whats_new_2026": [
+    "New Skyss prices from 1 November 2026: NOK 51 single, NOK 504 for 30 days",
+    "Bergen is consulting on how to spend a planned 3% visitor levy it aims to introduce during 2027",
+    "Skyss has launched a new all-in-one Skyss app for journey planning and tickets"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "fjords",
+      "hiking",
+      "history",
+      "seafood",
+      "rainy-days"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Base for Norway in a Nutshell and Hardangerfjord; pair with Oslo via the Bergen Line. Expect rain any month; watch for the 2027 visitor levy."
+  },
+  "sources": [
+    {
+      "label": "Skyss: airports",
+      "url": "https://www.skyss.no/en/travel/Airports/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Skyss: bus and light rail prices from 1 November 2026",
+      "url": "https://www.skyss.no/en/tickets-and-prices/prices/bus-light-rail-and--some-boat-connections/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Bergen: airport to city centre",
+      "url": "https://en.visitbergen.com/visitor-information/transport-bergen-airport-to-city-centre",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Fløibanen prices",
+      "url": "https://www.floyen.no/en/floibanen/prices-and-ticket-types",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bergen kommune: visitor levy plan",
+      "url": "https://www.bergen.kommune.no/hvaskjer/samfunn/hvordan-skal-bergen-bruke-inntektene-fra-besoksbidrag",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Norway: visitor contribution status",
+      "url": "https://www.visitnorway.com/travel-trade/visitor-contribution-accommodation-tax/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Songkick: upcoming Hulen concerts",
+      "url": "https://songkick.com/venues/68478-hulen",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Bergen: concert at Det Akademiske Kvarter, November 2026",
+      "url": "https://en.visitbergen.com/whats-on/julebord-med-mar-og-sirenene-en-julekonsert-p8702263",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Flybussen student fare (NOK 139 reported by secondary sources)",
+      "Bergen Card prices",
+      "Ulriken643, KODE and Hanseatic Museum prices",
+      "Finnegården reopening date",
+      "public drinking rules",
+      "venue list",
+      "event dates"
+    ]
+  }
+}

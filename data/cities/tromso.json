@@ -1,0 +1,568 @@
+{
+  "id": "tromso",
+  "name": "Tromsø",
+  "country_code": "NO",
+  "region": "Northern Europe",
+  "lat": 69.6492,
+  "lng": 18.9553,
+  "timezone": "Europe/Oslo",
+  "currency": "NOK",
+  "languages": [
+    "Norwegian",
+    "Northern Sámi",
+    "English widely spoken"
+  ],
+  "tagline": "An island student city 350 km above the Arctic Circle: northern lights in winter, midnight sun in summer, and the bill to match.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "UiT The Arctic University of Norway"
+    ],
+    "note": "UiT takes exchange students in Arctic, Indigenous (Sámi), climate and marine studies; few US program centers, mostly direct exchange. Stays over 90 days need a UDI student residence permit."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "TOS",
+        "name": "Tromsø Airport Langnes",
+        "km_to_center": 5
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "No railway. Long-distance buses run to Narvik (for trains to Sweden and the Ofoten Line) and Alta; Hurtigruten and Havila coastal ships call daily at Prostneset, and express boats run to Senja and Harstad."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "TOS",
+      "mode": "bus",
+      "route": "Svipper city bus 40 or 42",
+      "to": "City center (Fr. Langes gate / Sentrum)",
+      "minutes": 15,
+      "price": 50,
+      "currency": "NOK",
+      "notes": "Cheapest option: a one-zone Svipper single (prices from 1 February 2026); NOK 30 off-peak on weekdays 09:00-14:00 and 17:00-01:00. Buy in the Svipper app or at the stop machine. The airport and center are both on Tromsøya island; confirm the zone in the app.",
+      "verification": "verified",
+      "sources": [
+        "https://svipper.no/meny/billetter-og-priser/busspriser/",
+        "https://avinor.no/en/airport/tromso/info/public-transportation/"
+      ]
+    },
+    {
+      "from_iata": "TOS",
+      "mode": "bus",
+      "route": "Flybussen Airport Express",
+      "to": "Main hotels in the center",
+      "minutes": 20,
+      "price": 125,
+      "currency": "NOK",
+      "notes": "Student and youth NOK 100; return NOK 200. Stops at the main hotels; some departures continue to the university (UiT) and hospital. Winter timetable 26 October 2026 to 31 March 2027. The fare comes from a local travel site; the operator's own page was down when checked.",
+      "verification": "verified",
+      "source": "https://bestarctic.com/norway-airport-express-tromso-airport-bus-timetable"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The center is small and walkable (icy in winter). Svipper buses cover the island, the mainland side (Tromsdalen, the cable car and the Arctic Cathedral) and Kvaløya.",
+    "tickets": [
+      {
+        "name": "Single ticket, one zone (adult 30-66 and young adult 18-29)",
+        "price": 50,
+        "currency": "NOK",
+        "notes": "Prices from 1 February 2026. Off-peak single in Tromsø NOK 30 on weekdays 09:00-14:00 and 17:00-01:00.",
+        "verification": "verified",
+        "source": "https://svipper.no/meny/billetter-og-priser/busspriser/"
+      },
+      {
+        "name": "30-day ticket, Tromsø zone, young adult (18-29)",
+        "price": 105,
+        "currency": "NOK",
+        "notes": "From 19 November 2026, after a second state-funded cut; adults 30-66 pay NOK 402. The reduction lasts until the subsidy runs out, with no end date set. Tickets bought before 19 November are not refunded.",
+        "verification": "verified",
+        "sources": [
+          "https://www.svipper.no/nyheter/na-blir-30-dagersbillettene-enda-billigere.7019.aspx",
+          "https://svipper.no/meny/billetter-og-priser/busspriser/"
+        ]
+      },
+      {
+        "name": "24-hour ticket, one zone",
+        "price": 140,
+        "currency": "NOK",
+        "verification": "verified",
+        "source": "https://svipper.no/meny/billetter-og-priser/busspriser/"
+      }
+    ],
+    "passes": [
+      "Svipper 24-hour (NOK 140) and 7-day tickets",
+      "30-day young-adult ticket for the Tromsø zone, NOK 105 from 19 November 2026: by far the best deal for a semester"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Svipper (tickets and journey planner)",
+      "Entur",
+      "Yr (weather)",
+      "Norway Lights or other aurora forecast apps"
+    ],
+    "rideshare": [
+      "Local taxi apps (Tromsø Taxi, Din Taxi)"
+    ],
+    "bikes_scooters": "Rental e-scooters operate in summer; in winter studded tyres or spikes on your shoes matter more than wheels.",
+    "night_transport": "Buses thin out after midnight, with some late weekend departures; taxis are expensive and queues long at closing time."
+  },
+  "neighborhoods": [
+    {
+      "name": "Sentrum",
+      "vibe": "Storgata's wooden houses, bars, harbor and Polaria",
+      "stay_here_if": "You want to walk to tour pickups (most aurora tours leave from the center)"
+    },
+    {
+      "name": "Tromsdalen",
+      "vibe": "Across the bridge: Arctic Cathedral, cable car, quieter",
+      "stay_here_if": "You want mountain access and slightly lower prices"
+    },
+    {
+      "name": "Breivika / UiT campus",
+      "vibe": "Student housing and the university in the north of the island",
+      "stay_here_if": "You are studying at UiT"
+    },
+    {
+      "name": "Telegrafbukta / southern Tromsøya",
+      "vibe": "Residential, beach and darker skies for aurora spotting",
+      "stay_here_if": "You want to see the lights from near your door"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Northern lights",
+      "category": "experience",
+      "why": "Tromsø sits under the auroral oval; clear, dark nights from late August to early April",
+      "price_note": "Free from dark spots on the island; guided chase tours are a major expense",
+      "booking": "recommended",
+      "student_tip": "Check the cloud forecast first: a clear sky matters more than the aurora index. Book only registered operators and wear reflective vests near roads.",
+      "verification": "verified",
+      "sources": [
+        "https://visittromso.no/winter",
+        "https://www.visittromso.no/northern-lights/guidelines"
+      ]
+    },
+    {
+      "name": "Fjellheisen cable car (Storsteinen)",
+      "category": "viewpoint",
+      "why": "421 m above the city: the classic view of the island, bridge and fjords",
+      "price_note": "Adult return NOK 645, one way NOK 415",
+      "booking": "none",
+      "student_tip": "Climb the Sherpa stairs (about 1,200 steps, snow-free season) and ride down",
+      "verification": "verified",
+      "source": "https://fjellheisen.no/en/"
+    },
+    {
+      "name": "Arctic Cathedral (Ishavskatedralen)",
+      "category": "landmark",
+      "why": "1965 church of white triangular panels and a huge stained-glass window",
+      "price_note": "Paid entry; evening concerts",
+      "booking": "none"
+    },
+    {
+      "name": "Polaria",
+      "category": "museum",
+      "why": "Arctic aquarium with bearded seals, in a building shaped like toppled ice floes",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Polar Museum",
+      "category": "museum",
+      "why": "Trappers, sealers and Amundsen's polar expeditions in an 1830s warehouse",
+      "price_note": "Paid; student discount",
+      "booking": "none"
+    },
+    {
+      "name": "Whale watching",
+      "category": "outdoors",
+      "why": "Orcas and humpbacks follow the herring to the fjords north of Tromsø in winter",
+      "price_note": "Paid boat tours, mainly November to January",
+      "booking": "recommended"
+    },
+    {
+      "name": "Dog sledding and Sámi reindeer camps",
+      "category": "experience",
+      "why": "Husky rides and reindeer feeding with Sámi hosts outside the city",
+      "price_note": "Paid tours",
+      "booking": "required"
+    },
+    {
+      "name": "Ølhallen (Mack brewery)",
+      "category": "food",
+      "why": "Tromsø's oldest pub, open since 1928, with 72 taps",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Perspektivet Museum and Storgata wooden houses",
+      "category": "culture",
+      "why": "Old town streetscape and a small museum of local life",
+      "price_note": "Mostly free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Aurora spotting from Telegrafbukta or Prestvannet lake on clear nights",
+    "Walking the Tromsø Bridge for city views",
+    "Cold-water dip and sauna culture at Telegrafbukta (public saunas are paid)",
+    "Prestvannet lake and the island's ski trails (lit in winter)",
+    "Midnight sun walks in June and July"
+  ],
+  "student_discounts": [
+    "Svipper 30-day young-adult ticket NOK 105 (from 19 November 2026)",
+    "Flybussen student fare NOK 100",
+    "Museums give student prices with ID"
+  ],
+  "hidden_gems": [
+    "Sommarøy island beaches (white sand, turquoise water)",
+    "Tromsø Library and City Archive building",
+    "Kafé Globus and other cozy cafés during the blue-light polar noon",
+    "Ersfjordbotn on Kvaløya, a fjord-head aurora spot",
+    "Prestvannet's lit ski loop"
+  ],
+  "day_trips": [
+    {
+      "name": "Sommarøy and Kvaløya",
+      "minutes": 60,
+      "mode": "car or bus",
+      "why": "Fishing villages, beaches and dramatic peaks"
+    },
+    {
+      "name": "Lyngen Alps",
+      "minutes": 120,
+      "mode": "car with ferry, or tour",
+      "why": "Ski touring, glaciers and fjords"
+    },
+    {
+      "name": "Senja",
+      "minutes": 60,
+      "mode": "express boat to Finnsnes, then bus or tour",
+      "why": "Norway's second-largest island, jagged coastal mountains"
+    },
+    {
+      "name": "Skjervøy whale fjords",
+      "minutes": 180,
+      "mode": "tour boat or bus",
+      "why": "Best orca and humpback season November to January"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "oslo",
+    "bergen",
+    "reykjavik",
+    "helsinki",
+    "stockholm"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Arctic cod (skrei) in late winter",
+      "King crab",
+      "Reindeer stew (bidos) or reindeer burger",
+      "Stockfish and klippfisk",
+      "Mack beer at Ølhallen",
+      "Cloudberry desserts"
+    ],
+    "cheap_eats": [
+      "Supermarket lunches",
+      "Kebab and pizza on Storgata",
+      "Student cafeterias at UiT"
+    ],
+    "coffee": [
+      "Risø Mat & Kaffebar",
+      "Kaffebønna"
+    ],
+    "markets": [
+      "Fish from the boats and fish shops at the harbor",
+      "Christmas market on Stortorget (December)"
+    ],
+    "typical_prices": {
+      "coffee": 45,
+      "beer": 110,
+      "cheap_meal": 190,
+      "sit_down_meal": 420,
+      "currency": "NOK",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Storgata",
+        "vibe": "The main strip of pubs, clubs and late bars"
+      },
+      {
+        "name": "Harbor and Mack quarter",
+        "vibe": "Brewery pub and live music"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Ølhallen",
+        "type": "pub",
+        "note": "Mack brewery's pub since 1928, Tromsø's oldest"
+      },
+      {
+        "name": "Blårock Cafe",
+        "type": "rock bar",
+        "note": "Rock bar, burgers and concerts on Strandgata since January 1991"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to about 02:00-03:00 at weekends; quiet midweek outside the student scene.",
+    "dress_code_note": "Casual; winter boots everywhere. Many bars set age limits of 20 or more.",
+    "student_nights": "UiT's student union and societies run the cheapest nights out; ask your buddy program. Pre-drinking at home is standard because bar prices are high."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18 (20 for spirits)",
+    "public_drinking": "Public drinking is banned under local police rules. Supermarket beer stops at 20:00 on weekdays and 18:00 on Saturdays; wine and spirits only at Vinmonopolet. Never drink before an outdoor aurora trip: cold and alcohol is a dangerous mix.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Tromsø International Film Festival (TIFF)",
+      "Northern Lights Festival (Nordlysfestivalen) music festival",
+      "Polar Night Half Marathon",
+      "The sun returns around 15 January (Soldagen)"
+    ],
+    "Feb": [
+      "Sámi National Day with reindeer racing in the center (6 February)"
+    ],
+    "Jun": [
+      "Midnight Sun Marathon",
+      "Midnight sun (about 20 May to 22 July)"
+    ],
+    "Oct": [
+      "Insomnia electronic music festival"
+    ],
+    "Nov": [
+      "Polar night begins (about 27 November)",
+      "Whale season starts"
+    ],
+    "Dec": [
+      "Christmas market and the darkest weeks, lit by snow and twilight"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates); polar night and midnight sun dates verified with Visit Tromsø",
+  "events_sources": [
+    "https://visittromso.no/winter",
+    "https://visittromso.no/midnight-sun"
+  ],
+  "seasonality": {
+    "best_months": [
+      "Feb",
+      "Mar",
+      "Jun",
+      "Jul"
+    ],
+    "shoulder": [
+      "Sep",
+      "Oct",
+      "Jan"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec",
+        "why": "Polar night (about 27 November to 15 January): the sun never rises, only a few hours of blue twilight; peak prices and icy roads"
+      },
+      {
+        "month": "May",
+        "why": "Snowmelt and slush, aurora season over, midnight sun just starting; fewer tours run"
+      }
+    ],
+    "weather_summary": "Milder than its latitude suggests thanks to the Gulf Stream, but snowy from November to April with fast-changing weather. Polar night about 27 November to 15 January; midnight sun about 20 May to 22 July."
+  },
+  "costs": {
+    "hostel_bed": [
+      400,
+      700
+    ],
+    "budget_hotel": [
+      1100,
+      1800
+    ],
+    "mid_hotel": [
+      1800,
+      3000
+    ],
+    "daily_budget": 1100,
+    "currency": "NOK",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "3% of the room price excluding VAT, from 1 January 2027, on all paid stays including short-term rentals. The government approved Tromsø's visitor-levy plan on 28 October 2026; the municipality's own by-law fixes the final start date.",
+      "verification": "verified",
+      "sources": [
+        "https://kommunikasjon.ntb.no/pressemelding/19121605/tromso-kommune-far-innfore-besoksbidrag?publisherId=14943704",
+        "https://www.lifeinnorway.net/tromso-votes-to-introduce-tourist-tax-from-2027/",
+        "https://www.visitnorway.com/travel-trade/visitor-contribution-accommodation-tax/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe for crime; the real risks are cold, ice, avalanches and winter roads.",
+    "pickpocket_hotspots": [
+      "Crowded tour pickup points on winter evenings",
+      "Bars on Storgata at closing time"
+    ],
+    "scams": [
+      "Unregistered aurora 'guides' with a minivan who pick up tourists on the street: in early 2026 inspectors found more than half of 44 Tromsø operators checked breaking rules, and nearly 20 people were expelled for illegal guiding and transport",
+      "Self-drive aurora chasing in rental cars: tourists stopping on dark, icy roads cause serious accidents"
+    ],
+    "areas_caution_night": [
+      "Roadsides outside town while aurora watching: stay off the road, wear reflective gear, never stop on blind bends",
+      "Mountain slopes after snowfall (avalanche risk)"
+    ],
+    "emergency": "112 (police), 113 (ambulance), 110 (fire)",
+    "verification": "verified",
+    "sources": [
+      "https://www.visittromso.no/northern-lights/guidelines",
+      "https://www.nordiclabourjournal.org/the-northern-lights-attract-more-than-tourists/",
+      "https://www.vegvesen.no/om-oss/presse/aktuelt/2026/10/styrker-innsatsen-for-tryggare-vinterturisme/"
+    ]
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards everywhere.",
+    "tap_water": "Excellent.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming rules apply; good coverage around town, patchy in remote valleys.",
+    "closures": "Shops close on Sundays; some summer attractions close in the off-season and tour schedules depend on weather.",
+    "lgbtq": "Friendly; Arctic Pride in November is one of the world's northernmost Pride events.",
+    "accessibility": "Steep streets and ice in winter; spikes or studded soles are essential for everyone."
+  },
+  "etiquette": [
+    "Don't use flash or headlamps pointed at others during aurora viewing",
+    "Never enter private gardens or block driveways to watch the lights",
+    "Ask before photographing Sámi people or reindeer herds",
+    "Layer up: wool base layers beat cotton"
+  ],
+  "rules_and_fines_2026": [
+    "3% municipal visitor levy on accommodation from 1 January 2027 (plan approved 28 October 2026)",
+    "New municipal guidelines for tour operators in Tromsø and neighboring municipalities (2025/26 season) tell tour vehicles not to stop on roads or roadsides for photos",
+    "Labour-crime (A-krim) centres and the roads authority inspect aurora tour operators; illegal passenger transport and guiding without a work permit have led to expulsions",
+    "Svipper ticket inspectors fine riders without valid tickets"
+  ],
+  "whats_new_2026": [
+    "Tromsø's visitor-levy plan approved on 28 October 2026; 3% charge planned from 1 January 2027",
+    "Svipper cut 30-day tickets again from 19 November 2026 (young adults NOK 105 in the Tromsø zone)",
+    "Statens vegvesen launched a winter tourist-traffic safety push for Northern Norway in October 2026, after a serious E10 accident in January"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "northern-lights",
+      "arctic",
+      "outdoors",
+      "winter-sports",
+      "midnight-sun"
+    ],
+    "budget_tier": 5,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "notes": "Book 3-4 nights in aurora season to allow for cloud. Boost late August to early April for the lights and late May to July for midnight sun; add the 3% visitor levy to stays from 1 January 2027."
+  },
+  "sources": [
+    {
+      "label": "Svipper bus prices 2026",
+      "url": "https://svipper.no/meny/billetter-og-priser/busspriser/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Svipper: 30-day tickets cheaper from 19 November 2026",
+      "url": "https://www.svipper.no/nyheter/na-blir-30-dagersbillettene-enda-billigere.7019.aspx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Avinor: public transport to Tromsø Airport",
+      "url": "https://avinor.no/en/airport/tromso/info/public-transportation/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Best Arctic: Tromsø Airport Express timetable and fares",
+      "url": "https://bestarctic.com/norway-airport-express-tromso-airport-bus-timetable",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Government approves Tromsø visitor levy plan (NTB)",
+      "url": "https://kommunikasjon.ntb.no/pressemelding/19121605/tromso-kommune-far-innfore-besoksbidrag?publisherId=14943704",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Life in Norway: Tromsø votes for tourist tax from 2027",
+      "url": "https://www.lifeinnorway.net/tromso-votes-to-introduce-tourist-tax-from-2027/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Norway: visitor contribution status",
+      "url": "https://www.visitnorway.com/travel-trade/visitor-contribution-accommodation-tax/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Tromsø: winter and polar night",
+      "url": "https://visittromso.no/winter",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Tromsø: midnight sun",
+      "url": "https://visittromso.no/midnight-sun",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Tromsø: northern lights guidelines",
+      "url": "https://www.visittromso.no/northern-lights/guidelines",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Statens vegvesen: safer winter tourism (October 2026)",
+      "url": "https://www.vegvesen.no/om-oss/presse/aktuelt/2026/10/styrker-innsatsen-for-tryggare-vinterturisme/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Nordic Labour Journal: inspections of aurora tour operators (February 2026)",
+      "url": "https://www.nordiclabourjournal.org/the-northern-lights-attract-more-than-tourists/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Fjellheisen ticket prices",
+      "url": "https://fjellheisen.no/en/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Mack: Ølhallen",
+      "url": "https://www.mack.no/en/olhallen",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Blårock Cafe",
+      "url": "https://www.blarock.no/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "visitor levy start date in Tromsø's own by-law (government says 1 January 2027 at the earliest)",
+      "Flybussen fare on the operator's site",
+      "airport bus 40/42 zone",
+      "Arctic Cathedral, Polaria and Polar Museum prices",
+      "wording of Tromsø's 2025/26 tour-vehicle guidelines (PDF not readable by fetch)",
+      "Arctic Pride month",
+      "public drinking rules",
+      "venue list",
+      "event dates"
+    ]
+  }
+}

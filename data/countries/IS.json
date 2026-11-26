@@ -1,0 +1,71 @@
+{
+  "code": "IS",
+  "name": "Iceland",
+  "schengen": true,
+  "eu": false,
+  "currency": "ISK (Icelandic króna)",
+  "languages": [
+    "Icelandic",
+    "English spoken almost universally"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Iceland is not in the EU but is a full Schengen member, so days in Iceland count toward the same 90-in-180-day limit as the rest of the Schengen area, and US citizens visit without a visa within that limit. Iceland's Directorate of Immigration says passports of non-EEA citizens must be valid at least three months beyond the date you plan to leave and must have been issued within the last 10 years. Expect to be able to show a return or onward ticket and enough money for the stay. Keflavík is the external Schengen border for flights from the US and the UK.",
+    "cost": "No fee",
+    "verification": "verified",
+    "sources": [
+      "https://island.is/en/help/directorate-of-immigration/visa/how-long-does-my-passport-need-be-valid-so-that-i-can-travel-to-iceland-as-a",
+      "https://island.is/en/do-you-need-a-visa"
+    ]
+  },
+  "entry_notes_unverified": "US visa exemption for short stays is background knowledge consistent with Iceland's Schengen membership (confirmed on island.is); the Directorate's country-by-country checker was not readable by automated fetch. The EES biometric registration applies at Keflavík as elsewhere in Schengen; ETIAS is not running yet. Proof-of-funds and onward-ticket expectations are general Schengen practice.",
+  "drinking_age": "20 for buying and drinking any alcohol, in shops and in bars.",
+  "alcohol_retail": "Anything above 2.25% ABV is sold to take away only at the state monopoly Vínbúðin (ÁTVR). Reykjavík-area stores typically open 11:00-18:00 Monday to Thursday, 11:00-19:00 on Friday and 11:00-18:00 on Saturday, with a few big branches open to 20:00 on weekdays; they are closed on Sundays. Supermarkets sell only low-alcohol beer. Private web shops selling wine and beer for home delivery have operated in a legal gray area: on 8 April 2026 the Reykjanes District Court ruled such domestic online sales break the state monopoly, and a bill to legalise them was before parliament. The cheapest legal way to stock up is the duty-free shop in the Keflavík arrivals hall. Bars run happy hours, roughly 4pm to 7pm, which halve the price of a beer.",
+  "alcohol_retail_sources": [
+    "https://www.vinbudin.is/english",
+    "https://www.nordicalcohol.org/post/icelandic-court-rules-online-alcohol-sales-illegal",
+    "https://guidetoiceland.is/best-of-iceland/the-ultimate-guide-to-icelandic-liquor-and-spirits"
+  ],
+  "cannabis": {
+    "status": "illegal",
+    "summary": "Cannabis is illegal for all purposes, including medical use. Possessing a small amount for yourself usually leads to arrest and a fine rather than jail, but it still gives you a police record; selling or growing is punished with prison. Decriminalisation and legalisation bills have been introduced in parliament over the years and none has passed. CBD rules are strict; do not bring CBD products into the country.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Iceland"
+    ]
+  },
+  "cannabis_note": "Status and the 'fine, not jail' practice are from Wikipedia (edited April 2026, a short stub). The CBD caution and the history of failed decriminalisation bills (including a 2022 government bill that was withdrawn) are background knowledge. The Narcotics Act was amended by Act 85/2026 with effect from 1 January 2027; what the amendment covers was not checked.",
+  "emergency": {
+    "general": "112",
+    "medical_non_emergency": "1700 (Heilsuvera nurse line)",
+    "safetravel": "SafeTravel.is (leave a travel plan and check road and weather alerts)"
+  },
+  "emergency_note": "112 covers police, ambulance, fire, coast guard and search and rescue. The 1700 nurse line is background knowledge.",
+  "plugs": "Type C/F, 230V",
+  "tipping": "Service is included in prices and tipping is not expected anywhere. Leaving a little for an outstanding tour guide is fine but optional.",
+  "tap_water": "Safe and excellent everywhere. Hot water comes from geothermal sources and smells of sulphur; let the cold tap run for drinking water, which is fine. Never buy bottled water.",
+  "payments": "Cards and phone payments work everywhere, even for a coffee, a hot dog stand or a pool entry, and many places no longer take cash. Make sure your card has a PIN, because unattended fuel pumps ask for one. You do not need to withdraw krónur at all on a short visit.",
+  "rideshare_apps": [
+    "Hopp (taxis and e-scooters, Reykjavík)",
+    "Taxi company apps (Hreyfill, BSR)"
+  ],
+  "rideshare_note": "Background knowledge: Uber and Bolt do not operate in Iceland. Taxis are metered and expensive; the Hopp app books licensed taxis as well as renting e-scooters. Airport transfers are by Flybus, Airport Direct or the public bus 55.",
+  "transit_note": "There are no trains. Strætó runs city buses in Reykjavík and long-distance buses round the country, with the Klappið app for tickets. Most visitors reach sights outside Reykjavík by tour bus or rental car. Domestic flights (Icelandair) link Reykjavík's city airport to Akureyri, Egilsstaðir and Ísafjörður.",
+  "health_notes": "No special vaccinations are needed beyond routine ones. Healthcare is good but visitors from outside the EEA pay in full, so carry travel or student health insurance that covers Iceland, including search and rescue. The real dangers are natural: fast-changing weather, sneaker waves on black-sand beaches such as Reynisfjara, crevasses on glaciers, scalding water at geothermal areas, and volcanic eruptions on the Reykjanes peninsula, where gas pollution and lava can close roads and the town of Grindavík at short notice. Follow police and Civil Protection closures, check SafeTravel.is and the Icelandic Met Office (vedur.is) before every trip out of town, and never drive on closed roads (F-roads need a 4x4 and are closed most of the year). Winter brings very short days, icy pavements (bring shoe spikes) and storms that close highways. Health clinics (heilsugæsla) handle minor issues in office hours; Landspítali in Reykjavík runs the main emergency department.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.isl.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 4 May 2026 (US Eastern time). The advisory calls Iceland generally safe and flags fast-changing weather, dangerous natural features, active volcanoes, earthquakes and petty crime at tourist sites. Read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches.",
+  "tourist_tax_note": "Iceland charges a national lodging tax per 'lodging tax unit' (one unit sold for up to one day, including overnight), not per person: since 1 January 2025 ISK 800 per unit at hotels, guesthouses and similar licensed places, and ISK 400 per unit at campsites and campervan spots. Cruise passengers on international voyages pay a separate ISK 2,500 infrastructure fee per day.",
+  "tourist_tax_sources": [
+    "https://www.skatturinn.is/english/companies/tax-issues/lodging-tax"
+  ],
+  "sim": "Iceland is in the EEA, so EU roaming rules cover it and EU SIMs and eSIMs work at home prices. Local prepaid SIMs (Síminn, Nova, Vodafone) are sold at Keflavík airport and in convenience stores. Coverage is good on the Ring Road but patchy in the highlands.",
+  "driving_side": "right",
+  "student_cards": "Many museums and swimming pools give a student or youth price with an ISIC or university ID; Strætó has discounted fares for young people.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "verification": "knowledge"
+}
