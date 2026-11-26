@@ -1,0 +1,626 @@
+{
+  "id": "cambridge",
+  "name": "Cambridge",
+  "country_code": "GB",
+  "region": "Western Europe",
+  "lat": 52.2053,
+  "lng": 0.1218,
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English"
+  ],
+  "tagline": "A river lined with 800-year-old colleges, best seen from a punt or a bicycle, under an hour from London.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Cambridge (visiting student places at a few colleges; Pembroke-King's and other summer programmes)",
+      "Anglia Ruskin University",
+      "Placements through IFSA, Arcadia and Butler"
+    ],
+    "note": "Semester places at the university are scarce, so most US students here are on year-long visiting schemes or summer programmes; far more arrive as day-trippers from London. Terms are three short blocks of 8 weeks."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "STN",
+        "name": "London Stansted (Cambridge has no scheduled passenger airport of its own)",
+        "km_to_center": 45
+      }
+    ],
+    "main_rail_stations": [
+      "Cambridge (fast trains from London King's Cross in about 50 minutes; slower trains from Liverpool Street; direct trains to Stansted Airport). A 25-minute walk or short bus ride from the centre",
+      "Cambridge North (for the Science Park)",
+      "Cambridge South (opened 28 June 2026, for the Biomedical Campus)"
+    ],
+    "intercity_bus": "National Express coaches stop at Parkside, beside Parker's Piece: Stansted, Heathrow, Gatwick and London."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "STN",
+      "mode": "train",
+      "route": "Direct CrossCountry or Greater Anglia train from the station under the terminal",
+      "to": "Cambridge station",
+      "minutes": 34,
+      "price": 8,
+      "currency": "GBP",
+      "notes": "Advance singles start at GBP 8; a ticket bought at the station on the day costs more. About 34 minutes on average, 29 at best, with roughly 40 trains a day between about 04:20 and 23:45. Do not board the Stansted Express: it goes to London, not Cambridge. From Cambridge station, walk 25 minutes or take any bus marked 'city centre'.",
+      "verification": "verified",
+      "source": "https://www.thetrainline.com/train-times/stansted-airport-to-cambridge"
+    },
+    {
+      "from_iata": "STN",
+      "mode": "coach",
+      "route": "National Express from the airport coach station",
+      "to": "Parkside (Parker's Piece)",
+      "minutes": 45,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Drops closer to the centre than the train and covers hours when trains are not running; fares move with demand, so book ahead.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "STN",
+      "mode": "taxi",
+      "route": "Pre-booked private hire via the M11",
+      "to": "Central Cambridge",
+      "minutes": 40,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Several times the train fare; pre-book a Cambridge firm rather than taking the airport rank.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The historic core is tiny and mostly closed to cars; walk it, or cycle like everyone else. Stagecoach and Whippet buses link the station, the centre and the outer colleges. No tram or metro.",
+    "tickets": [
+      {
+        "name": "Single bus fare (national cap)",
+        "price": 3,
+        "currency": "GBP",
+        "notes": "Singles on local buses cost no more than GBP 3 in 2026; the cap drops to GBP 2 for the whole of 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://thebusway.info/prices.shtml",
+          "https://www.gov.uk/government/speeches/2-bus-fares-from-january-2027"
+        ]
+      },
+      {
+        "name": "Universal bus (route U) city flat fare",
+        "price": 2.8,
+        "currency": "GBP",
+        "notes": "Station, centre, West Cambridge and Addenbrooke's; GBP 2 with any student ID.",
+        "verification": "verified",
+        "source": "https://thebusway.info/prices.shtml"
+      },
+      {
+        "name": "Cambridge DayRider (Stagecoach, one day)",
+        "price": 6.8,
+        "currency": "GBP",
+        "notes": "Worth it from the third ride. The source page is undated; confirm in the Stagecoach app.",
+        "verification": "verified",
+        "source": "https://thebusway.info/prices.shtml"
+      }
+    ],
+    "passes": [
+      "A 16-25 Railcard cuts a third off trains to London, Ely and Stansted",
+      "PlusBus add-on with a train ticket gives a day of city buses",
+      "The GBP 1 Tiger bus pass is for under-25s who live in Cambridgeshire, not visitors"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Stagecoach Bus",
+      "Trainline",
+      "National Rail",
+      "Voi",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "Panther Taxis (local firm with its own app)"
+    ],
+    "bikes_scooters": "The most bike-heavy city in Britain: flat, with cycle lanes and racks everywhere. Voi rents e-bikes and e-scooters by app (e-scooters need a driving licence), and shops near the station hire ordinary bikes by the day. Lock the frame to something fixed; bike theft is the city's signature crime.",
+    "night_transport": "Buses thin out after about 11pm and there is no real night network. The centre is walkable; otherwise use the taxi ranks on St Andrew's Street and at the station, or an app."
+  },
+  "neighborhoods": [
+    {
+      "name": "Historic centre",
+      "vibe": "King's Parade, the market square and the old colleges; beautiful, crowded by day, quiet by midnight",
+      "stay_here_if": "You have one night and want everything on foot"
+    },
+    {
+      "name": "Station quarter and Hills Road",
+      "vibe": "Modern hotels, the youth hostel and chain restaurants around the railway station",
+      "stay_here_if": "You want the cheapest beds and an early train"
+    },
+    {
+      "name": "Mill Road and Romsey",
+      "vibe": "The independent high street: global groceries, cheap restaurants, pubs and vintage shops",
+      "stay_here_if": "You want local life and better-value food"
+    },
+    {
+      "name": "Castle Hill and Chesterton Road",
+      "vibe": "Guesthouses north of the river, near Jesus Green and the Magdalene Street pubs",
+      "stay_here_if": "You want B&B prices a 10-minute walk from the colleges"
+    },
+    {
+      "name": "Newnham",
+      "vibe": "Leafy and residential, beside the Backs and the path to Grantchester",
+      "stay_here_if": "You want quiet and river walks"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "King's College Chapel",
+      "category": "landmark",
+      "why": "The largest fan-vaulted ceiling in the world, Tudor stained glass and a Rubens altarpiece",
+      "price_note": "Adults GBP 15.75 on weekdays and GBP 16.75 at weekends online, GBP 17 and GBP 18 at the door; students with ID GBP 13.25 and GBP 14.25 online. Includes the college grounds.",
+      "booking": "recommended",
+      "student_tip": "Numbers are limited, so buy online. In term time, Choral Evensong is free: join the queue at the gate about 45 minutes before",
+      "verification": "verified",
+      "source": "https://shop.kings.cam.ac.uk/pages/visiting-kings-college-chapel"
+    },
+    {
+      "name": "Punting on the Backs",
+      "category": "experience",
+      "why": "The river runs behind seven colleges and under nine bridges; a punt is the only way to see most of it",
+      "price_note": "Self-hire is priced per boat per hour (up to six people); shared chauffeured tours are priced per person and are cheaper booked online than from a seller on the street",
+      "booking": "recommended",
+      "student_tip": "Go before 11am or after 5pm in summer, when the river is not a traffic jam; ask the punt stations about student rates"
+    },
+    {
+      "name": "Fitzwilliam Museum",
+      "category": "museum",
+      "why": "The university's art and antiquities museum: Egyptian coffins, Titian, Monet, armour",
+      "price_note": "Free; some exhibitions are ticketed, with pay-what-you-can on the first Sunday of the month",
+      "booking": "none",
+      "student_tip": "Closed Mondays; open 10am-5pm Tuesday to Saturday and from noon on Sundays",
+      "verification": "verified",
+      "source": "https://www.fitzmuseum.cam.ac.uk/visit"
+    },
+    {
+      "name": "Trinity College and the Wren Library",
+      "category": "landmark",
+      "why": "Newton's college, with the largest court in Cambridge; the library shows his notebook and the Winnie-the-Pooh manuscript",
+      "price_note": "Small charge for the college; the Wren Library is free but opens only for a couple of hours around midday",
+      "booking": "none"
+    },
+    {
+      "name": "St John's College and the Bridge of Sighs",
+      "category": "landmark",
+      "why": "Courts running down to the river and the covered bridge everyone photographs",
+      "price_note": "Paid, with a student rate",
+      "booking": "none"
+    },
+    {
+      "name": "Queens' College and the Mathematical Bridge",
+      "category": "landmark",
+      "why": "Half-timbered medieval court and a wooden bridge wrongly credited to Newton",
+      "price_note": "Paid to enter; the bridge is free to see from Silver Street",
+      "booking": "none"
+    },
+    {
+      "name": "Great St Mary's Church tower",
+      "category": "viewpoint",
+      "why": "123 steps to the rooftop view over King's and the market square",
+      "price_note": "Church free; small charge for the tower",
+      "booking": "none"
+    },
+    {
+      "name": "Kettle's Yard",
+      "category": "museum",
+      "why": "A collector's house left exactly as he lived in it, with modern art among pebbles and plants",
+      "price_note": "Gallery free; the house has timed tickets",
+      "booking": "recommended"
+    },
+    {
+      "name": "Cambridge University Botanic Garden",
+      "category": "outdoors",
+      "why": "Forty acres of gardens and glasshouses near the station",
+      "price_note": "Paid; cheaper for students",
+      "booking": "none"
+    },
+    {
+      "name": "Grantchester Meadows",
+      "category": "outdoors",
+      "why": "A 45-minute riverside walk to a village of thatched pubs and an orchard tea garden",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Walk out and take the bus back, or punt there on the upper river in summer"
+    },
+    {
+      "name": "University museums on Downing Street",
+      "category": "museum",
+      "why": "Dinosaur skeletons at the Sedgwick, a fin whale at Zoology, totem poles at Archaeology and Anthropology",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "The Fitzwilliam and the other university museums (Sedgwick, Zoology, Archaeology and Anthropology, Polar, Whipple) are free",
+    "Choral Evensong at King's, St John's or Trinity in term time: free, and you get inside the chapel",
+    "Walk the Backs along Queen's Road and cross Garret Hostel Lane bridge for the punt views without paying",
+    "Castle Mound for a free view over the rooftops",
+    "Grantchester Meadows, Jesus Green and Midsummer Common",
+    "The Corpus Clock and its time-eating grasshopper on King's Parade"
+  ],
+  "student_discounts": [
+    "Student tickets at King's and the other paying colleges with a university ID or ISIC",
+    "GBP 2 flat fare on the Universal bus with a student card",
+    "16-25 Railcard for trains; punt companies run student schemes"
+  ],
+  "hidden_gems": [
+    "The Wren Library at Trinity, open briefly around midday",
+    "Jesus Green Lido, a 90-metre outdoor pool open in summer",
+    "The Orchard Tea Garden in Grantchester, where you eat scones in deckchairs under apple trees",
+    "Mill Road for food from a dozen countries",
+    "Parker's Piece, where the rules that became association football were first posted",
+    "The Polar Museum, with relics of Scott's last expedition"
+  ],
+  "day_trips": [
+    {
+      "name": "Ely",
+      "minutes": 15,
+      "mode": "train",
+      "why": "A huge cathedral rising out of the fens, and Oliver Cromwell's house"
+    },
+    {
+      "name": "London",
+      "minutes": 50,
+      "mode": "train to King's Cross",
+      "why": "The capital for a day; the British Library is next to the station"
+    },
+    {
+      "name": "Grantchester",
+      "minutes": 45,
+      "mode": "walk, bike or punt",
+      "why": "Meadows, pubs and the Orchard Tea Garden"
+    },
+    {
+      "name": "Imperial War Museum Duxford",
+      "minutes": 40,
+      "mode": "bus (limited service; check times)",
+      "why": "Europe's largest air museum, with Spitfires and a Concorde"
+    },
+    {
+      "name": "Bury St Edmunds",
+      "minutes": 45,
+      "mode": "train",
+      "why": "Abbey ruins, a market and England's smallest pub"
+    },
+    {
+      "name": "Norwich",
+      "minutes": 80,
+      "mode": "train",
+      "why": "Medieval lanes, a Norman castle and a daily market"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "london",
+    "oxford",
+    "york",
+    "edinburgh",
+    "bath",
+    "brighton",
+    "amsterdam",
+    "dublin"
+  ],
+  "food_drink": {
+    "must_try": [
+      "A sticky Chelsea bun from Fitzbillies",
+      "Sunday roast in a riverside pub",
+      "Cambridge burnt cream, the college version of creme brulee",
+      "A pint of local ale in a pub on the King Street run",
+      "Cream tea in the orchard at Grantchester"
+    ],
+    "cheap_eats": [
+      "Market Square food stalls (daily)",
+      "Mill Road for Korean, Lebanese, Indian and Chinese plates",
+      "Late-night takeaways on Rose Crescent and Regent Street",
+      "Supermarket picnic on the Backs or Jesus Green"
+    ],
+    "coffee": [
+      "Fitzbillies (Trumpington Street)",
+      "Hot Numbers (Gwydir Street and Trumpington Street)",
+      "Bould Brothers"
+    ],
+    "markets": [
+      "Cambridge Market, Market Square (daily; crafts and food at weekends)"
+    ],
+    "typical_prices": {
+      "coffee": 3.6,
+      "pint": 6,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "GBP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "City centre",
+        "vibe": "Old pubs around Bene't Street, King Street and Magdalene Bridge; a handful of clubs near St Andrew's Street"
+      },
+      {
+        "name": "Mill Road",
+        "vibe": "Craft beer pubs and live music, more locals than students"
+      },
+      {
+        "name": "Riverside (Quayside and the Mill Pond)",
+        "vibe": "Summer evening drinks on the grass by the river"
+      }
+    ],
+    "venues": [
+      {
+        "name": "The Eagle",
+        "type": "historic pub",
+        "note": "17th-century coaching inn on Bene't Street where Crick and Watson announced the structure of DNA; open daily to 11pm"
+      },
+      {
+        "name": "Cambridge Junction",
+        "type": "music and arts venue",
+        "note": "Gigs, comedy and theatre near the station, with a full programme through late 2026"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs close around 11pm, a few at midnight on weekends; clubs run to about 3am.",
+    "dress_code_note": "Casual. Carry a passport or physical driving licence: doors check ID for anyone who looks under 25.",
+    "student_nights": "College bars are for members and their guests. Club nights follow university terms, with the busiest on Wednesdays and Sundays. In May Week (mid-June, after exams) the colleges hold all-night ticket-only balls; outside term the clubs are quiet."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Legal for over-18s on the commons and by the river; the council lists no alcohol control order among its public space orders as of this research. Police can still take alcohol from anyone causing trouble or under 18, and colleges set their own rules on their grounds.",
+    "verification": "verified",
+    "source": "https://www.cambridge.gov.uk/public-spaces-protection-orders"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Cambridge Half Marathon",
+      "Cambridge Festival: free talks and open labs (March to April)"
+    ],
+    "May": [
+      "Cambridge Beer Festival on Jesus Green (late May)"
+    ],
+    "Jun": [
+      "Strawberry Fair, a free one-day music fair on Midsummer Common (first Saturday of June)",
+      "May Bumps rowing races and May Week college balls (mid-June, despite the name)",
+      "Midsummer Fair"
+    ],
+    "Jul": [
+      "Cambridge Shakespeare Festival in college gardens (July to August)",
+      "Cambridge Folk Festival city-wide events (late July)"
+    ],
+    "Aug": [
+      "Cambridge Folk Festival at Cherry Hinton Hall (1-2 August in 2026)"
+    ],
+    "Sep": [
+      "Open Cambridge: free access to college and university buildings"
+    ],
+    "Oct": [
+      "Cambridge Film Festival",
+      "Students return for Michaelmas term"
+    ],
+    "Nov": [
+      "Bonfire Night fireworks on Midsummer Common (5 November)"
+    ],
+    "Dec": [
+      "Mill Road Winter Fair (first Saturday of December)",
+      "A Festival of Nine Lessons and Carols at King's (24 December; people queue from early morning)"
+    ]
+  },
+  "events_verification": "Folk Festival 2026 dates verified with the city council; the rest are recurring events from background knowledge, so confirm each year's dates",
+  "events_sources": [
+    "https://www.cambridge.gov.uk/news/2026/03/19/cambridge-folk-festival-presents-a-city-wide-programme-of-events"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Tour groups and language schools fill King's Parade and the river; students are away"
+      },
+      {
+        "month": "Apr-Jun",
+        "why": "Exam term: many colleges close to visitors, some for weeks, until mid-June"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold fenland wind, dark by 4:30pm, and many punt operators run reduced hours"
+      }
+    ],
+    "weather_summary": "One of the driest parts of Britain but flat and windy; cold winters, mild summers with the odd hot spell."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      50
+    ],
+    "budget_hotel": [
+      90,
+      160
+    ],
+    "mid_hotel": [
+      150,
+      260
+    ],
+    "daily_budget": 65,
+    "currency": "GBP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Cambridge as of this research. Hotels voted down a GBP 2 per room charge in July 2024, and England's planned visitor levy powers for mayors have not started anywhere.",
+      "verification": "verified",
+      "sources": [
+        "https://www.varsity.co.uk/news/27907",
+        "https://www.gov.uk/government/consultations/overnight-visitor-levy-in-england"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe. Bike theft is rife and bikes come at you from every direction; violent crime is rare.",
+    "pickpocket_hotspots": [
+      "King's Parade and the market square in summer crowds",
+      "Grand Arcade shopping centre",
+      "The railway station and its bike park (bike theft)"
+    ],
+    "scams": [
+      "Street punt sellers quoting inflated prices or selling for unlicensed operators; book online or at the punt stations at Quayside, Silver Street and Trinity",
+      "Tours sold on the street as 'official university tours'; none of them are",
+      "Bikes sold cheaply online or on the street are often stolen"
+    ],
+    "areas_caution_night": [
+      "Parker's Piece, Christ's Pieces, Jesus Green and Midsummer Common are poorly lit; stick to the lit paths after dark",
+      "Riverside paths late at night, especially after drinking"
+    ],
+    "emergency": "999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone everywhere, including market stalls and punts.",
+    "tap_water": "Safe; very hard water.",
+    "plug": "Type G",
+    "sim_esim": "See country rules.",
+    "closures": "Colleges close to visitors for much of exam term (late April to mid-June), for graduations and over Christmas, and set their own hours the rest of the year. The Fitzwilliam is closed on Mondays. Shops shut around 6pm, and 5pm on Sundays.",
+    "lgbtq": "Friendly; Cambridge Pride is held in June.",
+    "accessibility": "Flat throughout, with low-floor buses, but narrow pavements, cobbled lanes and steps into many college buildings. Punts are not wheelchair accessible without help from the operator."
+  },
+  "etiquette": [
+    "Keep off college lawns and out of staircases; a 'closed' sign at the gate means closed",
+    "Do not walk or stand in cycle lanes, and check for bikes before crossing",
+    "Punts keep right on the river; the pole goes at the back in Cambridge",
+    "Order and pay at the bar in pubs"
+  ],
+  "rules_and_fines_2026": [
+    "Punt and tour touting is banned by a council order across most of the centre, outside a few marked spots; sellers who approach you elsewhere are breaking it",
+    "Colleges are private property: entering a closed college or climbing in can get you removed",
+    "Privately owned e-scooters are illegal on public roads and pavements; only the rental scheme's scooters are allowed",
+    "Bikes need lights after dark, and police run regular checks in autumn",
+    "UK ETA (GBP 20) required before boarding"
+  ],
+  "whats_new_2026": [
+    "Cambridge South station opened on 28 June 2026 with direct trains to London and Stansted Airport",
+    "Cambridge Folk Festival came back in 2026 as a two-day weekend (1-2 August) with events across the city in the run-up",
+    "England's GBP 3 bus fare cap becomes GBP 2 for the whole of 2027",
+    "The government confirmed in September 2026 that mayors will get powers to charge an overnight visitor levy; none applies in Cambridge yet",
+    "UK ETA mandatory since 25 February 2026 (GBP 20)"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "university",
+      "history",
+      "architecture",
+      "punting",
+      "museums",
+      "cycling"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Most students visit as a day trip from London (50 minutes from King's Cross), and King's, a punt and the Fitzwilliam fit in one day. Beds are few and pricey, so one night is plenty; add a second only for Ely or Grantchester. Warn that many colleges shut to visitors from late April to mid-June. Stansted is 30 minutes away by direct train, which makes Cambridge an easy first or last stop around a budget flight."
+  },
+  "sources": [
+    {
+      "label": "Stansted Airport to Cambridge trains (Trainline)",
+      "url": "https://www.thetrainline.com/train-times/stansted-airport-to-cambridge",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Cambridge bus fares and day tickets (The Busway)",
+      "url": "https://thebusway.info/prices.shtml",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GBP 2 bus fares from January 2027 (GOV.UK)",
+      "url": "https://www.gov.uk/government/speeches/2-bus-fares-from-january-2027",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "King's College Chapel visitor tickets",
+      "url": "https://shop.kings.cam.ac.uk/pages/visiting-kings-college-chapel",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Fitzwilliam Museum visit page",
+      "url": "https://www.fitzmuseum.cam.ac.uk/visit",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Cambridge City Council public spaces protection orders",
+      "url": "https://www.cambridge.gov.uk/public-spaces-protection-orders",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Cambridge hotels reject accommodation levy (Varsity, July 2024)",
+      "url": "https://www.varsity.co.uk/news/27907",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Overnight visitor levy in England: consultation and government response (GOV.UK)",
+      "url": "https://www.gov.uk/government/consultations/overnight-visitor-levy-in-england",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "UK tourist taxes: where they are charged (Yahoo News, 11 September 2026)",
+      "url": "https://www.yahoo.com/news/articles/much-tourist-taxes-uk-where-153252508.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Cambridge South station opens (GOV.UK)",
+      "url": "https://www.gov.uk/government/news/cambridge-south-station-opens",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Cambridge Folk Festival 2026 (Cambridge City Council)",
+      "url": "https://www.cambridge.gov.uk/news/2026/03/19/cambridge-folk-festival-presents-a-city-wide-programme-of-events",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "The Eagle (Greene King)",
+      "url": "https://www.greeneking.co.uk/pubs/cambridgeshire/eagle",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Cambridge Junction",
+      "url": "https://www.junction.co.uk/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Stansted to Cambridge walk-up train fare (only the GBP 8 advance fare is sourced) and the National Express coach fare",
+      "Stagecoach single fares and DayRider price (third-party page, undated; Stagecoach's own site could not be opened)",
+      "Punt hire and chauffeured tour prices, and student punt rates",
+      "Terms and fixed penalty of the 2023 punt touting order, and whether a 2026 replacement was adopted",
+      "College admission prices other than King's (Trinity, St John's, Queens'), Great St Mary's tower, Botanic Garden, Kettle's Yard",
+      "Uber coverage and Voi rental rules in Cambridge",
+      "Whether the Folk Festival skipped 2025 (reported, not confirmed on an opened page) and its 2027 dates",
+      "Event dates for the study year (Strawberry Fair, Beer Festival, Bumps, May Week)",
+      "College closure dates in exam term",
+      "cafe and food names",
+      "venue list"
+    ]
+  }
+}

@@ -1,0 +1,630 @@
+{
+  "id": "hamburg",
+  "name": "Hamburg",
+  "country_code": "DE",
+  "region": "Central Europe",
+  "lat": 53.5511,
+  "lng": 9.9937,
+  "timezone": "Europe/Berlin",
+  "currency": "EUR",
+  "languages": [
+    "German",
+    "English widely spoken"
+  ],
+  "tagline": "A working port with red-brick warehouses, harbor ferries on a transit ticket and Germany's rowdiest night out on the Reeperbahn.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universität Hamburg",
+      "HAW Hamburg (University of Applied Sciences)",
+      "Hamburg University of Technology (TUHH)",
+      "Bucerius Law School",
+      "Smith College Program in Hamburg"
+    ],
+    "note": "Germany's second city has around 100,000 students but far fewer US programs than Berlin or Munich, so you will mostly be among Germans and other Europeans."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "HAM",
+        "name": "Hamburg Airport (Helmut Schmidt)",
+        "km_to_center": 9
+      }
+    ],
+    "main_rail_stations": [
+      "Hamburg Hauptbahnhof (ICE to Berlin, Cologne, Frankfurt and Munich; direct trains to Copenhagen; very crowded)",
+      "Hamburg-Altona",
+      "Hamburg Dammtor (closest to the university)",
+      "Hamburg-Harburg"
+    ],
+    "intercity_bus": "FlixBus and other coaches use the ZOB (central bus station), a two-minute walk from Hauptbahnhof"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "HAM",
+      "mode": "train",
+      "route": "S-Bahn S1",
+      "to": "Hauptbahnhof (continues to Jungfernstieg, Landungsbrücken, Reeperbahn and Altona)",
+      "minutes": 25,
+      "price": 4.1,
+      "currency": "EUR",
+      "notes": "A normal Hamburg AB single ticket (2026 price; EUR 3.81 in the hvv app, which loses its discount in 2027). Trains every 10 minutes from the station under the terminals. Heading to the airport, the S1 splits at Ohlsdorf: sit in the front part of the train. Deutschlandticket valid.",
+      "verification": "verified",
+      "sources": [
+        "https://www.hamburg.de/verkehr/hvv/hvv-preiserhoehung-410930",
+        "https://www.bahn.de/strecke/flughafen-hamburg"
+      ]
+    },
+    {
+      "from_iata": "HAM",
+      "mode": "taxi",
+      "route": "Metered taxi, Uber or Bolt",
+      "to": "City center or St. Pauli",
+      "minutes": 25,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Roughly EUR 30-40 on the meter. The S-Bahn is as fast in daytime traffic.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "U-Bahn, S-Bahn, buses and harbor ferries on one hvv ticket. No barriers; inspectors check often. The center, Speicherstadt and St. Pauli are walkable from each other, but the city is spread out along the Elbe.",
+    "tickets": [
+      {
+        "name": "Single ticket Hamburg AB (the whole city, including the airport)",
+        "price": 4.1,
+        "currency": "EUR",
+        "notes": "2026 price; stays EUR 4.10 in 2027. EUR 3.81 online or in the app during 2026.",
+        "verification": "verified",
+        "source": "https://www.hamburg.de/verkehr/hvv/hvv-preiserhoehung-410930"
+      },
+      {
+        "name": "Short trip (Kurzstrecke / Nahbereich)",
+        "price": 2.1,
+        "currency": "EUR",
+        "notes": "For a few stops; EUR 2.20 from 1 January 2027.",
+        "verification": "verified",
+        "source": "https://www.hamburg.de/verkehr/hvv/hvv-preiserhoehung-410930"
+      },
+      {
+        "name": "Day ticket Hamburg AB",
+        "price": 8.2,
+        "currency": "EUR",
+        "notes": "Costs the same as two singles, so it pays off on the third ride; includes the harbor ferries. Unchanged in 2027.",
+        "verification": "verified",
+        "source": "https://www.hamburg.de/verkehr/hvv/hvv-preiserhoehung-410930"
+      },
+      {
+        "name": "Group day ticket Hamburg AB (up to 5 people)",
+        "price": 16.4,
+        "currency": "EUR",
+        "notes": "Cheaper than separate day tickets from two people up. Unchanged in 2027.",
+        "verification": "verified",
+        "source": "https://www.hamburg.de/verkehr/hvv/hvv-preiserhoehung-410930"
+      }
+    ],
+    "passes": [
+      "Deutschlandticket (see country rules) covers everything in the hvv network, including the harbor ferries and regional trains to Lübeck, Lüneburg and Bremen",
+      "Hamburg CARD: day ticket plus museum and harbor-tour discounts; only worth it if you will use two or more of the discounts",
+      "Students enrolled at a Hamburg university get the Deutschlandticket through their semester fee"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "hvv (tickets and journey planner)",
+      "hvv switch (tickets plus StadtRAD, scooters and MOIA in one app)",
+      "hvv Any (check in, check out; it bills the cheapest fare)",
+      "DB Navigator"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW",
+      "MOIA (shared electric vans, Hamburg only)"
+    ],
+    "bikes_scooters": "StadtRAD red rental bikes have stations everywhere and short rides are very cheap; Lime, Voi, Bolt and Dott run e-scooters. Flat city, lots of bike lanes, frequent wind and rain.",
+    "night_transport": "U-Bahn and S-Bahn run all night on Friday and Saturday nights. On other nights they stop around 12:30am and night buses take over, most of them starting at Rathausmarkt."
+  },
+  "neighborhoods": [
+    {
+      "name": "St. Pauli",
+      "vibe": "Reeperbahn, music clubs, harbor views, FC St. Pauli; loud and messy at weekends",
+      "stay_here_if": "Nightlife is why you came and you can sleep through noise"
+    },
+    {
+      "name": "Sternschanze and Karolinenviertel",
+      "vibe": "Left-wing, student-heavy quarter of bars, cheap food, record shops and street art",
+      "stay_here_if": "You want the best bars and cafes without the Reeperbahn crowds"
+    },
+    {
+      "name": "St. Georg",
+      "vibe": "Next to Hauptbahnhof: hostels and budget hotels, the LGBTQ+ strip on Lange Reihe, the Alster lake; rough edges around Hansaplatz and Steindamm",
+      "stay_here_if": "You want cheap beds and easy trains"
+    },
+    {
+      "name": "Altona and Ottensen",
+      "vibe": "Former Danish town turned relaxed local neighborhood with small shops and the Elbe beach nearby",
+      "stay_here_if": "You want a calmer, lived-in base on the S-Bahn"
+    },
+    {
+      "name": "Altstadt, Neustadt and HafenCity",
+      "vibe": "Town hall, shopping arcades, canals, the warehouse district and the Elbphilharmonie",
+      "stay_here_if": "You have a short stay and want the sights on foot"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Speicherstadt and HafenCity",
+      "category": "landmark",
+      "why": "The world's largest warehouse district, red brick over canals, and the new harbor quarter next to it; a UNESCO World Heritage site",
+      "price_note": "Free to walk; best at dusk when the warehouses are lit",
+      "booking": "none"
+    },
+    {
+      "name": "Elbphilharmonie Plaza",
+      "category": "viewpoint",
+      "why": "Public viewing deck 37 meters up between the old warehouse and the glass concert hall, reached by a long curved escalator",
+      "price_note": "No longer free: EUR 5 since 5 October 2026 (EUR 3 reduced). Included if you hold a concert ticket",
+      "booking": "recommended",
+      "student_tip": "A cheap seat for a concert gets you the plaza and the hall itself; under-30s can find heavily discounted tickets",
+      "verification": "verified",
+      "source": "https://www.volksstimme.de/panorama/elbphilharmonie-plaza-kostet-ab-montag-funf-euro-4332862"
+    },
+    {
+      "name": "Miniatur Wunderland",
+      "category": "unique",
+      "why": "The world's largest model railway, with a working miniature airport; far better than it sounds and Germany's most popular paid attraction",
+      "price_note": "Paid, about EUR 22 with a reduced student price; timed tickets sell out, especially on rainy days and weekends",
+      "booking": "required",
+      "student_tip": "Late-evening slots are the quietest",
+      "verification": "knowledge"
+    },
+    {
+      "name": "Landungsbrücken, harbor ferry 62 and the Old Elbe Tunnel",
+      "category": "experience",
+      "why": "Ride the public ferry to Finkenwerder for a harbor cruise on a transit ticket, then walk under the river through the 1911 tunnel",
+      "price_note": "Ferry included in any hvv ticket or the Deutschlandticket; the tunnel is free on foot or by bike",
+      "booking": "none",
+      "student_tip": "Skip the paid harbor tours unless you want to go into the container port"
+    },
+    {
+      "name": "St. Michael's Church (Michel)",
+      "category": "viewpoint",
+      "why": "The city's landmark baroque church; the tower platform looks over the port",
+      "price_note": "Church free (donation); small fee for the tower, reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Reeperbahn and St. Pauli",
+      "category": "neighborhood",
+      "why": "The old sailors' red-light mile, now mostly bars, theaters and music clubs; the Beatles learned their trade here",
+      "price_note": "Free to walk; Beatles-Platz and the Grosse Freiheit are the music-history stops",
+      "booking": "none"
+    },
+    {
+      "name": "Fischmarkt (Sunday fish market)",
+      "category": "food",
+      "why": "Dawn market by the Elbe with shouting traders, fish rolls and live bands in the old auction hall; the traditional end of a Saturday night out",
+      "price_note": "Free entry; Sundays only, early morning until 9:30am",
+      "booking": "none"
+    },
+    {
+      "name": "Rathaus and the Alster lakes",
+      "category": "landmark",
+      "why": "The grand town hall on Rathausmarkt and the two city lakes behind it; walk or jog the Outer Alster loop",
+      "price_note": "Free; guided tours of the Rathaus cost a few euros",
+      "booking": "none"
+    },
+    {
+      "name": "Planten un Blomen",
+      "category": "outdoors",
+      "why": "Central park with a Japanese garden and, in summer, nightly water-light concerts on the lake",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Hamburger Kunsthalle",
+      "category": "museum",
+      "why": "One of Germany's big art museums, from medieval altars to Caspar David Friedrich and contemporary work",
+      "price_note": "Paid; reduced with a student ID; free for under-18s",
+      "booking": "none"
+    },
+    {
+      "name": "St. Nikolai Memorial",
+      "category": "history",
+      "why": "The bombed-out church left as a war memorial, with a lift up the spire and a museum on the 1943 firestorm in the crypt",
+      "price_note": "Small fee for the lift and museum",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Ferry 62 from Landungsbrücken to Finkenwerder: a harbor cruise on a normal transit ticket",
+    "Walk through the Old Elbe Tunnel to the south bank for the skyline view",
+    "Elbe beach at Övelgönne: sit in the sand and watch container ships pass",
+    "Water-light concerts in Planten un Blomen on summer evenings",
+    "Sunday Fischmarkt",
+    "Dockland office building: climb the outside stairs to a free rooftop view of the port",
+    "Free lunchtime organ music at the Michel and free exhibitions at the Rathaus"
+  ],
+  "student_discounts": [
+    "Reduced tickets with a student ID at the Kunsthalle, Miniatur Wunderland, the Michel tower and most museums",
+    "Under-18s are free at Hamburg's state museums",
+    "Elbphilharmonie and theaters sell discounted tickets to students and under-30s",
+    "Hamburg CARD discounts on harbor tours and museums"
+  ],
+  "hidden_gems": [
+    "Treppenviertel in Blankenese: a hillside of stairways and captains' houses above the Elbe (S1 to Blankenese)",
+    "Park Fiction: a small residents' park with fake palm trees and the best free harbor view in St. Pauli",
+    "Gängeviertel: a squatted block of old workers' houses turned artists' collective",
+    "Deichstrasse and Nikolaifleet: the last row of old merchants' houses",
+    "Energiebunker in Wilhelmsburg: a wartime flak tower with a cafe terrace",
+    "The green roof garden on the St. Pauli bunker at Feldstrasse",
+    "Chilehaus and the Kontorhaus district of 1920s brick office blocks",
+    "Isemarkt: a long market under the U-Bahn viaduct on Tuesdays and Fridays"
+  ],
+  "day_trips": [
+    {
+      "name": "Lübeck",
+      "minutes": 45,
+      "mode": "regional train (Deutschlandticket valid)",
+      "why": "Brick Gothic old town on an island, the Holstentor gate and marzipan; add Travemünde beach in summer"
+    },
+    {
+      "name": "Lüneburg",
+      "minutes": 30,
+      "mode": "regional train",
+      "why": "Small medieval salt town with crooked gabled houses and a big student population"
+    },
+    {
+      "name": "Bremen",
+      "minutes": 60,
+      "mode": "IC or regional train",
+      "why": "Market square with the town musicians, the Schnoor lanes and the Böttcherstrasse"
+    },
+    {
+      "name": "Schwerin",
+      "minutes": 60,
+      "mode": "regional or IC train",
+      "why": "A fairy-tale castle on a lake island, now UNESCO-listed"
+    },
+    {
+      "name": "Stade and the Altes Land",
+      "minutes": 60,
+      "mode": "S5 to Stade",
+      "why": "Half-timbered harbor town and orchards along the Elbe; best at blossom time in late April"
+    },
+    {
+      "name": "Cuxhaven and the Wadden Sea",
+      "minutes": 105,
+      "mode": "regional train",
+      "why": "North Sea coast where you can walk the mudflats at low tide"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "copenhagen",
+    "berlin",
+    "amsterdam",
+    "cologne",
+    "dresden",
+    "stockholm",
+    "prague"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Fischbrötchen (a roll with pickled herring, Bismarck herring, fried fish or North Sea shrimp)",
+      "Franzbrötchen (flattened cinnamon-butter pastry, Hamburg's breakfast)",
+      "Labskaus (sailors' mash of corned beef, potato and beetroot with a fried egg and herring)",
+      "Pannfisch (pan-fried fish with mustard sauce)",
+      "Currywurst on the Reeperbahn after midnight",
+      "Rote Grütze (red berry pudding with vanilla sauce)",
+      "Astra or Ratsherrn beer; an Alsterwasser is beer with lemonade",
+      "Pastéis de nata and galão in the Portuguese quarter by the port"
+    ],
+    "cheap_eats": [
+      "Fischbrötchen at the Landungsbrücken piers",
+      "Falafel, döner and Portuguese snack bars around Schulterblatt in the Schanze",
+      "University Mensa near Dammtor",
+      "Lunch menus in the Portuguese quarter",
+      "A Franzbrötchen from any bakery for breakfast"
+    ],
+    "coffee": [
+      "Speicherstadt Kaffeerösterei (roastery in the old coffee warehouses)",
+      "Elbgold (local specialty roaster)",
+      "Public Coffee Roasters"
+    ],
+    "markets": [
+      "Fischmarkt (Sundays at dawn)",
+      "Isemarkt (Tuesdays and Fridays)",
+      "Flohschanze flea market (Saturdays)",
+      "Wochenmarkt on Grossneumarkt"
+    ],
+    "typical_prices": {
+      "coffee": 3.5,
+      "beer": 4.5,
+      "cheap_meal": 11,
+      "sit_down_meal": 26,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Reeperbahn, Grosse Freiheit and Hamburger Berg (St. Pauli)",
+        "vibe": "Clubs, live music, dive bars and stag parties; busiest and rowdiest after midnight"
+      },
+      {
+        "name": "Sternschanze (Schulterblatt, Susannenstrasse)",
+        "vibe": "Bars with pavement tables and people drinking kiosk beers on the street ('cornern')"
+      },
+      {
+        "name": "St. Georg (Lange Reihe)",
+        "vibe": "LGBTQ+ bars and cafes"
+      },
+      {
+        "name": "Ottensen",
+        "vibe": "Neighborhood pubs and small theaters"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Uebel & Gefährlich",
+        "type": "club and concert venue",
+        "note": "On the fourth floor of the wartime bunker at Feldstrasse; indie concerts and club nights"
+      },
+      {
+        "name": "Molotow",
+        "type": "live music club",
+        "note": "St. Pauli's best-known indie rock club; has moved more than once, so check the current address"
+      },
+      {
+        "name": "Grosse Freiheit 36",
+        "type": "concert venue and club",
+        "note": "Big hall on the street where the Beatles played; concerts upstairs and club nights in the Kaiserkeller below"
+      }
+    ],
+    "venues_note": "Verify each venue is open, and its address, before display.",
+    "typical_hours": "Bars fill from 9pm; clubs get going after midnight and run to 5 or 6am. There is no closing hour in St. Pauli, and the Fischmarkt opens as the clubs empty on Sunday.",
+    "dress_code_note": "Casual and weatherproof. The Reeperbahn's big clubs turn away large drunk groups; Schanze bars have no door policy at all.",
+    "student_nights": "Students drink in the Schanze and on Hamburger Berg, where beer and shots are cheapest; midweek club nights and student parties run during term."
+  },
+  "cannabis": {
+    "status": "legal for adults (no shops)",
+    "summary": "See country rules. There are no shops and no legal sales to visitors. Street dealing around the Reeperbahn, Hansaplatz and Sternschanze park is illegal and policed.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Legal in most streets and parks. Drinking is banned around Hauptbahnhof and, since 1 August 2026, across much of St. Georg (Hansaplatz, upper Steindamm, the bus station): EUR 40 for a first offence, up to EUR 200 after that. Carrying sealed drinks through is fine. Alcohol is also banned on hvv trains, buses and stations, and glass bottles are banned on the Reeperbahn on weekend nights.",
+    "verification": "verified",
+    "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/aktuelles/pressemitteilungen/alkoholkonsumverbotszone-am-hauptbahnhof-deutlich-ausgeweitet-1205116"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Spring DOM funfair on the Heiligengeistfeld (late March to late April)"
+    ],
+    "Apr": [
+      "Hamburg Marathon",
+      "Lange Nacht der Museen"
+    ],
+    "May": [
+      "Hafengeburtstag, the port's birthday festival with ship parades and fireworks (around the second weekend)"
+    ],
+    "Jun": [
+      "Elbjazz festival in the port",
+      "Altonale street and arts festival"
+    ],
+    "Jul": [
+      "Summer DOM funfair (late July to late August)",
+      "Schlagermove parade",
+      "Hamburg Pride (CSD) week, parade around the first weekend of August"
+    ],
+    "Aug": [
+      "MS Dockville music and arts festival",
+      "Alstervergnügen street festival around the Inner Alster"
+    ],
+    "Sep": [
+      "Reeperbahn Festival: several hundred club concerts over four days",
+      "Filmfest Hamburg (late September into October)"
+    ],
+    "Nov": [
+      "Winter DOM funfair (early November to early December)",
+      "Christmas market on Rathausmarkt opens 23 November 2026",
+      "Santa Pauli, the adults-only Christmas market on the Reeperbahn"
+    ],
+    "Dec": [
+      "Rathausmarkt Christmas market until 23 December 2026, daily 11am-9pm, with a flying Santa at 4, 6 and 8pm",
+      "Christmas parades on the four Advent Saturdays",
+      "New Year's Eve fireworks at Landungsbrücken"
+    ]
+  },
+  "events_verification": "Rathausmarkt Christmas market 2026 dates verified on hamburg.de; the rest are recurring events from background knowledge (confirm yearly dates).",
+  "events_sources": [
+    "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Dark by 4pm, wet and windy; fine for museums, clubs and Christmas markets, poor for the harbor and beaches"
+      },
+      {
+        "month": "May",
+        "why": "Beds are scarce and pricey over the Hafengeburtstag weekend, when around a million visitors come"
+      }
+    ],
+    "weather_summary": "Maritime: mild summers that rarely get hot, cool grey winters, and rain or drizzle possible any day. Bring a rain jacket rather than an umbrella; the wind wins."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      50
+    ],
+    "budget_hotel": [
+      85,
+      140
+    ],
+    "mid_hotel": [
+      140,
+      230
+    ],
+    "daily_budget": 60,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night, set by the net price each person pays: hostels about EUR 1.20 (EUR 0.60 if the bed costs EUR 25 or less, nothing at EUR 10 or less), hotels about EUR 2.40 for a price of EUR 50-100, EUR 3.60 up to EUR 150, EUR 4.80 up to EUR 200, then EUR 1.20 more for each extra EUR 50. Called the Kultur- und Tourismustaxe; hostels, business trips and minors all pay. The Senate plans to raise the rates by about 25% on 1 January 2027.",
+      "verification": "verified",
+      "sources": [
+        "https://www.hamburg.de/resource/blob/207446/90d2c9949332b9e4619e89478d939012/ktt-merkblatt-data.pdf",
+        "https://www.hamburg-tourism.de/services/kultur-tourismustaxe/",
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/aktuelles/-ueberpruefung-der-hamburger-kommunalabgaben-1130902"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe for a big port city. Trouble is concentrated in two places: the Reeperbahn late at night, where drunk crowds bring theft and fights, and the streets around Hauptbahnhof.",
+    "pickpocket_hotspots": [
+      "Hauptbahnhof concourse and platforms",
+      "Reeperbahn and Grosse Freiheit on weekend nights",
+      "S-Bahn stations Reeperbahn and Landungsbrücken",
+      "Fischmarkt and the Christmas markets",
+      "Crowded S1 airport trains"
+    ],
+    "scams": [
+      "Strip clubs and 'table dance' bars off the Reeperbahn that bill hundreds of euros for a few drinks: check the price list before you sit down and never hand over a card",
+      "Shell-game and dice hustlers on the Reeperbahn and at Landungsbrücken",
+      "Friendly strangers who dance up to you or hug you on the Reeperbahn are often lifting phones and wallets",
+      "Harbor-tour touts at Landungsbrücken: the public ferry covers the same water for the price of a transit ticket"
+    ],
+    "areas_caution_night": [
+      "Hansaplatz and Steindamm in St. Georg, behind Hauptbahnhof",
+      "Side streets off the Reeperbahn after 2am, when most fights happen",
+      "Herbertstrasse is a screened-off red-light street closed to women and under-18s"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards are fine in shops, restaurants and on transit, but kiosks, dive bars on Hamburger Berg, market stalls and some club doors are cash-only. Carry EUR 20-40 on a night out.",
+    "tap_water": "Safe.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming applies; an eSIM is the quickest option for a short stay.",
+    "closures": "Shops close on Sundays; supermarkets inside Hauptbahnhof and Altona station stay open. Many museums close on Mondays. The Fischmarkt is Sunday morning only.",
+    "lgbtq": "Very welcoming; the scene centers on Lange Reihe in St. Georg, and Pride week in late July and early August is one of Germany's biggest.",
+    "accessibility": "Most U-Bahn and S-Bahn stations have elevators and buses are low-floor. The Speicherstadt has cobbles and bridges with steps; harbor ferries are step-free at most piers, depending on the tide."
+  },
+  "etiquette": [
+    "The local greeting is 'Moin', at any time of day",
+    "Stand on the right on escalators, especially the long ones at Hauptbahnhof and the Elbphilharmonie",
+    "Hamburgers are reserved rather than rude; small talk with strangers is not expected",
+    "Do not photograph people working on or near the Reeperbahn's red-light streets",
+    "Return bottles for the deposit, or leave them beside a bin for collectors",
+    "Cross on green; cyclists have priority on the red-paved lanes"
+  ],
+  "rules_and_fines_2026": [
+    "EUR 60 fine for riding without a valid ticket",
+    "Alcohol ban zone around Hauptbahnhof, extended to much of St. Georg from 1 August 2026: EUR 40 first offence, up to EUR 200 for repeats",
+    "No alcohol on hvv trains, buses and stations",
+    "Weapons, including knives, are banned on the Reeperbahn, around Hauptbahnhof and on all public transport; police can search without cause in these zones",
+    "Glass bottles are banned on the Reeperbahn on weekend nights",
+    "The Elbphilharmonie Plaza now needs a paid ticket (EUR 5, reduced EUR 3)"
+  ],
+  "whats_new_2026": [
+    "hvv fares rose on 1 January 2026: single Hamburg AB EUR 4.10, day ticket EUR 8.20",
+    "From 1 January 2027 the short-trip ticket goes to EUR 2.20, the 7% online discount ends and the weekly ticket is dropped; single and day tickets for Hamburg AB stay the same",
+    "The Elbphilharmonie Plaza stopped being free on 5 October 2026",
+    "The alcohol ban around Hauptbahnhof was extended to Hansaplatz, upper Steindamm and the bus station on 1 August 2026, at first for one year",
+    "The Senate has approved raising the Kultur- und Tourismustaxe by EUR 0.20 to EUR 1.20 per night from 1 January 2027; the bill is with the city parliament"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "harbor",
+      "nightlife",
+      "live-music",
+      "architecture",
+      "museums",
+      "christmas-markets"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "May",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Best as a Friday-to-Sunday trip: Saturday night in St. Pauli ends at the Sunday Fischmarkt. Pairs well with Copenhagen (direct train) or Berlin. Penalize November to February for weather unless the trip is for Christmas markets."
+  },
+  "sources": [
+    {
+      "label": "hvv fares 2026 and 2027 (hamburg.de)",
+      "url": "https://www.hamburg.de/verkehr/hvv/hvv-preiserhoehung-410930",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "S1 to Hamburg Airport (Deutsche Bahn)",
+      "url": "https://www.bahn.de/strecke/flughafen-hamburg",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Kultur- und Tourismustaxe fact sheet (Hamburg tax office)",
+      "url": "https://www.hamburg.de/resource/blob/207446/90d2c9949332b9e4619e89478d939012/ktt-merkblatt-data.pdf",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Kultur- und Tourismustaxe for visitors (Hamburg Tourismus)",
+      "url": "https://www.hamburg-tourism.de/services/kultur-tourismustaxe/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Planned 2027 increase in city levies (Hamburg finance authority)",
+      "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/aktuelles/-ueberpruefung-der-hamburger-kommunalabgaben-1130902",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Elbphilharmonie Plaza entry fee (Volksstimme, dpa)",
+      "url": "https://www.volksstimme.de/panorama/elbphilharmonie-plaza-kostet-ab-montag-funf-euro-4332862",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Alcohol ban zone extended (Bezirk Hamburg-Mitte)",
+      "url": "https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/aktuelles/pressemitteilungen/alkoholkonsumverbotszone-am-hauptbahnhof-deutlich-ausgeweitet-1205116",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Rathausmarkt Christmas market 2026 (hamburg.de)",
+      "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Airport taxi fare range",
+      "Miniatur Wunderland price (about EUR 22) and student rate",
+      "Who qualifies for the reduced EUR 3 Elbphilharmonie Plaza ticket",
+      "Reeperbahn glass-bottle ban hours and the weapons-ban zones (older sources only)",
+      "EUR 60 fare-dodging fine",
+      "StadtRAD pricing and night U-Bahn and S-Bahn hours",
+      "Whether the 2027 Kultur- und Tourismustaxe increase passed, and the new table",
+      "Hafengeburtstag, Reeperbahn Festival, DOM and Pride dates for 2027",
+      "Venue list and Molotow's current address",
+      "Fischmarkt hours (later start in winter)"
+    ]
+  }
+}

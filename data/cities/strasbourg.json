@@ -1,0 +1,659 @@
+{
+  "id": "strasbourg",
+  "name": "Strasbourg",
+  "country_code": "FR",
+  "region": "Western Europe",
+  "lat": 48.5734,
+  "lng": 7.7521,
+  "timezone": "Europe/Paris",
+  "currency": "EUR",
+  "languages": [
+    "French",
+    "Alsatian (some)",
+    "German widely understood"
+  ],
+  "tagline": "Half-timbered canals, a pink sandstone cathedral and Europe's oldest Christmas market, with Germany a tram ride across the Rhine.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Université de Strasbourg",
+      "Sciences Po Strasbourg",
+      "EM Strasbourg Business School",
+      "Syracuse University Strasbourg Center",
+      "BCA Study Abroad"
+    ],
+    "note": "Seat of the European Parliament and the Council of Europe, so it draws politics, law and European-studies programs; about 60,000 students in a compact city."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SXB",
+        "name": "Strasbourg-Entzheim (small; mostly French and Mediterranean routes)",
+        "km_to_center": 10
+      },
+      {
+        "iata": "FRA",
+        "name": "Frankfurt (the usual long-haul gateway from the US)",
+        "km_to_center": 220
+      },
+      {
+        "iata": "FKB",
+        "name": "Karlsruhe/Baden-Baden (Ryanair)",
+        "km_to_center": 60
+      },
+      {
+        "iata": "BSL",
+        "name": "EuroAirport Basel-Mulhouse (easyJet hub; also sold as MLH)",
+        "km_to_center": 130
+      }
+    ],
+    "main_rail_stations": [
+      "Gare de Strasbourg (TGV to Paris Est in about 1h50; direct trains to Frankfurt, Stuttgart, Basel, Luxembourg, Lyon and Marseille)"
+    ],
+    "intercity_bus": "FlixBus and BlaBlaCar Bus from Place de l'Étoile (tram A or D), not the train station"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SXB",
+      "mode": "train",
+      "route": "TER shuttle train from Entzheim-Aéroport (covered footbridge from the terminal)",
+      "to": "Gare de Strasbourg",
+      "minutes": 8,
+      "price": 1.9,
+      "currency": "EUR",
+      "notes": "Up to 5 trains an hour. Cheapest is a EUR 1.90 'immediate departure' single bought in the CTS app, valid on the train and onward trams and buses. From the machines: EUR 3.20 for a train-only ticket, or EUR 4.60 for a 24-hour ticket covering the train plus all trams and buses. The regional rail site has also listed a EUR 4.90 airport ticket; the airport's own page says EUR 4.60.",
+      "verification": "verified",
+      "sources": [
+        "https://strasbourg.aeroport.fr/en/passengers/shuttle-train",
+        "https://cts-strasbourg.eu/en/buy/our-tickets/occasional-tickets/single-ticket/"
+      ]
+    },
+    {
+      "from_iata": "FRA",
+      "mode": "bus",
+      "route": "Lufthansa Express Bus from Terminal 1",
+      "to": "Gare de Strasbourg",
+      "minutes": 150,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Several departures a day, about 2h30. Book in advance through Lufthansa, alone or as part of a flight ticket; seats are not sold on the bus. FlixBus also runs direct from the airport and is usually cheaper.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "FRA",
+      "mode": "train",
+      "route": "ICE from Frankfurt Flughafen Fernbahnhof, usually one change at Karlsruhe, Mannheim or Offenburg",
+      "to": "Gare de Strasbourg",
+      "minutes": 130,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Fastest option. Deutsche Bahn saver fares bought weeks ahead cost a fraction of the walk-up price.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "FKB",
+      "mode": "bus + train",
+      "route": "Airport bus to Baden-Baden station, then regional trains via Appenweier or Offenburg",
+      "to": "Gare de Strasbourg",
+      "minutes": 105,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Check the last connection before booking a late Ryanair arrival; a taxi across the border is expensive.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "BSL",
+      "mode": "bus + train",
+      "route": "Leave by the French exit, bus to Saint-Louis station, then TER",
+      "to": "Gare de Strasbourg",
+      "minutes": 110,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Use the French-sector exit, not the Swiss one. TER trains to Strasbourg run about twice an hour.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "A flat, compact city with France's biggest tram network (lines A to F) plus fast bus lines, all run by CTS. One ticket also covers tram D across the Rhine to Kehl in Germany.",
+    "tickets": [
+      {
+        "name": "Aller simple (single, 1 hour with transfers)",
+        "price": 1.9,
+        "currency": "EUR",
+        "notes": "EUR 1.90 in the CTS app or reloaded on a contactless ticket or Badgéo card; the first paper contactless ticket costs EUR 0.20 extra; EUR 2.50 from a bus driver. Validate at the machine on the platform before you board a tram.",
+        "verification": "verified",
+        "source": "https://cts-strasbourg.eu/en/buy/our-tickets/occasional-tickets/single-ticket/"
+      },
+      {
+        "name": "Single paid by tapping a bank card on the validator",
+        "price": 2.1,
+        "currency": "EUR",
+        "notes": "No app or account needed; up to four singles per card. Piloted on lines C3 and G from February 2026, with rollout to the whole network planned from October 2026; look for the card symbol on the validator.",
+        "verification": "verified",
+        "source": "https://www.strasbourg.eu/-/la-cts-simplifie-l-achat-occasionnel-de-titres-de-transport"
+      },
+      {
+        "name": "24H Solo (24 hours, 1 person)",
+        "price": 4.6,
+        "currency": "EUR",
+        "notes": "Unlimited trams and buses including Kehl; pays off from the third ride. The same EUR 4.60 ticket sold at the airport covers the airport train.",
+        "verification": "verified",
+        "sources": [
+          "https://cts-strasbourg.eu/en/buy/our-tickets/occasional-tickets/24h-solo/",
+          "https://strasbourg.aeroport.fr/en/passengers/shuttle-train"
+        ]
+      }
+    ],
+    "passes": [
+      "24H Trio: one 24-hour ticket shared by up to three people",
+      "10 singles loaded on one contactless ticket",
+      "Under-26 monthly pass on a Badgéo card for semester stays",
+      "Strasbourg City Card for discounts on the boat tour, cathedral platform and museums"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "CTS (tickets and live times)",
+      "SNCF Connect",
+      "Fluo Grand Est",
+      "DB Navigator (for the German side)"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt"
+    ],
+    "bikes_scooters": "Strasbourg is France's top cycling city: flat, with hundreds of kilometers of separated bike paths. Vélhop rents city bikes by the day or longer from shops and automatic stations. Lock up well; bike theft is common.",
+    "night_transport": "Trams run from about 4:30am to 12:30am. Night buses cover the main student and bar districts on Thursday, Friday and Saturday nights."
+  },
+  "neighborhoods": [
+    {
+      "name": "Grande Île (historic center)",
+      "vibe": "The island old town around the cathedral and Place Kléber",
+      "stay_here_if": "It's a short visit and you want everything at the door (priciest, especially in December)"
+    },
+    {
+      "name": "Petite France",
+      "vibe": "Half-timbered tanners' houses on the canals; postcard-pretty and touristy",
+      "stay_here_if": "You want the storybook setting"
+    },
+    {
+      "name": "Krutenau",
+      "vibe": "Student quarter next to the university with cheap bars, kebabs and brunch spots",
+      "stay_here_if": "You want nightlife and student prices ten minutes from the cathedral"
+    },
+    {
+      "name": "Quartier Gare",
+      "vibe": "Practical streets around the glass-fronted station with hostels and budget hotels",
+      "stay_here_if": "You arrive late, leave early or want the cheapest beds"
+    },
+    {
+      "name": "Neustadt & Orangerie",
+      "vibe": "Grand German-era avenues, the university palace and the park by the European institutions",
+      "stay_here_if": "You want quiet and green, a short tram ride out"
+    },
+    {
+      "name": "Kehl (Germany)",
+      "vibe": "Small German town at the end of tram D with cheaper hotels and supermarkets",
+      "stay_here_if": "December prices in Strasbourg are out of reach; bring your passport"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Cathédrale Notre-Dame",
+      "category": "landmark",
+      "why": "Pink sandstone Gothic cathedral with one 142 m spire, the tallest building in the world for over two centuries",
+      "price_note": "Free entry; small fee for the 12:30 astronomical clock show; the 330-step viewing platform is paid",
+      "booking": "none",
+      "student_tip": "Go at opening time; by late morning the line wraps around the square"
+    },
+    {
+      "name": "Petite France & Ponts Couverts",
+      "category": "neighborhood",
+      "why": "Canals, locks and 16th-century half-timbered houses guarded by medieval bridge towers",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Barrage Vauban",
+      "category": "viewpoint",
+      "why": "17th-century covered dam with a rooftop terrace looking over the towers to the cathedral",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Palais Rohan museums",
+      "category": "museum",
+      "why": "A cardinal's palace holding the fine arts, decorative arts and archaeology museums",
+      "price_note": "EUR 9 per museum, EUR 5 for students; under-18s free; a one-day pass for all city museums is EUR 20",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.strasbourg.eu/web/musees/tarifs-musees-de-strasbourg"
+    },
+    {
+      "name": "Musée Alsacien, Musée Historique and the modern art museum (MAMCS)",
+      "category": "museum",
+      "why": "Alsatian folk life, the city's French-German history, and modern art with a rooftop view",
+      "price_note": "EUR 9 each, EUR 5 for students with ID (French or foreign); under-18s free; tickets at the desk only",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.strasbourg.eu/web/musees/tarifs-musees-de-strasbourg"
+    },
+    {
+      "name": "European Parliament",
+      "category": "culture",
+      "why": "See the hemicycle where 720 MEPs vote, plus the Parlamentarium exhibition",
+      "price_note": "Free; bring your passport for the security check",
+      "booking": "recommended",
+      "student_tip": "Visits are different on plenary-session weeks (about one week a month); check the calendar"
+    },
+    {
+      "name": "Neustadt & Place de la République",
+      "category": "history",
+      "why": "The UNESCO-listed imperial German district built after 1871: palaces, the national library and the university",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Parc de l'Orangerie",
+      "category": "outdoors",
+      "why": "The city's favorite park, with a lake, rowing boats and nesting storks, Alsace's emblem",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Batorama boat tour",
+      "category": "experience",
+      "why": "70-minute loop around the Grande Île through the locks and out to the European quarter",
+      "price_note": "Paid; student rate; departures sell out in December",
+      "booking": "recommended"
+    },
+    {
+      "name": "Christkindelsmärik (Christmas markets)",
+      "category": "experience",
+      "why": "Held since 1570: about 300 chalets on squares across the center and a giant tree on Place Kléber",
+      "price_note": "Free; 27 November to 24 December 2026",
+      "booking": "none",
+      "student_tip": "Come Monday to Thursday; weekend crowds are shoulder to shoulder and hotel prices triple",
+      "verification": "verified",
+      "source": "https://noel.strasbourg.eu/"
+    },
+    {
+      "name": "Jardin des Deux Rives & the footbridge to Kehl",
+      "category": "outdoors",
+      "why": "Walk or cycle across the Rhine into Germany on a pedestrian bridge",
+      "price_note": "Free; tram D also crosses on a normal ticket",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Cathedral entry and the Barrage Vauban terrace are free",
+    "City museums are free on the first Sunday of the month",
+    "Free visit to the European Parliament (bring a passport)",
+    "Walk across the Rhine to Germany and stock up at Kehl's cheaper supermarkets and drugstores",
+    "Summer evening light show on the cathedral facade (July and August)",
+    "Parc de l'Orangerie and the stork enclosure"
+  ],
+  "student_discounts": [
+    "EUR 5 instead of EUR 9 at city museums with any student ID; under-18s free",
+    "Carte Culture, for students enrolled at Alsace universities: free city museums and cheap theater, concert and cinema tickets",
+    "Under-26 fares on Fluo Grand Est regional trains (Colmar, the wine route towns)",
+    "SNCF Carte Avantage Jeune (ages 12-27) for 30% off TGVs to Paris",
+    "Reduced under-26 CTS monthly pass"
+  ],
+  "hidden_gems": [
+    "Cave Historique des Hospices: a free 14th-century wine cellar under the city hospital, with a barrel of wine from 1472",
+    "Place du Marché-Gayot, a hidden square of terraces behind the cathedral",
+    "Aubette 1928: avant-garde De Stijl rooms on Place Kléber, free entry",
+    "Église Saint-Pierre-le-Jeune and its painted cloister",
+    "Presqu'île Malraux, old docks turned into a media library, bars and student housing",
+    "Quai des Bateliers, the pedestrian riverside opposite the Palais Rohan"
+  ],
+  "day_trips": [
+    {
+      "name": "Colmar",
+      "minutes": 30,
+      "mode": "TER train",
+      "why": "Canal-side 'Little Venice', the Isenheim Altarpiece and its own Christmas markets"
+    },
+    {
+      "name": "Obernai",
+      "minutes": 30,
+      "mode": "TER train",
+      "why": "Walled wine-route town at the foot of Mont Sainte-Odile"
+    },
+    {
+      "name": "Haut-Koenigsbourg castle",
+      "minutes": 60,
+      "mode": "TER to Sélestat + shuttle bus (limited outside summer and weekends)",
+      "why": "Restored mountaintop fortress with views over the Alsace plain"
+    },
+    {
+      "name": "Wine route villages (Riquewihr, Ribeauvillé, Eguisheim)",
+      "minutes": 75,
+      "mode": "TER to Colmar or Sélestat + regional bus",
+      "why": "Half-timbered villages among vineyards; tastings in family cellars"
+    },
+    {
+      "name": "Baden-Baden (Germany)",
+      "minutes": 60,
+      "mode": "regional trains via Appenweier",
+      "why": "Thermal baths and the edge of the Black Forest"
+    },
+    {
+      "name": "Europa-Park (Germany)",
+      "minutes": 75,
+      "mode": "train to Ringsheim + shuttle bus, or direct coach in season",
+      "why": "Germany's biggest theme park"
+    },
+    {
+      "name": "Basel (Switzerland)",
+      "minutes": 80,
+      "mode": "TER train",
+      "why": "Art museums and summer swimming in the Rhine"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "paris",
+    "freiburg",
+    "heidelberg",
+    "frankfurt",
+    "zurich",
+    "lucerne",
+    "munich",
+    "cologne"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Tarte flambée / flammekueche (thin crust with cream, onions and bacon)",
+      "Choucroute garnie (sauerkraut with sausages and pork)",
+      "Baeckeoffe (three-meat and potato casserole)",
+      "Spaetzle and a warm bretzel",
+      "Kougelhopf cake",
+      "Munster cheese",
+      "Alsace Riesling or Gewurztraminer, and local beer",
+      "Vin chaud and bredele biscuits at the Christmas markets"
+    ],
+    "cheap_eats": [
+      "Tarte flambée: the cheapest sit-down meal in town, often sold all-you-can-eat",
+      "Weekday plat du jour in a winstub (traditional tavern), about EUR 12-16",
+      "Kebabs and student canteens in Krutenau and around the station",
+      "Picnic supplies from Kehl's supermarkets",
+      "Crous university restaurants if you have a French student card"
+    ],
+    "coffee": [
+      "Café Bretelles (local specialty coffee, in Krutenau and Petite France)",
+      "Tea rooms (salons de thé) for kougelhopf and cake"
+    ],
+    "markets": [
+      "Boulevard de la Marne market (Tuesday and Saturday mornings, the biggest)",
+      "Place Broglie market (Wednesday and Friday)",
+      "Christmas markets (late November to 24 December)"
+    ],
+    "typical_prices": {
+      "coffee": 2.2,
+      "beer": 6.5,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Krutenau",
+        "vibe": "The student bar quarter: cheap pints, shots bars and late kebabs"
+      },
+      {
+        "name": "Quai des Bateliers & the boat bars",
+        "vibe": "Riverside terraces and bars on moored barges"
+      },
+      {
+        "name": "Grande Île (Marché-Gayot, Rue des Frères)",
+        "vibe": "Wine bars, beer cellars and cocktail spots near the cathedral"
+      },
+      {
+        "name": "Quartier Gare & Laiterie",
+        "vibe": "Concert halls and alternative venues"
+      }
+    ],
+    "venues": [
+      {
+        "name": "La Laiterie",
+        "type": "live music",
+        "note": "The city's main rock, rap and electronic concert hall, in a former dairy since the 1990s"
+      },
+      {
+        "name": "Le Molodoï",
+        "type": "alternative venue",
+        "note": "Volunteer-run hall for punk, techno and reggae nights at low prices"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Most bars close around 1:30am, late bars at 4am; clubs run to about 5am.",
+    "dress_code_note": "Casual; it is a student town.",
+    "student_nights": "Thursday is student night in Krutenau; many bars run happy hours from 5 to 8pm."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Germany, across the Rhine in Kehl, lets adults possess small amounts, but there are no legal sales to visitors, and carrying any cannabis back over the border into France is a criminal offence.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Local orders ban street drinking in posted parts of the center and around the station, mainly in the evening and at night. In Kehl, German law applies: beer and wine from 16, spirits from 18.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Strasbourg Carnival parade"
+    ],
+    "May": [
+      "Nuit des Musées (free late museum night)"
+    ],
+    "Jun": [
+      "Fête de la Musique (21 June)",
+      "Symphonie des Deux Rives free open-air concert"
+    ],
+    "Jul": [
+      "Summer light shows on the cathedral (July and August)",
+      "Bastille Day fireworks (14 July)"
+    ],
+    "Aug": [
+      "FARSe street arts festival"
+    ],
+    "Sep": [
+      "Musica contemporary music festival",
+      "European Fantastic Film Festival"
+    ],
+    "Nov": [
+      "Christmas markets open (27 November in 2026)",
+      "Jazzdor jazz festival"
+    ],
+    "Dec": [
+      "Christmas markets until 24 December"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates); 2026 Christmas market dates verified",
+  "events_sources": [
+    "https://noel.strasbourg.eu/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec",
+        "why": "Magical but packed: hotel and hostel prices double or triple, and weekends sell out months ahead"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold and grey, with the Christmas decorations gone"
+      }
+    ],
+    "weather_summary": "Semi-continental: cold winters with occasional snow, warm and sometimes stormy summers."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      50
+    ],
+    "budget_hotel": [
+      75,
+      130
+    ],
+    "mid_hotel": [
+      130,
+      220
+    ],
+    "daily_budget": 58,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in 2026: hostels and 1-star EUR 0.88, 2-star EUR 1.10, 3-star EUR 1.87, 4-star EUR 2.86, 5-star EUR 3.96; unclassified rentals 5.5% of the nightly price, capped at EUR 5.39. Under-18s are exempt.",
+      "verification": "verified",
+      "source": "https://taxedesejourems.strasbourg.eu/includes/download/XaOjhv-Grille-tarifaire-2026-FR-taxe-de-sejour-20250523.pdf"
+    }
+  },
+  "safety": {
+    "overall": "Safe and calm; watch for pickpockets in Christmas-market crowds and for bike theft year-round.",
+    "pickpocket_hotspots": [
+      "Christmas markets (Place Broglie, Place Kléber, cathedral square)",
+      "Homme de Fer tram interchange",
+      "Gare de Strasbourg",
+      "Cathedral square in summer"
+    ],
+    "scams": [
+      "Fake petition and charity clipboards around the cathedral",
+      "Stolen rental bikes: you pay the deposit, so always lock the frame to a rack",
+      "Overpriced 'artisan' souvenirs at the Christmas markets that are mass-produced; check the label"
+    ],
+    "areas_caution_night": [
+      "Around the train station and Place de la Gare late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere; bring some cash for Christmas-market chalets and for small shops in Kehl, where Germany is still more cash-based.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type C/E (Kehl uses Type F; the same two-pin plugs fit)",
+    "closures": "Shops close on Sundays. Alsace has two extra public holidays when nearly everything shuts: Good Friday and 26 December. City museums each close one day a week, Monday or Tuesday.",
+    "lgbtq": "Friendly; a small scene and a Pride march in June.",
+    "accessibility": "Flat, and every tram is low-floor and step-free; Petite France and the cathedral area are cobbled."
+  },
+  "etiquette": [
+    "Say 'Bonjour' when you enter a shop or winstub",
+    "Stay out of the bike lanes: cyclists are fast and have priority",
+    "Tarte flambée is eaten with your fingers and shared, one tart at a time",
+    "Strasbourg is proudly both French and Alsatian; do not call it German"
+  ],
+  "rules_and_fines_2026": [
+    "Validate your ticket at the platform machine before boarding a tram; there are no validators on board and inspectors fine on the spot",
+    "A ticket from a bus driver costs EUR 2.50 instead of EUR 1.90",
+    "Carry your passport when crossing to Kehl: German police run spot checks on tram D and the bridges",
+    "Bringing cannabis from Germany into France is a criminal offence",
+    "During the Christmas markets the Grande Île has security checkpoints and bag searches, and some central tram stops close",
+    "Street drinking is banned in posted zones of the center"
+  ],
+  "whats_new_2026": [
+    "Tap a bank card to pay on trams and buses (EUR 2.10 single): piloted from 23 February 2026, with network-wide rollout planned from October 2026",
+    "Tram F extended west to Wolfisheim (eight new stops) and new C4 and C5 fast bus lines since 15 November 2025",
+    "City museums now cost EUR 9 (EUR 5 reduced)",
+    "2026 Christmas markets run 27 November to 24 December",
+    "Tourist tax grid for 2026: EUR 0.88 a night in hostels"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "christmas-markets",
+      "architecture",
+      "food",
+      "history",
+      "day-trips",
+      "cycling"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Two days for the city, a third for Colmar or the wine route. Strongly boost late November to 23 December for the Christmas markets but raise lodging costs sharply then and prefer weekdays. Flying into Frankfurt and taking the bus or train is often cheaper than connecting to Strasbourg's own airport."
+  },
+  "sources": [
+    {
+      "label": "Strasbourg airport: shuttle train and fares",
+      "url": "https://strasbourg.aeroport.fr/en/passengers/shuttle-train",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "CTS: single ticket prices",
+      "url": "https://cts-strasbourg.eu/en/buy/our-tickets/occasional-tickets/single-ticket/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "CTS: 24H Solo ticket",
+      "url": "https://cts-strasbourg.eu/en/buy/our-tickets/occasional-tickets/24h-solo/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Strasbourg: bank-card payment on CTS",
+      "url": "https://www.strasbourg.eu/-/la-cts-simplifie-l-achat-occasionnel-de-titres-de-transport",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Strasbourg: tram F extension and bus changes",
+      "url": "https://www.strasbourg.eu/-/avec-extension-tram-f-les-mobilites-se-redessinent-a-ouest",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Eurométropole de Strasbourg: tourist tax grid 2026",
+      "url": "https://taxedesejourems.strasbourg.eu/includes/download/XaOjhv-Grille-tarifaire-2026-FR-taxe-de-sejour-20250523.pdf",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Eurométropole de Strasbourg: tourist tax portal",
+      "url": "https://taxedesejourems.strasbourg.eu/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Strasbourg museums: ticket prices",
+      "url": "https://www.strasbourg.eu/web/musees/tarifs-musees-de-strasbourg",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Strasbourg Capitale de Noël: 2026 dates",
+      "url": "https://noel.strasbourg.eu/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Lufthansa Express Bus price, frequency and stops (Lufthansa's page could not be opened)",
+      "Frankfurt, Baden-Baden and Basel-Mulhouse transfer prices and times",
+      "Airport ticket: EUR 4.60 on the airport site vs EUR 4.90 reported on the TER Grand Est site",
+      "Whether bank-card tap payment reached the whole CTS network in October 2026 as planned",
+      "Night bus lines and tram hours",
+      "First-Sunday free entry at city museums",
+      "Cathedral platform and astronomical clock prices",
+      "German border checks on tram D",
+      "German cannabis rules and cross-border penalties",
+      "Street-drinking ban zones; Christmas market security rules and closed tram stops",
+      "venue list and Café Bretelles"
+    ]
+  }
+}

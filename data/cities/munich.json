@@ -1,0 +1,753 @@
+{
+  "id": "munich",
+  "name": "Munich",
+  "country_code": "DE",
+  "region": "Central Europe",
+  "lat": 48.1351,
+  "lng": 11.582,
+  "timezone": "Europe/Berlin",
+  "currency": "EUR",
+  "languages": [
+    "German (Bavarian dialect)",
+    "English widely spoken"
+  ],
+  "tagline": "Beer gardens, big museums and the Alps an hour away; Germany's richest and priciest city, and no bed tax.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Ludwig-Maximilians-Universität (LMU)",
+      "Technical University of Munich (TUM)",
+      "Munich University of Applied Sciences",
+      "Junior Year in Munich (Wayne State) and other US exchange programs at LMU"
+    ],
+    "note": "Two of Germany's top universities sit side by side in Maxvorstadt, so the student quarter is right next to the museums. Housing is the hard part: Munich has the highest rents in Germany."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MUC",
+        "name": "Munich Airport (Franz Josef Strauss)",
+        "km_to_center": 29
+      },
+      {
+        "iata": "FMM",
+        "name": "Memmingen (Allgäu Airport; Ryanair and Wizz Air call it 'Munich West')",
+        "km_to_center": 115
+      }
+    ],
+    "main_rail_stations": [
+      "München Hauptbahnhof (ICE across Germany; trains to Salzburg, Vienna, Zurich, Verona and Prague; the station is a building site for years, so allow extra time)",
+      "München Ostbahnhof",
+      "München-Pasing"
+    ],
+    "intercity_bus": "FlixBus and other coaches use the ZOB at Hackerbrücke, one S-Bahn stop west of Hauptbahnhof"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MUC",
+      "mode": "train",
+      "route": "S-Bahn S1 or S8",
+      "to": "Hauptbahnhof and Marienplatz",
+      "minutes": 40,
+      "price": 15.1,
+      "currency": "EUR",
+      "notes": "Single ticket for zones M-5 (2026). The two lines alternate, so a train leaves about every 10 minutes; the S8 via Ostbahnhof is usually a few minutes quicker to Marienplatz. The Airport-City-Day-Ticket (EUR 17.50, or EUR 32.60 for a group of up to 5) covers the ride plus all city transport until 6am, so buy that instead if you will ride anything else that day. Deutschlandticket valid. MVV's own fare page showed blank prices when checked, so the single fare is taken from a 2026 fare table.",
+      "verification": "verified",
+      "sources": [
+        "https://www.european-traveler.com/germany/ground-transportation-to-munich-airport-muc/",
+        "https://www.muenchen.de/en/transportation/public-transport/munich-public-transport-how-get-around-munich"
+      ]
+    },
+    {
+      "from_iata": "MUC",
+      "mode": "bus",
+      "route": "Lufthansa Express Bus",
+      "to": "Hauptbahnhof (Arnulfstrasse) via Schwabing Nordfriedhof",
+      "minutes": 45,
+      "price": 12.5,
+      "currency": "EUR",
+      "notes": "Online price; EUR 13.50 from the driver. Return EUR 20.30 online. Every 20 minutes; open to everyone, not just Lufthansa passengers. Last bus leaves the airport about 10:30pm and Hauptbahnhof about 7:55pm. Cheaper than the S-Bahn single, but slower in rush-hour traffic.",
+      "verification": "verified",
+      "source": "https://www.airportbus-muenchen.de/"
+    },
+    {
+      "from_iata": "MUC",
+      "mode": "taxi",
+      "route": "Metered taxi or Uber",
+      "to": "City center",
+      "minutes": 40,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Expect roughly EUR 80-100; only worth it for a group of four with luggage late at night.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "FMM",
+      "mode": "bus",
+      "route": "Flibco or Allgäu Airport Express coach",
+      "to": "Munich ZOB / Hauptbahnhof",
+      "minutes": 90,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The airport lists Flibco with about 15 departures a day and fares from EUR 6.99 when booked ahead; the Allgäu Airport Express also runs nonstop several times a day. Buses are timed to flights, so book the one matching yours and check what happens if the flight is late.",
+      "verification": "verified",
+      "source": "https://www.memmingen-airport.com/arrival-departure/bus-train"
+    },
+    {
+      "from_iata": "FMM",
+      "mode": "bus + train",
+      "route": "Airport City Shuttle to Memmingen station, then regional train",
+      "to": "München Hauptbahnhof",
+      "minutes": 110,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The shuttle runs about every 30 minutes from early morning to about 11pm and is included when you book a DB ticket to 'Memmingen Allgäu Airport'. The regional trains are covered by the Deutschlandticket, which makes this the cheapest route for pass holders.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "U-Bahn, S-Bahn, trams and buses on one MVV ticket. No barriers; you must stamp paper tickets before boarding, and inspectors fine anyone without a valid one. The old town is compact and flat, and cycling is how locals get around.",
+    "tickets": [
+      {
+        "name": "Single ticket, zone M (whole city)",
+        "price": 4.2,
+        "currency": "EUR",
+        "notes": "Price since 1 January 2026; MVV says it stays the same in 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://www.muenchen.de/mvv-tickets-aktuelle-preise-fuer-fahrkarten-muenchen",
+          "https://www.mvv-muenchen.de/en/mvv-im-ueberblick/die-gesellschaft/press/press-releases/neue-fahrpreise-im-mvv-zum-01012027/"
+        ]
+      },
+      {
+        "name": "Short trip (Kurzstrecke: up to 4 stops, max 2 of them by U-Bahn or S-Bahn)",
+        "price": 2.1,
+        "currency": "EUR",
+        "notes": "Unchanged in 2027.",
+        "verification": "verified",
+        "source": "https://www.muenchen.de/mvv-tickets-aktuelle-preise-fuer-fahrkarten-muenchen"
+      },
+      {
+        "name": "Single day ticket, zone M",
+        "price": 10.1,
+        "currency": "EUR",
+        "notes": "Valid until 6am the next day. EUR 10.80 from 1 January 2027. Pays off on the third ride.",
+        "verification": "verified",
+        "sources": [
+          "https://www.muenchen.de/mvv-tickets-aktuelle-preise-fuer-fahrkarten-muenchen",
+          "https://www.mvv-muenchen.de/en/mvv-im-ueberblick/die-gesellschaft/press/press-releases/neue-fahrpreise-im-mvv-zum-01012027/"
+        ]
+      },
+      {
+        "name": "Stripe ticket (Streifenkarte, 10 stripes; 2 stripes per zone-M ride)",
+        "price": 18.7,
+        "currency": "EUR",
+        "notes": "EUR 21.00 on paper from 1 January 2027 (EUR 19.50 digital). Under-21s get a cheaper U21 version (EUR 10.20 in 2026).",
+        "verification": "verified",
+        "sources": [
+          "https://www.muenchen.de/mvv-tickets-aktuelle-preise-fuer-fahrkarten-muenchen",
+          "https://www.mvv-muenchen.de/en/mvv-im-ueberblick/die-gesellschaft/press/press-releases/neue-fahrpreise-im-mvv-zum-01012027/"
+        ]
+      },
+      {
+        "name": "Group day ticket, zones M-5 (up to 5 adults, includes the airport)",
+        "price": 32.6,
+        "currency": "EUR",
+        "notes": "EUR 33.90 from 1 January 2027. Split five ways it is the cheapest way from the airport.",
+        "verification": "verified",
+        "sources": [
+          "https://www.muenchen.de/mvv-tickets-aktuelle-preise-fuer-fahrkarten-muenchen",
+          "https://www.mvv-muenchen.de/en/mvv-im-ueberblick/die-gesellschaft/press/press-releases/neue-fahrpreise-im-mvv-zum-01012027/"
+        ]
+      }
+    ],
+    "passes": [
+      "Deutschlandticket (see country rules) covers all MVV transport including the airport S-Bahn and regional trains to Salzburg, Füssen and Garmisch",
+      "Students enrolled at a Munich university can get the discounted Deutschlandticket through the semester ticket scheme",
+      "CityTourCard bundles transport with small museum discounts; only worth it if you would use the discounts"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "MVGO (tickets, live departures, bike and scooter hire)",
+      "MVV-App",
+      "München Navigator (S-Bahn)",
+      "DB Navigator"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW"
+    ],
+    "bikes_scooters": "Flat city with separated bike lanes almost everywhere. Lime, Dott, Voi and Bolt run e-scooters and e-bikes; MVGO shows what is nearby. Walking in a bike lane will get you rung at.",
+    "night_transport": "U-Bahn runs to about 1am (about 2am on Friday and Saturday nights). Night trams and night buses (lines marked N) run every night, and the S-Bahn runs through the night at weekends at a reduced frequency. There is no tap-in with a bank card: buy in the app or at a machine."
+  },
+  "neighborhoods": [
+    {
+      "name": "Maxvorstadt",
+      "vibe": "University quarter: LMU and TUM, the Pinakothek museums, cheap lunch spots and student bars",
+      "stay_here_if": "You want to be among students and walk to the museums"
+    },
+    {
+      "name": "Ludwigsvorstadt (around Hauptbahnhof)",
+      "vibe": "Hostel row on Senefelderstrasse and Bayerstrasse, kebab shops, a bit gritty, next to the Oktoberfest grounds",
+      "stay_here_if": "You want the cheapest beds and the easiest arrival"
+    },
+    {
+      "name": "Glockenbachviertel and Gärtnerplatz",
+      "vibe": "Bars, cafes, the LGBTQ+ heart of the city, the Isar river a short walk away",
+      "stay_here_if": "Going out is the priority"
+    },
+    {
+      "name": "Schwabing",
+      "vibe": "Leafy, old bohemian quarter next to the Englischer Garten",
+      "stay_here_if": "You want parks, cafes and a calmer base"
+    },
+    {
+      "name": "Haidhausen",
+      "vibe": "Village feel east of the Isar, beer halls, Ostbahnhof and the Werksviertel club area",
+      "stay_here_if": "You want a local neighborhood with nightlife nearby"
+    },
+    {
+      "name": "Altstadt",
+      "vibe": "Marienplatz, churches, shopping streets; pricey and quiet at night",
+      "stay_here_if": "You have one or two nights and want everything on foot"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Marienplatz, the Glockenspiel and St. Peter's tower",
+      "category": "landmark",
+      "why": "The main square under the neo-Gothic town hall; the mechanical figures perform at 11am and noon, and the tower of 'Alter Peter' has the best view over the roofs",
+      "price_note": "Square and show free; small fee for the tower climb (about 300 steps)",
+      "booking": "none",
+      "student_tip": "On a clear day you can see the Alps from the tower"
+    },
+    {
+      "name": "Englischer Garten and the Eisbach surfers",
+      "category": "outdoors",
+      "why": "One of the world's biggest city parks, with a standing river wave that people surf year-round and beer gardens at the Chinese Tower and Seehaus",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "The wave was closed after a fatal accident in 2025 and reopened in 2026 with new rules; it is for experienced surfers only, so watch from the bridge"
+    },
+    {
+      "name": "Munich Residenz",
+      "category": "history",
+      "why": "The huge city palace of the Bavarian kings: the Antiquarium hall, the treasury and a rococo theater",
+      "price_note": "Paid; combined ticket for palace and treasury; reduced price with a student ID",
+      "booking": "none"
+    },
+    {
+      "name": "Deutsches Museum",
+      "category": "museum",
+      "why": "One of the largest science and technology museums anywhere, on an island in the Isar",
+      "price_note": "Paid; reduced ticket for students. Parts are closed for a long renovation, so check which halls are open",
+      "booking": "recommended"
+    },
+    {
+      "name": "Alte Pinakothek and the Kunstareal museums",
+      "category": "museum",
+      "why": "Dürer, Rubens and Rembrandt in the Alte Pinakothek; modern art and design in the Pinakothek der Moderne; Lenbachhaus for the Blue Rider painters",
+      "price_note": "Paid; the state museums charge EUR 1 on Sundays. The Neue Pinakothek is closed for renovation",
+      "booking": "none",
+      "student_tip": "Do the Pinakothek museums on a Sunday and you will pay almost nothing",
+      "verification": "knowledge"
+    },
+    {
+      "name": "Nymphenburg Palace",
+      "category": "landmark",
+      "why": "Baroque summer palace with a canal, a long park and small pavilions; tram 17 from the center",
+      "price_note": "Park free; palace and pavilions paid, reduced with a student ID",
+      "booking": "none"
+    },
+    {
+      "name": "Oktoberfest (Theresienwiese)",
+      "category": "experience",
+      "why": "The world's biggest folk festival: 18 September to 3 October 2027",
+      "price_note": "Entry to the grounds and tents is free. In 2026 a liter of beer cost EUR 14.80-15.90 (average EUR 15.61) and a liter of water averaged over EUR 11. Bags over 3 liters are not allowed in",
+      "booking": "recommended",
+      "student_tip": "You do not need a reservation: go on a weekday before mid-afternoon and sit in the unreserved sections. Tents close their doors when full on weekend evenings",
+      "verification": "verified",
+      "sources": [
+        "https://www.muenchen.de/en/node/18647",
+        "https://www.muenchen.de/en/events/oktoberfest/beer-prices-2026-breweries"
+      ]
+    },
+    {
+      "name": "Viktualienmarkt",
+      "category": "food",
+      "why": "Daily open-air food market with a beer garden in the middle",
+      "price_note": "Free entry; closed Sundays",
+      "booking": "none"
+    },
+    {
+      "name": "Olympiapark and BMW Welt",
+      "category": "landmark",
+      "why": "The tent-roofed 1972 Olympic site with a hill to climb for sunset; BMW's showroom next door",
+      "price_note": "Park and BMW Welt free; BMW Museum and the Olympic Tower are paid",
+      "booking": "none"
+    },
+    {
+      "name": "Dachau Concentration Camp Memorial",
+      "category": "history",
+      "why": "The first Nazi concentration camp, now a memorial and museum; a sobering half day",
+      "price_note": "Free entry; small charge for the audio guide or a guided tour. S2 to Dachau, then bus 726 (inside the MVV area)",
+      "booking": "none"
+    },
+    {
+      "name": "NS-Dokumentationszentrum",
+      "category": "history",
+      "why": "Museum on the site of the Nazi party headquarters explaining how the movement began in Munich",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Hofbräuhaus",
+      "category": "experience",
+      "why": "The famous state beer hall with an oompah band; touristy, loud and still worth one liter",
+      "price_note": "Free entry; pay for what you order",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "State museums such as the Pinakotheken, Museum Brandhorst and the Glyptothek cost EUR 1 on Sundays",
+    "Traditional beer gardens let you bring your own food to the self-service tables; you only buy the drinks",
+    "Swim or sunbathe on the Isar gravel banks around Reichenbachbrücke and Flaucher",
+    "Climb the Olympiaberg hill for a free view of the city and the Alps",
+    "NS-Dokumentationszentrum and the Dachau memorial are free",
+    "Watch the Eisbach surfers from the bridge on Prinzregentenstrasse",
+    "Free organ recitals and open churches: Frauenkirche, Asamkirche, Theatinerkirche"
+  ],
+  "student_discounts": [
+    "Most museums and palaces sell a reduced ticket with a student ID (an ISIC helps where a US card is not recognized)",
+    "Under-18s are free at Bavarian state palaces and many state museums",
+    "U21 stripe ticket on the MVV for anyone under 21",
+    "Standing tickets at the Bavarian State Opera and student rush tickets at many theaters"
+  ],
+  "hidden_gems": [
+    "Asamkirche, a tiny, wildly ornate baroque church squeezed between houses on Sendlinger Strasse",
+    "Müller'sches Volksbad, an art nouveau public pool and sauna by the Isar",
+    "Bahnwärter Thiel and the Schlachthof quarter: bars and art in old subway cars and shipping containers",
+    "Flaucher beer garden and the river beaches south of the center",
+    "Monopteros hill in the Englischer Garten at sunset",
+    "Auer Dult, a traditional fair and flea market held three times a year on Mariahilfplatz",
+    "Westpark's Asian gardens and summer lake stage"
+  ],
+  "day_trips": [
+    {
+      "name": "Neuschwanstein Castle (Füssen)",
+      "minutes": 150,
+      "mode": "regional train to Füssen, then bus 73 or 78 (Deutschlandticket valid)",
+      "why": "The fairy-tale castle; EUR 21 in 2026 plus a EUR 2.50 online fee, and timed tickets sell out, so book ahead"
+    },
+    {
+      "name": "Dachau Memorial",
+      "minutes": 45,
+      "mode": "S2 plus bus 726",
+      "why": "Concentration camp memorial; allow three to four hours"
+    },
+    {
+      "name": "Salzburg",
+      "minutes": 105,
+      "mode": "regional train (Deutschlandticket or Bayern-Ticket valid to Salzburg Hbf)",
+      "why": "Mozart's baroque old town and fortress, across the Austrian border"
+    },
+    {
+      "name": "Garmisch-Partenkirchen and the Zugspitze",
+      "minutes": 85,
+      "mode": "regional train",
+      "why": "Germany's highest peak, the Partnach gorge and proper Alpine hiking"
+    },
+    {
+      "name": "Nuremberg",
+      "minutes": 70,
+      "mode": "ICE (about 1h45 by regional train)",
+      "why": "Medieval old town, Nazi rally grounds documentation center, famous Christmas market"
+    },
+    {
+      "name": "Regensburg",
+      "minutes": 90,
+      "mode": "regional train",
+      "why": "Intact medieval city on the Danube with a 12th-century stone bridge"
+    },
+    {
+      "name": "Tegernsee or Starnberger See",
+      "minutes": 60,
+      "mode": "BRB regional train to Tegernsee; S6 to Starnberg (35 minutes)",
+      "why": "Lake swimming and mountain views on a hot day"
+    },
+    {
+      "name": "Andechs Monastery",
+      "minutes": 70,
+      "mode": "S8 to Herrsching, then a one-hour walk or bus",
+      "why": "Hilltop monastery brewery with a beer garden; a classic student outing"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "salzburg",
+    "innsbruck",
+    "vienna",
+    "prague",
+    "zurich",
+    "verona",
+    "venice",
+    "berlin",
+    "ljubljana"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Weisswurst with sweet mustard and a pretzel (traditionally eaten before noon)",
+      "Schweinshaxe (roast pork knuckle) or Schweinsbraten with dumplings",
+      "Leberkässemmel (a slab of warm meatloaf in a roll)",
+      "Obatzda (spiced cheese spread) with a giant pretzel",
+      "Hendl (half a roast chicken) in a beer garden",
+      "Kaiserschmarrn (shredded pancake with plum compote)",
+      "Helles lager and Weissbier; a Radler is beer mixed with lemonade",
+      "Käsespätzle (the vegetarian standby)"
+    ],
+    "cheap_eats": [
+      "Leberkässemmel or a sausage roll from any butcher counter (a few euros)",
+      "University cafeterias and the StuCafés around LMU and TUM",
+      "Bring a picnic to a beer garden and only buy the beer",
+      "Döner and falafel around Hauptbahnhof and on Türkenstrasse and Schellingstrasse",
+      "Soup and snack stalls at Viktualienmarkt"
+    ],
+    "coffee": [
+      "Man versus Machine (specialty roaster, Glockenbach)",
+      "Café Frischhut ('Schmalznudel', fresh fried pastries by Viktualienmarkt)",
+      "Student cafes along Schellingstrasse and Amalienstrasse"
+    ],
+    "markets": [
+      "Viktualienmarkt (Monday to Saturday)",
+      "Elisabethmarkt (Schwabing)",
+      "Markt am Wiener Platz (Haidhausen)",
+      "Auer Dult (fair and flea market, three times a year)"
+    ],
+    "typical_prices": {
+      "coffee": 3.8,
+      "beer": 5.5,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Glockenbachviertel and Gärtnerplatz",
+        "vibe": "Bar-hopping, LGBTQ+ venues, people drinking on the square in summer"
+      },
+      {
+        "name": "Maxvorstadt and Schwabing (Türkenstrasse, Schellingstrasse)",
+        "vibe": "Student pubs and cheap cocktails"
+      },
+      {
+        "name": "Sonnenstrasse and Maximiliansplatz ('Feierbanane')",
+        "vibe": "The strip of mainstream clubs between Sendlinger Tor and Maximiliansplatz"
+      },
+      {
+        "name": "Werksviertel (Ostbahnhof) and the Schlachthof quarter",
+        "vibe": "Clubs, concert halls and container bars in former industrial sites"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Hofbräuhaus",
+        "type": "beer hall",
+        "note": "State-owned beer hall dating to 1589; open daily from morning to midnight, live brass band"
+      },
+      {
+        "name": "Augustiner-Keller",
+        "type": "beer garden",
+        "note": "Huge chestnut-shaded beer garden near Hauptbahnhof serving Augustiner from wooden barrels; open in good weather, hall open year-round"
+      },
+      {
+        "name": "Schumann's Bar",
+        "type": "cocktail bar",
+        "note": "Munich's classic bar at the Hofgarten, running since 1982; smart crowd, not cheap"
+      },
+      {
+        "name": "Muffatwerk",
+        "type": "club and concert venue",
+        "note": "Former power station on the Isar with concerts, club nights and a beer garden"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; Munich has lost several clubs recently (Blitz closed in August 2026).",
+    "typical_hours": "Beer gardens stop serving around 10:30-11pm and beer halls close by midnight. Bars run to 1-3am; clubs fill after midnight and go to 5 or 6am on weekends.",
+    "dress_code_note": "Smarter than Berlin: the mainstream clubs on Sonnenstrasse and Maximiliansplatz turn away sportswear and big all-male groups. Beer halls and student bars are come-as-you-are; Tracht (dirndl and lederhosen) is normal at Oktoberfest and nobody minds visitors wearing it.",
+    "student_nights": "Weeknight student parties rotate through the Sonnenstrasse clubs, and university departments throw big semester parties; in summer the default is a beer garden or the Isar banks."
+  },
+  "cannabis": {
+    "status": "legal for adults (no shops), with extra Bavarian bans",
+    "summary": "See country rules. Bavaria adds its own bans: no cannabis use in beer gardens, on restaurant terraces, at folk festivals including Oktoberfest, or in the Englischer Garten and Hofgarten. The fine at a folk festival is EUR 1,500 and more for repeat offences. Bavarian police enforce this more strictly than any other German state. There are no shops and no legal sales to visitors.",
+    "verification": "verified",
+    "source": "https://de.euronews.com/2026/09/13/kiffen-kinder-koks-regeln-oktoberfest"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Legal in parks, on the Isar and in the street. Exceptions: drinking is banned on MVV trains, trams and buses, and the city bans alcohol around Hauptbahnhof and in the Alter Botanischer Garten. You cannot bring your own drinks into Oktoberfest or a beer garden's served section.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Fasching (carnival), ending with the market women's dance on Viktualienmarkt on Shrove Tuesday"
+    ],
+    "Mar": [
+      "Starkbierfest (strong beer season) at Nockherberg and other beer halls"
+    ],
+    "Apr": [
+      "Frühlingsfest, a smaller 'little sister' of Oktoberfest on the Theresienwiese (late April to early May)",
+      "Auer Dult (Maidult) fair"
+    ],
+    "May": [
+      "Beer garden season opens",
+      "Lange Nacht der Musik"
+    ],
+    "Jun": [
+      "Tollwood Summer Festival in Olympiapark (mid-June to mid-July)",
+      "Christopher Street Day (Pride) around the end of June",
+      "Filmfest München"
+    ],
+    "Jul": [
+      "Kocherlball, a dawn dance at the Chinese Tower (third Sunday)",
+      "Opera Festival with free 'Oper für alle' open-air nights",
+      "Auer Dult (Jakobidult) from late July"
+    ],
+    "Sep": [
+      "Oktoberfest: 18 September to 3 October 2027 (2026 ran 19 September to 4 October)"
+    ],
+    "Oct": [
+      "Oktoberfest final days",
+      "Auer Dult (Kirchweihdult)",
+      "Lange Nacht der Museen"
+    ],
+    "Nov": [
+      "Christkindlmarkt on Marienplatz opens (20 November 2026; closed Sunday 22 November)",
+      "Tollwood Winter Festival on the Theresienwiese"
+    ],
+    "Dec": [
+      "Christkindlmarkt on Marienplatz until 24 December 2026 (Mon-Sat 10am-9pm, Sun 10am-8pm)",
+      "Krampus run through the old town (13 December 2026, 3-5pm)",
+      "Medieval market on Wittelsbacherplatz and the Pink Christmas market in Glockenbach"
+    ]
+  },
+  "events_verification": "Oktoberfest 2027 and Christkindlmarkt 2026 dates verified on muenchen.de; the rest are recurring events from background knowledge (confirm yearly dates).",
+  "events_sources": [
+    "https://www.muenchen.de/en/node/18647",
+    "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Aug",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Sep-Oct",
+        "why": "During Oktoberfest (18 September to 3 October 2027) hostel beds sell out months ahead and cost three to five times the normal rate; dorm beds over EUR 100 a night are common. Book by spring or stay in Augsburg, Freising or along an S-Bahn line and commute"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold and often snowy; beer gardens are shut, though it is ski season in the Alps"
+      }
+    ],
+    "weather_summary": "Continental with an Alpine edge: warm summers with sudden thunderstorms, cold winters with snow. The Föhn wind can bring warm, very clear days at any time of year."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      65
+    ],
+    "budget_hotel": [
+      100,
+      170
+    ],
+    "mid_hotel": [
+      170,
+      290
+    ],
+    "daily_budget": 72,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Munich as of this research. The city council voted for a 5% bed tax in 2023, but Bavaria banned municipal bed taxes and the Bavarian Constitutional Court upheld the ban in November 2025; the city wants to take the case to the Federal Constitutional Court.",
+      "verification": "verified",
+      "source": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/muenchen-ob-reiter-bettensteuer-bverfg-uebernachtungsteuer-2026-02-26"
+    }
+  },
+  "safety": {
+    "overall": "One of the safest big cities in Europe. The real risks are petty theft in crowds, bike theft and drinking too much at Oktoberfest.",
+    "pickpocket_hotspots": [
+      "Hauptbahnhof and the streets just south of it",
+      "Marienplatz and Kaufingerstrasse, especially at Glockenspiel time",
+      "Oktoberfest tents and the crowded U-Bahn stations at Theresienwiese",
+      "Christmas markets",
+      "Airport S-Bahn trains with luggage racks by the doors"
+    ],
+    "scams": [
+      "Oktoberfest table 'reservations' sold by third parties online: tents only take bookings directly, and entry is free",
+      "Fake or overpriced Oktoberfest packages bundling hostel beds with tent access",
+      "Ticket inspectors are plainclothes but always carry ID; ask to see it, and never pay cash to someone who will not show one",
+      "Unlocked or cheaply locked bikes get stolen fast, including rental bikes left unlocked on your account"
+    ],
+    "areas_caution_night": [
+      "The south side of Hauptbahnhof (Schillerstrasse, Goethestrasse) is rowdy late at night",
+      "Alter Botanischer Garten after dark",
+      "The Isar banks and river after drinking: the current is stronger than it looks"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in most shops and restaurants, but beer gardens, market stalls, some beer halls and many Oktoberfest servers are cash-first. Carry EUR 30-50.",
+    "tap_water": "Safe and very good (it comes from the Alps). Restaurants rarely serve it free; a bottle of water at Oktoberfest costs nearly as much as beer.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming applies; prepaid SIMs from Aldi Talk, Lidl Connect or Telekom need ID registration, so an eSIM is quicker for a short visit.",
+    "closures": "Shops and supermarkets close on Sundays and public holidays, and Bavaria has more holidays than the rest of Germany; shops also shut by 8pm. Station and airport supermarkets stay open. Many museums close on Mondays.",
+    "lgbtq": "Open and welcoming; the scene centers on Glockenbachviertel, and Oktoberfest has its own 'Gay Sunday' in the Bräurosl tent.",
+    "accessibility": "Good: nearly all U-Bahn and S-Bahn stations have elevators, trams and buses are low-floor, and the old town is flat with few cobbles. Oktoberfest tents and walkways are step-free."
+  },
+  "etiquette": [
+    "Greet with 'Grüss Gott' or 'Servus' rather than 'Guten Tag'",
+    "Beer garden tables are shared: ask 'Ist hier noch frei?' and sit down, but avoid tables marked Stammtisch",
+    "Clink glasses with eye contact, and hold a Mass by the handle, bottom first",
+    "Wait for the green man at crossings; locals will tell you off, especially if children are watching",
+    "Stay out of bike lanes",
+    "Keep noise down after 10pm in residential streets and on trains"
+  ],
+  "rules_and_fines_2026": [
+    "EUR 60 fine for riding without a valid, stamped ticket (the airport line is checked often)",
+    "Cannabis use is banned in beer gardens, on restaurant terraces, at folk festivals and in the Englischer Garten; EUR 1,500 fine at Oktoberfest",
+    "Oktoberfest: bags over 3 liters (20 x 15 x 10 cm) are refused at the gate, and bikes and e-scooters must stay outside the grounds",
+    "Oktoberfest tents are non-smoking; violations can cost up to EUR 1,000. Taking a beer mug home counts as theft",
+    "Riding an e-scooter after drinking is treated like drunk driving: EUR 500 and a driving ban from 0.5 per mille",
+    "No alcohol on MVV trains, trams and buses"
+  ],
+  "whats_new_2026": [
+    "MVV fares rose on 1 January 2026: single zone M EUR 4.20, single day ticket EUR 10.10",
+    "From 1 January 2027 the day ticket goes to EUR 10.80 and the stripe ticket to EUR 21.00; the single ticket stays at EUR 4.20",
+    "Oktoberfest 2026 beer cost EUR 14.80-15.90 a liter, about 2.4% more than 2025; the 2027 festival runs 18 September to 3 October",
+    "The Christkindlmarkt now opens earlier, on the Friday before Totensonntag (20 November in 2026)",
+    "The techno club Blitz closed for good after its final weekend, 31 July to 3 August 2026",
+    "Bavaria's ban on city bed taxes was upheld in November 2025, so Munich still has no tourist tax",
+    "The Eisbach surfing wave reopened in May 2026 under new safety rules",
+    "Deutsches Museum raised day-ticket prices by about EUR 1 from 28 January 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "beer",
+      "oktoberfest",
+      "museums",
+      "history",
+      "alps-gateway",
+      "day-trips",
+      "christmas-markets"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Dec"
+    ],
+    "notes": "Strong day-trip base for the Alps, Neuschwanstein and Salzburg, and the Deutschlandticket covers most of them. Treat late September to early October as a special case: lodging prices multiply during Oktoberfest, so only schedule it then if the festival is the point and beds are booked months ahead."
+  },
+  "sources": [
+    {
+      "label": "MVV ticket prices 2026 (muenchen.de)",
+      "url": "https://www.muenchen.de/mvv-tickets-aktuelle-preise-fuer-fahrkarten-muenchen",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "MVV press release: fares from 1 January 2027",
+      "url": "https://www.mvv-muenchen.de/en/mvv-im-ueberblick/die-gesellschaft/press/press-releases/neue-fahrpreise-im-mvv-zum-01012027/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Munich airport ground transport and 2026 fare table (European Traveler)",
+      "url": "https://www.european-traveler.com/germany/ground-transportation-to-munich-airport-muc/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Public transport in Munich (muenchen.de)",
+      "url": "https://www.muenchen.de/en/transportation/public-transport/munich-public-transport-how-get-around-munich",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Lufthansa Express Bus fares and timetable",
+      "url": "https://www.airportbus-muenchen.de/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Memmingen Airport: bus and train links",
+      "url": "https://www.memmingen-airport.com/arrival-departure/bus-train",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Oktoberfest 2027 dates and visitor rules (muenchen.de)",
+      "url": "https://www.muenchen.de/en/node/18647",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Oktoberfest 2026 beer prices (muenchen.de)",
+      "url": "https://www.muenchen.de/en/events/oktoberfest/beer-prices-2026-breweries",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Christkindlmarkt 2026 dates (muenchen.de)",
+      "url": "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Munich bed tax ban and court ruling (beck-aktuell)",
+      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/muenchen-ob-reiter-bettensteuer-bverfg-uebernachtungsteuer-2026-02-26",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Oktoberfest rules and fines 2026 (Euronews)",
+      "url": "https://de.euronews.com/2026/09/13/kiffen-kinder-koks-regeln-oktoberfest",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Neuschwanstein admission fees 2026",
+      "url": "https://neuschwanstein.de/englisch/tourist/admiss.htm",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Blitz club closure (Mixmag)",
+      "url": "https://mixmag.net/read/munichs-blitz-nightclub-announces-closure-after-nine-years-news",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "S-Bahn single fare airport to city (EUR 15.10) and Airport-City-Day-Ticket (EUR 17.50): taken from a 2026 fare table because MVV's own page showed blank prices",
+      "Memmingen coach fares (Flibco, Allgäu Airport Express) and the shuttle-plus-train journey time",
+      "Airport taxi fare range",
+      "Sunday EUR 1 entry at the Pinakotheken and current Residenz, Nymphenburg and Deutsches Museum prices",
+      "Eisbach wave status and rules (reopened May 2026; not confirmed on a page that loaded)",
+      "Deutsches Museum price rise of January 2026 (seen in search results only)",
+      "Alcohol ban zones around Hauptbahnhof and Alter Botanischer Garten: current hours",
+      "EUR 60 fare-dodging fine and e-scooter alcohol penalties",
+      "Night S-Bahn and U-Bahn hours",
+      "Venue list (Muffatwerk, Schumann's, Augustiner-Keller, Hofbräuhaus)",
+      "Whether Munich's Federal Constitutional Court complaint on the bed tax has gone anywhere"
+    ]
+  }
+}

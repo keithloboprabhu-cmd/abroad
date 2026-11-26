@@ -1,0 +1,602 @@
+{
+  "id": "bordeaux",
+  "name": "Bordeaux",
+  "country_code": "FR",
+  "region": "Western Europe",
+  "lat": 44.8378,
+  "lng": -0.5792,
+  "timezone": "Europe/Paris",
+  "currency": "EUR",
+  "languages": [
+    "French"
+  ],
+  "tagline": "A walkable 18th-century riverfront city built on wine, two hours from Paris and under an hour from Atlantic beaches and Europe's tallest sand dune.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Université de Bordeaux",
+      "Université Bordeaux Montaigne",
+      "Sciences Po Bordeaux",
+      "KEDGE Business School",
+      "UCEAP and Middlebury programs"
+    ],
+    "note": "A big French student city (the main campus is in Pessac and Talence, on tram line B) with a smaller US presence than Paris."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BOD",
+        "name": "Bordeaux-Mérignac",
+        "km_to_center": 12
+      }
+    ],
+    "main_rail_stations": [
+      "Bordeaux Saint-Jean (TGV to Paris Montparnasse in about 2h05; trains to Toulouse, Arcachon, Saint-Émilion and the Basque coast)"
+    ],
+    "intercity_bus": "FlixBus and BlaBlaCar Bus stop near Gare Saint-Jean (check your ticket for the exact stop)"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BOD",
+      "mode": "tram",
+      "route": "Tram line F",
+      "to": "Hôtel de Ville (old town), then Gare Saint-Jean",
+      "minutes": 35,
+      "price": 1.9,
+      "currency": "EUR",
+      "notes": "The airport tram has been line F since 6 December 2025; older guides still say line A. About 35 minutes to Hôtel de Ville and 45 to Gare Saint-Jean, every 10 minutes (15 on Sundays), roughly 5am to midnight and to 1am Thursday to Saturday. A normal TBM ticket: buy it at the machine by the stop or in the TBM app, and validate on board.",
+      "verification": "verified",
+      "source": "https://www.bordeaux.aeroport.fr/acces-transports/tram"
+    },
+    {
+      "from_iata": "BOD",
+      "mode": "shuttle bus",
+      "route": "30'Direct",
+      "to": "Gare Saint-Jean",
+      "minutes": 30,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Non-stop coach that costs several times the tram fare. Sources disagree on its price and on whether it still runs now that tram F goes to the station; check before counting on it.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "BOD",
+      "mode": "taxi",
+      "route": "Metered taxi or Uber/Bolt",
+      "to": "City center",
+      "minutes": 25,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Metered, no flat fare; more at night and on Sundays. Worth it only for a group or after the last tram.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The center is flat and mostly car-free. TBM runs six tram lines (A to F), buses and the Bato river shuttle on one ticket; no metro.",
+    "tickets": [
+      {
+        "name": "1 voyage (1 hour, unlimited transfers, tram + bus + Bato)",
+        "price": 1.9,
+        "currency": "EUR",
+        "notes": "EUR 2.10 if bought from a bus driver. Stays EUR 1.90 in 2027. Validate every time you board, including when you change.",
+        "verification": "verified",
+        "sources": [
+          "https://www.bordeaux.aeroport.fr/acces-transports/tram",
+          "https://lebonbon.fr/bordeaux/news/c-est-officiel-prix-tickets-trams-bus-vont-encore-augmenter-a-bordeaux-2027/"
+        ]
+      },
+      {
+        "name": "10 voyages",
+        "price": 15.7,
+        "currency": "EUR",
+        "notes": "Goes to EUR 16.10 in 2027. The Bordeaux tourism site still shows an older EUR 15.",
+        "verification": "verified",
+        "sources": [
+          "https://www.bordeaux.aeroport.fr/acces-transports/tram",
+          "https://lebonbon.fr/bordeaux/news/c-est-officiel-prix-tickets-trams-bus-vont-encore-augmenter-a-bordeaux-2027/"
+        ]
+      },
+      {
+        "name": "2 voyages",
+        "price": 3.4,
+        "currency": "EUR",
+        "notes": "EUR 3.60 from a bus driver; EUR 3.50 in 2027.",
+        "verification": "verified",
+        "source": "https://lebonbon.fr/bordeaux/news/c-est-officiel-prix-tickets-trams-bus-vont-encore-augmenter-a-bordeaux-2027/"
+      },
+      {
+        "name": "Pass Soirée (evening pass)",
+        "price": 3.5,
+        "currency": "EUR",
+        "notes": "Unlimited rides for one evening; EUR 4 in 2027.",
+        "verification": "verified",
+        "source": "https://lebonbon.fr/bordeaux/news/c-est-officiel-prix-tickets-trams-bus-vont-encore-augmenter-a-bordeaux-2027/"
+      }
+    ],
+    "passes": [
+      "24-hour, 48-hour, 72-hour and 7-day TBM passes (prices on infotbm.com)",
+      "Bordeaux CityPass (24/48/72 hours): transit plus the Cité du Vin and about 20 museums",
+      "Monthly youth pass for under-28s if you are staying a semester"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "TBM (tickets on your phone, validated by Bluetooth)",
+      "SNCF Connect",
+      "Citymapper",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Heetch"
+    ],
+    "bikes_scooters": "Le Vélo by TBM: about 2,000 classic and electric bikes at 180+ stations, pay-as-you-go from the app or a station terminal with no subscription. Dockless rental bikes and e-scooters must be left in marked bays. The riverfront quays are a flat, car-free cycle route.",
+    "night_transport": "Trams run to about midnight Sunday to Wednesday and about 1:15am Thursday to Saturday. TBNight buses run every 30 minutes from 1:30 to 5:30am on Thursday, Friday and Saturday nights, linking Bassins à flot, the center and the Talence campus."
+  },
+  "neighborhoods": [
+    {
+      "name": "Saint-Pierre (old town)",
+      "vibe": "Golden-stone lanes, wine bars and terraces between Place de la Bourse and Place du Parlement",
+      "stay_here_if": "It's a short trip and you want to walk everywhere"
+    },
+    {
+      "name": "Saint-Michel & Capucins",
+      "vibe": "Multicultural, flea market, the city's best food market, cheap couscous and kebabs",
+      "stay_here_if": "You're on a budget and like a lived-in feel"
+    },
+    {
+      "name": "Chartrons",
+      "vibe": "Old wine-merchant quarter turned village of antique shops, brunch spots and the Sunday quay market",
+      "stay_here_if": "You want calm, pretty streets a tram stop from the center"
+    },
+    {
+      "name": "Victoire & Saint-Jean",
+      "vibe": "Student square with cheap pints; hostels and budget hotels toward the train station",
+      "stay_here_if": "You want student nightlife or an early train"
+    },
+    {
+      "name": "Bassins à flot & Bacalan",
+      "vibe": "Former docks: Cité du Vin, Bassins des Lumières, food hall, newer hostels",
+      "stay_here_if": "You want a modern hostel and don't mind a 15-minute tram ride (line B)"
+    },
+    {
+      "name": "La Bastide (right bank)",
+      "vibe": "Quieter side of the river with Darwin, the botanical garden and skyline views",
+      "stay_here_if": "You want cheaper rooms and a walk over Pont de Pierre"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Place de la Bourse & Miroir d'eau",
+      "category": "landmark",
+      "why": "The 18th-century riverfront square reflected in the world's largest reflecting pool",
+      "price_note": "Free; the water and mist run in the warmer months",
+      "booking": "none",
+      "student_tip": "Come at dusk when the facades are lit; it is the classic Bordeaux photo"
+    },
+    {
+      "name": "La Cité du Vin",
+      "category": "museum",
+      "why": "Interactive wine museum; the ticket ends with a glass on the top-floor Belvedere",
+      "price_note": "About EUR 22-23 for the permanent exhibition with one tasting; dated tickets bought online are cheapest",
+      "booking": "recommended",
+      "student_tip": "Included in the Bordeaux CityPass if you enter before noon",
+      "verification": "knowledge"
+    },
+    {
+      "name": "Cathédrale Saint-André & Tour Pey-Berland",
+      "category": "landmark",
+      "why": "Gothic cathedral with a separate bell tower you can climb for the best rooftop view",
+      "price_note": "Cathedral free; the tower is a paid national monument, free for under-26 EU residents",
+      "booking": "recommended",
+      "student_tip": "A French long-stay student visa usually gets you the free under-26 entry"
+    },
+    {
+      "name": "Grosse Cloche & Porte Cailhau",
+      "category": "history",
+      "why": "The two surviving medieval city gates, five minutes apart on foot",
+      "price_note": "Free to see from the street; small fee to go inside",
+      "booking": "none"
+    },
+    {
+      "name": "Rue Sainte-Catherine & Grand Théâtre",
+      "category": "neighborhood",
+      "why": "A 1.2 km pedestrian shopping street ending at the 1780 opera house on Place de la Comédie",
+      "price_note": "Free to walk; cheap last-minute opera and ballet seats for under-28s",
+      "booking": "none"
+    },
+    {
+      "name": "Bassins des Lumières",
+      "category": "experience",
+      "why": "Immersive digital art projected across the water basins of a WWII submarine base",
+      "price_note": "Paid; student rate with ID; timed tickets",
+      "booking": "recommended"
+    },
+    {
+      "name": "Musée d'Aquitaine",
+      "category": "museum",
+      "why": "Regional history from prehistory to Bordeaux's role in the slave trade, told honestly",
+      "price_note": "Paid; free on the first Sunday of the month",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.bordeaux.fr/les-musees-de-bordeaux"
+    },
+    {
+      "name": "Darwin Écosystème",
+      "category": "culture",
+      "why": "Former army barracks on the right bank turned skatepark, street-art site, organic food hall and co-working hub",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Take the Bato river shuttle across on a normal ticket"
+    },
+    {
+      "name": "Marché des Capucins",
+      "category": "food",
+      "why": "The covered market locals call 'the belly of Bordeaux': oysters and white wine at the counter",
+      "price_note": "Free entry; mornings only, closed Mondays",
+      "booking": "none"
+    },
+    {
+      "name": "Garonne quays & Pont de Pierre",
+      "category": "outdoors",
+      "why": "Several kilometers of car-free riverfront for walking, running, skating and cycling, with Napoleon's 17-arch bridge",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "CAPC Musée d'art contemporain",
+      "category": "museum",
+      "why": "Contemporary art in a vast 19th-century colonial goods warehouse",
+      "price_note": "Paid; free on the first Sunday of the month",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.bordeaux.fr/les-musees-de-bordeaux"
+    }
+  ],
+  "free_and_cheap": [
+    "First Sunday of the month: the six city museums (CAPC, Aquitaine, Beaux-Arts, MADD, Muséum, botanical garden) are free, including temporary shows; reported not to apply in July and August",
+    "Miroir d'eau and the quays at sunset",
+    "Sunday morning market on Quai des Chartrons (oysters and a glass of white for a few euros)",
+    "Darwin's street art and skatepark",
+    "Jardin Public for a picnic",
+    "Cross the river on the Bato shuttle with a normal TBM ticket"
+  ],
+  "student_discounts": [
+    "Free entry for under-26 EU residents at national monuments such as Tour Pey-Berland; carry your French visa or residence permit",
+    "Carte Jeune Bordeaux Métropole for residents under 26 (free, opens free museum entry and local discounts)",
+    "SNCF Carte Avantage Jeune (ages 12-27) for 30% off trains to Paris, Toulouse and the coast",
+    "Student rates at the Bassins des Lumières, the opera and most cinemas (Utopia is the cheap arthouse option)"
+  ],
+  "hidden_gems": [
+    "Palais Gallien, the ruins of a Roman amphitheatre in a residential street",
+    "Bar à Vin of the Bordeaux wine council, opposite the tourist office: serious wines by the glass at low fixed prices",
+    "Utopia cinema inside a deconsecrated church on Place Camille-Jullian",
+    "Rue Notre-Dame in Chartrons for antiques and quiet cafes",
+    "Parc aux Angéliques on the right bank for the skyline view",
+    "Saint-Michel flea market around the basilica on Sunday mornings"
+  ],
+  "day_trips": [
+    {
+      "name": "Saint-Émilion",
+      "minutes": 35,
+      "mode": "TER train, then a 20-minute walk through vineyards",
+      "why": "UNESCO wine village with an underground church; tastings without a car"
+    },
+    {
+      "name": "Arcachon & Dune du Pilat",
+      "minutes": 50,
+      "mode": "TER train to Arcachon, then local bus to the dune",
+      "why": "Europe's tallest sand dune, oysters and Atlantic beaches"
+    },
+    {
+      "name": "Cap Ferret",
+      "minutes": 100,
+      "mode": "train to Arcachon + ferry across the bay (seasonal), or regional bus",
+      "why": "Oyster shacks, lighthouse and surf beaches"
+    },
+    {
+      "name": "Médoc (Pauillac, Margaux)",
+      "minutes": 65,
+      "mode": "TER train; château visits need booking, easier by tour",
+      "why": "The famous left-bank wine estates"
+    },
+    {
+      "name": "Lacanau-Océan",
+      "minutes": 80,
+      "mode": "regional bus",
+      "why": "The closest surf town; board and wetsuit rental on the beach"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "paris",
+    "toulouse",
+    "san-sebastian",
+    "bilbao",
+    "madrid",
+    "lisbon",
+    "london"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Canelé (small caramelized rum-and-vanilla cake)",
+      "Oysters from the Arcachon basin with a glass of white Bordeaux",
+      "Entrecôte à la bordelaise (steak in red wine and shallot sauce)",
+      "Duck: magret or confit",
+      "Dunes blanches (cream puffs from Cap Ferret)",
+      "A glass of Bordeaux red, or the lighter clairet",
+      "Chocolatine (never call it a pain au chocolat here)"
+    ],
+    "cheap_eats": [
+      "Marché des Capucins counters (oysters, tapas, couscous)",
+      "Weekday lunch set menus (formule midi), about EUR 13-17",
+      "Saint-Michel and Cours de la Marne for kebabs, couscous and West African food",
+      "Halles de Bacalan food hall opposite the Cité du Vin",
+      "Crous university restaurants if you have a French student card"
+    ],
+    "coffee": [
+      "L'Alchimiste (local specialty roaster with a cafe near Place du Parlement)",
+      "Independent cafes around Place Fernand-Lafargue and Rue Saint-James"
+    ],
+    "markets": [
+      "Marché des Capucins (Tuesday to Sunday mornings)",
+      "Quai des Chartrons Sunday market",
+      "Halles de Bacalan",
+      "Saint-Michel flea and produce market"
+    ],
+    "typical_prices": {
+      "coffee": 2,
+      "beer": 6.5,
+      "cheap_meal": 13,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Place de la Victoire",
+        "vibe": "The student square: cheap pints, loud terraces, busiest on Thursdays"
+      },
+      {
+        "name": "Saint-Pierre & Place du Parlement",
+        "vibe": "Wine bars, pubs and cocktail bars in the old town"
+      },
+      {
+        "name": "Bassins à flot",
+        "vibe": "Clubs and boat venues in the old docks; the late-night end of the city"
+      },
+      {
+        "name": "Chartrons",
+        "vibe": "Calmer wine bars and craft beer"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Calle Ocho",
+        "type": "bar",
+        "note": "Cuban bar in Saint-Pierre with salsa and mojitos; marked its 30th year in 2026"
+      },
+      {
+        "name": "Rock School Barbey",
+        "type": "live music",
+        "note": "Concert hall near Victoire that has booked rock, rap and electronic acts since the late 1980s"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. IBOAT, the long-running club boat, closed for good in February 2026; a new venue called Ublo opened on the same mooring in autumn 2026.",
+    "typical_hours": "Bars close at 2am; clubs run from about midnight to 6am.",
+    "dress_code_note": "Casual in bars; clubs turn away sportswear and big groups of men.",
+    "student_nights": "Thursday is student night around Place de la Victoire; happy hours run roughly 6-8pm."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Riverside picnics with wine are normal, but local orders ban street drinking at night in parts of the center (Victoire, Saint-Michel and the quays among them); signs are posted and police pour drinks out and can fine.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Carnaval des Deux Rives parade"
+    ],
+    "Apr": [
+      "Escale du Livre book festival"
+    ],
+    "May": [
+      "Nuit des Musées (free late museum night)"
+    ],
+    "Jun": [
+      "Bordeaux Fête le Vin on the quays (tasting pass, tall ships)",
+      "Fête de la Musique (21 June)"
+    ],
+    "Jul": [
+      "Bastille Day fireworks over the Garonne (14 July)",
+      "Dansons sur les Quais free open-air dancing"
+    ],
+    "Sep": [
+      "Grape harvest in Saint-Émilion and the Médoc",
+      "European Heritage Days (third weekend)"
+    ],
+    "Oct": [
+      "FAB international arts festival"
+    ],
+    "Dec": [
+      "Christmas market on the Allées de Tourny"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Aug",
+        "why": "Hot, and many small restaurants and shops close for holidays"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Mild but grey and rainy; beach day trips lose their point"
+      }
+    ],
+    "weather_summary": "Oceanic: mild, wet winters and warm to hot summers, with rain possible in any month."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      45
+    ],
+    "budget_hotel": [
+      70,
+      120
+    ],
+    "mid_hotel": [
+      120,
+      200
+    ],
+    "daily_budget": 58,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hostels and 1-star EUR 1.15, 2-star EUR 1.44, 3-star EUR 2.45, 4-star EUR 3.74; unclassified rentals 7.2% of the nightly price, capped at EUR 6.91. Under-18s are exempt.",
+      "verification": "knowledge",
+      "source": "https://bordeaux-metropole.fr/sites/MET-BXMETRO-DRUPAL/files/bm_actes/organismes/bordeaux-metropole/conseils/2024-06-07/2025_TARIFS_ANNEXE.pdf"
+    }
+  },
+  "safety": {
+    "overall": "Safe overall; the usual risks are pickpockets in crowds and phone snatching late at night.",
+    "pickpocket_hotspots": [
+      "Rue Sainte-Catherine",
+      "Gare Saint-Jean",
+      "Crowded trams (lines A, B and C through the center)",
+      "Miroir d'eau and the quays on summer evenings",
+      "Place de la Victoire at night"
+    ],
+    "scams": [
+      "Fake petition or charity clipboards on Rue Sainte-Catherine",
+      "Distraction thefts at cafe terraces (phones left on tables)",
+      "Unlicensed drivers offering rides outside the station or airport"
+    ],
+    "areas_caution_night": [
+      "Around Gare Saint-Jean and Quai de Paludate late at night",
+      "Saint-Michel and Place de la Victoire in the small hours (phone and wallet theft)"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards nearly everywhere; a few market stalls and bars have a card minimum.",
+    "tap_water": "Safe; public fountains along the quays and in parks.",
+    "plug": "Type C/E",
+    "closures": "Many shops close on Sundays; city museums close one day a week (Monday or Tuesday); Capucins market is closed Mondays.",
+    "lgbtq": "Friendly; a small scene, with a Pride march in June.",
+    "accessibility": "Flat center, and all trams are step-free; cobbles in Saint-Pierre and Saint-Michel are rough for wheels."
+  },
+  "etiquette": [
+    "Say 'Bonjour' when you walk into a shop or bar",
+    "Call it a chocolatine",
+    "At tastings it is fine to spit or pour out wine; nobody expects you to finish every glass",
+    "Dinner starts around 7:30-8pm; kitchens close between lunch and dinner"
+  ],
+  "rules_and_fines_2026": [
+    "Validate your ticket every time you board a tram or bus, even with a pass; inspectors fine on the spot",
+    "Tickets cost more from a bus driver (EUR 2.10 instead of EUR 1.90)",
+    "Night-time street drinking is banned in posted zones of the center",
+    "Rental bikes and e-scooters must be parked in marked bays",
+    "Cannabis possession brings an on-the-spot fixed fine (see country rules)"
+  ],
+  "whats_new_2026": [
+    "Tram line F (since 6 December 2025) runs direct from the airport to Hôtel de Ville and Gare Saint-Jean",
+    "Tram line E and the circular express bus H joined the network in December 2025; line A no longer has branches",
+    "IBOAT club boat closed in February 2026; Ublo opened on the same mooring in autumn 2026",
+    "TBM fares rise about 3% in 2027: 10 trips EUR 16.10 and the evening pass EUR 4, while the single ticket stays EUR 1.90"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "wine",
+      "food",
+      "architecture",
+      "day-trips",
+      "beach"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Two days cover the city; add a third for Saint-Émilion or the Dune du Pilat. Boost June (Fête le Vin) and September (harvest); penalize August closures and the rainy November-February stretch."
+  },
+  "sources": [
+    {
+      "label": "Bordeaux airport: tram F times and fares",
+      "url": "https://www.bordeaux.aeroport.fr/acces-transports/tram",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Bordeaux: TBM network changes from 6 December 2025",
+      "url": "https://www.bordeaux.fr/le-mag/bus-tramways-et-bateaux-du-nouveau-sur-le-reseau-de-transports-en-commun-bordelais",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Le Bonbon: TBM fares 2026 and 2027",
+      "url": "https://lebonbon.fr/bordeaux/news/c-est-officiel-prix-tickets-trams-bus-vont-encore-augmenter-a-bordeaux-2027/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Bordeaux tourism: public transport, night services, bikes",
+      "url": "https://www.bordeaux-tourism.co.uk/transports/public",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "TBM: where to buy tickets, on-board prices",
+      "url": "http://www.infotbm.com/en/node/585",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Bordeaux Métropole tourist tax grid (adopted for 2025)",
+      "url": "https://bordeaux-metropole.fr/sites/MET-BXMETRO-DRUPAL/files/bm_actes/organismes/bordeaux-metropole/conseils/2024-06-07/2025_TARIFS_ANNEXE.pdf",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Bordeaux: museums free on first Sundays",
+      "url": "https://www.bordeaux.fr/les-musees-de-bordeaux",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Bordeaux Secret: IBOAT closure and Ublo opening",
+      "url": "https://bordeauxsecret.com/en/ublo-the-iboat-bordeauxs-legendary-electronic-music-boat-is-set-to-rise-from-the-ashes/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Tourist tax: figures are Bordeaux Métropole's grid adopted for 2025; no replacement grid for 2026 was found",
+      "30'Direct airport shuttle: still running, and its price",
+      "Taxi fare from the airport",
+      "Cité du Vin ticket price",
+      "TBM day-pass prices and whether bank-card tap-to-pay has spread beyond bus lines 1 and 9",
+      "First-Sunday free museums in July and August",
+      "Street-drinking ban zones and hours",
+      "venue list",
+      "Fête le Vin dates"
+    ]
+  }
+}

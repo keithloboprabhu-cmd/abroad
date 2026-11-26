@@ -1,0 +1,645 @@
+{
+  "id": "bath",
+  "name": "Bath",
+  "country_code": "GB",
+  "region": "Western Europe",
+  "lat": 51.3811,
+  "lng": -2.359,
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English"
+  ],
+  "tagline": "A whole Georgian city in honey-colored stone, built around Britain's only hot springs and a 2,000-year-old Roman bathhouse.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Advanced Studies in England (ASE)",
+      "University of Bath",
+      "Bath Spa University"
+    ],
+    "note": "ASE has brought US undergraduates to live and study in the city centre for decades, and both universities take exchange students. Most other US students see Bath on a day trip from London."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BRS",
+        "name": "Bristol Airport (Bath has no airport of its own)",
+        "km_to_center": 30
+      }
+    ],
+    "main_rail_stations": [
+      "Bath Spa (GWR from London Paddington in about 1h20; Bristol Temple Meads in 11 to 15 minutes; direct trains to Cardiff and Salisbury). A five-minute walk from the Roman Baths"
+    ],
+    "intercity_bus": "National Express and other long-distance coaches use Bath Bus Station, next to Bath Spa rail station; London Victoria takes about 3 hours and is the cheap way from the capital."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BRS",
+      "mode": "bus",
+      "route": "A4 Airport Flyer (First Bus) via Keynsham",
+      "to": "Bath Bus Station",
+      "minutes": 65,
+      "price": 9.5,
+      "currency": "GBP",
+      "notes": "Direct and the simplest option: GBP 9.50 single, GBP 16 return, students GBP 7.50. Roughly hourly through the day and into the early hours; allow 55 to 80 minutes with traffic. First Bus took the route over from the Air Decker in April 2026 and cut the fare. Pay the driver by contactless. The fare comes from a third-party guide (re-checked 16 November 2026) and a traveller report, because the operator's own fare page could not be opened.",
+      "verification": "verified",
+      "sources": [
+        "https://bristolairportguide.org/articles/bristol-airport-flyer-bus-prices-times-and-tickets",
+        "https://community.ricksteves.com/travel-forum/england/bristol-airport-to-bath-airdecker-bus-revised",
+        "https://bustimes.org/services/a4-bath-keynsham-south-bristol-bristol-airport"
+      ]
+    },
+    {
+      "from_iata": "BRS",
+      "mode": "bus + train",
+      "route": "A1 Airport Flyer to Bristol Temple Meads, then GWR train",
+      "to": "Bath Spa station",
+      "minutes": 60,
+      "price": 19.7,
+      "currency": "GBP",
+      "notes": "GBP 9.50 for the A1 (about 26 to 30 minutes, up to every 8 minutes by day and every 15 to 30 minutes overnight, 24 hours) plus a train from GBP 10.20 (11 to 15 minutes, about 120 a day, last train 23:47). Costs twice the A4 but runs far more often, so use it when the next A4 is an hour away. A Railcard cuts the train leg by a third.",
+      "verification": "verified",
+      "sources": [
+        "https://bristolairportguide.org/articles/bristol-airport-flyer-bus-prices-times-and-tickets",
+        "https://www.thetrainline.com/train-times/bristol-temple-meads-to-bath-spa"
+      ]
+    },
+    {
+      "from_iata": "BRS",
+      "mode": "taxi",
+      "route": "Airport taxi desk or pre-booked private hire",
+      "to": "Central Bath",
+      "minutes": 45,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Several times the bus fare; only worth it for a group of three or four, or after a late arrival.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The centre is a 15-minute walk end to end, though steep to the north. First Bus runs city routes and the frequent U1 up to the University of Bath. No tram or metro.",
+    "tickets": [
+      {
+        "name": "Single bus fare, Bath zone",
+        "price": 2.6,
+        "currency": "GBP",
+        "notes": "From 1 January 2026; GBP 2.34 for students and 16 to 21 year olds. Tap on and tap off with contactless.",
+        "verification": "verified",
+        "sources": [
+          "https://www.firstbus.co.uk/bristol-bath-and-west/tickets/tap-tap",
+          "https://travelwest.info/tickets-travelcards/bus-fares/first-in-bristol-bath-the-west"
+        ]
+      },
+      {
+        "name": "Day ticket / daily contactless cap, Bath zone",
+        "price": 6.8,
+        "currency": "GBP",
+        "notes": "Reached automatically on the third tap of the day; not valid on Airport Flyer buses.",
+        "verification": "verified",
+        "sources": [
+          "https://www.firstbus.co.uk/bristol-bath-and-west/tickets/tap-tap",
+          "https://travelwest.info/tickets-travelcards/bus-fares/first-in-bristol-bath-the-west"
+        ]
+      },
+      {
+        "name": "Week ticket, Bath zone",
+        "price": 28,
+        "currency": "GBP",
+        "notes": "Also the 7-day contactless cap; GBP 25.20 for students.",
+        "verification": "verified",
+        "source": "https://travelwest.info/tickets-travelcards/bus-fares/first-in-bristol-bath-the-west"
+      }
+    ],
+    "passes": [
+      "Use the same contactless card or phone all day and week so the caps apply",
+      "A 16-25 Railcard cuts a third off trains to Bristol, London, Cardiff and Salisbury",
+      "England's cap on single bus fares falls to GBP 2 for the whole of 2027"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "First Bus",
+      "Trainline",
+      "GWR",
+      "National Rail",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "V Cars (local firm with an app)"
+    ],
+    "bikes_scooters": "The West of England hire scheme has e-bikes and e-scooters in the city (e-scooters need a driving licence). The flat Two Tunnels Greenway and the canal towpath are the good rides; the rest of Bath is hills.",
+    "night_transport": "The U1 university bus runs late in term time; other routes finish around 11pm. Taxi ranks are at Bath Spa station and by the Abbey on Orange Grove. The last train from Bristol leaves at about 23:45."
+  },
+  "neighborhoods": [
+    {
+      "name": "City centre",
+      "vibe": "Abbey, Roman Baths, shops and the station, all within five minutes",
+      "stay_here_if": "You have one night and want to walk everywhere"
+    },
+    {
+      "name": "Upper town (The Circus and Royal Crescent)",
+      "vibe": "The grandest Georgian streets, boutique hotels and a steep walk home",
+      "stay_here_if": "You want the postcard and can pay for it"
+    },
+    {
+      "name": "Walcot Street",
+      "vibe": "The 'artisan quarter': vintage shops, music pubs, independent cafes",
+      "stay_here_if": "You want character and the best pubs"
+    },
+    {
+      "name": "Widcombe",
+      "vibe": "Village high street just behind the station, by the canal locks",
+      "stay_here_if": "You want cheaper guesthouses close to trains"
+    },
+    {
+      "name": "Bathwick and Great Pulteney Street",
+      "vibe": "Wide Georgian avenue across Pulteney Bridge, near the rugby ground and the Holburne",
+      "stay_here_if": "You want quiet B&Bs ten minutes from the centre"
+    },
+    {
+      "name": "Oldfield Park",
+      "vibe": "Terraced student neighbourhood with takeaways and its own small station",
+      "stay_here_if": "You want the cheapest rooms and student life"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Roman Baths",
+      "category": "history",
+      "why": "The best-preserved Roman bathhouse north of the Alps, still fed by a steaming hot spring",
+      "price_note": "1 November to 18 December 2026: adults GBP 23.50 on weekdays and GBP 26.50 at weekends; students GBP 22.50 and GBP 25.50. Tickets bought on the day cost GBP 2 more. Prices change by season. Free for full-time students at Bath's universities.",
+      "booking": "recommended",
+      "student_tip": "Book the first slot of the day or the last two hours to dodge coach groups; you cannot swim here",
+      "verification": "verified",
+      "source": "https://www.romanbaths.co.uk/tickets"
+    },
+    {
+      "name": "Bath Abbey",
+      "category": "landmark",
+      "why": "Late-Gothic church with a fan-vaulted ceiling and stone angels climbing ladders on the front",
+      "price_note": "Adults GBP 9, students GBP 7.50 with ID; tower tours cost extra",
+      "booking": "none",
+      "student_tip": "Closed to visitors during services; evensong is free",
+      "verification": "verified",
+      "source": "https://bathabbey.digitickets.co.uk/category/59521"
+    },
+    {
+      "name": "Royal Crescent and The Circus",
+      "category": "landmark",
+      "why": "A sweeping curve of 30 Georgian houses and a perfect circle of townhouses a few streets away",
+      "price_note": "Free to walk; the house museum at No. 1 Royal Crescent is paid",
+      "booking": "none"
+    },
+    {
+      "name": "Thermae Bath Spa",
+      "category": "experience",
+      "why": "The only place in Britain to bathe in natural hot spring water, with a rooftop pool over the city",
+      "price_note": "Two-hour Thermae Welcome session GBP 42.50 Monday to Friday, GBP 48.50 at weekends, including towel and robe",
+      "booking": "recommended",
+      "student_tip": "Go on a weekday evening for the rooftop pool at dusk; last full entry is 6pm",
+      "verification": "verified",
+      "source": "https://visitbath.co.uk/things-to-do/thermae-bath-spa-p26231"
+    },
+    {
+      "name": "Pulteney Bridge and the weir",
+      "category": "landmark",
+      "why": "One of the few bridges in the world lined with shops on both sides, above a horseshoe weir",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Bath Skyline walk",
+      "category": "outdoors",
+      "why": "A six-mile National Trust loop through meadows and woods on the hills above the city",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Start from Bathwick Hill; the first mile has the best views if you do not want the full loop"
+    },
+    {
+      "name": "Alexandra Park",
+      "category": "viewpoint",
+      "why": "The whole city laid out below, from a hilltop park 20 steep minutes from the station",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Jane Austen Centre",
+      "category": "museum",
+      "why": "Costumed guides on the novelist's five years in Bath",
+      "price_note": "Paid; student rate",
+      "booking": "none"
+    },
+    {
+      "name": "Holburne Museum and Sydney Gardens",
+      "category": "museum",
+      "why": "Small art museum at the end of Great Pulteney Street, a Bridgerton filming location, backing onto a Georgian pleasure garden",
+      "price_note": "Museum paid; gardens free",
+      "booking": "none"
+    },
+    {
+      "name": "Prior Park Landscape Garden",
+      "category": "outdoors",
+      "why": "An 18th-century valley garden with one of only four Palladian bridges in the world",
+      "price_note": "Paid (National Trust)",
+      "booking": "none",
+      "student_tip": "No car park: take the bus or walk up from Widcombe"
+    }
+  ],
+  "free_and_cheap": [
+    "Free two-hour walking tours by the Mayor of Bath's Honorary Guides, who refuse tips",
+    "Royal Crescent, The Circus and Pulteney Bridge cost nothing to see",
+    "Royal Victoria Park and its botanical gardens",
+    "The Bath Skyline walk and Alexandra Park",
+    "Kennet and Avon Canal towpath from Sydney Gardens to the Widcombe locks",
+    "Students at Bath's universities get into the Roman Baths and the Abbey free with ID"
+  ],
+  "student_discounts": [
+    "Student tickets at the Roman Baths, Bath Abbey and most museums with a university ID or ISIC",
+    "About 10% off First Bus singles and day tickets for students and 16 to 21 year olds",
+    "16-25 Railcard for trains; GBP 7.50 student single on the Airport Flyer"
+  ],
+  "hidden_gems": [
+    "The Two Tunnels Greenway: walk or cycle through a mile-long former railway tunnel",
+    "Herschel Museum of Astronomy, the house where Uranus was discovered",
+    "Walcot Street's vintage and salvage shops",
+    "Beckford's Tower on Lansdown hill",
+    "Green Park Station, a Victorian train shed that now holds market stalls",
+    "Sydney Gardens, where Jane Austen walked, with trains and canal boats passing through"
+  ],
+  "day_trips": [
+    {
+      "name": "Bristol",
+      "minutes": 15,
+      "mode": "train",
+      "why": "Street art, the harbourside, the Clifton Suspension Bridge and a much bigger night out"
+    },
+    {
+      "name": "Bradford on Avon",
+      "minutes": 15,
+      "mode": "train",
+      "why": "A small stone wool town with a Saxon church; walk or cycle back along the canal"
+    },
+    {
+      "name": "Stonehenge",
+      "minutes": 120,
+      "mode": "train to Salisbury, then the Stonehenge tour bus; or a half-day coach tour from Bath",
+      "why": "The stone circle, usually paired with Salisbury Cathedral"
+    },
+    {
+      "name": "Wells and Cheddar Gorge",
+      "minutes": 80,
+      "mode": "bus",
+      "why": "England's smallest city and its cathedral; limestone gorge and caves nearby"
+    },
+    {
+      "name": "Lacock and Castle Combe",
+      "minutes": 50,
+      "mode": "coach tour, or train to Chippenham and bus",
+      "why": "Cotswold-edge villages used in Harry Potter and Downton Abbey"
+    },
+    {
+      "name": "Cardiff",
+      "minutes": 65,
+      "mode": "train",
+      "why": "A castle and a different country in an hour"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "london",
+    "oxford",
+    "brighton",
+    "liverpool",
+    "manchester",
+    "dublin",
+    "edinburgh",
+    "amsterdam"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Sally Lunn bun, a large brioche-like bun served toasted with sweet or savoury toppings",
+      "Bath bun, topped with crushed sugar",
+      "West Country cider",
+      "Cream tea with clotted cream",
+      "Somerset cheddar and Bath Soft Cheese",
+      "A pub pie"
+    ],
+    "cheap_eats": [
+      "Guildhall Market cafes and stalls",
+      "Green Park Station food stalls",
+      "Pasty shops around the Abbey",
+      "Moorland Road in Oldfield Park for student-priced takeaways",
+      "Supermarket picnic in Parade Gardens or on the Royal Crescent lawn"
+    ],
+    "coffee": [
+      "Colonna & Small's",
+      "Society Cafe (Kingsmead Square)"
+    ],
+    "markets": [
+      "Guildhall Market (Monday to Saturday)",
+      "Bath Farmers' Market at Green Park Station (Saturday mornings)",
+      "Bath Christmas Market (late November to mid-December)"
+    ],
+    "typical_prices": {
+      "coffee": 3.6,
+      "pint": 5.8,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "GBP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Kingsmead Square and Sawclose",
+        "vibe": "Bars, the comedy club and the theatre; where most nights start"
+      },
+      {
+        "name": "George Street and Bartlett Street",
+        "vibe": "Cocktail bars and the handful of late clubs"
+      },
+      {
+        "name": "Walcot Street",
+        "vibe": "Old pubs with live music and a local crowd"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Komedia",
+        "type": "comedy club and live venue",
+        "note": "Comedy, gigs and club nights in a former cinema on Westgate Street"
+      },
+      {
+        "name": "The Raven",
+        "type": "pub",
+        "note": "Real ale and pies near Queen Square; open to 11pm, midnight on Fridays and Saturdays"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs close around 11pm; bars to 1 or 2am; the few clubs to 3am.",
+    "dress_code_note": "Casual to smart-casual. Carry a passport or physical driving licence: doors check ID for anyone who looks under 25.",
+    "student_nights": "Student nights run on Mondays and Wednesdays in term time. Bath is a small night out, so students often take the 15-minute train to Bristol; check the time of the last train back."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Restricted in the city centre: under a council order renewed in 2024, police and council officers can make you stop drinking and can take your alcohol, open or sealed. Refusing is an offence with a GBP 100 fixed penalty, or up to GBP 500 in court. The order runs until its next review in 2027.",
+    "verification": "verified",
+    "source": "https://www.bathnes.gov.uk/public-space-protection-orders"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Bath Half Marathon"
+    ],
+    "May": [
+      "The Bath Festival: music and books (mid-May)",
+      "Bath Fringe (late May into June)"
+    ],
+    "Jul": [
+      "Bath Carnival"
+    ],
+    "Sep": [
+      "Jane Austen Festival, with a Regency costume parade through the centre (mid-September)",
+      "Rugby season starts: Bath play at the Recreation Ground beside the river"
+    ],
+    "Nov": [
+      "Bath Christmas Market (26 November to 13 December in 2026)",
+      "Bath on Ice skating rink in Royal Victoria Park"
+    ],
+    "Dec": [
+      "Bath Christmas Market (to 13 December in 2026)",
+      "Carols in Bath Abbey"
+    ]
+  },
+  "events_verification": "Christmas Market 2026 dates verified with Visit Bath; the rest are recurring events from background knowledge, so confirm each year's dates",
+  "events_sources": [
+    "https://visitbath.co.uk/whats-on/bath-christmas-market-p2988783"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct",
+      "Mar"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Dec",
+        "why": "The Christmas Market (26 November to 13 December in 2026) packs the centre; rooms cost far more on market weekends and trains are standing-room. Go midweek"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Coach-tour crowds at the Roman Baths from mid-morning to mid-afternoon"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold and grey, with short days; the quietest and cheapest time, and good for the hot pools"
+      }
+    ],
+    "weather_summary": "Mild and damp, sheltered in a river valley; rain in any month, warm summers, winters rarely below freezing."
+  },
+  "costs": {
+    "hostel_bed": [
+      22,
+      50
+    ],
+    "budget_hotel": [
+      90,
+      170
+    ],
+    "mid_hotel": [
+      150,
+      280
+    ],
+    "daily_budget": 68,
+    "currency": "GBP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Bath as of this research. The council backs one but cannot charge it; the power is going to regional mayors, and no English levy has started.",
+      "verification": "verified",
+      "sources": [
+        "https://www.bathecho.co.uk/news/community/council-welcomes-announcement-tourist-tax-scheme-114264/",
+        "https://www.gov.uk/government/consultations/overnight-visitor-levy-in-england"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe, day and night. The river is the real hazard after a night out.",
+    "pickpocket_hotspots": [
+      "The Christmas Market stalls around the Abbey",
+      "Stall Street and Abbey Churchyard",
+      "Bath Spa station and the SouthGate shopping area"
+    ],
+    "scams": [
+      "Resale sites marking up Roman Baths and spa tickets; buy from the official sites",
+      "Paid tours sold on the street as 'the free tour'; the genuine free Mayor's Guides tours leave from outside the Pump Room and take no money",
+      "Clipboard 'charity' petitions in the Christmas Market crowds"
+    ],
+    "areas_caution_night": [
+      "The River Avon towpath and riverside steps after dark, especially after drinking: people have drowned here, and the council runs a river safety campaign",
+      "Kingsmead Square and George Street at closing time (rowdy, not dangerous)"
+    ],
+    "emergency": "999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone everywhere, including buses and market stalls.",
+    "tap_water": "Safe and hard. The warm spa water served in the Pump Room is drinkable too, and tastes of minerals.",
+    "plug": "Type G",
+    "sim_esim": "See country rules.",
+    "closures": "Shops shut around 5:30 to 6pm, and 5pm on Sundays; many kitchens stop serving by 9:30pm. The Abbey closes to visitors during services, and the spa shuts on 25 and 26 December and 1 January.",
+    "lgbtq": "Friendly; the scene is small, and Bristol's is 15 minutes away by train.",
+    "accessibility": "The centre is fairly flat with some cobbles, but everything north of it is a steep climb. The Roman Baths and the spa have lifts to most levels; Georgian houses and small museums often have steps."
+  },
+  "etiquette": [
+    "People live in the Royal Crescent and The Circus: do not peer in windows or sit on doorsteps, and keep to the public lawn below the crescent",
+    "Do not touch or drink the green water in the Roman Baths; it is untreated",
+    "Queue for buses and at the bar",
+    "Do not feed the gulls; they will take your pasty anyway"
+  ],
+  "rules_and_fines_2026": [
+    "City-centre street drinking order: GBP 100 fixed penalty (up to GBP 500 in court) for refusing to stop drinking or hand over alcohol when an officer asks",
+    "The Clean Air Zone charges vans, taxis, buses and lorries, not private cars or motorbikes",
+    "Privately owned e-scooters are illegal on public roads and pavements; only the hire scheme's scooters are allowed",
+    "UK ETA (GBP 20) required before boarding"
+  ],
+  "whats_new_2026": [
+    "First Bus took over the Bristol Airport to Bath bus from the Air Decker on 6 April 2026 as route A4, at GBP 9.50 single",
+    "First Bus fares from 1 January 2026: GBP 2.60 single and GBP 6.80 a day in the Bath zone, with contactless daily and weekly caps",
+    "Bath Christmas Market runs 26 November to 13 December 2026",
+    "The government confirmed in September 2026 that regional mayors will get powers to charge an overnight visitor levy; none applies in Bath yet",
+    "England's GBP 3 bus fare cap becomes GBP 2 for the whole of 2027",
+    "UK ETA mandatory since 25 February 2026 (GBP 20)"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "history",
+      "roman",
+      "architecture",
+      "spa",
+      "day-trips",
+      "christmas-markets"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Many students see Bath as a day trip from London (80 minutes from Paddington), often on a coach tour with Stonehenge, and the Roman Baths, Abbey and Royal Crescent fit in one day. One night adds an evening spa session and quieter streets; a second day suits Bristol, Stonehenge or the Skyline walk. Hostels are few, so beds cost more than the city's size suggests. Multiply lodging on Christmas Market weekends (late November to mid-December) and suggest midweek. Fly via Bristol, or use Heathrow and the train from Paddington."
+  },
+  "sources": [
+    {
+      "label": "Bristol Airport Flyer fares, A1 and A4 (Bristol Airport Guide, re-checked 16 November 2026)",
+      "url": "https://bristolairportguide.org/articles/bristol-airport-flyer-bus-prices-times-and-tickets",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "First Bus takes over the Bristol Airport to Bath bus (Rick Steves forum, 19 April 2026)",
+      "url": "https://community.ricksteves.com/travel-forum/england/bristol-airport-to-bath-airdecker-bus-revised",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "A4 Bath to Bristol Airport timetable (bustimes.org)",
+      "url": "https://bustimes.org/services/a4-bath-keynsham-south-bristol-bristol-airport",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Bristol Temple Meads to Bath Spa trains (Trainline)",
+      "url": "https://www.thetrainline.com/train-times/bristol-temple-meads-to-bath-spa",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "First Bus Tap On Tap Off fares and caps",
+      "url": "https://www.firstbus.co.uk/bristol-bath-and-west/tickets/tap-tap",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "First Bus fares in Bristol, Bath and the West (Travelwest)",
+      "url": "https://travelwest.info/tickets-travelcards/bus-fares/first-in-bristol-bath-the-west",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Roman Baths tickets",
+      "url": "https://www.romanbaths.co.uk/tickets",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Bath Abbey ticket portal",
+      "url": "https://bathabbey.digitickets.co.uk/category/59521",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Thermae Bath Spa (Visit Bath)",
+      "url": "https://visitbath.co.uk/things-to-do/thermae-bath-spa-p26231",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Bath Christmas Market 2026 (Visit Bath)",
+      "url": "https://visitbath.co.uk/whats-on/bath-christmas-market-p2988783",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Public space protection orders (Bath and North East Somerset Council)",
+      "url": "https://www.bathnes.gov.uk/public-space-protection-orders",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Council welcomes tourist tax announcement (Bath Echo, 27 November 2025)",
+      "url": "https://www.bathecho.co.uk/news/community/council-welcomes-announcement-tourist-tax-scheme-114264/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Overnight visitor levy in England: consultation and government response (GOV.UK)",
+      "url": "https://www.gov.uk/government/consultations/overnight-visitor-levy-in-england",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GBP 2 bus fares from January 2027 (GOV.UK)",
+      "url": "https://www.gov.uk/government/speeches/2-bus-fares-from-january-2027",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Komedia Bath",
+      "url": "https://www.komediabath.co.uk/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "The Raven, Bath",
+      "url": "https://www.theravenofbath.co.uk/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Airport Flyer A1 and A4 fares against First Bus or Bristol Airport (both official pages blocked automated access; GBP 9.50 comes from a third-party guide and a forum post; older pages say GBP 9)",
+      "Bristol to Bath train fare (Trainline lists GBP 10.20 as the cheapest single; a walk-up off-peak fare may differ)",
+      "A4 frequency and first and last departures from Bristol Airport",
+      "Roman Baths prices after 18 December 2026 (seasonal pricing)",
+      "Thermae Bath Spa prices (Visit Bath says GBP 42.50 and GBP 48.50; other listings say GBP 38 to GBP 49) and the minimum age",
+      "Admission prices for No. 1 Royal Crescent, Jane Austen Centre, Holburne Museum, Prior Park and Abbey tower tours",
+      "Operator and rules of the West of England e-scooter and e-bike scheme in Bath",
+      "Uber coverage in Bath",
+      "Clean Air Zone vehicle classes",
+      "Whether the tourist tax position changed after the September 2026 government response (local source is from November 2025)",
+      "Event dates for the study year (Bath Festival, Jane Austen Festival, Half Marathon, Carnival)",
+      "cafe and food names",
+      "venue list"
+    ]
+  }
+}

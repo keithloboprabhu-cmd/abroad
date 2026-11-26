@@ -374,7 +374,7 @@ test("city guides: browse, read a researched guide, and add it to the wishlist",
   await expect(page.getByText(/^On your wishlist, number \d+$/)).toBeVisible();
 
   // A city with no guide yet says so, and can still be wished for.
-  await page.goto("/city?id=dublin");
+  await page.goto("/city?id=arusha");
   await expect(page.getByText("Researching…")).toBeVisible();
   await expect(page.getByRole("heading", { name: "This guide is being researched" })).toBeVisible();
 });

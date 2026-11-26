@@ -1,0 +1,693 @@
+{
+  "id": "milan",
+  "name": "Milan",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 45.4642,
+  "lng": 9.19,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian"
+  ],
+  "tagline": "Italy's fashion, design and business capital: the Duomo, the Last Supper, aperitivo on the canals, and the best rail and budget-flight hub in the north.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Università Bocconi",
+      "Università Cattolica del Sacro Cuore",
+      "Politecnico di Milano",
+      "IES Abroad Milan",
+      "Istituto Marangoni, NABA and IED (fashion and design)"
+    ],
+    "note": "Draws business, fashion and design students; three airports and fast trains make it the easiest Italian base for weekend travel."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MXP",
+        "name": "Milan Malpensa (long-haul and easyJet)",
+        "km_to_center": 49
+      },
+      {
+        "iata": "LIN",
+        "name": "Milan Linate (city airport, on metro M4)",
+        "km_to_center": 8
+      },
+      {
+        "iata": "BGY",
+        "name": "Milan Bergamo / Orio al Serio (Ryanair hub)",
+        "km_to_center": 50
+      }
+    ],
+    "main_rail_stations": [
+      "Milano Centrale (high-speed Frecciarossa and Italo, airport buses)",
+      "Milano Porta Garibaldi",
+      "Milano Cadorna (Malpensa Express, Trenord trains to Como Lago)"
+    ],
+    "intercity_bus": "FlixBus and Itabus from Lampugnano (metro M1) and San Donato (metro M3)"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MXP",
+      "mode": "train",
+      "route": "Malpensa Express",
+      "to": "Milano Cadorna (37 minutes) or Milano Centrale via Porta Garibaldi (about 50 minutes)",
+      "minutes": 37,
+      "price": 15,
+      "currency": "EUR",
+      "notes": "Flat EUR 15 to any Milan station (EUR 25 return); older guides still say EUR 13. Two trains an hour to each terminus. Cadorna trains run until about midnight; Centrale trains stop earlier in the evening, so check the timetable for late flights. Validate paper tickets before boarding.",
+      "verification": "verified",
+      "source": "https://www.milanofree.it/milano/trasporti/malpensa-express-in-treno-tra-milano-e-malpensa.html"
+    },
+    {
+      "from_iata": "MXP",
+      "mode": "bus",
+      "route": "Airport coach (Flibco, Terravision, Autostradale)",
+      "to": "Milano Centrale",
+      "minutes": 50,
+      "price": 10,
+      "currency": "EUR",
+      "notes": "Cheapest option; about 50 minutes without traffic, longer at rush hour. Several companies leave from the same bays, so take whichever goes first.",
+      "verification": "verified",
+      "source": "https://www.flibco.com/it/shuttle/navetta-aeroporto-malpensa-milano-stazione-centrale"
+    },
+    {
+      "from_iata": "MXP",
+      "mode": "taxi",
+      "route": "Official white taxi, fixed fare to the city",
+      "to": "Anywhere in Milan",
+      "minutes": 50,
+      "price": null,
+      "currency": "EUR",
+      "notes": "A fixed fare of over EUR 100 applies between Malpensa and Milan; only worth it split four ways. Use the official rank and ignore drivers who approach you inside the terminal.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "LIN",
+      "mode": "metro",
+      "route": "M4 (blue line)",
+      "to": "San Babila (change for M1 to Duomo)",
+      "minutes": 15,
+      "price": 2.2,
+      "currency": "EUR",
+      "notes": "Linate is inside the normal Mi1-Mi3 fare zone, so the ordinary EUR 2.20 ticket or a contactless tap covers it. Driverless trains every few minutes.",
+      "verification": "verified",
+      "source": "https://www.atm.it/en/ViaggiaConNoi/Biglietti/Pages/HowtogetaroundMilanbypublictransport.aspx"
+    },
+    {
+      "from_iata": "BGY",
+      "mode": "bus",
+      "route": "Airport coach (Flibco, Orio Shuttle, Terravision)",
+      "to": "Milano Centrale",
+      "minutes": 50,
+      "price": 8.5,
+      "currency": "EUR",
+      "notes": "From EUR 8.50 booked ahead with Flibco; other operators charge about EUR 10. Roughly 04:00 to midnight. Allow 75 minutes or more in rush-hour traffic when heading out for a flight.",
+      "verification": "verified",
+      "source": "https://www.flibco.com/it/shuttle/bus-orio-al-serio-aeroporto-milano-centrale"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Five metro lines (M1 to M5), trams and buses run by ATM cover everything; the center between the Duomo, Brera and the Castello is walkable. Suburban S trains cross the city through the Passante tunnel on the same ticket.",
+    "tickets": [
+      {
+        "name": "Single ticket Mi1-Mi3 (90 minutes, metro + tram + bus)",
+        "price": 2.2,
+        "currency": "EUR",
+        "notes": "Unlimited changes within 90 minutes, including re-entering the metro. Price frozen for 2026.",
+        "verification": "verified",
+        "source": "https://www.atm.it/en/ViaggiaConNoi/Biglietti/Pages/tickets_milan.aspx"
+      },
+      {
+        "name": "Daily ticket (24 hours)",
+        "price": 7.6,
+        "currency": "EUR",
+        "notes": "Tapping the same contactless card caps at this price after four rides in a day.",
+        "verification": "verified",
+        "source": "https://www.atm.it/en/ViaggiaConNoi/Biglietti/Pages/tickets_milan.aspx"
+      },
+      {
+        "name": "3-day ticket",
+        "price": 15.5,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.atm.it/en/ViaggiaConNoi/Biglietti/Pages/tickets_milan.aspx"
+      },
+      {
+        "name": "Carnet of 10 tickets",
+        "price": 19.5,
+        "currency": "EUR",
+        "notes": "One person at a time; cannot be shared on the same ride.",
+        "verification": "verified",
+        "source": "https://www.atm.it/en/ViaggiaConNoi/Biglietti/Pages/tickets_milan.aspx"
+      }
+    ],
+    "passes": [
+      "Daily (EUR 7.60) and 3-day (EUR 15.50) tickets",
+      "Monthly and annual passes with reduced under-27 rates for semester students (needs an ATM card)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "ATM Milano",
+      "Trenord",
+      "Trenitalia",
+      "Italo",
+      "Moovit",
+      "BikeMi"
+    ],
+    "rideshare": [
+      "FREENOW",
+      "itTaxi",
+      "Uber (Uber Black and licensed taxis only)"
+    ],
+    "bikes_scooters": "BikeMi docked bike share (regular and e-bikes) plus app-based free-floating bikes. Helmets are compulsory on e-scooters under Italy's highway code. Watch for tram rails.",
+    "night_transport": "Metro runs to about 12:30am; night buses then follow the M1, M2 and M3 routes and the 90/91 ring runs all night. A normal ticket is valid."
+  },
+  "neighborhoods": [
+    {
+      "name": "Navigli / Ticinese",
+      "vibe": "Canals, aperitivo bars, vintage shops, loud at night",
+      "stay_here_if": "You want nightlife on the doorstep"
+    },
+    {
+      "name": "Porta Venezia",
+      "vibe": "Art Nouveau streets, global food, the LGBTQ+ bar strip",
+      "stay_here_if": "You want lively, central and inclusive"
+    },
+    {
+      "name": "Isola / Porta Garibaldi",
+      "vibe": "Street art, cocktail bars, skyscrapers next door",
+      "stay_here_if": "You want a local feel near Corso Como and trains"
+    },
+    {
+      "name": "Brera",
+      "vibe": "Cobbled lanes, galleries, pricey and pretty",
+      "stay_here_if": "You want to walk everywhere and can spend more"
+    },
+    {
+      "name": "Città Studi / Lambrate",
+      "vibe": "University district, cheaper food, hostels",
+      "stay_here_if": "You are on a budget and happy to take the metro"
+    },
+    {
+      "name": "Stazione Centrale area",
+      "vibe": "Practical, busy, most of the big hostels",
+      "stay_here_if": "You have early trains or airport buses"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Duomo di Milano and rooftop terraces",
+      "category": "landmark",
+      "why": "Walk among the spires of one of the largest Gothic cathedrals in the world",
+      "price_note": "Combined pass for cathedral, terraces and museum about EUR 22 by stairs or EUR 26 by lift in 2026; reduced tickets for students at the ticket office",
+      "booking": "recommended",
+      "student_tip": "Take the stairs to save money and go late afternoon for the light. Shoulders and knees must be covered, on the roof too.",
+      "verification": "verified",
+      "source": "https://www.artvisitguide.com/milan-duomo-tickets-guide/"
+    },
+    {
+      "name": "The Last Supper (Cenacolo Vinciano)",
+      "category": "museum",
+      "why": "Leonardo's mural in the refectory of Santa Maria delle Grazie; 15 minutes, 40 people at a time",
+      "price_note": "EUR 15; EUR 2 for ages 18-25; free under 18. Free first Sunday of the month, still by reservation. Closed Mondays.",
+      "booking": "required",
+      "student_tip": "Tickets are released in quarterly batches and sell out within hours; extra slots drop on Wednesdays at noon for the following week. Tickets are named, so bring ID.",
+      "verification": "verified",
+      "source": "https://cenacolovinciano.org/en/info/"
+    },
+    {
+      "name": "Galleria Vittorio Emanuele II",
+      "category": "landmark",
+      "why": "The glass-roofed 1870s arcade between the Duomo and La Scala",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Castello Sforzesco and Parco Sempione",
+      "category": "landmark",
+      "why": "Ducal fortress with Michelangelo's last sculpture, backing onto the city's main park",
+      "price_note": "Courtyards and park free; museums paid",
+      "booking": "none"
+    },
+    {
+      "name": "Pinacoteca di Brera",
+      "category": "museum",
+      "why": "Mantegna, Raphael, Caravaggio and Hayez's The Kiss",
+      "price_note": "Paid; free first Sunday of the month; reduced state-museum rate for EU citizens aged 18-25",
+      "booking": "recommended"
+    },
+    {
+      "name": "Navigli canals",
+      "category": "neighborhood",
+      "why": "Canal-side aperitivo, vintage shops and the monthly antiques market",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Aperitivo here means a drink plus snacks or a buffet for roughly the price of a cocktail"
+    },
+    {
+      "name": "Teatro alla Scala and museum",
+      "category": "culture",
+      "why": "The world's most famous opera house",
+      "price_note": "Museum paid; opera from cheap gallery seats to very expensive stalls",
+      "booking": "recommended",
+      "student_tip": "Look for last-minute gallery seats and the theater's under-30 offers"
+    },
+    {
+      "name": "San Siro stadium (Stadio Giuseppe Meazza)",
+      "category": "sports",
+      "why": "Home of both AC Milan and Inter; a Serie A night match is a real Milan experience",
+      "price_note": "Match tickets vary; stadium tour and museum paid",
+      "booking": "required",
+      "student_tip": "Buy from the clubs' own sites; you need ID matching the name on the ticket"
+    },
+    {
+      "name": "Basilica di Sant'Ambrogio",
+      "category": "history",
+      "why": "Fourth-century church of Milan's patron saint, a quiet Romanesque masterpiece",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Cimitero Monumentale",
+      "category": "unique",
+      "why": "An open-air sculpture museum of extravagant family tombs",
+      "price_note": "Free; closed Mondays",
+      "booking": "none"
+    },
+    {
+      "name": "Porta Nuova, Bosco Verticale and Piazza Gae Aulenti",
+      "category": "neighborhood",
+      "why": "The new skyline: the 'vertical forest' towers and a raised modern piazza",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "First Sunday of the month: state museums free (Brera; the Last Supper with a reservation)",
+    "Castello Sforzesco courtyards and Parco Sempione",
+    "San Maurizio al Monastero Maggiore, a church covered wall to wall in frescoes",
+    "Cimitero Monumentale",
+    "Window-shopping the Quadrilatero della Moda and walking the Galleria",
+    "Aperitivo instead of dinner"
+  ],
+  "student_discounts": [
+    "EUR 2 tickets at state museums (Last Supper, Brera) for EU citizens aged 18-25; bring ID",
+    "Under-27 rates on ATM monthly and annual passes",
+    "Reduced Duomo tickets for students at the ticket office",
+    "La Scala under-30 tickets and passes"
+  ],
+  "hidden_gems": [
+    "San Bernardino alle Ossa (a chapel decorated with bones)",
+    "Santa Maria presso San Satiro (Bramante's false-perspective apse)",
+    "Villa Necchi Campiglio (1930s villa and garden)",
+    "Fondazione Prada (contemporary art in a former distillery)",
+    "Via Paolo Sarpi, Milan's Chinatown, for street food",
+    "Pirelli HangarBicocca (free contemporary art, Kiefer's towers)"
+  ],
+  "day_trips": [
+    {
+      "name": "Lake Como (Varenna or Como)",
+      "minutes": 60,
+      "mode": "regional train from Centrale (Varenna) or Cadorna/Centrale (Como)",
+      "why": "Ferries between lakeside villages; the classic Milan day out"
+    },
+    {
+      "name": "Bergamo",
+      "minutes": 50,
+      "mode": "regional train",
+      "why": "Walled upper town reached by funicular"
+    },
+    {
+      "name": "Pavia and the Certosa di Pavia",
+      "minutes": 30,
+      "mode": "S13 or regional train",
+      "why": "University town and a lavish monastery"
+    },
+    {
+      "name": "Lake Maggiore (Stresa and the Borromean Islands)",
+      "minutes": 60,
+      "mode": "regional train",
+      "why": "Island palaces and gardens"
+    },
+    {
+      "name": "Turin",
+      "minutes": 60,
+      "mode": "Frecciarossa / Italo",
+      "why": "Egyptian Museum, arcades, chocolate"
+    },
+    {
+      "name": "Verona",
+      "minutes": 75,
+      "mode": "Frecciarossa / Italo",
+      "why": "Roman arena and a compact old town"
+    },
+    {
+      "name": "Lugano (Switzerland)",
+      "minutes": 80,
+      "mode": "EuroCity or TILO train",
+      "why": "Swiss lake town; bring your passport"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "como",
+    "venice",
+    "florence",
+    "cinque-terre",
+    "turin",
+    "verona",
+    "bologna",
+    "zurich",
+    "nice"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Risotto alla milanese (saffron)",
+      "Cotoletta alla milanese",
+      "Ossobuco",
+      "Panzerotti (Luini, behind the Duomo)",
+      "Panettone",
+      "Negroni Sbagliato (invented at Bar Basso)",
+      "Aperitivo spread"
+    ],
+    "cheap_eats": [
+      "Panzerotti from Luini",
+      "Pizza al trancio (thick slice) from Spontini",
+      "Dumplings and street food on Via Paolo Sarpi",
+      "Aperitivo buffets on the Navigli",
+      "University-area trattorias in Città Studi with fixed lunch menus"
+    ],
+    "coffee": [
+      "Pasticceria Marchesi 1824 (historic)",
+      "Orsonero Coffee (specialty)",
+      "Starbucks Reserve Roastery in the old post office on Piazza Cordusio (a sight in itself, pricey)"
+    ],
+    "markets": [
+      "Mercato Centrale Milano (food hall inside Centrale station)",
+      "Viale Papiniano street market (Tuesday and Saturday)",
+      "Fiera di Sinigaglia flea market (Saturdays, Navigli)",
+      "Mercatone dell'Antiquariato on the Naviglio Grande (last Sunday of the month)"
+    ],
+    "typical_prices": {
+      "coffee": 1.4,
+      "beer": 7,
+      "cheap_meal": 12,
+      "sit_down_meal": 35,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Navigli",
+        "vibe": "Canal-side bars, aperitivo, students; packed on weekends"
+      },
+      {
+        "name": "Corso Como / Porta Garibaldi",
+        "vibe": "Dressy clubs and cocktail bars"
+      },
+      {
+        "name": "Isola",
+        "vibe": "Craft cocktails, live music"
+      },
+      {
+        "name": "Porta Venezia",
+        "vibe": "LGBTQ+ bars on Via Lecco, relaxed"
+      },
+      {
+        "name": "Colonne di San Lorenzo",
+        "vibe": "Students drinking outdoors by the Roman columns"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Bar Basso",
+        "type": "cocktail bar",
+        "note": "Birthplace of the Negroni Sbagliato; open late"
+      },
+      {
+        "name": "Camparino in Galleria",
+        "type": "historic aperitivo bar",
+        "note": "Campari bar in the Galleria since 1915; cheaper standing at the counter"
+      },
+      {
+        "name": "Alcatraz",
+        "type": "club and live music venue",
+        "note": "Large concert hall that turns into a club on weekends"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Aperitivo 6-9pm; bars to 2am; clubs from midnight to 4 or 5am.",
+    "dress_code_note": "Milan dresses up. Corso Como clubs turn away sportswear and shorts; Navigli bars are casual.",
+    "student_nights": "Erasmus and international student nights run midweek through student groups at Bocconi, Cattolica and the Politecnico; many clubs have guest lists with cheaper entry before 1am."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not banned in general, but seasonal 'movida' ordinances restrict takeaway alcohol and glass at night in nightlife zones such as the Navigli, Corso Como and Arco della Pace.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Men's Fashion Week",
+      "Winter sales begin"
+    ],
+    "Feb": [
+      "Women's Fashion Week (late February)",
+      "Carnevale Ambrosiano (Milan's carnival ends four days after everyone else's)"
+    ],
+    "Apr": [
+      "Salone del Mobile and Design Week: free installations all over the city, and the most expensive beds of the year"
+    ],
+    "Jun": [
+      "Milano Pride (late June)",
+      "Men's Fashion Week"
+    ],
+    "Sep": [
+      "Women's Fashion Week",
+      "Italian Grand Prix at Monza (early September)"
+    ],
+    "Dec": [
+      "Feast of Sant'Ambrogio and the Oh Bej! Oh Bej! market (7 December)",
+      "La Scala season opening night (7 December)",
+      "Christmas market around the Duomo"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Apr",
+      "Jun",
+      "Nov",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Aug",
+        "why": "Hot and humid; many restaurants and shops close for two to three weeks around Ferragosto"
+      },
+      {
+        "month": "Apr",
+        "why": "Design Week (mid-April) fills every bed; book months ahead or avoid that week"
+      }
+    ],
+    "weather_summary": "Hot humid summers; cold, grey and often foggy winters; spring and fall are mild."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      70
+    ],
+    "budget_hotel": [
+      100,
+      180
+    ],
+    "mid_hotel": [
+      180,
+      300
+    ],
+    "daily_budget": 75,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night since 1 April 2026: hostels and campsites EUR 3, 1-star EUR 3, 2-star EUR 4, 3-star EUR 7, 4-star EUR 10, 5-star EUR 12; short-term rentals EUR 9.50. Charged for up to 14 consecutive nights; under-18s are exempt. From 1 January 2027 the Olympic-year surcharge ends and rates fall to EUR 2.80 in hostels, EUR 4.80 in 3-star hotels and rentals, and EUR 5 in 4-star and 5-star hotels.",
+      "verification": "verified",
+      "sources": [
+        "https://www.greenme.it/viaggi/italia/a-milano-aumenta-la-tassa-di-soggiorno-da-aprile-si-paghera-12-euro-a-notte-in-questi-hotel/",
+        "https://www.holidu.it/magazine/tassa-di-soggiorno-milano-2026",
+        "https://www.assolombarda.it/governance/gruppi/turistico/informazioni/milano-pubblicate-le-tariffe-dellimposta-di-soggiorno-valide-per-il-2027"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe for a big city; phone snatching and pickpocketing are the real risks.",
+    "pickpocket_hotspots": [
+      "Stazione Centrale and its metro station",
+      "Piazza del Duomo and the Galleria",
+      "Metro M1 and M3 between Centrale, Duomo and Cadorna",
+      "Navigli on weekend nights"
+    ],
+    "scams": [
+      "Friendship bracelets tied onto your wrist in Piazza del Duomo and at the Castello, then a demand for money",
+      "Birdseed pushed into your hand for a pigeon photo",
+      "Fake petitions and 'helpers' at ticket machines in Centrale",
+      "Unlicensed taxi drivers approaching inside airport arrivals"
+    ],
+    "areas_caution_night": [
+      "Around Stazione Centrale and Piazza Duca d'Aosta late at night",
+      "Nightlife strips (Navigli, Corso Como) at closing time, when phone and watch snatching peaks"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules (coperto of EUR 2-4 is normal).",
+    "cash_vs_card": "Cards and phone payments everywhere, including transit gates; a few coins for coffee at the bar.",
+    "tap_water": "Safe; refill at the green cast-iron street fountains (locals call them 'vedovelle').",
+    "plug": "Type F/L",
+    "closures": "Most museums close on Mondays (the Last Supper and Brera included). Many restaurants and small shops shut for two to three weeks in August.",
+    "lgbtq": "Very friendly; the scene centers on Via Lecco in Porta Venezia, and Milano Pride is in late June.",
+    "accessibility": "Flat city. Newer metro lines (M4, M5) are step-free and most M1-M3 stations have lifts; old trams have high steps; cobbles in Brera and Navigli."
+  },
+  "etiquette": [
+    "Dress a notch smarter than you would at home, especially at night",
+    "Cover shoulders and knees for the Duomo and other churches",
+    "Aperitivo is a drink with snacks, not an all-you-can-eat dinner; one plate per drink is the unwritten rule",
+    "Coffee standing at the bar is cheaper than at a table"
+  ],
+  "rules_and_fines_2026": [
+    "Smoking is banned in all outdoor public spaces, streets included, unless you are at least 10 meters from other people; fines EUR 40-240 (in force since 1 January 2025; e-cigarettes not covered)",
+    "Paper ATM tickets were withdrawn from 1 January 2026: tap a contactless card or phone, use the ATM app, or load tickets onto a rechargeable card",
+    "Self check-in key boxes on public property are banned from January 2026 (owners fined EUR 100-400), so expect rental hosts to meet you in person",
+    "Paper regional train tickets, Malpensa Express included, must be validated before boarding",
+    "Seasonal night-time limits on takeaway alcohol and glass in nightlife zones"
+  ],
+  "whats_new_2026": [
+    "Milan hosted the Milano Cortina Winter Olympics in February 2026; the city raised its tourist tax for the Olympic year and it drops again on 1 January 2027",
+    "Tourist tax changed again on 1 April 2026 (5-star up to EUR 12, hostels EUR 3)",
+    "Malpensa Express single fare is now EUR 15 (was EUR 13)",
+    "ATM single ticket frozen at EUR 2.20; paper tickets replaced by contactless and rechargeable cards",
+    "Metro M4 now runs the whole way from Linate airport across the center to San Cristoforo"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "fashion",
+      "design",
+      "art",
+      "food",
+      "nightlife",
+      "day-trips"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Feb",
+      "Apr",
+      "Jun",
+      "Sep"
+    ],
+    "notes": "Two days cover the sights; add a third for Lake Como or Bergamo, which both work as day trips. Turin and Verona also work as day trips by fast train; Venice and Florence are better as weekends. The Last Supper must be booked weeks ahead, so fix that slot first. Penalize Design Week (mid-April) and fashion weeks for bed prices, and August for heat and closures."
+  },
+  "sources": [
+    {
+      "label": "ATM Milan tickets (official)",
+      "url": "https://www.atm.it/en/ViaggiaConNoi/Biglietti/Pages/tickets_milan.aspx",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "ATM how to get around Milan, M4 to Linate and contactless (official)",
+      "url": "https://www.atm.it/en/ViaggiaConNoi/Biglietti/Pages/HowtogetaroundMilanbypublictransport.aspx",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Malpensa Express fares and times 2026 (MilanoFree)",
+      "url": "https://www.milanofree.it/milano/trasporti/malpensa-express-in-treno-tra-milano-e-malpensa.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Malpensa Airport: by train (official)",
+      "url": "https://www.milanomalpensa-airport.com/en/directions-and-parking/by-train",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Flibco Malpensa to Milano Centrale coach",
+      "url": "https://www.flibco.com/it/shuttle/navetta-aeroporto-malpensa-milano-stazione-centrale",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Flibco Orio al Serio to Milano Centrale coach",
+      "url": "https://www.flibco.com/it/shuttle/bus-orio-al-serio-aeroporto-milano-centrale",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Milan tourist tax from 1 April 2026 (GreenMe)",
+      "url": "https://www.greenme.it/viaggi/italia/a-milano-aumenta-la-tassa-di-soggiorno-da-aprile-si-paghera-12-euro-a-notte-in-questi-hotel/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Milan tourist tax 2026, night cap and exemptions (Holidu)",
+      "url": "https://www.holidu.it/magazine/tassa-di-soggiorno-milano-2026",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Milan tourist tax rates for 2027 (Assolombarda)",
+      "url": "https://www.assolombarda.it/governance/gruppi/turistico/informazioni/milano-pubblicate-le-tariffe-dellimposta-di-soggiorno-valide-per-il-2027",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Last Supper visitor information (official)",
+      "url": "https://cenacolovinciano.org/en/info/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Milan Duomo tickets 2026 guide",
+      "url": "https://www.artvisitguide.com/milan-duomo-tickets-guide/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Milan key-box ban from 2026 (Euronews)",
+      "url": "https://www.euronews.com/2025/12/05/milan-bans-self-check-in-key-boxes-for-short-term-rentals-starting-in-2026",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Milan outdoor smoking ban (AFP via eNCA)",
+      "url": "https://www.enca.com/lifestyle/milan-says-no-all-outdoor-smoking-italys-toughest-ban",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "ATM paper tickets withdrawn in 2026 (Telepass Moveo)",
+      "url": "https://moveo.telepass.com/biglietto-atm-milano-2026/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Tourist tax: the official Comune di Milano page blocked automated access; 2026 rates come from press reports of Giunta resolution 144 of 12 February 2026, and rates change again on 1 January 2027",
+      "Malpensa Express last departures (the airport site and the 2026 guide give different last trains for Centrale and Cadorna)",
+      "Malpensa taxi fixed fare",
+      "Duomo ticket prices on duomomilano.it (taken from a third-party 2026 guide)",
+      "Whether the EUR 2 Last Supper ticket for ages 18-25 is limited to EU citizens",
+      "Under-27 ATM pass prices",
+      "Night metro and night bus hours",
+      "Movida alcohol ordinance dates and zones",
+      "venue list",
+      "Fashion Week, Design Week and Grand Prix dates"
+    ]
+  }
+}

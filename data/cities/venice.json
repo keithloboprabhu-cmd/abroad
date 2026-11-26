@@ -1,0 +1,684 @@
+{
+  "id": "venice",
+  "name": "Venice",
+  "country_code": "IT",
+  "region": "Southern Europe",
+  "lat": 45.4408,
+  "lng": 12.3155,
+  "timezone": "Europe/Rome",
+  "currency": "EUR",
+  "languages": [
+    "Italian",
+    "Venetian"
+  ],
+  "tagline": "A car-free city of canals, bridges and cicchetti bars; expensive and crowded by day, unforgettable early and late.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Università Ca' Foscari",
+      "Venice International University (San Servolo island)",
+      "Università Iuav di Venezia (architecture)",
+      "Wake Forest University Casa Artom"
+    ],
+    "note": "A small resident student scene around Dorsoduro; most US students come for a weekend from Florence, Rome, Bologna or Milan."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "VCE",
+        "name": "Venice Marco Polo (main airport, on the lagoon edge)",
+        "km_to_center": 13
+      },
+      {
+        "iata": "TSF",
+        "name": "Treviso Canova (Ryanair and Wizz Air; sold as 'Venice Treviso')",
+        "km_to_center": 40
+      }
+    ],
+    "main_rail_stations": [
+      "Venezia Santa Lucia (on the island, end of the line)",
+      "Venezia Mestre (mainland; change here if you are staying in Mestre)"
+    ],
+    "intercity_bus": "FlixBus and Itabus stop at Tronchetto (People Mover to Piazzale Roma) and at Mestre station"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "VCE",
+      "mode": "bus",
+      "route": "ATVO Venezia Express coach (line 35)",
+      "to": "Piazzale Roma (the last point cars and buses reach; walk or take a vaporetto from there)",
+      "minutes": 20,
+      "price": 12,
+      "currency": "EUR",
+      "notes": "EUR 20 return. Last coach from the airport about 1:10am. Fastest cheap option; luggage goes underneath.",
+      "verification": "verified",
+      "sources": [
+        "https://www.airporttransferportal.com/en/airport-guides/vce",
+        "https://europeforvisitors.com/venice/articles/venice_airport_buses_atvo.htm"
+      ]
+    },
+    {
+      "from_iata": "VCE",
+      "mode": "bus",
+      "route": "ACTV Aerobus line 5",
+      "to": "Piazzale Roma",
+      "minutes": 25,
+      "price": 10,
+      "currency": "EUR",
+      "notes": "City bus with a few stops. Ordinary ACTV tickets and passes are not valid to or from the airport unless bought with the airport add-on. One older page lists a lower fare; confirm before display.",
+      "verification": "verified",
+      "source": "https://www.airporttransferportal.com/en/airport-guides/vce"
+    },
+    {
+      "from_iata": "VCE",
+      "mode": "water bus",
+      "route": "Alilaguna Blue or Orange line from the airport dock",
+      "to": "Fondamente Nove, San Marco or Rialto, depending on the line",
+      "minutes": 75,
+      "price": 18,
+      "currency": "EUR",
+      "notes": "EUR 32 return. Slow but it drops you near your bed without bridges, and arriving by water is the point. The dock is a 10-minute covered walk from arrivals. Not covered by ACTV passes.",
+      "verification": "verified",
+      "sources": [
+        "https://www.airporttransferportal.com/en/airport-guides/vce",
+        "https://www.venicetraveltips.com/?p=6513"
+      ]
+    },
+    {
+      "from_iata": "VCE",
+      "mode": "bus",
+      "route": "ATVO or ACTV line 15 to Mestre",
+      "to": "Venezia Mestre station",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Use this if you are staying in Mestre. Fare not confirmed; expect about the same as the Piazzale Roma buses.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "TSF",
+      "mode": "bus",
+      "route": "ATVO coach, timed to flights",
+      "to": "Mestre station, then Piazzale Roma",
+      "minutes": 70,
+      "price": 14,
+      "currency": "EUR",
+      "notes": "EUR 24 return. About 45 minutes to Mestre, 60 to 70 to Piazzale Roma.",
+      "verification": "verified",
+      "source": "https://europeforvisitors.com/venice/articles/treviso_airport_bus_to_venice.htm"
+    },
+    {
+      "from_iata": "TSF",
+      "mode": "bus",
+      "route": "Barzi Bus via the motorway",
+      "to": "Mestre station, then Tronchetto (People Mover to Piazzale Roma)",
+      "minutes": 40,
+      "price": 10,
+      "currency": "EUR",
+      "notes": "EUR 18 return, valid 10 days. Cheaper and quicker than ATVO but ends at Tronchetto, one People Mover stop short of Piazzale Roma.",
+      "verification": "verified",
+      "source": "https://europeforvisitors.com/venice/articles/treviso_airport_bus_to_venice.htm"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "No cars, no bikes, no scooters: you walk, and take ACTV vaporetti (water buses) along the Grand Canal and out to the islands. The single fare is steep, so either walk everything or buy a day pass. Buses, the tram and trains link Mestre to the island.",
+    "tickets": [
+      {
+        "name": "Vaporetto single ticket (75 minutes)",
+        "price": 9.5,
+        "currency": "EUR",
+        "notes": "Valid on ACTV water buses except the airport and a few special lines. Validate at the reader on the dock every time you board.",
+        "verification": "verified",
+        "sources": [
+          "https://www.venicetraveltips.com/?p=6513",
+          "https://europeforvisitors.com/venice/articles/venice-vaporetto-fares.htm"
+        ]
+      },
+      {
+        "name": "24-hour pass (water buses plus Mestre buses and tram)",
+        "price": 25,
+        "currency": "EUR",
+        "notes": "48 hours EUR 35, 72 hours EUR 45, 7 days EUR 65. Pays for itself on the third ride.",
+        "verification": "verified",
+        "sources": [
+          "https://www.venicetraveltips.com/?p=6513",
+          "https://europeforvisitors.com/venice/articles/venice-vaporetto-fares.htm"
+        ]
+      },
+      {
+        "name": "Rolling Venice 72-hour youth pass (ages 6-29)",
+        "price": 27,
+        "currency": "EUR",
+        "notes": "Needs the EUR 6 Rolling Venice card, sold at Venezia Unica ticket points with ID. Price from a page last updated in June 2025; confirm before display.",
+        "verification": "verified",
+        "source": "https://europeforvisitors.com/venice/articles/venice-vaporetto-fares.htm"
+      },
+      {
+        "name": "Bus or tram, Mestre to Piazzale Roma",
+        "price": null,
+        "currency": "EUR",
+        "notes": "About EUR 1.50, same as the 10-minute regional train from Mestre to Santa Lucia; not confirmed for 2026.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "ACTV 24/48/72-hour and 7-day passes (EUR 25/35/45/65)",
+      "Rolling Venice card (ages 6-29): 72-hour transit pass for EUR 27 plus museum discounts",
+      "Monthly Venezia Unica pass for semester students, which cuts a vaporetto ride to EUR 1.50"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "AVM Venezia Official App",
+      "CheBateo? (vaporetto times)",
+      "Trenitalia",
+      "Italo",
+      "hi!tide Venice (acqua alta forecasts)"
+    ],
+    "rideshare": [
+      "None on the island; licensed water taxis only (very expensive)",
+      "Regular taxis and itTaxi in Mestre and at the airport"
+    ],
+    "bikes_scooters": "Banned in the historic center, even pushed. Bikes are fine on the Lido and in Mestre.",
+    "night_transport": "Vaporetto line N runs the Grand Canal and Giudecca loop from about midnight to 5am. Trains and night buses to Mestre thin out after midnight, so check your last ride back."
+  },
+  "neighborhoods": [
+    {
+      "name": "Cannaregio",
+      "vibe": "Residential canals, the Ghetto, canal-side bars; close to the station",
+      "stay_here_if": "You want local life and easy arrival with luggage"
+    },
+    {
+      "name": "Dorsoduro",
+      "vibe": "University quarter, Campo Santa Margherita, galleries",
+      "stay_here_if": "You want student bars and art"
+    },
+    {
+      "name": "Castello",
+      "vibe": "Laundry lines, the Arsenale, Biennale gardens; quiet east end",
+      "stay_here_if": "You want calm and are happy to walk"
+    },
+    {
+      "name": "San Polo / Santa Croce",
+      "vibe": "Rialto market, bacari, near Piazzale Roma",
+      "stay_here_if": "You want food and a short walk from the bus"
+    },
+    {
+      "name": "Giudecca",
+      "vibe": "Island across the canal with the big hostel and skyline views",
+      "stay_here_if": "You want a hostel on the water and do not mind the vaporetto"
+    },
+    {
+      "name": "Mestre (mainland)",
+      "vibe": "Ordinary Italian town with large modern hostels by the station",
+      "stay_here_if": "You are on a budget: beds cost far less and the island is 10 minutes by train"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "St Mark's Basilica",
+      "category": "landmark",
+      "why": "Gold mosaics and Byzantine domes on the city's main square",
+      "price_note": "Small entry fee for visitors; museum, Pala d'Oro and terrace cost extra. Timed tickets online skip the line.",
+      "booking": "recommended",
+      "student_tip": "Shoulders and knees covered; large bags must be left at the free luggage deposit nearby"
+    },
+    {
+      "name": "Doge's Palace (Palazzo Ducale)",
+      "category": "museum",
+      "why": "Seat of the Venetian Republic, with the Bridge of Sighs and the prisons",
+      "price_note": "Paid; sold as a combined St Mark's Square museums ticket that is cheaper when bought a month ahead; reduced rate for students aged 15-25 and Rolling Venice holders",
+      "booking": "recommended"
+    },
+    {
+      "name": "Grand Canal by vaporetto line 1",
+      "category": "experience",
+      "why": "The palace-lined main street of Venice, end to end, for the price of a transit ticket",
+      "price_note": "One vaporetto ticket or a day pass",
+      "booking": "none",
+      "student_tip": "Board at Piazzale Roma or the station and grab an outdoor seat at the front or back"
+    },
+    {
+      "name": "Rialto Bridge and Rialto Market",
+      "category": "landmark",
+      "why": "The oldest bridge over the Grand Canal and the fish and produce market beside it",
+      "price_note": "Free; market mornings only, fish stalls closed Sunday and Monday",
+      "booking": "none"
+    },
+    {
+      "name": "Gallerie dell'Accademia",
+      "category": "museum",
+      "why": "Bellini, Titian, Tintoretto and Veronese under one roof",
+      "price_note": "Paid; free first Sunday of the month; reduced state-museum rate for EU citizens aged 18-25",
+      "booking": "recommended"
+    },
+    {
+      "name": "Peggy Guggenheim Collection",
+      "category": "museum",
+      "why": "Picasso, Pollock and Dalí in an unfinished palace on the Grand Canal",
+      "price_note": "Paid; reduced ticket for students under 26 with ID; closed Tuesdays",
+      "booking": "recommended"
+    },
+    {
+      "name": "Burano, Murano and Torcello",
+      "category": "experience",
+      "why": "Painted fishermen's houses, glass furnaces and a near-empty island with a 1,000-year-old cathedral",
+      "price_note": "Covered by an ACTV day pass; allow most of a day for all three",
+      "booking": "none",
+      "student_tip": "Line 12 from Fondamente Nove; go to Burano first, early, before the tour boats"
+    },
+    {
+      "name": "San Giorgio Maggiore bell tower",
+      "category": "viewpoint",
+      "why": "The best view of Venice, with a lift and a fraction of the Campanile's queue",
+      "price_note": "Church free; small fee for the tower",
+      "booking": "none"
+    },
+    {
+      "name": "Scuola Grande di San Rocco",
+      "category": "museum",
+      "why": "Tintoretto's ceiling and wall cycle, often called Venice's Sistine Chapel",
+      "price_note": "Paid; reduced for under-26s",
+      "booking": "none"
+    },
+    {
+      "name": "Jewish Ghetto",
+      "category": "history",
+      "why": "The world's first ghetto (1516), still the center of Jewish life in Venice",
+      "price_note": "Free to walk; museum and synagogue tours paid",
+      "booking": "none"
+    },
+    {
+      "name": "Venice Biennale (Giardini and Arsenale)",
+      "category": "culture",
+      "why": "The world's biggest contemporary art show (even years) or architecture show (odd years), roughly May to November",
+      "price_note": "Paid; student ticket at about half price with ID",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Get lost on purpose: the back canals of Cannaregio and Castello are the best free sight",
+    "Cross the Grand Canal by traghetto, the stand-up gondola ferry, for a couple of euros",
+    "Cicchetti (bar snacks) and a small glass of wine instead of a sit-down meal",
+    "Basilica di Santa Maria della Salute (free)",
+    "Rooftop terrace of the Fondaco dei Tedeschi by Rialto (free, timed slot booked online)",
+    "First Sunday of the month: Gallerie dell'Accademia free",
+    "Sunset from the Zattere or Punta della Dogana"
+  ],
+  "student_discounts": [
+    "Rolling Venice card (EUR 6, ages 6-29): EUR 27 three-day transit pass and reduced museum tickets",
+    "Reduced civic-museum tickets (Doge's Palace, Ca' Rezzonico) for students aged 15-25 with ID",
+    "Peggy Guggenheim and Biennale student tickets",
+    "EU citizens aged 18-25 pay the reduced state rate at the Accademia"
+  ],
+  "hidden_gems": [
+    "Libreria Acqua Alta (bookshop that keeps its stock in bathtubs and a gondola)",
+    "Scala Contarini del Bovolo (spiral staircase)",
+    "San Francesco della Vigna and the quiet north of Castello",
+    "Squero di San Trovaso (working gondola boatyard, seen from across the canal)",
+    "Isola di San Michele (cemetery island)",
+    "Lido beaches by vaporetto in warm months"
+  ],
+  "day_trips": [
+    {
+      "name": "Murano, Burano and Torcello",
+      "minutes": 45,
+      "mode": "vaporetto line 12 from Fondamente Nove",
+      "why": "Glass, color and lagoon quiet"
+    },
+    {
+      "name": "Padua",
+      "minutes": 26,
+      "mode": "regional or fast train",
+      "why": "Giotto's Scrovegni Chapel and a real university town"
+    },
+    {
+      "name": "Verona",
+      "minutes": 70,
+      "mode": "Frecciarossa or regional train",
+      "why": "Roman arena, Juliet's balcony"
+    },
+    {
+      "name": "Treviso",
+      "minutes": 30,
+      "mode": "regional train",
+      "why": "Canals without crowds, the home of tiramisù and prosecco country"
+    },
+    {
+      "name": "Vicenza",
+      "minutes": 45,
+      "mode": "regional train",
+      "why": "Palladio's theater and villas"
+    },
+    {
+      "name": "Dolomites (Cortina d'Ampezzo)",
+      "minutes": 140,
+      "mode": "Cortina Express or ATVO coach from Mestre",
+      "why": "Mountain hiking and skiing; long for a day, better as a weekend"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "verona",
+    "bologna",
+    "milan",
+    "florence",
+    "ljubljana",
+    "rome",
+    "como",
+    "innsbruck"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Cicchetti (small bar snacks) with an ombra of wine",
+      "Spritz (Select is the Venetian bitter)",
+      "Sarde in saor (sweet-and-sour sardines)",
+      "Baccalà mantecato (whipped salt cod)",
+      "Risotto al nero di seppia (squid ink)",
+      "Bigoli in salsa",
+      "Tiramisù (from nearby Treviso)",
+      "Fritole during Carnival"
+    ],
+    "cheap_eats": [
+      "Cicchetti crawl ('giro d'ombra') around Rialto and Cannaregio",
+      "Takeaway fresh pasta boxes",
+      "Tramezzini (stuffed white-bread sandwiches) at any bar",
+      "Pizza by the slice around Campo Santa Margherita",
+      "Supermarket picnic (Coop, Despar), eaten in a park, not on steps or bridges"
+    ],
+    "coffee": [
+      "Torrefazione Cannaregio (roaster since 1930)",
+      "Caffè del Doge (near Rialto)",
+      "Caffè Florian on St Mark's Square (1720; beautiful, very expensive, with a music surcharge when the orchestra plays)"
+    ],
+    "markets": [
+      "Rialto Market (Erbaria produce and Pescheria fish, mornings)",
+      "Floating vegetable barge at Campo San Barnaba"
+    ],
+    "typical_prices": {
+      "coffee": 1.5,
+      "beer": 6,
+      "cheap_meal": 14,
+      "sit_down_meal": 40,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Campo Santa Margherita (Dorsoduro)",
+        "vibe": "The student square: cheap spritz, people standing outside until late"
+      },
+      {
+        "name": "Fondamenta della Misericordia and Ormesini (Cannaregio)",
+        "vibe": "Canal-side bars and bacari, the liveliest strip for locals"
+      },
+      {
+        "name": "Rialto market (Erbaria)",
+        "vibe": "Early-evening spritz by the Grand Canal"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Cantina Do Mori",
+        "type": "bacaro",
+        "note": "Wine bar by Rialto dating to 1462; standing only, closes early evening"
+      },
+      {
+        "name": "Bacareto da Lele",
+        "type": "bacaro",
+        "note": "Student institution near Piazzale Roma: tiny glasses of wine and mini sandwiches for pocket change"
+      },
+      {
+        "name": "Harry's Bar",
+        "type": "historic cocktail bar",
+        "note": "Home of the Bellini since 1931; one drink costs a day's food budget"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bacari from late morning to about 9pm; bars to midnight or 1am. Venice goes to bed early and has almost no clubs.",
+    "dress_code_note": "Casual. No swimwear or bare chests anywhere in town (fined).",
+    "student_nights": "No club scene; Ca' Foscari students gather in Campo Santa Margherita, especially Wednesday to Saturday. For clubs, people go to Mestre or, in summer, Jesolo."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking outside a bar is normal, but sitting to eat or drink on bridges, church steps, wells and quaysides is fined. City ordinances have limited takeaway alcohol sales in the evening; rules change by season.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Carnevale di Venezia (the two weeks before Shrove Tuesday; masks, crowds and peak prices)"
+    ],
+    "Apr": [
+      "Festa di San Marco (25 April)"
+    ],
+    "May": [
+      "Biennale opens (art in even years, architecture in odd years; runs to November)",
+      "Festa della Sensa and the Vogalonga rowing marathon (May or early June)"
+    ],
+    "Jul": [
+      "Festa del Redentore: fireworks over the lagoon on the third Saturday of July"
+    ],
+    "Aug": [
+      "Venice Film Festival on the Lido (late August to early September)"
+    ],
+    "Sep": [
+      "Regata Storica on the Grand Canal (first Sunday of September)"
+    ],
+    "Nov": [
+      "Festa della Madonna della Salute (21 November)",
+      "Start of acqua alta season"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot, humid, mosquitoes and the heaviest day-trip crowds"
+      },
+      {
+        "month": "Feb",
+        "why": "Carnival weeks: spectacular, but beds double in price and the center is jammed"
+      },
+      {
+        "month": "Nov-Dec",
+        "why": "Acqua alta (high-tide flooding) is most likely; the MOSE barriers stop the worst, but low spots such as St Mark's Square can still flood"
+      }
+    ],
+    "weather_summary": "Humid summers, cold damp foggy winters, mild spring and fall; high tides mainly October to January."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      65
+    ],
+    "budget_hotel": [
+      100,
+      200
+    ],
+    "mid_hotel": [
+      200,
+      350
+    ],
+    "daily_budget": 80,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in high season (February to December) in the historic center: 1-star EUR 1, 2-star EUR 2, 3-star EUR 3.50, 4-star EUR 4.50, 5-star EUR 5; short-term rentals EUR 4 for most apartments. Charged for up to 5 consecutive nights. About 30% less in January, 30% less in Mestre and on the mainland, and 20% less on the Lido and outer islands. Under-10s are exempt; the rate for commercial hostels was not confirmed.",
+      "verification": "verified",
+      "sources": [
+        "https://www.lodgify.com/blog/it/tassa-soggiorno-venezia/",
+        "https://www.hostaway.com/it/vacation-rental-guide/tourist-tax/italy/venice/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe, including at night; the risks are pickpockets in crowds, overcharging, and slipping into a canal after drinks.",
+    "pickpocket_hotspots": [
+      "Santa Lucia station and the Ponte degli Scalzi",
+      "Rialto Bridge",
+      "St Mark's Square and the Riva degli Schiavoni",
+      "Crowded vaporetti, lines 1 and 2 especially"
+    ],
+    "scams": [
+      "Restaurants near San Marco that price fish by weight or add cover and service charges: read the menu and ask the total first",
+      "Sitting down at a St Mark's Square cafe without checking the music surcharge",
+      "Unofficial porters and 'water taxi' touts at the station and Piazzale Roma",
+      "Counterfeit bags sold on blankets (buyers can be fined)",
+      "Gondoliers quoting above the official fare: agree price and length before boarding"
+    ],
+    "areas_caution_night": [
+      "Around Mestre station and Via Piave late at night"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules (check the bill for coperto and a service charge near San Marco).",
+    "cash_vs_card": "Cards almost everywhere, including on vaporetti; small cash for traghetti, bacari and public toilets.",
+    "tap_water": "Safe and good; refill at the street fountains instead of buying bottles.",
+    "plug": "Type F/L",
+    "closures": "Rialto fish market closed Sunday and Monday; Guggenheim closed Tuesday; many restaurants close one day a week and for a stretch in January.",
+    "lgbtq": "Friendly and relaxed, with no real gay district; the nearest big scene is Padua.",
+    "accessibility": "Hard: around 400 bridges, most with steps. Vaporetti are step-free and a few bridges on main routes have ramps; the city publishes accessible routes. Pack a bag you can carry over bridges."
+  },
+  "etiquette": [
+    "Keep right in narrow lanes and do not stop in groups on bridges",
+    "Never sit to eat on steps, bridges or wells; use a park or a bar",
+    "Do not swim or dip your feet in canals",
+    "Say 'permesso' to get past people; residents are trying to get to work",
+    "Cover shoulders and knees in churches"
+  ],
+  "rules_and_fines_2026": [
+    "Day-tripper access fee: on 60 days between 3 April and 26 July 2026 (every Friday to Sunday plus holiday stretches), anyone aged 14 or over entering the historic center between 8:30am and 4pm had to pay EUR 5 if booked at least four days ahead, or EUR 10 later, at cda.ve.it, and carry the QR code. Fines of EUR 50-300 were reported for having none",
+    "Overnight guests anywhere in the Comune di Venezia, Mestre included, do not pay the access fee but must still register on cda.ve.it with their booking details to get a free exemption QR code. Students enrolled in Venice, Veneto residents and under-14s are exempt too. The lagoon islands (Murano, Burano, Lido) are outside the fee zone",
+    "The 2026 fee period has ended; dates for 2027 had not been confirmed when this was researched, so check cda.ve.it before any spring or summer day trip",
+    "City rules carry fines of EUR 25-500: no swimming or wading in canals, no swimwear or bare chests in town, no sitting to eat or drink on bridges, steps, wells or quays, no feeding pigeons, no padlocks, no littering",
+    "Bicycles are banned in the historic center, even when pushed",
+    "Tour groups are capped at 25 people and guides may not use loudspeakers (since 2024)"
+  ],
+  "whats_new_2026": [
+    "The day-tripper access fee ran on 60 days in 2026 (up from 54 in 2025), starting earlier on 3 April, with the EUR 10 late-booking price kept",
+    "The fee was not charged after 26 July 2026; the city treats each year as a new trial and sets the next calendar separately",
+    "2026 was an Art Biennale year; 2027 is an Architecture Biennale year"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "romance",
+      "art",
+      "history",
+      "islands",
+      "food",
+      "bucket-list"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Feb",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Works as a long day trip from Verona (70 minutes), Bologna (90 minutes) or Padua, but on access-fee days a day-tripper pays EUR 5-10 and sees the city at its most crowded; one night is far better, because the city empties after 5pm. Two nights add the islands. Sleeping in Mestre cuts the bed price roughly in half and still counts as an overnight stay for the access-fee exemption. From Florence, Milan or Rome treat it as a weekend, not a day trip. Penalize Carnival, July-August and holiday weekends."
+  },
+  "sources": [
+    {
+      "label": "Venice access fee 2026: dates and exemptions (Sky TG24)",
+      "url": "https://tg24.sky.it/economia/2026/04/04/nuovo-contributo-accesso-venezia-come-funziona",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Venice access fee 2026: hours, price, fines (Euronews)",
+      "url": "https://www.euronews.com/2026/03/30/venice-daytripper-fee-to-return-in-2026-when-will-visitors-have-to-pay",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Venice access fee 2026 guide: overnight guest registration (Wego)",
+      "url": "https://blog.wego.com/venice-access-fee/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Enjoy Respect Venezia: city rules and fines (official)",
+      "url": "https://carnevale.venezia.it/en/useful-information/enjoy-respect-venezia/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Venice water bus prices 2026 (Venice Travel Tips)",
+      "url": "https://www.venicetraveltips.com/?p=6513",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Vaporetto fares and Rolling Venice (Venice for Visitors)",
+      "url": "https://europeforvisitors.com/venice/articles/venice-vaporetto-fares.htm",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Venice Marco Polo airport transfers, checked October 2026",
+      "url": "https://www.airporttransferportal.com/en/airport-guides/vce",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "ATVO Marco Polo airport coach (Venice for Visitors)",
+      "url": "https://europeforvisitors.com/venice/articles/venice_airport_buses_atvo.htm",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Treviso airport buses to Venice, updated March 2026 (Venice for Visitors)",
+      "url": "https://europeforvisitors.com/venice/articles/treviso_airport_bus_to_venice.htm",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Venice tourist tax table 2026 (Lodgify)",
+      "url": "https://www.lodgify.com/blog/it/tassa-soggiorno-venezia/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Venice tourist tax for rentals, 5-night cap (Hostaway)",
+      "url": "https://www.hostaway.com/it/vacation-rental-guide/tourist-tax/italy/venice/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Venice tour group limit and loudspeaker ban (AFP via Dawn)",
+      "url": "https://www.dawn.com/news/1849548",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Tourist tax: official Comune di Venezia pages would not load; rates come from two industry guides. A November 2026 city notice appears to raise the top rate to EUR 9.50 for luxury properties only; not opened. Hostel rate not confirmed",
+      "Access fee 2027 calendar and prices (cda.ve.it); sources disagree on the end hour (4pm vs 4:30pm; 4pm used) and on fines (EUR 25-150 vs EUR 50-300; the latter used)",
+      "ACTV Aerobus line 5 fare (EUR 10 from one October 2026 source; an older page implies less)",
+      "Marco Polo to Mestre bus fare",
+      "Rolling Venice pass price (source last updated June 2025)",
+      "Mestre bus, tram and train fares",
+      "St Mark's Basilica, Doge's Palace, Guggenheim and Biennale ticket prices",
+      "Official gondola and traghetto fares",
+      "Evening takeaway-alcohol ordinance",
+      "venue list",
+      "Carnival and Biennale dates for 2027"
+    ]
+  }
+}

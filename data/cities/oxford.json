@@ -1,0 +1,653 @@
+{
+  "id": "oxford",
+  "name": "Oxford",
+  "country_code": "GB",
+  "region": "Western Europe",
+  "lat": 51.752,
+  "lng": -1.2577,
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English"
+  ],
+  "tagline": "Nine centuries of colleges, free world-class museums and pubs older than the United States, an hour from London.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "University of Oxford (visiting student programmes at many colleges)",
+      "Oxford Brookes University",
+      "Stanford in Oxford",
+      "Williams-Exeter Programme",
+      "Middlebury-CMRS Oxford Humanities Research Program",
+      "Placements through IFSA, Arcadia and OSAP"
+    ],
+    "note": "A long-standing destination for US visiting students, who usually join a college for a term or a year. Terms are short (three 8-week terms), so the city empties of students in the vacations."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "LHR",
+        "name": "London Heathrow (Oxford has no passenger airport of its own)",
+        "km_to_center": 75
+      }
+    ],
+    "main_rail_stations": [
+      "Oxford (GWR from London Paddington in about 1 hour; Chiltern from London Marylebone in about 1h10; CrossCountry to Birmingham)",
+      "Oxford Parkway (Chiltern trains to Marylebone; north of the city, bus into the centre)"
+    ],
+    "intercity_bus": "Gloucester Green coach station in the centre: Oxford Tube (Stagecoach) to London Victoria around the clock, the airline to Heathrow and Gatwick, and National Express."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "LHR",
+      "mode": "coach",
+      "route": "the airline (Oxford Bus Company), from Terminal 5 and the Central Bus Station (Terminals 2 and 3)",
+      "to": "Gloucester Green coach station",
+      "minutes": 80,
+      "price": 25,
+      "currency": "GBP",
+      "notes": "The operator's site lists one-way fares from GBP 25 and returns from GBP 31.50; fares and the timetable changed on 19 July 2026, so confirm the on-the-day price. About 80 minutes from Terminal 5 and 90 from the Central Bus Station (Terminal 4 passengers take the free shuttle there). Up to every 20 minutes by day and every 30 to 45 minutes at night, with only a short gap after midnight. Pay the driver by contactless or cash, or book online at least 12 hours ahead to reserve a seat. The same coach runs on to Gatwick.",
+      "verification": "verified",
+      "source": "https://www.theairline.co.uk/oxford-to-heathrow-bus/"
+    },
+    {
+      "from_iata": "LHR",
+      "mode": "train",
+      "route": "Elizabeth line or Heathrow Express to London Paddington, then GWR; or RailAir coach to Reading, then GWR",
+      "to": "Oxford station",
+      "minutes": 110,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Slower and usually dearer than the coach, with at least one change; only worth it if the M40 is jammed or you hold a 16-25 Railcard. Fares vary by time of day.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "LHR",
+      "mode": "taxi",
+      "route": "Pre-booked private hire via the M40",
+      "to": "Central Oxford",
+      "minutes": 70,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Costs several times the coach fare; a pre-booked Oxford firm is cheaper than a black cab from the rank. Only sensible split between three or four people with heavy luggage.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The centre is small and largely closed to cars, so you walk or cycle. Oxford Bus Company and Stagecoach buses cover Cowley Road, Headington, Summertown and the park-and-rides. No tram or metro.",
+    "tickets": [
+      {
+        "name": "Single bus fare (national cap)",
+        "price": 3,
+        "currency": "GBP",
+        "notes": "Adult singles are capped at GBP 3 until 31 December 2026, and many short city hops cost less. The cap falls to GBP 2 for the whole of 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://theoxfordmagazine.com/?p=192165",
+          "https://www.gov.uk/government/speeches/2-bus-fares-from-january-2027"
+        ]
+      },
+      {
+        "name": "CityZone four-week pass (in the app)",
+        "price": 64,
+        "currency": "GBP",
+        "notes": "Unlimited city and park-and-ride buses; only worth it if you live here.",
+        "verification": "verified",
+        "source": "https://theoxfordmagazine.com/?p=192165"
+      },
+      {
+        "name": "CityZone day ticket / daily contactless cap",
+        "price": null,
+        "currency": "GBP",
+        "notes": "Cheaper than three singles; the cap was GBP 4.50 in early 2025 and has not been confirmed for late 2026.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "Tap on and tap off with the same contactless card or phone and the day cap is applied for you; forget to tap off and you pay to the end of the route",
+      "A 16-25 Railcard (or 26-30) cuts a third off train fares to London, Bath and the Cotswolds",
+      "PlusBus add-on with a train ticket gives a day of city buses"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Oxford Bus",
+      "Stagecoach Bus",
+      "Trainline",
+      "National Rail",
+      "Voi"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "001 Taxis and Royal Cars (local firms)"
+    ],
+    "bikes_scooters": "Cycling is how locals get around: flat streets, bike lanes and racks everywhere, but lock up well because bike theft is the city's most common crime. Voi rents e-scooters and e-bikes by app; e-scooter rental needs a driving licence, and privately owned e-scooters are illegal on UK roads.",
+    "night_transport": "Main city routes run late, and a few run through the night at weekends. The Oxford Tube to London and the airline to Heathrow run all night. Licensed taxis wait at Gloucester Green and St Giles'."
+  },
+  "neighborhoods": [
+    {
+      "name": "City centre",
+      "vibe": "Colleges, the Bodleian, Covered Market and the oldest pubs, all within ten minutes' walk",
+      "stay_here_if": "You have one night and want to walk everywhere"
+    },
+    {
+      "name": "Station and West Oxford",
+      "vibe": "Hostels and chain hotels by the railway and coach station; plain but practical",
+      "stay_here_if": "You want the cheapest beds and an early train or coach"
+    },
+    {
+      "name": "Jericho",
+      "vibe": "Terraced streets by the canal, independent cinema, cocktail bars and brunch on Walton Street",
+      "stay_here_if": "You want a local evening scene close to the centre"
+    },
+    {
+      "name": "Cowley Road and East Oxford",
+      "vibe": "The student and immigrant high street: cheap global food, live music, murals",
+      "stay_here_if": "You want nightlife and lower prices"
+    },
+    {
+      "name": "Headington",
+      "vibe": "Hilltop suburb with Oxford Brookes, hospitals and guesthouses; frequent buses and the London coaches stop here",
+      "stay_here_if": "You are visiting Brookes or want cheaper rooms"
+    },
+    {
+      "name": "Summertown",
+      "vibe": "Leafy north Oxford, B&Bs, cafes; 10 minutes by bus",
+      "stay_here_if": "You want quiet and are happy to bus in"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Bodleian Library and Divinity School",
+      "category": "landmark",
+      "why": "One of Europe's oldest libraries; the vaulted Divinity School and Duke Humfrey's Library doubled as Hogwarts",
+      "price_note": "Divinity School self-guided GBP 3; 30-minute guided tour from GBP 12.50, 60-minute from GBP 17.50. A guided tour is the only way into the old reading rooms. The courtyard is free.",
+      "booking": "recommended",
+      "student_tip": "Tours sell out on weekends; book online a few days ahead, or ask at the Weston Library desk for same-day places",
+      "verification": "verified",
+      "source": "https://bodwhatson.web.ox.ac.uk/tours/library-guided-tours"
+    },
+    {
+      "name": "Radcliffe Camera and Radcliffe Square",
+      "category": "landmark",
+      "why": "The round domed library that is Oxford's best-known view",
+      "price_note": "Free from the square. Inside only on the Bodleian's weekend Radcliffe Camera and city walking tour, from GBP 30.",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://bodwhatson.web.ox.ac.uk/tours/library-guided-tours"
+    },
+    {
+      "name": "Christ Church",
+      "category": "landmark",
+      "why": "The grandest college: Tom Quad, the cathedral, and the hall that inspired Hogwarts' Great Hall",
+      "price_note": "Autumn term 2026: adults GBP 22.95 on weekdays and GBP 24.95 at weekends, students with ID GBP 20.50 and GBP 22.50; about GBP 2 more from 13 December. Booking ahead saves GBP 2. Includes a multimedia guide.",
+      "booking": "recommended",
+      "student_tip": "Timed tickets go on sale each Friday for the week ahead. Check the closures list first: slots when the Hall or Cathedral is shut are sold cheaper. Choral Evensong in the cathedral is free.",
+      "verification": "verified",
+      "source": "https://www.chch.ox.ac.uk/visit/daily-multimedia-tours"
+    },
+    {
+      "name": "Ashmolean Museum",
+      "category": "museum",
+      "why": "Britain's oldest public museum: Egyptian mummies, Raphael drawings, the Alfred Jewel, and a rooftop cafe",
+      "price_note": "Free; special exhibitions are paid",
+      "booking": "none"
+    },
+    {
+      "name": "Pitt Rivers Museum and Museum of Natural History",
+      "category": "museum",
+      "why": "Dinosaurs and the dodo under a glass roof, then a dim hall crammed with objects from every culture",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "The two share an entrance; allow two hours for both"
+    },
+    {
+      "name": "Magdalen College and deer park",
+      "category": "landmark",
+      "why": "Cloisters, a riverside walk and a herd of deer in the middle of a city; C.S. Lewis taught here",
+      "price_note": "Paid, with a student rate; usually open afternoons",
+      "booking": "none"
+    },
+    {
+      "name": "University Church of St Mary the Virgin tower",
+      "category": "viewpoint",
+      "why": "A narrow spiral climb to the best view over the Radcliffe Camera and the college roofs",
+      "price_note": "Church free; small charge for the tower",
+      "booking": "none",
+      "student_tip": "Go early or late; the top is one person wide"
+    },
+    {
+      "name": "Punting on the Cherwell",
+      "category": "experience",
+      "why": "Pole a flat-bottomed boat past meadows and college gardens; harder than it looks",
+      "price_note": "Paid per boat per hour (up to five people), from Magdalen Bridge or the Cherwell Boathouse; roughly mid-March to October",
+      "booking": "none",
+      "student_tip": "Split a self-hire boat five ways; chauffeured punts cost far more"
+    },
+    {
+      "name": "Covered Market",
+      "category": "food",
+      "why": "Victorian market hall of butchers, bakers, cafes and cookie stalls since the 1770s",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Port Meadow and the Thames Path",
+      "category": "outdoors",
+      "why": "Ancient common land with grazing horses and cattle, a 20-minute walk from the centre",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Walk across to the riverside pubs at Binsey or Wolvercote; the meadow floods in winter"
+    },
+    {
+      "name": "Sheldonian Theatre and Bridge of Sighs",
+      "category": "landmark",
+      "why": "Wren's ceremonial hall, where degrees are awarded, beside Hertford College's much-photographed bridge",
+      "price_note": "Bridge free to see; small charge for the Sheldonian when no ceremony is on",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "The Ashmolean, Pitt Rivers, Natural History Museum, History of Science Museum and Museum of Oxford are all free",
+    "Choral Evensong at Christ Church, Magdalen or New College: free, and a way inside without a ticket",
+    "Christ Church Meadow and University Parks are free riverside walks",
+    "Free exhibitions of Bodleian treasures in the Weston Library",
+    "Several smaller colleges charge nothing or a few pounds; hours are posted at each porter's lodge",
+    "Gloucester Green market (Wednesday to Saturday) for cheap street food"
+  ],
+  "student_discounts": [
+    "Student tickets at Christ Church and most paying colleges with a university ID or ISIC",
+    "16-25 Railcard for a third off trains; coach firms sell young-person fares",
+    "TOTUM, UNiDAYS and Student Beans codes work in the Westgate centre and chain restaurants"
+  ],
+  "hidden_gems": [
+    "The Norrington Room under Blackwell's bookshop: one vast basement room of books",
+    "The Headington Shark, a fibreglass shark through a terrace-house roof",
+    "Iffley village and its Norman church, a 30-minute walk down the towpath",
+    "Holywell Music Room, Europe's oldest purpose-built concert hall, for cheap student recitals",
+    "Tolkien's grave in Wolvercote Cemetery",
+    "South Park at sunset for the 'dreaming spires' skyline"
+  ],
+  "day_trips": [
+    {
+      "name": "Blenheim Palace (Woodstock)",
+      "minutes": 40,
+      "mode": "bus from the city centre",
+      "why": "Churchill's birthplace and a vast landscaped park; pricey entry, free footpaths through the grounds"
+    },
+    {
+      "name": "The Cotswolds (Moreton-in-Marsh, then bus to Stow or Bourton-on-the-Water)",
+      "minutes": 40,
+      "mode": "train, then local bus",
+      "why": "Honey-stone villages; buses are thin, so plan the return"
+    },
+    {
+      "name": "London",
+      "minutes": 60,
+      "mode": "train to Paddington or Marylebone; Oxford Tube coach about 100 minutes",
+      "why": "The capital for a day; the coach is the cheap way"
+    },
+    {
+      "name": "Bicester Village",
+      "minutes": 15,
+      "mode": "train",
+      "why": "Designer outlet mall with its own station"
+    },
+    {
+      "name": "Stratford-upon-Avon",
+      "minutes": 90,
+      "mode": "train, one change",
+      "why": "Shakespeare's birthplace and the Royal Shakespeare Company"
+    },
+    {
+      "name": "Bath",
+      "minutes": 80,
+      "mode": "train via Didcot Parkway",
+      "why": "Roman Baths and Georgian crescents"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "london",
+    "bath",
+    "cambridge",
+    "brighton",
+    "york",
+    "edinburgh",
+    "liverpool",
+    "paris"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Sunday roast in an old pub",
+      "A pint of cask ale in a pub that predates the United States",
+      "Warm cookies from the Covered Market",
+      "Late-night ice cream at G&D's, an Oxford student institution",
+      "Chips and cheese from a kebab van after a night out",
+      "Cream tea (scones, jam, clotted cream)"
+    ],
+    "cheap_eats": [
+      "Covered Market stalls and pie shops",
+      "Gloucester Green market street food (Wednesday to Saturday)",
+      "Cowley Road for Lebanese, Indian, Thai and Polish plates",
+      "Kebab vans parked in the centre from early evening",
+      "Supermarket meal deals for a picnic in Christ Church Meadow"
+    ],
+    "coffee": [
+      "The Missing Bean (Turl Street)",
+      "Jericho Coffee Traders",
+      "Vaults & Garden (in the University Church)",
+      "Queen's Lane Coffee House (trading since the 1650s)"
+    ],
+    "markets": [
+      "Covered Market (daily)",
+      "Gloucester Green open market (Wednesday to Saturday)"
+    ],
+    "typical_prices": {
+      "coffee": 3.6,
+      "pint": 6,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "GBP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "City centre",
+        "vibe": "Historic pubs down alleys and behind colleges; the main student pub crawl"
+      },
+      {
+        "name": "Cowley Road",
+        "vibe": "Live music, late bars and cheap food; mixed student and local crowd"
+      },
+      {
+        "name": "Jericho",
+        "vibe": "Cocktail bars and gastropubs on Walton Street"
+      },
+      {
+        "name": "Park End Street and Hythe Bridge Street",
+        "vibe": "The club strip by the station, busiest on student nights"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Turf Tavern",
+        "type": "historic pub",
+        "note": "Low-beamed pub hidden down an alley by the Bridge of Sighs; open daily 11am to 11pm"
+      },
+      {
+        "name": "The Bullingdon",
+        "type": "live music venue and club",
+        "note": "Cowley Road venue for touring bands, club nights and comedy, with a cocktail bar open from 5pm"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. The Eagle and Child (the Inklings' pub) has been shut since 2020 for restoration; do not list it until it reopens.",
+    "typical_hours": "Pubs close around 11pm, a little later on Fridays and Saturdays; late bars to 1 or 2am; clubs to 3am.",
+    "dress_code_note": "Casual. Clubs may turn away sportswear. Carry a passport or a physical driving licence: doors check ID for anyone who looks under 25, and photos of ID are refused.",
+    "student_nights": "Club nights are tied to the two universities' terms, with the big ones midweek. Outside term (mid-December to mid-January, late March to late April, and July to September) the clubs are quiet and the pubs carry the night."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not banned outright, but a citywide order lets police and council officers tell you to stop drinking and hand over open containers; refusing brings a GBP 100 fixed penalty. The order began on 18 December 2023 for three years, so check whether it has been renewed.",
+    "verification": "verified",
+    "source": "https://oxford.gov.uk/community-safety/public-spaces-protection-orders"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Torpids college rowing races on the Isis (early March)",
+      "Oxford Literary Festival (13-21 March 2027)"
+    ],
+    "May": [
+      "May Morning: choir sings from Magdalen Tower at 6am on 1 May, after an all-night party",
+      "Summer Eights rowing races (late May)",
+      "Oxfordshire Artweeks open studios"
+    ],
+    "Jun": [
+      "Oxford Pride (early June)",
+      "Encaenia honorary-degree procession and end-of-exams celebrations"
+    ],
+    "Jul": [
+      "Alice's Day (first Saturday of July)"
+    ],
+    "Sep": [
+      "St Giles' Fair, a funfair filling the widest street in the centre (7-8 September in 2026)",
+      "Oxford Open Doors: free entry to buildings that are normally shut (mid-September)"
+    ],
+    "Oct": [
+      "Students return for Michaelmas term; matriculation processions in gowns",
+      "Oxford Half Marathon (10 October 2027)"
+    ],
+    "Nov": [
+      "Christmas Light Festival (13-15 November in 2026)",
+      "Christmas in Oxford market on Broad Street (21 November to 31 December 2026)"
+    ],
+    "Dec": [
+      "Carol services in college chapels",
+      "Christmas in Oxford market on Broad Street"
+    ]
+  },
+  "events_verification": "2026 and 2027 dates taken from a local listings page; recurring events need their dates confirmed each year",
+  "events_sources": [
+    "https://theoxfordmagazine.com/oxford-events/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Apr",
+      "Nov",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Tour groups and summer schools fill the centre, students are away and nightlife is thin"
+      },
+      {
+        "month": "May-Jun",
+        "why": "Exam season: lovely weather, but colleges close or cut visiting hours at short notice"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, dark by 4:30pm, and Port Meadow floods"
+      }
+    ],
+    "weather_summary": "Mild and changeable; cool damp winters, warm summers that rarely get hot, rain possible in any month."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      55
+    ],
+    "budget_hotel": [
+      90,
+      160
+    ],
+    "mid_hotel": [
+      150,
+      260
+    ],
+    "daily_budget": 65,
+    "currency": "GBP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Oxford as of this research. The city council supports one but has no power to charge it; England's planned visitor levy powers go to mayoral authorities and none has started.",
+      "verification": "verified",
+      "sources": [
+        "https://www.oxford.gov.uk/news/article/1906/statement-on-the-visitor-levy-announcement",
+        "https://www.gov.uk/government/consultations/overnight-visitor-levy-in-england"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe. Bike theft and the odd snatched phone are the main problems; watch for cyclists when you step off the kerb.",
+    "pickpocket_hotspots": [
+      "Cornmarket Street and Queen Street",
+      "Westgate shopping centre",
+      "Gloucester Green coach station",
+      "Crowded pubs (phones left on tables)"
+    ],
+    "scams": [
+      "Street sellers of 'official university tours' that never enter a college; book through the Bodleian or the visitor information centre",
+      "Tip-based 'free' walking tours that push hard for a set amount at the end",
+      "Unlicensed cars offering rides outside clubs; use the rank or an app"
+    ],
+    "areas_caution_night": [
+      "Unlit canal and river towpaths and Port Meadow after dark",
+      "Park End Street and the station approach at club closing time (rowdy)"
+    ],
+    "emergency": "999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone everywhere, including buses and market stalls; a few college lodges and punt hires prefer card only.",
+    "tap_water": "Safe; hard water, so it tastes of chalk.",
+    "plug": "Type G",
+    "sim_esim": "See country rules.",
+    "closures": "Colleges set their own visiting hours, often afternoons only, and shut without much notice for exams, graduations and conferences; most close over Christmas. Shops shut around 6pm, and from 5pm on Sundays.",
+    "lgbtq": "Friendly, with a small scene and Oxford Pride each June.",
+    "accessibility": "The centre is flat and mostly traffic-free, and buses are low-floor, but expect cobbles around Radcliffe Square and Merton Street and steps into many medieval colleges; ask at the lodge for ramps."
+  },
+  "etiquette": [
+    "Colleges are homes and workplaces: keep off the lawns, keep your voice down in the quads and respect 'closed to visitors' signs",
+    "Look both ways for bikes before stepping into the road",
+    "Order and pay at the bar in pubs; nobody comes to the table",
+    "Queue for buses and let people off first"
+  ],
+  "rules_and_fines_2026": [
+    "Traffic filters since 28 September 2026: cars need a permit to pass six camera-enforced points in the city; after a first warning the penalty is GBP 70 (GBP 35 if paid within 21 days). Do not rent a car for Oxford",
+    "Citywide alcohol order: GBP 100 fixed penalty for refusing to stop drinking in public when an officer asks",
+    "Parks order from 4 September 2026: barbecues and fires outside marked areas, fireworks and sky lanterns are banned in city parks; GBP 100 fixed penalty",
+    "Privately owned e-scooters are illegal on public roads and pavements; only the rental scheme's scooters are allowed",
+    "Bikes must have lights after dark",
+    "UK ETA (GBP 20) required before boarding"
+  ],
+  "whats_new_2026": [
+    "Traffic filters replaced the GBP 5 temporary congestion charge on 28 September 2026",
+    "Botley Road beside the station reopened to traffic on 20 September 2026 after a closure of more than three years for the station rebuild",
+    "The airline coach to Heathrow and Gatwick changed its fares and timetable on 19 July 2026",
+    "England's GBP 3 bus fare cap becomes GBP 2 for the whole of 2027",
+    "UK ETA mandatory since 25 February 2026 (GBP 20)"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "university",
+      "history",
+      "architecture",
+      "museums",
+      "pubs",
+      "day-trips"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Most students see Oxford as a day trip from London (about an hour by train, 100 minutes by coach), and the main sights fit in one full day. Beds are scarce and pricey, so a day trip is often cheaper than a night; stay one night for the pubs and add a second day only for Blenheim or the Cotswolds. Penalize July-August crowds and warn about college closures in May-June. Fly via Heathrow."
+  },
+  "sources": [
+    {
+      "label": "the airline coach, Oxford to Heathrow (operator)",
+      "url": "https://www.theairline.co.uk/oxford-to-heathrow-bus/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Oxfordshire GBP 3 bus fare cap and CityZone pass (The Oxford Magazine)",
+      "url": "https://theoxfordmagazine.com/?p=192165",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GBP 2 bus fares from January 2027 (GOV.UK)",
+      "url": "https://www.gov.uk/government/speeches/2-bus-fares-from-january-2027",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Bodleian Libraries tours and prices",
+      "url": "https://bodwhatson.web.ox.ac.uk/tours/library-guided-tours",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Christ Church visitor tickets",
+      "url": "https://www.chch.ox.ac.uk/visit/daily-multimedia-tours",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Oxford City Council public spaces protection orders",
+      "url": "https://oxford.gov.uk/community-safety/public-spaces-protection-orders",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Oxford City Council statement on the visitor levy (10 September 2026)",
+      "url": "https://www.oxford.gov.uk/news/article/1906/statement-on-the-visitor-levy-announcement",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Overnight visitor levy in England: consultation and government response (GOV.UK)",
+      "url": "https://www.gov.uk/government/consultations/overnight-visitor-levy-in-england",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "UK tourist taxes: where they are charged (Yahoo News, 11 September 2026)",
+      "url": "https://www.yahoo.com/news/articles/much-tourist-taxes-uk-where-153252508.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Oxford traffic filters (Oxfordshire County Council)",
+      "url": "https://blogs.oxfordshire.gov.uk/traffic-filters/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Botley Road reopening (Oxfordshire County Council)",
+      "url": "https://letstalk.oxfordshire.gov.uk/provider-engagement/news_feed/botley-road-to-reopen-on-20-september",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Annual Oxford events (The Oxford Magazine)",
+      "url": "https://theoxfordmagazine.com/oxford-events/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Turf Tavern (Greene King)",
+      "url": "https://www.greeneking.co.uk/pubs/oxfordshire/turf-tavern",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "The Bullingdon",
+      "url": "https://thebullingdon.co.uk/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "the airline on-the-day single fare after the 19 July 2026 change (operator site says 'from GBP 25'; the Oxford Bus fare table could not be opened)",
+      "CityZone day ticket and daily contactless cap (last known GBP 4.50, January 2025)",
+      "Oxford Tube London coach fares",
+      "Heathrow to Oxford rail and taxi prices",
+      "Whether the Alcohol PSPO was renewed after 18 December 2026",
+      "Length of the Botley Road closure (reopening date confirmed; 'more than three years' is from news summaries)",
+      "Magdalen College, University Church tower, Sheldonian and punt hire prices",
+      "Uber and Bolt coverage in Oxford",
+      "Eagle and Child reopening (reported for 2027)",
+      "Exam-season college closures and term dates for the study year",
+      "venue list"
+    ]
+  }
+}

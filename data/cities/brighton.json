@@ -1,0 +1,641 @@
+{
+  "id": "brighton",
+  "name": "Brighton",
+  "country_code": "GB",
+  "region": "Western Europe",
+  "lat": 50.8225,
+  "lng": -0.1372,
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English"
+  ],
+  "tagline": "London's beach: a pebble shore, a pleasure pier, a prince's fantasy palace and the UK's best-known LGBTQ+ scene, an hour from the capital.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Sussex (large visiting and exchange programme; campus at Falmer)",
+      "University of Brighton"
+    ],
+    "note": "Sussex takes many US students for a semester or a year; its campus is 9 minutes by train or 20 by bus from the centre. For students based in London, Brighton is the classic sunny-day trip."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "LGW",
+        "name": "London Gatwick (Brighton has no passenger airport of its own)",
+        "km_to_center": 45
+      }
+    ],
+    "main_rail_stations": [
+      "Brighton (Thameslink to London Bridge and St Pancras, Southern to London Victoria, both about an hour; direct to Gatwick). A 10-minute walk downhill to the sea",
+      "Hove",
+      "Falmer (University of Sussex and the football stadium)"
+    ],
+    "intercity_bus": "National Express coaches use Pool Valley coach station by the pier: Gatwick, Heathrow and London Victoria (about 2.5 hours, the cheap way)."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "LGW",
+      "mode": "train",
+      "route": "Thameslink or Southern from the station inside the South Terminal",
+      "to": "Brighton station",
+      "minutes": 30,
+      "price": 8,
+      "currency": "GBP",
+      "notes": "Advance singles start at GBP 8; a ticket bought on the day costs more. Fast trains take 26 to 35 minutes and there are about 250 a day, running almost round the clock (first about 03:58, last about 02:30). 'Thameslink only' tickets are the cheapest; avoid paying extra for Gatwick Express, which is no faster on this stretch. North Terminal passengers take the free shuttle to the station.",
+      "verification": "verified",
+      "source": "https://www.thetrainline.com/train-times/gatwick-airport-to-brighton"
+    },
+    {
+      "from_iata": "LGW",
+      "mode": "coach",
+      "route": "National Express from either terminal",
+      "to": "Pool Valley coach station (by the pier)",
+      "minutes": 50,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Sometimes cheaper than the train when booked ahead, and it drops you at the seafront; slower in traffic.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "LGW",
+      "mode": "taxi",
+      "route": "Pre-booked private hire via the A23",
+      "to": "Central Brighton",
+      "minutes": 40,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Many times the train fare and no quicker; only for groups with luggage at hours when you would rather not wait.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Station, Lanes, pier and beach are all within a 15-minute walk. Brighton & Hove Buses run a dense, frequent network along the coast and out to the universities; no tram or metro.",
+    "tickets": [
+      {
+        "name": "Single bus fare (national cap)",
+        "price": 3,
+        "currency": "GBP",
+        "notes": "No single costs more than GBP 3, and short hops in the centre cost less. A July 2026 university notice says the cap lasts to March 2027, but the government has since said it drops to GBP 2 for the whole of 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://www.sussex.ac.uk/broadcast/read/70974",
+          "https://www.gov.uk/government/speeches/2-bus-fares-from-january-2027"
+        ]
+      },
+      {
+        "name": "citySAVER 1 day (24 hours, in the app)",
+        "price": 6.3,
+        "currency": "GBP",
+        "notes": "Unlimited city buses for 24 hours; costs more bought on the bus. The council quoted GBP 6 in late 2025, so confirm in the app. Not valid on night buses.",
+        "verification": "verified",
+        "source": "https://www.sussex.ac.uk/broadcast/read/70974"
+      },
+      {
+        "name": "citySAVER 7 days (in the app)",
+        "price": 27,
+        "currency": "GBP",
+        "verification": "verified",
+        "source": "https://www.sussex.ac.uk/broadcast/read/70974"
+      },
+      {
+        "name": "networkSAVER 1 day (in the app)",
+        "price": 7.3,
+        "currency": "GBP",
+        "notes": "Covers the whole network, including the buses to Seven Sisters and Devil's Dyke.",
+        "verification": "verified",
+        "source": "https://www.sussex.ac.uk/broadcast/read/70974"
+      }
+    ],
+    "passes": [
+      "Tap on and tap off with one contactless card or phone and daily and weekly caps apply automatically",
+      "A 16-25 Railcard cuts a third off trains to London, Gatwick and along the coast",
+      "PlusBus add-on with a train ticket gives a day of city buses"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Brighton & Hove Buses",
+      "Trainline",
+      "National Rail",
+      "Beryl (bike share)",
+      "Uber"
+    ],
+    "rideshare": [
+      "Uber",
+      "Streamline and City Cabs (local taxi firms with apps)"
+    ],
+    "bikes_scooters": "Beryl BTN Bikes: pedal and electric hire bikes from docking bays across the city, unlocked by app. The seafront cycle lane runs flat for miles; inland is steep. There is no e-scooter hire scheme, and privately owned e-scooters are illegal on public roads.",
+    "night_transport": "Night buses run on the main corridors: the N7 every night and the N25 between the Old Steine and the universities from midnight to about 5am. Trains to Gatwick and London run through most of the night."
+  },
+  "neighborhoods": [
+    {
+      "name": "The Lanes and seafront",
+      "vibe": "Twisting alleys of jewellers and pubs, the pier, big hotels and the party hostels",
+      "stay_here_if": "You want the beach and nightlife on the doorstep"
+    },
+    {
+      "name": "North Laine",
+      "vibe": "Hundreds of independent shops, vintage, vegan cafes, street art and gig pubs between the station and the Pavilion",
+      "stay_here_if": "You want the most 'Brighton' streets and a short walk from the train"
+    },
+    {
+      "name": "Kemptown",
+      "vibe": "The LGBTQ+ village: bars and cabaret on St James's Street, guesthouses, Regency squares to the east",
+      "stay_here_if": "You want queer nightlife and B&B prices near the sea"
+    },
+    {
+      "name": "Hove",
+      "vibe": "Calmer and smarter, with wide lawns, painted beach huts and brunch on Church Road",
+      "stay_here_if": "You want quiet nights and a less crowded beach"
+    },
+    {
+      "name": "London Road and Lewes Road",
+      "vibe": "Student terraces, the Open Market, cheap global food, buses to both universities",
+      "stay_here_if": "You are visiting Sussex or Brighton students or want the lowest prices"
+    },
+    {
+      "name": "Hanover",
+      "vibe": "Steep streets of pastel terraces with a pub on most corners",
+      "stay_here_if": "You want a local feel ten minutes uphill from the centre"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Royal Pavilion",
+      "category": "landmark",
+      "why": "George IV's seaside palace: Indian domes outside, Chinese dragons and a one-ton chandelier inside",
+      "price_note": "Adults GBP 21.50, children GBP 13; students at the two local universities GBP 16.50 with ID. Standard tickets bought from the museum are valid for a year. The gardens are free.",
+      "booking": "none",
+      "student_tip": "Last entry is 45 minutes before closing (it shuts at 5:15pm in winter); allow 90 minutes",
+      "verification": "verified",
+      "source": "https://www.visitbrighton.com/royal-pavilion-and-garden-p52803"
+    },
+    {
+      "name": "Brighton Palace Pier",
+      "category": "landmark",
+      "why": "Victorian pleasure pier with arcades, fairground rides, doughnuts and deckchairs",
+      "price_note": "A small entry charge for non-residents on busy days since 2024 (GBP 2 from March to September in 2025); free at other times. Rides are paid separately.",
+      "booking": "none",
+      "student_tip": "Walk it at dusk, when it is quieter and lit up; ride wristbands are cheaper online",
+      "verification": "knowledge",
+      "source": "https://www.yahoo.com/news/brighton-pier-boss-warns-city-155141219.html"
+    },
+    {
+      "name": "The Lanes",
+      "category": "neighborhood",
+      "why": "The old fishing town's maze of narrow alleys, now jewellers, cafes and pubs",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "North Laine",
+      "category": "neighborhood",
+      "why": "Vintage shops, record stores, street art and the best cafe culture in the city",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Saturday has a street market on Upper Gardner Street"
+    },
+    {
+      "name": "Brighton Beach and the West Pier ruin",
+      "category": "outdoors",
+      "why": "Miles of pebbles, a promenade of bars under the arches and the burnt iron skeleton of the old pier",
+      "price_note": "Free; deckchairs are rented",
+      "booking": "none",
+      "student_tip": "From November to February, starlings swarm in huge flocks around the piers at sunset"
+    },
+    {
+      "name": "Brighton i360",
+      "category": "viewpoint",
+      "why": "A glass pod that rises 138 metres up a needle-thin tower for views along the coast",
+      "price_note": "Paid; prices vary by date and time slot. It reopened under a new owner in March 2025.",
+      "booking": "recommended",
+      "student_tip": "Pointless in fog or low cloud; book on the day once you can see the sky"
+    },
+    {
+      "name": "Brighton Museum & Art Gallery",
+      "category": "museum",
+      "why": "Design, fashion and local history, including the story of the city's queer community, in the Pavilion gardens",
+      "price_note": "Paid for non-residents",
+      "booking": "none"
+    },
+    {
+      "name": "Volk's Electric Railway and Madeira Drive",
+      "category": "unique",
+      "why": "The world's oldest working electric railway rattles along the beach from the pier towards the marina",
+      "price_note": "Small fare; runs spring to autumn",
+      "booking": "none"
+    },
+    {
+      "name": "Undercliff Walk",
+      "category": "outdoors",
+      "why": "A sea-level path under white chalk cliffs from the marina to Rottingdean and Saltdean",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Closed in rough weather when waves break over it; take the bus back from Rottingdean"
+    },
+    {
+      "name": "Devil's Dyke",
+      "category": "viewpoint",
+      "why": "A deep dry valley on the South Downs with a view Constable called the grandest in the world",
+      "price_note": "Free; reached by bus",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "The beach, the Lanes, North Laine and the Pavilion gardens cost nothing",
+    "Starling murmurations over the piers at sunset in winter",
+    "Booth Museum of Natural History: free Victorian cabinets of birds, bones and butterflies",
+    "Street art along Kensington Street and Trafalgar Lane",
+    "The Undercliff Walk and the Hove seafront lawns and beach huts",
+    "The Palace Pier is free outside its charging days"
+  ],
+  "student_discounts": [
+    "Sussex and Brighton students get the residents' rate at the Royal Pavilion",
+    "16-25 Railcard for trains to London and Gatwick",
+    "Student nights with cheap entry at most clubs from Monday to Thursday",
+    "TOTUM, UNiDAYS and Student Beans codes in chain shops and restaurants"
+  ],
+  "hidden_gems": [
+    "Duke of York's Picturehouse, a cinema that has been showing films since 1910",
+    "Snoopers Paradise, a huge indoor flea market in North Laine",
+    "St Bartholomew's, a brick church taller inside than Westminster Abbey",
+    "Rottingdean village and its windmill, a clifftop bus ride east",
+    "Stanmer Park, woods and a walled garden next to the Sussex campus",
+    "The Open Market on London Road for cheap lunch stalls"
+  ],
+  "day_trips": [
+    {
+      "name": "Seven Sisters and Cuckmere Haven",
+      "minutes": 60,
+      "mode": "Coaster bus along the coast to Seven Sisters Country Park",
+      "why": "The famous white chalk cliffs; walk to the beach and along the tops"
+    },
+    {
+      "name": "Lewes",
+      "minutes": 15,
+      "mode": "train",
+      "why": "Hilltop castle, old brewery, antique shops; England's wildest Bonfire Night on 5 November"
+    },
+    {
+      "name": "Devil's Dyke",
+      "minutes": 30,
+      "mode": "bus",
+      "why": "South Downs views, kite flying and a pub at the top"
+    },
+    {
+      "name": "London",
+      "minutes": 60,
+      "mode": "train to Victoria, London Bridge or St Pancras",
+      "why": "The capital for a day"
+    },
+    {
+      "name": "Eastbourne and Beachy Head",
+      "minutes": 40,
+      "mode": "train, then bus or a clifftop walk",
+      "why": "Britain's highest chalk sea cliff and a red-striped lighthouse"
+    },
+    {
+      "name": "Arundel",
+      "minutes": 75,
+      "mode": "train, one change",
+      "why": "A fairytale castle above a small river town"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "london",
+    "paris",
+    "amsterdam",
+    "bath",
+    "oxford",
+    "cambridge",
+    "edinburgh",
+    "dublin"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Fish and chips on the beach (guard them from the gulls)",
+      "Hot doughnuts on the pier",
+      "A vegetarian or vegan meal: Brighton has been Britain's meat-free capital for decades",
+      "A pint of Harvey's Sussex Best from Lewes",
+      "Brighton rock, the striped stick of hard candy",
+      "Oysters or whelks from a seafront kiosk"
+    ],
+    "cheap_eats": [
+      "Open Market stalls on London Road",
+      "Shelter Hall food hall on the seafront",
+      "North Laine cafes and bagel shops",
+      "Lewes Road and London Road for falafel, curry and noodles",
+      "Seafront fish and chip kiosks"
+    ],
+    "coffee": [
+      "Small Batch Coffee Roasters (several branches)",
+      "Redroaster (Kemptown)"
+    ],
+    "markets": [
+      "Open Market, London Road (daily)",
+      "Upper Gardner Street market, North Laine (Saturdays)"
+    ],
+    "typical_prices": {
+      "coffee": 3.7,
+      "pint": 6.3,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "GBP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Seafront arches",
+        "vibe": "Clubs and bars built into the promenade wall, spilling onto the beach in summer"
+      },
+      {
+        "name": "Kemptown and St James's Street",
+        "vibe": "The LGBTQ+ quarter: drag, cabaret, late bars and clubs, welcoming to everyone"
+      },
+      {
+        "name": "North Laine",
+        "vibe": "Gig pubs, comedy and craft beer"
+      },
+      {
+        "name": "West Street",
+        "vibe": "Chain bars and big clubs, heavy with stag and hen parties at weekends"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Concorde 2",
+        "type": "live music venue and club",
+        "note": "Long-running seafront venue on Madeira Drive for touring bands and late club nights"
+      },
+      {
+        "name": "Komedia",
+        "type": "comedy and cabaret venue",
+        "note": "North Laine club on Gardner Street with comedy most nights, plus music and club nights"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs close between 11pm and 1am; bars to 2 or 3am; clubs to 4 or 5am at weekends.",
+    "dress_code_note": "Anything goes. Carry a passport or physical driving licence: most clubs scan ID at the door.",
+    "student_nights": "Two universities keep clubs busy Monday to Thursday with cheap student nights; Fridays and Saturdays belong to visitors from London and to stag and hen groups, and prices rise."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking on the beach and in parks is common and not an offence in itself, but a citywide order lets police and authorised officers tell you to stop or hand over your alcohol; refusing can mean prosecution and a fine of up to GBP 500.",
+    "verification": "verified",
+    "source": "https://www.brighton-hove.gov.uk/support-our-communities/drinking-public"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Brighton Half Marathon (1 March in 2026)"
+    ],
+    "Apr": [
+      "Brighton Marathon weekend (12 April in 2026)"
+    ],
+    "May": [
+      "Brighton Festival, England's largest mixed arts festival (1-25 May in 2026)",
+      "Brighton Fringe (May into June)",
+      "The Great Escape new-music festival across 30-plus venues (13-16 May in 2026)",
+      "Artists' Open Houses at weekends"
+    ],
+    "Jul": [
+      "On The Beach concerts on the seafront (17-19 July in 2026)"
+    ],
+    "Aug": [
+      "Brighton & Hove Pride: parade and ticketed festival in Preston Park (1-3 August in 2026)"
+    ],
+    "Nov": [
+      "London to Brighton Veteran Car Run finishes on Madeira Drive (first Sunday of November)",
+      "Lewes Bonfire Night, 15 minutes away by train (5 November)",
+      "CINECITY film festival"
+    ],
+    "Dec": [
+      "Burning the Clocks: lantern parade and beach bonfire on the winter solstice (21 December)"
+    ]
+  },
+  "events_verification": "2026 dates taken from a local listings page; 2027 dates were not published at the time of research, and the Veteran Car Run, Lewes Bonfire and Burning the Clocks days are recurring dates from background knowledge",
+  "events_sources": [
+    "https://brightonjournal.co.uk/events-in-brighton/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Aug",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Aug",
+        "why": "Pride weekend (first weekend of August) is the city's biggest party, but rooms multiply in price and sell out and trains are packed; book months ahead or come as a day trip"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "On hot weekends half of London arrives by train: standing room only, a crowded beach and queues everywhere. Come midweek"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Windy and wet, with many seafront kiosks shut; cheapest rooms, and the starling displays are at their best"
+      }
+    ],
+    "weather_summary": "Among the sunniest places in Britain, but breezy; mild winters, summers warm rather than hot, and the sea stays cold all year."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      50
+    ],
+    "budget_hotel": [
+      80,
+      160
+    ],
+    "mid_hotel": [
+      130,
+      250
+    ],
+    "daily_budget": 60,
+    "currency": "GBP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Brighton as of this research. Councillors debated lobbying for one in January 2026, but the power is going to regional mayors and no English levy has started.",
+      "verification": "verified",
+      "sources": [
+        "https://democracy.brighton-hove.gov.uk/documents/s212534/1. CG Tourist Tax.html?CT=2",
+        "https://www.gov.uk/government/consultations/overnight-visitor-levy-in-england"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe and easy-going by day. Late at night the centre gets very drunk, and the sea is the hazard people underestimate.",
+    "pickpocket_hotspots": [
+      "The beach in summer (bags left while swimming)",
+      "West Street and the seafront clubs at night (phones)",
+      "The pier and the Lanes in crowds",
+      "Brighton station on sunny weekends"
+    ],
+    "scams": [
+      "Unlicensed cars touting for fares outside clubs; use the ranks or an app",
+      "Ticket touts selling fake or void tickets at Pride and sold-out gigs",
+      "Rigged ball-and-cup games on the seafront in summer"
+    ],
+    "areas_caution_night": [
+      "West Street and the lower seafront around closing time (fights and drunk crowds)",
+      "The beach after dark: never swim after drinking; waves and the steep shingle shelf cause drownings",
+      "The Level and Pavilion Gardens late at night"
+    ],
+    "emergency": "999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone almost everywhere; a few seafront kiosks and arcade machines take coins.",
+    "tap_water": "Safe; hard chalk water.",
+    "plug": "Type G",
+    "sim_esim": "See country rules.",
+    "closures": "The Royal Pavilion closes from mid-afternoon on 24 December to 26 December and on 1 January. Volk's Railway, some pier rides and many seafront kiosks shut for winter. Lifeguards patrol only in summer.",
+    "lgbtq": "One of the most LGBTQ+ friendly cities in Europe, centred on Kemptown; Pride in early August and Trans Pride in July are major events.",
+    "accessibility": "The seafront promenade is flat and buses are low-floor with audio announcements, but the beach is steep shingle and streets rise sharply inland. Beach wheelchairs can be borrowed from the seafront office."
+  },
+  "etiquette": [
+    "It is a pebble beach: bring shoes for the water's edge and do not take stones home",
+    "Gulls steal food from hands; eat chips under cover and never feed them",
+    "Take your litter off the beach; bins overflow on hot days",
+    "Kemptown's venues welcome everyone, but they are queer spaces first: be a good guest"
+  ],
+  "rules_and_fines_2026": [
+    "Disposable barbecues are banned on the beach, seafront and in parks: GBP 100 fine. Reusable barbecues are allowed only in marked beach areas",
+    "Citywide alcohol order: refusing to stop drinking or hand over alcohol when an officer asks can bring a fine of up to GBP 500",
+    "Privately owned e-scooters are illegal on public roads, pavements and the promenade",
+    "Train tickets are checked at Brighton's barriers; travelling without one means a penalty fare",
+    "UK ETA (GBP 20) required before boarding"
+  ],
+  "whats_new_2026": [
+    "Madeira Terrace: the first 27 restored seafront arches and a new lift to the beach are due to open in winter 2026",
+    "Bus day tickets in the app now GBP 6.30 (citySAVER) and GBP 7.30 (networkSAVER)",
+    "England's GBP 3 bus fare cap becomes GBP 2 for the whole of 2027",
+    "The government confirmed in September 2026 that regional mayors will get powers to charge an overnight visitor levy; none applies in Brighton yet",
+    "UK ETA mandatory since 25 February 2026 (GBP 20)"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "beach",
+      "nightlife",
+      "lgbtq",
+      "live-music",
+      "festivals",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Most London-based students visit as a day trip (about an hour by train) on a sunny day, and the Pavilion, Lanes, pier and beach fit in one. Staying a night is for the nightlife; a second day suits the Seven Sisters cliffs. Weekend rooms cost far more than weeknights, and Pride weekend (early August) and Brighton Festival weekends in May multiply lodging. Boost May to September; warn that it is a pebble beach with cold water. Gatwick is 30 minutes away, so Brighton pairs well with a flight in or out."
+  },
+  "sources": [
+    {
+      "label": "Gatwick Airport to Brighton trains (Trainline)",
+      "url": "https://www.thetrainline.com/train-times/gatwick-airport-to-brighton",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Brighton & Hove Buses fares (University of Sussex notice, 6 July 2026)",
+      "url": "https://www.sussex.ac.uk/broadcast/read/70974",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Bus travel to the Sussex campus, including the N25 night bus (University of Sussex)",
+      "url": "https://www.sussex.ac.uk/estates/services/transport/bus",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GBP 2 bus fares from January 2027 (GOV.UK)",
+      "url": "https://www.gov.uk/government/speeches/2-bus-fares-from-january-2027",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Royal Pavilion and Garden (Visit Brighton)",
+      "url": "https://www.visitbrighton.com/royal-pavilion-and-garden-p52803",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Brighton Palace Pier entry fee doubled to GBP 2 (Yahoo News, 11 March 2025)",
+      "url": "https://www.yahoo.com/news/brighton-pier-boss-warns-city-155141219.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Drinking in public (Brighton & Hove City Council)",
+      "url": "https://www.brighton-hove.gov.uk/support-our-communities/drinking-public",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Single-use disposable barbecues (Brighton & Hove City Council)",
+      "url": "https://www.brighton-hove.gov.uk/libraries-leisure-and-arts/parks-and-green-spaces/single-use-disposable-barbecues",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Council motion on a tourist tax, 29 January 2026 (Brighton & Hove City Council)",
+      "url": "https://democracy.brighton-hove.gov.uk/documents/s212534/1. CG Tourist Tax.html?CT=2",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Overnight visitor levy in England: consultation and government response (GOV.UK)",
+      "url": "https://www.gov.uk/government/consultations/overnight-visitor-levy-in-england",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Madeira Terrace set to reopen in winter (Brighton and Hove News, 26 February 2026)",
+      "url": "https://www.brightonandhovenews.org/2026/02/26/madeira-terrace-now-set-to-reopen-in-winter/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Events in Brighton 2026 (Brighton Journal)",
+      "url": "https://brightonjournal.co.uk/events-in-brighton/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Concorde 2",
+      "url": "https://www.concorde2.co.uk/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Komedia Brighton",
+      "url": "https://www.komedia.co.uk/brighton/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Gatwick to Brighton walk-up train fare (only the GBP 8 advance fare is sourced) and the National Express coach fare",
+      "Bus fares against Brighton & Hove Buses' own site, which could not be opened: the GBP 6.30 citySAVER day price comes from a University of Sussex notice (the council quoted GBP 6 in late 2025), and the contactless caps and night-bus fares are unconfirmed",
+      "End date of the GBP 3 bus cap (university notice says March 2027; GOV.UK says GBP 2 from 1 January 2027)",
+      "Palace Pier entry charge and charging dates for 2026 and 2027 (GBP 2 confirmed for March to September 2025 only)",
+      "Brighton i360 ticket prices (listings range from GBP 18.50 to GBP 25) and Brighton Museum admission",
+      "N7 night bus timetable",
+      "Whether Madeira Terrace phase one actually opened in winter 2026",
+      "Dates and fixed penalty of the citywide alcohol order, and the outcome of the 2026 consultation on renewing public space orders",
+      "Reusable barbecue areas and times on the beach",
+      "Uber coverage and Beryl bike prices",
+      "2027 event dates (Brighton Festival, Great Escape, Pride, Marathon)",
+      "cafe and food names",
+      "venue list"
+    ]
+  }
+}

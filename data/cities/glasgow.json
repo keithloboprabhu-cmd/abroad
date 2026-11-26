@@ -1,0 +1,722 @@
+{
+  "id": "glasgow",
+  "name": "Glasgow",
+  "country_code": "GB",
+  "region": "Western Europe",
+  "lat": 55.8642,
+  "lng": -4.2518,
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English",
+    "Scots",
+    "Scottish Gaelic (on signs)"
+  ],
+  "tagline": "Scotland's biggest city: free museums, Victorian grandeur, the UK's best live-music scene outside London and the quickest way into the Highlands.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Glasgow",
+      "University of Strathclyde",
+      "Glasgow School of Art",
+      "Glasgow Caledonian University",
+      "Royal Conservatoire of Scotland"
+    ],
+    "note": "The University of Glasgow is one of the most popular UK exchange destinations for US students after Edinburgh and London; student life centres on the West End."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "GLA",
+        "name": "Glasgow Airport",
+        "km_to_center": 13
+      },
+      {
+        "iata": "PIK",
+        "name": "Glasgow Prestwick (Ryanair; far out on the Ayrshire coast)",
+        "km_to_center": 50
+      },
+      {
+        "iata": "EDI",
+        "name": "Edinburgh Airport (more routes)",
+        "km_to_center": 65
+      }
+    ],
+    "main_rail_stations": [
+      "Glasgow Central (London Euston in about 4h30; Ayrshire, Prestwick Airport, Manchester)",
+      "Glasgow Queen Street (Edinburgh every 15 minutes in about 50 minutes; Stirling, Oban, Fort William, Inverness)"
+    ],
+    "intercity_bus": "Scottish Citylink, Megabus, FlixBus and National Express from Buchanan Bus Station"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "GLA",
+      "mode": "bus",
+      "route": "First Bus 500 Glasgow Airport Express",
+      "to": "Bothwell Street (for Central Station), Queen Street Station, Buchanan Bus Station",
+      "minutes": 15,
+      "price": 2,
+      "currency": "GBP",
+      "notes": "Runs 24 hours, up to every 10 minutes from Stance 1. The airport single fell to GBP 2 on 7 September 2026 under the Transport Scotland fare cap (it used to cost about GBP 10); returns are no longer sold. Pay the driver by contactless or cash, or in the First Bus app. Allow 25 minutes in rush-hour traffic.",
+      "verification": "verified",
+      "sources": [
+        "https://www.firstbus.co.uk/greater-glasgow/routes-and-maps/glasgow-airport-express",
+        "https://www.firstbus.co.uk/greater-glasgow/news-and-service-updates/updates/changes-tickets-across-glasgow-and-surrounding"
+      ]
+    },
+    {
+      "from_iata": "GLA",
+      "mode": "taxi",
+      "route": "Black cab from the rank or pre-booked Uber/Bolt",
+      "to": "City centre / West End",
+      "minutes": 20,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Metered; only worth it for a group or with heavy bags now that the bus is GBP 2. There is no train or Subway to the airport.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "PIK",
+      "mode": "train",
+      "route": "ScotRail from Prestwick International Airport station",
+      "to": "Glasgow Central",
+      "minutes": 50,
+      "price": null,
+      "currency": "GBP",
+      "notes": "The station is joined to the terminal by a covered bridge; trains run about every 30 minutes by day. Ask at the ticket office about the discount for air passengers and show your booking. Check the last train before booking a late Ryanair arrival.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "EDI",
+      "mode": "coach",
+      "route": "Scottish Citylink AIR direct coach",
+      "to": "Buchanan Bus Station",
+      "minutes": 60,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Direct coaches run between Edinburgh Airport and Glasgow all day; book on the Citylink site or pay on board. The alternative is the tram to Edinburgh Park or Haymarket and a train to Queen Street.",
+      "verification": "knowledge",
+      "source": "https://www.citylink.co.uk/air"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The city centre is a walkable grid (with steep hills on its north side). The Subway, a single 15-station circle, links the centre to the West End in minutes; First Bus covers everywhere else, and suburban trains fan out from Central and Queen Street. Bus and Subway fares are separate.",
+    "tickets": [
+      {
+        "name": "Subway single (contactless or smartcard)",
+        "price": 1.8,
+        "currency": "GBP",
+        "notes": "Flat fare anywhere on the circle. Tap in and out at the gates with the same card or phone.",
+        "verification": "verified",
+        "source": "https://www.spt.co.uk/tickets/subway-tickets/"
+      },
+      {
+        "name": "Subway all-day cap",
+        "price": 3.4,
+        "currency": "GBP",
+        "notes": "Reached on your second ride of the day; the Monday to Sunday cap is GBP 15.50.",
+        "verification": "verified",
+        "source": "https://www.spt.co.uk/tickets/subway-tickets/"
+      },
+      {
+        "name": "First Bus single (any distance, including night buses and the airport)",
+        "price": 2,
+        "currency": "GBP",
+        "notes": "Capped at GBP 2 since 7 September 2026.",
+        "verification": "verified",
+        "source": "https://www.firstbus.co.uk/greater-glasgow/tickets/ps2-fare-cap"
+      },
+      {
+        "name": "First Bus daily cap, city zone (Tap On Tap Off)",
+        "price": 6.6,
+        "currency": "GBP",
+        "notes": "GBP 8.60 for the wider network zone. Tap the reader when you board and again as you get off.",
+        "verification": "verified",
+        "source": "https://www.firstbus.co.uk/greater-glasgow/tickets/tap-tap"
+      }
+    ],
+    "passes": [
+      "Subway caps and First Bus caps are separate systems; use one card or phone for each so they apply",
+      "One contactless card covers one traveller on the Subway",
+      "Under-22s living in Scotland get free bus travel with a National Entitlement Card (residents only)",
+      "16-25 Railcard for trains to Edinburgh, Stirling, Loch Lomond and the West Highland Line"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "First Bus",
+      "ScotRail",
+      "Traveline Scotland",
+      "Trainline",
+      "Uber",
+      "Glasgow Taxis"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW",
+      "Glasgow Taxis black cabs (hail, rank or app)"
+    ],
+    "bikes_scooters": "Docked city bike hire with pedal and e-bikes is run by nextbike under the OVO Bikes name; there is no legal e-scooter rental.",
+    "night_transport": "The Subway closes at 11:40pm Monday to Saturday and at 6:12pm on Sundays, so plan Sunday evenings around buses. First Bus runs weekend night buses on main routes for the same GBP 2, and the 500 to the airport runs all night. Last trains to Edinburgh leave around 11:30pm."
+  },
+  "neighborhoods": [
+    {
+      "name": "West End (Byres Road & Hillhead)",
+      "vibe": "University spires, Ashton Lane pubs, vintage shops, Kelvingrove and the Botanic Gardens",
+      "stay_here_if": "You want the student heart of the city on the Subway"
+    },
+    {
+      "name": "Finnieston",
+      "vibe": "The restaurant and cocktail strip on Argyle Street, beside the Hydro arena",
+      "stay_here_if": "You want food and gigs, halfway between the centre and the West End"
+    },
+    {
+      "name": "Merchant City",
+      "vibe": "Converted warehouses, cocktail bars, LGBTQ+ venues and courtyards east of George Square",
+      "stay_here_if": "You want to walk home from a night out"
+    },
+    {
+      "name": "City Centre",
+      "vibe": "Buchanan Street shopping, both rail stations, hostels and chain hotels",
+      "stay_here_if": "You want transport for day trips on the doorstep"
+    },
+    {
+      "name": "Southside (Shawlands & Strathbungo)",
+      "vibe": "Tenement streets, brunch cafes, Queen's Park and Pollok Country Park",
+      "stay_here_if": "You want local life and cheaper stays ten minutes away by train"
+    },
+    {
+      "name": "Dennistoun",
+      "vibe": "East End tenements with independent cafes, near the Necropolis and the Barras",
+      "stay_here_if": "You want budget and up-and-coming"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Kelvingrove Art Gallery and Museum",
+      "category": "museum",
+      "why": "Dalí's Christ of St John of the Cross, a Spitfire hanging over stuffed elephants, and the Glasgow Boys, in a red sandstone palace",
+      "price_note": "Free entry",
+      "booking": "none",
+      "student_tip": "Time your visit for the daily organ recital in the main hall, usually at 1pm",
+      "verification": "verified",
+      "source": "https://www.glasgowlife.org.uk/museums/venues/kelvingrove-art-gallery-and-museum"
+    },
+    {
+      "name": "Glasgow Cathedral & the Necropolis",
+      "category": "landmark",
+      "why": "Scotland's best-preserved medieval cathedral, with a Victorian hilltop cemetery behind it that doubles as a viewpoint",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "University of Glasgow & the Hunterian",
+      "category": "landmark",
+      "why": "Gothic cloisters that look like a film set, plus Scotland's oldest public museum",
+      "price_note": "Free; the Mackintosh House inside the Hunterian Art Gallery is ticketed",
+      "booking": "none"
+    },
+    {
+      "name": "Riverside Museum & the Tall Ship",
+      "category": "museum",
+      "why": "Zaha Hadid's transport museum with a recreated old Glasgow street, and a Clyde-built sailing ship moored outside",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "The Burrell Collection",
+      "category": "museum",
+      "why": "A shipping magnate's 9,000 objects, from Chinese ceramics to Degas, in a glass building in Pollok Country Park with Highland cattle outside",
+      "price_note": "Free entry",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://burrellcollection.com/visit/"
+    },
+    {
+      "name": "City Centre Mural Trail",
+      "category": "culture",
+      "why": "Building-sized street art, including the St Mungo robin mural on High Street",
+      "price_note": "Free; self-guided map online",
+      "booking": "none"
+    },
+    {
+      "name": "George Square, GoMA and the coned Duke",
+      "category": "landmark",
+      "why": "The civic heart of the city and the Duke of Wellington statue that locals keep crowning with a traffic cone",
+      "price_note": "Free; George Square itself is partly fenced off for rebuilding",
+      "booking": "none"
+    },
+    {
+      "name": "Botanic Gardens & Kibble Palace",
+      "category": "outdoors",
+      "why": "Victorian glasshouses at the top of Byres Road, with the Kelvin Walkway below",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Mackintosh's Glasgow",
+      "category": "culture",
+      "why": "Charles Rennie Mackintosh's tea rooms, the House for an Art Lover and the Lighthouse tower: Glasgow's answer to Gaudí",
+      "price_note": "Mackintosh at the Willow tea rooms are free to enter if you eat; exhibitions and houses are paid. The School of Art's Mackintosh Building is still a fire-damaged shell.",
+      "booking": "recommended"
+    },
+    {
+      "name": "The Barras market & Barrowland",
+      "category": "unique",
+      "why": "The East End's weekend flea market, under the neon sign of the city's most loved gig venue",
+      "price_note": "Free to browse; Saturdays and Sundays",
+      "booking": "none"
+    },
+    {
+      "name": "Tennent's Wellpark Brewery or Clydeside Distillery tour",
+      "category": "experience",
+      "why": "See where Scotland's lager is brewed, or taste single malt beside the Clyde",
+      "price_note": "Paid; over-18s for tastings",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "Every city-run museum is free: Kelvingrove, Riverside, the Burrell, GoMA, St Mungo Museum",
+    "The Necropolis at sunset",
+    "Kelvingrove's daily organ recital",
+    "Mural Trail walk through the centre",
+    "Kelvingrove Park, the Botanic Gardens and the Kelvin Walkway between them",
+    "University of Glasgow cloisters and quadrangles",
+    "A full circuit of the Subway takes 24 minutes for GBP 1.80"
+  ],
+  "student_discounts": [
+    "UNiDAYS, Student Beans and TOTUM for shops and chains",
+    "16-25 Railcard: a third off trains to Edinburgh, Stirling and the Highlands",
+    "Student tickets at the Glasgow Film Theatre, Citizens Theatre and Scottish Opera",
+    "First Bus sells discounted student and young person tickets in its app"
+  ],
+  "hidden_gems": [
+    "The Hidden Lane studios and tearoom in Finnieston",
+    "Britannia Panopticon, the world's oldest surviving music hall",
+    "Sharmanka Kinetic Theatre's mechanical sculpture shows",
+    "Free weekday tours of the marble City Chambers",
+    "The flagpole viewpoint in Queen's Park",
+    "Ashton Lane's cobbles and fairy lights",
+    "Highland cattle in Pollok Country Park"
+  ],
+  "day_trips": [
+    {
+      "name": "Loch Lomond (Balloch)",
+      "minutes": 50,
+      "mode": "train",
+      "why": "Lakeside walks and boat trips at the gateway to the Trossachs national park"
+    },
+    {
+      "name": "Edinburgh",
+      "minutes": 50,
+      "mode": "train",
+      "why": "Castle, Royal Mile and Arthur's Seat; trains every 15 minutes"
+    },
+    {
+      "name": "Stirling",
+      "minutes": 35,
+      "mode": "train",
+      "why": "Stirling Castle and the Wallace Monument"
+    },
+    {
+      "name": "Isle of Arran",
+      "minutes": 120,
+      "mode": "train + ferry",
+      "why": "'Scotland in miniature': hills, a castle, a distillery (check ferry status before you go)"
+    },
+    {
+      "name": "Glencoe",
+      "minutes": 150,
+      "mode": "coach",
+      "why": "The most dramatic glen in the Highlands (better with an overnight)"
+    },
+    {
+      "name": "Falkirk Wheel & the Kelpies",
+      "minutes": 45,
+      "mode": "train + bus",
+      "why": "A rotating boat lift and two 30-metre horse-head sculptures"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "edinburgh",
+    "inverness",
+    "isle-of-skye",
+    "belfast",
+    "dublin",
+    "london",
+    "york",
+    "manchester"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Haggis, neeps and tatties",
+      "Chicken tikka masala (Glasgow claims to have invented it)",
+      "A roll and square sausage for breakfast",
+      "Fish supper from a chippy (ask for salt and vinegar)",
+      "Scotch pie or macaroni pie",
+      "Irn-Bru",
+      "A pint of Tennent's",
+      "Single malt whisky",
+      "Deep-fried Mars bar (once)"
+    ],
+    "cheap_eats": [
+      "Paesano for cheap wood-fired pizza",
+      "Curry house lunch deals",
+      "Chippies and bakery rolls",
+      "Student cafes around Byres Road and Great Western Road",
+      "Supermarket meal deals"
+    ],
+    "coffee": [
+      "Papercup Coffee Company",
+      "Laboratorio Espresso",
+      "Gordon Street Coffee"
+    ],
+    "markets": [
+      "The Barras (Saturday and Sunday)",
+      "Partick Farmers' Market (alternate Saturdays)",
+      "Queen's Park Farmers' Market (alternate Saturdays)"
+    ],
+    "typical_prices": {
+      "coffee": 3.4,
+      "pint": 5.2,
+      "cheap_meal": 10,
+      "sit_down_meal": 22,
+      "currency": "GBP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Sauchiehall Street",
+        "vibe": "Student clubs, rock bars and late takeaways"
+      },
+      {
+        "name": "Merchant City",
+        "vibe": "Cocktail bars and the main LGBTQ+ venues"
+      },
+      {
+        "name": "West End (Ashton Lane & Byres Road)",
+        "vibe": "Student pubs, beer gardens and a cinema bar"
+      },
+      {
+        "name": "Finnieston",
+        "vibe": "Gin and cocktail bars; busy before Hydro gigs"
+      },
+      {
+        "name": "Trongate & the East End",
+        "vibe": "Old-school pubs and gig venues"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Sub Club",
+        "type": "club",
+        "note": "Basement house and techno club on Jamaica Street, running since 1987"
+      },
+      {
+        "name": "King Tut's Wah Wah Hut",
+        "type": "live music venue",
+        "note": "Small gig room where Oasis were signed; bands most nights"
+      },
+      {
+        "name": "Barrowland Ballroom",
+        "type": "music venue",
+        "note": "Sprung-floor East End ballroom that touring bands call their favourite UK venue"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs close around midnight; most clubs close at 3am, a few at 4am. Shops stop selling alcohol at 10pm.",
+    "dress_code_note": "Casual. Many pubs and clubs refuse anyone in football colours. Carry a passport if you look under 25.",
+    "student_nights": "Cheap student nights run most weeknights along Sauchiehall Street, and the university unions put on their own club nights."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Cannabis is a Class B drug across the UK; the maximum penalty for possession is 5 years in prison.",
+    "verification": "verified",
+    "source": "https://www.gov.uk/penalties-drug-possession-dealing"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in all public places in Glasgow under a council byelaw, parks included; holding an open container can bring a fine of up to GBP 500. The usual exception is Hogmanay night. Shops across Scotland sell alcohol only between 10am and 10pm.",
+    "verification": "knowledge",
+    "source": "https://www.mygov.scot/alcohol-public-place"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Celtic Connections folk and roots festival (14-31 January 2027)",
+      "Burns Night (25 January)"
+    ],
+    "Feb": [
+      "Glasgow Film Festival (late February into March)"
+    ],
+    "Mar": [
+      "Glasgow International Comedy Festival (10-28 March 2027)"
+    ],
+    "Jun": [
+      "TRNSMT music festival on Glasgow Green",
+      "West End Festival"
+    ],
+    "Jul": [
+      "Merchant City Festival",
+      "Glasgow Pride"
+    ],
+    "Aug": [
+      "World Pipe Band Championships on Glasgow Green"
+    ],
+    "Sep": [
+      "Glasgow Doors Open Days (free entry to buildings usually closed)"
+    ],
+    "Oct": [
+      "GlasGlow light trail in the Botanic Gardens (23 October to 1 November in 2026)",
+      "Great Scottish Run"
+    ],
+    "Dec": [
+      "Christmas markets and the Irn-Bru Carnival",
+      "Hogmanay (31 December)"
+    ]
+  },
+  "events_verification": "Celtic Connections and Comedy Festival 2027 dates and GlasGlow 2026 dates verified; others recurring (knowledge; confirm yearly dates)",
+  "events_sources": [
+    "https://www.visitglasgow.com/see-do/arts-entertainment/top-events-and-festivals",
+    "https://www.celticconnections.com/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Jan",
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Dark before 4pm in midwinter, cold and very wet; Celtic Connections in late January is the exception worth coming for"
+      }
+    ],
+    "weather_summary": "One of the UK's wettest cities: mild, cloudy and showery all year, with long light evenings in May to July."
+  },
+  "costs": {
+    "hostel_bed": [
+      18,
+      40
+    ],
+    "budget_hotel": [
+      60,
+      110
+    ],
+    "mid_hotel": [
+      110,
+      180
+    ],
+    "daily_budget": 47,
+    "currency": "GBP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "5% of the accommodation cost for every night of paid overnight stays from 25 January 2027, in hotels, hostels, B&Bs and self-catering alike; no levy applies to stays before that date.",
+      "verification": "verified",
+      "sources": [
+        "https://www.visitscotland.com/planning/travel-information/visitor-levy",
+        "https://news.stv.tv/west-central/councillors-give-go-ahead-for-tourist-tax-to-be-introduced-in-glasgow-in-2027"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "The centre and West End are safe and well used day and night; expect rowdy scenes at closing time and extra tension on Celtic v Rangers match days.",
+    "pickpocket_hotspots": [
+      "Buchanan Street and Argyle Street shops",
+      "Sauchiehall Street late at night",
+      "Central Station concourse",
+      "Subway and trains on match and concert days",
+      "Festival crowds on Glasgow Green"
+    ],
+    "scams": [
+      "Touts and online resellers with fake tickets for Hydro gigs and Celtic or Rangers matches",
+      "Unbooked cars offering rides at closing time: use black cabs or an app",
+      "Phone snatching from pub and cafe tables"
+    ],
+    "areas_caution_night": [
+      "Sauchiehall Street and around Central Station at closing time (drunken crowds)",
+      "Glasgow Green and the Clyde walkway after dark (poorly lit)"
+    ],
+    "emergency": "999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone everywhere. Scottish banknotes are normal here; spend them before you go back to England.",
+    "tap_water": "Excellent; soft water from Loch Katrine.",
+    "plug": "Type G",
+    "sim_esim": "See country rules.",
+    "closures": "The Subway shuts at 6:12pm on Sundays. No shop sells alcohol before 10am or after 10pm. The People's Palace and Winter Gardens are closed for refurbishment, and George Square is being rebuilt.",
+    "lgbtq": "Friendly; the scene is in the Merchant City, and Glasgow Pride marches each July.",
+    "accessibility": "Most Subway stations are stairs only, so wheelchair users rely on low-floor buses and trains. The streets north of Sauchiehall Street are steep."
+  },
+  "etiquette": [
+    "Never call a Scot English",
+    "Stay out of the Celtic v Rangers rivalry: do not wear green-and-white or blue football tops, and do not ask strangers which team they support",
+    "Glaswegians tease people they like; give some back",
+    "Buy your round in the pub and thank the bus driver as you get off",
+    "Scottish banknotes are legal UK currency, though sometimes refused in England"
+  ],
+  "rules_and_fines_2026": [
+    "Drinking alcohol in any public place, including parks, is banned by byelaw (fines of up to GBP 500)",
+    "Shops and supermarkets cannot sell alcohol before 10am or after 10pm anywhere in Scotland",
+    "Visitor levy of 5% on accommodation for stays from 25 January 2027",
+    "Subway: tap in and out with the same card; one contactless card per traveller",
+    "Privately owned e-scooters are illegal on public roads and pavements",
+    "UK ETA (GBP 20) required before boarding a flight to the UK"
+  ],
+  "whats_new_2026": [
+    "All First Bus single fares in Glasgow capped at GBP 2 since 7 September 2026, including the 500 Airport Express; return tickets were withdrawn",
+    "The Subway has accepted contactless cards and phones since March 2026, with a GBP 3.40 daily cap",
+    "Glasgow's 5% visitor levy starts for stays from 25 January 2027",
+    "Later Subway hours are approved for 2027 (to 11:30pm on Sundays and 12:30am on Fridays and Saturdays) once the new driverless trains are in place; until then Sunday service still ends at 6:12pm",
+    "Glasgow hosted the 2026 Commonwealth Games in July and August",
+    "The People's Palace is still closed for refurbishment"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "music",
+      "museums",
+      "nightlife",
+      "architecture",
+      "highlands-gateway",
+      "student-city"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Cheaper and less crowded than Edinburgh, 50 minutes away by train, and a better base in August when Edinburgh prices triple. Add 5% to lodging for stays from 25 January 2027. Avoid Sunday-evening plans that depend on the Subway."
+  },
+  "sources": [
+    {
+      "label": "First Bus: Glasgow Airport Express",
+      "url": "https://www.firstbus.co.uk/greater-glasgow/routes-and-maps/glasgow-airport-express",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "First Bus: Glasgow ticket changes from 7 September 2026",
+      "url": "https://www.firstbus.co.uk/greater-glasgow/news-and-service-updates/updates/changes-tickets-across-glasgow-and-surrounding",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "First Bus: GBP 2 fare cap",
+      "url": "https://www.firstbus.co.uk/greater-glasgow/tickets/ps2-fare-cap",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "First Bus: Tap On Tap Off caps",
+      "url": "https://www.firstbus.co.uk/greater-glasgow/tickets/tap-tap",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "SPT: Subway tickets",
+      "url": "https://www.spt.co.uk/tickets/subway-tickets/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "SPT: Subway hours",
+      "url": "https://www.spt.co.uk/travel-with-spt/subway/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "SPT: Subway goes contactless",
+      "url": "https://www.spt.co.uk/about-us/news/subway-goes-contactless/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "STV News: Subway opening hours to increase",
+      "url": "https://news.stv.tv/west-central/glasgow-subway-opening-hours-to-increase-after-plans-approved",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "VisitScotland: visitor levy by council",
+      "url": "https://www.visitscotland.com/planning/travel-information/visitor-levy",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "STV News: Glasgow visitor levy approved",
+      "url": "https://news.stv.tv/west-central/councillors-give-go-ahead-for-tourist-tax-to-be-introduced-in-glasgow-in-2027",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Glasgow Life: Kelvingrove",
+      "url": "https://www.glasgowlife.org.uk/museums/venues/kelvingrove-art-gallery-and-museum",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Glasgow Life: People's Palace closure",
+      "url": "https://www.glasgowlife.org.uk/museums/venues/peoples-palace",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "The Burrell Collection: visit",
+      "url": "https://burrellcollection.com/visit/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Visit Glasgow: top events and festivals",
+      "url": "https://www.visitglasgow.com/see-do/arts-entertainment/top-events-and-festivals",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Celtic Connections",
+      "url": "https://www.celticconnections.com/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "mygov.scot: drinking alcohol in public places",
+      "url": "https://www.mygov.scot/alcohol-public-place",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GOV.UK: drug possession penalties",
+      "url": "https://www.gov.uk/penalties-drug-possession-dealing",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Scottish Citylink: airport services",
+      "url": "https://www.citylink.co.uk/air",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Sub Club listings",
+      "url": "https://subclub.co.uk/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Tourist tax is written as the 5% levy that starts on 25 January 2027; before that date no levy applies. The cost estimate will add 5% to stays before that date too",
+      "Glasgow public drinking byelaw: fine amount (press reports say up to GBP 500) and the Hogmanay exception; the council page could not be opened",
+      "Scotland's 10am to 10pm off-sales hours (not sourced)",
+      "Glasgow Airport taxi fare",
+      "Prestwick train fare, timings and the air-passenger discount",
+      "Edinburgh Airport to Glasgow coach fare and frequency",
+      "Weekend night bus routes and times",
+      "OVO Bikes/nextbike hire scheme details",
+      "George Square rebuilding status and where the Christmas market is held",
+      "Kelvingrove organ recital time",
+      "TRNSMT, West End Festival, Pride, Pipe Band Championships and Doors Open dates for the study year",
+      "2026 Commonwealth Games dates (knowledge)",
+      "Mackintosh sites: which are open and prices",
+      "Cafe, market and cheap-eats names; King Tut's and Barrowland confirmed only by current listings on their sites",
+      "Safety section is general knowledge, not sourced"
+    ]
+  }
+}

@@ -1,0 +1,740 @@
+{
+  "id": "manchester",
+  "name": "Manchester",
+  "country_code": "GB",
+  "region": "Western Europe",
+  "lat": 53.4808,
+  "lng": -2.2426,
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English"
+  ],
+  "tagline": "The original industrial city turned music, football and student capital of northern England, with free museums and GBP 2 buses.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Manchester",
+      "Manchester Metropolitan University",
+      "University of Salford",
+      "Royal Northern College of Music"
+    ],
+    "note": "One of Europe's biggest student cities; most US students come on direct exchanges with the University of Manchester and live along the Oxford Road corridor or in Fallowfield."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MAN",
+        "name": "Manchester Airport (the main long-haul airport outside London)",
+        "km_to_center": 14
+      },
+      {
+        "iata": "LPL",
+        "name": "Liverpool John Lennon (extra budget flights)",
+        "km_to_center": 45
+      }
+    ],
+    "main_rail_stations": [
+      "Manchester Piccadilly (London Euston in about 2h10; the airport, Edinburgh, Birmingham)",
+      "Manchester Victoria (Leeds, York, Liverpool, Hebden Bridge)",
+      "Manchester Oxford Road (closest to the universities)"
+    ],
+    "intercity_bus": "National Express and FlixBus from Manchester Coach Station on Chorlton Street; some services use Shudehill Interchange"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MAN",
+      "mode": "train",
+      "route": "Northern or TransPennine Express from the airport station",
+      "to": "Manchester Piccadilly",
+      "minutes": 20,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Fastest: about every 10 minutes, with trains through most of the night. No official fare page could be opened; booking sites showed singles of about GBP 2 to 3.50 in November 2026, so buy on the day in an app and check the price. The station is a 5 to 15 minute covered walk from the terminals.",
+      "verification": "knowledge",
+      "source": "https://www.manchesterairport.co.uk/getting-to-and-from/by-train/"
+    },
+    {
+      "from_iata": "MAN",
+      "mode": "tram",
+      "route": "Metrolink Airport line",
+      "to": "St Peter's Square / Victoria",
+      "minutes": 55,
+      "price": 4.6,
+      "currency": "GBP",
+      "notes": "Every 12 minutes; slower than the train but drops you across the city centre. GBP 4.60 is the top four-zone single; tap in at the stop and tap out when you get off with the same card or phone, or you are charged the maximum fare. No overnight service.",
+      "verification": "verified",
+      "sources": [
+        "https://tfgm.com/tickets-and-passes/contactless/",
+        "https://www.manchesterairport.co.uk/getting-to-manchester/metrolink/"
+      ]
+    },
+    {
+      "from_iata": "MAN",
+      "mode": "bus",
+      "route": "Bee Network bus 43",
+      "to": "Piccadilly Gardens via Oxford Road and the universities",
+      "minutes": 60,
+      "price": 2,
+      "currency": "GBP",
+      "notes": "Cheapest, and runs 24 hours. Passes Fallowfield and the Oxford Road campuses, so it can beat the train for student housing. Tap a contactless card on boarding.",
+      "verification": "verified",
+      "sources": [
+        "https://www.manchesterairport.co.uk/getting-to-and-from/by-bus/",
+        "https://tfgm.com/tickets-and-passes/contactless/"
+      ]
+    },
+    {
+      "from_iata": "MAN",
+      "mode": "taxi",
+      "route": "Black cab from the rank or pre-booked Uber/Bolt",
+      "to": "City centre",
+      "minutes": 25,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Black cabs run on the meter; app cars pick up from marked zones in the car parks. Ignore anyone offering a ride inside the terminal.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "LPL",
+      "mode": "bus + train",
+      "route": "Bus to Liverpool South Parkway, then a train towards Manchester Oxford Road",
+      "to": "Manchester Oxford Road / Piccadilly",
+      "minutes": 80,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Only worth it for a much cheaper flight. Check the last train before booking a late arrival.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The centre is flat and walkable in 20 minutes end to end. Yellow Bee Network buses and Metrolink trams cover everything else, with one contactless system and daily caps. No metro.",
+    "tickets": [
+      {
+        "name": "Bus single (Hopper: unlimited buses for 1 hour)",
+        "price": 2,
+        "currency": "GBP",
+        "notes": "Frozen for 2026. Tap once on boarding; no tap out on buses.",
+        "verification": "verified",
+        "source": "https://tfgm.com/tickets-and-passes/contactless/"
+      },
+      {
+        "name": "Tram single, one zone (the city centre is zone 1)",
+        "price": 1.4,
+        "currency": "GBP",
+        "notes": "Up to GBP 4.60 for all four zones. Tap in and tap out.",
+        "verification": "verified",
+        "source": "https://tfgm.com/tickets-and-passes/contactless/"
+      },
+      {
+        "name": "Bus daily cap (contactless)",
+        "price": 5,
+        "currency": "GBP",
+        "notes": "Weekly cap GBP 20, counted Monday to Sunday.",
+        "verification": "verified",
+        "source": "https://tfgm.com/tickets-and-passes/contactless/"
+      },
+      {
+        "name": "Bus + tram daily cap, all zones (contactless)",
+        "price": 9.5,
+        "currency": "GBP",
+        "notes": "GBP 7.80 if your first tram tap is after 9:30am on a weekday or at a weekend; bus plus one tram zone is GBP 5.30 off-peak or GBP 6 anytime.",
+        "verification": "verified",
+        "source": "https://tfgm.com/tickets-and-passes/contactless/"
+      }
+    ],
+    "passes": [
+      "Use the same card or phone all day so the caps apply; switching between a card and the phone that holds it breaks the cap",
+      "Weekly contactless cap: GBP 20 bus only, GBP 41 bus plus all tram zones (Monday to Sunday)",
+      "Free Bus routes 1 and 2 loop the city centre between the stations at no charge",
+      "A 16-25 Railcard cuts a third off train day trips; staff will ask for your date of birth, not UK residency"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Bee Network (journey planner, live times, tickets)",
+      "Citymapper",
+      "Trainline",
+      "Uber",
+      "Bolt"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "black cabs (hail or rank)",
+      "local private-hire firms such as Street Cars (must be pre-booked)"
+    ],
+    "bikes_scooters": "Starling Bank Bikes, the Bee Network's docked pedal and e-bike hire, covers the centre, the university corridor, Salford and Trafford. Privately owned e-scooters are illegal on UK roads and pavements.",
+    "night_transport": "Trams stop around midnight, a little later on Fridays and Saturdays. Buses V1 and 36 run 24 hours every day and the 135 and 17 run all night Thursday to Saturday; the 43 to the airport runs around the clock. Night buses cost the same GBP 2."
+  },
+  "neighborhoods": [
+    {
+      "name": "Northern Quarter",
+      "vibe": "Record shops, street art, indie bars and gig venues in old warehouses",
+      "stay_here_if": "You want nightlife and character on the doorstep, near most hostels"
+    },
+    {
+      "name": "Ancoats",
+      "vibe": "Converted cotton mills, canals, the city's best independent restaurants and bakeries",
+      "stay_here_if": "You want food and a calmer base ten minutes' walk from the centre"
+    },
+    {
+      "name": "Castlefield & Deansgate",
+      "vibe": "Canal basins, Roman fort ruins, railway viaducts and mainstream bars",
+      "stay_here_if": "You want to be near the Science and Industry Museum and the big club strips"
+    },
+    {
+      "name": "Oxford Road corridor",
+      "vibe": "Two universities, museums, cheap food and the busiest bus route in the city",
+      "stay_here_if": "You are visiting friends on exchange or want student prices"
+    },
+    {
+      "name": "Fallowfield & Withington",
+      "vibe": "Student houses, takeaways and house parties 4 km south of the centre",
+      "stay_here_if": "You are staying with students; buses run all day and most of the night"
+    },
+    {
+      "name": "Chorlton & Didsbury",
+      "vibe": "Leafy suburbs with cafes, delis and beer shops on the tram",
+      "stay_here_if": "You want a quiet, local stay and do not mind a 20-minute tram"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Science and Industry Museum",
+      "category": "museum",
+      "why": "Built around the 1830 terminus of the world's first inter-city passenger railway; working mill engines in the restored Power Hall",
+      "price_note": "Free; book a free timed ticket online. Some special exhibitions charge. Open daily 10am to 5pm.",
+      "booking": "recommended",
+      "verification": "verified",
+      "source": "https://www.scienceandindustrymuseum.org.uk/visit"
+    },
+    {
+      "name": "John Rylands Library",
+      "category": "landmark",
+      "why": "A Victorian neo-Gothic library on Deansgate that looks like a cathedral; rare books and one of the oldest New Testament fragments",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Twenty minutes is enough; go at opening before tour groups fill the reading room"
+    },
+    {
+      "name": "Manchester Museum",
+      "category": "museum",
+      "why": "University museum with dinosaurs, Egyptology, a vivarium of rare frogs and newer South Asia and Chinese culture galleries",
+      "price_note": "Free; closed some weekdays, so check hours",
+      "booking": "none"
+    },
+    {
+      "name": "Northern Quarter & Afflecks",
+      "category": "neighborhood",
+      "why": "Murals, vinyl shops and a four-floor indie market in a former department store",
+      "price_note": "Free to wander",
+      "booking": "none"
+    },
+    {
+      "name": "National Football Museum",
+      "category": "sports",
+      "why": "The oldest surviving FA Cup, the original Laws of the Game and penalty shoot-out games",
+      "price_note": "GBP 16 online or GBP 18 at the door; students GBP 14 or GBP 16. The ticket is valid for 12 months. Free for City of Manchester residents.",
+      "booking": "recommended",
+      "student_tip": "Bring student ID for the concession price; book by midnight the day before for the online rate",
+      "verification": "verified",
+      "source": "https://nationalfootballmuseum.com/visit-us/"
+    },
+    {
+      "name": "Old Trafford or Etihad Stadium tour",
+      "category": "sports",
+      "why": "Walk the tunnel at Manchester United or Manchester City",
+      "price_note": "Paid; tours do not run on match days. Match tickets are sold to club members first.",
+      "booking": "required",
+      "student_tip": "Buy match tickets only from the clubs; touts outside the grounds often sell fakes"
+    },
+    {
+      "name": "Castlefield canals and viaduct",
+      "category": "neighborhood",
+      "why": "Where the Industrial Revolution's canals and railways meet, with a rebuilt Roman fort gate and a garden on a disused viaduct",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Whitworth & Manchester Art Gallery",
+      "category": "museum",
+      "why": "Two free galleries: Pre-Raphaelites in the centre, textiles and modern art in a park pavilion by the university",
+      "price_note": "Free; each closes one or two days a week",
+      "booking": "none"
+    },
+    {
+      "name": "People's History Museum",
+      "category": "history",
+      "why": "The story of British democracy, protest and trade unions, in the city of Peterloo and the suffragettes",
+      "price_note": "Free; donation suggested",
+      "booking": "none"
+    },
+    {
+      "name": "Chetham's Library",
+      "category": "history",
+      "why": "The oldest public library in the English-speaking world (1653), with the desk where Marx and Engels worked",
+      "price_note": "Paid guided tour only",
+      "booking": "required"
+    },
+    {
+      "name": "Salford Quays: IWM North & The Lowry",
+      "category": "culture",
+      "why": "Daniel Libeskind's war museum and an arts centre with L.S. Lowry's paintings, on the old docks by MediaCity",
+      "price_note": "Both free to enter; 15 minutes by tram",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Almost every major museum and gallery is free: Science and Industry, Manchester Museum, the Whitworth, Manchester Art Gallery, People's History Museum, IWM North",
+    "Free Bus routes 1 and 2 around the city centre",
+    "Northern Quarter street art and the mosaics on Afflecks",
+    "Canal walk from Castlefield to Ancoats along the Rochdale Canal (daylight)",
+    "Manchester Central Library's domed reading room",
+    "Heaton Park, one of Europe's largest city parks, by tram",
+    "A full day on buses is capped at GBP 5"
+  ],
+  "student_discounts": [
+    "UNiDAYS, Student Beans and TOTUM for shops and restaurant chains",
+    "National Football Museum student concession (GBP 14 online)",
+    "16-25 Railcard: one-third off trains to Liverpool, York, the Peak District and the Lakes",
+    "Student tickets at HOME cinema and theatre, the Royal Exchange and the Hallé orchestra"
+  ],
+  "hidden_gems": [
+    "Victoria Baths, an Edwardian swimming palace open on set days",
+    "Elizabeth Gaskell's House",
+    "The Portico Library above a pub on Mosley Street",
+    "Alan Turing memorial in Sackville Gardens",
+    "Fletcher Moss Botanical Garden in Didsbury",
+    "Mackie Mayor, a food hall in a restored 1858 market building"
+  ],
+  "day_trips": [
+    {
+      "name": "Peak District (Edale)",
+      "minutes": 45,
+      "mode": "train",
+      "why": "Step off the train onto the Kinder Scout and Mam Tor trails; bring waterproofs"
+    },
+    {
+      "name": "Liverpool",
+      "minutes": 40,
+      "mode": "train",
+      "why": "Beatles, docks and free museums"
+    },
+    {
+      "name": "Chester",
+      "minutes": 65,
+      "mode": "train",
+      "why": "Roman walls and half-timbered shopping rows"
+    },
+    {
+      "name": "York",
+      "minutes": 85,
+      "mode": "train",
+      "why": "Minster, medieval walls and the Shambles"
+    },
+    {
+      "name": "Hebden Bridge",
+      "minutes": 35,
+      "mode": "train",
+      "why": "Pennine mill town with independent shops and valley walks"
+    },
+    {
+      "name": "Lake District (Windermere)",
+      "minutes": 110,
+      "mode": "train via Oxenholme",
+      "why": "England's biggest lake and easy fell walks (better as a weekend)"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "liverpool",
+    "york",
+    "edinburgh",
+    "glasgow",
+    "london",
+    "dublin",
+    "belfast",
+    "amsterdam"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Curry on the Curry Mile in Rusholme",
+      "'Rice and three' from a Northern Quarter curry cafe",
+      "Meat and potato pie with gravy",
+      "Lancashire hotpot",
+      "Eccles cake",
+      "Manchester tart",
+      "Vimto (invented here in 1908)",
+      "Local craft beer (Cloudwater, Marble, Track)"
+    ],
+    "cheap_eats": [
+      "Rice-and-three curry cafes such as This & That",
+      "Arndale Market food stalls",
+      "Curry Mile shawarma and kebab shops",
+      "Chinatown bakeries and noodle bars",
+      "Supermarket meal deals"
+    ],
+    "coffee": [
+      "Pot Kettle Black",
+      "Takk",
+      "Ancoats Coffee Co.",
+      "Federal"
+    ],
+    "markets": [
+      "Arndale Market (daily, indoors)",
+      "Altrincham Market and Market House (by tram)",
+      "Levenshulme Market (Saturdays, March to December)",
+      "Mackie Mayor food hall"
+    ],
+    "typical_prices": {
+      "coffee": 3.5,
+      "pint": 5.5,
+      "cheap_meal": 10,
+      "sit_down_meal": 23,
+      "currency": "GBP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Northern Quarter",
+        "vibe": "Indie bars, basement gigs and late cafes"
+      },
+      {
+        "name": "Gay Village (Canal Street)",
+        "vibe": "LGBTQ+ bars and clubs along the canal; busy every night"
+      },
+      {
+        "name": "Deansgate Locks & Peter Street",
+        "vibe": "Mainstream clubs and cocktail bars; dressier"
+      },
+      {
+        "name": "Oxford Road & Fallowfield",
+        "vibe": "Student pubs, union gigs and cheap midweek nights"
+      },
+      {
+        "name": "Ancoats",
+        "vibe": "Taprooms and wine bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "The Warehouse Project",
+        "type": "club series",
+        "note": "Huge seasonal dance-music nights at Depot Mayfield, roughly September to New Year's Day; tickets sell out weeks ahead"
+      },
+      {
+        "name": "Band on the Wall",
+        "type": "live music venue",
+        "note": "Northern Quarter institution for jazz, soul, global and indie gigs"
+      },
+      {
+        "name": "Night & Day Café",
+        "type": "live music bar",
+        "note": "Oldham Street venue where many Manchester bands played early shows"
+      },
+      {
+        "name": "Albert Hall",
+        "type": "music venue",
+        "note": "Gigs and club nights in a restored Wesleyan chapel"
+      }
+    ],
+    "venues_note": "Venues open and close often; verify each before display.",
+    "typical_hours": "Pubs close around 11pm to midnight; bars run to 2-3am and clubs to 4am.",
+    "dress_code_note": "Casual in the Northern Quarter and student bars; some Deansgate clubs refuse sportswear. Doors ask for photo ID if you look under 25, and a passport is the safest thing to carry.",
+    "student_nights": "Around 100,000 students: cheap club nights run Monday to Thursday, and the Students' Union's Academy venues host gigs most nights."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Class B: police can give a warning or an on-the-spot fine of up to GBP 90 for possession, and the maximum penalty is 5 years in prison.",
+    "verification": "verified",
+    "source": "https://www.gov.uk/penalties-drug-possession-dealing"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Banned in public places across the city centre under a Public Spaces Protection Order: police or council officers can make you hand over the drink, and refusing risks a GBP 100 fixed penalty (up to GBP 1,000 in court). Licensed terraces and events are exempt.",
+    "verification": "verified",
+    "sources": [
+      "https://www.manchester.gov.uk/community-safety-and-asb/manchester-city-council-city-centre-public-spaces-protection-order-2026/what-happens-if-you-dont-comply-with-this-order",
+      "https://www.gov.uk/alcohol-young-people-law"
+    ]
+  },
+  "events_by_month": {
+    "Feb": [
+      "Chinese New Year dragon parade in Chinatown"
+    ],
+    "Apr": [
+      "Manchester Marathon"
+    ],
+    "May": [
+      "Manchester Jazz Festival",
+      "Great Manchester Run"
+    ],
+    "Jun": [
+      "Parklife festival at Heaton Park (20-21 June in 2026; 2027 dates not confirmed)"
+    ],
+    "Jul": [
+      "Manchester International Festival (every two years; next in July 2027)"
+    ],
+    "Aug": [
+      "Manchester Village Pride over the August bank holiday weekend",
+      "Caribbean Carnival of Manchester"
+    ],
+    "Sep": [
+      "Freshers' weeks",
+      "The Warehouse Project season opens"
+    ],
+    "Oct": [
+      "Manchester Literature Festival"
+    ],
+    "Nov": [
+      "Christmas Markets open (6 November to 22 December 2026)"
+    ],
+    "Dec": [
+      "Christmas Markets; Albert Square and Cathedral Gardens trade until 3 January 2027",
+      "Warehouse Project New Year's Eve and New Year's Day"
+    ]
+  },
+  "events_verification": "Christmas Markets 2026 dates verified; others recurring (knowledge; confirm yearly dates)",
+  "events_sources": [
+    "https://www.visitmanchester.com/whats-on/whats-on-this-christmas-in-manchester/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Aug",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Short days, cold and frequent rain; fine for museums, gigs and football"
+      },
+      {
+        "month": "Dec",
+        "why": "Christmas Markets weekends fill hotels and push prices up; come midweek"
+      }
+    ],
+    "weather_summary": "Mild, grey and often drizzly all year; summers rarely hot. Pack a rain jacket in every season."
+  },
+  "costs": {
+    "hostel_bed": [
+      18,
+      45
+    ],
+    "budget_hotel": [
+      60,
+      110
+    ],
+    "mid_hotel": [
+      110,
+      180
+    ],
+    "daily_budget": 50,
+    "currency": "GBP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "GBP 1 per night per room or unit (plus VAT where applicable), added to the bill as the City Visitor Charge by most paid accommodation in the Manchester Accommodation BID zone since April 2023.",
+      "verification": "verified",
+      "sources": [
+        "https://manchesterabid.com/",
+        "https://www.visitmanchester.com/visitor-information/manchester-accommodation-business-improvement-district"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe and used to students; the main risks are phone theft and trouble around closing time.",
+    "pickpocket_hotspots": [
+      "Piccadilly Gardens",
+      "Market Street and the Arndale",
+      "Christmas Markets crowds",
+      "Trams and stops on match days and concert nights",
+      "Club queues and dance floors (phones)"
+    ],
+    "scams": [
+      "Unbooked cars touting for fares outside clubs and stations: only use black cabs or a ride you booked in an app",
+      "Fake or overpriced match and gig tickets from touts and social media sellers",
+      "Phone snatching from hands and tables in the centre"
+    ],
+    "areas_caution_night": [
+      "Piccadilly Gardens late at night",
+      "Canal towpaths after dark, especially after drinking"
+    ],
+    "emergency": "999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card or phone everywhere, including buses and trams. A few market stalls and takeaways prefer cash.",
+    "tap_water": "Safe and soft; refill anywhere.",
+    "plug": "Type G",
+    "sim_esim": "See country rules.",
+    "closures": "Big shops open about six hours on Sundays. Several museums close one or two weekdays, often Monday or Tuesday. National Football Museum and Science and Industry Museum close 24-26 December and 1 January.",
+    "lgbtq": "Very LGBTQ+ friendly; the Gay Village around Canal Street is one of the UK's best-known queer districts and hosts Pride every August.",
+    "accessibility": "Flat city centre. Every Metrolink tram and stop is step-free and buses are low-floor; some older pubs and basement venues have stairs only."
+  },
+  "etiquette": [
+    "Queue for buses and bars, and say thanks to the bus driver when you get off",
+    "Football is tribal: do not wear a rival shirt into a United or City pub on match day",
+    "Strangers chat here; a 'you alright?' is a greeting, not a question"
+  ],
+  "rules_and_fines_2026": [
+    "Trams: travelling without tapping in costs up to GBP 120 (GBP 60 if charged to your card on inspection); forgetting to tap out is charged the GBP 4.60 maximum fare",
+    "No drinking alcohol in public places in the city centre: GBP 100 fixed penalty if you refuse to stop or hand it over",
+    "City Visitor Charge of GBP 1 per room per night at city-centre hotels and serviced apartments",
+    "Privately owned e-scooters cannot be ridden on public roads or pavements anywhere in the UK",
+    "UK ETA (GBP 20) required before boarding a flight to the UK"
+  ],
+  "whats_new_2026": [
+    "All Bee Network bus and tram fares frozen through 2026, including the GBP 2 single",
+    "More all-night buses: the 135 and 17 now run through the night Thursday to Saturday alongside the daily 24-hour V1 and 36",
+    "The Glossop and Stalybridge rail lines are due to join the Bee Network on 13 December 2026 with tap-in, tap-out fares at 17 stations; the airport line follows later",
+    "City centre public drinking order renewed for 2026",
+    "The UK government confirmed in September 2026 that mayors in England will get powers to add an overnight visitor levy; Greater Manchester has backed the idea, but no rate or start date is set"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "music",
+      "football",
+      "nightlife",
+      "museums",
+      "student-city",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Dec"
+    ],
+    "notes": "Cheap to enjoy once there (free museums, capped transport); hotel prices spike on big football and concert weekends and during the Christmas Markets. Good base for Liverpool, York and the Peak District."
+  },
+  "sources": [
+    {
+      "label": "TfGM Bee Network contactless fares and caps",
+      "url": "https://tfgm.com/tickets-and-passes/contactless/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "TfGM 24-hour night bus pilot",
+      "url": "https://tfgm.com/ways-to-travel/bus/night-buses",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "TfGM Free Bus",
+      "url": "https://tfgm.com/ways-to-travel/bus/free-bus",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Manchester Airport: by train",
+      "url": "https://www.manchesterairport.co.uk/getting-to-and-from/by-train/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Manchester Airport: by bus",
+      "url": "https://www.manchesterairport.co.uk/getting-to-and-from/by-bus/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Manchester Airport: Metrolink",
+      "url": "https://www.manchesterairport.co.uk/getting-to-manchester/metrolink/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Manchester Accommodation BID: City Visitor Charge",
+      "url": "https://manchesterabid.com/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Visit Manchester: Accommodation BID",
+      "url": "https://www.visitmanchester.com/visitor-information/manchester-accommodation-business-improvement-district",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "National Football Museum admission",
+      "url": "https://nationalfootballmuseum.com/visit-us/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Science and Industry Museum: visit",
+      "url": "https://www.scienceandindustrymuseum.org.uk/visit",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Manchester City Council: city centre PSPO penalties",
+      "url": "https://www.manchester.gov.uk/community-safety-and-asb/manchester-city-council-city-centre-public-spaces-protection-order-2026/what-happens-if-you-dont-comply-with-this-order",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GOV.UK: drug possession penalties",
+      "url": "https://www.gov.uk/penalties-drug-possession-dealing",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GOV.UK: alcohol and young people",
+      "url": "https://www.gov.uk/alcohol-young-people-law",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Visit Manchester: Christmas 2026",
+      "url": "https://www.visitmanchester.com/whats-on/whats-on-this-christmas-in-manchester/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "The Manc: Bee Network fares frozen for 2026",
+      "url": "https://themanc.com/news/tfgm-and-andy-burnham-confirm-all-bee-network-fares-will-be-frozen-for-2026/amp",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Railway-News: first rail lines join the Bee Network",
+      "url": "https://railway-news.com/first-rail-lines-to-join-greater-manchesters-bee-network-in-december-2026/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "ICAEW: government confirms visitor levy powers",
+      "url": "https://www.icaew.com/insights/tax-news/2026/sep-2026/government-confirms-new-tourist-levy",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "The Warehouse Project",
+      "url": "https://www.thewarehouseproject.com/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Band on the Wall listings",
+      "url": "https://bandonthewall.org/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GOV.UK: overnight visitor levy for mayors",
+      "url": "https://www.gov.uk/government/news/levy-on-overnight-trips-will-help-mayors-invest-in-local-growth",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Airport train fare to Piccadilly (operator pages blocked; booking sites showed about GBP 2 to 3.50)",
+      "Taxi and Uber fares from the airport",
+      "Liverpool airport to Manchester route and price",
+      "City Visitor Charge is per room, not per person; the cost estimate treats it as GBP 1 per person",
+      "Whether the 13 December 2026 Bee Network rail launch happened on schedule",
+      "Parklife and Manchester Village Pride dates for 2027",
+      "Old Trafford, Etihad and Chetham's Library tour prices",
+      "Venue, cafe and cheap-eats names; Albert Hall listings were not checked in detail",
+      "Starling Bank Bikes coverage and prices",
+      "Safety section is general knowledge, not sourced",
+      "City centre drinking order: council page is titled 2026 but still shows the 2023 text; confirm the renewed order's wording"
+    ]
+  }
+}

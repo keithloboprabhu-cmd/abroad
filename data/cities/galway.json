@@ -1,0 +1,626 @@
+{
+  "id": "galway",
+  "name": "Galway",
+  "country_code": "IE",
+  "region": "Western Europe",
+  "lat": 53.2707,
+  "lng": -9.0568,
+  "timezone": "Europe/Dublin",
+  "currency": "EUR",
+  "languages": [
+    "English",
+    "Irish"
+  ],
+  "tagline": "A small, musical student city on the Atlantic; the base for the Cliffs of Moher, Connemara and the Aran Islands.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Galway",
+      "Atlantic Technological University (ATU Galway)",
+      "US program providers that place students at the University of Galway (for example IFSA, Arcadia, API)"
+    ],
+    "note": "About one in five people here is a student, so the city runs on the academic calendar. Popular with US students who want a smaller, more traditional Ireland than Dublin."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SNN",
+        "name": "Shannon (nearest; transatlantic flights with US preclearance, some Ryanair)",
+        "km_to_center": 85
+      },
+      {
+        "iata": "DUB",
+        "name": "Dublin (most flights; direct coaches to Galway)",
+        "km_to_center": 215
+      },
+      {
+        "iata": "NOC",
+        "name": "Ireland West Airport Knock (small; Ryanair and UK flights)",
+        "km_to_center": 90
+      }
+    ],
+    "main_rail_stations": [
+      "Galway Ceannt (beside Eyre Square; trains to Dublin Heuston in about 2 hours 30 minutes, and to Limerick)"
+    ],
+    "intercity_bus": "Galway Coach Station (Citylink, including the former GoBus routes) and the Bus Éireann station at Ceannt; both are two minutes from Eyre Square. Galway has no commercial airport of its own."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SNN",
+      "mode": "coach",
+      "route": "Bus Éireann / Expressway route 51 (via Ennis and Gort)",
+      "to": "Galway Bus Station (Ceannt, Eyre Square)",
+      "minutes": 110,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Roughly hourly; 1 hour 40 to 1 hour 50 minutes. A timetable aggregator shows the first bus at about 7:55am and the last at about 8:55pm, so a late arrival means a hotel or a costly taxi. Booking sites list about EUR 11-19, but the operator's fare could not be confirmed. Citylink adds 16 direct Shannon Airport services a day on its Galway-Limerick-Cork route from March 2027.",
+      "verification": "verified",
+      "sources": [
+        "https://www.checkmybus.com/shannon-airport/galway",
+        "https://buseireann.ie/routes-and-timetables/51",
+        "https://www.irishexaminer.com/business/companies/arid-41934861.html"
+      ]
+    },
+    {
+      "from_iata": "DUB",
+      "mode": "coach",
+      "route": "Citylink 761 (via Dublin city) or the non-stop 760 airport service",
+      "to": "Galway Coach Station",
+      "minutes": 165,
+      "price": 20,
+      "currency": "EUR",
+      "notes": "Direct from the airport coach park, about every 30-60 minutes, 2 hours 30 minutes to 3 hours. The price is a rough guide: booking sites show about EUR 19-25 one way and it varies by date, so book online ahead; the operator's fare page could not be opened. The train is slower from the airport (coach to Heuston station, then 2 hours 30 minutes by rail).",
+      "verification": "knowledge",
+      "sources": [
+        "https://www.rome2rio.com/s/Dublin-Airport-Terminal-1/Galway",
+        "https://www.giaf.ie/info/galway/galway-ireland-2"
+      ]
+    },
+    {
+      "from_iata": "NOC",
+      "mode": "coach",
+      "route": "Bus Éireann / Expressway route 64 (Derry-Sligo-Galway)",
+      "to": "Galway Bus Station",
+      "minutes": 100,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Only a few departures a day, and not timed to every flight; check the timetable before booking a Knock flight.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The center is tiny: Eyre Square to the Spanish Arch is a 10-minute walk. Bus Éireann city routes (401-409) reach Salthill, the university and the suburbs. No trams or metro.",
+    "tickets": [
+      {
+        "name": "City bus single with a Leap card",
+        "price": 1.35,
+        "currency": "EUR",
+        "notes": "EUR 0.65 on a Young Adult or Student Leap card. Longer cross-city trips cost a little more, and the same official page also quotes EUR 1.50 in one paragraph, so check the reader. Cash costs more and needs exact coins. A single flat city fare replaces the two fare zones in 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://transportforireland.ie/fares/bus-fares",
+          "https://www.nationaltransport.ie/wp-content/uploads/2026/09/NTA-FARES-DETERMINATION-2026.pdf"
+        ]
+      }
+    ],
+    "passes": [
+      "Leap card pay-as-you-go is the cheapest option for visitors; there is no daily cap in Galway yet",
+      "Young Adult (19-25) or Student Leap card: 50% off",
+      "24-hour and 7-day city tickets in the TFI Go app"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "TFI Live (journey planner and real-time departures)",
+      "TFI Go (mobile bus tickets)",
+      "TFI Leap Top-Up",
+      "Irish Rail",
+      "FREENOW"
+    ],
+    "rideshare": [
+      "FREENOW (licensed taxis)",
+      "Local taxi firms by phone or at the Eyre Square rank"
+    ],
+    "bikes_scooters": "TFI Bikes station-based bike share in the center; rental shops for the Salthill promenade and the greenways. No shared e-scooters.",
+    "night_transport": "City buses finish at about 11:30pm. After that it is walking or a taxi, and taxis are scarce at closing time on weekends and during festivals."
+  },
+  "neighborhoods": [
+    {
+      "name": "Latin Quarter (Quay Street, High Street)",
+      "vibe": "Medieval lanes, buskers, pubs and restaurants; loud until late",
+      "stay_here_if": "You want to be in the middle of the music"
+    },
+    {
+      "name": "Eyre Square",
+      "vibe": "Transport hub with most of the hostels and chain hotels",
+      "stay_here_if": "You are arriving by coach or train and leaving early for day tours"
+    },
+    {
+      "name": "The West End (Dominick Street, Sea Road)",
+      "vibe": "Across the river: local pubs, the best restaurants, fewer tourists",
+      "stay_here_if": "You want the local side of Galway five minutes from the center"
+    },
+    {
+      "name": "Salthill",
+      "vibe": "Seaside suburb with a 2 km promenade, guesthouses and sea swimming",
+      "stay_here_if": "You want the ocean and cheaper rooms; 30 minutes on foot or bus 401"
+    },
+    {
+      "name": "Woodquay and the university side",
+      "vibe": "Quiet streets by the river and the cathedral, student houses",
+      "stay_here_if": "You are visiting friends at the university or want a quieter night"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Latin Quarter and Quay Street",
+      "category": "neighborhood",
+      "why": "Street musicians, bright shopfronts and traditional music pubs in the medieval core",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Spanish Arch and the Long Walk",
+      "category": "landmark",
+      "why": "A fragment of the 1584 city wall where the River Corrib meets the sea; the classic row of colored houses",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Salthill Promenade and Blackrock diving tower",
+      "category": "outdoors",
+      "why": "Walk the prom, 'kick the wall' at the end like a local and jump into Galway Bay",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Locals swim all year; the water is cold even in August"
+    },
+    {
+      "name": "Traditional music session",
+      "category": "culture",
+      "why": "Galway is the best city in Ireland for live trad; sessions run nightly",
+      "price_note": "Free; buy a drink",
+      "booking": "none",
+      "student_tip": "Early evening sessions (5-7pm) are easier to get a seat at"
+    },
+    {
+      "name": "Cliffs of Moher",
+      "category": "outdoors",
+      "why": "Sea cliffs up to 214 m high; the most visited natural site in Ireland",
+      "price_note": "Gate price in 2026: EUR 15 adult, EUR 12 student. Cheaper online, most of all before 11am and after 4pm (2027 online rates: EUR 9-14 adult, EUR 7-11 student). Day tours from Galway usually include entry.",
+      "booking": "recommended",
+      "student_tip": "Compare a day tour (transport, the Burren and entry in one price) with the public bus plus a ticket",
+      "verification": "verified",
+      "source": "https://www.cliffsofmoher.ie/book-online/"
+    },
+    {
+      "name": "Aran Islands (Inis Mór and Dún Aonghasa)",
+      "category": "outdoors",
+      "why": "Irish-speaking island of stone walls, with a prehistoric fort on a 100 m cliff edge",
+      "price_note": "Return ferry from Rossaveel: EUR 34 adult, EUR 29 student with ID, plus the shuttle bus from Galway. Bike hire on the island is extra.",
+      "booking": "recommended",
+      "student_tip": "Rent a bike at the pier; the fort is a 7 km ride each way",
+      "verification": "verified",
+      "source": "https://www.aranislandferries.com/rossaveel-ferry"
+    },
+    {
+      "name": "Connemara and Kylemore Abbey",
+      "category": "outdoors",
+      "why": "Bog, mountains and lakes west of the city; a Victorian abbey on a lake",
+      "price_note": "Scenery is free; the abbey is paid. Easiest by day tour.",
+      "booking": "recommended"
+    },
+    {
+      "name": "Galway Cathedral",
+      "category": "landmark",
+      "why": "Huge 1965 stone cathedral by the Salmon Weir, with mosaics and a green dome",
+      "price_note": "Free; donation suggested",
+      "booking": "none"
+    },
+    {
+      "name": "Galway City Museum",
+      "category": "museum",
+      "why": "The city's story, a full-size Galway hooker sailing boat and a view over the Spanish Arch",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Galway Market",
+      "category": "food",
+      "why": "Weekend food and craft stalls in the lane beside St Nicholas' medieval church",
+      "price_note": "Free entry; Saturdays are the main day",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Buskers on Shop Street and Quay Street all day",
+    "Walk the Salthill prom and swim at Blackrock",
+    "Free trad sessions every night (buy one drink)",
+    "River walk from the Spanish Arch past the cathedral to the university quadrangle",
+    "Galway City Museum and Galway Cathedral",
+    "Sunset from the Claddagh quay or Nimmo's Pier"
+  ],
+  "student_discounts": [
+    "Young Adult (19-25) or Student Leap card: half-price city buses",
+    "Student fares on Aran Islands ferries and at the Cliffs of Moher (bring ID)",
+    "Day-tour companies at the coach station have student prices; ask before booking",
+    "Many pubs, restaurants and barbers near the university run student deals in term time"
+  ],
+  "hidden_gems": [
+    "The Claddagh and Nimmo's Pier, with swans and a view back to the Long Walk",
+    "University of Galway's 1849 Quadrangle",
+    "St Nicholas' Collegiate Church, a medieval church still in use",
+    "Menlo Castle ruin, a riverside walk or cycle north of the university",
+    "Barna Woods and Silverstrand beach, a short bus ride west",
+    "Kirwan's Lane, the best-preserved medieval lane"
+  ],
+  "day_trips": [
+    {
+      "name": "Cliffs of Moher and the Burren",
+      "minutes": 120,
+      "mode": "day tour or Bus Éireann 350",
+      "why": "The cliffs, limestone moonscape and Doolin village"
+    },
+    {
+      "name": "Aran Islands (Inis Mór)",
+      "minutes": 100,
+      "mode": "shuttle bus to Rossaveel + 40-minute ferry",
+      "why": "Cycle to the cliff fort of Dún Aonghasa"
+    },
+    {
+      "name": "Connemara and Kylemore Abbey",
+      "minutes": 90,
+      "mode": "day tour",
+      "why": "Mountains, lakes, Killary fjord"
+    },
+    {
+      "name": "Clifden and the Sky Road",
+      "minutes": 90,
+      "mode": "Citylink coach",
+      "why": "Small Connemara town with a coastal loop to walk or cycle"
+    },
+    {
+      "name": "Kinvara and Dunguaire Castle",
+      "minutes": 40,
+      "mode": "bus",
+      "why": "Harbor village and a tower-house castle on Galway Bay"
+    },
+    {
+      "name": "Cong",
+      "minutes": 60,
+      "mode": "bus or tour",
+      "why": "Ruined abbey, forest walks and Ashford Castle grounds"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "dublin",
+    "cork",
+    "belfast",
+    "london",
+    "edinburgh",
+    "liverpool"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Galway Bay oysters (native oysters are in season September-April)",
+      "Seafood chowder with brown bread",
+      "Fish and chips",
+      "Connemara lamb",
+      "Boxty (potato pancake)",
+      "A slow pint in a snug by a turf fire"
+    ],
+    "cheap_eats": [
+      "Fish and chips from a traditional chipper on Quay Street",
+      "Saturday market stalls (crepes, curries, doughnuts)",
+      "Deli-counter rolls from a Centra or Spar",
+      "Student lunch deals around the university and the West End"
+    ],
+    "coffee": [
+      "Coffeewerk + Press (Quay Street)"
+    ],
+    "markets": [
+      "Galway Market, Church Lane (Saturdays, plus Sundays and extra days in summer and December)"
+    ],
+    "typical_prices": {
+      "coffee": 3.7,
+      "pint": 6.5,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Latin Quarter (Quay Street and High Street)",
+        "vibe": "Trad pubs and packed terraces; busiest with visitors"
+      },
+      {
+        "name": "The West End (Dominick Street and Sea Road)",
+        "vibe": "Local pubs, live music, later and less touristy"
+      },
+      {
+        "name": "Eyre Square and Eglinton Street",
+        "vibe": "Student bars and the late clubs"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Tigh Neachtain",
+        "type": "traditional pub",
+        "note": "Cross Street pub since 1894 with snugs, turf fires and trad sessions through the week"
+      },
+      {
+        "name": "The Crane Bar",
+        "type": "traditional music pub",
+        "note": "West End pub on Sea Road with music seven nights a week; upstairs sessions from about 9:30pm"
+      },
+      {
+        "name": "Tig Cóilí",
+        "type": "traditional music pub",
+        "note": "Small Mainguard Street pub known for its sessions; hard to get a seat"
+      },
+      {
+        "name": "Monroe's Tavern",
+        "type": "pub and live music venue",
+        "note": "Dominick Street pub with traditional music nightly and set dancing on Tuesdays"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs close about 11:30pm Monday-Thursday, 12:30am Friday-Saturday and 11pm Sunday; late bars and clubs run to about 2am. Trad sessions start around 5-6pm and again at 9-9:30pm.",
+    "dress_code_note": "Casual everywhere. Clubs may ask for passport ID and can set a door age above 18.",
+    "student_nights": "Term-time student nights run midweek, mostly Monday to Thursday, around Eyre Square and Eglinton Street. The city empties of students in June-August and fills with festival visitors instead."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in public places is banned under city by-laws, including the popular riverside grass at the Spanish Arch; gardaí confiscate alcohol and can fine. Shops sell alcohol only from 10:30am (12:30pm Sundays) to 10pm.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "St Patrick's Day parade (17 March)",
+      "Seachtain na Gaeilge, Irish-language fortnight (1-17 March)"
+    ],
+    "Apr": [
+      "Cúirt International Festival of Literature (20-25 April 2027)"
+    ],
+    "Jul": [
+      "Galway Film Fleadh (6-11 July 2027)",
+      "Galway International Arts Festival (12-25 July 2027)",
+      "Galway Races summer festival (26 July-1 August 2027)"
+    ],
+    "Sep": [
+      "Galway International Oyster and Seafood Festival (late September)"
+    ],
+    "Oct": [
+      "Galway Comedy Festival",
+      "Macnas Halloween parade"
+    ],
+    "Nov": [
+      "Galway Christmas Market opens in Eyre Square (6 November-22 December 2026)"
+    ],
+    "Dec": [
+      "Christmas Market in Eyre Square (to 22 December)"
+    ]
+  },
+  "events_verification": "2027 dates for Cúirt, the Film Fleadh, the Arts Festival and the Races and the 2026 Christmas Market dates verified; others recurring (confirm yearly dates)",
+  "events_sources": [
+    "https://thisisgalway.ie/galway-festivals-galways-events-and-festival-calendar"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Great atmosphere, but the Arts Festival and Race Week (mid-July to early August) fill every bed and can double prices; book months ahead"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Atlantic storms, heavy rain and short days; ferries and day tours are often cut back or cancelled"
+      }
+    ],
+    "weather_summary": "Mild, wet and windy; one of the rainiest cities in Ireland. Summer highs are around 18-20°C. Bring a real rain jacket."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      55
+    ],
+    "budget_hotel": [
+      100,
+      170
+    ],
+    "mid_hotel": [
+      150,
+      260
+    ],
+    "daily_budget": 65,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Galway as of this research.",
+      "verification": "verified",
+      "sources": [
+        "https://universityofgalway.ie/about-us/news-and-events/news-archive/2026/september/visitor-levy-in-ireland-could-raise-more-than-200m---research-shows.html",
+        "https://www.go-to-ireland.com/will-a-10-euro-tax-soon-apply-to-tourists-staying-in-dublin/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe and easygoing. The main risks are drink-related: closing-time scuffles and falls into the river or the docks.",
+    "pickpocket_hotspots": [
+      "Shop Street and Quay Street in summer crowds",
+      "Race Week and festival crowds",
+      "Busy pubs: do not leave a phone on the table"
+    ],
+    "scams": [
+      "Fake accommodation listings for Race Week and the Arts Festival: book through known platforms and never wire a deposit",
+      "Unofficial 'tour' sellers: book day tours at the coach station desks or the operators' own sites"
+    ],
+    "areas_caution_night": [
+      "Eyre Square and the taxi ranks at pub closing time on weekends",
+      "The unlit river, canal and dock edges after drinking; the Corrib is fast and cold, and drownings do happen"
+    ],
+    "emergency": "112 or 999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards nearly everywhere; coins or a Leap card for buses, and some cash for market stalls and island shops.",
+    "tap_water": "Safe.",
+    "plug": "Type G",
+    "sim_esim": "See country rules. Coverage is patchy in parts of Connemara and on the Aran Islands.",
+    "closures": "Galway City Museum closes on Sundays and Mondays outside summer. Ferries and day tours run reduced winter schedules and stop in storms. Almost everything shuts on 25 December.",
+    "lgbtq": "Friendly, relaxed student city; Galway Pride is in August.",
+    "accessibility": "The center is flat and mostly pedestrianized, but lanes are cobbled and old pubs are cramped with steps. City buses are low-floor."
+  },
+  "etiquette": [
+    "In a trad session, listen: do not talk over the musicians or join in unless invited",
+    "Buy your round",
+    "Signs are in Irish first here; a 'go raibh maith agat' (thank you) goes down well",
+    "Thank the bus driver",
+    "Tip buskers if you stop to film them"
+  ],
+  "rules_and_fines_2026": [
+    "Drinking in public places, including at the Spanish Arch, is banned under city by-laws",
+    "Shops cannot sell alcohol before 10:30am (12:30pm on Sundays) or after 10pm",
+    "Possession of any drug is a crime; since 1 September 2026 first-time adult offenders may be sent to a health appointment instead of court, at police discretion",
+    "City buses take a Leap card, the TFI Go app or exact coins, not bank cards"
+  ],
+  "whats_new_2026": [
+    "Citylink starts direct Galway-Shannon Airport coaches in March 2027: 16 airport services a day on its Galway-Limerick-Cork route",
+    "Bus fares change in 2027: one flat city fare replaces Galway's two fare zones, and most fares nationally rise by about 15%",
+    "Restaurant and cafe VAT fell from 13.5% to 9% on 1 July 2026",
+    "No visitor levy yet: a September 2026 University of Galway study modeled one, but there is no law or start date"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "live-music",
+      "pubs",
+      "coast",
+      "festivals",
+      "day-trips",
+      "student-city"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "One day covers the city; the second and third are for the Cliffs of Moher, Connemara or the Aran Islands. Getting here takes 2.5-3 hours from Dublin, so it is a weekend, not a day trip. Multiply lodging cost by about 2 for late July (Arts Festival and Race Week)."
+  },
+  "sources": [
+    {
+      "label": "CheckMyBus: Shannon Airport to Galway timetable",
+      "url": "https://www.checkmybus.com/shannon-airport/galway",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Bus Éireann route 51",
+      "url": "https://buseireann.ie/routes-and-timetables/51",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Irish Examiner: Citylink Shannon Airport services from March 2027",
+      "url": "https://www.irishexaminer.com/business/companies/arid-41934861.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Travel Extra: Citylink expands at Shannon Airport",
+      "url": "https://www.travelextra.ie/?p=159097",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Rome2Rio: Dublin Airport to Galway",
+      "url": "https://www.rome2rio.com/s/Dublin-Airport-Terminal-1/Galway",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Galway International Arts Festival: getting to Galway",
+      "url": "https://www.giaf.ie/info/galway/galway-ireland-2",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Transport for Ireland: bus fares (regional cities)",
+      "url": "https://transportforireland.ie/fares/bus-fares",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "NTA Fares Determination 2026 (PDF)",
+      "url": "https://www.nationaltransport.ie/wp-content/uploads/2026/09/NTA-FARES-DETERMINATION-2026.pdf",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Cliffs of Moher: ticket prices",
+      "url": "https://www.cliffsofmoher.ie/book-online/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Aran Island Ferries: Rossaveel fares",
+      "url": "https://www.aranislandferries.com/rossaveel-ferry",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Galway Tourism: traditional music pubs",
+      "url": "https://www.galwaytourism.ie/best-traditional-music-pubs/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "This is Galway: festival calendar",
+      "url": "https://thisisgalway.ie/galway-festivals-galways-events-and-festival-calendar",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "University of Galway: visitor levy research (no levy in Ireland), September 2026",
+      "url": "https://universityofgalway.ie/about-us/news-and-events/news-archive/2026/september/visitor-levy-in-ireland-could-raise-more-than-200m---research-shows.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Go-to-Ireland: status of the Irish tourist tax proposal",
+      "url": "https://www.go-to-ireland.com/will-a-10-euro-tax-soon-apply-to-tourists-staying-in-dublin/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Ibec: VAT changes from 1 July 2026",
+      "url": "https://www.ibec.ie/sfa/news-insights-and-events/insights/2026/07/14/vat-rates-in-ireland-2026---what-changed-from-1-july",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Irish Times: garda health referral scheme Q&A",
+      "url": "https://www.irishtimes.com/crime-law/2026/09/01/qa-how-will-gardai-decide-which-drug-offenders-get-a-second-chance-under-new-scheme/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Dublin Airport-Galway coach fare (EUR 20 is a rough figure from booking sites; Citylink's fare pages could not be opened)",
+      "Shannon Airport-Galway bus fare and first and last departures (operator timetable not opened; aggregator only)",
+      "Knock Airport bus (route, frequency and journey time are from background knowledge)",
+      "Galway city Leap fare: the TFI page shows EUR 1.35 in its table and EUR 1.50 in a paragraph",
+      "Start date of the 2027 flat city fare",
+      "City bus last departures and any 24-hour route",
+      "Public drinking by-law wording and fine",
+      "Galway City Museum opening days",
+      "Venue list",
+      "Oyster Festival, Comedy Festival and Macnas 2027 dates",
+      "Bike share scheme name and coverage"
+    ]
+  }
+}

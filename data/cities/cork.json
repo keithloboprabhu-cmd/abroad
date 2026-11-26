@@ -1,0 +1,623 @@
+{
+  "id": "cork",
+  "name": "Cork",
+  "country_code": "IE",
+  "region": "Western Europe",
+  "lat": 51.8985,
+  "lng": -8.4756,
+  "timezone": "Europe/Dublin",
+  "currency": "EUR",
+  "languages": [
+    "English",
+    "Irish"
+  ],
+  "tagline": "Ireland's second city and self-declared 'real capital': a compact river island of food markets, pubs and students, with Cobh, Kinsale and Blarney close by.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University College Cork (UCC)",
+      "Munster Technological University (MTU)"
+    ],
+    "note": "UCC takes a large group of US visiting students every semester; the campus is a 15-minute walk from the center."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "ORK",
+        "name": "Cork Airport (European and UK flights)",
+        "km_to_center": 8
+      },
+      {
+        "iata": "DUB",
+        "name": "Dublin (most long-haul flights; direct coaches to Cork)",
+        "km_to_center": 260
+      },
+      {
+        "iata": "SNN",
+        "name": "Shannon (some transatlantic flights)",
+        "km_to_center": 130
+      }
+    ],
+    "main_rail_stations": [
+      "Cork Kent (trains to Dublin Heuston in about 2 hours 30 minutes; commuter trains to Cobh and Midleton)"
+    ],
+    "intercity_bus": "Parnell Place bus station for Bus Éireann and Expressway; Aircoach (to Dublin and Dublin Airport) and Citylink (to Limerick and Galway) use St Patrick's Quay across the river"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "ORK",
+      "mode": "city bus",
+      "route": "Bus Éireann 225 or 226",
+      "to": "Parnell Place bus station and Kent rail station",
+      "minutes": 25,
+      "price": 1.7,
+      "currency": "EUR",
+      "notes": "Every 30 minutes between the two routes, from stop A outside arrivals. The price is the Cork city flat Leap fare in force since 20 July 2026 (EUR 0.85 on a Young Adult or Student Leap card; EUR 2.40 cash to the driver). The airport routes charged the city fare before that change, but no page opened in this research states the airport fare itself, so confirm. Leap cards are sold at the WHSmith in the terminal. Last bus from the airport is just after midnight.",
+      "verification": "knowledge",
+      "sources": [
+        "https://www.corkairport.com/to-from-the-airport/by-bus",
+        "https://www.nationaltransport.ie/news/passengers-in-cork-to-benefit-from-faster-boarding-and-more-flexible-travel-with-new-tfi-90-minute-fare/",
+        "https://www.transportforireland.ie/plan-a-journey/network-maps/tfi-routes-to-cork-airport/"
+      ]
+    },
+    {
+      "from_iata": "ORK",
+      "mode": "taxi",
+      "route": "Metered taxi from the rank outside arrivals",
+      "to": "City center",
+      "minutes": 15,
+      "price": 20,
+      "currency": "EUR",
+      "notes": "About EUR 20 on the meter, up to about EUR 26 at peak times (a third-party guide from late 2025; UCC's page quotes an older EUR 15). Worth it for three or four people with bags.",
+      "verification": "estimate",
+      "source": "https://www.cestee.com/airport/cork-ork/transport"
+    },
+    {
+      "from_iata": "DUB",
+      "mode": "coach",
+      "route": "Aircoach 704X (non-stop from the airport via Dublin city)",
+      "to": "St Patrick's Quay, Cork",
+      "minutes": 210,
+      "price": null,
+      "currency": "EUR",
+      "notes": "About 3 to 3.5 hours; book online ahead for the lowest fare (the operator's fare page could not be opened). The alternative is a coach to Heuston station and the train, about 2 hours 30 minutes from Heuston.",
+      "verification": "knowledge",
+      "source": "https://www.ucc.ie/en/international/studentinfohub/living/practicallife/transport/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The center is a flat island between two channels of the River Lee and is easily walked; the north side is steep. Bus Éireann city buses cover the suburbs, and commuter trains run from Kent station to Cobh and Midleton.",
+    "tickets": [
+      {
+        "name": "TFI 90-minute fare (Leap card, city buses)",
+        "price": 1.7,
+        "currency": "EUR",
+        "notes": "New flat fare since 20 July 2026, with unlimited bus changes within 90 minutes. EUR 0.85 on a Young Adult or Student Leap card. Cash single EUR 2.40.",
+        "verification": "verified",
+        "sources": [
+          "https://about.leapcard.ie/cork",
+          "https://www.nationaltransport.ie/news/passengers-in-cork-to-benefit-from-faster-boarding-and-more-flexible-travel-with-new-tfi-90-minute-fare/"
+        ]
+      },
+      {
+        "name": "Leap daily cap (city buses)",
+        "price": 5.1,
+        "currency": "EUR",
+        "notes": "Weekly cap EUR 20.40; half price for young adults and students (EUR 2.55 a day, EUR 10.20 a week).",
+        "verification": "verified",
+        "source": "https://about.leapcard.ie/cork"
+      },
+      {
+        "name": "Commuter rail single with Leap (Cobh and Midleton lines, shortest zone)",
+        "price": 1.4,
+        "currency": "EUR",
+        "notes": "EUR 1.40 to EUR 3.00 by zone on a Leap card; half price for young adults and students. Rail fares rise by about 15% in 2027.",
+        "verification": "verified",
+        "source": "https://about.leapcard.ie/cork"
+      }
+    ],
+    "passes": [
+      "Leap caps on city buses: EUR 5.10 a day, EUR 20.40 a week (half that for young adults and students)",
+      "Young Adult (19-25) or Student Leap card: 50% off buses and commuter trains"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "TFI Live (journey planner and real-time departures)",
+      "TFI Go (mobile bus tickets)",
+      "TFI Leap Top-Up",
+      "Irish Rail",
+      "FREENOW"
+    ],
+    "rideshare": [
+      "FREENOW (licensed taxis)",
+      "Uber (licensed taxis)"
+    ],
+    "bikes_scooters": "TFI Bikes station-based bike share across the flat center (short-term ticket or cheap annual pass). No shared e-scooters.",
+    "night_transport": "Route 220 (Ballincollig-city-Carrigaline) runs 24 hours; most other routes finish by about 11:30pm. Taxi ranks are on St Patrick's Street and at the bus station."
+  },
+  "neighborhoods": [
+    {
+      "name": "City center island (St Patrick's Street, Oliver Plunkett Street)",
+      "vibe": "Shops, the English Market, pubs in every lane",
+      "stay_here_if": "You want to walk to everything"
+    },
+    {
+      "name": "Victorian Quarter (MacCurtain Street)",
+      "vibe": "Hostels, good restaurants, music pubs and a theater, beside Kent station",
+      "stay_here_if": "You are arriving by train or want the best food-and-pub street"
+    },
+    {
+      "name": "Shandon",
+      "vibe": "Steep lanes and bell tower on the north side; old Cork, cheaper rooms",
+      "stay_here_if": "You want character and a view, and do not mind a hill"
+    },
+    {
+      "name": "UCC and Western Road",
+      "vibe": "Guesthouses and student housing between the university and Fitzgerald Park",
+      "stay_here_if": "You are visiting friends at UCC or want a quieter base"
+    },
+    {
+      "name": "South Parish (Douglas Street, Barrack Street)",
+      "vibe": "Local pubs, small cafes, the cathedral and the fort",
+      "stay_here_if": "You want a neighborhood feel five minutes from the center"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "The English Market",
+      "category": "food",
+      "why": "Covered food market trading since 1788: butchers, fishmongers, cheese, and Cork specialities such as spiced beef",
+      "price_note": "Free entry; closed Sundays",
+      "booking": "none",
+      "student_tip": "Buy lunch from the stalls and eat it in Bishop Lucey Park or by the river"
+    },
+    {
+      "name": "St Fin Barre's Cathedral",
+      "category": "landmark",
+      "why": "Three-spired French Gothic cathedral covered in carvings, with a golden angel on the roof",
+      "price_note": "Small entry fee; student rate",
+      "booking": "none"
+    },
+    {
+      "name": "Shandon Bells and Tower (St Anne's Church)",
+      "category": "landmark",
+      "why": "Ring the church bells yourself, then climb to a balcony over the city",
+      "price_note": "Small entry fee; student rate. Check it is open before climbing the hill.",
+      "booking": "none"
+    },
+    {
+      "name": "University College Cork campus and the Glucksman gallery",
+      "category": "culture",
+      "why": "1840s stone quadrangle, a corridor of Ogham stones and a modern art gallery in the trees",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Cork City Gaol",
+      "category": "history",
+      "why": "Castle-like 19th-century prison with furnished cells and a radio museum",
+      "price_note": "Paid; student rate",
+      "booking": "none"
+    },
+    {
+      "name": "Elizabeth Fort",
+      "category": "history",
+      "why": "Star-shaped 17th-century fort with a wall walk and views to the cathedral",
+      "price_note": "Free entry; small fee for the guided tour",
+      "booking": "none"
+    },
+    {
+      "name": "Fitzgerald Park and Cork Public Museum",
+      "category": "outdoors",
+      "why": "Riverside park with a museum of Cork history and the white 'Shakey Bridge'",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Blarney Castle and Gardens",
+      "category": "landmark",
+      "why": "Kiss the Blarney Stone at the top of a 15th-century tower; the gardens are the better half",
+      "price_note": "Paid, about EUR 20-23 for adults according to tour listings, with a student rate; cheaper online. Bus 215 from the city.",
+      "booking": "recommended",
+      "student_tip": "Go at opening time: the queue for the stone can pass an hour by midday in summer"
+    },
+    {
+      "name": "Cobh",
+      "category": "history",
+      "why": "Titanic's last port of call: colorful harbor town, a huge cathedral, the Titanic Experience and Spike Island",
+      "price_note": "Town is free; museums and the Spike Island ferry are paid. 25 minutes by commuter train.",
+      "booking": "none"
+    },
+    {
+      "name": "Jameson Distillery Midleton",
+      "category": "experience",
+      "why": "Where Jameson is actually made today; tours of the old distillery with a tasting",
+      "price_note": "Paid tours; 18+ to taste. 25 minutes by commuter train.",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "Wander the English Market and the Saturday Coal Quay market",
+    "UCC campus, the Glucksman gallery and the Ogham stones",
+    "Walk the Lee Fields or the old railway line from the Marina to Blackrock Castle",
+    "Elizabeth Fort wall walk",
+    "Free live music most nights in the Coburg Street and Oliver Plunkett Street pubs",
+    "Train to Cobh for a few euro on a Leap card"
+  ],
+  "student_discounts": [
+    "Young Adult (19-25) or Student Leap card: half-price buses and commuter trains",
+    "Student rates at the cathedral, Shandon, the City Gaol and Blarney Castle (bring ID)",
+    "Cinema, theater (Everyman, Cork Opera House) and restaurant deals for students in term time"
+  ],
+  "hidden_gems": [
+    "Nano Nagle Place, a walled convent garden and museum on Douglas Street",
+    "The Butter Museum in Shandon",
+    "Triskel Arts Centre in a converted Georgian church",
+    "The Marina greenway to Blackrock Castle Observatory",
+    "St Patrick's Hill for the steepest street and best free view",
+    "Spike Island, a former fortress prison in Cork Harbour (ferry from Cobh)"
+  ],
+  "day_trips": [
+    {
+      "name": "Cobh",
+      "minutes": 25,
+      "mode": "commuter train",
+      "why": "Titanic and emigration history, harbor views, Spike Island"
+    },
+    {
+      "name": "Kinsale",
+      "minutes": 50,
+      "mode": "bus 226",
+      "why": "Colorful harbor town, seafood, Charles Fort and a coastal walk"
+    },
+    {
+      "name": "Blarney",
+      "minutes": 25,
+      "mode": "bus 215",
+      "why": "Castle, the Blarney Stone and gardens"
+    },
+    {
+      "name": "Midleton",
+      "minutes": 25,
+      "mode": "commuter train",
+      "why": "Jameson distillery tour and a Saturday farmers' market"
+    },
+    {
+      "name": "Killarney",
+      "minutes": 90,
+      "mode": "train via Mallow",
+      "why": "National park, lakes and Muckross House (better as a weekend)"
+    },
+    {
+      "name": "Clonakilty and West Cork",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "Music pubs, Inchydoney beach and the start of the wild coast"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "dublin",
+    "galway",
+    "london",
+    "amsterdam",
+    "paris",
+    "edinburgh"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Murphy's or Beamish stout (Cork's own; locals order these, not Guinness)",
+      "Spiced beef",
+      "Clonakilty black pudding",
+      "Tripe and drisheen (the old Cork dish; try it once)",
+      "Fresh fish and smoked salmon from the English Market",
+      "Barry's Tea",
+      "West Cork farmhouse cheeses"
+    ],
+    "cheap_eats": [
+      "English Market sandwich and sausage counters",
+      "Traditional chippers",
+      "Deli-counter rolls from a Centra or Spar",
+      "Student lunch deals on College Road, Barrack Street and Washington Street"
+    ],
+    "coffee": [
+      "Cork Coffee Roasters (Bridge Street)"
+    ],
+    "markets": [
+      "The English Market (Monday-Saturday)",
+      "Coal Quay market on Cornmarket Street (Saturdays)",
+      "Mahon Point farmers' market (Thursdays)"
+    ],
+    "typical_prices": {
+      "coffee": 3.7,
+      "pint": 6.3,
+      "cheap_meal": 12,
+      "sit_down_meal": 27,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Oliver Plunkett Street and the side lanes",
+        "vibe": "The busiest pub strip, with live music nightly"
+      },
+      {
+        "name": "Victorian Quarter (MacCurtain Street and Coburg Street)",
+        "vibe": "Trad sessions, cocktail bars and gig venues"
+      },
+      {
+        "name": "Washington Street and Hanover Street",
+        "vibe": "Student bars and late clubs near UCC"
+      },
+      {
+        "name": "Barrack Street and Douglas Street",
+        "vibe": "Old local pubs; the 'Barrack Street mile' pub crawl"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Sin É",
+        "type": "traditional music pub",
+        "note": "Candlelit Coburg Street pub with musicians playing every night"
+      },
+      {
+        "name": "The Oliver Plunkett",
+        "type": "pub and live music venue",
+        "note": "Big city-center pub with trad sessions and live bands nightly"
+      },
+      {
+        "name": "Crane Lane Theatre",
+        "type": "late bar and music venue",
+        "note": "Former gentlemen's club with blues, bands and a late licence"
+      },
+      {
+        "name": "Coughlan's",
+        "type": "pub and small gig venue",
+        "note": "Douglas Street pub with an intimate back room for singer-songwriters"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs close about 11:30pm Monday-Thursday, 12:30am Friday-Saturday and 11pm Sunday; late bars and clubs run to about 2am.",
+    "dress_code_note": "Casual. Clubs may refuse sportswear and ask for passport ID; some set a door age above 18.",
+    "student_nights": "UCC and MTU students go out midweek, mostly Tuesday to Thursday, around Washington Street. The October jazz festival weekend is the biggest night out of the year."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in streets, parks and on the quays is banned under city by-laws; gardaí confiscate alcohol and can fine. Shops sell alcohol only from 10:30am (12:30pm Sundays) to 10pm.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "St Patrick's Festival and parade (17 March)"
+    ],
+    "May": [
+      "Cork International Choral Festival (five days around the start of May)"
+    ],
+    "Jun": [
+      "Cork Midsummer Festival (arts, mid-June)",
+      "Cork Harbour Festival"
+    ],
+    "Sep": [
+      "Culture Night, free late openings",
+      "Cork Folk Festival (late September or early October)"
+    ],
+    "Oct": [
+      "Guinness Cork Jazz Festival (October bank holiday weekend, the last weekend of the month)"
+    ],
+    "Nov": [
+      "Cork International Film Festival"
+    ],
+    "Dec": [
+      "Glow Christmas festival on the Grand Parade"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Wet, dark and prone to Atlantic storms; low-lying center streets have flooded in past winters"
+      }
+    ],
+    "weather_summary": "Mild and damp all year; slightly warmer than Dublin but wetter. Summer highs are around 19-20°C."
+  },
+  "costs": {
+    "hostel_bed": [
+      22,
+      50
+    ],
+    "budget_hotel": [
+      95,
+      160
+    ],
+    "mid_hotel": [
+      150,
+      240
+    ],
+    "daily_budget": 62,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Cork as of this research.",
+      "verification": "verified",
+      "sources": [
+        "https://universityofgalway.ie/about-us/news-and-events/news-archive/2026/september/visitor-levy-in-ireland-could-raise-more-than-200m---research-shows.html",
+        "https://www.go-to-ireland.com/will-a-10-euro-tax-soon-apply-to-tourists-staying-in-dublin/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe and friendly, with a small-town feel. Trouble is mostly late-night drunkenness around the pub and club streets.",
+    "pickpocket_hotspots": [
+      "St Patrick's Street and the English Market at busy times",
+      "Jazz festival weekend crowds",
+      "Phones left on pub tables"
+    ],
+    "scams": [
+      "Fake student rental listings: never pay a deposit before seeing the room",
+      "Ticket resellers for sold-out jazz weekend and Páirc Uí Chaoimh concerts"
+    ],
+    "areas_caution_night": [
+      "The unlit quays and river edges after drinking",
+      "Washington Street and the taxi ranks at closing time on weekends"
+    ],
+    "emergency": "112 or 999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards nearly everywhere; a Leap card or exact coins for buses, and a little cash for market stalls.",
+    "tap_water": "Safe.",
+    "plug": "Type G",
+    "sim_esim": "See country rules.",
+    "closures": "The English Market is closed on Sundays. The Crawford Art Gallery is closed for rebuilding until late 2028. Almost everything shuts on 25 December.",
+    "lgbtq": "Friendly, with a long-established scene for a city this size; Cork Pride is in late July or early August.",
+    "accessibility": "The center island is flat with dropped curbs; the north side (Shandon, St Patrick's Hill) is very steep. City buses are low-floor."
+  },
+  "etiquette": [
+    "Never call Cork a small town or compare it unfavorably with Dublin; locals call it 'the real capital'",
+    "Order a Murphy's or a Beamish at least once",
+    "Buy your round",
+    "Thank the bus driver",
+    "The accent is fast and sing-song; asking people to repeat themselves is normal"
+  ],
+  "rules_and_fines_2026": [
+    "Drinking in public places is banned under city by-laws",
+    "Shops cannot sell alcohol before 10:30am (12:30pm on Sundays) or after 10pm",
+    "Possession of any drug is a crime; since 1 September 2026 first-time adult offenders may be sent to a health appointment instead of court, at police discretion",
+    "City buses take a Leap card, the TFI Go app or exact coins, not bank cards; tap your Leap card on the new validators every time you board"
+  ],
+  "whats_new_2026": [
+    "New flat bus fare since 20 July 2026: EUR 1.70 on a Leap card for 90 minutes of travel, with daily (EUR 5.10) and weekly (EUR 20.40) caps",
+    "The Crawford Art Gallery is closed for redevelopment; the gallery expects to reopen in late 2028",
+    "Cork city bus fares are not part of the 2027 national fare rise, but commuter rail fares go up by about 15%",
+    "Restaurant and cafe VAT fell from 13.5% to 9% on 1 July 2026",
+    "Citylink adds more Cork-Limerick-Galway coaches, with direct Shannon Airport stops, from March 2027"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "food",
+      "pubs",
+      "live-music",
+      "markets",
+      "coast",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Oct"
+    ],
+    "notes": "One day for the city, then Cobh, Kinsale or Blarney. About 2.5 hours from Dublin by train, so plan it as a weekend. Lodging roughly doubles on the jazz festival weekend at the end of October; the English Market is shut on Sundays."
+  },
+  "sources": [
+    {
+      "label": "Cork Airport: by bus",
+      "url": "https://www.corkairport.com/to-from-the-airport/by-bus",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Transport for Ireland: bus routes to Cork Airport",
+      "url": "https://www.transportforireland.ie/plan-a-journey/network-maps/tfi-routes-to-cork-airport/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "National Transport Authority: Cork TFI 90-minute fare from 20 July 2026",
+      "url": "https://www.nationaltransport.ie/news/passengers-in-cork-to-benefit-from-faster-boarding-and-more-flexible-travel-with-new-tfi-90-minute-fare/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Leap Card: Cork fares and caps",
+      "url": "https://about.leapcard.ie/cork",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "NTA Fares Determination 2026 (PDF)",
+      "url": "https://www.nationaltransport.ie/wp-content/uploads/2026/09/NTA-FARES-DETERMINATION-2026.pdf",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Cestee: Cork Airport transport (updated November 2025)",
+      "url": "https://www.cestee.com/airport/cork-ork/transport",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "UCC international students: transport",
+      "url": "https://www.ucc.ie/en/international/studentinfohub/living/practicallife/transport/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Crawford Art Gallery: redevelopment",
+      "url": "https://crawfordartgallery.ie/redevelopment-main-page/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Tourism Ireland: music in Cork city (venues)",
+      "url": "https://www.ireland.com/en-us/magazine/music/music-in-cork-city/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Irish Examiner: Citylink Shannon Airport services from March 2027",
+      "url": "https://www.irishexaminer.com/business/companies/arid-41934861.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "University of Galway: visitor levy research (no levy in Ireland), September 2026",
+      "url": "https://universityofgalway.ie/about-us/news-and-events/news-archive/2026/september/visitor-levy-in-ireland-could-raise-more-than-200m---research-shows.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Go-to-Ireland: status of the Irish tourist tax proposal",
+      "url": "https://www.go-to-ireland.com/will-a-10-euro-tax-soon-apply-to-tourists-staying-in-dublin/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Ibec: VAT changes from 1 July 2026",
+      "url": "https://www.ibec.ie/sfa/news-insights-and-events/insights/2026/07/14/vat-rates-in-ireland-2026---what-changed-from-1-july",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Irish Times: garda health referral scheme Q&A",
+      "url": "https://www.irishtimes.com/crime-law/2026/09/01/qa-how-will-gardai-decide-which-drug-offenders-get-a-second-chance-under-new-scheme/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Cork Airport bus fare: assumed to be the EUR 1.70 city Leap fare (EUR 2.40 cash); no opened page states the airport fare",
+      "Airport taxi fare (third-party figure from late 2025)",
+      "Aircoach Dublin Airport-Cork fare and journey time (operator pages could not be opened)",
+      "Blarney Castle admission (official site blocked; EUR 20-23 from tour listings)",
+      "Entry prices for St Fin Barre's, Shandon, City Gaol and the Midleton distillery; whether Shandon tower is open",
+      "Route 220 24-hour service and last-bus times",
+      "Public drinking by-law wording and fine",
+      "Venue list",
+      "Bike share scheme name",
+      "Event dates, including the 2027 jazz festival weekend",
+      "Cork Pride timing"
+    ]
+  }
+}

@@ -1,0 +1,711 @@
+{
+  "id": "liverpool",
+  "name": "Liverpool",
+  "country_code": "GB",
+  "region": "Western Europe",
+  "lat": 53.4084,
+  "lng": -2.9916,
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English"
+  ],
+  "tagline": "The Beatles' home port: a grand waterfront, two football cathedrals, free museums and one of England's friendliest, cheapest nights out.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Liverpool",
+      "Liverpool John Moores University",
+      "Liverpool Hope University",
+      "Liverpool Institute for Performing Arts (LIPA)"
+    ],
+    "note": "A big student city (around 70,000 students) with US exchange and semester programs at the University of Liverpool and Liverpool Hope; easy weekend trip from Manchester, 40 minutes away."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "LPL",
+        "name": "Liverpool John Lennon Airport (mostly budget airlines)",
+        "km_to_center": 12
+      },
+      {
+        "iata": "MAN",
+        "name": "Manchester Airport (long-haul flights)",
+        "km_to_center": 50
+      }
+    ],
+    "main_rail_stations": [
+      "Liverpool Lime Street (London Euston in about 2h15; Manchester, Leeds, York, Birmingham)",
+      "Liverpool Central (Merseyrail hub for Chester, Southport and the Wirral)",
+      "Liverpool South Parkway (closest station to the airport)"
+    ],
+    "intercity_bus": "National Express and FlixBus from Liverpool ONE Bus Station"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "LPL",
+      "mode": "bus",
+      "route": "Arriva 500 airport express",
+      "to": "Liverpool ONE Bus Station and Great Charlotte Street (for Lime Street station)",
+      "minutes": 35,
+      "price": 2,
+      "currency": "GBP",
+      "notes": "Up to every 15 minutes from 4am to midnight. All single bus fares in the Liverpool City Region are capped at GBP 2; pay the driver by card, phone or cash.",
+      "verification": "verified",
+      "sources": [
+        "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-bus",
+        "https://www.merseytravel.gov.uk/travel-updates/bus-changes/new-tickets-and-prices/"
+      ]
+    },
+    {
+      "from_iata": "LPL",
+      "mode": "bus + train",
+      "route": "Bus 80A or 86A to Liverpool South Parkway, then Merseyrail or a mainline train",
+      "to": "Liverpool Central / Lime Street",
+      "minutes": 35,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Buses to South Parkway run every 7 to 8 minutes by day and cost GBP 2; the train fare is extra. Best if you are heading on to Manchester, Chester or North Wales without going into the centre.",
+      "verification": "knowledge",
+      "source": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-rail"
+    },
+    {
+      "from_iata": "LPL",
+      "mode": "taxi",
+      "route": "Black cab from the rank outside arrivals",
+      "to": "City centre",
+      "minutes": 25,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Metered, takes cards, seats up to six and is wheelchair accessible, so it is good value split between a group. Pre-booked private hire cars pick up in the car parks.",
+      "verification": "knowledge",
+      "source": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-taxi"
+    },
+    {
+      "from_iata": "MAN",
+      "mode": "train",
+      "route": "Direct Northern or TransPennine Express train from Manchester Airport",
+      "to": "Liverpool Lime Street",
+      "minutes": 70,
+      "price": null,
+      "currency": "GBP",
+      "notes": "Roughly hourly direct trains, more with a change at Manchester Piccadilly or Oxford Road. Advance tickets are cheaper; a 16-25 Railcard takes a third off.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The centre is compact: Lime Street to the waterfront is a 20-minute walk downhill. Merseyrail's underground loop links four central stations and runs out to the beaches, Chester and the Wirral; buses cover the rest; Mersey Ferries cross the river.",
+    "tickets": [
+      {
+        "name": "Bus single (any operator, Liverpool City Region)",
+        "price": 2,
+        "currency": "GBP",
+        "notes": "Capped fare; pay on the bus by cash, card or contactless.",
+        "verification": "verified",
+        "source": "https://www.merseytravel.gov.uk/travel-updates/bus-changes/new-tickets-and-prices/"
+      },
+      {
+        "name": "Solo Day ticket (unlimited buses, all operators)",
+        "price": 5.9,
+        "currency": "GBP",
+        "notes": "Buy on the bus or load onto a MetroCard. Worth it from the third ride.",
+        "verification": "verified",
+        "source": "https://www.merseytravel.gov.uk/travel-updates/bus-changes/new-tickets-and-prices/"
+      },
+      {
+        "name": "N1 night bus single",
+        "price": 2,
+        "currency": "GBP",
+        "notes": "Thursday to Saturday nights only; day tickets and Saveaway are not accepted.",
+        "verification": "verified",
+        "source": "https://www.merseytravel.gov.uk/bus/n1-night-bus/"
+      }
+    ],
+    "passes": [
+      "Merseyrail: tap in and tap out with a contactless card or phone (since February 2026) and you are charged the cheapest fare for the day's journeys",
+      "Saveaway: off-peak day ticket for buses, Merseyrail and ferries; price depends on the area, sold at stations and in the MetroSmart app",
+      "Weekly Solo (bus) tickets need a MetroCard (GBP 1 one-off)",
+      "16-25 Railcard for trains to Manchester, Chester and beyond"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Merseytravel (journey planner)",
+      "MetroSmart (tickets)",
+      "Trainline",
+      "Bolt (rides, e-scooters and e-bikes)",
+      "Uber"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "black cabs (the largest fleet in England outside London; hail or rank)",
+      "local private-hire firms such as Delta and Alpha (must be pre-booked)"
+    ],
+    "bikes_scooters": "Bolt runs the official hire scheme with about 2,000 e-scooters and 150 e-bikes; students get 20% off a monthly pass. E-scooters need a driving licence (a provisional one counts) and neither can be ridden on pavements.",
+    "night_transport": "Merseyrail stops around midnight. The N1 night bus runs hourly from about 12:30am to 5am on Thursday, Friday and Saturday nights between Birkenhead, the city centre, Toxteth, Wavertree and Allerton. Otherwise taxis, which are plentiful and cheap by UK standards."
+  },
+  "neighborhoods": [
+    {
+      "name": "Ropewalks (Bold Street & Seel Street)",
+      "vibe": "Independent cafes by day, the densest bar and club streets by night",
+      "stay_here_if": "You want hostels, cheap food and nightlife within five minutes"
+    },
+    {
+      "name": "Baltic Triangle",
+      "vibe": "Old warehouses turned into street-food halls, studios, murals and club spaces",
+      "stay_here_if": "You want the creative end of town and do not mind a 15-minute walk to the sights"
+    },
+    {
+      "name": "Georgian Quarter (Hope Street)",
+      "vibe": "Terraced streets between two cathedrals, theatres, the Philharmonic and old pubs",
+      "stay_here_if": "You want handsome and calm, next to the universities"
+    },
+    {
+      "name": "Waterfront & Royal Albert Dock",
+      "vibe": "Museums, the Three Graces, arena and chain hotels on the river",
+      "stay_here_if": "You want the sights on the doorstep and will pay a bit more"
+    },
+    {
+      "name": "Cavern Quarter",
+      "vibe": "Mathew Street's Beatles pubs, tribute bands and stag and hen parties",
+      "stay_here_if": "You are here for Beatles nightlife and can sleep through noise"
+    },
+    {
+      "name": "Lark Lane & Sefton Park",
+      "vibe": "Bohemian street of cafes and pubs beside the city's best park",
+      "stay_here_if": "You want a local feel 15 minutes out by bus or train"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Royal Albert Dock & Pier Head",
+      "category": "landmark",
+      "why": "Victorian warehouses on the water, the Three Graces skyline and the Beatles statue",
+      "price_note": "Free to walk",
+      "booking": "none"
+    },
+    {
+      "name": "The Beatles Story",
+      "category": "museum",
+      "why": "Walk-through history of the band with replica Cavern and Abbey Road sets",
+      "price_note": "GBP 20 adult, GBP 16 students with ID; timed entry",
+      "booking": "recommended",
+      "student_tip": "Bring your student ID for GBP 4 off; the free Museum of Liverpool covers the Beatles and the city's music too",
+      "verification": "verified",
+      "source": "https://www.beatlesstory.com/tickets/"
+    },
+    {
+      "name": "The Cavern Club & Mathew Street",
+      "category": "culture",
+      "why": "Rebuilt cellar club on the street where the Beatles played nearly 300 times; live music every day from late morning",
+      "price_note": "GBP 6 on the door (GBP 8.50 all-day pass); card only. The Cavern Pub opposite is free.",
+      "booking": "none",
+      "student_tip": "Go on a weekday afternoon: same entry price, fewer stag parties",
+      "verification": "verified",
+      "source": "https://www.cavernclub.com/opening-times-and-prices/"
+    },
+    {
+      "name": "Museum of Liverpool",
+      "category": "museum",
+      "why": "The city's story on the waterfront: port, football, music and Scouse identity",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Liverpool Cathedral",
+      "category": "landmark",
+      "why": "The largest cathedral in Britain; the tower has the best view over the city and the Mersey",
+      "price_note": "Free entry (donation asked); the tower is paid",
+      "booking": "none"
+    },
+    {
+      "name": "Metropolitan Cathedral",
+      "category": "landmark",
+      "why": "A 1960s circular cathedral with a stained-glass lantern, at the other end of Hope Street",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Anfield or Hill Dickinson Stadium tour",
+      "category": "sports",
+      "why": "See the Kop at Liverpool FC, or Everton's new waterfront ground at Bramley-Moore Dock",
+      "price_note": "Paid; Liverpool FC lists stadium tours from GBP 17. No tours on match days; league tickets go to members first.",
+      "booking": "required",
+      "verification": "verified",
+      "source": "https://www.liverpoolfc.com/stadium-tours"
+    },
+    {
+      "name": "Walker Art Gallery & World Museum",
+      "category": "museum",
+      "why": "Old masters and Pre-Raphaelites next door to a museum with a planetarium and Egyptian mummies",
+      "price_note": "Free; some exhibitions charge",
+      "booking": "none"
+    },
+    {
+      "name": "Tate Liverpool + RIBA North",
+      "category": "museum",
+      "why": "Modern art in a temporary home on Mann Island while the Albert Dock gallery is rebuilt",
+      "price_note": "Free admission",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.tate.org.uk/visit/tate-liverpool"
+    },
+    {
+      "name": "Mersey Ferry",
+      "category": "experience",
+      "why": "Cross the river for the skyline view the song is about",
+      "price_note": "Paid; the commuter crossing is cheaper than the sightseeing cruise",
+      "booking": "none"
+    },
+    {
+      "name": "Another Place, Crosby Beach",
+      "category": "outdoors",
+      "why": "Antony Gormley's 100 iron men standing in the tide",
+      "price_note": "Free; 20 minutes by Merseyrail to Blundellsands & Crosby",
+      "booking": "none",
+      "student_tip": "Check tide times and stay off the soft mud near the far figures"
+    }
+  ],
+  "free_and_cheap": [
+    "National Museums Liverpool venues are free: Museum of Liverpool, World Museum, Walker Art Gallery",
+    "Both cathedrals are free to enter",
+    "Pier Head, the Three Graces and the waterfront walk to the Albert Dock",
+    "Sefton Park and its Victorian Palm House",
+    "Crosby Beach and the Gormley statues for the price of a train ticket",
+    "Free live music at the Cavern Pub and in Mathew Street bars",
+    "Central Library's Picton Reading Room and roof terrace"
+  ],
+  "student_discounts": [
+    "The Beatles Story student ticket (GBP 16 instead of GBP 20)",
+    "20% off a Bolt monthly e-scooter and e-bike pass for students",
+    "UNiDAYS, Student Beans and TOTUM at Liverpool ONE shops and chain restaurants",
+    "16-25 Railcard for trains to Manchester, Chester and North Wales"
+  ],
+  "hidden_gems": [
+    "St Luke's 'Bombed Out Church', a roofless Blitz memorial used for events",
+    "Williamson Tunnels under Edge Hill",
+    "The Chinatown arch, the largest outside China",
+    "Lark Lane's cafes and pubs",
+    "Port Sunlight model village across the river",
+    "The Bluecoat arts centre courtyard",
+    "Penny Lane and Strawberry Field by bus"
+  ],
+  "day_trips": [
+    {
+      "name": "Chester",
+      "minutes": 45,
+      "mode": "Merseyrail train",
+      "why": "Roman walls, the Rows and the river"
+    },
+    {
+      "name": "Crosby Beach",
+      "minutes": 20,
+      "mode": "Merseyrail train",
+      "why": "Gormley's iron men and sunset over the Irish Sea"
+    },
+    {
+      "name": "Manchester",
+      "minutes": 40,
+      "mode": "train",
+      "why": "Northern Quarter, free museums and bigger gigs"
+    },
+    {
+      "name": "Formby",
+      "minutes": 30,
+      "mode": "Merseyrail train",
+      "why": "Pine woods, dunes and red squirrels"
+    },
+    {
+      "name": "Port Sunlight",
+      "minutes": 20,
+      "mode": "Merseyrail train",
+      "why": "Victorian model village and the Lady Lever Art Gallery"
+    },
+    {
+      "name": "Llandudno & Conwy (North Wales)",
+      "minutes": 110,
+      "mode": "train",
+      "why": "Seaside pier, a medieval castle and the edge of Snowdonia"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "manchester",
+    "york",
+    "edinburgh",
+    "glasgow",
+    "london",
+    "dublin",
+    "belfast"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Scouse, the beef or lamb stew that gave locals their name, with pickled red cabbage and bread",
+      "Salt and pepper chips or chicken from a Chinese chippy",
+      "Fish and chips",
+      "A full English breakfast in a cafe",
+      "Liverpool Tart",
+      "Local ales in a Victorian pub"
+    ],
+    "cheap_eats": [
+      "Bold Street's Middle Eastern, Indian street-food and noodle places",
+      "Baltic Market street-food hall",
+      "Chinatown lunch deals",
+      "Sayers and other bakeries for pasties and sausage rolls",
+      "Supermarket meal deals"
+    ],
+    "coffee": [
+      "Bold Street Coffee",
+      "92 Degrees",
+      "Rococo Coffee House"
+    ],
+    "markets": [
+      "Baltic Market (street food, Thursday to Sunday)",
+      "Duke Street Market (food hall)",
+      "Granby Street Market (first Saturday of the month)",
+      "Lark Lane farmers' market"
+    ],
+    "typical_prices": {
+      "coffee": 3.3,
+      "pint": 4.8,
+      "cheap_meal": 9,
+      "sit_down_meal": 20,
+      "currency": "GBP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Ropewalks (Seel Street & Concert Square)",
+        "vibe": "Student bars and clubs packed into old rope-making streets; loud and cheap"
+      },
+      {
+        "name": "Baltic Triangle",
+        "vibe": "Warehouse clubs, beer gardens and street-food bars"
+      },
+      {
+        "name": "Mathew Street",
+        "vibe": "Beatles pubs and cover bands; tourists, stag and hen parties"
+      },
+      {
+        "name": "Hope Street & Georgian Quarter",
+        "vibe": "Historic pubs and theatre bars"
+      },
+      {
+        "name": "Pride Quarter (Stanley Street)",
+        "vibe": "LGBTQ+ bars and late clubs"
+      }
+    ],
+    "venues": [
+      {
+        "name": "The Cavern Club",
+        "type": "live music club",
+        "note": "Live bands from 11:15am daily; open to midnight Sunday to Wednesday, 1am Thursday and 2am Friday and Saturday"
+      },
+      {
+        "name": "The Philharmonic Dining Rooms",
+        "type": "historic pub",
+        "note": "Grade I listed Victorian pub on Hope Street with mosaic floors and famously ornate toilets"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs close 11pm to midnight; bars to 2-3am; clubs to 4am or later at weekends.",
+    "dress_code_note": "Locals dress up for a night out, but student bars are casual; some clubs refuse sportswear. Carry a passport for ID if you look under 25.",
+    "student_nights": "Student nights run most weeknights around Concert Square and Seel Street, with cheap entry and drinks deals."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Class B: police can give a warning or an on-the-spot fine of up to GBP 90 for possession, and the maximum penalty is 5 years in prison.",
+    "verification": "verified",
+    "source": "https://www.gov.uk/penalties-drug-possession-dealing"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "A street-drinking Public Spaces Protection Order issued on 3 September 2026 covers the city centre, Bramley-Moore Dock (Everton's stadium) and Paddington Village: officers can tell you to stop or hand over alcohol, and refusing is an offence.",
+    "verification": "verified",
+    "sources": [
+      "https://liverpool.gov.uk/communities-and-safety/crime-and-safety/public-space-protection-orders",
+      "https://www.gov.uk/alcohol-young-people-law"
+    ]
+  },
+  "events_by_month": {
+    "Feb": [
+      "Chinese New Year in Chinatown"
+    ],
+    "Apr": [
+      "Grand National at Aintree (8-10 April 2027)"
+    ],
+    "May": [
+      "Liverpool Sound City (2-3 May in 2026)"
+    ],
+    "Jun": [
+      "Africa Oyé, a free African music festival in Sefton Park (19-20 June 2027)",
+      "On the Waterfront concerts at the Pier Head"
+    ],
+    "Jul": [
+      "Tour de France Grand Départ stage finishes on the waterfront (3 July 2027)",
+      "Liverpool Pride"
+    ],
+    "Aug": [
+      "International Beatleweek (25-31 August 2027)",
+      "Creamfields dance festival at Daresbury (bank holiday weekend)"
+    ],
+    "Oct": [
+      "River of Light trail along the waterfront (late October into November)"
+    ],
+    "Nov": [
+      "Christmas market on St George's Plateau opens"
+    ],
+    "Dec": [
+      "Christmas market and ice rink"
+    ]
+  },
+  "events_verification": "Grand National, Africa Oyé, Tour de France and Beatleweek 2027 dates verified; others recurring (knowledge; confirm yearly dates)",
+  "events_sources": [
+    "https://www.visitliverpool.com/blog/post/whats-on-in-liverpool-city-region-2026/",
+    "https://www.cavernclub.com/opening-times-and-prices/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Cold wind off the Mersey, rain and early dark; fine for museums and gigs"
+      },
+      {
+        "month": "Apr",
+        "why": "Grand National weekend (8-10 April 2027) fills hotels at the year's highest prices"
+      }
+    ],
+    "weather_summary": "Mild and breezy with rain in every month; summers are cool and winters rarely freeze."
+  },
+  "costs": {
+    "hostel_bed": [
+      15,
+      40
+    ],
+    "budget_hotel": [
+      55,
+      100
+    ],
+    "mid_hotel": [
+      100,
+      170
+    ],
+    "daily_budget": 45,
+    "currency": "GBP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "GBP 2 per night per occupied room or apartment, charged as the Liverpool visitor charge since 1 June 2025 at hotels and serviced accommodation in the Accommodation BID with a rateable value of GBP 45,000 or more.",
+      "verification": "verified",
+      "sources": [
+        "https://liverpoolexpress.co.uk/yes-vote-on-2-overnight-visitor-charge-in-liverpool/",
+        "https://liverpoolbidcompany.com/accommodation-bid/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe and famously friendly; the main risks are theft and drunken trouble on big nights out and match days.",
+    "pickpocket_hotspots": [
+      "Concert Square and Seel Street on weekend nights",
+      "Mathew Street bars",
+      "Lime Street station",
+      "Liverpool ONE shopping streets",
+      "Crowds around Anfield and the waterfront stadium on match days"
+    ],
+    "scams": [
+      "Ticket touts and social-media sellers offering Liverpool FC or Everton tickets that turn out to be fake",
+      "Unbooked private-hire cars offering rides outside clubs: only black cabs can be hailed",
+      "Unofficial 'Beatles tour' sellers on the street; book the named tours directly"
+    ],
+    "areas_caution_night": [
+      "Concert Square and Seel Street at closing time (rowdy crowds)",
+      "The dock road north of the Pier Head, which is poorly lit and empty outside match days"
+    ],
+    "emergency": "999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone everywhere; the Cavern Club is card only. Buses still take cash.",
+    "tap_water": "Safe.",
+    "plug": "Type G",
+    "sim_esim": "See country rules.",
+    "closures": "National Museums Liverpool venues usually close on Mondays outside school holidays. The Maritime Museum and International Slavery Museum are closed for a multi-year rebuild, and Tate's Albert Dock building is shut until its 2027 reopening.",
+    "lgbtq": "Friendly; the Pride Quarter around Stanley Street has rainbow street signs, and Liverpool Pride is held each July.",
+    "accessibility": "The waterfront and shopping centre are flat; the climb to Hope Street and the cathedrals is steep. Merseyrail's newer trains have level boarding and all black cabs take wheelchairs."
+  },
+  "etiquette": [
+    "Never buy, carry or joke about The Sun newspaper; it has been boycotted here since its Hillsborough coverage in 1989",
+    "Locals are Scousers and proud of it; do not attempt the accent",
+    "People talk to strangers at bus stops and bars; chat back",
+    "Red (Liverpool) and blue (Everton) fans share families, but do not wear Manchester United colours on a night out"
+  ],
+  "rules_and_fines_2026": [
+    "Street drinking order (from 3 September 2026) covers the city centre and the area around Everton's stadium: hand over alcohol if an officer asks",
+    "Visitor charge of GBP 2 per room per night at larger city hotels and serviced apartments",
+    "Merseyrail contactless: tap in and tap out with the same card or device on every journey",
+    "Hire e-scooters need a driving licence and cannot be ridden on pavements; privately owned e-scooters are illegal on public roads",
+    "UK ETA (GBP 20) required before boarding a flight to the UK"
+  ],
+  "whats_new_2026": [
+    "Merseyrail accepts contactless bank cards and phones for tap-in, tap-out travel since 25 February 2026; rail fares frozen until March 2027",
+    "Buses are moving into public control: single-operator day and weekly passes are being withdrawn area by area from September 2026, leaving the GBP 2 single and all-operator Solo tickets. Capped contactless on buses is due in autumn 2027",
+    "Bolt replaced Voi as the city's e-scooter and e-bike hire operator in February 2026",
+    "A new Mersey Ferry, Royal Daffodil, entered service in November 2026",
+    "Avanti West Coast trains now stop at Liverpool South Parkway for the airport, and direct North Wales coast trains began calling there on 17 May 2026",
+    "City centre street-drinking order issued on 3 September 2026",
+    "The UK government confirmed in September 2026 that mayors in England will get powers to add an overnight visitor levy; the Liverpool City Region mayor backs one, but no rate or start date is set"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "music",
+      "beatles",
+      "football",
+      "museums",
+      "nightlife",
+      "waterfront"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Apr",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "One of the cheapest UK cities for food, drink and transport. Pairs naturally with Manchester (40 minutes by train). Avoid Grand National weekend and Liverpool FC home weekends for cheaper beds."
+  },
+  "sources": [
+    {
+      "label": "Merseytravel: bus tickets and prices",
+      "url": "https://www.merseytravel.gov.uk/travel-updates/bus-changes/new-tickets-and-prices/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Merseytravel: Merseyrail contactless Tap & Go",
+      "url": "https://www.merseytravel.gov.uk/news/new-easier-to-use-era-starts-on-merseyrail-as-tap-and-go-extended-to-bank-cards-watches-and-smartphones/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Merseytravel: N1 night bus",
+      "url": "https://www.merseytravel.gov.uk/bus/n1-night-bus/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Liverpool John Lennon Airport: by bus",
+      "url": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-bus",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Liverpool John Lennon Airport: by rail",
+      "url": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-rail",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Liverpool John Lennon Airport: by taxi",
+      "url": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-taxi",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Liverpool Express: GBP 2 visitor charge ballot",
+      "url": "https://liverpoolexpress.co.uk/yes-vote-on-2-overnight-visitor-charge-in-liverpool/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Liverpool BID Company: Accommodation BID",
+      "url": "https://liverpoolbidcompany.com/accommodation-bid/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "The Beatles Story tickets",
+      "url": "https://www.beatlesstory.com/tickets/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Cavern Club opening times and prices",
+      "url": "https://www.cavernclub.com/opening-times-and-prices/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Liverpool FC stadium tours",
+      "url": "https://www.liverpoolfc.com/stadium-tours",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Tate Liverpool + RIBA North",
+      "url": "https://www.tate.org.uk/visit/tate-liverpool",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Liverpool City Council: Public Space Protection Orders",
+      "url": "https://liverpool.gov.uk/communities-and-safety/crime-and-safety/public-space-protection-orders",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Liverpool City Council: e-scooters and e-bikes for hire",
+      "url": "https://liverpool.gov.uk/parking-roads-and-travel/getting-around-liverpool/e-scooters-and-e-bikes-for-hire",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Visit Liverpool: what's on 2026-2027",
+      "url": "https://www.visitliverpool.com/blog/post/whats-on-in-liverpool-city-region-2026/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GOV.UK: drug possession penalties",
+      "url": "https://www.gov.uk/penalties-drug-possession-dealing",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GOV.UK: alcohol and young people",
+      "url": "https://www.gov.uk/alcohol-young-people-law",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Liverpool Express: Bolt e-scooters and e-bikes launch",
+      "url": "https://liverpoolexpress.co.uk/bolt-launching-new-shared-scooters-and-e-bikes-in-liverpool-from-sunday-1-february/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "GOV.UK: overnight visitor levy for mayors",
+      "url": "https://www.gov.uk/government/news/levy-on-overnight-trips-will-help-mayors-invest-in-local-growth",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "ICAEW: government confirms visitor levy powers",
+      "url": "https://www.icaew.com/insights/tax-news/2026/sep-2026/government-confirms-new-tourist-levy",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Merseyrail single and day fares, and the Saveaway price (Merseytravel fare tables were not found)",
+      "Train fare from Liverpool South Parkway and from Manchester Airport to Lime Street",
+      "Airport taxi fare",
+      "Whether the GBP 2 bus cap applies to the 500 airport express in the same way as other routes",
+      "Visitor charge is per room, not per person; the cost estimate treats it as GBP 2 per person. VAT treatment not confirmed",
+      "Street-drinking order: fixed penalty amount (consultation proposed up to GBP 100)",
+      "Maritime Museum and International Slavery Museum reopening dates; Tate Liverpool 2027 reopening date",
+      "Liverpool Pride, Sound City, River of Light and Christmas market dates for the study year",
+      "Anfield tour price: which tour the GBP 17 'from' price covers; Everton stadium tour price",
+      "Venue, cafe and market names; Philharmonic Dining Rooms confirmed only through listings",
+      "Safety section is general knowledge, not sourced",
+      "Whether a US driving licence is accepted for Bolt e-scooters"
+    ]
+  }
+}

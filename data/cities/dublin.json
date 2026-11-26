@@ -1,0 +1,714 @@
+{
+  "id": "dublin",
+  "name": "Dublin",
+  "country_code": "IE",
+  "region": "Western Europe",
+  "lat": 53.3498,
+  "lng": -6.2603,
+  "timezone": "Europe/Dublin",
+  "currency": "EUR",
+  "languages": [
+    "English",
+    "Irish"
+  ],
+  "tagline": "A small, sociable capital of pubs, live music and writers, with sea cliffs a short train ride away; fun but pricey.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Trinity College Dublin",
+      "University College Dublin (UCD)",
+      "Dublin City University (DCU)",
+      "Technological University Dublin",
+      "CIEE, IES Abroad, CEA CAPA, Arcadia and Champlain College program centers"
+    ],
+    "note": "Ireland is one of the most popular English-speaking destinations for US students, and most of them are based in Dublin."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "DUB",
+        "name": "Dublin Airport (US preclearance on the way home)",
+        "km_to_center": 10
+      }
+    ],
+    "main_rail_stations": [
+      "Heuston (trains to Cork, Galway, Limerick, Killarney)",
+      "Connolly (Enterprise to Belfast, trains to Sligo and Wexford, DART)",
+      "Pearse and Tara Street (DART and commuter trains)"
+    ],
+    "intercity_bus": "Busáras (central bus station) for Bus Éireann and Expressway; Citylink, Aircoach and Dublin Express coaches to Galway, Cork and Belfast leave from on-street stops on the quays and around O'Connell Street"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "DUB",
+      "mode": "express coach",
+      "route": "Dublin Express 782 / 784",
+      "to": "O'Connell Street, Trinity College, Temple Bar, Heuston station",
+      "minutes": 30,
+      "price": 9,
+      "currency": "EUR",
+      "notes": "From EUR 9 one way when booked online (operator figure dated April 2026; one reseller lists EUR 10). Leaves from both terminals up to every 7-8 minutes, about 4am-12:30am. Card only, no cash. There is no train or tram to the airport.",
+      "verification": "verified",
+      "sources": [
+        "https://www.dublinexpress.ie/blog/cheapest-way-to-get-to-temple-bar-from-dublin-airport",
+        "https://www.tcd.ie/study/international/arriving-in-ireland/airport/"
+      ]
+    },
+    {
+      "from_iata": "DUB",
+      "mode": "express coach",
+      "route": "Aircoach 700",
+      "to": "O'Connell Street, Trinity College, Kildare Street, then south to Leopardstown",
+      "minutes": 35,
+      "price": 8,
+      "currency": "EUR",
+      "notes": "About EUR 8 to the centre according to Trinity's arrivals page; a reseller lists EUR 10, so check when booking. Runs 24 hours, every 15 minutes at peak. Card, phone or cash on board. Routes 702 and 703 go to the southern suburbs and coast.",
+      "verification": "verified",
+      "source": "https://www.tcd.ie/study/international/arriving-in-ireland/airport/"
+    },
+    {
+      "from_iata": "DUB",
+      "mode": "city bus",
+      "route": "Dublin Bus 16 or 41",
+      "to": "O'Connell Street (16 continues to the south side)",
+      "minutes": 45,
+      "price": 2,
+      "currency": "EUR",
+      "notes": "The cheapest way in: the normal EUR 2 Leap fare (EUR 1 on a Young Adult or Student Leap card), or EUR 2.60 in exact coins. No bank cards on board, so buy a Leap card in the terminal shop first. Route 41 runs 24 hours; route 16 about 6am-11:30pm. Little luggage space.",
+      "verification": "verified",
+      "sources": [
+        "https://www.transportforireland.ie/fare-new/dublin-bus",
+        "https://www.tcd.ie/study/international/arriving-in-ireland/airport/"
+      ]
+    },
+    {
+      "from_iata": "DUB",
+      "mode": "taxi",
+      "route": "Metered taxi from the rank outside each terminal",
+      "to": "City center",
+      "minutes": 25,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Roughly EUR 30-45 on the meter depending on traffic, time of day and where you are going. All taxis take cards. FREENOW, Uber and Bolt only book these same licensed taxis.",
+      "verification": "verified",
+      "source": "https://www.tcd.ie/study/international/arriving-in-ireland/airport/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The center is compact and mostly walked. Buses do most of the work; two Luas tram lines (Red and Green) and the coastal DART train fill in. There is no metro.",
+    "tickets": [
+      {
+        "name": "TFI 90-minute fare (Leap card: bus, Luas, DART)",
+        "price": 2,
+        "currency": "EUR",
+        "notes": "EUR 1 on a Young Adult (19-25) or Student Leap card. Unlimited changes between bus, tram and train within 90 minutes. Rises to EUR 2.30 (EUR 1.15) in January 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://www.transportforireland.ie/fares/leap-card/tfi-90-minute-fare/",
+          "https://www.nationaltransport.ie/news/changes-announced-to-public-transport-fares-from-2027-while-free-travel-and-key-discounts-maintained/"
+        ]
+      },
+      {
+        "name": "Bus cash fare (longer trip, exact coins)",
+        "price": 2.6,
+        "currency": "EUR",
+        "notes": "Short hop EUR 2 cash or EUR 1.50 on Leap. Drivers give no change and take no cards.",
+        "verification": "verified",
+        "source": "https://www.transportforireland.ie/fare-new/dublin-bus"
+      },
+      {
+        "name": "Leap daily cap (bus, Luas, DART)",
+        "price": 6,
+        "currency": "EUR",
+        "notes": "Weekly cap EUR 24 (Monday to Sunday). Half price on a Young Adult or Student Leap card. Airport coaches and tours are not included.",
+        "verification": "verified",
+        "source": "https://www.transportforireland.ie/fares/leap-card/tfi-90-minute-fare/"
+      },
+      {
+        "name": "Leap Visitor Card, 24 hours",
+        "price": 8,
+        "currency": "EUR",
+        "notes": "72 hours EUR 18, 7 days EUR 24: unlimited Dublin Bus, Go-Ahead, Luas, DART and commuter rail. Some guides still quote older, higher prices. Sold at the airport and in city shops.",
+        "verification": "verified",
+        "source": "https://www.dublinbus.ie/fares-and-tickets/adult"
+      }
+    ],
+    "passes": [
+      "Leap Visitor Card: 24 hours EUR 8, 72 hours EUR 18, 7 days EUR 24 (not valid on Aircoach or Dublin Express)",
+      "Leap caps: EUR 6 a day and EUR 24 a week for adults, half that with a Young Adult or Student Leap card",
+      "Young Adult Leap card (ages 19-25) or Student Leap card: 50% off; semester students should apply in their first week"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "TFI Live (journey planner and real-time departures)",
+      "TFI Go (mobile bus tickets)",
+      "TFI Leap Top-Up",
+      "Irish Rail",
+      "FREENOW"
+    ],
+    "rideshare": [
+      "FREENOW (the biggest taxi app)",
+      "Uber (books licensed taxis only)",
+      "Bolt (licensed taxis)"
+    ],
+    "bikes_scooters": "dublinbikes docked bike share (short-term ticket or cheap annual pass), plus Bleeper and Moby dockless bikes and e-bikes. Privately owned e-scooters are legal for riders over 16, but there is no shared scooter scheme.",
+    "night_transport": "Luas and DART stop at about 12:30am. A handful of bus routes run 24 hours, including the 41 to the airport, and Nitelink buses run on Friday and Saturday nights. Taxis are hard to get at 2-3am closing time, so book one in an app before you leave the bar."
+  },
+  "neighborhoods": [
+    {
+      "name": "Temple Bar and the south city center",
+      "vibe": "Cobbled tourist core, loud pubs, everything on the doorstep",
+      "stay_here_if": "You want to walk everywhere and do not mind noise and top prices"
+    },
+    {
+      "name": "Camden Street and Portobello",
+      "vibe": "Student bars, late clubs, brunch spots, canal walks",
+      "stay_here_if": "Nightlife and food are the priority"
+    },
+    {
+      "name": "Smithfield and Stoneybatter",
+      "vibe": "Old market square, traditional music pubs, local cafes, Luas Red Line",
+      "stay_here_if": "You want a local feel and cheaper hostels north of the river"
+    },
+    {
+      "name": "The Liberties",
+      "vibe": "Historic working-class quarter around Guinness, distilleries and markets",
+      "stay_here_if": "You want budget rooms within a walk of the center"
+    },
+    {
+      "name": "Rathmines and Ranelagh",
+      "vibe": "Leafy student and young-professional suburbs on the Green Line",
+      "stay_here_if": "You are staying longer and want quieter streets"
+    },
+    {
+      "name": "Docklands (Grand Canal Dock)",
+      "vibe": "Modern tech district, waterside bars, DART station",
+      "stay_here_if": "You want newer hotels and an easy train to the coast"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Trinity College and the Book of Kells Experience",
+      "category": "museum",
+      "why": "A 1,200-year-old illuminated gospel and the barrel-vaulted Long Room of the Old Library",
+      "price_note": "From EUR 21.50 for the full Book of Kells Experience and from EUR 19 for the shorter Book of Kells and Old Library ticket; prices move with date and time. Walking the campus is free.",
+      "booking": "required",
+      "student_tip": "Most books are out of the Long Room while the Old Library is restored, and a full closure is planned; check what is open before you pay",
+      "verification": "verified",
+      "source": "https://www.visittrinity.ie/book-of-kells/book-of-kells-tickets/"
+    },
+    {
+      "name": "Guinness Storehouse",
+      "category": "experience",
+      "why": "Seven floors on Ireland's most famous beer, ending with a pint in the rooftop Gravity Bar",
+      "price_note": "From EUR 24 online; the price changes by date and time and is cheapest on the official site. Includes a pint or a Guinness 0.0.",
+      "booking": "recommended",
+      "student_tip": "Early weekday slots are the cheapest and quietest",
+      "verification": "verified",
+      "source": "https://www.guinness-storehouse.com/en/booking"
+    },
+    {
+      "name": "Kilmainham Gaol",
+      "category": "history",
+      "why": "The prison where the leaders of the 1916 Rising were held and shot; the best single lesson in Irish history",
+      "price_note": "EUR 8 adult, EUR 4 with student ID. Guided tour only. Tickets are valid only from the official site; resold tickets are refused.",
+      "booking": "required",
+      "student_tip": "Slots sell out weeks ahead; look for returned tickets on the official site early in the morning",
+      "verification": "verified",
+      "source": "https://heritageireland.ie/places-to-visit/kilmainham-gaol/"
+    },
+    {
+      "name": "National Museum of Ireland: Archaeology",
+      "category": "museum",
+      "why": "Celtic gold, Viking Dublin and Iron Age bog bodies",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "National Gallery of Ireland",
+      "category": "museum",
+      "why": "Caravaggio, Vermeer and the best collection of Irish painting",
+      "price_note": "Free; some special exhibitions are paid",
+      "booking": "none"
+    },
+    {
+      "name": "EPIC The Irish Emigration Museum",
+      "category": "museum",
+      "why": "Interactive story of the 10 million people who left Ireland; good if you have Irish roots",
+      "price_note": "Paid; student rate with ID",
+      "booking": "recommended"
+    },
+    {
+      "name": "St Patrick's Cathedral and Christ Church Cathedral",
+      "category": "landmark",
+      "why": "Two medieval cathedrals ten minutes apart; Jonathan Swift is buried in St Patrick's",
+      "price_note": "Both paid; student rates. Free if you attend a service or choral evensong.",
+      "booking": "none"
+    },
+    {
+      "name": "Phoenix Park",
+      "category": "outdoors",
+      "why": "One of Europe's largest city parks, with a wild deer herd and the President's residence",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Rent a bike at the Parkgate Street entrance; do not feed the deer"
+    },
+    {
+      "name": "Temple Bar and the Ha'penny Bridge",
+      "category": "neighborhood",
+      "why": "Cobbled lanes, buskers and the city's postcard bridge",
+      "price_note": "Free to wander; pints here cost the most in Ireland",
+      "booking": "none"
+    },
+    {
+      "name": "Jameson Distillery Bow St.",
+      "category": "experience",
+      "why": "Whiskey tour and tasting in the original Smithfield distillery",
+      "price_note": "Paid tours; 18+ to taste",
+      "booking": "recommended"
+    },
+    {
+      "name": "Howth Cliff Walk",
+      "category": "outdoors",
+      "why": "Sea cliffs, a lighthouse and a fishing harbor 30 minutes from the center by DART",
+      "price_note": "Free; just the train fare",
+      "booking": "none",
+      "student_tip": "Do the loop first, then fish and chips on the pier"
+    }
+  ],
+  "free_and_cheap": [
+    "National Museum (three Dublin sites), National Gallery and the Hugh Lane gallery are all free",
+    "Walk Trinity's front square, St Stephen's Green, Merrion Square and the Georgian doors",
+    "Phoenix Park: the deer herd, the Wellington obelisk and miles of paths",
+    "Free traditional music sessions most nights in Smithfield and on the edges of Temple Bar (buy one drink)",
+    "DART to Howth, Dalkey or Bray on the EUR 2 Leap fare for a sea walk",
+    "Culture Night in September: hundreds of venues open free and late"
+  ],
+  "student_discounts": [
+    "Young Adult (19-25) and Student Leap cards halve bus, Luas and DART fares",
+    "Heritage Ireland sites such as Kilmainham Gaol charge students half the adult price",
+    "Most paid museums, cathedrals and tours have a student rate; carry your university ID or an ISIC card",
+    "Cinemas, theaters (the Abbey and the Gate) and many barbers and restaurants near the universities run student deals"
+  ],
+  "hidden_gems": [
+    "Marsh's Library, an untouched 1707 library beside St Patrick's Cathedral",
+    "Chester Beatty library of manuscripts and its roof garden (free; inside the Dublin Castle grounds, so check access during the 2026 closure)",
+    "Iveagh Gardens, the walled park behind the National Concert Hall",
+    "Great South Wall walk out to the red Poolbeg Lighthouse",
+    "Glasnevin Cemetery and the National Botanic Gardens next door (gardens free)",
+    "14 Henrietta Street tenement museum"
+  ],
+  "day_trips": [
+    {
+      "name": "Howth",
+      "minutes": 30,
+      "mode": "DART",
+      "why": "Cliff loop walk, seals in the harbor, seafood"
+    },
+    {
+      "name": "Glendalough and the Wicklow Mountains",
+      "minutes": 90,
+      "mode": "bus or day tour",
+      "why": "Monastic ruins, two lakes and proper hiking trails"
+    },
+    {
+      "name": "Malahide Castle",
+      "minutes": 25,
+      "mode": "DART",
+      "why": "Castle, gardens and a seaside village"
+    },
+    {
+      "name": "Dalkey and Killiney Hill",
+      "minutes": 30,
+      "mode": "DART",
+      "why": "Pretty coastal village and a short hill walk over Dublin Bay"
+    },
+    {
+      "name": "Brú na Bóinne (Newgrange)",
+      "minutes": 60,
+      "mode": "day tour or bus via Drogheda",
+      "why": "A 5,000-year-old passage tomb, older than the pyramids; entry by timed ticket only"
+    },
+    {
+      "name": "Kilkenny",
+      "minutes": 95,
+      "mode": "train from Heuston",
+      "why": "Medieval lanes, a castle and a brewery tour"
+    },
+    {
+      "name": "Belfast",
+      "minutes": 125,
+      "mode": "Enterprise train from Connolly or coach",
+      "why": "Titanic Belfast and the political murals; it is the UK, so you need a UK ETA"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "galway",
+    "cork",
+    "belfast",
+    "edinburgh",
+    "london",
+    "liverpool",
+    "glasgow",
+    "amsterdam",
+    "paris"
+  ],
+  "food_drink": {
+    "must_try": [
+      "A pint of Guinness (it does taste better here)",
+      "Full Irish breakfast with black and white pudding",
+      "Irish stew or beef and Guinness stew",
+      "Dublin coddle (sausage, bacon and potato stew)",
+      "Seafood chowder with brown soda bread",
+      "Spice bag (the Dublin takeaway classic: salt-and-chili chicken and chips)",
+      "Fish and chips from a traditional chipper",
+      "Irish whiskey, neat or in an Irish coffee"
+    ],
+    "cheap_eats": [
+      "Deli-counter chicken fillet roll from a Spar or Centra (about EUR 5-6)",
+      "Spice bag from a Chinese takeaway",
+      "Pub carvery lunch",
+      "Early-bird set menus before about 6:30pm",
+      "Asian restaurants on Capel Street and Parnell Street"
+    ],
+    "coffee": [
+      "3fe (specialty roaster)",
+      "Bewley's on Grafton Street (historic cafe, pricey)"
+    ],
+    "markets": [
+      "Temple Bar Food Market (Saturdays)",
+      "George's Street Arcade",
+      "Moore Street fruit and vegetable stalls",
+      "Howth Market (weekends)"
+    ],
+    "typical_prices": {
+      "coffee": 3.9,
+      "pint": 7,
+      "cheap_meal": 12,
+      "sit_down_meal": 30,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Temple Bar",
+        "vibe": "Live music in every pub, tourists, the highest prices in the country"
+      },
+      {
+        "name": "Camden Street, Wexford Street and Harcourt Street",
+        "vibe": "Where students actually go: packed bars and late clubs"
+      },
+      {
+        "name": "South William Street and George's Street",
+        "vibe": "Cocktail bars, terraces and the main LGBTQ+ venues"
+      },
+      {
+        "name": "Smithfield and Stoneybatter",
+        "vibe": "Traditional music sessions and craft beer pubs"
+      }
+    ],
+    "venues": [
+      {
+        "name": "The Cobblestone",
+        "type": "traditional music pub",
+        "note": "Family-run Smithfield pub with free trad sessions every night"
+      },
+      {
+        "name": "Whelan's",
+        "type": "live music venue",
+        "note": "Wexford Street indie institution; gigs most nights and a late bar"
+      },
+      {
+        "name": "The Workman's Club",
+        "type": "bar and club",
+        "note": "Townhouse venue on Wellington Quay with gigs and alternative DJ nights"
+      },
+      {
+        "name": "The George",
+        "type": "LGBTQ+ bar and club",
+        "note": "Ireland's best-known gay venue, on South Great George's Street; drag shows"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs close about 11:30pm Monday-Thursday, 12:30am Friday-Saturday and 11pm Sunday. Late bars and clubs run to about 2:30am. Nights start early: pubs are busy from 6pm.",
+    "dress_code_note": "Casual in pubs. Harcourt Street clubs turn away sportswear and can set a door age of 20, 21 or 23, so carry your passport or a passport card, not a US driving licence.",
+    "student_nights": "Cheap-drink student nights run Monday to Thursday in the Harcourt Street and Camden Street clubs; university societies sell tickets for their own nights. Buying rounds gets expensive fast, so say if you are sitting one out."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in streets and parks is banned under city by-laws; gardaí can take the alcohol and issue a fine. Shops sell alcohol only from 10:30am (12:30pm Sundays) to 10pm.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "TradFest Temple Bar, folk and traditional music (late January)"
+    ],
+    "Feb": [
+      "Six Nations rugby home games at the Aviva Stadium (February-March)",
+      "Dublin International Film Festival"
+    ],
+    "Mar": [
+      "St Patrick's Festival and parade (17 March)"
+    ],
+    "Jun": [
+      "Bloomsday, James Joyce readings and costumes (16 June)",
+      "Dublin Pride parade (late June)"
+    ],
+    "Jul": [
+      "All-Ireland hurling and Gaelic football finals at Croke Park (late July)",
+      "Longitude music festival in Marlay Park"
+    ],
+    "Sep": [
+      "Dublin Fringe Festival",
+      "Culture Night, free late openings across the city"
+    ],
+    "Oct": [
+      "Dublin Theatre Festival",
+      "Bram Stoker Festival (Halloween weekend)",
+      "Dublin Marathon (last Sunday of October)"
+    ],
+    "Dec": [
+      "Christmas lights and markets",
+      "New Year's Festival Dublin"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "17 March",
+        "why": "St Patrick's Day week: beds cost two to three times the normal rate and sell out months ahead"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Short, dark, wet days (sunset near 4pm in December), though January and February have the lowest prices"
+      }
+    ],
+    "weather_summary": "Mild and changeable all year: rarely hot, rarely freezing, and a shower is always possible. Pack a rain jacket, not an umbrella."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      70
+    ],
+    "budget_hotel": [
+      120,
+      200
+    ],
+    "mid_hotel": [
+      180,
+      300
+    ],
+    "daily_budget": 75,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Dublin as of this research; the city's councils want a levy of up to EUR 5 a night, but no law allows one yet.",
+      "verification": "verified",
+      "sources": [
+        "https://universityofgalway.ie/about-us/news-and-events/news-archive/2026/september/visitor-levy-in-ireland-could-raise-more-than-200m---research-shows.html",
+        "https://www.go-to-ireland.com/will-a-10-euro-tax-soon-apply-to-tourists-staying-in-dublin/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe and very friendly. Most trouble is petty theft and drink-fueled disorder late at night in the center.",
+    "pickpocket_hotspots": [
+      "Temple Bar at night",
+      "O'Connell Street and Henry Street",
+      "Grafton Street crowds",
+      "Luas Red Line trams",
+      "Phones snatched from hands or cafe tables by thieves on bikes and e-scooters"
+    ],
+    "scams": [
+      "Temple Bar pubs that raise drink prices late at night: check the price list before ordering",
+      "Fake or resold tickets for Kilmainham Gaol, concerts and Croke Park matches",
+      "Fake rental listings aimed at students: never pay a deposit before seeing the room",
+      "Card skimming and 'helpful' strangers at ATMs"
+    ],
+    "areas_caution_night": [
+      "O'Connell Street, Talbot Street and the Liffey boardwalk late at night",
+      "Around Connolly station and Busáras after dark",
+      "Quiet stretches of the Luas Red Line late in the evening"
+    ],
+    "emergency": "112 or 999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone nearly everywhere. Buses are the exception: Leap card, TFI Go app or exact coins.",
+    "tap_water": "Safe.",
+    "plug": "Type G",
+    "sim_esim": "See country rules.",
+    "closures": "Dublin Castle is closed to the public until January 2027. National museums keep short hours on Sundays and Mondays. Almost everything, including public transport, shuts on 25 December.",
+    "lgbtq": "Very friendly; Ireland voted for marriage equality in 2015. The scene centers on South Great George's Street and Capel Street; Pride is in late June.",
+    "accessibility": "Buses, Luas trams and most DART stations are step-free. Georgian buildings and old pubs often have steps, and Temple Bar is cobbled."
+  },
+  "etiquette": [
+    "Pubs run on rounds: if someone buys you a drink, you buy the next one",
+    "Ireland is not part of the UK, and 'the British Isles' is not a welcome term",
+    "Thank the bus driver when you get off",
+    "Self-deprecating banter ('slagging') is friendly; give a little back",
+    "Order and pay at the bar; there is no table service in most pubs"
+  ],
+  "rules_and_fines_2026": [
+    "Drinking alcohol in streets and parks is banned by city by-laws",
+    "Shops cannot sell alcohol before 10:30am (12:30pm on Sundays) or after 10pm",
+    "Possession of any drug is a crime; since 1 September 2026 first-time adult offenders may be sent to a health appointment instead of court, at police discretion",
+    "Tap your Leap card on every bus and tram: inspectors issue fixed penalties for travelling without a valid ticket",
+    "A day trip to Belfast or the Giant's Causeway needs a UK ETA, even though nobody checks at the border",
+    "Plastic bottles and cans carry a refundable deposit; return them to supermarket machines"
+  ],
+  "whats_new_2026": [
+    "Dublin Castle is closed to the public until January 2027 while it hosts Ireland's EU Council presidency",
+    "Public transport fares rise in January 2027: the 90-minute Leap fare goes from EUR 2 to EUR 2.30 (EUR 1 to EUR 1.15 for young adults and students)",
+    "Restaurant and cafe VAT fell from 13.5% to 9% on 1 July 2026; hotel rooms stay at 13.5%",
+    "A health referral scheme for first-time drug possession started on 1 September 2026; possession is still a crime",
+    "Trinity's Old Library is mid-restoration: most Long Room books are in storage",
+    "Bank cards still do not work on Dublin buses; tap-to-pay is planned for 2028"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "pubs",
+      "live-music",
+      "history",
+      "literature",
+      "nightlife",
+      "day-trips"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Lodging is the big cost: weekend, concert and match nights can double hotel prices, so favor Sunday-Thursday stays. Penalize the week of 17 March on cost. Good hub for Galway, Cork and Belfast by train or coach; Belfast needs a UK ETA."
+  },
+  "sources": [
+    {
+      "label": "Dublin Express airport coach fare (April 2026)",
+      "url": "https://www.dublinexpress.ie/blog/cheapest-way-to-get-to-temple-bar-from-dublin-airport",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Trinity College Dublin: getting from Dublin Airport",
+      "url": "https://www.tcd.ie/study/international/arriving-in-ireland/airport/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Transport for Ireland: Dublin Bus fares",
+      "url": "https://www.transportforireland.ie/fare-new/dublin-bus",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Transport for Ireland: TFI 90-minute fare and Leap caps",
+      "url": "https://www.transportforireland.ie/fares/leap-card/tfi-90-minute-fare/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "National Transport Authority: fare changes from January 2027",
+      "url": "https://www.nationaltransport.ie/news/changes-announced-to-public-transport-fares-from-2027-while-free-travel-and-key-discounts-maintained/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "NTA Fares Determination 2026 (PDF)",
+      "url": "https://www.nationaltransport.ie/wp-content/uploads/2026/09/NTA-FARES-DETERMINATION-2026.pdf",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Dublin Bus adult fares and Leap Visitor Card",
+      "url": "https://www.dublinbus.ie/fares-and-tickets/adult",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Visit Trinity: Book of Kells tickets",
+      "url": "https://www.visittrinity.ie/book-of-kells/book-of-kells-tickets/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Guinness Storehouse booking",
+      "url": "https://www.guinness-storehouse.com/en/booking",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Heritage Ireland: Kilmainham Gaol",
+      "url": "https://heritageireland.ie/places-to-visit/kilmainham-gaol/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Dublin Castle closure notice",
+      "url": "https://dublincastle.ie/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "University of Galway: visitor levy research (no levy in Ireland), September 2026",
+      "url": "https://universityofgalway.ie/about-us/news-and-events/news-archive/2026/september/visitor-levy-in-ireland-could-raise-more-than-200m---research-shows.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Go-to-Ireland: status of the Irish tourist tax proposal",
+      "url": "https://www.go-to-ireland.com/will-a-10-euro-tax-soon-apply-to-tourists-staying-in-dublin/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Irish Times: garda health referral scheme Q&A",
+      "url": "https://www.irishtimes.com/crime-law/2026/09/01/qa-how-will-gardai-decide-which-drug-offenders-get-a-second-chance-under-new-scheme/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Ibec: VAT changes from 1 July 2026",
+      "url": "https://www.ibec.ie/sfa/news-insights-and-events/insights/2026/07/14/vat-rates-in-ireland-2026---what-changed-from-1-july",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Tourism Ireland: traditional music pubs (The Cobblestone)",
+      "url": "https://www.ireland.com/en-us/magazine/music/great-pubs-for-traditional-music/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Time Out: Dublin clubs",
+      "url": "https://www.timeout.com/dublin/things-to-do/best-clubs-in-dublin",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "Aircoach 700 fare (about EUR 8 on Trinity's page; a reseller lists EUR 10; the operator fare page could not be opened)",
+      "Dublin Express fare (operator 'from EUR 9' vs reseller EUR 10)",
+      "Exact start date of the 2027 fare rise (NTA news release says January 2027; the determination document says 'during 2027')",
+      "Trinity Old Library closure dates",
+      "Whether the Chester Beatty library is reachable while the Dublin Castle campus is closed",
+      "Public drinking by-law and shop alcohol hours (knowledge)",
+      "Tap-to-pay on buses planned for 2028 (press reports, not opened)",
+      "Night-time caution streets (knowledge, not sourced)",
+      "24-hour bus route list and Nitelink schedule",
+      "Venue list (Whelan's and The George confirmed only through 2026 guide listings)",
+      "Deposit return scheme amounts",
+      "Event dates"
+    ]
+  }
+}

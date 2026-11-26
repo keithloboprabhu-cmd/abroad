@@ -1,0 +1,60 @@
+{
+  "code": "IE",
+  "name": "Ireland",
+  "schengen": false,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "English",
+    "Irish"
+  ],
+  "entry_us_citizens": {
+    "summary": "Ireland is in the EU but not in Schengen, so it runs its own border and Schengen rules do not apply. US citizens need no visa and no pre-travel authorisation for visits of up to 90 days; the passport must be valid until the day you leave. Days spent in Ireland do not count toward the Schengen 90/180 limit, and Schengen days do not count in Ireland.",
+    "cost": "No fee",
+    "verification": "verified",
+    "sources": [
+      "https://www.ireland.com/en-us/about-ireland/travel-information/visa-passport-embassy-information-in-ireland/",
+      "https://en.wikipedia.org/wiki/Visa_policy_of_Ireland"
+    ]
+  },
+  "entry_notes_unverified": "From background knowledge, not confirmed on an official page during this research (irishimmigration.ie and travel.state.gov could not be opened): the immigration officer at the airport decides how long you may stay, up to 90 days, and can ask for a return ticket, proof of funds and an address. Semester students staying more than 90 days must register with Irish immigration after arrival; their program explains how. Re-check before launch.",
+  "northern_ireland_note": "Belfast, Derry and the Giant's Causeway are in the United Kingdom. There are no routine checks on the land border, but US citizens still need a UK ETA before crossing from Ireland into Northern Ireland, including on a day tour from Dublin. You do not need an ETA for Ireland itself.",
+  "drinking_age": "18 (ID is checked; some late bars and clubs set their own door age of 20, 21 or 23)",
+  "cannabis": {
+    "status": "illegal",
+    "summary": "Cannabis is illegal and possession of any drug remains a criminal offence. For a first, small, personal-use offence gardaí (police) may give an adult caution or, since 1 September 2026, refer an adult to a health service appointment instead of prosecuting. Both are at police discretion and are not available to repeat offenders; otherwise you can be charged and convicted. A drug record can affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://www.irishtimes.com/crime-law/2026/09/01/qa-how-will-gardai-decide-which-drug-offenders-get-a-second-chance-under-new-scheme/"
+    ]
+  },
+  "emergency": {
+    "general": "112",
+    "alt": "999 also works"
+  },
+  "plugs": "Type G, 230V (the same three-pin plug as the UK)",
+  "tipping": "Not expected in pubs or for counter service. Restaurants: 10-12.5% for good table service when no service charge is on the bill. Taxis: round up.",
+  "tap_water": "Safe",
+  "payments": "Contactless card or phone almost everywhere. City buses in Dublin, Cork and Galway do not take bank cards yet (planned for Dublin in 2028): use a Leap card, the TFI Go app or exact coins. Keep a few coins for rural buses and market stalls.",
+  "rideshare_apps": [
+    "FREENOW",
+    "Uber",
+    "Bolt"
+  ],
+  "rideshare_note": "There is no private-car ride-hailing in Ireland. Every app, Uber included, books a licensed taxi at the regulated meter rate or a fixed quote.",
+  "transit_note": "A Leap card works on public buses, trams and trains in every Irish city. Ages 19-25 can get a Young Adult Leap card, and enrolled students a Student Leap card: both halve most fares. Public transport fares rise by about 15% on average in January 2027, the first general rise in eight years.",
+  "alcohol_sales": "Shops and supermarkets sell alcohol only from 10:30am (12:30pm on Sundays) to 10pm. Minimum unit pricing makes shop alcohol dearer than in most of Europe. Pubs close at about 11:30pm Monday to Thursday, 12:30am Friday and Saturday and 11pm Sunday; late bars and clubs run to about 2:30am. (Background knowledge; a long-promised reform of opening hours has not passed.)",
+  "accommodation_levy": "No overnight tourist tax or accommodation levy is in force anywhere in the Republic of Ireland as of November 2026. Dublin's councils have asked the government for a law allowing one (figures of up to EUR 5 a night have been discussed), but no law, rate or start date exists.",
+  "vat_note": "VAT on restaurant, cafe and hot takeaway food fell from 13.5% to 9% on 1 July 2026. Hotel and hostel rooms stay at 13.5% and alcohol at 23%.",
+  "sim": "Most US plans roam at a daily fee; an eSIM (Airalo, Holafly, Saily) or a prepaid SIM from Three, Vodafone, Eir, 48 or GoMo is cheaper for a semester. EU roaming rules cover trips to the continent; check whether your plan includes the UK before going to Belfast or London.",
+  "driving_side": "left",
+  "student_cards": "A Student Leap card or Young Adult Leap card (ages 19-25) halves most public transport fares. ISIC and university cards get reduced entry at many attractions; state heritage sites (Heritage Ireland) charge students about half the adult price.",
+  "sources_extra": [
+    "https://universityofgalway.ie/about-us/news-and-events/news-archive/2026/september/visitor-levy-in-ireland-could-raise-more-than-200m---research-shows.html",
+    "https://www.go-to-ireland.com/will-a-10-euro-tax-soon-apply-to-tourists-staying-in-dublin/",
+    "https://www.nationaltransport.ie/news/changes-announced-to-public-transport-fares-from-2027-while-free-travel-and-key-discounts-maintained/",
+    "https://www.ibec.ie/sfa/news-insights-and-events/insights/2026/07/14/vat-rates-in-ireland-2026---what-changed-from-1-july",
+    "https://visitbelfast.com/plan/electronic-travel-authorisation-eta/"
+  ],
+  "verification": "knowledge"
+}

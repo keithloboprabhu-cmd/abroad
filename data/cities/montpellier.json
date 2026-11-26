@@ -1,0 +1,627 @@
+{
+  "id": "montpellier",
+  "name": "Montpellier",
+  "country_code": "FR",
+  "region": "Western Europe",
+  "lat": 43.6108,
+  "lng": 3.8767,
+  "timezone": "Europe/Paris",
+  "currency": "EUR",
+  "languages": [
+    "French"
+  ],
+  "tagline": "A sunny Mediterranean student city with a car-free medieval core, 300 days of sun and beaches a tram and a bike ride away.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Université de Montpellier",
+      "Université Paul-Valéry Montpellier 3",
+      "Montpellier Business School",
+      "University of Minnesota Learning Abroad Center program",
+      "French-language schools used by US providers"
+    ],
+    "note": "One of France's most student-heavy cities (roughly one resident in four is a student), with a long-running flow of US language and semester students."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MPL",
+        "name": "Montpellier Méditerranée",
+        "km_to_center": 8
+      },
+      {
+        "iata": "FNI",
+        "name": "Nîmes Garons (a few Ryanair routes)",
+        "km_to_center": 60
+      },
+      {
+        "iata": "MRS",
+        "name": "Marseille Provence (many more budget flights)",
+        "km_to_center": 150
+      }
+    ],
+    "main_rail_stations": [
+      "Montpellier Saint-Roch (central; TGV to Paris in about 3h30, trains to Barcelona, Lyon, Marseille, Toulouse)",
+      "Montpellier Sud de France (out-of-town TGV and Ouigo station; tram line 1 has run there since October 2025)"
+    ],
+    "intercity_bus": "FlixBus and BlaBlaCar Bus from the Sabines bus station (tram line 2)"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MPL",
+      "mode": "shuttle bus + tram",
+      "route": "Airport shuttle line 620 to Place de l'Europe, then tram line 1",
+      "to": "Place de la Comédie / Gare Saint-Roch",
+      "minutes": 40,
+      "price": 3,
+      "currency": "EUR",
+      "notes": "EUR 3 is the combined shuttle + tram ticket; the shuttle alone is EUR 2. Buy on board the shuttle. The bus takes about 25 minutes to Place de l'Europe (Antigone) and also stops at Sud de France station; the tram adds about 10 minutes. It does not run late at night, so check the timetable for evening flights.",
+      "verification": "verified",
+      "sources": [
+        "https://www.montpellier.aeroport.fr/en/passengers/parking-access/access",
+        "https://www.montpellier-france.com/traveller-information/access-and-transportation/travel-to-montpellier/by-plane/"
+      ]
+    },
+    {
+      "from_iata": "MPL",
+      "mode": "taxi",
+      "route": "Official taxi rank outside arrivals",
+      "to": "City center",
+      "minutes": 15,
+      "price": 17,
+      "currency": "EUR",
+      "notes": "The tourist office quotes about EUR 17 by day to EUR 24 at night and warns that fares may have risen. Use only the marked rank: the airport warns about unlicensed drivers and online bookings that ask for payment up front.",
+      "verification": "verified",
+      "source": "https://www.montpellier-france.com/traveller-information/access-and-transportation/travel-to-montpellier/by-plane/"
+    },
+    {
+      "from_iata": "FNI",
+      "mode": "shuttle bus + train",
+      "route": "Airport bus to Nîmes station, then TER or TGV",
+      "to": "Montpellier Saint-Roch",
+      "minutes": 75,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The bus is timed to the few daily flights; the train from Nîmes takes about 30 minutes.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "MRS",
+      "mode": "shuttle bus + train",
+      "route": "Free shuttle to Vitrolles-Aéroport station or airport bus to Marseille Saint-Charles, then train",
+      "to": "Montpellier Saint-Roch",
+      "minutes": 150,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Only worth it for a much cheaper flight; allow 2.5 to 3 hours door to door.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The old center (the Écusson) is pedestrian-only. TaM runs five tram lines plus buses. Rides are free for residents of the metro area only; visitors must buy a ticket.",
+    "tickets": [
+      {
+        "name": "Ticket 1h30 (tram + bus, transfers included)",
+        "price": 2.1,
+        "currency": "EUR",
+        "notes": "Buy before boarding at a machine, by scanning the QR code at the stop or in the M'Ticket app; none are sold on the tram. Validate each time you board. Many blogs still quote the old EUR 1.60.",
+        "verification": "verified",
+        "sources": [
+          "https://www.montpellier-tourisme.fr/pratique/acces-et-transport/se-deplacer-dans-montpellier/en-tramway/",
+          "https://montpellier-mobilite.fr/tarifs-de-transport"
+        ]
+      },
+      {
+        "name": "10 x ticket 1h30 (M'Ticket app only)",
+        "price": 15,
+        "currency": "EUR",
+        "notes": "Works out at EUR 1.50 a ride. From an independent fare tracker that cites TaM's shop.",
+        "verification": "verified",
+        "source": "https://montpellier-mobilite.fr/tarifs-de-transport"
+      },
+      {
+        "name": "24-hour ticket",
+        "price": 6.5,
+        "currency": "EUR",
+        "notes": "Pays off from the fourth ride. One other site lists EUR 6; confirm at the machine.",
+        "verification": "verified",
+        "source": "https://montpellier-mobilite.fr/tarifs-de-transport"
+      }
+    ],
+    "passes": [
+      "Pass gratuité: free tram and bus for anyone living in the Montpellier metro area, including semester students with proof of a local address; apply in the M'Ticket app or at a TaM office",
+      "48-hour EUR 10.50, 72-hour EUR 12.50 and 7-day EUR 20.50 tickets",
+      "Under-26 non-resident monthly pass, about EUR 30",
+      "Montpellier City Card (24/48/72 hours): transit plus museum entries"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "M'Ticket TaM",
+      "TaM",
+      "SNCF Connect",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt"
+    ],
+    "bikes_scooters": "Vélomagg is TaM's bike share, with stations at most tram stops. A cycle path follows the Lez river toward the sea. The Écusson is closed to cars, so walking is usually fastest in the center.",
+    "night_transport": "Trams run until about 1am, later on Friday and Saturday nights. After that it is a taxi or Uber; the big clubs are outside the center, so plan the ride home before you go."
+  },
+  "neighborhoods": [
+    {
+      "name": "Écusson (historic center)",
+      "vibe": "Car-free medieval lanes, small squares, wine bars and boutiques around Place de la Comédie",
+      "stay_here_if": "You want everything on foot"
+    },
+    {
+      "name": "Beaux-Arts & Boutonnet",
+      "vibe": "Village-like streets north of the center, full of students, with tram line 1 to the campuses",
+      "stay_here_if": "You're visiting friends at the universities or want cheap local bars"
+    },
+    {
+      "name": "Gare Saint-Roch & Méditerranée",
+      "vibe": "Practical streets by the station with budget hotels, hostels and cheap international food",
+      "stay_here_if": "You have an early train or a tight budget"
+    },
+    {
+      "name": "Antigone & Port Marianne",
+      "vibe": "Monumental 1980s neoclassical district running down to the Lez river and the newer waterfront",
+      "stay_here_if": "You want a modern hotel near the airport shuttle stop"
+    },
+    {
+      "name": "Les Arceaux",
+      "vibe": "Calm residential quarter under the aqueduct with the city's best produce market",
+      "stay_here_if": "You want quiet nights ten minutes' walk from the old town"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Place de la Comédie",
+      "category": "landmark",
+      "why": "The huge oval square locals call 'the Egg': opera house, Three Graces fountain and the city's meeting point",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "The Écusson old town",
+      "category": "neighborhood",
+      "why": "A shield-shaped maze of medieval lanes, mansions with hidden courtyards and shaded squares",
+      "price_note": "Free to wander; the tourist office runs paid tours that open private courtyards",
+      "booking": "none"
+    },
+    {
+      "name": "Promenade du Peyrou, Arc de Triomphe & Saint-Clément aqueduct",
+      "category": "viewpoint",
+      "why": "Royal terrace with a water tower, a triumphal arch and views to the Cévennes and the sea",
+      "price_note": "Free; climbing the arch is by paid guided tour",
+      "booking": "none",
+      "student_tip": "The sunset spot; students picnic on the lawns"
+    },
+    {
+      "name": "Musée Fabre",
+      "category": "museum",
+      "why": "One of France's best regional art museums: Courbet, Bazille, Soulages",
+      "price_note": "From EUR 9; free on the first Sunday of the month; closed Mondays",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.tourisme-occitanie.com/fr/fiche/patrimoine-culturel/musee-fabre-de-montpellier-mediterranee-metropole-montpellier_TFOPCULAR0340000045/"
+    },
+    {
+      "name": "Cathédrale Saint-Pierre & Faculty of Medicine",
+      "category": "history",
+      "why": "A fortress-like cathedral porch beside the oldest medical school in the Western world still teaching",
+      "price_note": "Cathedral free; the medical school and its anatomy collection are by tourist-office tour only",
+      "booking": "recommended"
+    },
+    {
+      "name": "Jardin des Plantes",
+      "category": "outdoors",
+      "why": "France's oldest botanical garden, founded in 1593",
+      "price_note": "Free; closed Mondays",
+      "booking": "none"
+    },
+    {
+      "name": "Antigone & the Lez riverbank",
+      "category": "neighborhood",
+      "why": "Ricardo Bofill's monumental neoclassical district, leading to riverside paths and the new town hall",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Beaches: Palavas-les-Flots and Carnon",
+      "category": "outdoors",
+      "why": "Long sandy Mediterranean beaches about 11 km from the center",
+      "price_note": "Free; tram line 3 to the end, then a bus or a flat bike ride",
+      "booking": "none",
+      "student_tip": "Cycle the Lez river path all the way to the sea (about 45 minutes)"
+    },
+    {
+      "name": "MO.CO. contemporary art center",
+      "category": "museum",
+      "why": "Rotating contemporary shows across two sites: the Hôtel des Collections and La Panacée",
+      "price_note": "Hôtel des Collections is paid with a student rate; La Panacée is free",
+      "booking": "none"
+    },
+    {
+      "name": "Pavillon Populaire",
+      "category": "culture",
+      "why": "Serious international photography exhibitions on the Esplanade",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Marché du Lez",
+      "category": "food",
+      "why": "Converted riverside warehouses with food trucks, vintage stalls, bars and weekend events",
+      "price_note": "Free entry",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset from the Promenade du Peyrou",
+    "Pavillon Populaire photography shows and La Panacée are always free",
+    "Musée Fabre is free on the first Sunday of the month",
+    "Jardin des Plantes",
+    "Beach day by tram and bike",
+    "Les Estivales: Friday-evening wine and food stalls on the Esplanade in July and August (pay for a glass and tasting tickets)"
+  ],
+  "student_discounts": [
+    "Free TaM pass if you live in the metro area, even for one semester",
+    "Under-26 monthly TaM pass for non-residents",
+    "Occitanie's liO regional trains have youth fares for ages 18-26 and EUR 1 tickets on some weekends",
+    "SNCF Carte Avantage Jeune (ages 12-27) for 30% off TGVs",
+    "Student rates at MO.CO., cinemas and the opera"
+  ],
+  "hidden_gems": [
+    "Place de la Canourgue, the oldest and quietest square in the Écusson",
+    "Trompe-l'œil murals at Place Saint-Roch and Place Édouard-Adam",
+    "The medieval Mikvé (Jewish ritual bath), visited on tourist-office tours",
+    "Arceaux market under the aqueduct (Tuesday and Saturday mornings)",
+    "Parc Méric, the estate where the painter Bazille worked",
+    "Rue du Bras de Fer, the stepped lane under a stone arch"
+  ],
+  "day_trips": [
+    {
+      "name": "Sète",
+      "minutes": 20,
+      "mode": "TER train",
+      "why": "Working fishing port on canals; seafood, the hilltop view and long beaches"
+    },
+    {
+      "name": "Nîmes",
+      "minutes": 30,
+      "mode": "TER train",
+      "why": "The best-preserved Roman arena and temple in France"
+    },
+    {
+      "name": "Palavas-les-Flots",
+      "minutes": 45,
+      "mode": "tram line 3 + bus, or bike",
+      "why": "The nearest beach town"
+    },
+    {
+      "name": "Aigues-Mortes & the Camargue",
+      "minutes": 60,
+      "mode": "regional bus or train via Nîmes",
+      "why": "Walled medieval town, pink salt flats and flamingos"
+    },
+    {
+      "name": "Saint-Guilhem-le-Désert",
+      "minutes": 75,
+      "mode": "regional bus (more frequent in summer)",
+      "why": "Medieval abbey village in a gorge; river swimming at Pont du Diable"
+    },
+    {
+      "name": "Avignon",
+      "minutes": 65,
+      "mode": "TGV or TER",
+      "why": "Papal palace and the famous broken bridge"
+    },
+    {
+      "name": "Carcassonne",
+      "minutes": 90,
+      "mode": "train",
+      "why": "Europe's largest walled medieval city"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "barcelona",
+    "marseille",
+    "aix-en-provence",
+    "lyon",
+    "toulouse",
+    "paris",
+    "nice"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Tielle sétoise (spicy octopus pie from Sète)",
+      "Oysters and mussels from Bouzigues on the Thau lagoon",
+      "Brandade de morue (salt cod and olive oil purée)",
+      "Fougasse (flatbread with olives or bacon bits)",
+      "Grisettes de Montpellier (tiny honey and licorice sweets)",
+      "Pic Saint-Loup reds and Picpoul de Pinet white"
+    ],
+    "cheap_eats": [
+      "Halles Castellane and Halles Laissac market counters",
+      "Marché du Lez food trucks",
+      "Weekday lunch set menus (formule midi), about EUR 12-16",
+      "Kebab, tacos and bakery sandwiches around the station and the university quarter",
+      "Crous university restaurants if you have a French student card"
+    ],
+    "coffee": [
+      "Independent cafes in the Écusson around Rue des Étuves and Place de la Canourgue",
+      "Terraces on Place de la Comédie charge more; walk two streets in"
+    ],
+    "markets": [
+      "Halles Castellane (daily covered market)",
+      "Halles Laissac",
+      "Marché des Arceaux (Tuesday and Saturday mornings)",
+      "Marché du Lez"
+    ],
+    "typical_prices": {
+      "coffee": 1.8,
+      "beer": 6,
+      "cheap_meal": 12,
+      "sit_down_meal": 26,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Place Jean-Jaurès & Rue de la Loge",
+        "vibe": "Packed student terraces in the middle of the old town"
+      },
+      {
+        "name": "Saint-Roch & Place de la Canourgue",
+        "vibe": "Wine bars and small restaurants on quieter squares"
+      },
+      {
+        "name": "Beaux-Arts & Rue de l'Aiguillerie",
+        "vibe": "Alternative bars and cheap pints with a local student crowd"
+      },
+      {
+        "name": "Out-of-town clubs and summer beach bars",
+        "vibe": "Big clubs toward Lattes and the coast and seasonal beach clubs; taxi or Uber only"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Rockstore",
+        "type": "live music and club",
+        "note": "Concert hall and club near the station since the 1980s, known for the Cadillac sticking out of its facade"
+      },
+      {
+        "name": "JAM",
+        "type": "jazz club",
+        "note": "Long-running jazz club and music school with weekly concerts and jam sessions"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars close at 1am (some at 2am); clubs run from midnight to about 5am.",
+    "dress_code_note": "Casual in the old-town bars; the out-of-town clubs want closed shoes and no sportswear.",
+    "student_nights": "Thursday is the big student night. Happy hours run about 6-8pm, and terraces stay full from April to October."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "A city order bans drinking in the street at night in much of the center, and shops stop selling takeaway alcohol late in the evening; the exact zones and hours are posted locally.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "May": [
+      "FISE extreme sports festival on the Lez riverbank (free to watch)",
+      "Comédie du Livre book festival"
+    ],
+    "Jun": [
+      "Printemps des Comédiens theatre festival",
+      "Montpellier Danse (late June into July)",
+      "Fête de la Musique (21 June)",
+      "Pride march"
+    ],
+    "Jul": [
+      "Festival Radio France Occitanie Montpellier (many free concerts)",
+      "Les Estivales Friday wine evenings",
+      "Bastille Day fireworks (14 July)"
+    ],
+    "Aug": [
+      "Les Estivales continue; beach season peaks"
+    ],
+    "Sep": [
+      "European Heritage Days (third weekend)"
+    ],
+    "Oct": [
+      "Cinemed Mediterranean film festival"
+    ],
+    "Dec": [
+      "Les Hivernales Christmas market and Cœur de Ville en Lumières light shows"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Very hot, the students are away and the beach roads and buses are jammed"
+      },
+      {
+        "month": "Sep-Nov",
+        "why": "Short, violent Mediterranean storms can flood streets and stop trams and trains; watch weather alerts"
+      }
+    ],
+    "weather_summary": "Mediterranean: long hot dry summers, mild winters, and most of the year's rain in a few autumn downpours."
+  },
+  "costs": {
+    "hostel_bed": [
+      22,
+      40
+    ],
+    "budget_hotel": [
+      60,
+      110
+    ],
+    "mid_hotel": [
+      110,
+      180
+    ],
+    "daily_budget": 52,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in 2026: hostels and 1-star EUR 1.15, 2-star EUR 1.44, 3-star EUR 2.45, 4-star EUR 3.74, 5-star EUR 5.18; unclassified rentals 7.2% of the nightly price. Under-18s are exempt. The 2027 grid is unchanged.",
+      "verification": "verified",
+      "sources": [
+        "https://taxedesejour.montpellier3m.fr/includes/download/COo5hu-Fiche-tarifs-taxe-de-sejour-2026.pdf",
+        "https://taxedesejour.montpellier3m.fr/includes/download/qeh9kk079vtn3AiOnHu-FICHE-TARIFS-2027.pdf"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe and busy with students at all hours; petty theft is the main problem.",
+    "pickpocket_hotspots": [
+      "Place de la Comédie",
+      "Tram line 1 and the Gare Saint-Roch stop",
+      "Rue de la Loge and the Polygone mall",
+      "Beaches (bags left on the sand)"
+    ],
+    "scams": [
+      "Unlicensed taxis at the airport and online 'taxi' bookings that ask you to pay in advance",
+      "Fake petition clipboards on Place de la Comédie",
+      "Phones lifted from terrace tables"
+    ],
+    "areas_caution_night": [
+      "Around Gare Saint-Roch late at night",
+      "The Esplanade Charles-de-Gaulle gardens after dark",
+      "Cours Gambetta and Plan Cabanes in the small hours"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere, including ticket machines; small cash helps at markets.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type C/E",
+    "closures": "Musée Fabre and the Jardin des Plantes close on Mondays; most shops close on Sundays; many small restaurants close for part of August.",
+    "lgbtq": "Very friendly; France's first same-sex wedding was held here in 2013, and Pride in June is one of the country's largest.",
+    "accessibility": "All trams are low-floor and step-free; the Écusson has slopes, steps and uneven paving."
+  },
+  "etiquette": [
+    "Say 'Bonjour' before asking for anything",
+    "Lunch is roughly noon to 2pm and dinner from 7:30pm; kitchens close in between",
+    "Keep your voice down in the old-town lanes late at night; people live above the bars",
+    "Cover up when you leave the beach; swimwear is not worn in town"
+  ],
+  "rules_and_fines_2026": [
+    "Free transit is for residents holding a Pass gratuité only; visitors without a valid ticket are fined",
+    "You cannot buy a ticket on board a tram; buy and validate before or as you board, and again when you change",
+    "Night-time street drinking is banned in posted zones of the center",
+    "Smoking is banned on French beaches, in public parks and at tram and bus shelters since July 2025",
+    "Cannabis possession brings an on-the-spot fixed fine (see country rules)"
+  ],
+  "whats_new_2026": [
+    "Tram line 5 opened on 20 December 2025 (27 stops, Clapiers to Grès de Montpellier)",
+    "Tram line 1 now reaches the Sud de France TGV station (since October 2025)",
+    "The single ticket is now EUR 2.10 for 1h30; older guides quote EUR 1.60 for one hour",
+    "Tourist tax: new grid from 1 January 2026, already confirmed unchanged for 2027",
+    "A network of five 'bustram' rapid bus lines is being rolled out to fill gaps between tram lines"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "beach",
+      "student-life",
+      "nightlife",
+      "history",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "One day covers the old town; add a beach day and a day trip (Sète or Nîmes). Best from May to June and in September, when it is warm and the students are in town. Flag autumn storm alerts."
+  },
+  "sources": [
+    {
+      "label": "Montpellier airport: access, shuttle 620 fares, taxi warnings",
+      "url": "https://www.montpellier.aeroport.fr/en/passengers/parking-access/access",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Montpellier tourist office: arriving by plane",
+      "url": "https://www.montpellier-france.com/traveller-information/access-and-transportation/travel-to-montpellier/by-plane/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Montpellier tourist office: tram network and single ticket price",
+      "url": "https://www.montpellier-tourisme.fr/pratique/acces-et-transport/se-deplacer-dans-montpellier/en-tramway/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Montpellier: free transport for residents",
+      "url": "https://www.montpellier.fr/en/daily-life/living-here/get-around/get-around-in-common-transportation/get-around-for-free",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Montpellier Mobilité (independent): TaM fare table checked October 2026",
+      "url": "https://montpellier-mobilite.fr/tarifs-de-transport",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Montpellier Méditerranée Métropole: tourist tax rates from 1 January 2026",
+      "url": "https://taxedesejour.montpellier3m.fr/includes/download/COo5hu-Fiche-tarifs-taxe-de-sejour-2026.pdf",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Montpellier Méditerranée Métropole: tourist tax rates from 1 January 2027",
+      "url": "https://taxedesejour.montpellier3m.fr/includes/download/qeh9kk079vtn3AiOnHu-FICHE-TARIFS-2027.pdf",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Urban Transport Magazine: tram line 5 opening",
+      "url": "https://www.urban-transport-magazine.com/en/montpellier-inaugurates-tramline-5/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Occitanie tourism: Musée Fabre prices 2026",
+      "url": "https://www.tourisme-occitanie.com/fr/fiche/patrimoine-culturel/musee-fabre-de-montpellier-mediterranee-metropole-montpellier_TFOPCULAR0340000045/",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-25",
+    "verify_before_launch": [
+      "TaM 24-hour and 10-ride prices against TaM's own shop (taken from an independent fare site; one other site lists EUR 6 for 24 hours)",
+      "Airport taxi fare (tourist office figure may be out of date)",
+      "Shuttle 620 first and last departures",
+      "Nîmes and Marseille airport transfer prices",
+      "Night tram hours and any night bus",
+      "Street-drinking ban zones and hours",
+      "National outdoor smoking ban details and fine",
+      "liO youth fares and EUR 1 weekend tickets",
+      "Cap on the 7.2% tax for unclassified rentals",
+      "venue list"
+    ]
+  }
+}

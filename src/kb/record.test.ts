@@ -178,7 +178,7 @@ describe("guide costs in the trip estimate", () => {
   it("adds nothing for a city that is still a stub", async () => {
     const { CITIES } = await import("@/data/cities");
     const { guideExtras } = await import("@/lib/plan");
-    expect(CITIES.dublin.kb).toBeUndefined();
-    expect(guideExtras(CITIES.london, CITIES.dublin, 3, 30)).toEqual({});
+    const stub = { ...CITIES.florence, id: "somewhere", kb: undefined };
+    expect(guideExtras(CITIES.london, stub, 3, 30)).toEqual({});
   });
 });
