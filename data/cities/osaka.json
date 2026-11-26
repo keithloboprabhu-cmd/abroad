@@ -308,14 +308,7 @@
       "why": "Peace Memorial Park and the floating torii"
     }
   ],
-  "weekend_trips_from_here": [
-    "kyoto",
-    "tokyo",
-    "seoul",
-    "taipei",
-    "hong-kong",
-    "shanghai"
-  ],
+  "weekend_trips_from_here": ["hiroshima-miyajima", "koyasan", "kyoto", "tokyo", "seoul", "taipei", "hong-kong", "shanghai"],
   "food_drink": {
     "must_try": [
       "Takoyaki (octopus balls)",

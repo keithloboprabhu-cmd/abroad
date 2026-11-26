@@ -349,14 +349,7 @@
       "why": "'Little Edo' streets of clay-walled merchant houses"
     }
   ],
-  "weekend_trips_from_here": [
-    "kyoto",
-    "osaka",
-    "seoul",
-    "taipei",
-    "hong-kong",
-    "shanghai"
-  ],
+  "weekend_trips_from_here": ["hakone", "nikko", "kyoto", "osaka", "seoul", "taipei", "hong-kong", "shanghai"],
   "food_drink": {
     "must_try": [
       "Ramen (shoyu, tonkotsu, tsukemen dipping noodles)",

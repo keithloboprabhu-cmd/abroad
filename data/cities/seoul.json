@@ -308,15 +308,7 @@
       "why": "Hundreds of hanok houses and Korea's best bibimbap (better overnight)"
     }
   ],
-  "weekend_trips_from_here": [
-    "tokyo",
-    "osaka",
-    "kyoto",
-    "taipei",
-    "shanghai",
-    "beijing",
-    "hong-kong"
-  ],
+  "weekend_trips_from_here": ["busan", "jeju", "gyeongju", "tokyo", "osaka", "kyoto", "taipei", "shanghai", "beijing", "hong-kong"],
   "food_drink": {
     "must_try": [
       "Korean barbecue (samgyeopsal pork belly, galbi)",

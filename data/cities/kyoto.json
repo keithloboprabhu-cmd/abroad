@@ -305,14 +305,7 @@
       "why": "Harborfront, Kobe beef and Arima Onsen hot springs"
     }
   ],
-  "weekend_trips_from_here": [
-    "tokyo",
-    "osaka",
-    "seoul",
-    "taipei",
-    "hong-kong",
-    "shanghai"
-  ],
+  "weekend_trips_from_here": ["nara", "kanazawa", "tokyo", "osaka", "seoul", "taipei", "hong-kong", "shanghai"],
   "food_drink": {
     "must_try": [
       "Kaiseki or obanzai (Kyoto home-style small plates)",
