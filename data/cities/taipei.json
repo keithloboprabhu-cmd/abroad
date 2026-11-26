@@ -1,0 +1,605 @@
+{
+  "id": "taipei",
+  "name": "Taipei",
+  "country_code": "TW",
+  "region": "East Asia",
+  "lat": 25.033,
+  "lng": 121.5654,
+  "timezone": "Asia/Taipei",
+  "currency": "TWD",
+  "languages": [
+    "Mandarin Chinese",
+    "Taiwanese Hokkien"
+  ],
+  "tagline": "Night markets, temples, hot springs and mountain hikes on the metro, in one of Asia's friendliest and easiest cities for a first semester abroad.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "National Taiwan University (NTU) and its Mandarin Training Center programs",
+      "National Taiwan Normal University (NTNU) Mandarin Training Center",
+      "National Chengchi University (NCCU)",
+      "International Chinese Language Program (ICLP) at NTU",
+      "CIEE Taipei"
+    ],
+    "note": "A top destination for Mandarin study in traditional characters, with no Great Firewall and US-style plugs. Semester students usually need a visa arranged with the school."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "TPE",
+        "name": "Taiwan Taoyuan International",
+        "km_to_center": 40
+      },
+      {
+        "iata": "TSA",
+        "name": "Taipei Songshan (in the city; flights to Tokyo Haneda, Seoul Gimpo, Shanghai and domestic islands)",
+        "km_to_center": 6
+      }
+    ],
+    "main_rail_stations": [
+      "Taipei Main Station (high-speed rail to Taichung, Tainan and Kaohsiung; TRA trains to Hualien and the east coast; Airport MRT)",
+      "Songshan and Nangang (eastern rail and HSR stops)"
+    ],
+    "intercity_bus": "Taipei Bus Station next to Taipei Main Station has coaches (Kuo-Kuang, UBus) to the airport and all over Taiwan; buses to Jiufen leave from Zhongxiao Fuxing MRT."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "TPE",
+      "mode": "train",
+      "route": "Taoyuan Airport MRT (express, purple trains)",
+      "to": "Taipei Main Station (A1)",
+      "minutes": 37,
+      "price": 160,
+      "currency": "TWD",
+      "notes": "Express trains take about 35 minutes from Terminal 1 and 39 from Terminal 2, every 15-30 minutes, roughly 6am to 11pm; slower blue commuter trains cost the same. Pay with EasyCard, iPASS or a single ticket. The NT$160 fare is from an August 2026 travel guide; the operator's fare chart is an image that could not be read.",
+      "verification": "verified",
+      "sources": [
+        "https://www.justaiwantour.com/taoyuan-airport-to-taipei/",
+        "https://travel.tycg.gov.tw/en/traffic/airportmrt"
+      ]
+    },
+    {
+      "from_iata": "TPE",
+      "mode": "bus",
+      "route": "Kuo-Kuang 1819",
+      "to": "Taipei Bus Station (Taipei Main Station)",
+      "minutes": 65,
+      "price": null,
+      "currency": "TWD",
+      "notes": "Runs through the night for late arrivals, at lower frequency; about 55-75 minutes. Guides quote fares between roughly NT$133 and NT$164, so the exact fare is unconfirmed.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "TPE",
+      "mode": "taxi",
+      "route": "Metered airport taxi",
+      "to": "Central Taipei",
+      "minutes": 45,
+      "price": null,
+      "currency": "TWD",
+      "notes": "Typically about NT$1,100-1,500 or more on the meter plus airport surcharge and tolls, 40-50 minutes without traffic; available 24 hours. Use the official taxi queue.",
+      "verification": "verified",
+      "source": "https://www.justaiwantour.com/taoyuan-airport-to-taipei/"
+    },
+    {
+      "from_iata": "TSA",
+      "mode": "metro",
+      "route": "MRT Wenhu (brown) line from Songshan Airport station",
+      "to": "Zhongxiao Fuxing and the rest of the network",
+      "minutes": 15,
+      "price": null,
+      "currency": "TWD",
+      "notes": "The airport has its own MRT station; normal distance-based metro fares apply.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The clean, punctual MRT covers the city and reaches Tamsui, Beitou and the Maokong Gondola; buses fill gaps, YouBike stations are everywhere, and taxis are cheap. Signs and announcements are in English.",
+    "tickets": [
+      {
+        "name": "MRT single journey (minimum fare)",
+        "price": 20,
+        "currency": "TWD",
+        "notes": "Fares rise with distance. QR-code single tickets were introduced on 18 March 2026 alongside the old plastic tokens, which are being phased out. Contactless Visa, Mastercard, Apple Pay and Google Pay work at the gates, as do EasyCard and iPASS.",
+        "verification": "verified",
+        "sources": [
+          "https://www.metro.taipei/cp.aspx?n=AB56163F79ECB2C2",
+          "https://focustaiwan.tw/society/202603160027",
+          "https://english.metro.taipei/cp.aspx?n=BECC2E7AC426F659"
+        ]
+      },
+      {
+        "name": "Taipei Metro 24-hour, 48-hour or 72-hour pass",
+        "price": null,
+        "currency": "TWD",
+        "notes": "Sold alongside one-day passes and the Taipei Fun Pass; current prices were not confirmed from an official page.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "EasyCard (pay-as-you-go on MRT, buses, YouBike and in convenience stores)",
+      "Frequent-rider cash rebates of 5% (11-20 rides), 10% (21-40) or 15% (41+) a month on stored-value cards since 3 January 2026",
+      "TPASS monthly unlimited pass for semester commuters",
+      "Taipei Metro one-day, 24/48/72-hour passes and the Taipei Fun Pass"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Taipei Metro Go",
+      "Bus+ or Taipei Bus",
+      "YouBike",
+      "Google Maps (works well here)",
+      "LINE",
+      "T Express (high-speed rail)",
+      "Taiwan Railway e-booking"
+    ],
+    "rideshare": [
+      "Uber",
+      "55688 (Taiwan Taxi)",
+      "yoxi"
+    ],
+    "bikes_scooters": "YouBike 2.0 docks are everywhere; register with an EasyCard (some features need a Taiwanese phone number) and ride the riverside paths. Scooters fill the roads; renting one needs an international permit valid for motorcycles.",
+    "night_transport": "The MRT runs from about 6am to midnight; after that use night buses, taxis or Uber, which are cheap by US standards."
+  },
+  "neighborhoods": [
+    {
+      "name": "Zhongzheng (Taipei Main Station area)",
+      "vibe": "Transport hub with most of the city's hostels",
+      "stay_here_if": "You want the airport train and HSR at your door"
+    },
+    {
+      "name": "Ximending",
+      "vibe": "Pedestrian youth shopping district, street food and cinemas",
+      "stay_here_if": "You want lively, cheap and central"
+    },
+    {
+      "name": "Da'an and Gongguan",
+      "vibe": "Leafy streets, cafes and the NTU and NTNU campuses",
+      "stay_here_if": "You are studying there or want a local, livable base"
+    },
+    {
+      "name": "Xinyi",
+      "vibe": "Taipei 101, malls, clubs and Elephant Mountain",
+      "stay_here_if": "You want modern Taipei and nightlife"
+    },
+    {
+      "name": "Dadaocheng (Datong)",
+      "vibe": "Old merchant streets, tea houses and the riverside",
+      "stay_here_if": "You want historic character and quieter evenings"
+    },
+    {
+      "name": "Zhongshan",
+      "vibe": "Boutique cafes, small hotels and design shops",
+      "stay_here_if": "You want stylish and central"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "National Palace Museum",
+      "category": "museum",
+      "why": "One of the world's great collections of Chinese art, including the Jadeite Cabbage",
+      "price_note": "Paid; discounts for students with ID",
+      "booking": "recommended"
+    },
+    {
+      "name": "Taipei 101",
+      "category": "viewpoint",
+      "why": "Former world's tallest building, with an observatory and giant wind damper",
+      "price_note": "Paid observatory; the mall and food court are free",
+      "booking": "recommended"
+    },
+    {
+      "name": "Elephant Mountain (Xiangshan)",
+      "category": "viewpoint",
+      "why": "Short, steep stair climb to the classic Taipei 101 view",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Go for sunset and stay for the lights; it takes about 20-30 minutes up"
+    },
+    {
+      "name": "Longshan Temple",
+      "category": "culture",
+      "why": "Busy 18th-century temple where locals pray and consult oracle blocks",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Chiang Kai-shek Memorial Hall",
+      "category": "history",
+      "why": "Huge memorial plaza with the hourly changing of the guard",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Shilin and Raohe night markets",
+      "category": "food",
+      "why": "The city's most famous street-food markets",
+      "price_note": "Free entry; dishes from a few dozen dollars",
+      "booking": "none"
+    },
+    {
+      "name": "Beitou hot springs",
+      "category": "experience",
+      "why": "Hot-spring district at the end of the red line, with a public bath and thermal valley",
+      "price_note": "Cheap public bath; private hotel baths cost more",
+      "booking": "none"
+    },
+    {
+      "name": "Maokong Gondola and tea houses",
+      "category": "outdoors",
+      "why": "Cable car over the hills to tea plantations with city views",
+      "price_note": "Paid per ride; EasyCard accepted",
+      "booking": "none"
+    },
+    {
+      "name": "Dadaocheng and Dihua Street",
+      "category": "neighborhood",
+      "why": "Old shophouses selling dried goods, herbs and tea, plus riverside sunsets",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Yangmingshan National Park",
+      "category": "outdoors",
+      "why": "Volcanic peaks, fumaroles and grassland hikes on the city's edge",
+      "price_note": "Free; bus from Jiantan or Shilin MRT",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Elephant Mountain and other hikes reached by MRT",
+    "Temples: Longshan, Bao'an and Xingtian",
+    "Huashan 1914 and Songshan cultural parks",
+    "Riverside cycling paths on YouBike",
+    "Night-market grazing for a few hundred dollars",
+    "Changing of the guard at the Chiang Kai-shek Memorial Hall"
+  ],
+  "student_discounts": [
+    "Many museums, including the National Palace Museum, offer student tickets; bring a student ID and passport",
+    "Students enrolled in Taiwan can get a student EasyCard with discounted fares",
+    "University canteens around NTU and NTNU serve very cheap meals"
+  ],
+  "hidden_gems": [
+    "Treasure Hill Artist Village",
+    "Bopiliao Historic Block in Wanhua",
+    "Tamsui at sunset (end of the red line)",
+    "Four Four South Village beside Taipei 101",
+    "Nanjichang night market",
+    "Guandu Nature Park"
+  ],
+  "day_trips": [
+    {
+      "name": "Jiufen",
+      "minutes": 75,
+      "mode": "bus 1062 from Zhongxiao Fuxing, or train to Ruifang then bus",
+      "why": "Hillside lantern-lit lanes and tea houses over the sea"
+    },
+    {
+      "name": "Pingxi Line (Shifen, Houtong)",
+      "minutes": 75,
+      "mode": "train to Ruifang, then the Pingxi branch line",
+      "why": "Sky lanterns, a waterfall and the cat village"
+    },
+    {
+      "name": "Tamsui",
+      "minutes": 40,
+      "mode": "MRT red line",
+      "why": "Riverside old town, Fort San Domingo and sunset"
+    },
+    {
+      "name": "Yehliu Geopark",
+      "minutes": 75,
+      "mode": "bus",
+      "why": "Wind-carved rock formations on the north coast"
+    },
+    {
+      "name": "Wulai",
+      "minutes": 60,
+      "mode": "bus 849 from Xindian MRT",
+      "why": "Atayal Indigenous village, hot springs and waterfall"
+    },
+    {
+      "name": "Taichung",
+      "minutes": 50,
+      "mode": "high-speed rail",
+      "why": "Rainbow Village, Fengjia night market and the opera house"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "tokyo",
+    "osaka",
+    "kyoto",
+    "seoul",
+    "hong-kong",
+    "shanghai",
+    "bangkok"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Beef noodle soup",
+      "Xiaolongbao (Din Tai Fung started here)",
+      "Lu rou fan (braised pork rice)",
+      "Gua bao (pork belly bun)",
+      "Bubble tea (invented in Taiwan)",
+      "Stinky tofu (try it once)",
+      "Shaved ice with mango in summer",
+      "Taiwanese breakfast: soy milk, egg crepe (dan bing) and fan tuan"
+    ],
+    "cheap_eats": [
+      "Night markets",
+      "Breakfast shops",
+      "Bento shops and buffet-style 'zi zhu can' by weight",
+      "Convenience stores (7-Eleven, FamilyMart) for snacks and quick meals"
+    ],
+    "coffee": [
+      "Independent cafes across Da'an and Zhongshan (Taipei has a big specialty coffee scene)",
+      "Louisa Coffee and convenience-store coffee for cheap takeaway"
+    ],
+    "markets": [
+      "Raohe Street Night Market",
+      "Shilin Night Market",
+      "Ningxia Night Market",
+      "Dihua Street dried-goods market",
+      "Nanmen Market"
+    ],
+    "typical_prices": {
+      "coffee": 90,
+      "beer": 150,
+      "cheap_meal": 120,
+      "sit_down_meal": 450,
+      "currency": "TWD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Xinyi",
+        "vibe": "Big clubs and rooftop bars around Taipei 101"
+      },
+      {
+        "name": "Da'an and Gongguan",
+        "vibe": "Cocktail bars, student bars and live music near the universities"
+      },
+      {
+        "name": "Ximending",
+        "vibe": "Young crowds, the Red House gay bar terrace and live music"
+      },
+      {
+        "name": "Zhongshan",
+        "vibe": "Craft cocktail bars, some on Asia's best-bars lists"
+      }
+    ],
+    "venues": [
+      {
+        "name": "The Wall Live House",
+        "type": "live music",
+        "note": "Gongguan basement venue for indie and rock bands since 2003, capacity about 600"
+      },
+      {
+        "name": "Legacy Taipei",
+        "type": "live music",
+        "note": "Concert hall in Huashan 1914 Creative Park since 2009, capacity about 1,000"
+      },
+      {
+        "name": "Riverside Live House",
+        "type": "live music",
+        "note": "Long-running music brand now based at the Red House in Ximending"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. All three were reported operating in September 2026.",
+    "typical_hours": "Bars to about 2am; Xinyi clubs from about 10:30pm to 4am or later at weekends.",
+    "dress_code_note": "Smart-casual for Xinyi clubs (no sandals or shorts for men); bars and live houses are relaxed.",
+    "student_nights": "Clubs in Xinyi run ladies' nights with free entry and drinks on set weeknights; convenience-store beer and riverside hangouts are the cheap student option."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Legal in streets and parks, and convenience stores sell alcohol 24 hours; eating and drinking (even water) inside MRT stations and trains can be fined.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Lunar New Year (late January or February): Dihua Street New Year market, many restaurants close"
+    ],
+    "Feb": [
+      "Lantern Festival and Pingxi sky lanterns (15th day of the lunar new year)"
+    ],
+    "Jun": [
+      "Dragon Boat Festival races on the Keelung River"
+    ],
+    "Aug": [
+      "Ghost Month temple ceremonies"
+    ],
+    "Sep": [
+      "Mid-Autumn Festival: mooncakes and barbecues on the street"
+    ],
+    "Oct": [
+      "Double Ten National Day (10 October)",
+      "Taiwan Pride, one of Asia's largest (late October)"
+    ],
+    "Dec": [
+      "New Year's Eve fireworks from Taipei 101",
+      "Taipei Marathon"
+    ]
+  },
+  "events_verification": "knowledge (recurring; lunar-calendar dates change each year)",
+  "seasonality": {
+    "best_months": [
+      "Oct",
+      "Nov",
+      "Mar",
+      "Apr"
+    ],
+    "shoulder": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "May"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Sep",
+        "why": "Peak heat and typhoon season; flights, trains and classes can be cancelled"
+      },
+      {
+        "month": "May-Jun",
+        "why": "Plum-rain season with heavy downpours"
+      }
+    ],
+    "weather_summary": "Subtropical: hot, humid summers with typhoons and afternoon storms; mild, often drizzly winters; pleasant autumns."
+  },
+  "costs": {
+    "hostel_bed": [
+      500,
+      1000
+    ],
+    "budget_hotel": [
+      1500,
+      2800
+    ],
+    "mid_hotel": [
+      3000,
+      5000
+    ],
+    "daily_budget": 2000,
+    "currency": "TWD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Taipei as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Very safe, including late at night; traffic, typhoons, earthquakes and summer heat are the main risks.",
+    "pickpocket_hotspots": [
+      "Shilin and Raohe night markets",
+      "Ximending crowds",
+      "Taipei Main Station"
+    ],
+    "scams": [
+      "Overcharging at a few bars and hostess clubs; check prices first",
+      "Unlicensed drivers touting at the airport",
+      "Fake charity collectors in tourist areas"
+    ],
+    "areas_caution_night": [
+      "Club areas in Xinyi at closing time (drink spiking, drunk crowds)",
+      "Crossing roads: scooters and turning cars often do not yield"
+    ],
+    "emergency": "110 police, 119 fire and ambulance",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cash still matters at night markets and small eateries; EasyCard and contactless cards cover transport and chains.",
+    "tap_water": "See country rules.",
+    "plug": "Types A/B, 110V (same as the US)",
+    "sim_esim": "Tourist SIMs at the airport counters with a passport; Google, LINE and WhatsApp all work.",
+    "closures": "Many museums, including the National Palace Museum's galleries, close on Mondays; Lunar New Year closes many small businesses for several days.",
+    "lgbtq": "The most LGBTQ+-friendly place in Asia: same-sex marriage has been legal since 2019, and Taipei hosts a huge annual Pride parade.",
+    "accessibility": "MRT stations have lifts and tactile paths and most buses are low-floor; uneven arcade sidewalks and scooters parked on pavements make walking harder."
+  },
+  "etiquette": [
+    "No eating or drinking inside MRT stations and trains",
+    "Stand on the right on escalators; queue in lines marked on MRT platforms",
+    "Leave priority seats (dark blue) for those who need them",
+    "Wait for the garbage truck music in the evening if you live locally; sort your trash"
+  ],
+  "rules_and_fines_2026": [
+    "Eating, drinking or chewing gum in the MRT paid area can be fined",
+    "E-cigarettes and other unapproved vaping products are banned",
+    "Cannabis is a Category 2 narcotic; see country rules",
+    "The online arrival card must be filled in within seven days before arrival"
+  ],
+  "whats_new_2026": [
+    "QR-code single-journey tickets launched on the MRT on 18 March 2026, with plastic tokens being phased out",
+    "Frequent-rider cash rebates of 5-15% a month for stored-value card users from 3 January 2026",
+    "Contactless bank cards and phone wallets accepted at MRT gates"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "food",
+      "night-markets",
+      "hiking",
+      "temples",
+      "hot-springs",
+      "lgbtq-friendly"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jan",
+      "Feb",
+      "Oct",
+      "Dec"
+    ],
+    "notes": "Easiest East Asian city for a first trip: visa-free, US plugs, no internet blocks. Base for Jiufen, the north coast and HSR trips south. Penalize Jul-Sep for typhoons and heat, and Lunar New Year closures."
+  },
+  "sources": [
+    {
+      "label": "Taoyuan Airport to Taipei transport guide (August 2026)",
+      "url": "https://www.justaiwantour.com/taoyuan-airport-to-taipei/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Taoyuan city government: Airport MRT",
+      "url": "https://travel.tycg.gov.tw/en/traffic/airportmrt",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Taipei Metro frequent-rider rebate notice",
+      "url": "https://www.metro.taipei/cp.aspx?n=AB56163F79ECB2C2",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Taipei Metro tickets and passes",
+      "url": "https://english.metro.taipei/cp.aspx?n=BECC2E7AC426F659",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Focus Taiwan: QR code single-journey tickets",
+      "url": "https://focustaiwan.tw/society/202603160027",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UDN: Taipei live music venues (September 2026)",
+      "url": "https://udn.com/news/story/6962/9744314",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bureau of Consular Affairs: visa-exempt entry",
+      "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Narcotics Hazard Prevention Act (English)",
+      "url": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=C0000008",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department travel advisory feed",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "No tourist tax (confirm)",
+      "Airport MRT fare from the operator's fare chart",
+      "Kuo-Kuang 1819 bus fare",
+      "Metro pass prices (24/48/72-hour, Fun Pass) and TPASS price",
+      "MRT eating and drinking fine amounts",
+      "e-cigarette ban details",
+      "venue list",
+      "event dates (lunar calendar, Pride date)",
+      "alcohol rules"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "code": "CN",
+  "name": "China (mainland)",
+  "schengen": false,
+  "eu": false,
+  "currency": "CNY (Chinese yuan renminbi; prices are written ¥ or 元, spoken as 'kuai')",
+  "languages": [
+    "Mandarin Chinese (Putonghua), written in simplified characters",
+    "Shanghainese and other local languages at home",
+    "English signs on metros and at big sights; little spoken English elsewhere"
+  ],
+  "entry_us_citizens": {
+    "summary": "China's 30-day unilateral visa-free entry does not cover US passport holders: the Chinese Embassy's February 2026 list of eligible countries leaves the US out, and that policy runs until 31 December 2026 for the listed countries. US citizens can use the 240-hour visa-free transit: arrive at one of 65 designated ports from one country and leave for a third country or region (Hong Kong, Macau and Taiwan count, a round trip back to the US does not) within 240 hours, holding a confirmed onward ticket, and stay inside the permitted areas of 24 provincial-level regions, which include Beijing and Shanghai. Anyone else, including any semester student, needs a visa before travel: tourists an L visa, students an X1 or X2 student visa arranged with the host university. Every foreigner must have their place of stay registered with the police within 24 hours of arrival; hotels do it for you, but in a private home, Airbnb or friend's flat you or your host must register at the local police station.",
+    "cost": "Visa-free transit has no fee. Visa fees for US citizens were not checked; see the Chinese Embassy or visa centre.",
+    "verification": "verified",
+    "sources": [
+      "https://us.china-embassy.gov.cn/eng//lsfw/zj/notice/202412/t20241224_11516392.htm",
+      "https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Visa-freepolicies/20260709/d70a1231ba4641ff9a024e53751ad480.html",
+      "https://english.shanghai.gov.cn/en-Visa2/20250814/0a5c4552fc6f4c10a95e9e6207451035.html",
+      "https://en.nia.gov.cn/n147423/n147478/n147715/c158241/content.html"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed: the 10-year multiple-entry L visa for US citizens; X2 covers study of up to 180 days and X1 longer study with a residence permit applied for within 30 days of arrival. The unilateral visa-free list has changed many times since 2024 and its current expiry is 31 December 2026; check it again before each trip in case the US is added or the policy lapses.",
+  "registration_note": "Police registration: hotels register foreign guests automatically. In any other lodging the guest or host must register with the local police station within 24 hours of check-in; universities can register students in their dorms. Failing to register can bring a warning and a fine of up to CNY 2,000 (Exit and Entry Administration Law, Article 76, as summarised by the National Immigration Administration). Carry your passport at all times: hotels, trains, many sights and police checks ask for it.",
+  "drinking_age": "18",
+  "drinking_note": "Background knowledge: the law bans selling alcohol to minors under 18; ID is rarely checked. Drinking in public is not generally banned.",
+  "cannabis": {
+    "status": "illegal (zero tolerance; tests can catch use abroad)",
+    "summary": "All cannabis is illegal, including CBD in cosmetics. Using it is punished under the public-security law with 10 to 15 days of administrative detention and a fine of up to CNY 2,000, and foreigners are usually deported afterwards, often with a ban on coming back. Police run urine and hair tests, including at bars and on arrival from places where cannabis is legal, and a positive result counts even if you used it legally in Thailand, Canada or the US. Selling, carrying or smuggling any amount is a crime; serious cases bring 15 years, life imprisonment or the death penalty, and China has executed foreigners for drug trafficking. Do not carry anything for anyone, and do not bring CBD, gummies or vapes containing cannabinoids.",
+    "verification": "verified",
+    "sources": [
+      "https://cms.law/en/int/expert-guides/cms-expert-guide-to-a-legal-roadmap-to-cannabis/china",
+      "https://en.wikipedia.org/wiki/Cannabis_in_China",
+      "https://thatsmags.com/china/post/35781/foreigner-deported-from-china-for-cannabis-use-in-thailand"
+    ]
+  },
+  "cannabis_note": "Detention of 10-15 days and the CNY 2,000 fine are from Wikipedia citing Article 72 of the Public Security Administration Punishments Law, which notes that sources disagree on the exact penalty; the law was revised in 2025 and the current wording was not checked. The 15 years/life/death range is from the CMS law-firm guide (July 2026). The ban on cannabidiol in cosmetics is from the same guide. That's Magazines reported a foreigner deported from Shanghai after a positive test for cannabis used in Thailand.",
+  "vpn_and_internet": "The Great Firewall blocks Google (Search, Gmail, Maps, Drive, Docs, YouTube), Facebook, Instagram, WhatsApp, X and many Western news sites on Chinese networks, including hotel and campus Wi-Fi. Using a VPN that is not approved by the government to reach blocked sites is against Chinese law: a 1996 State Council regulation on international networking says connections abroad must go through state-licensed channels, and police have fined individuals for it (one reported fine was CNY 1,000). Enforcement against foreign visitors is rare but not ruled out, and selling or setting up VPNs is treated far more harshly. Before you fly, tell your professors and family, move coursework off Google if your home school uses it, download offline maps, and install the Chinese apps you will need (WeChat, Alipay, a map app such as Amap or Baidu Maps, DiDi, Trip.com). Apple Maps and Bing generally work.",
+  "vpn_sources": [
+    "https://globalvoices.org/2019/01/11/chinese-authorities-go-after-citizens-for-using-vpns-skirting-online-censorship/"
+  ],
+  "emergency": {
+    "general": "110 (police)",
+    "ambulance": "120",
+    "fire": "119",
+    "traffic_accidents": "122",
+    "us_embassy_beijing": "+86 10 8531 4000"
+  },
+  "emergency_note": "110, 119 and 120 are the long-standing national numbers (background knowledge); operators may not speak English, so save your address in Chinese. The US Embassy number is background knowledge; confirm on the embassy site.",
+  "plugs": "Types A, C and I, 220V 50Hz. Most hotel sockets take flat two-pin US plugs and Chinese three-pin angled plugs; check that chargers handle 220V (laptop and phone chargers usually do).",
+  "tipping": "Not expected and sometimes refused. Upscale hotel restaurants may add a 10-15% service charge to the bill.",
+  "tap_water": "Not safe to drink from the tap. Use bottled water or the boiled-water dispensers in hotels, dorms and trains.",
+  "payments": "China runs on phone payments. Alipay and WeChat Pay both let foreigners link a Visa, Mastercard or other international card; Beijing's government says WeChat Pay waives its 3% fee on international-card payments under CNY 200, and new users get a 60-day waiver on daily payments under CNY 1,000. Set up and verify your passport in both apps before you fly. Hotels, big stores and metro ticket machines increasingly take foreign cards, but small shops, street food and taxis are often phone-only. Carry some cash in yuan as a backup; vendors are required to accept it. Your US bank may add its own foreign-transaction fee.",
+  "payments_sources": [
+    "https://english.beijing.gov.cn/travellinginbeijing/essentials/inboundtourismfacilitationmeasures/202603/t20260326_4566766.html"
+  ],
+  "rideshare_apps": [
+    "DiDi (app or the DiDi mini-program inside Alipay or WeChat, with English interface)",
+    "Amap (Gaode) ride-hailing"
+  ],
+  "rideshare_note": "Uber does not operate in mainland China (background knowledge). DiDi inside Alipay is the easiest way for foreigners: it translates messages to the driver. Licensed taxis use the meter; insist on it.",
+  "transit_note": "Metros in Beijing and Shanghai are cheap, clean and signed in English. Pay with an Alipay or WeChat transit QR code, a local transit card, or at ticket machines; high-speed trains are booked on 12306 or Trip.com with your passport, which you must show at the station.",
+  "health_notes": "Routine vaccines plus hepatitis A and typhoid are commonly recommended by travel clinics; hepatitis B and rabies are worth considering for a long stay (background knowledge, check the CDC page for China). Air pollution can be heavy in northern cities, especially Beijing from November to March; students with asthma should bring inhalers and check an air-quality app (AQI). Do not drink tap water. Public hospitals are crowded and expect payment up front; foreigners usually go to the international wing (VIP or international clinic) of big hospitals or to private international clinics, so carry insurance that covers China and medical evacuation. Many common Western medicines are sold under other names; bring prescriptions in original packaging, and note that some ADHD stimulants are tightly controlled, so check before travelling.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.chn.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution in mainland China, published 18 October 2026, due to arbitrary enforcement of local laws, exit bans and the risk of wrongful detention. The advisory says national security, counter-espionage and data laws can catch routine research, business or online expression, and that US citizens of Chinese heritage and anyone on a US government-funded program may be targeted. China does not recognise dual nationality. Read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches.",
+  "sim": "Buy a local SIM (China Mobile, China Unicom, China Telecom) at the airport or a carrier shop with your passport; you will need a Chinese number for many apps and deliveries. Real-name registration is required.",
+  "driving_side": "right",
+  "student_cards": "Many sights give student discounts to full-time students with an ID; foreign student cards are accepted at some sights and refused at others. Keep your passport and student ID together.",
+  "etiquette_note": "Avoid political discussion in public and online, do not photograph police, military sites or checkpoints, and do not join protests. Queuing can be loose; hold your place firmly but politely.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://www.aol.com/articles/china-snubs-u-visa-free-013500042.html"
+  ],
+  "verification": "knowledge"
+}

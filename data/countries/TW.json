@@ -1,0 +1,62 @@
+{
+  "code": "TW",
+  "name": "Taiwan",
+  "schengen": false,
+  "eu": false,
+  "currency": "TWD (New Taiwan dollar, written NT$)",
+  "languages": [
+    "Mandarin Chinese, written in traditional characters",
+    "Taiwanese Hokkien (Taiwanese), Hakka and Indigenous languages",
+    "English on the MRT, at stations and in tourist areas"
+  ],
+  "entry_us_citizens": {
+    "summary": "US citizens can visit Taiwan visa-free for up to 90 days, counted from the day after arrival; the stay cannot be extended. You need a passport valid for the length of your stay (Taiwan's general rule for visa-exempt visitors is six months of validity, so six months is the safe choice), a confirmed onward or return ticket, and you should fill in the online arrival card on the National Immigration Agency site within seven days before you land. A semester of study usually needs a visa arranged with the host university; Mandarin-language students should check with their school whether a visitor visa is required.",
+    "cost": "No fee",
+    "verification": "verified",
+    "sources": [
+      "https://www.boca.gov.tw/cp-149-4486-7785a-2.html"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed: degree students need a resident visa and an Alien Resident Certificate (ARC); language-centre students often use a visitor visa that can be extended in step with enrolment.",
+  "drinking_age": "18",
+  "drinking_note": "Background knowledge: the minimum age to buy alcohol is 18; drinking in public is legal, and convenience stores sell beer around the clock. Drink-driving penalties (including on scooters and rental bikes) are strict.",
+  "cannabis": {
+    "status": "illegal (Category 2 narcotic)",
+    "summary": "Cannabis is a Category 2 narcotic under the Narcotics Hazard Prevention Act. Using it can bring up to 3 years in prison. Possessing it can bring up to 2 years, detention, or a fine of up to TWD 200,000; more than 20 grams brings 6 months to 5 years and a fine of up to TWD 700,000. Making, transporting or selling it carries life imprisonment or at least 10 years, plus a fine of up to TWD 15 million, and growing it is also a serious crime. Foreigners convicted are normally deported afterwards. Do not bring cannabis products from places where they are legal, and be wary of mailing or carrying parcels for anyone.",
+    "verification": "verified",
+    "sources": [
+      "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=C0000008"
+    ]
+  },
+  "cannabis_note": "Penalties are from the official English translation of the Narcotics Hazard Prevention Act (last amended 4 May 2022). Deportation after conviction and the status of CBD products are background knowledge.",
+  "emergency": {
+    "general": "110 (police)",
+    "ambulance_fire": "119",
+    "foreigner_helpline": "1990 (24-hour foreigner hotline, English)"
+  },
+  "emergency_note": "110 and 119 are the long-standing national numbers; the 1990 foreigner hotline is background knowledge. Confirm before display.",
+  "plugs": "Types A and B, 110V 60Hz: the same plugs and voltage as the US, so no adapter is needed.",
+  "tipping": "Not expected. Many sit-down restaurants add a 10% service charge; taxis and food stalls expect no tip.",
+  "tap_water": "Treated to drinking standards but most people boil or filter it because of old pipes; use the free hot-and-cold water dispensers in MRT stations, dorms and hotels.",
+  "payments": "Cash is still important at night markets, small eateries and traditional shops; withdraw from ATMs at convenience stores or banks. The EasyCard or iPASS pays for the MRT, buses, YouBike, convenience stores and many chains. Visa and Mastercard work in hotels, department stores and most restaurants. Local apps like LINE Pay and JKOPAY need a Taiwanese number or bank account.",
+  "rideshare_apps": [
+    "Uber",
+    "55688 (Taiwan Taxi)",
+    "yoxi"
+  ],
+  "rideshare_note": "Background knowledge: Uber in Taiwan works through licensed rental-car and taxi partners. Yellow taxis are metered and fairly cheap.",
+  "health_notes": "No special vaccinations beyond routine ones; hepatitis A is often recommended (background knowledge, check CDC). Dengue occurs mainly in southern Taiwan (Tainan, Kaohsiung) in summer and autumn; use repellent. Typhoons from July to October can cancel flights, trains and classes; follow the Central Weather Administration. Taiwan sits on an active fault zone, so learn earthquake drills. Healthcare is very good and cheap by US standards; foreigners without National Health Insurance pay in full, so carry insurance. Clinics are everywhere and walk-in visits are normal.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.twn.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 24 November 2025 and still current; the advisory names natural-disaster risks: earthquakes, tsunamis, typhoons, flooding and extreme heat. Read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches.",
+  "sim": "Tourist prepaid SIMs (Chunghwa Telecom, Taiwan Mobile, FarEasTone) are sold at airport counters with a passport; eSIMs work too.",
+  "driving_side": "right",
+  "student_cards": "Student prices at museums and sights usually need a student ID; foreign IDs and ISIC are accepted at some sights. Student EasyCards with discounts are for enrolled students in Taiwan.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "verification": "knowledge"
+}

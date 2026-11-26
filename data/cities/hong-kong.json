@@ -1,0 +1,648 @@
+{
+  "id": "hong-kong",
+  "name": "Hong Kong",
+  "country_code": "HK",
+  "region": "East Asia",
+  "lat": 22.3193,
+  "lng": 114.1694,
+  "timezone": "Asia/Hong_Kong",
+  "currency": "HKD",
+  "languages": [
+    "Cantonese",
+    "English",
+    "Mandarin"
+  ],
+  "tagline": "Skyscrapers, harbour ferries and dim sum, with mountain hikes and beaches a bus ride from the towers.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "University of Hong Kong (HKU)",
+      "Chinese University of Hong Kong (CUHK)",
+      "Hong Kong University of Science and Technology (HKUST)",
+      "Hong Kong Polytechnic University (PolyU)",
+      "City University of Hong Kong (CityU)",
+      "Hong Kong Baptist University (HKBU)"
+    ],
+    "note": "English-medium universities and many direct exchange agreements make it Asia's easiest semester for US students. You need a student visa, not visa-free entry, to study."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "HKG",
+        "name": "Hong Kong International (Chek Lap Kok)",
+        "km_to_center": 35
+      },
+      {
+        "iata": "SZX",
+        "name": "Shenzhen Bao'an (mainland China; cheaper domestic Chinese flights, needs a Chinese visa or visa-free transit)",
+        "km_to_center": 50
+      },
+      {
+        "iata": "MFM",
+        "name": "Macau International (budget Asian flights; bus across the Hong Kong-Zhuhai-Macao Bridge)",
+        "km_to_center": 65
+      }
+    ],
+    "main_rail_stations": [
+      "Hong Kong West Kowloon (high-speed trains to Shenzhen, Guangzhou and much of mainland China)",
+      "Hung Hom (East Rail line to the Lo Wu and Lok Ma Chau borders with Shenzhen)"
+    ],
+    "intercity_bus": "Cross-border coaches run to Shenzhen and Guangdong, and HZMB shuttle buses cross the bridge to Macau and Zhuhai from the Hong Kong Port near the airport. Ferries leave the Hong Kong-Macau Ferry Terminal (Sheung Wan) and China Ferry Terminal (Tsim Sha Tsui) for Macau."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "HKG",
+      "mode": "train",
+      "route": "Airport Express",
+      "to": "Hong Kong station (Central), via Tsing Yi and Kowloon",
+      "minutes": 24,
+      "price": 120,
+      "currency": "HKD",
+      "notes": "Fastest option. HKD 120 to Hong Kong, 105 to Kowloon, 73 to Tsing Yi with Octopus, contactless Visa/Mastercard or transit QR code; HKD 130 on a QR code ticket. Round trip to Hong Kong HKD 215 (valid 30 days). The Tourist Octopus bundle with two Airport Express rides costs HKD 260. Trains run about every 10 minutes until around 12:50am (timings are background knowledge). Free shuttle buses link Hong Kong and Kowloon stations to major hotels.",
+      "verification": "verified",
+      "source": "https://www.mtr.com.hk/en/customer/tickets/tf_index.html"
+    },
+    {
+      "from_iata": "HKG",
+      "mode": "bus",
+      "route": "Citybus A21",
+      "to": "Mong Kok, Jordan, Tsim Sha Tsui and Hung Hom station",
+      "minutes": 70,
+      "price": 34.6,
+      "currency": "HKD",
+      "notes": "Cheap and good for Kowloon hostels; runs about 5:30am to midnight. Pay by Octopus or exact cash. A11 goes to Central, Admiralty, Wan Chai and Causeway Bay for HKD 41.9. The very cheapest way is the S1 bus to Tung Chung (HKD 3.7) and then the MTR Tung Chung line. Fares from a travel guide updated July 2026; Citybus is the authority.",
+      "verification": "verified",
+      "source": "https://travelchinaguide.com/cityguides/hongkong/transportation/air-bus.htm"
+    },
+    {
+      "from_iata": "HKG",
+      "mode": "night bus",
+      "route": "N21 (Tsim Sha Tsui) or N11 (Central)",
+      "to": "Tsim Sha Tsui Star Ferry or Central (Macau Ferry)",
+      "minutes": null,
+      "price": 23.8,
+      "currency": "HKD",
+      "notes": "After the Airport Express stops: N21 about every 20-30 minutes from about 12:20am to 4:40am; N11 to Central and Causeway Bay hourly, HKD 32.1.",
+      "verification": "verified",
+      "source": "https://travelchinaguide.com/cityguides/hongkong/transportation/air-bus.htm"
+    },
+    {
+      "from_iata": "HKG",
+      "mode": "taxi",
+      "route": "Red urban taxi on the meter",
+      "to": "Kowloon or Hong Kong Island",
+      "minutes": 40,
+      "price": null,
+      "currency": "HKD",
+      "notes": "Meter: HKD 29 for the first 2 km, then HKD 2.10 per 200 m (dropping to HKD 1.40 once the fare passes HKD 102.50), plus HKD 6 per bag in the boot and the Tsing Ma bridge and tunnel tolls. No official airport flat fare was found; ask for an estimate from the taxi rank staff. Take red taxis for the city, not green (New Territories) or blue (Lantau).",
+      "verification": "verified",
+      "source": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/taxi/taxi_fare_of_hong_kong/index.html"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The MTR metro is fast, cheap and signed in English, with buses, minibuses, the century-old Hong Kong Island tram and harbour ferries filling the gaps. Steep hills on the Island are eased by the Central-Mid-Levels escalators.",
+    "tickets": [
+      {
+        "name": "Tram (Ding Ding), any distance",
+        "price": 3.3,
+        "currency": "HKD",
+        "notes": "Flat fare since 12 May 2025; pay when you get off at the front.",
+        "verification": "verified",
+        "source": "https://news.gov.hk/eng/2025/04/20250408/20250408_163016_707.html"
+      },
+      {
+        "name": "Star Ferry, Central or Wan Chai to Tsim Sha Tsui (weekday)",
+        "price": 5,
+        "currency": "HKD",
+        "notes": "HKD 6.50 at weekends and on public holidays. The government approved rises to a maximum of HKD 6 on weekdays and HKD 8.30 at weekends from 25 January 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://www.thestandard.com.hk/news/article/337537/Lawmakers-urge-Star-Ferry-to-target-tourist-fares-over-locals-following-30pc-hike-proposal",
+          "https://www.chinadailyhk.com/article/641486"
+        ]
+      },
+      {
+        "name": "Tourist Octopus card",
+        "price": 170,
+        "currency": "HKD",
+        "notes": "HKD 42 non-refundable card cost plus HKD 128 of stored value; doubles as a China T-Union card for mainland metros. A standard Octopus or Octopus in Apple Wallet also works.",
+        "verification": "verified",
+        "source": "https://www.mtr.com.hk/en/customer/tickets/tf_index.html"
+      },
+      {
+        "name": "MTR single journey",
+        "price": null,
+        "currency": "HKD",
+        "notes": "Fares depend on distance and are slightly cheaper with Octopus or a contactless card than with a paper ticket; current fares were not checked.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "No general daily cap for visitors; Octopus with top-ups is the simplest option",
+      "Tourist Octopus with two Airport Express rides, HKD 260"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "MTR Mobile",
+      "Citymapper",
+      "HKeMobility (Transport Department)",
+      "Citybus",
+      "KMB App1933",
+      "Octopus",
+      "My Observatory (weather and typhoon signals)"
+    ],
+    "rideshare": [
+      "Uber",
+      "HKTaxi"
+    ],
+    "bikes_scooters": "Not a cycling city in the urban core; bike rental is common in the New Territories (Sha Tin to Tai Po cycle track). E-scooters are illegal on roads and pavements.",
+    "night_transport": "Most MTR lines stop around 12:30am to 1am; overnight N-route buses and red and green minibuses run all night, and taxis are plentiful."
+  },
+  "neighborhoods": [
+    {
+      "name": "Sheung Wan",
+      "vibe": "Old trading streets, dried-seafood shops, cafes and galleries next to Central",
+      "stay_here_if": "You want Island character with easy MTR and ferry links"
+    },
+    {
+      "name": "Wan Chai",
+      "vibe": "Local markets by day, Lockhart Road bars by night",
+      "stay_here_if": "You want mid-priced hotels between Central and Causeway Bay"
+    },
+    {
+      "name": "Tsim Sha Tsui",
+      "vibe": "Harbourfront views, malls, museums and the famous budget guesthouses",
+      "stay_here_if": "You want the cheapest beds near the skyline view"
+    },
+    {
+      "name": "Mong Kok and Yau Ma Tei",
+      "vibe": "Dense, neon, street markets and night food",
+      "stay_here_if": "You want classic Hong Kong street life on a budget"
+    },
+    {
+      "name": "Causeway Bay",
+      "vibe": "Shopping crowds, late-night eats, Victoria Park",
+      "stay_here_if": "You want to be in the busiest part of the Island"
+    },
+    {
+      "name": "Kennedy Town",
+      "vibe": "Harbourfront bars and brunch at the west end of the Island line, near HKU",
+      "stay_here_if": "You are studying at HKU or want a calmer, local base"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Victoria Peak and the Peak Tram",
+      "category": "viewpoint",
+      "why": "The classic skyline view over the harbour",
+      "price_note": "Paid tram and Sky Terrace; the bus 15 or the walk up the Morning Trail are cheaper, and the Lugard Road loop view is free",
+      "booking": "recommended",
+      "student_tip": "Go just before sunset on a clear weekday and walk the flat Lugard Road loop"
+    },
+    {
+      "name": "Star Ferry and Victoria Harbour",
+      "category": "experience",
+      "why": "The cheapest great boat ride in Asia, running since the 1880s",
+      "price_note": "A few dollars per crossing (see transit fares)",
+      "booking": "none"
+    },
+    {
+      "name": "Tian Tan Buddha, Po Lin Monastery and Ngong Ping 360",
+      "category": "landmark",
+      "why": "Giant bronze Buddha on Lantau with a long cable car over the hills",
+      "price_note": "The Buddha and monastery are free; the cable car is paid (bus 23 from Tung Chung is the cheap alternative)",
+      "booking": "recommended",
+      "student_tip": "Cable car queues are long at weekends; buy online or go early on a weekday"
+    },
+    {
+      "name": "M+ museum",
+      "category": "museum",
+      "why": "Asia's big museum of contemporary art, design and architecture in the West Kowloon Cultural District",
+      "price_note": "Paid; some areas and the harbourfront park are free",
+      "booking": "recommended"
+    },
+    {
+      "name": "Hong Kong Palace Museum",
+      "category": "museum",
+      "why": "Treasures on loan from Beijing's Palace Museum",
+      "price_note": "Paid timed tickets; special exhibitions cost more",
+      "booking": "required"
+    },
+    {
+      "name": "Dragon's Back trail",
+      "category": "outdoors",
+      "why": "Ridge hike with sea views that ends at Big Wave Bay beach",
+      "price_note": "Free; bus from Shau Kei Wan MTR",
+      "booking": "none",
+      "student_tip": "Avoid midday in summer and never hike under a typhoon or heat warning"
+    },
+    {
+      "name": "Man Mo Temple",
+      "category": "culture",
+      "why": "Incense-filled 1840s temple on Hollywood Road",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Temple Street Night Market",
+      "category": "food",
+      "why": "Street food, fortune tellers and Cantonese opera singers after dark",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Chi Lin Nunnery and Nan Lian Garden",
+      "category": "culture",
+      "why": "Wooden Tang-style temple and a calm classical garden among towers",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Tai O fishing village",
+      "category": "neighborhood",
+      "why": "Stilt houses and dried seafood on Lantau's west coast",
+      "price_note": "Free; bus from Tung Chung or Ngong Ping",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Symphony of Lights show from the Tsim Sha Tsui promenade at 8pm",
+    "Lugard Road walk around the Peak",
+    "Hikes on the MacLehose, Wilson and Hong Kong trails",
+    "Central-Mid-Levels escalators",
+    "Ferry to Cheung Chau or Lamma island for a few dozen dollars",
+    "Public beaches with free lifeguards and showers (Shek O, Repulse Bay)"
+  ],
+  "student_discounts": [
+    "Full-time students get reduced tickets at M+, the Palace Museum and government museums with a student ID",
+    "Some government (LCSD) museums have offered free admission on Wednesdays; check before you go",
+    "Local students at a Hong Kong university can get a Student Personalised Octopus with half-fare MTR travel"
+  ],
+  "hidden_gems": [
+    "Kowloon Walled City Park",
+    "Sham Shui Po street markets and dai pai dong food stalls",
+    "Tai Kwun, the former Central police station turned arts complex",
+    "Pottinger Street steps and the Graham Street market",
+    "Sai Kung and the boat to its outlying beaches",
+    "Ping Shan Heritage Trail in Yuen Long"
+  ],
+  "day_trips": [
+    {
+      "name": "Macau",
+      "minutes": 60,
+      "mode": "ferry from Sheung Wan, or bus across the Hong Kong-Zhuhai-Macao Bridge",
+      "why": "Portuguese old town, egg tarts and casinos; separate border with visa-free entry for US citizens (check Macau's own advisory level)"
+    },
+    {
+      "name": "Lantau Island (Ngong Ping and Tai O)",
+      "minutes": 60,
+      "mode": "MTR to Tung Chung, then cable car or bus",
+      "why": "Big Buddha, hiking and a stilt-house village"
+    },
+    {
+      "name": "Lamma Island",
+      "minutes": 30,
+      "mode": "ferry from Central Pier 4",
+      "why": "Car-free island walk between seafood villages"
+    },
+    {
+      "name": "Cheung Chau",
+      "minutes": 60,
+      "mode": "ferry from Central Pier 5",
+      "why": "Fishing island, beaches, mango mochi and the spring Bun Festival"
+    },
+    {
+      "name": "Sai Kung Peninsula",
+      "minutes": 75,
+      "mode": "MTR and minibus",
+      "why": "Hong Kong's best beaches and the MacLehose Trail"
+    },
+    {
+      "name": "Shenzhen",
+      "minutes": 20,
+      "mode": "high-speed train from West Kowloon",
+      "why": "China's tech city and markets; you need a Chinese visa, since a round trip from Hong Kong does not qualify for visa-free transit"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "taipei",
+    "shanghai",
+    "beijing",
+    "bangkok",
+    "singapore",
+    "hanoi",
+    "seoul",
+    "tokyo"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Dim sum (har gow, siu mai, char siu bao)",
+      "Roast goose and char siu over rice",
+      "Wonton noodles",
+      "Hong Kong milk tea and a pineapple bun at a cha chaan teng",
+      "Egg tarts",
+      "Curry fish balls and egg waffles from street stalls",
+      "Claypot rice in winter"
+    ],
+    "cheap_eats": [
+      "Cha chaan teng diners (set meals with drink)",
+      "Cooked-food centres above wet markets",
+      "Dai pai dong open-air stalls in Sham Shui Po and Central",
+      "Michelin-listed budget dim sum chains"
+    ],
+    "coffee": [
+      "Milk tea and yuenyeung (coffee-tea) at cha chaan tengs",
+      "Specialty cafes clustered in Sheung Wan, Wan Chai and Sham Shui Po"
+    ],
+    "markets": [
+      "Temple Street Night Market",
+      "Ladies' Market (Mong Kok)",
+      "Graham Street wet market",
+      "Sham Shui Po fabric and electronics streets"
+    ],
+    "typical_prices": {
+      "coffee": 40,
+      "beer": 70,
+      "cheap_meal": 60,
+      "sit_down_meal": 250,
+      "currency": "HKD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Lan Kwai Fong and SoHo (Central)",
+        "vibe": "Steep streets of bars and clubs, crowds drinking outside the 7-Eleven"
+      },
+      {
+        "name": "Wan Chai (Lockhart Road)",
+        "vibe": "Sports bars, live bands and cheaper drinks"
+      },
+      {
+        "name": "Tsim Sha Tsui (Knutsford Terrace)",
+        "vibe": "Kowloon-side bar strip and rooftop views"
+      },
+      {
+        "name": "Kennedy Town and Sai Ying Pun",
+        "vibe": "Neighbourhood bars popular with HKU students"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Ozone",
+        "type": "rooftop bar",
+        "note": "On the 118th floor of the Ritz-Carlton in the ICC since 2011; one of the world's highest bars, dress smart and expect high prices"
+      },
+      {
+        "name": "Quinary",
+        "type": "cocktail bar",
+        "note": "Hollywood Road cocktail bar open since 2012, known for its molecular-style drinks"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; several long-running Central bars closed in 2025. Both were listed as open in October 2025.",
+    "typical_hours": "Bars to 2am or later; LKF clubs to 4am or 5am at weekends.",
+    "dress_code_note": "Smart-casual for clubs and hotel bars (no shorts or flip-flops); LKF street bars are relaxed.",
+    "student_nights": "Wednesday ladies' nights in LKF and Wan Chai bars with free or cheap drinks; happy hours run roughly 4pm to 9pm."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18 to buy",
+    "public_drinking": "Drinking on the street is legal and common in Lan Kwai Fong, but not on public transport. Vaping devices and heated tobacco may not even be carried in public since 30 April 2026.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Chinese New Year flower markets and night parade (late January or February)"
+    ],
+    "Feb": [
+      "Chinese New Year fireworks over Victoria Harbour"
+    ],
+    "Mar": [
+      "Art Basel Hong Kong",
+      "Hong Kong Sevens rugby at Kai Tak Stadium (spring)"
+    ],
+    "May": [
+      "Cheung Chau Bun Festival (around Buddha's Birthday)"
+    ],
+    "Jun": [
+      "Dragon Boat Festival races"
+    ],
+    "Sep": [
+      "Mid-Autumn Festival lanterns and the Tai Hang fire dragon dance"
+    ],
+    "Oct": [
+      "Hong Kong Wine & Dine Festival on the harbourfront"
+    ],
+    "Nov": [
+      "Clockenflap music festival (late November or early December)"
+    ],
+    "Dec": [
+      "Christmas lights in Tsim Sha Tsui and Central"
+    ]
+  },
+  "events_verification": "knowledge (recurring; lunar-calendar dates change each year)",
+  "seasonality": {
+    "best_months": [
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "shoulder": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Sep",
+        "why": "Hot, humid and the peak of typhoon season; T8 signals shut the city for a day or two"
+      },
+      {
+        "month": "1 October",
+        "why": "National Day and the mainland Golden Week bring huge crowds"
+      }
+    ],
+    "weather_summary": "Subtropical: hot, humid, rainy summers with typhoons; dry, sunny autumns; cool, sometimes grey winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      200,
+      450
+    ],
+    "budget_hotel": [
+      500,
+      900
+    ],
+    "mid_hotel": [
+      900,
+      1600
+    ],
+    "daily_budget": 600,
+    "currency": "HKD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "3% of the accommodation charge at hotels and guesthouses (Hotel Accommodation Tax, collected again since 1 January 2025 after years at 0%). Guesthouses with fewer than 10 rooms, non-profit hostels and stays of four weeks or more are exempt.",
+      "verification": "verified",
+      "sources": [
+        "https://www.info.gov.hk/gia/general/202509/10/P2025091000314p.htm",
+        "https://kpmg.com/us/en/taxnewsflash/news/2026/02/tnf-hong-kong-tax-proposals-in-2026-2027-budget.html"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "One of the safest big cities in the world for street crime; the main risks are heat, hiking accidents, typhoons and the national security laws.",
+    "pickpocket_hotspots": [
+      "Mong Kok and Temple Street markets",
+      "Crowded MTR interchanges (Admiralty, Mong Kok)",
+      "Lan Kwai Fong late at night"
+    ],
+    "scams": [
+      "Fake monks selling blessings or asking for donations",
+      "Tailor and watch touts in Tsim Sha Tsui",
+      "Bars with hidden cover charges or inflated bills; check prices before ordering"
+    ],
+    "areas_caution_night": [
+      "Lan Kwai Fong and Wan Chai bar strips at closing time (drunk crowds and drink spiking)",
+      "Hiking trails after dark"
+    ],
+    "emergency": "999",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Octopus or contactless for almost everything; keep some cash for markets, minibuses and dai pai dong stalls.",
+    "tap_water": "See country rules.",
+    "plug": "Type G (UK three-pin), 220V",
+    "sim_esim": "Tourist SIMs at the airport and 7-Eleven; Google and WhatsApp work.",
+    "closures": "Most shops open daily until late; many government museums close one weekday (often Tuesday or Thursday). Typhoon signal 8 and black rainstorm warnings close schools, offices and some transport.",
+    "lgbtq": "Generally tolerant, with gay bars in Central and SoHo; same-sex marriage is not legal and public displays are less common than in Western cities.",
+    "accessibility": "MTR stations have lifts and tactile paths; hills, stairs and crowded pavements make older streets hard going."
+  },
+  "etiquette": [
+    "Stand on the right on MTR escalators and let passengers off first",
+    "Do not eat or drink on the MTR (fines apply)",
+    "Share tables at busy dim sum restaurants and cha chaan tengs",
+    "Avoid political slogans, clothing or comments in public"
+  ],
+  "rules_and_fines_2026": [
+    "Carrying e-cigarettes, heated tobacco or herbal cigarettes in any public place is banned since 30 April 2026: HKD 3,000 fixed penalty for small amounts, prosecution for more",
+    "Smoking in a no-smoking area (including many parks, beaches and bus stops) now costs a HKD 3,000 fixed penalty, up from HKD 1,500 since 1 January 2026",
+    "Refusing to give police device passwords in national security cases is a criminal offence since March 2026",
+    "Eating or drinking on the MTR can be fined"
+  ],
+  "whats_new_2026": [
+    "Ride-hailing law in force from 3 August 2026; licences for platforms such as Uber are being issued from late November 2026",
+    "Star Ferry fares rise to a maximum of HKD 6 on weekdays and HKD 8.30 at weekends from 25 January 2027",
+    "Airport Express fares rose: HKD 120 to Hong Kong station with Octopus",
+    "Hotel Accommodation Tax stays at 3% in the 2026-27 budget"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "city",
+      "food",
+      "hiking",
+      "skyline",
+      "nightlife",
+      "islands"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jan",
+      "Feb",
+      "Oct",
+      "Dec"
+    ],
+    "notes": "Rooms are tiny and pricey but food and transport are cheap. Hub for budget flights across Asia; Macau and Shenzhen are easy add-ons (Shenzhen needs a Chinese visa). Penalize Jun-Sep for heat and typhoons, and mainland Golden Week (early October, Chinese New Year)."
+  },
+  "sources": [
+    {
+      "label": "MTR tickets and fares (Airport Express, Tourist Octopus)",
+      "url": "https://www.mtr.com.hk/en/customer/tickets/tf_index.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hong Kong airport bus routes and fares",
+      "url": "https://travelchinaguide.com/cityguides/hongkong/transportation/air-bus.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Transport Department taxi fares",
+      "url": "https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/taxi/taxi_fare_of_hong_kong/index.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Tram fare rise (news.gov.hk)",
+      "url": "https://news.gov.hk/eng/2025/04/20250408/20250408_163016_707.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Star Ferry current and proposed fares (The Standard)",
+      "url": "https://www.thestandard.com.hk/news/article/337537/Lawmakers-urge-Star-Ferry-to-target-tourist-fares-over-locals-following-30pc-hike-proposal",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Star Ferry fare increase approved (China Daily HK)",
+      "url": "https://www.chinadailyhk.com/article/641486",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "LCQ9: Hotel accommodation tax",
+      "url": "https://www.info.gov.hk/gia/general/202509/10/P2025091000314p.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "KPMG: Hong Kong 2026-27 budget tax proposals",
+      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/02/tnf-hong-kong-tax-proposals-in-2026-2027-budget.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ban on public possession of alternative smoking products",
+      "url": "https://www.info.gov.hk/gia/general/202604/29/P2026042900589.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Smoking fixed penalty rises to HKD 3,000",
+      "url": "https://www.news.gov.hk/eng/2025/12/20251229/20251229_115005_396.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ride-hailing subsidiary legislation and timeline",
+      "url": "https://www.info.gov.hk/gia/general/202607/16/P2026071600658p.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Founding Hong Kong bars still open (The Beat Asia, Oct 2025)",
+      "url": "https://thebeat.asia/hong-kong/delish/reviews/og-bars",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department travel advisory feed",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "MTR single fares and any 2026 fare adjustment",
+      "Airport Express journey time and last train",
+      "Airport bus fares from Citybus directly",
+      "Airport taxi total fare",
+      "LCSD museum free-Wednesday policy",
+      "venue list",
+      "event dates (lunar calendar)",
+      "alcohol age and public drinking rules",
+      "Uber status once ride-hailing licences are issued"
+    ]
+  }
+}

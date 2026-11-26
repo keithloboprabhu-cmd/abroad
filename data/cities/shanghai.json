@@ -1,0 +1,592 @@
+{
+  "id": "shanghai",
+  "name": "Shanghai",
+  "country_code": "CN",
+  "region": "East Asia",
+  "lat": 31.2304,
+  "lng": 121.4737,
+  "timezone": "Asia/Shanghai",
+  "currency": "CNY",
+  "languages": [
+    "Mandarin Chinese",
+    "Shanghainese"
+  ],
+  "tagline": "China's most international city: the Bund's 1920s banks facing Pudong's towers, plane-tree lanes, soup dumplings and water towns an hour away.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Fudan University",
+      "Shanghai Jiao Tong University",
+      "East China Normal University",
+      "Tongji University",
+      "NYU Shanghai",
+      "CIEE Shanghai"
+    ],
+    "note": "Long-running US exchange and Mandarin programs; you need an X1 or X2 student visa, and the Great Firewall blocks Google services."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "PVG",
+        "name": "Shanghai Pudong International (most international flights)",
+        "km_to_center": 40
+      },
+      {
+        "iata": "SHA",
+        "name": "Shanghai Hongqiao (domestic and some regional flights, next to Hongqiao rail station)",
+        "km_to_center": 15
+      }
+    ],
+    "main_rail_stations": [
+      "Shanghai Hongqiao (most high-speed trains to Beijing, Hangzhou, Suzhou and Nanjing)",
+      "Shanghai station (central; some high-speed and overnight trains)",
+      "Shanghai South and Shanghai West"
+    ],
+    "intercity_bus": "Long-distance buses leave from the Shanghai South and General (near Shanghai station) bus stations and the Hongqiao hub, but high-speed trains are faster and easier for foreigners to book with a passport."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "PVG",
+      "mode": "maglev + metro",
+      "route": "Shanghai Maglev to Longyang Road, then Metro Line 2",
+      "to": "Longyang Road (Pudong), then Line 2 to Lujiazui, East Nanjing Road or People's Square",
+      "minutes": 8,
+      "price": 50,
+      "currency": "CNY",
+      "notes": "Fastest option: CNY 50 one way, CNY 40 if you show a same-day air ticket, CNY 80 return within seven days; the ride itself takes about 8 minutes at up to 300 km/h, plus a metro transfer at Longyang Road (allow about 40 minutes to central hotels). Runs roughly 6:45am to 9:40pm, with later trains on some evenings (hours from travel guides, background knowledge). Excluded from the December 2026 metro passes and discounts.",
+      "verification": "verified",
+      "source": "https://travelchinaguide.com/cityguides/shanghai/transportation/maglev-ticket.htm"
+    },
+    {
+      "from_iata": "PVG",
+      "mode": "metro",
+      "route": "Metro Line 2",
+      "to": "Lujiazui, East Nanjing Road, People's Square",
+      "minutes": 60,
+      "price": 7,
+      "currency": "CNY",
+      "notes": "Cheapest option, about CNY 7 and an hour to People's Square according to the city government; fares were restructured on 1 December 2026, so the exact fare may differ slightly. Pay by Alipay or WeChat transit QR code, a Shanghai transport card or a paper ticket from the machines.",
+      "verification": "verified",
+      "source": "https://english.shanghai.gov.cn/en-Transportation/20231214/649e06ea38f74aaeb573fa2debbe97d3.html"
+    },
+    {
+      "from_iata": "PVG",
+      "mode": "taxi",
+      "route": "Metered taxi from the official rank",
+      "to": "People's Square",
+      "minutes": 50,
+      "price": 180,
+      "currency": "CNY",
+      "notes": "About CNY 180 according to the city government; more in traffic and late at night. Use the official queue or DiDi; ignore drivers who approach you inside the terminal.",
+      "verification": "verified",
+      "source": "https://english.shanghai.gov.cn/en-Transportation/20231214/649e06ea38f74aaeb573fa2debbe97d3.html"
+    },
+    {
+      "from_iata": "SHA",
+      "mode": "taxi",
+      "route": "Metered taxi",
+      "to": "City center",
+      "minutes": 30,
+      "price": 100,
+      "currency": "CNY",
+      "notes": "About CNY 100-150 depending on traffic, per the city government. Metro Line 10 (Terminal 1 and 2) and Line 2 (Terminal 2) go downtown for a few yuan. The Airport Link line connects Hongqiao and Pudong in about 40 minutes.",
+      "verification": "verified",
+      "source": "https://english.shanghai.gov.cn/en-Transportation/20231214/649e06ea38f74aaeb573fa2debbe97d3.html"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "One of the world's biggest metro networks, cheap and signed in English, reaches almost everything; walk or rent a share bike within neighbourhoods like the former French Concession. Taxis and DiDi are inexpensive.",
+    "tickets": [
+      {
+        "name": "Metro single (up to 4 km)",
+        "price": 3,
+        "currency": "CNY",
+        "notes": "From 1 December 2026 the CNY 3 starting fare covers 4 km (previously 6 km), with distance-based fares above that. Paper QR single tickets are valid on the day of purchase. Paying all month through the same card or ride code gives a monthly 10% discount.",
+        "verification": "verified",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261124/4aca2228b08a463c8dd110794cb5fb0d.html"
+      },
+      {
+        "name": "Metro one-day pass (24 hours)",
+        "price": 24,
+        "currency": "CNY",
+        "notes": "Three-day (72-hour) pass CNY 60. New 35- to 90-ride passes valid for 30 days went on sale on 26 November 2026; buy them in the Metro Daduhui app or link them to a UnionPay card. The Maglev is not included.",
+        "verification": "verified",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261124/4aca2228b08a463c8dd110794cb5fb0d.html"
+      }
+    ],
+    "passes": [
+      "Metro one-day pass CNY 24 and three-day pass CNY 60",
+      "Multi-ride metro passes (35, 45, 60 or 90 rides, valid 30 days) from 1 December 2026"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Alipay (transit QR code, DiDi, maps)",
+      "WeChat",
+      "Metro Daduhui (Shanghai Metro)",
+      "Amap (Gaode Maps)",
+      "Trip.com (trains)",
+      "Railway 12306"
+    ],
+    "rideshare": [
+      "DiDi",
+      "Amap ride-hailing"
+    ],
+    "bikes_scooters": "Dockless share bikes (Meituan, HelloBike, Qingju) unlock with Alipay or WeChat; good for the French Concession and the riverside paths. Watch for silent e-scooters in bike lanes.",
+    "night_transport": "Most metro lines stop between about 10:30pm and 11:30pm, with later trains on some lines on Friday and Saturday nights; after that use night buses, taxis or DiDi."
+  },
+  "neighborhoods": [
+    {
+      "name": "Former French Concession (Xuhui and Jing'an)",
+      "vibe": "Plane-tree streets, villas, cafes, cocktail bars",
+      "stay_here_if": "You want the most livable, walkable part of the city"
+    },
+    {
+      "name": "Jing'an",
+      "vibe": "Temple, malls, hotels and good metro links",
+      "stay_here_if": "You want central and convenient"
+    },
+    {
+      "name": "People's Square and Nanjing Road",
+      "vibe": "Museums, shopping streets and the hub of the metro",
+      "stay_here_if": "You want to reach everything quickly"
+    },
+    {
+      "name": "The Bund and Huangpu",
+      "vibe": "Historic waterfront, old lanes near Yu Garden",
+      "stay_here_if": "You want the skyline at your door"
+    },
+    {
+      "name": "Wujiaochang (Yangpu)",
+      "vibe": "Student district around Fudan and Tongji universities",
+      "stay_here_if": "You are studying there or want cheaper local eats"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "The Bund",
+      "category": "landmark",
+      "why": "Riverside promenade of 1920s banks facing the Pudong skyline",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Go at dusk for the lights, then cross on the cheap ferry to Lujiazui"
+    },
+    {
+      "name": "Yu Garden and the Old City",
+      "category": "culture",
+      "why": "Ming-dynasty garden, bazaar and the City God Temple",
+      "price_note": "Paid garden; the bazaar streets are free",
+      "booking": "recommended"
+    },
+    {
+      "name": "Shanghai Museum (People's Square) and Shanghai Museum East",
+      "category": "museum",
+      "why": "Bronzes, ceramics, calligraphy; the new Pudong branch has the larger galleries",
+      "price_note": "Main galleries free with an advance reservation using your passport; special exhibitions paid",
+      "booking": "required"
+    },
+    {
+      "name": "Shanghai Tower observation deck",
+      "category": "viewpoint",
+      "why": "China's tallest building, with a 118th-floor viewing deck",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Former French Concession and Wukang Road",
+      "category": "neighborhood",
+      "why": "Art deco apartments, villas and leafy streets to walk or bike",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Jing'an Temple",
+      "category": "culture",
+      "why": "Golden Buddhist temple surrounded by skyscrapers",
+      "price_note": "Small entry fee",
+      "booking": "none"
+    },
+    {
+      "name": "Tianzifang",
+      "category": "neighborhood",
+      "why": "Shikumen lane houses turned into tiny shops and bars",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "West Bund and the Power Station of Art",
+      "category": "museum",
+      "why": "Contemporary art museums along the Xuhui riverside",
+      "price_note": "Varies; some museums free, special shows paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Longhua Temple and Pagoda",
+      "category": "culture",
+      "why": "The city's oldest temple complex",
+      "price_note": "Small entry fee",
+      "booking": "none"
+    },
+    {
+      "name": "Zhujiajiao water town",
+      "category": "history",
+      "why": "Canals and stone bridges at the end of Metro Line 17",
+      "price_note": "Free to walk; small fees for boats and some sights",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "The Bund promenade and the night skyline",
+    "Huangpu River public ferry between the Bund and Lujiazui for a couple of yuan",
+    "Shanghai Museum main galleries (free with reservation)",
+    "Fuxing Park and People's Park (weekend marriage market)",
+    "Walking or share-biking the French Concession",
+    "Xuhui and Yangpu riverside parks"
+  ],
+  "student_discounts": [
+    "Many sights and museums give half price to full-time students; some only accept Chinese student IDs, so carry your university card and passport",
+    "Metro multi-ride passes and the monthly 10% fare discount cut commuting costs for semester students"
+  ],
+  "hidden_gems": [
+    "Shikumen lanes around Xintiandi and Jing'an",
+    "Moganshan Road (M50) art district",
+    "Duolun Road cultural street in Hongkou",
+    "Shanghai Post Museum rooftop garden",
+    "Columbia Circle in Changning",
+    "Breakfast street food (cifantuan rice rolls, scallion pancakes) on a weekday morning"
+  ],
+  "day_trips": [
+    {
+      "name": "Suzhou",
+      "minutes": 30,
+      "mode": "high-speed train",
+      "why": "UNESCO classical gardens and canals"
+    },
+    {
+      "name": "Hangzhou",
+      "minutes": 60,
+      "mode": "high-speed train",
+      "why": "West Lake, tea villages and temples"
+    },
+    {
+      "name": "Zhujiajiao",
+      "minutes": 60,
+      "mode": "Metro Line 17",
+      "why": "The easiest water town to reach"
+    },
+    {
+      "name": "Nanjing",
+      "minutes": 90,
+      "mode": "high-speed train",
+      "why": "Ming city walls, the Sun Yat-sen Mausoleum and history museums"
+    },
+    {
+      "name": "Wuzhen",
+      "minutes": 120,
+      "mode": "high-speed train to Tongxiang then bus, or direct coach",
+      "why": "The prettiest canal town; stay the night to see it lit up"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "beijing",
+    "hong-kong",
+    "taipei",
+    "seoul",
+    "tokyo",
+    "osaka",
+    "kyoto"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Xiaolongbao (soup dumplings)",
+      "Shengjianbao (pan-fried pork buns)",
+      "Hong shao rou (red-braised pork belly)",
+      "Scallion oil noodles (cong you ban mian)",
+      "Hairy crab in autumn",
+      "Cifantuan sticky-rice rolls for breakfast"
+    ],
+    "cheap_eats": [
+      "Noodle and dumpling shops",
+      "Mall food courts",
+      "Breakfast stalls",
+      "Delivery apps (Meituan, Ele.me) inside Alipay"
+    ],
+    "coffee": [
+      "Specialty cafes all over the French Concession (Shanghai has more coffee shops than almost any city)",
+      "Luckin Coffee and Manner for cheap takeaway"
+    ],
+    "markets": [
+      "Wet markets in residential lanes",
+      "South Bund Fabric Market (tailoring)",
+      "Yuyuan Bazaar"
+    ],
+    "typical_prices": {
+      "coffee": 25,
+      "beer": 40,
+      "cheap_meal": 30,
+      "sit_down_meal": 120,
+      "currency": "CNY",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Former French Concession (Yongkang, Fumin, Wulumuqi roads)",
+        "vibe": "Cocktail bars, speakeasies and small clubs"
+      },
+      {
+        "name": "The Bund",
+        "vibe": "Rooftop bars with skyline views, smart dress"
+      },
+      {
+        "name": "Jing'an and Xintiandi",
+        "vibe": "Bars, jazz and late clubs"
+      },
+      {
+        "name": "Wujiaochang",
+        "vibe": "Cheaper student bars near Fudan"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Bar Rouge",
+        "type": "rooftop bar and club",
+        "note": "Long-running Bund 18 terrace bar facing Pudong; smart dress, no shorts or sneakers"
+      },
+      {
+        "name": "Speak Low",
+        "type": "cocktail bar",
+        "note": "Multi-floor speakeasy at 579 Fuxing Middle Road from the Shingo Gokan team; book ahead"
+      },
+      {
+        "name": "JZ Club",
+        "type": "jazz club",
+        "note": "Live jazz at 46 Fuxing West Road, about 7pm to 2am; cover varies by act"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. All three were listed in a March 2026 nightlife guide.",
+    "typical_hours": "Bars about 5pm to 2am; clubs about 10pm to 6am, busiest midnight to 3am.",
+    "dress_code_note": "Smart-casual at minimum for rooftop bars and clubs; neighbourhood bars are relaxed.",
+    "student_nights": "Cheap drinks around Wujiaochang near Fudan; some clubs give free entry or drinks to women on set nights. Drug tests at bars and clubs do happen."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not generally banned, and beer is sold in every convenience store; public drunkenness and fights can lead to detention.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Chinese New Year (late January or February): many shops close and trains sell out"
+    ],
+    "Feb": [
+      "Lantern Festival at Yu Garden"
+    ],
+    "Mar": [
+      "Formula 1 Chinese Grand Prix at the Shanghai International Circuit (spring)"
+    ],
+    "Apr": [
+      "Longhua Temple Fair and spring blossom in the parks"
+    ],
+    "Jun": [
+      "Shanghai International Film Festival",
+      "Dragon Boat Festival"
+    ],
+    "Sep": [
+      "Mid-Autumn Festival (mooncakes)"
+    ],
+    "Oct": [
+      "National Day Golden Week (1-7 October): crowds everywhere",
+      "Shanghai Masters tennis"
+    ],
+    "Nov": [
+      "China International Import Expo",
+      "Hairy crab season"
+    ]
+  },
+  "events_verification": "knowledge (recurring; lunar-calendar dates change each year)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Mar",
+      "Sep",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Jul",
+        "why": "Plum-rain season, then sticky heat"
+      },
+      {
+        "month": "Jul-Sep",
+        "why": "Typhoons can bring storms and flight cancellations"
+      },
+      {
+        "month": "1-7 October",
+        "why": "National Day Golden Week: sights and trains packed"
+      }
+    ],
+    "weather_summary": "Humid subtropical: hot, wet summers; mild springs and autumns; damp, chilly winters with little indoor heating in older buildings."
+  },
+  "costs": {
+    "hostel_bed": [
+      80,
+      180
+    ],
+    "budget_hotel": [
+      250,
+      450
+    ],
+    "mid_hotel": [
+      500,
+      900
+    ],
+    "daily_budget": 350,
+    "currency": "CNY",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Shanghai as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Very safe for street crime, with police and cameras everywhere; the main risks are scams, traffic and breaking laws you did not know about.",
+    "pickpocket_hotspots": [
+      "East Nanjing Road",
+      "The Bund at night",
+      "Yu Garden bazaar",
+      "Crowded metro lines at rush hour"
+    ],
+    "scams": [
+      "Tea-house scam: friendly 'students' invite you for tea or drinks and you get a huge bill",
+      "Art-student gallery scam near People's Square and Nanjing Road",
+      "Unlicensed taxis and touts at the airport and stations",
+      "Fake luxury goods sellers on Nanjing Road"
+    ],
+    "areas_caution_night": [
+      "Bar strips at closing time (drink spiking and inflated bills)",
+      "Crossing roads: scooters and turning cars do not stop for pedestrians"
+    ],
+    "emergency": "110 police, 120 ambulance, 119 fire",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Phone payments everywhere: set up Alipay and WeChat Pay with a foreign card before you arrive; carry some cash as a backup.",
+    "tap_water": "See country rules.",
+    "plug": "Types A, C and I, 220V",
+    "sim_esim": "Buy a local SIM with your passport for a Chinese number; Google, WhatsApp and Instagram are blocked on Chinese networks.",
+    "closures": "Many museums close on Mondays; Chinese New Year shuts small businesses for days.",
+    "lgbtq": "The most open city in mainland China, with a quiet gay bar scene; there is no legal recognition of same-sex couples and public activism is restricted, so keep a low profile.",
+    "accessibility": "Metro stations have lifts and the center is flat; crowds, uneven pavements and scooters on sidewalks are the obstacles."
+  },
+  "etiquette": [
+    "Carry your passport; hotels, trains, museums and police checks ask for it",
+    "Do not photograph police or security checkpoints",
+    "Stay out of political discussions in public and on WeChat",
+    "Queue at metro doors and let people off first"
+  ],
+  "rules_and_fines_2026": [
+    "If you stay anywhere other than a hotel, you or your host must register with the local police within 24 hours (fine up to CNY 2,000)",
+    "Using unapproved VPNs to reach blocked sites is against Chinese law",
+    "Smoking is banned in indoor public places, workplaces and public transport",
+    "Drug tests can catch cannabis used abroad; see country rules"
+  ],
+  "whats_new_2026": [
+    "New metro fares from 1 December 2026: the CNY 3 starting fare now covers 4 km instead of 6 km, and 30-day multi-ride passes are on sale",
+    "240-hour visa-free transit for US citizens now covers 65 ports in 24 provincial-level regions",
+    "WeChat Pay waives its 3% fee on foreign-card payments under CNY 200"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "city",
+      "food",
+      "architecture",
+      "skyline",
+      "nightlife",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jan",
+      "Feb",
+      "May",
+      "Oct"
+    ],
+    "notes": "Good base for Suzhou, Hangzhou and the water towns by high-speed train. Requires a visa or valid 240-hour transit; all payments need Alipay or WeChat set up. Penalize Golden Weeks (early May, early October) and Chinese New Year."
+  },
+  "sources": [
+    {
+      "label": "Shanghai government: airport transfers",
+      "url": "https://english.shanghai.gov.cn/en-Transportation/20231214/649e06ea38f74aaeb573fa2debbe97d3.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Shanghai government: new metro fares and passes from 1 December 2026",
+      "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261124/4aca2228b08a463c8dd110794cb5fb0d.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Shanghai Maglev ticket prices",
+      "url": "https://travelchinaguide.com/cityguides/shanghai/transportation/maglev-ticket.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Shanghai government: 240-hour visa-free transit",
+      "url": "https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Visa-freepolicies/20260709/d70a1231ba4641ff9a024e53751ad480.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Shanghai government: accommodation registration",
+      "url": "https://english.shanghai.gov.cn/en-Visa2/20250814/0a5c4552fc6f4c10a95e9e6207451035.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Shanghai government: popular cocktail bars",
+      "url": "https://english.shanghai.gov.cn/en-BarsandPubs/20240301/910b6a6028694674b787ab45e7553472.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Shanghai nightlife guide (March 2026)",
+      "url": "https://chinasurvivalkit.com/blog/shanghai-nightlife-bar-guide-2025",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Beijing government: WeChat Pay foreign-card fee waiver",
+      "url": "https://english.beijing.gov.cn/travellinginbeijing/essentials/inboundtourismfacilitationmeasures/202603/t20260326_4566766.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department travel advisory feed",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "No tourist tax (confirm with the city)",
+      "Metro Line 2 airport fare under the December 2026 fare table",
+      "Maglev operating hours and journey time from the operator",
+      "Whether the one-day and three-day pass prices changed on 1 December 2026",
+      "Metro last-train times",
+      "venue list",
+      "event dates (lunar calendar, F1 date)",
+      "alcohol rules",
+      "museum free-entry and student policies"
+    ]
+  }
+}

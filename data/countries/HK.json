@@ -1,0 +1,64 @@
+{
+  "code": "HK",
+  "name": "Hong Kong SAR (China)",
+  "schengen": false,
+  "eu": false,
+  "currency": "HKD (Hong Kong dollar)",
+  "languages": [
+    "Cantonese",
+    "English (official; signs, transport and most shops)",
+    "Mandarin increasingly common"
+  ],
+  "entry_us_citizens": {
+    "summary": "US citizens can visit Hong Kong visa-free for up to 90 days. Immigration asks visitors to hold an onward or return ticket (unless travelling on to mainland China or Macau) and enough money to cover the stay without working. Visitors may not study: a semester exchange student needs a student visa, arranged through the host university, before travelling. Hong Kong has its own border, so crossing to mainland China needs a Chinese visa or a valid visa-free transit (Hong Kong counts as a 'third region' for the mainland's 240-hour transit, so you can fly into Shanghai or Beijing and leave for Hong Kong).",
+    "cost": "No fee for a visit",
+    "verification": "verified",
+    "sources": [
+      "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+      "https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Visa-freepolicies/20260709/d70a1231ba4641ff9a024e53751ad480.html"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge: passport valid for at least one month beyond the stay is commonly quoted; the Immigration Department page opened did not state a validity rule. Visitors must carry ID (passport) at all times; police can ask for it.",
+  "drinking_age": "18 (for buying alcohol)",
+  "drinking_note": "Background knowledge: shops and bars may not sell alcohol to under-18s, and ID checks are common in Lan Kwai Fong. Drinking in the street is legal and common outside 7-Eleven in LKF, but not on public transport.",
+  "cannabis": {
+    "status": "illegal (CBD also banned)",
+    "summary": "Cannabis is a dangerous drug in Hong Kong, and since 1 February 2023 so is CBD, including CBD oils, gummies, drinks and cosmetics. Possessing or using a dangerous drug carries up to 7 years in prison and a HKD 1,000,000 fine; trafficking or making it carries up to life imprisonment and a HKD 5,000,000 fine. The government tells travellers not to bring any CBD product into Hong Kong. Customs at the airport and the mainland border check for drugs, and a drug conviction will also end any later visa or study plans.",
+    "verification": "verified",
+    "sources": [
+      "https://www.info.gov.hk/gia/general/202301/31/P2023013100299.htm"
+    ]
+  },
+  "emergency": {
+    "general": "999 (police, fire, ambulance)",
+    "us_consulate": "+852 2523 9011"
+  },
+  "emergency_note": "999 is the long-standing emergency number (background knowledge). The US Consulate General number is background knowledge; confirm on the consulate site.",
+  "plugs": "Type G (British three-pin), 220V 50Hz. Bring a UK-style adapter.",
+  "tipping": "Most restaurants add a 10% service charge, so extra tipping is optional; leave small change for good service where none is added. Round up taxi fares.",
+  "tap_water": "Government-supplied water meets WHO standards at the source, but many people boil it or use filters because of old pipes in some buildings; bottled water and free refill stations are easy to find.",
+  "payments": "The Octopus card (or Octopus in Apple Wallet) pays for transport, convenience stores, fast food and vending machines. Visa and Mastercard work in most shops and restaurants, and the MTR takes contactless bank cards. Small dai pai dong food stalls, wet markets, minibuses and some older restaurants want cash or Octopus. Mainland Alipay and WeChat Pay are widely accepted.",
+  "rideshare_apps": [
+    "Uber",
+    "HKTaxi (licensed taxis)"
+  ],
+  "rideshare_note": "Uber runs in Hong Kong. A law regulating ride-hailing took effect on 3 August 2026, and the government expects to start issuing platform licences in phases from late November 2026, so how Uber works may change during 2027. Red (urban), green (New Territories) and blue (Lantau) taxis use meters.",
+  "rideshare_sources": [
+    "https://www.info.gov.hk/gia/general/202607/16/P2026071600658p.htm"
+  ],
+  "health_notes": "No special vaccinations beyond routine ones; hepatitis A is often recommended (background knowledge, check CDC). Dengue is spread by mosquitoes in summer and autumn; use repellent. Heat and humidity are intense from May to October, and typhoon signals (T8 and above) shut schools, offices and much transport; follow the Hong Kong Observatory. Healthcare is excellent; non-residents pay higher fees at public hospital emergency departments and much more at private hospitals, so carry insurance. Pharmacies are easy to find.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hkg.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution due to arbitrary enforcement of local laws, published 3 September 2026. The advisory explains that the 2020 National Security Law and the 2024 Safeguarding National Security Ordinance apply to everyone in Hong Kong, including foreigners and travellers in transit, and that since March 2026 refusing to give police passwords or help decrypt devices in national security cases is a criminal offence. Hong Kong does not recognise dual nationality. Avoid demonstrations and political comments in public. Read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches.",
+  "internet_note": "Hong Kong is outside the Great Firewall: Google, WhatsApp, Instagram and Western news sites work normally.",
+  "sim": "Prepaid tourist SIMs and eSIMs (CSL, SmarTone, 3HK, China Mobile HK) are sold at the airport and convenience stores; some include mainland China data.",
+  "driving_side": "left",
+  "student_cards": "Student discounts on transport are for local students with a registered Octopus; museums and attractions give discounts to full-time students, and some public museums are cheap or free on certain days.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "verification": "knowledge"
+}

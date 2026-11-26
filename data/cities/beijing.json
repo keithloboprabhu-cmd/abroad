@@ -1,0 +1,588 @@
+{
+  "id": "beijing",
+  "name": "Beijing",
+  "country_code": "CN",
+  "region": "East Asia",
+  "lat": 39.9042,
+  "lng": 116.4074,
+  "timezone": "Asia/Shanghai",
+  "currency": "CNY",
+  "languages": [
+    "Mandarin Chinese"
+  ],
+  "tagline": "Imperial palaces, hutong alleys and the Great Wall an hour away, in the capital where much of China's history happened.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Peking University",
+      "Tsinghua University",
+      "Renmin University of China",
+      "Beijing Language and Culture University (BLCU)",
+      "Beijing Normal University",
+      "CIEE Beijing"
+    ],
+    "note": "China's main center for Mandarin study, clustered in the Wudaokou university district. You need an X1 or X2 student visa; Google services are blocked."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "PEK",
+        "name": "Beijing Capital International (northeast)",
+        "km_to_center": 27
+      },
+      {
+        "iata": "PKX",
+        "name": "Beijing Daxing International (far south)",
+        "km_to_center": 46
+      }
+    ],
+    "main_rail_stations": [
+      "Beijing South (high-speed trains to Shanghai, Tianjin)",
+      "Beijing West (Xi'an, Guangzhou, Hong Kong West Kowloon)",
+      "Beijing station (central; overnight trains)",
+      "Beijing North and Qinghe (trains to the Badaling Great Wall)",
+      "Beijing Chaoyang (northeast China)"
+    ],
+    "intercity_bus": "Long-distance buses exist, but foreigners almost always take high-speed trains, booked with a passport on 12306 or Trip.com. Tourist buses leave Deshengmen and Dongzhimen for the Great Wall."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "PEK",
+      "mode": "train",
+      "route": "Capital Airport Express",
+      "to": "Sanyuanqiao and Dongzhimen (metro transfers)",
+      "minutes": 30,
+      "price": 25,
+      "currency": "CNY",
+      "notes": "Flat CNY 25 fare outside the normal distance-based system; about 25-30 minutes downtown. Transfer to Line 10 at Sanyuanqiao or Lines 2 and 13 at Dongzhimen. Operating hours were not confirmed; the last train is usually late evening.",
+      "verification": "verified",
+      "sources": [
+        "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html",
+        "https://www.chinabound.cn/s/202607/20/WS6a5dc542498e23165e0710be/getting-here.html"
+      ]
+    },
+    {
+      "from_iata": "PEK",
+      "mode": "taxi",
+      "route": "Metered taxi or DiDi",
+      "to": "Central Beijing",
+      "minutes": 45,
+      "price": 80,
+      "currency": "CNY",
+      "notes": "About CNY 80-110 plus expressway tolls and 40-50 minutes, longer at rush hour; taxis and ride-hailing run 24 hours. Use the official taxi rank.",
+      "verification": "verified",
+      "source": "https://www.chinabound.cn/s/202607/20/WS6a5dc542498e23165e0710be/getting-here.html"
+    },
+    {
+      "from_iata": "PEK",
+      "mode": "airport bus",
+      "route": "Airport shuttle buses",
+      "to": "Railway stations and districts across the city",
+      "minutes": 60,
+      "price": null,
+      "currency": "CNY",
+      "notes": "Fares range from CNY 15 to 80 depending on the route, 40-70 minutes; several routes run late at night, after the Airport Express stops.",
+      "verification": "verified",
+      "source": "https://www.chinabound.cn/s/202607/20/WS6a5dc542498e23165e0710be/getting-here.html"
+    },
+    {
+      "from_iata": "PKX",
+      "mode": "train",
+      "route": "Daxing Airport Express",
+      "to": "Caoqiao (Line 10 and Line 19 transfers)",
+      "minutes": 19,
+      "price": 35,
+      "currency": "CNY",
+      "notes": "Standard class CNY 35 and 19 minutes to Caoqiao, then the metro (allow about an hour to central hotels). The Beijing-Xiong'an intercity train reaches Beijing West in 20-28 minutes for CNY 25. A taxi takes 60-90 minutes.",
+      "verification": "verified",
+      "source": "https://www.chinabound.cn/s/202607/20/WS6a5dc542498e23165e0710be/getting-here.html"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "A huge, cheap subway with English signs and announcements covers the city; distances are vast, so combine metro with walking or share bikes. Taxis and DiDi are cheap but traffic is heavy.",
+    "tickets": [
+      {
+        "name": "Subway single (up to 6 km)",
+        "price": 3,
+        "currency": "CNY",
+        "notes": "Distance-based: CNY 4 to 12 km, 5 to 22 km, 6 to 32 km, then CNY 1 per extra 20 km, with no cap. The airport express lines are priced separately. Pay with the Alipay or WeChat transit QR code, a Yikatong card or a ticket from the machines.",
+        "verification": "verified",
+        "source": "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html"
+      },
+      {
+        "name": "City bus",
+        "price": null,
+        "currency": "CNY",
+        "notes": "Cheap, distance-based fares paid by transit QR code or card; current fares were not checked.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "Yikatong transit card or the Alipay/WeChat transit QR code; no unlimited pass needed for most visitors"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Alipay (transit QR code, DiDi, food)",
+      "WeChat",
+      "Beijing Subway (Yitongxing)",
+      "Amap (Gaode Maps)",
+      "Trip.com",
+      "Railway 12306"
+    ],
+    "rideshare": [
+      "DiDi",
+      "Amap ride-hailing"
+    ],
+    "bikes_scooters": "Dockless share bikes (Meituan, HelloBike, Qingju) are everywhere and ideal for hutongs; unlock with Alipay or WeChat. Many bike lanes are wide and separated.",
+    "night_transport": "Most subway lines stop between about 10:30pm and 11:30pm, with later trains on some lines at weekends; after that use night buses, taxis or DiDi."
+  },
+  "neighborhoods": [
+    {
+      "name": "Gulou and Nanluoguxiang (Dongcheng hutongs)",
+      "vibe": "Courtyard hostels, bars and alleys around the Drum and Bell Towers",
+      "stay_here_if": "You want old Beijing character and the best hostel choice"
+    },
+    {
+      "name": "Dongsi and Wangfujing",
+      "vibe": "Central, near the Forbidden City, mix of hutongs and malls",
+      "stay_here_if": "You want to walk to the main sights"
+    },
+    {
+      "name": "Sanlitun (Chaoyang)",
+      "vibe": "Embassies, shopping, international restaurants and nightlife",
+      "stay_here_if": "You want bars and Western comforts"
+    },
+    {
+      "name": "Wudaokou (Haidian)",
+      "vibe": "University district near Tsinghua, Peking and BLCU",
+      "stay_here_if": "You are studying there or want cheap student eats"
+    },
+    {
+      "name": "Qianmen and Dashilar",
+      "vibe": "Restored old shopping streets south of Tiananmen",
+      "stay_here_if": "You want budget hotels near the center and Temple of Heaven"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Forbidden City (Palace Museum)",
+      "category": "museum",
+      "why": "The vast imperial palace at the heart of the city",
+      "price_note": "CNY 60 April-October, CNY 40 November-March, plus CNY 10 each for the Treasure Gallery and Clock Gallery; closed Mondays except national holidays; no tickets sold on the day",
+      "booking": "required",
+      "student_tip": "Book online with your passport number as soon as the slot opens; the daily cap is 40,000 and it sells out in summer and holidays",
+      "verification": "verified",
+      "source": "https://intl.dpm.org.cn/visit.html?l=en"
+    },
+    {
+      "name": "Great Wall at Mutianyu",
+      "category": "outdoors",
+      "why": "Restored, less crowded section with a cable car and toboggan",
+      "price_note": "Paid entry plus shuttle; cable car or chairlift extra",
+      "booking": "recommended",
+      "student_tip": "Go on a weekday and walk away from the cable-car towers for empty stretches"
+    },
+    {
+      "name": "Tiananmen Square",
+      "category": "landmark",
+      "why": "The world's largest public square, flanked by the Great Hall and Mao's Mausoleum",
+      "price_note": "Free, but book a slot in advance with your passport and pass security checks",
+      "booking": "required"
+    },
+    {
+      "name": "Temple of Heaven",
+      "category": "landmark",
+      "why": "Ming circular prayer hall and a park full of morning tai chi and dancing",
+      "price_note": "Low park entry; combined ticket for the halls",
+      "booking": "recommended",
+      "student_tip": "Arrive around 7am to see locals exercising"
+    },
+    {
+      "name": "Summer Palace",
+      "category": "landmark",
+      "why": "Imperial lakeside garden with the Long Corridor and Kunming Lake",
+      "price_note": "Paid; combined ticket covers inner sites",
+      "booking": "recommended"
+    },
+    {
+      "name": "Hutongs around Gulou, Drum Tower and Bell Tower",
+      "category": "neighborhood",
+      "why": "Old courtyard alleys to explore by bike or on foot",
+      "price_note": "Free to wander; towers paid",
+      "booking": "none"
+    },
+    {
+      "name": "Lama Temple (Yonghegong)",
+      "category": "culture",
+      "why": "Active Tibetan Buddhist temple with an 18-metre sandalwood Buddha",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Jingshan Park",
+      "category": "viewpoint",
+      "why": "Hilltop view over the Forbidden City's golden roofs",
+      "price_note": "Small entry fee",
+      "booking": "none"
+    },
+    {
+      "name": "798 Art District",
+      "category": "culture",
+      "why": "Former factory complex full of galleries and cafes",
+      "price_note": "Free to walk; some galleries paid",
+      "booking": "none"
+    },
+    {
+      "name": "National Museum of China",
+      "category": "museum",
+      "why": "Chinese history from prehistory to today on Tiananmen Square",
+      "price_note": "Free with advance reservation using your passport",
+      "booking": "required"
+    }
+  ],
+  "free_and_cheap": [
+    "National Museum of China (free with reservation)",
+    "Wandering the hutongs and Houhai lakes",
+    "Morning tai chi, dancing and singing in the Temple of Heaven park",
+    "Olympic Park and the Bird's Nest from outside",
+    "Ice skating on Houhai in midwinter for a small fee",
+    "Cheap jianbing breakfasts and noodle shops"
+  ],
+  "student_discounts": [
+    "The Palace Museum and many temples and parks give half price to full-time students; some accept only Chinese student IDs, so carry your university card and passport",
+    "University canteens at Peking, Tsinghua and BLCU serve very cheap meals (often for students with a campus card)"
+  ],
+  "hidden_gems": [
+    "Fragrant Hills in autumn",
+    "Beihai Park and its White Dagoba",
+    "Wudaokou's Korean and student food streets",
+    "Panjiayuan antiques market at weekend dawn",
+    "Ritan Park",
+    "Longfusi area's revamped temple and taprooms"
+  ],
+  "day_trips": [
+    {
+      "name": "Great Wall at Mutianyu",
+      "minutes": 90,
+      "mode": "bus 916 Express to Huairou then local bus or tour bus",
+      "why": "The best-restored, family-friendly section"
+    },
+    {
+      "name": "Great Wall at Badaling",
+      "minutes": 40,
+      "mode": "high-speed train from Qinghe or Beijing North",
+      "why": "Easiest section to reach by train; very busy"
+    },
+    {
+      "name": "Jinshanling and Gubei Water Town",
+      "minutes": 150,
+      "mode": "tour bus or high-speed train to Miyun then shuttle",
+      "why": "Wilder wall hike; stay the night at Gubei to see Simatai lit up"
+    },
+    {
+      "name": "Tianjin",
+      "minutes": 35,
+      "mode": "high-speed train from Beijing South",
+      "why": "European concession architecture and street food"
+    },
+    {
+      "name": "Ming Tombs",
+      "minutes": 75,
+      "mode": "subway Changping line and bus",
+      "why": "Imperial burial valley with the Sacred Way"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "shanghai",
+    "hong-kong",
+    "seoul",
+    "tokyo",
+    "taipei",
+    "osaka"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Peking duck",
+      "Zhajiangmian (noodles with soybean pork sauce)",
+      "Jianbing (breakfast crepe)",
+      "Jiaozi (boiled dumplings)",
+      "Lamb hotpot (shuan yangrou) in winter",
+      "Lamb skewers (chuanr) and cold beer",
+      "Tanghulu candied hawthorn"
+    ],
+    "cheap_eats": [
+      "Jianbing stalls",
+      "Noodle and dumpling shops",
+      "University canteens",
+      "Guijie (Ghost Street) late-night hotpot and crayfish"
+    ],
+    "coffee": [
+      "Specialty cafes in the hutongs around Gulou and Wudaokou",
+      "Luckin Coffee and Manner for cheap takeaway"
+    ],
+    "markets": [
+      "Panjiayuan antiques and flea market",
+      "Sanyuanli food market",
+      "Silk Market (bargain hard)"
+    ],
+    "typical_prices": {
+      "coffee": 25,
+      "beer": 35,
+      "cheap_meal": 25,
+      "sit_down_meal": 100,
+      "currency": "CNY",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Sanlitun",
+        "vibe": "Cocktail bars, rooftops and clubs around Taikoo Li"
+      },
+      {
+        "name": "Gulou and Houhai",
+        "vibe": "Hutong courtyard bars, craft beer and live music"
+      },
+      {
+        "name": "Wudaokou",
+        "vibe": "Cheap student bars and dance floors"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Great Leap Brewing (Doujiao Hutong)",
+        "type": "brewpub",
+        "note": "Beijing's pioneering craft brewery in a hutong courtyard since late 2010; happy hour in the late afternoon"
+      },
+      {
+        "name": "Modernista",
+        "type": "bar",
+        "note": "Vintage European-style bar on Baochao Hutong with live music and dancing, roughly 6pm to 2am Tuesday to Sunday"
+      },
+      {
+        "name": "Jing-A Taproom (Longfusi)",
+        "type": "brewpub",
+        "note": "Taproom of one of Beijing's original craft breweries on Qianliang Hutong, open late at weekends"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. All three were listed in a 2026 hutong bar guide.",
+    "typical_hours": "Bars about 6pm to 2am; Sanlitun clubs to 4am or later at weekends.",
+    "dress_code_note": "Relaxed in hutong bars; smart-casual for Sanlitun clubs and rooftops.",
+    "student_nights": "Wudaokou bars run cheap drink deals aimed at university students; Sanlitun clubs often give free entry or drinks to women on set nights. Police drug tests at clubs do happen."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not generally banned; beer with street-food skewers outdoors is normal. Public drunkenness and fights can lead to detention.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Ice skating on Houhai and the Summer Palace lake",
+      "Chinese New Year (late January or February): temple fairs at Ditan and Longtan parks"
+    ],
+    "Feb": [
+      "Lantern Festival"
+    ],
+    "Apr": [
+      "Spring blossom at Yuyuantan and the Summer Palace"
+    ],
+    "May": [
+      "Labour Day Golden Week (1-5 May) and outdoor music festivals"
+    ],
+    "Oct": [
+      "National Day Golden Week (1-7 October): Tiananmen flower displays and huge crowds",
+      "Beijing Music Festival"
+    ],
+    "Nov": [
+      "Red autumn leaves at Fragrant Hills",
+      "Beijing Marathon (autumn)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; lunar-calendar dates change each year)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Hot, humid and the rainy season"
+      },
+      {
+        "month": "Dec-Feb",
+        "why": "Freezing, dry and the worst air pollution"
+      },
+      {
+        "month": "1-7 October",
+        "why": "National Day Golden Week: sights and trains packed"
+      }
+    ],
+    "weather_summary": "Continental: hot, wet summers; freezing, dry, sunny winters; short springs with dust storms and crisp, clear autumns."
+  },
+  "costs": {
+    "hostel_bed": [
+      70,
+      150
+    ],
+    "budget_hotel": [
+      200,
+      400
+    ],
+    "mid_hotel": [
+      450,
+      850
+    ],
+    "daily_budget": 300,
+    "currency": "CNY",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Beijing as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Very safe for street crime under heavy policing and surveillance; scams, traffic, air quality and unfamiliar laws are the real risks.",
+    "pickpocket_hotspots": [
+      "Wangfujing and Qianmen shopping streets",
+      "Silk Market",
+      "Crowded subway lines 1, 2 and 10 at rush hour"
+    ],
+    "scams": [
+      "Tea-house or art-gallery scam: friendly 'students' near Tiananmen and Wangfujing lead you to a bar or tea room with a huge bill",
+      "Fake or unlicensed taxis at airports and Great Wall car parks",
+      "Great Wall tours that spend the day in jade and silk shops",
+      "Counterfeit banknotes in change from street vendors"
+    ],
+    "areas_caution_night": [
+      "Sanlitun bar strip at closing time (drink spiking, fights)",
+      "Crossing roads: scooters and turning cars do not stop for pedestrians"
+    ],
+    "emergency": "110 police, 120 ambulance, 119 fire",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Phone payments everywhere: set up Alipay and WeChat Pay with a foreign card before you arrive; carry some cash as a backup.",
+    "tap_water": "See country rules.",
+    "plug": "Types A, C and I, 220V",
+    "sim_esim": "Buy a local SIM with your passport for a Chinese number; Google, WhatsApp and Instagram are blocked on Chinese networks.",
+    "closures": "The Forbidden City and many museums close on Mondays; small businesses shut for several days over Chinese New Year.",
+    "lgbtq": "A small, discreet gay scene exists, but there is no legal recognition of same-sex couples and LGBTQ+ events and groups have faced closures; keep a low profile.",
+    "accessibility": "Newer subway stations have lifts; distances are huge, hutongs are uneven, and many old sites have steps and thresholds."
+  },
+  "etiquette": [
+    "Carry your passport: museums, trains, Tiananmen and police checks ask for it",
+    "Do not photograph police, soldiers or security checkpoints",
+    "Stay out of political discussions in public and online",
+    "Let elders go first; offer your seat on the subway"
+  ],
+  "rules_and_fines_2026": [
+    "If you stay anywhere other than a hotel, you or your host must register with the local police within 24 hours (fine up to CNY 2,000)",
+    "Forbidden City tickets are only sold online in advance with a passport number; none are sold on the day",
+    "Using unapproved VPNs to reach blocked sites is against Chinese law",
+    "Smoking is banned in indoor public places and on public transport"
+  ],
+  "whats_new_2026": [
+    "WeChat Pay waives its 3% fee on foreign-card payments under CNY 200, and new users get 60 days fee-free on payments under CNY 1,000 (Beijing government, March 2026)",
+    "240-hour visa-free transit for US citizens now covers 65 ports in 24 provincial-level regions, including both Beijing airports",
+    "Beijing-Xiong'an intercity trains link Daxing Airport and Beijing West in under 30 minutes"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "history",
+      "culture",
+      "food",
+      "great-wall",
+      "hiking",
+      "day-trips"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jan",
+      "Feb",
+      "May",
+      "Oct"
+    ],
+    "notes": "Book the Forbidden City and Tiananmen slots before the trip. Requires a visa or valid 240-hour transit and Alipay or WeChat set up. Penalize Golden Weeks (early May, early October), Chinese New Year, July-August heat and winter smog."
+  },
+  "sources": [
+    {
+      "label": "Beijing government: subway fares",
+      "url": "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "China Bound (China Daily): getting to Beijing from the airports",
+      "url": "https://www.chinabound.cn/s/202607/20/WS6a5dc542498e23165e0710be/getting-here.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Palace Museum visitor information",
+      "url": "https://intl.dpm.org.cn/visit.html?l=en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Beijing government: WeChat Pay foreign-card fee waiver",
+      "url": "https://english.beijing.gov.cn/travellinginbeijing/essentials/inboundtourismfacilitationmeasures/202603/t20260326_4566766.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Beijing's best hutong bars in 2026 (Lost Plate)",
+      "url": "https://lostplate.com/beijings-best-hutong-bars/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Beijing nightlife areas 2026 (RealChinaTrip)",
+      "url": "https://realchinatrip.com/blogs/city-guide/2026-beijing-nightlife-honest-guide-to-bars-vibes",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Shanghai government: 240-hour visa-free transit",
+      "url": "https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Visa-freepolicies/20260709/d70a1231ba4641ff9a024e53751ad480.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "National Immigration Administration: accommodation registration",
+      "url": "https://en.nia.gov.cn/n147423/n147478/n147715/c158241/content.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department travel advisory feed",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "No tourist tax (confirm with the city)",
+      "Airport Express operating hours and last trains (both airports)",
+      "Bus fares",
+      "Tiananmen Square reservation rule",
+      "Subway last-train times",
+      "Great Wall entry and transport prices",
+      "venue list",
+      "event dates (lunar calendar)",
+      "alcohol rules",
+      "student discount acceptance for foreign IDs"
+    ]
+  }
+}
