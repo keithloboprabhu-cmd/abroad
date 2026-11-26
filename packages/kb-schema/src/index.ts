@@ -64,6 +64,13 @@ export const TouristTaxRule = z.discriminatedUnion("type", [
     by_accommodation_type: accommodationRates.optional(),
   }),
   z.object({
+    /** A flat charge per occupied room or unit, however many share it. */
+    type: z.literal("per_room_night"),
+    starts_on,
+    amount: z.number().nonnegative(),
+    max_nights: z.number().int().positive().optional(),
+  }),
+  z.object({
     type: z.literal("percent_of_room"),
     starts_on,
     /** Percent of the room price before tax, e.g. 12.5. */

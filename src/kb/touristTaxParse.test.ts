@@ -81,3 +81,20 @@ describe("a tax with a start date", () => {
     expect(ruleOf("edinburgh")).toEqual({ type: "percent_capped", percent: 5, max_nights: 5, starts_on: "2026-07-24" });
   });
 });
+
+describe("a charge per room, not per person", () => {
+  it("reads Manchester and Liverpool as per room", () => {
+    expect(ruleOf("manchester")).toEqual({ type: "per_room_night", amount: 1 });
+    expect(ruleOf("liverpool")).toEqual({ type: "per_room_night", amount: 2, starts_on: "2025-06-01" });
+  });
+
+  it("charges the room once, however many share it", () => {
+    const rule = ruleOf("liverpool")!;
+    expect(touristTax(rule, { nights: 3, people: 2, nightlyRate: 40 })).toBe(6);
+    expect(touristTax(rule, { nights: 3, people: 4, rooms: 2, nightlyRate: 40 })).toBe(12);
+  });
+
+  it("reads either word order", () => {
+    expect(parseTouristTax("GBP 2 per room per night.")).toMatchObject({ kind: "rule", currency: "GBP", rule: { type: "per_room_night", amount: 2 } });
+  });
+});

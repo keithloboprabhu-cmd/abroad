@@ -164,7 +164,7 @@ create table kb_city_distances (
 create index kb_city_distances_b_idx on kb_city_distances (city_b);
 
 -- The city's tourist tax as a rule the cost estimate can apply:
--- {type: per_person_night | percent_of_room | percent_capped, amount | percent,
+-- {type: per_person_night | per_room_night | percent_of_room | percent_capped, amount | percent,
 --  cap?, max_nights?, by_accommodation_type?}
 create table kb_tourist_tax_rules (
   city_id text primary key references kb_cities (id) on delete cascade,

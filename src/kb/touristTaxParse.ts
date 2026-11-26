@@ -9,6 +9,7 @@
  *   "Per person per night: hostels EUR 4, 3-star EUR 6 ... up to 7 consecutive nights"
  *   "EUR 4 per person per night", "about EUR 6 per night in hostels"
  *                                                       -> per_person_night
+ *   "GBP 2 per night per occupied room or apartment"    -> per_room_night
  */
 import type { TouristTaxRule } from "../../packages/kb-schema/src/index.ts";
 
@@ -82,6 +83,13 @@ function parseRule(summary: string): ParsedTax {
       };
     }
     return { kind: "rule", currency: null, rule: { type: "percent_of_room", percent } };
+  }
+
+  // A flat charge per room or unit: "GBP 1 per night per room", "GBP 2 per room per night".
+  const perRoom =
+    text.match(new RegExp(`^[^.;]*?${CUR} ${NUM} per (?:night per (?:occupied )?(?:room|unit)|(?:occupied )?(?:room|unit) per night)`, "i"));
+  if (perRoom) {
+    return { kind: "rule", currency: perRoom[1], rule: { type: "per_room_night", amount: Number(perRoom[2]), ...(nights ? { max_nights: nights } : {}) } };
   }
 
   // Per person per night, with rates by kind of stay where the sentence gives them.

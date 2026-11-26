@@ -85,6 +85,7 @@ patterns. Use the three-letter currency code before the amount.
 | No tax | `No overnight tourist tax in force in <city> as of this research.` |
 | Flat per person | `EUR 4 per person per night (guests over 13).` |
 | By kind of stay | `Per person per night: hostels EUR 4, 1-star EUR 3.50, 3-star EUR 6; short-term rentals EUR 6. Charged for up to 7 consecutive nights.` |
+| Per room or unit | `GBP 2 per night per occupied room or apartment.` |
 | Percentage | `7.5% of the net room price for all paid overnight stays.` |
 | Percentage, night cap | `5% of the accommodation cost, capped at 5 consecutive nights.` |
 | Percentage, money cap | `5% of the room price, capped at EUR 10 per night.` |

@@ -11,6 +11,8 @@ export interface Stay {
   nightlyRate: number;
   /** "hostel", "hotel_3", "rental", ... Matches keys in `by_accommodation_type`. */
   accommodationType?: string;
+  /** Rooms or units booked, for a per-room charge. Defaults to one shared by everyone. */
+  rooms?: number;
   /** First night, as YYYY-MM-DD. A tax not yet in force on that day is not charged. */
   date?: string;
 }
@@ -36,6 +38,7 @@ export function touristTax(rule: TouristTaxRule | null | undefined, stay: Stay):
     const rate = rateFor(rule, stay.accommodationType);
     return round2(rate * nights * people);
   }
+  if (rule.type === "per_room_night") return round2(rule.amount * nights * (stay.rooms ?? 1));
   const perNight = (stay.nightlyRate * rule.percent) / 100;
   const capped = rule.type === "percent_capped" && rule.cap !== undefined ? Math.min(perNight, rule.cap) : perNight;
   return round2(capped * nights * people);
@@ -48,6 +51,7 @@ export function describeTax(rule: TouristTaxRule, currencySymbol: string, accomm
     const rate = rateFor(rule, accommodationType);
     return `${currencySymbol}${rate.toFixed(2).replace(/\.00$/, "")} a person a night${limit}`;
   }
+  if (rule.type === "per_room_night") return `${currencySymbol}${rule.amount.toFixed(2).replace(/\.00$/, "")} a room a night${limit}`;
   const cap = rule.type === "percent_capped" && rule.cap !== undefined ? `, at most ${currencySymbol}${rule.cap} a night` : "";
   return `${rule.percent}% of the room price${cap}${limit}`;
 }
