@@ -1,0 +1,637 @@
+{
+  "id": "toulouse",
+  "name": "Toulouse",
+  "country_code": "FR",
+  "region": "Western Europe",
+  "lat": 43.6047,
+  "lng": 1.4442,
+  "timezone": "Europe/Paris",
+  "currency": "EUR",
+  "languages": [
+    "French",
+    "Occitan (on street signs)"
+  ],
+  "tagline": "The 'Pink City' of brick, rugby and Airbus: France's biggest student town outside Paris, with cheap nights out and the Pyrenees on the horizon.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Université Toulouse Capitole",
+      "Université Toulouse - Jean Jaurès",
+      "TBS Education (Toulouse Business School)",
+      "ISAE-SUPAERO and INSA Toulouse (aerospace and engineering)",
+      "Dickinson in France and CIEE programs"
+    ],
+    "note": "More than 100,000 students and Europe's aerospace capital, so it draws engineering and French-immersion programs; far fewer Americans than Paris."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "TLS",
+        "name": "Toulouse-Blagnac",
+        "km_to_center": 8
+      },
+      {
+        "iata": "CCF",
+        "name": "Carcassonne (Ryanair)",
+        "km_to_center": 95
+      }
+    ],
+    "main_rail_stations": [
+      "Toulouse Matabiau (TGV to Bordeaux in about 2h and Paris in about 4h30; trains to Montpellier, Carcassonne, Albi and the Pyrenees)"
+    ],
+    "intercity_bus": "FlixBus and BlaBlaCar Bus from the Pierre-Sémard bus station next to Matabiau; some FlixBus services also stop at the airport"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "TLS",
+      "mode": "shuttle bus",
+      "route": "Navette Aéroport (Tisséo)",
+      "to": "Jeanne d'Arc metro, then Gare Matabiau",
+      "minutes": 25,
+      "price": 9,
+      "currency": "EUR",
+      "notes": "Every 15 minutes, daily except 1 May; first bus from the airport 5:40am, last 12:10am. 25 to 45 minutes depending on traffic. The EUR 9 ticket also covers an onward metro, tram or bus ride; a normal Tisséo ticket is not valid on the shuttle. Stop at Gate C2, arrivals level.",
+      "verification": "verified",
+      "source": "https://www.toulouse.aeroport.fr/en/transports/public-transport"
+    },
+    {
+      "from_iata": "TLS",
+      "mode": "bus + tram",
+      "route": "Bus 30 to Odyssud-Ritouret, then tram T1",
+      "to": "Arènes or Palais de Justice (metro connections)",
+      "minutes": 45,
+      "price": 1.9,
+      "currency": "EUR",
+      "notes": "The cheapest way in on one normal ticket, but slower and with a change; awkward with big bags or for early flights. One travel site quotes EUR 1.70 to 2 for this route; the standard single ticket has been EUR 1.90 since July 2026.",
+      "verification": "verified",
+      "sources": [
+        "https://www.thewomtravel.fr/conseils-voyage/ligne-aeroport-toulouse-blagnac-terminal.html",
+        "https://lebonbon.fr/toulouse/news/tickets-tisseo-plus-cher-1er-juillet-toulouse/"
+      ]
+    },
+    {
+      "from_iata": "TLS",
+      "mode": "tram",
+      "route": "Ligne Aéroport Express to Blagnac, then tram T1",
+      "to": "City center via Arènes or Palais de Justice",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Not open at the time of research: the city says works finish at the end of 2026. It will run every 5 to 8.5 minutes and take 7 minutes from the airport to Blagnac, where you change to tram T1. The old direct T2 tram stopped in June 2023, though the airport website and many guides still describe it.",
+      "verification": "verified",
+      "sources": [
+        "https://metropole.toulouse.fr/actualites/les-rames-de-la-ligne-aeroport-devoilees",
+        "https://www.thewomtravel.fr/conseils-voyage/ligne-aeroport-toulouse-blagnac-terminal.html"
+      ]
+    },
+    {
+      "from_iata": "TLS",
+      "mode": "taxi",
+      "route": "Taxi rank or Uber/Bolt",
+      "to": "City center",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Sources disagree on the fare (zone prices from about EUR 15 up, or a flat fare near EUR 28 to the center); ask before you get in. Worth it for three or four people.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "CCF",
+      "mode": "shuttle bus + train",
+      "route": "Airport bus to Carcassonne station, then TER",
+      "to": "Toulouse Matabiau",
+      "minutes": 80,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The train takes 45 to 60 minutes. Makes sense only for a much cheaper Ryanair fare, or if you want to see Carcassonne on the way.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The brick old town is walkable in 20 minutes end to end. Tisséo runs two driverless metro lines (A and B), tram T1, frequent Linéo buses and the Téléo cable car, all on one ticket.",
+    "tickets": [
+      {
+        "name": "1 déplacement (single ride with transfers)",
+        "price": 1.9,
+        "currency": "EUR",
+        "notes": "Up from EUR 1.80 on 1 July 2026 and not due to rise again before 2030. Validate at every boarding, including transfers.",
+        "verification": "verified",
+        "sources": [
+          "https://lebonbon.fr/toulouse/news/tickets-tisseo-plus-cher-1er-juillet-toulouse/",
+          "https://www.toulouse.aeroport.fr/en/transports/public-transport"
+        ]
+      },
+      {
+        "name": "10 déplacements",
+        "price": null,
+        "currency": "EUR",
+        "notes": "Was EUR 15.40 after the July 2024 rise; other tickets went up by 10 to 30 cents again in July 2026, and the new price was not found.",
+        "verification": "knowledge"
+      },
+      {
+        "name": "Ticket Planète (24 hours unlimited on heatwave or pollution-alert days)",
+        "price": 3,
+        "currency": "EUR",
+        "notes": "Only sold on days when an alert is declared.",
+        "verification": "verified",
+        "source": "https://lebonbon.fr/toulouse/news/tickets-tisseo-plus-cher-1er-juillet-toulouse/"
+      }
+    ],
+    "passes": [
+      "1-day and 3-day Tisséo tickets (EUR 6.90 and EUR 13.80 in 2024; slightly more now)",
+      "Pass Tourisme: EUR 26 for 3 days of free museums and monuments, plus 10 transit rides for EUR 10 more",
+      "Under-26 monthly pass on a Pastel card, a fraction of the adult price, for semester stays"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Tisséo",
+      "SNCF Connect",
+      "liO (regional trains and buses)",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Heetch"
+    ],
+    "bikes_scooters": "VélôToulouse bike share has stations every few blocks, with electric bikes in the fleet. The Canal du Midi towpath and the Garonne banks are flat, car-free rides.",
+    "night_transport": "The metro runs until about midnight Sunday to Thursday and until about 3am on Friday and Saturday nights. After that, walk (the center is small) or use Uber, Bolt or a taxi."
+  },
+  "neighborhoods": [
+    {
+      "name": "Capitole & the old town",
+      "vibe": "Pink-brick lanes between Place du Capitole and the Garonne; shops, terraces and most sights",
+      "stay_here_if": "It's a short visit and you want to walk everywhere"
+    },
+    {
+      "name": "Carmes",
+      "vibe": "The prettiest old quarter: market hall, wine bars, independent cafes",
+      "stay_here_if": "You want atmosphere and good food on the doorstep"
+    },
+    {
+      "name": "Saint-Sernin & Arnaud-Bernard",
+      "vibe": "Student streets north of the basilica with cheap world food and bars",
+      "stay_here_if": "You're on a budget and want to be near Place Saint-Pierre nightlife"
+    },
+    {
+      "name": "Saint-Cyprien",
+      "vibe": "The left bank: multicultural market, Les Abattoirs museum, riverside lawns",
+      "stay_here_if": "You want a local feel one metro stop from the center"
+    },
+    {
+      "name": "Matabiau & Saint-Aubin",
+      "vibe": "Station district with hostels and budget hotels; Sunday market at Saint-Aubin",
+      "stay_here_if": "You have an early train or the airport shuttle to catch"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Place du Capitole & the Capitole",
+      "category": "landmark",
+      "why": "The grand main square and city hall, with painted state rooms upstairs",
+      "price_note": "Free, including the Salle des Illustres when no ceremony is on",
+      "booking": "none"
+    },
+    {
+      "name": "Basilique Saint-Sernin",
+      "category": "landmark",
+      "why": "The largest surviving Romanesque church in Europe, a stop on the Camino de Santiago",
+      "price_note": "Free; small fee for the crypt and ambulatory",
+      "booking": "none"
+    },
+    {
+      "name": "Couvent des Jacobins",
+      "category": "history",
+      "why": "Brick Gothic church whose single column fans out like a palm tree; quiet cloister",
+      "price_note": "Free unless a temporary exhibition is on in the cloister",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://metropole.toulouse.fr/sortir/culture-et-loisirs/bons-plans-culturels"
+    },
+    {
+      "name": "Cité de l'Espace",
+      "category": "museum",
+      "why": "Space park with a full-size Ariane 5 rocket, a Mir station you can walk through, planetarium and IMAX",
+      "price_note": "Adults EUR 29-32, students EUR 22.50-25.50 depending on the date; closed most Mondays outside school holidays",
+      "booking": "recommended",
+      "student_tip": "Allow most of a day; it is a bus ride east of the center",
+      "verification": "verified",
+      "source": "https://www.toulouse-tourisme.com/activite/cite-de-lespace/"
+    },
+    {
+      "name": "Aeroscopia & the Airbus factory tour",
+      "category": "experience",
+      "why": "Walk through a Concorde and an A380, then see Airbus final assembly lines",
+      "price_note": "Both paid; the factory tour must be booked ahead and requires a passport, with extra lead time for non-EU visitors",
+      "booking": "required",
+      "student_tip": "Tram T1 to Beauzelle, then a walk or bus"
+    },
+    {
+      "name": "Garonne riverbanks: Quai de la Daurade, Pont Neuf, Prairie des Filtres",
+      "category": "outdoors",
+      "why": "Where the whole city sits at sunset, facing the dome of La Grave",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Canal du Midi",
+      "category": "outdoors",
+      "why": "The UNESCO-listed 17th-century canal, shaded by plane trees; walk or cycle the towpath",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Musée des Augustins",
+      "category": "museum",
+      "why": "Fine arts and medieval sculpture in a former monastery, reopening in stages after years of renovation",
+      "price_note": "Paid; permanent collection free on the first Sunday of the month. The Gothic rooms reopened in October 2026; the cloister and church are reported closed until 2027",
+      "booking": "none",
+      "verification": "verified",
+      "sources": [
+        "https://metropole.toulouse.fr/espace-presse/reouverture-des-salles-gothiques-du-musee-des-augustins-et-lancement-de-lexposition-de-nicolas-dhervillers",
+        "https://metropole.toulouse.fr/sortir/culture-et-loisirs/bons-plans-culturels"
+      ]
+    },
+    {
+      "name": "Les Abattoirs",
+      "category": "museum",
+      "why": "Modern and contemporary art in the old slaughterhouses on the left bank",
+      "price_note": "Paid with a student rate; free on the first Sunday of the month",
+      "booking": "none"
+    },
+    {
+      "name": "Halle de la Machine",
+      "category": "experience",
+      "why": "Workshop of giant mechanical creatures; ride a 14 m walking Minotaur on an old airmail runway",
+      "price_note": "Paid; rides cost extra and sell out on weekends",
+      "booking": "recommended"
+    },
+    {
+      "name": "Marché Victor Hugo",
+      "category": "food",
+      "why": "The city's food market, with no-frills lunch restaurants upstairs cooking what is sold below",
+      "price_note": "Free entry; mornings only, closed Mondays",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "First Sunday of the month: permanent collections free at the Augustins, Saint-Raymond, Paul-Dupuy and the Muséum, and free entry at Les Abattoirs",
+    "The Capitole's state rooms, Saint-Sernin and the Jacobins church cost nothing",
+    "La Pause Musicale: free lunchtime concerts on Thursdays at 12:30 in the Salle du Sénéchal",
+    "Sunset on the Quai de la Daurade or the Prairie des Filtres lawns",
+    "Japanese garden at Compans-Caffarelli",
+    "Ride the Téléo urban cable car over the Garonne hills on a normal transit ticket"
+  ],
+  "student_discounts": [
+    "Student tickets at the Cité de l'Espace (EUR 22.50-25.50 instead of EUR 29-32)",
+    "Carnet Pleins Feux: three theater seats for EUR 21 for students, valid at six venues",
+    "Under-26 Tisséo passes at a fraction of the adult price",
+    "Occitanie's liO regional trains have youth fares for ages 18-26 and EUR 1 tickets on some weekends",
+    "SNCF Carte Avantage Jeune (ages 12-27) for 30% off TGVs"
+  ],
+  "hidden_gems": [
+    "Hôtel d'Assézat, a Renaissance mansion courtyard (home of the Bemberg art collection)",
+    "Chapelle des Carmélites and its painted ceiling",
+    "Espace EDF Bazacle: a working hydro plant on the Garonne with a fish ladder and free exhibitions",
+    "Saint-Aubin Sunday market for cheap produce, street food and buskers",
+    "Musée Saint-Raymond's Roman busts next to Saint-Sernin",
+    "Rue du Taur and the fortress-like facade of Notre-Dame du Taur"
+  ],
+  "day_trips": [
+    {
+      "name": "Carcassonne",
+      "minutes": 50,
+      "mode": "TER train",
+      "why": "Europe's largest walled medieval city"
+    },
+    {
+      "name": "Albi",
+      "minutes": 60,
+      "mode": "TER train",
+      "why": "Red-brick fortress cathedral and the Toulouse-Lautrec museum (UNESCO)"
+    },
+    {
+      "name": "Montauban",
+      "minutes": 30,
+      "mode": "TER train",
+      "why": "Smaller pink-brick town with the Ingres-Bourdelle museum"
+    },
+    {
+      "name": "Foix",
+      "minutes": 75,
+      "mode": "TER train",
+      "why": "Hilltop castle at the gateway to the Pyrenees"
+    },
+    {
+      "name": "Ax-les-Thermes",
+      "minutes": 120,
+      "mode": "TER train",
+      "why": "Free hot-spring foot baths, mountain hikes and winter skiing"
+    },
+    {
+      "name": "Cordes-sur-Ciel",
+      "minutes": 80,
+      "mode": "TER to Cordes-Vindrac + shuttle or taxi",
+      "why": "Medieval hilltop village above the morning mist"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "bordeaux",
+    "montpellier",
+    "barcelona",
+    "paris",
+    "san-sebastian",
+    "marseille",
+    "lyon"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Cassoulet (white beans slow-cooked with duck confit and sausage)",
+      "Saucisse de Toulouse",
+      "Magret or confit de canard",
+      "Aligot (cheesy mashed potato) with sausage",
+      "Candied violets and violet liqueur",
+      "Fronton and Gaillac wines; Armagnac",
+      "Chocolatine (never 'pain au chocolat' here)"
+    ],
+    "cheap_eats": [
+      "Lunch upstairs at Marché Victor Hugo (set menus, lunch only, arrive by noon)",
+      "Weekday formule midi in the old town, about EUR 12-16",
+      "Kebabs, couscous and Asian canteens around Arnaud-Bernard and Rue du Taur",
+      "Saint-Aubin Sunday market stalls",
+      "Crous university restaurants if you have a French student card"
+    ],
+    "coffee": [
+      "Independent cafes around Place des Carmes and Rue des Filatiers",
+      "Terraces on Place Saint-Georges for people-watching"
+    ],
+    "markets": [
+      "Marché Victor Hugo (Tuesday to Sunday mornings)",
+      "Marché des Carmes",
+      "Saint-Cyprien covered market",
+      "Saint-Aubin Sunday market"
+    ],
+    "typical_prices": {
+      "coffee": 1.8,
+      "beer": 6,
+      "cheap_meal": 12,
+      "sit_down_meal": 26,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Place Saint-Pierre",
+        "vibe": "The student and rugby-fan square by the river: cheap pastis and pints, packed on Thursdays and match nights"
+      },
+      {
+        "name": "Carmes & Esquirol",
+        "vibe": "Wine bars, cocktail bars and tapas"
+      },
+      {
+        "name": "Jean-Jaurès & Rue Gabriel-Péri",
+        "vibe": "Late bars, clubs and concert halls"
+      },
+      {
+        "name": "Saint-Cyprien & the Garonne quays",
+        "vibe": "Alternative bars; riverbank drinks on warm evenings"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Le Bikini",
+        "type": "live music and club",
+        "note": "The region's best-known concert hall and club night venue since 1983, in Ramonville at the end of metro line B"
+      },
+      {
+        "name": "Le Rex de Toulouse",
+        "type": "live music",
+        "note": "Former cinema near Jean-Jaurès hosting rock, metal and rap gigs"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars close at 2am (3am on weekends for some); clubs run from midnight to about 6am.",
+    "dress_code_note": "Casual; a rugby shirt fits in anywhere.",
+    "student_nights": "Thursday is student night around Place Saint-Pierre. Happy hours run about 6-8pm, and the metro runs until about 3am on Friday and Saturday."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "City orders ban street drinking in posted parts of the center at night and restrict late takeaway alcohol sales; police patrol the Garonne quays and Place Saint-Pierre on busy nights.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Fête de la Violette"
+    ],
+    "Mar": [
+      "Toulouse Carnival parade (March or April)"
+    ],
+    "May": [
+      "Nuit des Musées (free late museum night)"
+    ],
+    "Jun": [
+      "Rio Loco world music festival on the Prairie des Filtres",
+      "Fête de la Musique (21 June)",
+      "Pride march"
+    ],
+    "Jul": [
+      "Bastille Day concert and fireworks on the Garonne (14 July)",
+      "Toulouse Plages riverside summer activities"
+    ],
+    "Sep": [
+      "Piano aux Jacobins festival",
+      "European Heritage Days (third weekend)",
+      "Rugby season starts at Stade Toulousain"
+    ],
+    "Oct": [
+      "Toulouse les Orgues organ festival"
+    ],
+    "Dec": [
+      "Christmas market on Place du Capitole"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Often above 35°C, the students are gone and many small restaurants close in August"
+      }
+    ],
+    "weather_summary": "Hot, dry summers and mild winters; spring can be wet, and the warm 'autan' wind blows hard some days."
+  },
+  "costs": {
+    "hostel_bed": [
+      22,
+      40
+    ],
+    "budget_hotel": [
+      60,
+      105
+    ],
+    "mid_hotel": [
+      105,
+      170
+    ],
+    "daily_budget": 52,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night: hostels and 1-star EUR 1.15, 2-star EUR 1.44, 3-star EUR 2.30, 4-star EUR 3.60, 5-star EUR 4.75; unclassified rentals 7.2% of the nightly price, capped at EUR 6.62. Under-18s are exempt.",
+      "verification": "knowledge",
+      "source": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-07/tarifs_tsi.pdf"
+    }
+  },
+  "safety": {
+    "overall": "Generally safe and lively late; petty theft and drunk-night accidents are the real risks.",
+    "pickpocket_hotspots": [
+      "Place du Capitole and Rue d'Alsace-Lorraine",
+      "Metro line A between Jean-Jaurès and Capitole",
+      "Gare Matabiau",
+      "Place Saint-Pierre and the quays at night"
+    ],
+    "scams": [
+      "Fake petition or charity clipboards on Place du Capitole",
+      "Phones lifted from terrace tables or snatched late at night",
+      "Unlicensed drivers offering rides at the station or airport"
+    ],
+    "areas_caution_night": [
+      "Around Gare Matabiau and the canal behind it late at night",
+      "Arnaud-Bernard side streets in the small hours",
+      "The Garonne quay walls after drinking: people fall into the river every year"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards almost everywhere, including transit validators; small cash for markets.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type C/E",
+    "closures": "Most shops close on Sundays; museums close on Monday or Tuesday; Marché Victor Hugo is closed on Mondays; many small restaurants shut for part of August.",
+    "lgbtq": "Friendly, with an established scene and a Pride march in June.",
+    "accessibility": "Both metro lines and the tram are fully step-free; old-town sidewalks are narrow and uneven."
+  },
+  "etiquette": [
+    "Say 'Bonjour' before anything else",
+    "It is a chocolatine, and people will correct you",
+    "Rugby, not soccer, is the local religion; Stade Toulousain match nights fill every bar",
+    "Dinner starts around 8pm; kitchens close between lunch and dinner"
+  ],
+  "rules_and_fines_2026": [
+    "The airport shuttle needs its own EUR 9 ticket; a normal Tisséo ticket is not valid on it",
+    "Validate at every boarding, including transfers; inspectors fine on the spot",
+    "Night-time street drinking is banned in posted zones of the center",
+    "The Airbus factory tour requires a passport and advance registration, earlier for non-EU visitors",
+    "Cannabis possession brings an on-the-spot fixed fine (see country rules)"
+  ],
+  "whats_new_2026": [
+    "Single transit ticket up from EUR 1.80 to EUR 1.90 on 1 July 2026",
+    "Ligne Aéroport Express tram shuttle due to open at the end of 2026, replacing the T2 airport tram that stopped in 2023",
+    "Musée des Augustins is reopening in stages; its Gothic rooms returned in October 2026",
+    "Metro line C is under construction (opening planned for 2028), with work sites around Matabiau and other future stations"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "student-life",
+      "nightlife",
+      "food",
+      "space-and-aviation",
+      "architecture",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Sep"
+    ],
+    "notes": "Rarely crowded and cheaper than Bordeaux. Two days for the city plus one for the Cité de l'Espace or a day trip to Carcassonne or Albi. Best during term time (September to June), when the student bars are full; penalize the July-August heat."
+  },
+  "sources": [
+    {
+      "label": "Toulouse-Blagnac airport: public transport, shuttle fare and hours",
+      "url": "https://www.toulouse.aeroport.fr/en/transports/public-transport",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "The Wom Travel: airport transfer options, November 2026",
+      "url": "https://www.thewomtravel.fr/conseils-voyage/ligne-aeroport-toulouse-blagnac-terminal.html",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Toulouse Métropole: Ligne Aéroport trams and timetable plans",
+      "url": "https://metropole.toulouse.fr/actualites/les-rames-de-la-ligne-aeroport-devoilees",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Le Bonbon: Tisséo fares from 1 July 2026",
+      "url": "https://lebonbon.fr/toulouse/news/tickets-tisseo-plus-cher-1er-juillet-toulouse/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Toulouse Secret: Tisséo fare table, July 2024",
+      "url": "https://toulousesecret.com/en/price-increase-tisseo-toulouse/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Toulouse Métropole: tourist tax grid (1 January 2025)",
+      "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-07/tarifs_tsi.pdf",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Toulouse tourist office: Cité de l'Espace prices",
+      "url": "https://www.toulouse-tourisme.com/activite/cite-de-lespace/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Toulouse Métropole: free museum days, passes and student deals",
+      "url": "https://metropole.toulouse.fr/sortir/culture-et-loisirs/bons-plans-culturels",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "City of Toulouse: Musée des Augustins Gothic rooms reopen",
+      "url": "https://metropole.toulouse.fr/espace-presse/reouverture-des-salles-gothiques-du-musee-des-augustins-et-lancement-de-lexposition-de-nicolas-dhervillers",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: figures are Toulouse Métropole's grid dated 1 January 2025; no 2026 grid was found",
+      "Ligne Aéroport Express: opening date, fare and whether the EUR 9 shuttle bus continues",
+      "Bus 30 + tram T1 route from the airport",
+      "Airport taxi fare (sources conflict)",
+      "Tisséo 10-ride, 1-day and 3-day prices after July 2026 (Tisséo's fare page could not be opened)",
+      "Bank-card tap payment on all Tisséo validators and its price",
+      "Metro closing times",
+      "Under-26 Tisséo pass price; liO youth fares and EUR 1 weekend tickets",
+      "Musée des Augustins: ticket price, opening days, cloister reopening date",
+      "Airbus tour booking lead time for non-EU visitors",
+      "Carcassonne airport transfer",
+      "Street-drinking ban zones and hours",
+      "venue list"
+    ]
+  }
+}

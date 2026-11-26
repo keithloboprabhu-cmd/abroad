@@ -1,0 +1,660 @@
+{
+  "id": "belfast",
+  "name": "Belfast",
+  "country_code": "GB",
+  "region": "Western Europe",
+  "lat": 54.5973,
+  "lng": -5.9301,
+  "timezone": "Europe/London",
+  "currency": "GBP",
+  "languages": [
+    "English"
+  ],
+  "tagline": "The city that built the Titanic: recent history written on its walls, great pubs, low prices, and the Giant's Causeway an easy day out.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Queen's University Belfast",
+      "Ulster University (Belfast campus)"
+    ],
+    "note": "Queen's takes US visiting students each semester. Belfast is also the most popular weekend trip for students based in Dublin, two hours away."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BFS",
+        "name": "Belfast International (easyJet and most budget flights)",
+        "km_to_center": 29
+      },
+      {
+        "iata": "BHD",
+        "name": "George Best Belfast City (UK flights; next to the center)",
+        "km_to_center": 5
+      },
+      {
+        "iata": "DUB",
+        "name": "Dublin (nearest transatlantic hub; direct coaches to Belfast)",
+        "km_to_center": 165
+      }
+    ],
+    "main_rail_stations": [
+      "Belfast Grand Central (Enterprise trains to Dublin, all NI Railways lines, and the main bus and coach station)",
+      "Lanyon Place (east side of the center)",
+      "Botanic (for Queen's University)"
+    ],
+    "intercity_bus": "Belfast Grand Central Station: Ulsterbus and Goldliner coaches across Northern Ireland, and Aircoach, Dublin Express and Translink coaches to Dublin Airport and Dublin"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BFS",
+      "mode": "bus",
+      "route": "Translink Airport Express 300",
+      "to": "Belfast Grand Central Station",
+      "minutes": 40,
+      "price": 9,
+      "currency": "GBP",
+      "notes": "Return GBP 13.50. These figures come from a transport guide last updated in 2025; Translink's standard fares have been frozen since June 2024, but other guides quote GBP 8 or GBP 9.50, so confirm. Runs through the day and night at varying frequency. Pay by card or cash on the bus or at the airport machines. There is no train to this airport.",
+      "verification": "verified",
+      "sources": [
+        "https://urbanistwanderer.com/?p=9216",
+        "https://www.irishnews.com/news/northern-ireland/translink-to-reduce-evening-trains-and-cut-25-off-peak-discounts-but-ylink-stays-VXTLAXHMSZHMDG22WQZPGWBBUY/"
+      ]
+    },
+    {
+      "from_iata": "BHD",
+      "mode": "bus",
+      "route": "Translink Airport Express 600",
+      "to": "City center (Wellington Place) and Belfast Grand Central Station",
+      "minutes": 15,
+      "price": 2.3,
+      "currency": "GBP",
+      "notes": "Every 20-30 minutes. GBP 2.30 single in a 2024 guide, which matches the current Metro contactless single; one other guide quotes GBP 2.60. A GBP 4 day ticket or the contactless daily cap also covers Metro buses for the rest of the day. Sydenham rail station is a 10-minute walk from the terminal as an alternative.",
+      "verification": "verified",
+      "sources": [
+        "https://urbanistwanderer.com/?p=12221",
+        "https://www.translink.co.uk/contactless"
+      ]
+    },
+    {
+      "from_iata": "DUB",
+      "mode": "coach",
+      "route": "Aircoach 705X or Dublin Express 785",
+      "to": "Belfast Grand Central Station",
+      "minutes": 110,
+      "price": 11,
+      "currency": "GBP",
+      "notes": "Aircoach singles from GBP 11 (EUR 12) booked online, with 20% off for ages 14-21; 17 departures a day. Dublin Express runs 16 a day from about EUR 11.50 (its page also shows EUR 9 and EUR 15.50, so prices move with demand). Nobody checks passports at the border, but you are entering the UK and need a UK ETA before you board.",
+      "verification": "verified",
+      "sources": [
+        "https://www.aircoach.ie/plan-journey/blog/how-to-get-from-belfast-to-dublin-airport",
+        "https://www.dublinexpress.ie/belfast/dublin-airport-to-belfast"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The center is flat and walkable in 20 minutes end to end. Pink Metro buses fan out from City Hall, and the purple Glider runs east-west (G1) and to the Titanic Quarter (G2). NI Railways trains serve Botanic, Lanyon Place and the suburbs. No metro or trams.",
+    "tickets": [
+      {
+        "name": "Metro single (contactless, first journey of the day)",
+        "price": 2.3,
+        "currency": "GBP",
+        "notes": "The second journey costs GBP 1.70 and everything after that is free the same day. Tap a bank card or phone on the bus reader.",
+        "verification": "verified",
+        "source": "https://www.translink.co.uk/contactless"
+      },
+      {
+        "name": "Metro daily cap (contactless)",
+        "price": 4,
+        "currency": "GBP",
+        "notes": "Unlimited Metro travel for the day when you tap the same card or device each time.",
+        "verification": "verified",
+        "sources": [
+          "https://www.translink.co.uk/contactless",
+          "https://www.4ni.co.uk/northern-ireland-news/326881/over-two-million-translink-passengers-now-using-contactless-payments"
+        ]
+      }
+    ],
+    "passes": [
+      "Contactless daily cap: GBP 4 for unlimited Metro buses",
+      "yLink card: 50% off bus and rail fares for ages 16-23 (kept in the November 2026 fare changes); worth it for a semester",
+      "Belfast Visitor Pass: 1, 2 or 3 days of unlimited Metro, Glider and local trains plus attraction discounts (check the current price)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Translink Journey Planner",
+      "mLink (Translink mobile tickets)",
+      "fonaCAB",
+      "Value Cabs",
+      "Uber"
+    ],
+    "rideshare": [
+      "Uber",
+      "fonaCAB (local taxi app)",
+      "Value Cabs (local taxi app)"
+    ],
+    "bikes_scooters": "Belfast Bikes docked bike share with stations across the center and at Queen's and the Titanic Quarter. No shared e-scooters.",
+    "night_transport": "Most Metro and Glider services wind down around 11pm and late trains are being cut back, with departures after 10pm removed from April 2027. After midnight, book a taxi in an app; the public-hire rank is at City Hall."
+  },
+  "neighborhoods": [
+    {
+      "name": "Cathedral Quarter",
+      "vibe": "Cobbled lanes, street art, the best pubs and live music",
+      "stay_here_if": "Nightlife is the point and you do not mind noise"
+    },
+    {
+      "name": "Queen's Quarter and Botanic Avenue",
+      "vibe": "University district: cheap eats, cafes, hostels, the Ulster Museum and Botanic Gardens",
+      "stay_here_if": "You want student prices and a 15-minute walk to the center"
+    },
+    {
+      "name": "City center and Linen Quarter",
+      "vibe": "City Hall, shops, hotels, Grand Central Station",
+      "stay_here_if": "You are arriving late or leaving early by coach or train"
+    },
+    {
+      "name": "Titanic Quarter",
+      "vibe": "Regenerated shipyard with the museum, modern hotels and waterfront paths; quiet at night",
+      "stay_here_if": "Titanic Belfast is your main reason to come"
+    },
+    {
+      "name": "Lisburn Road and Stranmillis",
+      "vibe": "Leafy south Belfast with brunch spots, boutiques and guesthouses",
+      "stay_here_if": "You want a calmer, residential base near Queen's"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Titanic Belfast",
+      "category": "museum",
+      "why": "The story of the ship on the slipway where it was built, in a striking museum; includes the tender ship SS Nomadic",
+      "price_note": "GBP 24.95 adult online (GBP 26.95 walk-up). Student GBP 21.95 online, Monday to Friday only. Timed slots every 10 minutes.",
+      "booking": "recommended",
+      "student_tip": "A GBP 20 Late Saver is sold at the box office for the last hour (not in July or August)",
+      "verification": "verified",
+      "source": "https://www.titanicbelfast.com/visitor-information/prices/"
+    },
+    {
+      "name": "Black taxi political tour (Falls Road and Shankill Road murals, peace walls)",
+      "category": "history",
+      "why": "A local driver explains the Troubles at the murals and the wall that still divides the two communities",
+      "price_note": "Paid per taxi, so it is cheapest split between a group; walking the murals yourself by day is free",
+      "booking": "recommended"
+    },
+    {
+      "name": "Crumlin Road Gaol",
+      "category": "history",
+      "why": "Victorian prison used until 1996, with the tunnel to the courthouse and the execution cell",
+      "price_note": "Paid; concession rate. Open daily, roughly 10am-4pm; check the official site for prices.",
+      "booking": "recommended"
+    },
+    {
+      "name": "Ulster Museum and Botanic Gardens",
+      "category": "museum",
+      "why": "Art, natural history and a frank gallery on the Troubles, set in gardens with a Victorian palm house",
+      "price_note": "Free; museum closed on Mondays",
+      "booking": "none"
+    },
+    {
+      "name": "Belfast City Hall",
+      "category": "landmark",
+      "why": "Grand 1906 civic building with a visitor exhibition, stained glass and the Titanic memorial garden",
+      "price_note": "Grounds free; check the council site for exhibition and guided tour tickets",
+      "booking": "none"
+    },
+    {
+      "name": "St George's Market",
+      "category": "food",
+      "why": "Victorian covered market with food stalls, crafts and live music",
+      "price_note": "Free entry; Friday to Sunday only",
+      "booking": "none",
+      "student_tip": "Saturday is the food day; get a filled soda bread for breakfast"
+    },
+    {
+      "name": "Cathedral Quarter and Commercial Court street art",
+      "category": "neighborhood",
+      "why": "Murals, umbrella-hung alleys and the city's best pub courtyards",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Cave Hill and Belfast Castle",
+      "category": "viewpoint",
+      "why": "Hike to 'Napoleon's Nose' for a view over the whole city and the lough",
+      "price_note": "Free; Metro bus to the castle gates",
+      "booking": "none",
+      "student_tip": "Allow two to three hours and proper shoes; it is muddy after rain"
+    },
+    {
+      "name": "Giant's Causeway",
+      "category": "outdoors",
+      "why": "40,000 basalt columns stepping into the sea on the north coast; Northern Ireland's World Heritage Site",
+      "price_note": "Walking to the stones is free. The National Trust Visitor Experience (center, on-site parking, audio guide) is GBP 15 for adults.",
+      "booking": "recommended",
+      "student_tip": "Day tours from Belfast add the Carrick-a-Rede rope bridge and the Dark Hedges for about the price of public transport",
+      "verification": "verified",
+      "source": "https://www.nationaltrust.org.uk/visit/northern-ireland/giants-causeway"
+    },
+    {
+      "name": "Maritime Mile (Titanic Quarter waterfront)",
+      "category": "outdoors",
+      "why": "Walk from the Big Fish past the slipways, HMS Caroline and the Game of Thrones stained-glass windows",
+      "price_note": "Free to walk; ships are paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Ulster Museum, Botanic Gardens and the Palm House",
+    "Self-guided mural walk on the Falls and Shankill roads (daytime)",
+    "St George's Market on Friday, Saturday or Sunday",
+    "Cathedral Quarter street art and the free galleries at The MAC",
+    "Hike Cave Hill or Divis and the Black Mountain",
+    "Free live music most nights in the Cathedral Quarter pubs"
+  ],
+  "student_discounts": [
+    "yLink card (ages 16-23): 50% off Translink buses and trains",
+    "Titanic Belfast student ticket, Monday to Friday",
+    "Concession rates at Crumlin Road Gaol and most paid attractions with student ID",
+    "Queen's Film Theatre and student union events around Queen's"
+  ],
+  "hidden_gems": [
+    "Linen Hall Library, a free 1788 subscription library opposite City Hall",
+    "Divis and the Black Mountain, a moorland walk above the city",
+    "C.S. Lewis Square in east Belfast, with Narnia sculptures",
+    "Sunflower Public House, with its old security cage still on the door",
+    "The Palm House and Tropical Ravine in Botanic Gardens",
+    "Sir Thomas and Lady Dixon Park rose gardens"
+  ],
+  "day_trips": [
+    {
+      "name": "Giant's Causeway and the Causeway Coast",
+      "minutes": 120,
+      "mode": "day tour, or train to Coleraine then bus",
+      "why": "Basalt columns, the Carrick-a-Rede rope bridge, Dunluce Castle"
+    },
+    {
+      "name": "Derry~Londonderry",
+      "minutes": 125,
+      "mode": "train",
+      "why": "Complete 17th-century city walls, the Bogside murals and a famously scenic rail line"
+    },
+    {
+      "name": "Bangor and the North Down coastal path",
+      "minutes": 30,
+      "mode": "train",
+      "why": "Seaside town and an easy shoreline walk"
+    },
+    {
+      "name": "Carrickfergus Castle",
+      "minutes": 25,
+      "mode": "train",
+      "why": "One of the best-preserved Norman castles in Ireland"
+    },
+    {
+      "name": "Newcastle and the Mourne Mountains",
+      "minutes": 75,
+      "mode": "Ulsterbus",
+      "why": "Hike Slieve Donard, Northern Ireland's highest peak, from a beach town"
+    },
+    {
+      "name": "Dublin",
+      "minutes": 125,
+      "mode": "Enterprise train or coach",
+      "why": "Trinity College, Guinness and a different country for the day"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "dublin",
+    "edinburgh",
+    "glasgow",
+    "liverpool",
+    "london",
+    "manchester",
+    "galway"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Ulster fry (with soda bread and potato bread)",
+      "Belfast bap or a filled soda",
+      "Champ (mashed potato with scallions)",
+      "Fifteens (a no-bake traybake)",
+      "Seafood chowder with wheaten bread",
+      "A pint of Guinness in a Victorian pub",
+      "Irish whiskey from Bushmills, on the north coast"
+    ],
+    "cheap_eats": [
+      "St George's Market stalls",
+      "Student cafes and takeaways on Botanic Avenue",
+      "Bakery filled sodas and sausage rolls",
+      "Pub lunch deals"
+    ],
+    "coffee": [
+      "Established Coffee (Cathedral Quarter)"
+    ],
+    "markets": [
+      "St George's Market (Friday variety market, Saturday food and craft, Sunday market)"
+    ],
+    "typical_prices": {
+      "coffee": 3.4,
+      "pint": 5.8,
+      "cheap_meal": 10,
+      "sit_down_meal": 25,
+      "currency": "GBP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Cathedral Quarter",
+        "vibe": "Pub courtyards, live music every night, the main going-out district"
+      },
+      {
+        "name": "Queen's Quarter and Botanic",
+        "vibe": "Student bars and cheap drinks"
+      },
+      {
+        "name": "City center around Great Victoria Street",
+        "vibe": "Historic saloons and hotel bars near the station"
+      },
+      {
+        "name": "Union Street",
+        "vibe": "The LGBTQ+ bars and clubs, just north of the Cathedral Quarter"
+      }
+    ],
+    "venues": [
+      {
+        "name": "The Crown Liquor Saloon",
+        "type": "historic pub",
+        "note": "Gas-lit Victorian gin palace from 1826 with carved wooden snugs; owned by the National Trust"
+      },
+      {
+        "name": "The Duke of York",
+        "type": "pub",
+        "note": "Cathedral Quarter pub in a mural-covered alley; live music Thursday to Sunday"
+      },
+      {
+        "name": "Kelly's Cellars",
+        "type": "traditional music pub",
+        "note": "Dates to 1720; trad sessions on Tuesdays and through the weekend"
+      },
+      {
+        "name": "Lavery's",
+        "type": "bar and pool hall",
+        "note": "Family-run since 1918 near Queen's; free live music most nights in the back bar"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pubs serve until about 1am and clubs until 2-3am, earlier than in most British cities. Nights start early, around 8pm.",
+    "dress_code_note": "Casual, though locals dress up on weekends. Many bars ban football and GAA jerseys, and clubs may ask for passport ID.",
+    "student_nights": "Queen's students go out midweek, mostly Monday to Thursday, around Botanic and the student union. The streets of student houses near Queen's get rowdy on St Patrick's Day."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in streets and parks is banned in most of Belfast under council by-laws; police can confiscate alcohol and fines apply.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "St Patrick's Day parade and concert (17 March)"
+    ],
+    "Apr": [
+      "Cathedral Quarter Arts Festival (late April to early May)"
+    ],
+    "May": [
+      "Belfast City Marathon (early May)"
+    ],
+    "Jun": [
+      "Belsonic outdoor concerts in Ormeau Park"
+    ],
+    "Jul": [
+      "Twelfth of July Orange Order parades, with bonfires on the night of the 11th",
+      "Belfast TradFest (late July)",
+      "Belfast Pride (late July)"
+    ],
+    "Aug": [
+      "Féile an Phobail, west Belfast community arts festival (25 July-9 August in 2026)",
+      "Fleadh Cheoil na hÉireann, the world's biggest Irish music festival (2-9 August 2026; Belfast hosts again in 2027)"
+    ],
+    "Oct": [
+      "Belfast International Arts Festival (October-November)"
+    ],
+    "Nov": [
+      "Christmas Market opens at City Hall (mid-November to just before Christmas)"
+    ],
+    "Dec": [
+      "Christmas Market at City Hall"
+    ]
+  },
+  "events_verification": "Fleadh Cheoil 2026 dates and its 2027 return, and the 2026 Féile dates, verified; others recurring (confirm yearly dates)",
+  "events_sources": [
+    "https://www.tourismireland.com/trade/news/article/tune-into-northern-ireland-s-summer-of-sound"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Aug",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "11-13 July",
+        "why": "Eleventh Night bonfires and Twelfth parades: many shops, pubs and attractions close, buses are disrupted and tension can rise in some districts. Watching a parade in the center is fine; stay away from bonfire sites at night."
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Cold, wet and dark by 4:30pm; north coast tours can be cut short by storms"
+      }
+    ],
+    "weather_summary": "Cool, damp and changeable; summer highs are around 18-19°C and it can rain in any month. Bring a waterproof layer."
+  },
+  "costs": {
+    "hostel_bed": [
+      18,
+      40
+    ],
+    "budget_hotel": [
+      70,
+      120
+    ],
+    "mid_hotel": [
+      110,
+      190
+    ],
+    "daily_budget": 50,
+    "currency": "GBP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Belfast as of this research.",
+      "verification": "verified",
+      "source": "https://www.roommaster.com/hotel-tax/uk"
+    }
+  },
+  "safety": {
+    "overall": "Safe and welcoming for visitors, with low street crime in the center. The political tension that remains is local and rarely touches tourists.",
+    "pickpocket_hotspots": [
+      "Cathedral Quarter bars on weekend nights",
+      "Christmas Market crowds at City Hall",
+      "Phones left on pub tables"
+    ],
+    "scams": [
+      "Unlicensed taxis: use marked cabs or an app",
+      "Ticket touts outside big concerts and matches",
+      "Third-party UK ETA websites that overcharge: apply only on GOV.UK or the official app"
+    ],
+    "areas_caution_night": [
+      "The streets beside the peace walls in north and west Belfast after dark, most of all around 11-12 July; some gates are locked at night",
+      "Follow police advice during the occasional summer street disorder (a Glider bus was destroyed in unrest in June 2026)"
+    ],
+    "emergency": "999 (112 also works); police non-emergency 101",
+    "verification": "knowledge",
+    "source": "https://www.irishnews.com/news/northern-ireland/half-of-belfasts-peak-morning-glider-services-to-titanic-quarter-are-now-buses-T3LNUK6PNZGRDPLRWU7WQ35JUY/"
+  },
+  "practical": {
+    "tipping": "See UK rules.",
+    "cash_vs_card": "Card and phone everywhere. This is pounds sterling, not euros. Northern Irish banknotes are legal sterling but are sometimes refused in Britain, so spend them before you leave.",
+    "tap_water": "Safe.",
+    "plug": "Type G",
+    "sim_esim": "See country rules. Phones can roam onto Irish networks near the border, so check your plan covers both the UK and the EU.",
+    "closures": "Large shops open only 1pm-6pm on Sundays. Many businesses close around 12-13 July. The Ulster Museum is closed on Mondays and St George's Market opens Friday to Sunday only.",
+    "lgbtq": "Friendly in the center, with a compact scene around Union Street and a big Pride in late July. Same-sex marriage has been legal here since 2020; attitudes are more conservative in some districts.",
+    "accessibility": "Flat, compact center. Metro buses and the Glider are low-floor, and Grand Central Station is step-free. Cave Hill and the Causeway paths are rough."
+  },
+  "etiquette": [
+    "Do not make jokes about the Troubles, religion or flags; listen first",
+    "Leave football jerseys (especially Celtic and Rangers) and GAA tops at home: many bars refuse them",
+    "People describe this place differently ('Northern Ireland', 'the North'); follow your host's lead and do not argue the point",
+    "Buy your round in the pub",
+    "Thank the bus driver"
+  ],
+  "rules_and_fines_2026": [
+    "US citizens need a UK ETA (GBP 20) to enter Northern Ireland, even when arriving overland from Dublin with no border check",
+    "Drinking in public places is banned under council by-laws",
+    "Since 23 November 2026 conductors sell only single tickets on board trains; buy returns and day tickets at a machine, ticket office or in the mLink app first",
+    "On the Glider, buy a ticket or tap in at the stop before boarding; inspectors issue penalty fares",
+    "Cannabis is a Class B drug; a drug offence can affect future visas"
+  ],
+  "whats_new_2026": [
+    "UK ETA enforced since 25 February 2026 and GBP 20 since April 2026; it applies to every trip into Northern Ireland from Ireland",
+    "Belfast hosted Fleadh Cheoil na hÉireann for the first time on 2-9 August 2026 and hosts it again in 2027",
+    "Translink changes from 23 November 2026: the 25% off-peak discount on trains and Goldliner coaches ended and some day tickets rose by GBP 2; standard fares stay frozen at June 2024 levels and the yLink 50% youth discount stays",
+    "From April 2027 evening trains are reduced Monday to Wednesday and departures after 10pm are removed",
+    "About half of morning-peak G2 Glider trips to the Titanic Quarter now run with ordinary Metro buses",
+    "The Strand Arts Centre in east Belfast reopened in summer 2026 after a GBP 6.5 million refit"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "history",
+      "pubs",
+      "live-music",
+      "street-art",
+      "budget",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "One day for Titanic Belfast and the center, one for the murals and pubs, a third for the Giant's Causeway. Pairs well with Dublin (two hours by train or coach), but add the GBP 20 UK ETA and a currency change to the trip cost. Avoid 11-13 July unless the student wants to see the parades."
+  },
+  "sources": [
+    {
+      "label": "Urbanist Wanderer: Airport Express 300 guide",
+      "url": "https://urbanistwanderer.com/?p=9216",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Urbanist Wanderer: Airport Express 600 guide",
+      "url": "https://urbanistwanderer.com/?p=12221",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Translink: contactless fares and daily cap",
+      "url": "https://www.translink.co.uk/contactless",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "4NI: Translink contactless and GBP 4 daily cap (February 2026)",
+      "url": "https://www.4ni.co.uk/northern-ireland-news/326881/over-two-million-translink-passengers-now-using-contactless-payments",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Irish News: Translink fare and service changes, November 2026",
+      "url": "https://www.irishnews.com/news/northern-ireland/translink-to-reduce-evening-trains-and-cut-25-off-peak-discounts-but-ylink-stays-VXTLAXHMSZHMDG22WQZPGWBBUY/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Irish News: Glider G2 services and June 2026 unrest",
+      "url": "https://www.irishnews.com/news/northern-ireland/half-of-belfasts-peak-morning-glider-services-to-titanic-quarter-are-now-buses-T3LNUK6PNZGRDPLRWU7WQ35JUY/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Aircoach: Belfast to Dublin Airport",
+      "url": "https://www.aircoach.ie/plan-journey/blog/how-to-get-from-belfast-to-dublin-airport",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Dublin Express: Dublin Airport to Belfast",
+      "url": "https://www.dublinexpress.ie/belfast/dublin-airport-to-belfast",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Titanic Belfast: prices",
+      "url": "https://www.titanicbelfast.com/visitor-information/prices/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "National Trust: Giant's Causeway",
+      "url": "https://www.nationaltrust.org.uk/visit/northern-ireland/giants-causeway",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Crumlin Road Gaol: opening hours",
+      "url": "https://www.crumlinroadgaol.com/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "RoomMaster: UK visitor levies by city (no levy in Northern Ireland), September 2026",
+      "url": "https://www.roommaster.com/hotel-tax/uk",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Visit Belfast: ETA for Northern Ireland",
+      "url": "https://visitbelfast.com/plan/electronic-travel-authorisation-eta/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Visit Belfast: traditional pubs (November 2026)",
+      "url": "https://visitbelfast.com/article/traditional-pubs-in-belfast/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Tourism Ireland: traditional music pubs (Kelly's Cellars)",
+      "url": "https://www.ireland.com/en-us/magazine/music/great-pubs-for-traditional-music/",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Tourism Ireland: Northern Ireland's summer of sound (Fleadh 2026 and 2027)",
+      "url": "https://www.tourismireland.com/trade/news/article/tune-into-northern-ireland-s-summer-of-sound",
+      "accessed": "2026-11-25"
+    },
+    {
+      "label": "Tourism Ireland: new in Northern Ireland in 2026",
+      "url": "https://www.tourismireland.com/international/news-releases/article/explore-more-in-2026--new-attractions---thrilling-adventures-in-ni",
+      "accessed": "2026-11-25"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport Express 300 fare (GBP 9 single, GBP 13.50 return from a guide updated 2025; other guides say GBP 8 or GBP 9.50; Translink and airport fare pages could not be opened)",
+      "Airport Express 600 fare (GBP 2.30 in a 2024 guide vs GBP 2.60 elsewhere)",
+      "Dublin Express Belfast fare (its own page shows EUR 9, EUR 11.50 and EUR 15.50)",
+      "Tourist tax: confirmed only by a commercial hotel-tax guide dated September 2026, not a government page",
+      "UK cannabis rule (country record is knowledge)",
+      "Public drinking by-law wording and fine",
+      "Crumlin Road Gaol and City Hall tour prices",
+      "Belfast Visitor Pass price and coverage",
+      "Glider ticketing rule and penalty fare",
+      "Pub and club closing times; Sunday shop hours",
+      "Night-time caution wording (knowledge apart from the June 2026 unrest)",
+      "Whether the Strand Arts Centre reopened on schedule (announced, not confirmed after the fact)",
+      "Pride, TradFest, Christmas Market and arts festival dates for 2027",
+      "Bike share coverage"
+    ]
+  }
+}
