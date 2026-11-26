@@ -1,0 +1,619 @@
+{
+  "id": "stockholm",
+  "name": "Stockholm",
+  "country_code": "SE",
+  "region": "Northern Europe",
+  "lat": 59.3293,
+  "lng": 18.0686,
+  "timezone": "Europe/Stockholm",
+  "currency": "SEK",
+  "languages": [
+    "Swedish",
+    "English spoken almost universally"
+  ],
+  "tagline": "A capital built on fourteen islands, with a medieval old town, world-class museums on Djurgården and 30,000 archipelago islands a ferry ride away.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Stockholm University",
+      "KTH Royal Institute of Technology",
+      "Stockholm School of Economics",
+      "Karolinska Institutet",
+      "DIS Stockholm"
+    ],
+    "note": "Smaller than Copenhagen for US programs, but DIS runs a Stockholm campus and the big universities take many exchange students in English-taught courses."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "ARN",
+        "name": "Stockholm Arlanda",
+        "km_to_center": 40
+      },
+      {
+        "iata": "NYO",
+        "name": "Stockholm Skavsta (Nyköping; Ryanair and Wizz Air)",
+        "km_to_center": 100
+      }
+    ],
+    "main_rail_stations": [
+      "Stockholm Central (Stockholm C): trains to Gothenburg, Malmö, Copenhagen, Oslo and the night train north",
+      "T-Centralen (metro hub under Stockholm C)",
+      "Cityterminalen (airport and long-distance buses, next to Stockholm C)"
+    ],
+    "intercity_bus": "FlixBus and Vy coaches leave from Cityterminalen next to Stockholm Central; overnight Viking Line and Tallink Silja ferries sail to Helsinki, Turku, Tallinn and Riga."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "ARN",
+      "mode": "train",
+      "route": "Arlanda Express",
+      "to": "Stockholm Central",
+      "minutes": 18,
+      "price": 349,
+      "currency": "SEK",
+      "notes": "Adult one-way (ages 26-64); 199 SEK for ages 18-25 with ID, and 199 SEK for anyone on an Early Bird ticket booked at least five days ahead. Two adults together pay 498 SEK. Every 12-15 minutes.",
+      "verification": "verified",
+      "sources": [
+        "https://www.arlandaexpress.com/tickets/tickets-prices",
+        "https://www.arlandaexpress.com/"
+      ]
+    },
+    {
+      "from_iata": "ARN",
+      "mode": "bus + commuter train",
+      "route": "SL bus 583 to Märsta, then SL commuter train (pendeltåg) line 41",
+      "to": "Stockholm City",
+      "minutes": 60,
+      "price": 43,
+      "currency": "SEK",
+      "notes": "The cheapest way: a single SL ticket covers it and avoids the station fee at Arlanda C. Taking the commuter train straight from Arlanda C adds a station fee reported at about 157 SEK for adults, so roughly 200 SEK in total; a government inquiry has proposed scrapping that fee.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "ARN",
+      "mode": "bus",
+      "route": "Flygbussarna airport coach",
+      "to": "Cityterminalen (Stockholm Central)",
+      "minutes": 45,
+      "price": null,
+      "currency": "SEK",
+      "notes": "Cheaper than the Arlanda Express if booked online, slower in traffic; the Flygbussarna site could not be read for current fares.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "NYO",
+      "mode": "bus",
+      "route": "Flygbussarna coach timed to flights",
+      "to": "Cityterminalen (Stockholm Central)",
+      "minutes": 80,
+      "price": null,
+      "currency": "SEK",
+      "notes": "The only practical link; buy online ahead. Budget an extra hour and a half when comparing a cheap Skavsta flight with Arlanda.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Three metro (tunnelbana) lines, known for the art in their stations, plus commuter trains, trams, buses and city ferries, all on one SL ticket. The center is walkable island by island, but distances add up. Buses take no cash.",
+    "tickets": [
+      {
+        "name": "SL single ticket (75 minutes on all SL transport)",
+        "price": 43,
+        "currency": "SEK",
+        "notes": "26 SEK reduced for under-20s and eligible students. Tap a contactless bank card or phone at the metro gates or on the bus, or buy in the SL app.",
+        "verification": "verified",
+        "source": "https://www.visitstockholm.com/o/public-transportation/"
+      },
+      {
+        "name": "SL 30-day ticket",
+        "price": 1060,
+        "currency": "SEK",
+        "notes": "Ordinary adult price. It was temporarily halved to 530 SEK in the second half of 2026; the last day to buy and activate a half-price ticket was 2 December 2026, and the price returns to 1,060 SEK.",
+        "verification": "verified",
+        "source": "https://www.dagensps.se/privatekonomi/manadskortet-dubbelt-sa-dyrt-2027-men-har-kan-du-behalla-rabatten-i-januari/"
+      }
+    ],
+    "passes": [
+      "24-hour, 72-hour and 7-day SL tickets (prices not confirmed; buy in the SL app or at gates)",
+      "Students eligible for SL's reduced fare got a new term ticket from September 2026 (SEK 1,600 for autumn, SEK 2,000 for spring); eligibility needs a Swedish student card, so check with your host university",
+      "Go City Stockholm pass covers many museums but not transport"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "SL (tickets and journey planner)",
+      "Citymapper",
+      "SJ (national trains)",
+      "Voi (e-scooters and bikes)",
+      "Uber",
+      "Bolt"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Taxi Stockholm"
+    ],
+    "bikes_scooters": "Voi, Lime and Bolt e-scooters and e-bikes; scooters may not be ridden on pavements and must be parked in marked zones in the center. Cycling is pleasant in summer but cold and icy in winter.",
+    "night_transport": "The metro runs all night on Friday and Saturday nights; on other nights night buses replace it from about 1am to 5am."
+  },
+  "neighborhoods": [
+    {
+      "name": "Södermalm (SoFo and Hornstull)",
+      "vibe": "The big island south of the old town: vintage shops, bars, coffee, Mosebacke and Hornstull's waterfront",
+      "stay_here_if": "You want the young, creative side and the best evenings"
+    },
+    {
+      "name": "Gamla Stan",
+      "vibe": "Medieval old town of narrow lanes around the Royal Palace; touristy but beautiful",
+      "stay_here_if": "You have a short stay and want the classic setting"
+    },
+    {
+      "name": "Norrmalm and Vasastan",
+      "vibe": "Central business and shopping district by Stockholm Central, with calmer residential Vasastan to the north",
+      "stay_here_if": "You want transport links and hostel options near the station"
+    },
+    {
+      "name": "Kungsholmen",
+      "vibe": "Residential island with City Hall, waterfront walks and Rålambshovsparken",
+      "stay_here_if": "You want a quieter, local base close to the center"
+    },
+    {
+      "name": "Östermalm",
+      "vibe": "Elegant and expensive, with Stureplan's clubs and the Östermalm food hall",
+      "stay_here_if": "You want upscale nightlife and Djurgården on foot"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Vasa Museum",
+      "category": "museum",
+      "why": "A complete 17th-century warship that sank on its maiden voyage in 1628 and was raised 333 years later",
+      "price_note": "SEK 195 for adults; free for ages 0-18; combo with the Vrak wreck museum SEK 315 (72 hours). Pre-booked tickets do not skip the queue",
+      "booking": "none",
+      "student_tip": "Go at opening or on the Wednesday late opening (to 8pm) to beat the tour groups",
+      "verification": "verified",
+      "source": "https://www.vasamuseet.se/en"
+    },
+    {
+      "name": "Gamla Stan and Stortorget",
+      "category": "neighborhood",
+      "why": "The medieval old town, with colored merchant houses on the main square and the narrowest lane, Mårten Trotzigs gränd",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Royal Palace (Kungliga slottet)",
+      "category": "history",
+      "why": "One of Europe's largest palaces still in use, with state apartments, the treasury and the daily changing of the guard",
+      "price_note": "Paid; reduced for students; changing of the guard free",
+      "booking": "none"
+    },
+    {
+      "name": "Skansen",
+      "category": "culture",
+      "why": "The world's first open-air museum, with historic buildings from across Sweden and Nordic animals, on Djurgården",
+      "price_note": "Paid; price varies by season",
+      "booking": "none"
+    },
+    {
+      "name": "Fotografiska",
+      "category": "museum",
+      "why": "Big photography museum in a brick customs house on Södermalm's waterfront, open late, with a top-floor cafe view",
+      "price_note": "Paid; student reductions",
+      "booking": "recommended"
+    },
+    {
+      "name": "Moderna Museet",
+      "category": "museum",
+      "why": "Picasso, Dalí, Warhol and Swedish modern art on the island of Skeppsholmen",
+      "price_note": "SEK 170 (reduced SEK 140); free for 18 and under, and free for everyone on Fridays 6-8pm; closed Mondays",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.modernamuseet.se/stockholm/en/"
+    },
+    {
+      "name": "Stockholm City Hall (Stadshuset)",
+      "category": "landmark",
+      "why": "Home of the Nobel Prize banquet, with the gold mosaic hall and a tower view over Riddarfjärden",
+      "price_note": "Guided tours only (paid); tower paid and seasonal",
+      "booking": "recommended"
+    },
+    {
+      "name": "ABBA The Museum",
+      "category": "experience",
+      "why": "Interactive museum where you can sing on stage with holographic ABBA",
+      "price_note": "Paid and pricey; card only",
+      "booking": "recommended"
+    },
+    {
+      "name": "Metro art tour",
+      "category": "unique",
+      "why": "Over 90 metro stations are decorated; T-Centralen, Kungsträdgården and Solna Centrum look like painted caves",
+      "price_note": "Just a single SL ticket",
+      "booking": "none"
+    },
+    {
+      "name": "Archipelago boat trip",
+      "category": "outdoors",
+      "why": "Waxholmsbolaget and Strömma boats run from Strömkajen and Slussen out among the islands; Vaxholm and Fjäderholmarna are the easy ones",
+      "price_note": "Ferry fares vary by distance; the Djurgården ferry is included in an SL ticket",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Moderna Museet is free on Friday evenings (6-8pm)",
+    "Monteliusvägen and Skinnarviksberget on Södermalm for sunset views over City Hall and the old town",
+    "The Djurgården ferry from Slussen is included in an SL ticket and is a cheap harbour cruise",
+    "Ride the metro for the station art",
+    "Swim from the city's rocks and beaches in summer (Långholmen, Smedsuddsbadet)",
+    "Walk or bike around Djurgården island",
+    "Many museums are free for under-19s"
+  ],
+  "student_discounts": [
+    "Student prices at most paid museums with ISIC or a university card",
+    "Under-26 fares on Arlanda Express (SEK 199 for ages 18-25)",
+    "SL reduced fares and the new term ticket for students eligible in Sweden",
+    "Dagens lunch (weekday set lunch) gives a full meal with salad, bread and coffee far cheaper than dinner"
+  ],
+  "hidden_gems": [
+    "Långholmen island, an old prison island with beaches and a swimming spot",
+    "Fjäderholmarna, the closest archipelago islands, 25 minutes by boat",
+    "Hornstull's Saturday street market by the water (spring to autumn)",
+    "Rosendal Garden on Djurgården, with a greenhouse cafe",
+    "Hallwyl Museum, a perfectly preserved 1890s mansion",
+    "Skogskyrkogården, the UNESCO-listed Woodland Cemetery"
+  ],
+  "day_trips": [
+    {
+      "name": "Uppsala",
+      "minutes": 40,
+      "mode": "train",
+      "why": "Sweden's oldest university town, its cathedral and the Viking-era mounds at Gamla Uppsala"
+    },
+    {
+      "name": "Drottningholm Palace",
+      "minutes": 60,
+      "mode": "summer boat from City Hall, or metro and bus",
+      "why": "The royal family's home, with baroque gardens and an 18th-century theatre"
+    },
+    {
+      "name": "Vaxholm",
+      "minutes": 60,
+      "mode": "archipelago boat or bus",
+      "why": "Wooden houses, a fortress and the gateway to the archipelago"
+    },
+    {
+      "name": "Sigtuna",
+      "minutes": 60,
+      "mode": "commuter train and bus",
+      "why": "Sweden's oldest town, with rune stones and a tiny main street"
+    },
+    {
+      "name": "Tyresta National Park",
+      "minutes": 50,
+      "mode": "commuter train and bus",
+      "why": "Old-growth forest and lakes right next to the city"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "copenhagen",
+    "helsinki",
+    "tallinn",
+    "oslo",
+    "riga",
+    "tromso",
+    "berlin"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Köttbullar (meatballs) with lingonberries and mashed potatoes",
+      "Fika: coffee with a kanelbulle (cinnamon bun) or kardemummabulle",
+      "Toast Skagen (shrimp on toast)",
+      "Pickled herring (sill), especially at Midsummer",
+      "Semla cream buns (January to Easter)",
+      "Räksmörgås (open shrimp sandwich)",
+      "Smoked or gravad salmon"
+    ],
+    "cheap_eats": [
+      "Dagens lunch weekday set menus (about 11am-2pm)",
+      "Hot dogs and tunnbrödsrulle (sausage and mash in flatbread) from kiosks",
+      "Food halls: Östermalms Saluhall, Hötorgshallen and Söderhallarna",
+      "Supermarket picnics (Hemköp, ICA, Coop)"
+    ],
+    "coffee": [
+      "Drop Coffee (Södermalm roaster)",
+      "Johan & Nyström",
+      "Vete-Katten (historic bakery-cafe, 1928)",
+      "Café Pascal"
+    ],
+    "markets": [
+      "Östermalms Saluhall (historic food hall)",
+      "Hötorgshallen and the Hötorget square market",
+      "Christmas markets in Gamla Stan (Stortorget) and at Skansen",
+      "Hornstulls Marknad (weekends, spring to autumn)"
+    ],
+    "typical_prices": {
+      "coffee": 45,
+      "beer": 85,
+      "cheap_meal": 130,
+      "sit_down_meal": 350,
+      "currency": "SEK",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Södermalm (Medborgarplatsen, SoFo, Hornstull)",
+        "vibe": "Bars, indie venues and the most relaxed doors"
+      },
+      {
+        "name": "Stureplan, Östermalm",
+        "vibe": "Upscale clubs with long queues, strict doors and high prices"
+      },
+      {
+        "name": "Gamla Stan",
+        "vibe": "Cellar pubs and tourist bars"
+      },
+      {
+        "name": "Vasastan and Norrmalm",
+        "vibe": "Cocktail bars and pubs"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Södra Teatern",
+        "type": "concert and club venue",
+        "note": "Entertainment house on Mosebacke, Södermalm, running since 1859, with the Kägelbanan hall and the Mosebacke terrace; events listed into December 2026"
+      },
+      {
+        "name": "Debaser",
+        "type": "rock and indie venue",
+        "note": "Stockholm's best-known indie and rock club, now at Hornstulls Strand on Södermalm; concerts listed through December 2026"
+      },
+      {
+        "name": "Berns",
+        "type": "club, bar and concert venue",
+        "note": "Grand salon on Berzelii Park dating from 1863, with club nights and concerts; check its nightlife page for current dates"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; Södra Teatern and Debaser showed events for December 2026, while Berns's site confirmed its nightlife section but not specific dates.",
+    "typical_hours": "Bars to 1am, many to 3am at weekends; clubs from 11pm to 3am, a few to 5am. Swedes pre-party at home because bar drinks are expensive.",
+    "dress_code_note": "Södermalm is casual; Stureplan clubs expect smart outfits and are picky at the door. Clubs often set door ages of 20 to 25: check before queuing and bring your passport.",
+    "student_nights": "Student nations and union pubs (at Stockholm University, KTH and SSE) run the cheapest bars and parties; exchange students get in with a student card. ESN Stockholm organises events through the semester."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18 in bars; 20 at Systembolaget (anything over 3.5%)",
+    "public_drinking": "Banned in much of central Stockholm (many parks, squares and the metro) by local rules marked with signs; allowed elsewhere if you are not disorderly. Systembolaget closes early on Saturdays and is shut on Sundays.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Semla season peaks on Fat Tuesday (fettisdagen)"
+    ],
+    "Apr": [
+      "Valborg (Walpurgis Night) bonfires on 30 April, biggest in Uppsala"
+    ],
+    "Jun": [
+      "Midsummer Eve (Friday between 19 and 25 June): maypoles and herring at Skansen; the city empties",
+      "Stockholm Marathon (early June)"
+    ],
+    "Jul": [
+      "Long light nights and archipelago season"
+    ],
+    "Aug": [
+      "Stockholm Pride (late July to early August)",
+      "Kulturfestivalen culture festival (mid-August)",
+      "Crayfish parties (kräftskiva) in August"
+    ],
+    "Nov": [
+      "Stockholm International Film Festival"
+    ],
+    "Dec": [
+      "Nobel Prize Day (10 December)",
+      "Lucia processions on 13 December",
+      "Christmas markets at Stortorget and Skansen"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "shoulder": [
+      "Apr",
+      "Sep",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "About six hours of daylight in December, cold and often slushy; December's lights and markets help, January and February are the hardest"
+      },
+      {
+        "month": "Jul",
+        "why": "Many locals leave for the countryside and some restaurants close for summer holidays"
+      }
+    ],
+    "weather_summary": "Mild summers with nearly endless daylight in June, cold dark winters around or below freezing with snow some years; spring comes late."
+  },
+  "costs": {
+    "hostel_bed": [
+      250,
+      500
+    ],
+    "budget_hotel": [
+      900,
+      1400
+    ],
+    "mid_hotel": [
+      1400,
+      2200
+    ],
+    "daily_budget": 800,
+    "currency": "SEK",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Stockholm as of this research.",
+      "verification": "verified",
+      "sources": [
+        "https://data.riksdagen.se/dokument/HD021245.html",
+        "https://www.foretagarna.se/nyheter/riks/2025/augusti/turistskatt-ar-svarare-an-det-later/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe for visitors. Sweden has a gang-violence problem that makes headlines, but it rarely touches tourist areas; petty theft is the realistic risk.",
+    "pickpocket_hotspots": [
+      "T-Centralen and Stockholm Central",
+      "Gamla Stan's main lanes (Västerlånggatan) in summer",
+      "Drottninggatan shopping street",
+      "Crowded clubs at Stureplan"
+    ],
+    "scams": [
+      "Unlicensed or unregulated taxis: check the yellow comparison-price sticker on the rear window before getting in, or book an app",
+      "Card terminals in bars asking for a large tip: choosing 0 is normal",
+      "Riding without a valid ticket: inspectors charge a penalty fare"
+    ],
+    "areas_caution_night": [
+      "Around T-Centralen and Sergels torg late at night",
+      "Medborgarplatsen after closing time at weekends"
+    ],
+    "emergency": "112 (police non-emergency 114 14; healthcare advice 1177)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card or phone only in practice; many shops, cafes and all SL buses refuse cash.",
+    "tap_water": "Excellent; free in restaurants.",
+    "plug": "Type C/F",
+    "closures": "Systembolaget shuts on Sundays and early on Saturdays; many museums close on Mondays outside summer; much of the city closes at Midsummer and on 24 December.",
+    "lgbtq": "Very friendly; Stockholm Pride is the biggest in the Nordics.",
+    "accessibility": "Metro stations have lifts and buses are low-floor; Gamla Stan's cobbles and steep Södermalm streets are hard going."
+  },
+  "etiquette": [
+    "Queue properly, and take a number ticket (nummerlapp) in shops and pharmacies",
+    "Stand right and walk left on escalators",
+    "Take your shoes off indoors in homes",
+    "Fika is a real social ritual: accept the coffee invitation"
+  ],
+  "rules_and_fines_2026": [
+    "Drinking in public is banned in many central parks, squares and on the metro; check signs",
+    "E-scooters may not be ridden on pavements and must be parked in marked zones",
+    "Riding SL without a valid ticket brings a penalty fare",
+    "Using drugs is itself a crime in Sweden; police can require a drug test"
+  ],
+  "whats_new_2026": [
+    "SL's adult 30-day ticket was temporarily halved to 530 SEK in the second half of 2026; the offer ended on 2 December 2026 and the 1,060 SEK price returns",
+    "A new SL term ticket for eligible students launched in September 2026 (SEK 1,600 autumn, SEK 2,000 spring)",
+    "Moderna Museet charges SEK 170 entry, with free entry on Friday evenings",
+    "THCA products were banned in Sweden in July 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "museums",
+      "islands",
+      "design",
+      "archipelago",
+      "history",
+      "nightlife"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Expensive, a notch below Copenhagen. Best May to August; penalize November to February darkness, boost Midsummer and December's Lucia and markets. Overnight ferries make Helsinki, Tallinn and Riga easy weekends; Arlanda Express is pricey, so suggest the SL route for budget travellers."
+  },
+  "sources": [
+    {
+      "label": "Arlanda Express: tickets and prices",
+      "url": "https://www.arlandaexpress.com/tickets/tickets-prices",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Arlanda Express",
+      "url": "https://www.arlandaexpress.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Stockholm: public transportation",
+      "url": "https://www.visitstockholm.com/o/public-transportation/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dagens PS: 30-day tickets back to full price in 2027",
+      "url": "https://www.dagensps.se/privatekonomi/manadskortet-dubbelt-sa-dyrt-2027-men-har-kan-du-behalla-rabatten-i-januari/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "SVT: SL student term ticket",
+      "url": "https://www.svt.se/nyheter/lokalt/stockholm/glada-studenter-nar-sl-sanker-biljettpriserna-men-pensionarerna-far-vanta",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dagens PS: proposal to scrap the Arlanda station fee",
+      "url": "https://www.dagensps.se/nyheter/kraftigt-sankta-biljettpriser-och-fler-tag-sa-vill-staten-lyfta-krisande-arlanda/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Vasa Museum",
+      "url": "https://www.vasamuseet.se/en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Moderna Museet Stockholm",
+      "url": "https://www.modernamuseet.se/stockholm/en/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Riksdag motion 2025/26:1245 on a tourist fee",
+      "url": "https://data.riksdagen.se/dokument/HD021245.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Företagarna: tourist tax debate",
+      "url": "https://www.foretagarna.se/nyheter/riks/2025/augusti/turistskatt-ar-svarare-an-det-later/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Södra Teatern program",
+      "url": "https://sodrateatern.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Debaser program",
+      "url": "https://debaser.se/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Berns",
+      "url": "https://berns.se/en/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Arlanda C station fee for commuter trains (about 157 SEK reported) and whether the proposal to scrap it has advanced",
+      "Flygbussarna fares from Arlanda and Skavsta",
+      "SL 24-hour, 72-hour and 7-day ticket prices and any January 2027 fare change",
+      "Night metro on weekends and night bus hours",
+      "Public-drinking ban areas",
+      "Berns club-night dates",
+      "Event dates"
+    ]
+  }
+}

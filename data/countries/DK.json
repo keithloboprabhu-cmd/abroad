@@ -1,0 +1,63 @@
+{
+  "code": "DK",
+  "name": "Denmark",
+  "schengen": true,
+  "eu": true,
+  "currency": "DKK (Danish krone; pegged closely to the euro, which is not legal tender)",
+  "languages": [
+    "Danish",
+    "English spoken almost universally"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Greenland and the Faroe Islands belong to the Kingdom of Denmark but are outside the Schengen area and the EU, so days there do not count toward the Schengen 90/180 limit and separate entry rules apply.",
+    "verification": "knowledge"
+  },
+  "entry_notes_unverified": "From background knowledge, not confirmed on an official page during this research (nyidanmark.dk and travel.state.gov could not be read): the EU Entry/Exit System registers your fingerprints and photo on your first Schengen entry (see the Schengen notes in data/countries.json), and Denmark has run temporary internal border checks on arrivals from Germany and Sweden in recent years, so carry your passport on trains and ferries from Hamburg, Berlin or Malmö. Semester students staying more than 90 days need a Danish residence permit for study arranged before arrival. Re-check before launch.",
+  "drinking_age": "18 to be served in bars, clubs and restaurants. Shops may sell drinks of up to 6% alcohol (most beer) to 16-year-olds; anything stronger, wine and spirits included, needs 18. This replaced the old 16.5% line; the exact start date was not confirmed.",
+  "drinking_age_source": "https://movendi.ngo/policy-updates/2023/11/14/denmark-raises-legal-age-limit-for-higher-strength-alcohol/",
+  "cannabis": {
+    "status": "illegal",
+    "summary": "Cannabis is illegal for recreational use, and growing it is illegal too; only a medical program exists. Being caught with a small personal amount (under about 10 g) normally brings a fine, larger amounts are prosecuted, and over about 100 g usually means prison. Copenhagen's Freetown Christiania does not change the law: sales there were never legal, only tolerated for decades. In April 2024 residents started digging up Pusher Street's cobblestones to end the open trade, open dealing has largely gone, and residents' own signs ask visitors not to buy there. Buying or possessing cannabis there is as illegal as anywhere else in Denmark. Driving with any trace of THC brings a fine and loss of licence. A drug record can affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Denmark",
+      "https://www.irishtimes.com/world/europe/2025/10/16/inside-copenhagens-christiania-commune-please-dont-buy-your-weed-here-any-more"
+    ]
+  },
+  "cannabis_note": "Commercial sites quote a first-offence fine of about DKK 2,000 for personal amounts; no official page confirmed this figure, so none is stated as fact. Copenhagen's council has repeatedly asked for a legal-sales trial and the national government has refused.",
+  "emergency": {
+    "general": "112",
+    "police_non_emergency": "114",
+    "medical_helpline_copenhagen": "1813 (Capital Region; call before going to an emergency department)"
+  },
+  "plugs": "Type C/F and the Danish Type K, 230V; standard European two-pin plugs fit",
+  "tipping": "Not expected: service is included in prices by law and staff are paid a living wage. Rounding up or leaving 5-10% for excellent table service is a nice extra, never an obligation. Taxi fares include service.",
+  "tap_water": "Safe and excellent; ask for 'postevand'. Some restaurants charge a small fee for a jug of tap water.",
+  "payments": "One of the most cashless countries in Europe. Visa and Mastercard work almost everywhere, including market stalls and bakeries; foreign cards may carry a small surcharge in some shops. Danes use MobilePay, which needs a Danish bank account or a Nordic card, so visitors use contactless cards and phone wallets. Cash (DKK) is still accepted in most shops but rarely needed; carry a little for flea markets.",
+  "rideshare_apps": [
+    "Uber (licensed taxis, via Dantaxi)",
+    "Bolt",
+    "Viggo",
+    "Taxa 4x35"
+  ],
+  "rideshare_note": "Uber left Denmark in 2017 when a new taxi law required meters and seat sensors. It returned in Copenhagen in 2025 and bought Dantaxi, the largest taxi company; every app now books licensed taxis at regulated fares, so there is no cheap private-car option. Bolt and the local Viggo app also book licensed cars (reported in travel guides; confirm before launch).",
+  "rideshare_source": "https://www.uber.com/en-DK/newsroom/dantaxi",
+  "transit_note": "Copenhagen's public transport is sold by zones; one ticket covers metro, S-trains, buses, harbour buses and regional trains. Rejsekort (now mainly an app) gives cheaper fares, with 20% off outside rush hour. The Copenhagen metro runs 24 hours a day.",
+  "alcohol_sales": "No national ban on drinking in public, and drinking a beer in a park or by the harbour is common, but municipalities can set local bans marked by signs, and drunk and disorderly behaviour is fined. Supermarkets sell beer, wine and spirits during most of their opening hours; there is no state liquor monopoly. (Background knowledge; check local signs.)",
+  "accommodation_levy": "No overnight tourist tax is in force anywhere in Denmark as of November 2026. A plan for DKK 20 per hotel night in Copenhagen and Aarhus was reported in September and October 2026, but it was left out of the government's 2027 finance bill presented on 9 October 2026.",
+  "accommodation_levy_sources": [
+    "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/oktober/sund-fornuft-at-turismeskat-er-taget-af-bordet/",
+    "https://www.danskindustri.dk/brancher/di-turisme-kultur-oplevelser/vi-mener/leder2/2026/10/skal-vi-nu-til-at-beskatte-den-vestjyske-familie-der-vil-pa-weekendtur-til-kobenhavn/",
+    "https://www.lifeinnorway.net/?p=86767"
+  ],
+  "cultural_closures": "Shops open on Sundays in cities, though many small ones close early; almost everything shuts on 24-26 December and 31 December evening. Many museums close on Mondays. Danes eat early: lunch about noon, dinner from 6pm.",
+  "sim": "EU roaming rules apply, so an EU eSIM or SIM works across Schengen trips. Local prepaid SIMs (Lebara, Lycamobile, Telia, 3) are cheap for a semester.",
+  "driving_side": "right",
+  "student_cards": "ISIC or a university card gets reduced entry at many museums; some (SMK, Glyptotek, National Museum) are free or cheaper for under-18s or under-26s. A Danish 'Ungdomskort' youth transport card is only for students enrolled in Danish education.",
+  "sources_extra": [
+    "https://m.dk/en/travel-with-the-metro/tickets/",
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "travel_advisory_note": "Not required for an EU country. For reference, the State Department lists Denmark at Level 2: Exercise Increased Caution, because of terrorism (published 22 November 2026; read from its advisory data feed on 2026-11-26).",
+  "verification": "knowledge"
+}

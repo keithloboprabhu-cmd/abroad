@@ -1,0 +1,578 @@
+{
+  "id": "helsinki",
+  "name": "Helsinki",
+  "country_code": "FI",
+  "region": "Northern Europe",
+  "lat": 60.1699,
+  "lng": 24.9384,
+  "timezone": "Europe/Helsinki",
+  "currency": "EUR",
+  "languages": [
+    "Finnish",
+    "Swedish (signs are bilingual)",
+    "English spoken almost universally"
+  ],
+  "tagline": "A seaside design capital of public saunas, island fortresses and a library everyone loves, two hours by ferry from Tallinn.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Helsinki",
+      "Aalto University",
+      "Hanken School of Economics",
+      "Metropolia and Haaga-Helia universities of applied sciences"
+    ],
+    "note": "Few US-run program centers, but the universities take thousands of exchange students in English-taught courses, and Finland's student culture (student unions, overalls, Vappu) is famously welcoming."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "HEL",
+        "name": "Helsinki Airport (Helsinki-Vantaa)",
+        "km_to_center": 18
+      }
+    ],
+    "main_rail_stations": [
+      "Helsinki Central Station (Helsinki C): VR trains to Turku, Tampere and Rovaniemi, including the night train to Lapland",
+      "Pasila (second hub for long-distance and airport trains)"
+    ],
+    "intercity_bus": "Long-distance buses (Matkahuolto, OnniBus) leave from Kamppi bus terminal. Ferries to Tallinn (about two hours) leave from the West Harbour and Katajanokka, and overnight ferries to Stockholm from the South Harbour and Katajanokka."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "HEL",
+      "mode": "train",
+      "route": "HSL commuter trains I and P (ring rail line; both reach the center)",
+      "to": "Helsinki Central Station",
+      "minutes": 30,
+      "price": 4.8,
+      "currency": "EUR",
+      "notes": "Adult ABC-zone single (the airport is in zone C), paying contactless; slightly cheaper in the HSL app or at a machine. Trains every 10-15 minutes from the station under the terminal. Buy before boarding. Since 2 November 2026, adult singles paid contactless are capped at the price of a day ticket within 24 hours. The HSL site blocked automated reading, so the price is taken from an updated travel guide and HSL's own search listing.",
+      "verification": "verified",
+      "sources": [
+        "https://www.meganstarr.com/?p=87882",
+        "https://www.finavia.fi/en/helguide/transportation",
+        "https://www.vr.fi/en/railway-stations-and-routes/get-to-the-airport-by-train"
+      ]
+    },
+    {
+      "from_iata": "HEL",
+      "mode": "bus",
+      "route": "HSL bus 600",
+      "to": "Railway Square (Helsinki Central)",
+      "minutes": 45,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Same ABC ticket as the train; slower but useful for stops along Mannerheimintie.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "HEL",
+      "mode": "taxi",
+      "route": "Fixed-fare taxi from lanes 1-3 outside Arrivals, or Uber/Bolt",
+      "to": "City center",
+      "minutes": 30,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The three taxi companies with an airport agreement show their fixed fares at the rank; one travel guide quotes EUR 42 to the center with Meneva. Uber and Bolt also pick up at the airport.",
+      "verification": "verified",
+      "sources": [
+        "https://www.finavia.fi/en/helguide/transportation",
+        "https://www.meganstarr.com/?p=87882"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "A compact, walkable center served by trams, one metro line (east to west), buses, commuter trains and the Suomenlinna ferry, all on HSL tickets by zone. Almost all of the city is in zones A and B, so an AB ticket covers nearly everything except the airport.",
+    "tickets": [
+      {
+        "name": "HSL single ticket, zones AB (adult)",
+        "price": 3.3,
+        "currency": "EUR",
+        "notes": "Rises to EUR 3.35 at the start of 2027, part of an average 1.8% fare rise. Contactless bank-card fares cost a little more than the app price, but adult contactless singles are capped at the day-ticket price within 24 hours since 2 November 2026.",
+        "verification": "verified",
+        "source": "https://yle.fi/a/74-20253553"
+      },
+      {
+        "name": "HSL 24-hour ticket, zones AB",
+        "price": 10.6,
+        "currency": "EUR",
+        "notes": "Day tickets run from 1 to 13 days; the Suomenlinna ferry is included.",
+        "verification": "verified",
+        "source": "https://yle.fi/a/74-20253553"
+      }
+    ],
+    "passes": [
+      "Multi-day HSL tickets (2 to 13 days) bought in the HSL app",
+      "HSL card with a 30-day season ticket for a semester; student discounts need Finnish student status",
+      "Helsinki Card adds museums and a sightseeing cruise to transport"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "HSL (tickets and journey planner)",
+      "VR (national trains)",
+      "Wolt (food delivery, a Helsinki startup)",
+      "Uber",
+      "Bolt"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Taksi Helsinki"
+    ],
+    "bikes_scooters": "HSL city bikes (yellow) run from spring to autumn with a day, week or season pass; Voi, Tier-Dott, Lime and Bolt e-scooters, with speed and night-time limits set by the city. Winter cycling is for locals with studded tyres.",
+    "night_transport": "Night buses run nightly; the metro and trams run later on Friday and Saturday nights. Taxis and Uber/Bolt fill the gaps."
+  },
+  "neighborhoods": [
+    {
+      "name": "Kallio",
+      "vibe": "Former working-class district, now the student and bar quarter: cheap pints, vintage shops, Kotiharju sauna and the Hakaniemi market",
+      "stay_here_if": "You want cheap nights out and a young crowd"
+    },
+    {
+      "name": "Punavuori and the Design District",
+      "vibe": "Boutiques, galleries, cafes and restaurants in Art Nouveau blocks south of the center",
+      "stay_here_if": "You want design shops and good food"
+    },
+    {
+      "name": "Kamppi",
+      "vibe": "Central transport hub with the bus terminal, Kamppi Chapel and many hotels and hostels",
+      "stay_here_if": "You want the most convenient base"
+    },
+    {
+      "name": "Kruununhaka and Katajanokka",
+      "vibe": "Quiet, elegant streets around Senate Square, the cathedrals and the harbour",
+      "stay_here_if": "You want calm and the sights on foot"
+    },
+    {
+      "name": "Töölö",
+      "vibe": "Residential area by the parks, the Temppeliaukio Rock Church and the Sibelius Monument",
+      "stay_here_if": "You want green space and a local feel"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Suomenlinna sea fortress",
+      "category": "history",
+      "why": "UNESCO-listed 18th-century fortress spread over islands at the harbour mouth, with walks, tunnels, a brewery and picnic spots",
+      "price_note": "Free to explore; the HSL ferry from Market Square is included in an AB ticket; museums on the islands paid",
+      "booking": "none"
+    },
+    {
+      "name": "Helsinki Cathedral and Senate Square",
+      "category": "landmark",
+      "why": "The white neoclassical cathedral above the city's grand square",
+      "price_note": "Free; the steps are the classic meeting point",
+      "booking": "none"
+    },
+    {
+      "name": "Oodi Central Library",
+      "category": "culture",
+      "why": "A wave-shaped library with 3D printers, sewing machines, music studios, gaming rooms and a top-floor reading deck",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "A warm free place to work or hang out in winter"
+    },
+    {
+      "name": "Temppeliaukio Rock Church",
+      "category": "landmark",
+      "why": "A church blasted out of bedrock with a copper dome and great acoustics",
+      "price_note": "Paid entry; closes for services and weddings",
+      "booking": "none"
+    },
+    {
+      "name": "Löyly or Allas Sea Pool",
+      "category": "experience",
+      "why": "Modern public saunas on the sea: sweat, then plunge into the Baltic (heated pools at Allas)",
+      "price_note": "Paid; Löyly recommends booking a slot; swimsuits required at both",
+      "booking": "recommended"
+    },
+    {
+      "name": "Kotiharju Sauna",
+      "category": "experience",
+      "why": "Helsinki's last traditional wood-fired public sauna, running since 1928 in Kallio, with separate men's and women's sections",
+      "price_note": "EUR 16 (EUR 13 for students); towel rental EUR 4; open Tuesday to Sunday from 2pm, closed Mondays",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.kotiharjunsauna.fi/en/"
+    },
+    {
+      "name": "Ateneum",
+      "category": "museum",
+      "why": "Finland's national gallery of classic art, from the Golden Age painters to Van Gogh",
+      "price_note": "Paid; reduced for students; free for under-18s",
+      "booking": "none"
+    },
+    {
+      "name": "Uspenski Cathedral",
+      "category": "landmark",
+      "why": "Red-brick Orthodox cathedral on a rock above the harbour, the largest in Western Europe",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Market Square and the Old Market Hall",
+      "category": "food",
+      "why": "Harbour-side stalls for fried vendace and salmon soup, and an 1889 market hall",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Seurasaari Open-Air Museum",
+      "category": "culture",
+      "why": "Old wooden farmhouses and churches on a forested island, with free trails all year",
+      "price_note": "Island free; buildings open in summer (paid)",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Suomenlinna on an AB transit ticket",
+    "Oodi library, with free studios, games and workspaces",
+    "Walk the Esplanadi park and the shoreline from Kaivopuisto to Hietaniemi beach",
+    "Sibelius Monument and the Töölö Bay loop",
+    "Kamppi Chapel of Silence, a wooden quiet space downtown",
+    "Swim at city beaches in summer or try free winter-swimming spots at some saunas' public piers (bring your own towel)",
+    "Many museums have a free evening once a month"
+  ],
+  "student_discounts": [
+    "Student prices at most museums and saunas with ISIC or a university card (Kotiharju EUR 13 instead of EUR 16)",
+    "University student restaurants (UniCafe) serve full lunches cheaply, with the lowest price for Finnish student-card holders",
+    "Helsinki Card for intensive sightseeing days",
+    "Weekday lounas (lunch buffet) deals all over the city"
+  ],
+  "hidden_gems": [
+    "Kotiharju Sauna and its pavement cool-down crowd in Kallio",
+    "Lonna island, a tiny former mine-clearing base with a sauna, next to Suomenlinna",
+    "Hakaniemi Market Hall for cheap lunches",
+    "Café Regatta, a red hut by the sea serving cinnamon buns, with a fire to grill sausages",
+    "Vallisaari island nature trails (summer ferry)",
+    "Teurastamo, a former slaughterhouse with food, bars and summer events"
+  ],
+  "day_trips": [
+    {
+      "name": "Tallinn, Estonia",
+      "minutes": 120,
+      "mode": "ferry (Tallink, Viking Line, Eckerö Line)",
+      "why": "Medieval walled old town; many students go for the day (bring ID or passport)"
+    },
+    {
+      "name": "Porvoo",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "Wooden riverside warehouses and cobbled lanes in Finland's second-oldest town"
+    },
+    {
+      "name": "Nuuksio National Park",
+      "minutes": 50,
+      "mode": "commuter train and bus",
+      "why": "Lakes, forest trails and wild camping, on the city's edge"
+    },
+    {
+      "name": "Turku",
+      "minutes": 120,
+      "mode": "VR train",
+      "why": "Finland's old capital: a castle, a cathedral and riverside bars"
+    },
+    {
+      "name": "Fiskars village",
+      "minutes": 90,
+      "mode": "train and bus",
+      "why": "Ironworks village turned design and craft hub"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "tallinn",
+    "stockholm",
+    "riga",
+    "copenhagen",
+    "vilnius",
+    "oslo"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Karjalanpiirakka (Karelian rye pies) with egg butter",
+      "Lohikeitto (creamy salmon soup)",
+      "Korvapuusti (cinnamon bun)",
+      "Fried vendace (muikku) at Market Square",
+      "Reindeer sautéed with mash and lingonberries",
+      "Salmiakki (salty liquorice), a love-it-or-hate-it test",
+      "Lonkero (gin long drink)"
+    ],
+    "cheap_eats": [
+      "Weekday lounas lunch buffets (about 10:30am-2pm)",
+      "UniCafe student restaurants",
+      "Market halls (Old Market Hall, Hakaniemi)",
+      "Grilli kiosks for late-night food",
+      "Supermarket deli counters"
+    ],
+    "coffee": [
+      "Kaffa Roastery",
+      "Johan & Nyström",
+      "Café Regatta (seaside hut)",
+      "Café Ekberg (bakery since 1852)"
+    ],
+    "markets": [
+      "Market Square (Kauppatori)",
+      "Old Market Hall (Vanha kauppahalli)",
+      "Hakaniemi Market Hall and square",
+      "Christmas market on Senate Square (December)"
+    ],
+    "typical_prices": {
+      "coffee": 4,
+      "beer": 8,
+      "cheap_meal": 13,
+      "sit_down_meal": 35,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Kallio",
+        "vibe": "Cheap pubs, karaoke bars and dives, the student default"
+      },
+      {
+        "name": "Kamppi and Annankatu",
+        "vibe": "Rock bars, live-music venues and late clubs"
+      },
+      {
+        "name": "Punavuori and Erottaja",
+        "vibe": "Cocktail bars and wine bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Tavastia",
+        "type": "rock club and concert venue",
+        "note": "Helsinki's legendary rock club on Urho Kekkosen katu in Kamppi; gigs listed into December 2026"
+      },
+      {
+        "name": "Bar Loose",
+        "type": "rock bar and club",
+        "note": "Two-floor rock bar on Annankatu with gigs and DJ nights; open Wednesday to Saturday, to 4:30am at weekends; 18+ early and for gigs, 20+ after 11pm"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; both listed events for late November and December 2026.",
+    "typical_hours": "Bars to 2am, many to 4am at weekends; clubs from about 10pm to 4am. Bars can serve until 4am by law, so nights run late.",
+    "dress_code_note": "Casual nearly everywhere. Door ages of 20 or higher are common after 11pm; bring your passport or ID.",
+    "student_nights": "Student unions (HYY, AYY) and student organisations run parties, sitsit (singing dinners) and appro pub crawls in overalls; ESN Helsinki and ESN Aalto run exchange-student events. Vappu (30 April-1 May) is the biggest student party of the year."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18 in bars and for drinks up to 22%; 20 for stronger drinks at Alko",
+    "public_drinking": "Allowed in parks if you are not disturbing others, which is why summer picnics with drinks are a Helsinki tradition; banned on public transport, in some squares and at marked spots. Supermarkets sell alcohol from 7am to 9pm only.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Lux Helsinki light art festival"
+    ],
+    "Apr": [
+      "Vappu eve (30 April): students cap the Havis Amanda statue and the city parties"
+    ],
+    "May": [
+      "Vappu Day (1 May): picnics in Kaivopuisto park"
+    ],
+    "Jun": [
+      "Helsinki Day (12 June), with free events",
+      "Midsummer (late June): the city empties to summer cottages"
+    ],
+    "Aug": [
+      "Flow Festival (music and arts, Suvilahti)",
+      "Helsinki Festival arts season (late August to early September)"
+    ],
+    "Sep": [
+      "Helsinki Design Week"
+    ],
+    "Oct": [
+      "Baltic Herring Market at Market Square"
+    ],
+    "Nov": [
+      "Slush startup conference (late November or early December)"
+    ],
+    "Dec": [
+      "Independence Day (6 December): student torch procession",
+      "Christmas market on Senate Square"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "shoulder": [
+      "Apr",
+      "Sep",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Around six hours of daylight in December, cold, icy pavements and slush; saunas and the Christmas market help"
+      },
+      {
+        "month": "Jul",
+        "why": "Many locals leave and some restaurants and student venues close for the summer holiday"
+      }
+    ],
+    "weather_summary": "Short, bright summers with almost endless daylight in June; long cold winters, often below freezing, with snow and sea ice some years."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      60
+    ],
+    "budget_hotel": [
+      90,
+      150
+    ],
+    "mid_hotel": [
+      150,
+      230
+    ],
+    "daily_budget": 85,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Helsinki as of this research.",
+      "verification": "verified",
+      "sources": [
+        "https://www.lifeinnorway.net/?p=86767",
+        "https://yle.fi/a/74-20234360"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "One of the safest capitals in Europe. Petty theft is uncommon; winter ice and late-night drunk crowds are the main hazards.",
+    "pickpocket_hotspots": [
+      "Helsinki Central Station and Railway Square",
+      "Kamppi shopping center and bus terminal",
+      "Ferry terminals and Tallinn ferries at busy times",
+      "Senate Square Christmas market"
+    ],
+    "scams": [
+      "Unofficial taxis outside some bars: use an app or a marked taxi",
+      "Riding without a valid ticket: inspectors charge a penalty fare",
+      "Bar card terminals suggesting a tip: optional in Finland"
+    ],
+    "areas_caution_night": [
+      "Around Railway Square and Kaisaniemi park late at night",
+      "Kallio's main streets at bar closing time on weekends"
+    ],
+    "emergency": "112 (non-emergency medical advice 116 117)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone accepted almost everywhere; cash is rarely needed.",
+    "tap_water": "Excellent and free in restaurants.",
+    "plug": "Type C/F",
+    "closures": "Alko closes on Sundays; many museums close on Mondays; the city shuts down for Midsummer and 24-26 December.",
+    "lgbtq": "Very friendly; Helsinki Pride in late June is the biggest in Finland.",
+    "accessibility": "Low-floor trams and buses and step-free metro; icy, snowy pavements make winter hard for wheelchair users."
+  },
+  "etiquette": [
+    "Silence is normal; Finns value personal space and won't chat at bus stops",
+    "In public saunas, shower before entering and follow the house rules on swimsuits",
+    "Stand on the right on escalators",
+    "Take off your shoes when visiting a home"
+  ],
+  "rules_and_fines_2026": [
+    "Riding HSL without a valid ticket brings a penalty fare from inspectors",
+    "Drinking alcohol is banned on public transport and at marked spots",
+    "Supermarkets may sell alcohol only from 7am to 9pm",
+    "Using cannabis or other drugs is a crime in Finland, usually punished with an income-based fine"
+  ],
+  "whats_new_2026": [
+    "Since 2 November 2026, HSL caps adult single tickets paid by contactless card at the day-ticket price within 24 hours",
+    "HSL fares rise by an average of 1.8% at the start of 2027 (AB single EUR 3.30 to EUR 3.35)",
+    "Finland is drafting an optional municipal tourist tax of 2-5% of the room price; collection could start from 2028 at the earliest"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "sauna",
+      "design",
+      "islands",
+      "nature",
+      "student-life",
+      "ferry-trips"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Pricey but cheaper than Copenhagen and Stockholm for food and drink. Pair with a Tallinn ferry day trip or an overnight ferry to Stockholm. Best May to August; boost Vappu (30 April-1 May) for students and December for the market; penalize November-February darkness."
+  },
+  "sources": [
+    {
+      "label": "Yle: HSL contactless cap and 2027 fares",
+      "url": "https://yle.fi/a/74-20253553",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Finavia: transport from Helsinki Airport",
+      "url": "https://www.finavia.fi/en/helguide/transportation",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "VR: get to the airport by train",
+      "url": "https://www.vr.fi/en/railway-stations-and-routes/get-to-the-airport-by-train",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Megan Starr: Helsinki Airport to the city (updated November 2026)",
+      "url": "https://www.meganstarr.com/?p=87882",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Kotiharjun Sauna",
+      "url": "https://www.kotiharjunsauna.fi/en/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Life in Norway: Nordic tourist taxes",
+      "url": "https://www.lifeinnorway.net/?p=86767",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Yle: tourist tax proposal",
+      "url": "https://yle.fi/a/74-20234360",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Tavastia program",
+      "url": "https://www.tavastiaklubi.fi/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bar Loose program",
+      "url": "https://www.barloose.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport train ABC price on hsl.fi (EUR 4.80 contactless seen only in a travel guide and a search listing; hsl.fi blocked automated reading)",
+      "Whether the EUR 3.30 AB single is the app or the contactless price",
+      "Bus 600 time and airport taxi fixed fares",
+      "Night bus, metro and tram late-night hours",
+      "City bike season and pass prices",
+      "Public-drinking rules and banned areas",
+      "Event dates"
+    ]
+  }
+}

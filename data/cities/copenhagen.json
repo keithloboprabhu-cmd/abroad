@@ -1,0 +1,663 @@
+{
+  "id": "copenhagen",
+  "name": "Copenhagen",
+  "country_code": "DK",
+  "region": "Northern Europe",
+  "lat": 55.6761,
+  "lng": 12.5683,
+  "timezone": "Europe/Copenhagen",
+  "currency": "DKK",
+  "languages": [
+    "Danish",
+    "English spoken almost universally"
+  ],
+  "tagline": "Harbour swims, bikes everywhere and New Nordic food in Scandinavia's friendliest capital; expensive, but the best things (cycling, parks, harbour baths) are free.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "DIS - Study Abroad in Scandinavia",
+      "University of Copenhagen",
+      "Copenhagen Business School (CBS)",
+      "Technical University of Denmark (DTU)",
+      "IT University of Copenhagen"
+    ],
+    "note": "DIS alone brings thousands of US students a year, making Copenhagen the biggest US study-abroad city in the Nordics; CBS and the University of Copenhagen run large exchange programs taught in English."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "CPH",
+        "name": "Copenhagen Airport (Kastrup)",
+        "km_to_center": 8
+      },
+      {
+        "iata": "MMX",
+        "name": "Malmö Airport, Sweden (a few budget routes; bus to Malmö, then the Øresund train)",
+        "km_to_center": 60
+      }
+    ],
+    "main_rail_stations": [
+      "København H (Copenhagen Central: trains to Malmö, Gothenburg, Stockholm, Hamburg and Aarhus)",
+      "Nørreport (busiest commuter hub, metro and S-trains)",
+      "Østerport (trains to Helsingør and Louisiana)"
+    ],
+    "intercity_bus": "FlixBus to Hamburg, Berlin, Oslo and Stockholm leaves from Ingerslevsgade, behind Copenhagen Central; overnight DFDS ferries sail to Oslo daily."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "CPH",
+      "mode": "metro",
+      "route": "M2 metro from Terminal 3",
+      "to": "Christianshavn, Kongens Nytorv and Nørreport",
+      "minutes": 15,
+      "price": 30,
+      "currency": "DKK",
+      "notes": "3-zone single ticket, valid 90 minutes on any metro, train or bus. The metro runs 24 hours a day: every 4-6 minutes by day, about every 8 minutes on Friday and Saturday nights and about every 20 minutes on other nights between 1am and 7am. Buy at the station machine or in the Rejsebillet app.",
+      "verification": "verified",
+      "sources": [
+        "https://m.dk/en/travel-with-the-metro/tickets/",
+        "https://m.dk/en/routes-and-timetables/vanloese-koebenhavns-lufthavn/",
+        "https://www.visitcopenhagen.com/copenhagen/planning/transportation/copenhagen-airport-to-city-center-all-your-options"
+      ]
+    },
+    {
+      "from_iata": "CPH",
+      "mode": "train",
+      "route": "DSB / Øresund regional train from Terminal 3, tracks 1 and 2",
+      "to": "København H (Copenhagen Central)",
+      "minutes": 15,
+      "price": 30,
+      "currency": "DKK",
+      "notes": "Same 3-zone ticket as the metro. Best for Vesterbro and onward trains; the same trains continue the other way to Malmö in Sweden.",
+      "verification": "verified",
+      "sources": [
+        "https://www.visitcopenhagen.com/copenhagen/planning/transportation/copenhagen-airport-to-city-center-all-your-options",
+        "https://m.dk/en/travel-with-the-metro/tickets/"
+      ]
+    },
+    {
+      "from_iata": "CPH",
+      "mode": "taxi",
+      "route": "Metered taxi from the Terminal 3 rank, or an app taxi",
+      "to": "City center",
+      "minutes": 20,
+      "price": null,
+      "currency": "DKK",
+      "notes": "Visit Copenhagen estimates about DKK 250-400 depending on traffic and company; tip is included and cards are accepted. There is no official flat fare. The metro is faster at rush hour.",
+      "verification": "verified",
+      "source": "https://www.visitcopenhagen.com/copenhagen/planning/transportation/copenhagen-airport-to-city-center-all-your-options"
+    },
+    {
+      "from_iata": "MMX",
+      "mode": "bus + train",
+      "route": "Flygbuss to Malmö Central, then the Øresund train across the bridge",
+      "to": "København H",
+      "minutes": 90,
+      "price": null,
+      "currency": "DKK",
+      "notes": "Only worth it for a much cheaper flight. Carry your passport: Sweden and Denmark have run border checks on this route.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The center is flat and compact, and the bike is king: half of locals cycle to work or school. A 24-hour driverless metro (four lines, including the City Circle M3), S-trains, buses and yellow harbour buses share one zone-based ticket. Most of central Copenhagen, the airport excepted, is within 2 zones.",
+    "tickets": [
+      {
+        "name": "Single ticket, 2 zones (valid 75 minutes)",
+        "price": 24,
+        "currency": "DKK",
+        "notes": "Covers most trips within the central city on metro, bus, S-train and harbour bus. Unchanged in the January 2026 fare adjustment, which raised only 4- to 6-zone singles.",
+        "verification": "verified",
+        "sources": [
+          "https://m.dk/en/travel-with-the-metro/tickets/",
+          "https://via.ritzau.dk/pressemeddelelse/14683721/nye-billetpriser-pa-bus-tog-letbane-og-metro-fra-januar?publisherId=13560535"
+        ]
+      },
+      {
+        "name": "Single ticket, 3 zones (valid 90 minutes; covers the airport)",
+        "price": 30,
+        "currency": "DKK",
+        "verification": "verified",
+        "source": "https://m.dk/en/travel-with-the-metro/tickets/"
+      },
+      {
+        "name": "City Pass, 24 hours (zones 1-4, including the airport)",
+        "price": 100,
+        "currency": "DKK",
+        "notes": "Unlimited travel for 24 hours; longer City Passes exist. Worth it from about four rides a day.",
+        "verification": "verified",
+        "source": "https://m.dk/en/travel-with-the-metro/tickets/"
+      }
+    ],
+    "passes": [
+      "Rejsekort app: check in and out on your phone; fares slightly below paper singles, with 20% off trips started outside rush hour (weekdays 11am-1pm and 6pm-7am, plus weekends)",
+      "Copenhagen Card (DISCOVER includes all public transport, airport included, plus 80-plus attractions; HOP does not include transport)",
+      "Commuter cards (pendlerkort) for a semester; the cheap youth card (Ungdomskort) is only for students enrolled in Danish education"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Rejsebillet (single tickets and City Pass; replaced the DOT Billetter app at the end of 2025)",
+      "Rejsekort (check-in/check-out travel card app)",
+      "Rejseplanen (official journey planner)",
+      "Donkey Republic (bike share)",
+      "Citymapper"
+    ],
+    "rideshare": [
+      "Uber (licensed taxis)",
+      "Bolt",
+      "Viggo",
+      "Taxa 4x35"
+    ],
+    "bikes_scooters": "Rent a bike for your stay (dozens of shops and hostels rent by the day or week, and semester rentals like Swapfiets exist) or use Donkey Republic bike share; Lime and Bolt run e-bikes and scooters with parking limits in the center. Bike lanes are wide and busy: keep right, signal stops, and use lights after dark.",
+    "night_transport": "The metro runs all night, every night (about every 8 minutes on Friday and Saturday nights, about every 20 minutes otherwise). Night buses (N-lines) cover areas off the metro."
+  },
+  "neighborhoods": [
+    {
+      "name": "Vesterbro",
+      "vibe": "Former red-light and meatpacking district turned bar and restaurant hub, with the Kødbyen (Meatpacking District) clubs and Istedgade's cafes",
+      "stay_here_if": "You want nightlife and the main hostels near Central Station"
+    },
+    {
+      "name": "Nørrebro",
+      "vibe": "Multicultural, young and cheap by Copenhagen standards; Jægersborggade and Elmegade shops, the Assistens Cemetery park and the Lakes",
+      "stay_here_if": "You want the local student scene and cheap kebabs and bars"
+    },
+    {
+      "name": "Indre By (old town)",
+      "vibe": "Cobbled lanes, Strøget shopping street, Nyhavn and the Latin Quarter around the old university",
+      "stay_here_if": "You have two nights and want everything on foot"
+    },
+    {
+      "name": "Christianshavn",
+      "vibe": "Canals, houseboats and 17th-century warehouses, next to Christiania and the Opera",
+      "stay_here_if": "You want a canal-side base one metro stop from the center"
+    },
+    {
+      "name": "Frederiksberg",
+      "vibe": "Leafy, separate municipality with gardens, the zoo and CBS's campus",
+      "stay_here_if": "You are at CBS or want a calmer residential feel"
+    },
+    {
+      "name": "Østerbro",
+      "vibe": "Quiet, well-off district by Fælledparken and the Little Mermaid",
+      "stay_here_if": "You want green space and a calmer base"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Tivoli Gardens",
+      "category": "experience",
+      "why": "The 1843 amusement park in the heart of the city, with old wooden rides, gardens and concerts; magical with lights at Halloween and Christmas",
+      "price_note": "Paid entry, rides extra or with a ride pass; open in seasons (summer, Halloween, and Christmas from mid-November to early January)",
+      "booking": "recommended",
+      "student_tip": "Friday summer evenings bring free open-air concerts with entry",
+      "verification": "verified",
+      "source": "https://www.tivoli.dk/en"
+    },
+    {
+      "name": "Nyhavn",
+      "category": "landmark",
+      "why": "The postcard canal of colored townhouses and old wooden ships; Hans Christian Andersen lived at three addresses here",
+      "price_note": "Free to walk; canal-side restaurants are overpriced, so take a drink to the quay instead (it is legal)",
+      "booking": "none"
+    },
+    {
+      "name": "Rosenborg Castle and the King's Garden",
+      "category": "history",
+      "why": "Renaissance castle holding the Danish crown jewels, set in the city's oldest park",
+      "price_note": "Castle paid, with student reductions; gardens free",
+      "booking": "recommended"
+    },
+    {
+      "name": "Ny Carlsberg Glyptotek",
+      "category": "museum",
+      "why": "Carlsberg's art museum: Roman and Egyptian sculpture, French Impressionists and a palm-filled winter garden",
+      "price_note": "DKK 150 (DKK 120 for students and under-27s; 10% less online); free for under-18s and free for everyone on the last Wednesday of each month; closed Mondays",
+      "booking": "none",
+      "student_tip": "Thursday opening runs to 9pm",
+      "verification": "verified",
+      "source": "https://glyptoteket.com/visit/"
+    },
+    {
+      "name": "Freetown Christiania",
+      "category": "neighborhood",
+      "why": "The self-governing commune founded in 1971 in an old naval base: handmade houses, lakeside paths, murals, cafes and music venues",
+      "price_note": "Free; residents ask visitors not to take photos around Pusher Street, and cannabis remains illegal there",
+      "booking": "none"
+    },
+    {
+      "name": "Christiansborg Palace and tower",
+      "category": "landmark",
+      "why": "Seat of the Danish parliament with royal reception rooms and ruins underneath; the tower has the highest free view in the city",
+      "price_note": "Tower free (timed entry may apply); royal rooms, ruins and stables paid",
+      "booking": "none"
+    },
+    {
+      "name": "National Museum of Denmark",
+      "category": "museum",
+      "why": "Vikings, Bronze Age finds and Danish history in one big central museum",
+      "price_note": "Paid; free for under-18s",
+      "booking": "none"
+    },
+    {
+      "name": "SMK - National Gallery of Denmark",
+      "category": "museum",
+      "why": "Danish Golden Age painting and European masters, with a big modern wing",
+      "price_note": "Paid; free for under-18s, reduced for under-27s",
+      "booking": "none"
+    },
+    {
+      "name": "Rundetaarn (Round Tower)",
+      "category": "viewpoint",
+      "why": "17th-century observatory with a spiral ramp instead of stairs and a rooftop view over the old town",
+      "price_note": "Paid, cheap",
+      "booking": "none"
+    },
+    {
+      "name": "Church of Our Saviour (Vor Frelsers Kirke)",
+      "category": "viewpoint",
+      "why": "Climb the outside spiral staircase of the corkscrew spire in Christianshavn",
+      "price_note": "Church free; spire paid and closed in bad weather",
+      "booking": "recommended"
+    },
+    {
+      "name": "Harbour baths (Islands Brygge, Fisketorvet, Kalvebod Bølge)",
+      "category": "outdoors",
+      "why": "The harbour water is clean enough to swim in; locals jump in all summer and some brave it year-round",
+      "price_note": "Free; lifeguards in summer",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Swim at the free harbour baths in summer, or sauna-and-dip spots on the harbour in winter (paid, but cheaper than elsewhere)",
+    "Glyptotek is free on the last Wednesday of the month",
+    "Walk or bike around the Lakes (Søerne) and through Assistens Cemetery, where Hans Christian Andersen and Kierkegaard are buried",
+    "The view from the Christiansborg tower",
+    "Ski slope, hiking trail and climbing wall on the roof of the CopenHill waste-to-energy plant (rooftop walk free)",
+    "Picnic beer on the Nyhavn quay instead of a terrace table",
+    "Superkilen park in Nørrebro and the street art around it"
+  ],
+  "student_discounts": [
+    "Under-27 and student prices at most museums (Glyptotek DKK 120 instead of DKK 150)",
+    "Many museums free for under-18s",
+    "Copenhagen Card can pay off if you plan three or more paid sights a day",
+    "Students enrolled at DIS or a Danish university can buy cheaper commuter or youth transport cards"
+  ],
+  "hidden_gems": [
+    "Superkilen, an urban park filled with objects from 60 countries",
+    "Jægersborggade, a short Nørrebro street of tiny bakeries, coffee and ceramics shops",
+    "The Cisterns, an underground former reservoir used as an art space in Frederiksberg",
+    "Grundtvig's Church, an expressionist brick cathedral in the northwest",
+    "Refshaleøen, the old shipyard island with street food, a beach bar and harbour views",
+    "Bakken in Klampenborg, the world's oldest amusement park, next to deer park Dyrehaven"
+  ],
+  "day_trips": [
+    {
+      "name": "Malmö, Sweden",
+      "minutes": 35,
+      "mode": "Øresund train over the bridge",
+      "why": "Turning Torso, old town squares and falafel; bring your passport"
+    },
+    {
+      "name": "Louisiana Museum of Modern Art (Humlebæk)",
+      "minutes": 40,
+      "mode": "regional train toward Helsingør",
+      "why": "World-class modern art in a seaside sculpture park"
+    },
+    {
+      "name": "Helsingør and Kronborg Castle",
+      "minutes": 50,
+      "mode": "regional train",
+      "why": "Hamlet's castle, guarding the strait opposite Sweden"
+    },
+    {
+      "name": "Roskilde",
+      "minutes": 25,
+      "mode": "regional train",
+      "why": "Viking Ship Museum, the royal cathedral and the big summer festival"
+    },
+    {
+      "name": "Frederiksborg Castle (Hillerød)",
+      "minutes": 45,
+      "mode": "S-train",
+      "why": "A Dutch Renaissance castle on three islands in a lake"
+    },
+    {
+      "name": "Dyrehaven and Bakken (Klampenborg)",
+      "minutes": 25,
+      "mode": "S-train",
+      "why": "Deer park, beach at Bellevue and an old-school amusement park"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "stockholm",
+    "oslo",
+    "hamburg",
+    "berlin",
+    "amsterdam",
+    "helsinki",
+    "bergen"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Smørrebrød (open rye sandwiches) at lunch",
+      "A cinnamon or cardamom bun from a good bakery",
+      "Hot dog (pølse) from a pølsevogn sausage stand",
+      "Wienerbrød (Danish pastry; locals don't call it 'Danish')",
+      "Flæskesteg (roast pork with crackling), often in a sandwich",
+      "A Carlsberg or a craft beer from Mikkeller or Warpigs",
+      "Æbleskiver with glühwein (gløgg) in December"
+    ],
+    "cheap_eats": [
+      "Street-food halls: Reffen on Refshaleøen, Broens Gadekøkken and the Tivoli Food Hall",
+      "Pølsevogne (sausage stands) all over the center",
+      "Kebab and shawarma on Nørrebrogade",
+      "Supermarket smørrebrød and bakery lunches",
+      "University canteens and DIS student deals"
+    ],
+    "coffee": [
+      "The Coffee Collective (local specialty roaster)",
+      "Prolog Coffee Bar in Kødbyen",
+      "Andersen & Maillard bakery-cafes",
+      "Original Coffee"
+    ],
+    "markets": [
+      "Torvehallerne (glass food halls at Nørreport)",
+      "Reffen street food (spring to autumn)",
+      "Weekend flea markets at Ravnsborggade and Frederiksberg Rådhus (summer)",
+      "Christmas markets at Tivoli, Nyhavn and Kongens Nytorv (mid-November to late December)"
+    ],
+    "typical_prices": {
+      "coffee": 45,
+      "beer": 60,
+      "cheap_meal": 110,
+      "sit_down_meal": 300,
+      "currency": "DKK",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Kødbyen (Meatpacking District), Vesterbro",
+        "vibe": "Bars and clubs in white-tiled former butcher halls; the main late-night hub"
+      },
+      {
+        "name": "Nørrebro (Blågårdsgade, Elmegade, Ravnsborggade)",
+        "vibe": "Cheap dive bars, cocktail bars and students"
+      },
+      {
+        "name": "Indre By and the Latin Quarter",
+        "vibe": "Cellar bars and student pubs near the old university; Gothersgade clubs"
+      },
+      {
+        "name": "Istedgade and Enghave Plads",
+        "vibe": "Neighbourhood bars and VEGA's concerts"
+      }
+    ],
+    "venues": [
+      {
+        "name": "VEGA",
+        "type": "concert venue and club",
+        "note": "Copenhagen's leading live-music house in a former workers' union building on Enghavevej, Vesterbro, with Store VEGA, Lille VEGA and Ideal Bar; listing shows through December 2026"
+      },
+      {
+        "name": "Culture Box",
+        "type": "electronic music club",
+        "note": "Long-running techno and house club on Kronprinsessegade by Kongens Have; nights run from 10pm to 6-8am, with events listed into January 2027"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; both showed upcoming events in November 2026.",
+    "typical_hours": "Bars to 2am or later, many to 5am at weekends; clubs from about midnight to 5am or later. Danes pre-drink at home, so bars fill late.",
+    "dress_code_note": "Casual and stylish: dark jeans, clean sneakers and a good jacket fit almost anywhere. A few Gothersgade clubs are dressier. Clubs often set a door age of 20 or older; bring your passport or ID.",
+    "student_nights": "Friday bars (fredagsbar) at university faculties and CBS are the cheapest drinks in town and open to exchange students; DIS and ESN Copenhagen run socials through the semester."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Christiania's former open market on Pusher Street has been shut down: residents tore up the street in 2024 and ask visitors not to buy there. Sales there are illegal and dealers are tied to organised crime; buying or possessing cannabis carries a fine like anywhere else in Denmark.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Denmark",
+      "https://www.irishtimes.com/world/europe/2025/10/16/inside-copenhagens-christiania-commune-please-dont-buy-your-weed-here-any-more"
+    ]
+  },
+  "alcohol_rules": {
+    "drinking_age": "18 in bars and for anything over 6% in shops; 16 for shop beer up to 6%",
+    "public_drinking": "Legal in parks, on the harbour front and at Nyhavn, and very common; noisy drunkenness is fined, and some spots have local bans posted on signs.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "CPH:DOX documentary film festival"
+    ],
+    "Jun": [
+      "Distortion street-party festival in Nørrebro and Vesterbro (early June)",
+      "Sankt Hans bonfires on the beaches and lakes (23 June)",
+      "Roskilde Festival (late June to early July, 25 minutes by train)"
+    ],
+    "Jul": [
+      "Copenhagen Jazz Festival, with hundreds of concerts, many free"
+    ],
+    "Aug": [
+      "Copenhagen Pride",
+      "Copenhagen Cooking food festival",
+      "Kulturhavn harbour festival"
+    ],
+    "Oct": [
+      "Kulturnatten (Culture Night): museums and institutions open late one Friday",
+      "Halloween at Tivoli"
+    ],
+    "Nov": [
+      "J-Dag: the Christmas beer release (first Friday of November)",
+      "Christmas season opens at Tivoli in mid-November"
+    ],
+    "Dec": [
+      "Christmas markets and Tivoli's lights",
+      "New Year's Eve fireworks across the city (private fireworks everywhere)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "shoulder": [
+      "Apr",
+      "Sep",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Dark by about 4pm in midwinter, damp and windy; December's markets and hygge make up for it, January and February are grim"
+      },
+      {
+        "month": "Jul",
+        "why": "Peak tourist and cruise season, with the highest hotel prices; many locals are away on holiday"
+      }
+    ],
+    "weather_summary": "Mild, breezy maritime climate: cool summers with very long days (sunset after 10pm in June), grey dark winters around freezing, rain spread through the year."
+  },
+  "costs": {
+    "hostel_bed": [
+      200,
+      450
+    ],
+    "budget_hotel": [
+      700,
+      1200
+    ],
+    "mid_hotel": [
+      1200,
+      2000
+    ],
+    "daily_budget": 750,
+    "currency": "DKK",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Copenhagen as of this research.",
+      "verification": "verified",
+      "sources": [
+        "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/oktober/sund-fornuft-at-turismeskat-er-taget-af-bordet/",
+        "https://www.lifeinnorway.net/?p=86767"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe. The main risks are bike theft, pickpockets in crowds and, for visitors, bike crashes with fast local cyclists.",
+    "pickpocket_hotspots": [
+      "Copenhagen Central Station and the airport train",
+      "Strøget and Nyhavn",
+      "Tivoli and the Christmas markets",
+      "Nightclubs and Kødbyen bars (phones and wallets)"
+    ],
+    "scams": [
+      "Overpriced drinks and food on the Nyhavn quayside: check menus first",
+      "Street dealers around Christiania selling fake or adulterated drugs; buying is illegal anyway",
+      "Bike theft: always lock your bike, even for a minute"
+    ],
+    "areas_caution_night": [
+      "Around Christiania's Pusher Street, where the drug trade has been tied to gang violence; avoid lingering at night",
+      "Istedgade near Central Station late at night"
+    ],
+    "emergency": "112 (police non-emergency 114; medical helpline 1813)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card or phone everywhere, even for a coffee or a hot dog; you may never need cash.",
+    "tap_water": "Excellent; refill at free public fountains.",
+    "plug": "Type C/F/K",
+    "closures": "Shops open on Sundays but close early; many museums close on Mondays. Tivoli opens only in its seasons. Almost everything closes on 24-26 December.",
+    "lgbtq": "Very friendly; Denmark was the first country to recognise same-sex partnerships (1989), and Copenhagen Pride in August is big.",
+    "accessibility": "Flat city; all metro stations have lifts and most buses are low-floor. Cobbled old-town lanes and older buildings can be hard."
+  },
+  "etiquette": [
+    "Never walk in the bike lanes, and stand right on escalators",
+    "Wait for the green man even on empty streets; Danes do",
+    "Say 'tak' (thanks) often; small talk with strangers is rare, so don't take reserve as rudeness",
+    "Take off your shoes when visiting a Danish home"
+  ],
+  "rules_and_fines_2026": [
+    "Cyclists must use a white front light and a red rear light after dark and may not turn left directly at junctions; police fine offenders",
+    "Bikes are not allowed on the metro or at Nørreport S-train station in weekday rush hours (7-9am and 3:30-5:30pm)",
+    "Riding without a valid ticket brings an on-the-spot penalty fare from inspectors",
+    "Buying or possessing cannabis in Christiania is illegal and fined like anywhere else in Denmark"
+  ],
+  "whats_new_2026": [
+    "Public transport fares adjusted on 18 January 2026: 4- to 6-zone singles rose by DKK 2, while 2- and 3-zone singles (DKK 24 and DKK 30) stayed the same",
+    "The Rejsebillet app replaced the DOT Billetter app for single tickets",
+    "A planned DKK 20 per-night tourist tax for Copenhagen and Aarhus was left out of the 2027 finance bill in October 2026",
+    "Uber is back (since 2025) as a booking app for licensed Dantaxi cabs"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "design",
+      "food",
+      "cycling",
+      "harbour-swimming",
+      "nightlife",
+      "christmas-markets"
+    ],
+    "budget_tier": 5,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "As expensive as Amsterdam or London; free harbour swims, parks and cycling soften it. Best May to August; boost December for Tivoli and the markets, penalize January-February darkness. Easy day trips to Malmö, Louisiana and Kronborg; overnight ferry to Oslo and fast trains to Hamburg and Stockholm."
+  },
+  "sources": [
+    {
+      "label": "Copenhagen Metro: tickets and prices",
+      "url": "https://m.dk/en/travel-with-the-metro/tickets/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Copenhagen Metro: M2 airport line timetable",
+      "url": "https://m.dk/en/routes-and-timetables/vanloese-koebenhavns-lufthavn/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Copenhagen: airport to city center",
+      "url": "https://www.visitcopenhagen.com/copenhagen/planning/transportation/copenhagen-airport-to-city-center-all-your-options",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "DOT press release: fares from 18 January 2026",
+      "url": "https://via.ritzau.dk/pressemeddelelse/14683721/nye-billetpriser-pa-bus-tog-letbane-og-metro-fra-januar?publisherId=13560535",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "City of Copenhagen: cycling rules",
+      "url": "https://international.kk.dk/artikel/cycling-copenhagen",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Ny Carlsberg Glyptotek: visit",
+      "url": "https://glyptoteket.com/visit/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Tivoli Gardens",
+      "url": "https://www.tivoli.dk/en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dansk Erhverv: tourist tax dropped from the 2027 finance bill",
+      "url": "https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/oktober/sund-fornuft-at-turismeskat-er-taget-af-bordet/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Life in Norway: Nordic tourist taxes",
+      "url": "https://www.lifeinnorway.net/?p=86767",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wikipedia: Cannabis in Denmark",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_Denmark",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Irish Times: Christiania asks visitors not to buy cannabis",
+      "url": "https://www.irishtimes.com/world/europe/2025/10/16/inside-copenhagens-christiania-commune-please-dont-buy-your-weed-here-any-more",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Uber newsroom: Dantaxi acquisition",
+      "url": "https://www.uber.com/en-DK/newsroom/dantaxi",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "VEGA program",
+      "url": "https://vega.dk/en",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Culture Box program",
+      "url": "https://www.culture-box.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Malmö Airport bus and train transfer price and time",
+      "Fare changes due on 17 January 2027 (an average rise of about 0.7% was reported; new zone prices not seen)",
+      "Whether bank cards can be tapped directly on Copenhagen transit (marked false)",
+      "Bolt and Viggo availability in Copenhagen",
+      "Alcohol purchase ages (6% shop threshold) and local public-drinking bans",
+      "Fare-evasion penalty and cycling fine amounts",
+      "Event dates",
+      "Venue list"
+    ]
+  }
+}

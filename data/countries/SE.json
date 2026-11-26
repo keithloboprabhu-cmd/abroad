@@ -1,0 +1,60 @@
+{
+  "code": "SE",
+  "name": "Sweden",
+  "schengen": true,
+  "eu": true,
+  "currency": "SEK (Swedish krona; the euro is not used)",
+  "languages": [
+    "Swedish",
+    "English spoken almost universally",
+    "Finnish, Sámi and Meänkieli are official minority languages"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply.",
+    "verification": "knowledge"
+  },
+  "entry_notes_unverified": "From background knowledge, not confirmed on an official page during this research (migrationsverket.se and travel.state.gov could not be read): the EU Entry/Exit System registers your fingerprints and photo on your first Schengen entry (see the Schengen notes in data/countries.json), and Sweden has run temporary internal border checks in recent years, so carry your passport on the Øresund trains and bridges between Copenhagen and Malmö and on ferries. Semester students staying more than 90 days need a Swedish residence permit for studies before arrival. Re-check before launch.",
+  "drinking_age": "18 to be served in bars, clubs and restaurants; 20 to buy at Systembolaget, the state liquor shops, which are the only shops selling anything stronger than 3.5%. Supermarkets sell only light beer and cider (up to 3.5%) to over-18s. Many clubs set a door age of 20 to 25. (Background knowledge.)",
+  "cannabis": {
+    "status": "illegal",
+    "summary": "Sweden has some of the strictest drug laws in Europe. Using cannabis is itself a crime, not just possessing or selling it: police can require a urine or blood test from anyone they suspect of recent use, and a positive test alone can lead to a conviction. A minor drug offence brings a fine (set according to income) or up to six months in prison; larger amounts mean prison. There is zero tolerance for driving with any trace of an illegal drug. Cannabis legal in other countries gives no defence, and THCA products were banned in July 2026. A drug record can affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Sweden",
+      "https://www.nordicalcohol.org/sweden-cannabis"
+    ]
+  },
+  "cannabis_note": "The penalty tiers come from the Nordic Alcohol and Drug Policy Network page, whose sources date mainly from 2017-2019; the THCA ban date comes from Wikipedia. Official Swedish government and customs pages blocked automated reading.",
+  "emergency": {
+    "general": "112",
+    "police_non_emergency": "114 14",
+    "healthcare_advice": "1177"
+  },
+  "plugs": "Type C/F, 230V",
+  "tipping": "Not expected; service is included. Rounding up or about 5-10% for good table service at dinner is common but optional. Card terminals often ask whether you want to add a tip: choosing 0 is normal.",
+  "tap_water": "Safe and excellent; free tap water is normal in restaurants and cafes.",
+  "payments": "Among the most cashless countries in the world. Many cafes, shops, museums and all city buses refuse cash ('Vi tar inte kontanter'); pay by card or phone everywhere. Swedes use Swish, which needs a Swedish bank account and personal number, so visitors cannot use it. You may never need Swedish cash.",
+  "rideshare_apps": [
+    "Uber",
+    "Bolt",
+    "Taxi Stockholm",
+    "Cabonline (Taxi Kurir)"
+  ],
+  "rideshare_note": "Uber and Bolt work in Stockholm, Gothenburg and Malmö with licensed drivers. Taxi prices are not regulated in Sweden: every car must show its comparison price on a yellow sticker in the rear window, so check it before getting into a street taxi. (Background knowledge.)",
+  "transit_note": "Every region runs its own transit: SL in Stockholm, Västtrafik in Gothenburg, Skånetrafiken in Malmö. Most take contactless bank cards or sell tickets in an app; none sell tickets for cash on board.",
+  "alcohol_sales": "Strong alcohol is sold only at Systembolaget, which closes early on Saturdays and all day on Sundays and holidays; plan ahead. Drinking in public is allowed by national law, but Stockholm and other cities ban it in many central parks, squares and on public transport, marked by signs. Bar drinks are expensive. (Background knowledge.)",
+  "accommodation_levy": "Sweden has no overnight tourist tax as of November 2026; municipalities have no legal power to charge one. Motions in the Riksdag (2025/26 and 2026/27) asking for a local tourist fee have not become law.",
+  "accommodation_levy_sources": [
+    "https://data.riksdagen.se/dokument/HD021245.html",
+    "https://www.foretagarna.se/nyheter/riks/2025/augusti/turistskatt-ar-svarare-an-det-later/"
+  ],
+  "cultural_closures": "Shops and museums are open on Sundays in cities. Midsummer Eve (a Friday in late June) and 24 December are the big closures: much of Stockholm empties out. Many museums close on Mondays outside summer. Lunch ('dagens lunch') is served about 11am to 2pm.",
+  "sim": "EU roaming rules apply, so an EU eSIM or SIM works across Schengen trips. Local prepaid SIMs (Comviq, Telia, Tele2, Hallon, Lycamobile) are cheap for a semester.",
+  "driving_side": "right",
+  "student_cards": "Many state museums in Stockholm are free for under-19s or free altogether; student prices exist at most paid sights with ISIC or a university card. SL's reduced fares apply to under-20s and to students enrolled in Sweden with a Mecenat or student-union card, not to visiting students on a foreign card.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "travel_advisory_note": "Not required for an EU country. For reference, the State Department lists Sweden at Level 2: Exercise Increased Caution, because of terrorism (published 17 May 2026; read from its advisory data feed on 2026-11-26).",
+  "verification": "knowledge"
+}

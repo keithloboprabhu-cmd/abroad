@@ -1,0 +1,59 @@
+{
+  "code": "FI",
+  "name": "Finland",
+  "schengen": true,
+  "eu": true,
+  "currency": "EUR",
+  "languages": [
+    "Finnish",
+    "Swedish (official; street signs in Helsinki are bilingual)",
+    "English spoken almost universally"
+  ],
+  "entry_us_citizens": {
+    "summary": "Schengen rules apply. Finland's land border with Russia is closed to all crossings, so overland trips to St Petersburg are not possible; travel to Russia is not advised.",
+    "verification": "knowledge"
+  },
+  "entry_notes_unverified": "From background knowledge, not confirmed on an official page during this research (migri.fi, raja.fi and travel.state.gov could not be read): the EU Entry/Exit System registers your fingerprints and photo on your first Schengen entry (see the Schengen notes in data/countries.json); the Helsinki-Tallinn ferries run inside Schengen with no passport control, though you must carry ID. The Russian land border has been closed since late 2023. Semester students staying more than 90 days need a Finnish residence permit for studies before arrival. Re-check before launch.",
+  "drinking_age": "18 to be served in bars and to buy drinks of up to 22% alcohol (beer, cider, wine and long drinks; supermarkets sell fermented drinks of up to 8% and mixed drinks of up to 5.5%); 20 to buy anything over 22% at Alko, the state liquor shops. Many clubs set a door age of 20 to 24. (Background knowledge, except the 8% supermarket limit, which took effect in June 2024.)",
+  "drinking_age_source": "https://cm.twobirds.com/en/insights/2024/finland/the-finnish-retail-alcohol-market-is-being-liberalised",
+  "cannabis": {
+    "status": "illegal",
+    "summary": "Cannabis is illegal, and since 1972 using it is a crime as well as possessing it. Personal-use cases (roughly up to 10 g of hashish or 15 g of marijuana) are usually settled by police with a summary fine of 10-20 day-fines, scaled to income; bigger amounts or any sign of selling go to court with harsher penalties. Medical use is tightly limited to prescribed products. Driving with any trace of an illegal drug is an offence. A drug record can affect future visas.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Finland"
+    ]
+  },
+  "cannabis_note": "Wikipedia flags its Finland article as needing an update; the personal-use thresholds and day-fine range are from that page and were not confirmed on a Finnish government page (poliisi.fi and finlex.fi were not opened).",
+  "emergency": {
+    "general": "112",
+    "medical_helpline": "116 117 (non-emergency medical advice)"
+  },
+  "plugs": "Type C/F, 230V",
+  "tipping": "Not expected; service is included. Rounding up or a small tip for great service is appreciated but rare. Taxis: no tip needed.",
+  "tap_water": "Safe and among the cleanest in the world; free in restaurants.",
+  "payments": "Cards and phone wallets are accepted almost everywhere, including market stalls and saunas; cash (EUR) is legal tender and still taken in most places but rarely needed. Finnish MobilePay needs a Nordic bank account.",
+  "rideshare_apps": [
+    "Uber",
+    "Bolt",
+    "Taksi Helsinki",
+    "Valopilkku (09 taxi)"
+  ],
+  "rideshare_note": "Finland deregulated taxis in 2018, so Uber and Bolt run normally in Helsinki and other cities alongside traditional taxi apps; fares are set by each company, so compare in the app. (Background knowledge.)",
+  "transit_note": "Each city runs its own transit: HSL in the Helsinki region, Föli in Turku, Nysse in Tampere. HSL tickets work on metro, trams, buses, commuter trains and the Suomenlinna ferry.",
+  "alcohol_sales": "Alko shops close on Sundays and early on Saturdays; supermarkets stop selling alcohol at 9pm (they may sell from 7am). Drinking in public parks is allowed by national law if you are not disturbing others, which is why Helsinki's parks fill with picnics in summer; it is banned on public transport and in some marked areas. (Background knowledge.)",
+  "accommodation_levy": "No overnight tourist tax is in force anywhere in Finland as of November 2026. The Ministry of Finance is drafting a law that would let municipalities choose to charge 2-5% of the accommodation price; the earliest any municipality could collect it is the start of 2028.",
+  "accommodation_levy_sources": [
+    "https://www.lifeinnorway.net/?p=86767",
+    "https://yle.fi/a/74-20234360"
+  ],
+  "cultural_closures": "Shops open on Sundays in cities. Midsummer (late June) and Christmas Eve to Boxing Day close almost everything; Helsinki empties at Midsummer as locals head to summer cottages. Many museums close on Mondays. Lunch is early (11am to 1pm) and the cheap 'lounas' buffet is the main meal deal.",
+  "sim": "EU roaming rules apply, so an EU eSIM or SIM works across Schengen trips. Local prepaid SIMs from Elisa, DNA or Telia include large or unlimited data cheaply.",
+  "driving_side": "right",
+  "student_cards": "HSL student discounts need a Finnish student card or HSL student status, so short-term visitors pay adult fares. Most museums give student and under-26 reductions with ISIC or a university card, and many have a free evening or free day once a month.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "travel_advisory_note": "Not required for an EU country. For reference, the State Department lists Finland at Level 1: Exercise Normal Precautions (published 12 March 2026; read from its advisory data feed on 2026-11-26).",
+  "verification": "knowledge"
+}
