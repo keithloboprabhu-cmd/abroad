@@ -69,6 +69,7 @@ export const TouristTaxRule = z.discriminatedUnion("type", [
     starts_on,
     amount: z.number().nonnegative(),
     max_nights: z.number().int().positive().optional(),
+    by_accommodation_type: accommodationRates.optional(),
   }),
   z.object({
     type: z.literal("percent_of_room"),

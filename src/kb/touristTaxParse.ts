@@ -115,6 +115,15 @@ function parseRule(summary: string): ParsedTax {
   const keys = Object.keys(rates);
   if (keys.length === 0 && !flat) return { kind: "unparsed" };
 
+  // "Per room per night (not per person): 1-star EUR 2, 3-star EUR 5 ..." is a grid charged by the room.
+  if (/^per (?:occupied )?(?:room|unit) per night/i.test(text) && keys.length) {
+    return {
+      kind: "rule",
+      currency,
+      rule: { type: "per_room_night", amount: rates.hostel ?? Math.min(...Object.values(rates)), ...(nights ? { max_nights: nights } : {}), by_accommodation_type: rates },
+    };
+  }
+
   // The base rate is what a student most likely pays: a hostel, else the lowest listed.
   const amount = flat && keys.length === 0 ? Number(flat[2]) : (rates.hostel ?? Math.min(...Object.values(rates)));
   return {

@@ -98,3 +98,11 @@ describe("a charge per room, not per person", () => {
     expect(parseTouristTax("GBP 2 per room per night.")).toMatchObject({ kind: "rule", currency: "GBP", rule: { type: "per_room_night", amount: 2 } });
   });
 });
+
+describe("a grid charged by the room (Greece)", () => {
+  it("keeps the star rates and charges them per room", () => {
+    const rule = ruleOf("athens");
+    expect(rule).toMatchObject({ type: "per_room_night", amount: 2, by_accommodation_type: { hotel_3: 5, rental: 8 } });
+    expect(touristTax(rule, { nights: 2, people: 3, nightlyRate: 30, accommodationType: "rental" })).toBe(16);
+  });
+});

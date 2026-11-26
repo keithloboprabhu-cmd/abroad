@@ -86,6 +86,7 @@ patterns. Use the three-letter currency code before the amount.
 | Flat per person | `EUR 4 per person per night (guests over 13).` |
 | By kind of stay | `Per person per night: hostels EUR 4, 1-star EUR 3.50, 3-star EUR 6; short-term rentals EUR 6. Charged for up to 7 consecutive nights.` |
 | Per room or unit | `GBP 2 per night per occupied room or apartment.` |
+| Per room, by kind of stay | `Per room per night (not per person): 1-star and 2-star EUR 2, 3-star EUR 5; short-term rentals EUR 8.` |
 | Percentage | `7.5% of the net room price for all paid overnight stays.` |
 | Percentage, night cap | `5% of the accommodation cost, capped at 5 consecutive nights.` |
 | Percentage, money cap | `5% of the room price, capped at EUR 10 per night.` |
