@@ -1,0 +1,576 @@
+{
+  "id": "san-sebastian",
+  "name": "San Sebastián",
+  "country_code": "ES",
+  "region": "Southern Europe",
+  "lat": 43.3183,
+  "lng": -1.9812,
+  "timezone": "Europe/Madrid",
+  "currency": "EUR",
+  "languages": [
+    "Spanish",
+    "Basque"
+  ],
+  "tagline": "A shell-shaped city beach, surf at Zurriola and the most famous pintxo bars on earth, 20 minutes from France.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of the Basque Country (UPV/EHU), Gipuzkoa campus",
+      "University of Navarra (Tecnun) and Mondragon University's Basque Culinary Center",
+      "USAC, CIEE and API programs"
+    ],
+    "note": "Popular with US students for Spanish immersion in a compact, very safe beach city; costs are high for Spain."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "EAS",
+        "name": "San Sebastián (Hondarribia)",
+        "km_to_center": 20
+      },
+      {
+        "iata": "BIO",
+        "name": "Bilbao (more routes and budget flights)",
+        "km_to_center": 100
+      },
+      {
+        "iata": "BIQ",
+        "name": "Biarritz, France (budget flights)",
+        "km_to_center": 45
+      }
+    ],
+    "main_rail_stations": [
+      "Donostia-San Sebastián (Renfe, long distance to Madrid and Barcelona)",
+      "Euskotren 'Topo' stations at Amara and Easo (to Irun/Hendaye on the French border, and to Bilbao)"
+    ],
+    "intercity_bus": "Donostia bus station by the Renfe station: PESA to Bilbao and its airport, Alsa to Madrid and Pamplona, FlixBus and BlaBlaCar Bus to France"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "EAS",
+      "mode": "bus",
+      "route": "Lurraldebus E21 (also E20; direct E30 in June-September)",
+      "to": "Plaza Gipuzkoa",
+      "minutes": 30,
+      "price": 2.9,
+      "currency": "EUR",
+      "notes": "Fares depend on zones crossed; the direct E30 line only runs June to September.",
+      "verification": "verified",
+      "source": "https://www.spain.info/en/aeroplane/san-sebastian-airport"
+    },
+    {
+      "from_iata": "EAS",
+      "mode": "taxi",
+      "route": "Taxi rank at arrivals",
+      "to": "City center",
+      "minutes": 20,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The tourism board gives about EUR 30-33 depending on time of day.",
+      "verification": "verified",
+      "source": "https://www.spain.info/en/aeroplane/san-sebastian-airport"
+    },
+    {
+      "from_iata": "BIO",
+      "mode": "bus",
+      "route": "PESA coach from Bilbao airport",
+      "to": "Donostia bus station",
+      "minutes": 80,
+      "price": 17,
+      "currency": "EUR",
+      "notes": "About hourly from early morning to late evening; confirm the fare with PESA.",
+      "verification": "verified",
+      "source": "https://www.nomadotravel.app/es/guides/bilbao-airport-guide"
+    },
+    {
+      "from_iata": "BIQ",
+      "mode": "bus or train",
+      "route": "Bus or taxi to Hendaye, then Euskotren 'Topo'",
+      "to": "Amara / Easo",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Some coach companies also run direct Biarritz-San Sebastián services; worth it for cheap flights.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Flat and compact between the bay, the old town and Gros; you can walk almost everywhere. Dbus city buses cover the hills and outer districts, and Euskotren runs to Pasaia, Irun and the French border.",
+    "tickets": [
+      {
+        "name": "Dbus single (cash or contactless, daytime)",
+        "price": 1.95,
+        "currency": "EUR",
+        "notes": "Night fare EUR 2.65. With a Mugi or Barik card a daytime trip is EUR 0.59-0.78. Cash tickets give no free transfer.",
+        "verification": "verified",
+        "source": "https://dbus.eus/en/travelling-by-dbus/fares-and-prices/"
+      },
+      {
+        "name": "Euskotren single (Gipuzkoa zone 1)",
+        "price": 1.95,
+        "currency": "EUR",
+        "notes": "2026 fare; much cheaper with a Mugi card.",
+        "verification": "verified",
+        "source": "https://www.euskadi.eus/bopv2/datos/2026/04/2601569a.pdf"
+      }
+    ],
+    "passes": [
+      "Mugi card: Gipuzkoa's rechargeable card for Dbus, Lurraldebus and Euskotren at much lower fares",
+      "San Sebastián Card (6 or 12 journeys plus museum discounts), sold at tourist offices"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Dbus",
+      "Lurraldebus",
+      "Euskotren",
+      "Moovit"
+    ],
+    "rideshare": [
+      "Taxis by rank or phone",
+      "Uber (limited)"
+    ],
+    "bikes_scooters": "Extensive flat bike lanes along the bay and river; dBizi municipal bike share and many rental shops.",
+    "night_transport": "Dbus night lines run on weekend nights at the EUR 2.65 night fare; the center is small enough to walk home."
+  },
+  "neighborhoods": [
+    {
+      "name": "Parte Vieja (Old Town)",
+      "vibe": "Pintxo bars wall to wall, noisy until late",
+      "stay_here_if": "You want to be in the middle of the food scene"
+    },
+    {
+      "name": "Centro (Área Romántica)",
+      "vibe": "Belle Époque blocks, shops, steps from La Concha",
+      "stay_here_if": "You want central but a bit quieter"
+    },
+    {
+      "name": "Gros",
+      "vibe": "Surf beach at Zurriola, younger crowd, great pintxos",
+      "stay_here_if": "You want surf and local bars"
+    },
+    {
+      "name": "Antiguo",
+      "vibe": "Residential, near Ondarreta beach and the university campus",
+      "stay_here_if": "You are studying at UPV/EHU or want calm"
+    },
+    {
+      "name": "Egia",
+      "vibe": "Alternative bars, Tabakalera culture center, by the train station",
+      "stay_here_if": "You want cheaper rooms and creative nightlife"
+    },
+    {
+      "name": "Amara",
+      "vibe": "Residential grid south of the center",
+      "stay_here_if": "You want lower prices within walking distance"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "La Concha beach & promenade",
+      "category": "outdoors",
+      "why": "One of Europe's best city beaches, with its iconic white railings",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Parte Vieja pintxo bars",
+      "category": "food",
+      "why": "Counters piled with pintxos; order the hot specials from the board",
+      "price_note": "Pay per pintxo; hot dishes cooked to order cost more than the counter ones",
+      "booking": "none",
+      "student_tip": "One pintxo and one drink per bar, then move on"
+    },
+    {
+      "name": "Monte Urgull",
+      "category": "viewpoint",
+      "why": "Wooded hill with castle ruins and the Sagrado Corazón statue over the bay",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Monte Igueldo",
+      "category": "viewpoint",
+      "why": "The classic postcard view of the bay, reached by a 1912 funicular, with an old-time amusement park",
+      "price_note": "Paid funicular and park rides",
+      "booking": "none"
+    },
+    {
+      "name": "Peine del Viento (Comb of the Wind)",
+      "category": "landmark",
+      "why": "Chillida's iron sculptures in the rocks at the end of Ondarreta, with sea blowholes",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "San Telmo Museoa",
+      "category": "museum",
+      "why": "Basque history and society in a 16th-century convent with a modern wing",
+      "price_note": "Paid; student reduction",
+      "booking": "none"
+    },
+    {
+      "name": "Zurriola beach (Gros)",
+      "category": "outdoors",
+      "why": "The surf beach, with board rental and surf schools",
+      "price_note": "Free; lessons and rentals paid",
+      "booking": "none"
+    },
+    {
+      "name": "Tabakalera",
+      "category": "culture",
+      "why": "Former tobacco factory turned contemporary culture center with a free rooftop viewpoint",
+      "price_note": "Free entry; some exhibitions paid",
+      "booking": "none"
+    },
+    {
+      "name": "Miramar Palace gardens",
+      "category": "outdoors",
+      "why": "Lawns between La Concha and Ondarreta with bay views",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "San Sebastián Aquarium",
+      "category": "experience",
+      "why": "Walk-through ocean tunnel and maritime museum at the harbor",
+      "price_note": "Paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset walk from La Concha to the Peine del Viento",
+    "Climb Monte Urgull for views",
+    "Tabakalera rooftop viewpoint",
+    "Watch surfers at Zurriola",
+    "Coastal walk to Pasai Donibane over Mount Ulia, then the small ferry across"
+  ],
+  "student_discounts": [
+    "Student reduction at San Telmo Museoa",
+    "Mugi card fares far below cash tickets",
+    "Cheaper weekday menú del día in Gros and Egia"
+  ],
+  "hidden_gems": [
+    "Pasai Donibane fishing village and the Victor Hugo house",
+    "Cristina Enea park with peacocks",
+    "Ulia coastal trail",
+    "Isla de Santa Clara by summer boat",
+    "Egia's bars and murals"
+  ],
+  "day_trips": [
+    {
+      "name": "Hondarribia",
+      "minutes": 35,
+      "mode": "Lurraldebus",
+      "why": "Walled old town with colorful fishermen's quarter"
+    },
+    {
+      "name": "Getaria & Zarautz",
+      "minutes": 35,
+      "mode": "Lurraldebus",
+      "why": "Txakoli vineyards, grilled fish and the Balenciaga museum; surf beach at Zarautz"
+    },
+    {
+      "name": "Zumaia flysch",
+      "minutes": 60,
+      "mode": "Euskotren or bus",
+      "why": "Layered cliffs from Game of Thrones"
+    },
+    {
+      "name": "Bilbao",
+      "minutes": 75,
+      "mode": "PESA or Lurraldebus coach",
+      "why": "The Guggenheim and old-town pintxos"
+    },
+    {
+      "name": "Saint-Jean-de-Luz & Biarritz (France)",
+      "minutes": 60,
+      "mode": "Euskotren to Hendaye, then French train or bus",
+      "why": "French Basque beach towns"
+    },
+    {
+      "name": "Pamplona",
+      "minutes": 70,
+      "mode": "coach",
+      "why": "Old town of the San Fermín festival"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "bilbao",
+    "bordeaux",
+    "madrid",
+    "barcelona",
+    "toulouse",
+    "salamanca"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Gilda (olive, anchovy and pickled pepper), invented here",
+      "Hot pintxos from the board: carrillera, foie, txipirones",
+      "Txuleta (aged beef steak)",
+      "Basque burnt cheesecake",
+      "Kokotxas (hake cheeks)",
+      "Txakoli and cider (txotx season January-April)"
+    ],
+    "cheap_eats": [
+      "Classic pintxos with a zurito (small beer)",
+      "Menú del día lunch in Gros, Egia and Amara (about EUR 15-20)",
+      "La Bretxa and San Martín markets"
+    ],
+    "coffee": [
+      "Specialty coffee bars in Gros and Centro",
+      "Old-school cafés along the Boulevard"
+    ],
+    "markets": [
+      "La Bretxa",
+      "San Martín"
+    ],
+    "typical_prices": {
+      "coffee": 1.9,
+      "beer": 3,
+      "cheap_meal": 18,
+      "sit_down_meal": 40,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Parte Vieja",
+        "vibe": "Pintxo bars that become drinking bars until about 2am"
+      },
+      {
+        "name": "Gros (Zabaleta and around Zurriola)",
+        "vibe": "Surf bars and locals"
+      },
+      {
+        "name": "Reyes Católicos (behind the Buen Pastor cathedral)",
+        "vibe": "Late bars where nights continue"
+      },
+      {
+        "name": "Egia",
+        "vibe": "Alternative music and clubs"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Dabadaba",
+        "type": "concert venue and club",
+        "note": "Indie concerts and weekend club nights in Egia; full late-2026 program"
+      },
+      {
+        "name": "GU",
+        "type": "cocktail bar and club",
+        "note": "Waterfront bar and club by the city hall overlooking La Concha; club nights Thursday to Saturday"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; GU's hours are seasonal.",
+    "typical_hours": "Pintxos 8-11pm; bars to 2-3am; clubs to 5-6am on weekends.",
+    "dress_code_note": "Casual in bars; smart-casual for waterfront clubs.",
+    "student_nights": "Erasmus and language-school nights run mid-week in the Parte Vieja and Reyes Católicos bars."
+  },
+  "cannabis": {
+    "status": "decriminalized in private; fined in public",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking on the street and beaches is restricted by city bylaw and can be fined.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Tamborrada: 24 hours of drumming for San Sebastián Day (20 January)",
+      "Cider-house txotx season opens"
+    ],
+    "Feb": [
+      "Carnival (Caldereros and Inauteriak)"
+    ],
+    "Jul": [
+      "Jazzaldia jazz festival"
+    ],
+    "Aug": [
+      "Semana Grande with an international fireworks contest over the bay"
+    ],
+    "Sep": [
+      "San Sebastián International Film Festival",
+      "La Concha rowing regattas (first Sundays of September)"
+    ],
+    "Dec": [
+      "Santo Tomás fair (21 December)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "May",
+      "Jul",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Aug",
+        "why": "Semana Grande crowds and the year's highest room prices"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "Rainy and gray, though the food scene carries on"
+      }
+    ],
+    "weather_summary": "Mild, rainy Atlantic climate; warm but rarely hot summers, beach season June-September."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      70
+    ],
+    "budget_hotel": [
+      90,
+      170
+    ],
+    "mid_hotel": [
+      160,
+      280
+    ],
+    "daily_budget": 70,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night from 1 January 2027: hostels EUR 1.75, 1-star EUR 1.75, 2-star EUR 2.50, 3-star EUR 3.50, 4-star EUR 5.50, 5-star EUR 6.50; short-term rentals EUR 6.50. Charged for up to 6 consecutive nights; guests under 18 are exempt.",
+      "verification": "verified",
+      "sources": [
+        "https://donostia.eus/documents/d/asset-library-1467167/oharra_uzt28_tgbjgl_zergak-docx",
+        "https://www.eldiario.es/euskadi/impuesto-turistico-vasco-empieza-perfilarse-ayuntamientos-pisos-punto-mira_1_13428095.html",
+        "https://www.moncloa.com/2026/08/05/impuesto-turistico-euskadi-viviendas-turisticas-3411026/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; watch bags on the beach and phones in packed bars.",
+    "pickpocket_hotspots": [
+      "Parte Vieja bars on weekend nights",
+      "La Concha and Zurriola beaches (bags left while swimming)",
+      "Semana Grande fireworks crowds",
+      "Bus station and Renfe station"
+    ],
+    "scams": [
+      "Fake rental listings for summer and festival weeks",
+      "Bars charging for bread or extras not ordered; check the bill"
+    ],
+    "areas_caution_night": [],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards everywhere, including most pintxo bars.",
+    "tap_water": "Safe.",
+    "plug": "Type C/F",
+    "closures": "Many top pintxo bars close one day a week, often Sunday evening or Monday; shops close mid-afternoon and Sundays.",
+    "lgbtq": "Friendly and relaxed.",
+    "accessibility": "Flat promenade, old town and center; the hills (Urgull, Igueldo, Ulia) are steep."
+  },
+  "etiquette": [
+    "Pay at the end and tell the bartender what you had",
+    "Don't wander the streets in swimwear",
+    "Kaixo and eskerrik asko (hello, thank you) are appreciated",
+    "Keep noise down late in the Parte Vieja; people live above the bars"
+  ],
+  "rules_and_fines_2026": [
+    "The city approved a tourist stay tax in July 2026, charged from 1 January 2027 for up to 6 nights; under-18s are exempt",
+    "Cash Dbus tickets do not include free transfers; use a card for transfers",
+    "Street and beach drinking can be fined under city bylaws"
+  ],
+  "whats_new_2026": [
+    "Tourist stay tax approved, from EUR 1.25 (agritourism) to EUR 6.50 (top hotels and tourist flats) per night from 2027",
+    "Dbus fares: EUR 1.95 by day and EUR 2.65 at night with cash or contactless"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "food",
+      "beach",
+      "surfing",
+      "festivals",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Pair with Bilbao and Biarritz. Boost late September (film festival) and 20 January (Tamborrada); add the tourist tax to stays from 2027. The official city note gives the EUR 1.25-6.50 range and 6-night cap; the per-category rates come from press reports of the initially approved ordinance, so confirm once it is final."
+  },
+  "sources": [
+    {
+      "label": "Spain.info: San Sebastián airport transport",
+      "url": "https://www.spain.info/en/aeroplane/san-sebastian-airport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Nomado Travel: Bilbao airport guide (PESA to San Sebastián)",
+      "url": "https://www.nomadotravel.app/es/guides/bilbao-airport-guide",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dbus: fares and prices",
+      "url": "https://dbus.eus/en/travelling-by-dbus/fares-and-prices/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BOPV 14 April 2026: Euskotren and taxi fares for 2026",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/04/2601569a.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Donostia city council: tourist tax approved (28 July 2026)",
+      "url": "https://donostia.eus/documents/d/asset-library-1467167/oharra_uzt28_tgbjgl_zergak-docx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "elDiario.es: Basque tourist tax rates by city (4 August 2026)",
+      "url": "https://www.eldiario.es/euskadi/impuesto-turistico-vasco-empieza-perfilarse-ayuntamientos-pisos-punto-mira_1_13428095.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Moncloa.com: Basque tourist tax from 1 January 2027 (5 August 2026)",
+      "url": "https://www.moncloa.com/2026/08/05/impuesto-turistico-euskadi-viviendas-turisticas-3411026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dabadaba",
+      "url": "https://www.dabadabass.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "GU San Sebastián",
+      "url": "https://www.gusansebastian.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Per-category tourist-tax rates and final plenary approval of the ordinance",
+      "E21 journey time and timetable",
+      "PESA Bilbao airport fare",
+      "Biarritz airport connections",
+      "San Telmo price and whether Tuesdays are still free",
+      "Monte Igueldo funicular price",
+      "Night bus lines and days",
+      "dBizi bike-share access for visitors",
+      "Street-drinking bylaw and fines",
+      "Event dates (Tamborrada, Jazzaldia, Semana Grande, film festival)",
+      "venue list"
+    ]
+  }
+}

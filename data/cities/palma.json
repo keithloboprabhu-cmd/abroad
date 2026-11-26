@@ -1,0 +1,512 @@
+{
+  "id": "palma",
+  "name": "Palma de Mallorca",
+  "country_code": "ES",
+  "region": "Southern Europe",
+  "lat": 39.5696,
+  "lng": 2.6502,
+  "timezone": "Europe/Madrid",
+  "currency": "EUR",
+  "languages": [
+    "Spanish",
+    "Catalan (Mallorquí)"
+  ],
+  "tagline": "A Gothic cathedral on the sea wall, a lively old town and the whole of Mallorca's mountains and coves within an hour by bus or train.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of the Balearic Islands (UIB)",
+      "Language schools in Palma"
+    ],
+    "note": "Fewer US programs than the mainland, but a cheap flight and easy weekend from Barcelona, Madrid or Valencia."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "PMI",
+        "name": "Palma de Mallorca (Son Sant Joan)",
+        "km_to_center": 8
+      }
+    ],
+    "main_rail_stations": [
+      "Estació Intermodal at Plaça d'Espanya (SFM trains to Inca, Sa Pobla and Manacor; TIB island buses)",
+      "Ferrocarril de Sóller station beside Plaça d'Espanya (historic wooden train to Sóller)"
+    ],
+    "intercity_bus": "TIB island buses from the Estació Intermodal; ferries from Palma port to Barcelona, Valencia, Ibiza and Menorca (Baleària, Trasmed, GNV)"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "PMI",
+      "mode": "bus",
+      "route": "EMT A1",
+      "to": "Plaça d'Espanya (Estació Intermodal), Porta des Camp and the Passeig Mallorca area",
+      "minutes": 25,
+      "price": 5,
+      "currency": "EUR",
+      "notes": "Pay cash on board or tap a card (card fares are reported cheaper). Runs late: weekday departures from the airport continue after midnight.",
+      "verification": "verified",
+      "sources": [
+        "https://www.spain.info/es/avion/aeropuerto-palma-mallorca/",
+        "https://blog.gettransfer.com/how-to-get-from-mallorca-airport-to-palma-city-center-best-transport-options"
+      ]
+    },
+    {
+      "from_iata": "PMI",
+      "mode": "taxi",
+      "route": "Taxi rank on the arrivals floor",
+      "to": "City center",
+      "minutes": 15,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Metered; minimum fare from the airport EUR 14.05 including the EUR 4.65 airport and luggage supplement. Expect a little more to the old town.",
+      "verification": "verified",
+      "source": "https://www.spain.info/es/avion/aeropuerto-palma-mallorca/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The old town, Santa Catalina and the seafront are walkable. EMT city buses reach the beaches and Bellver; TIB buses and SFM trains cover the island from the Estació Intermodal.",
+    "tickets": [
+      {
+        "name": "EMT city bus single (cash)",
+        "price": 2,
+        "currency": "EUR",
+        "notes": "The city proposed raising it to EUR 3 in October 2026; check before display. Island residents with a transport card ride free or nearly free.",
+        "verification": "verified",
+        "source": "https://www.mallorcamagazin.com/nachrichten/lokales/2026/10/23/158937/palma-mallorca-erhoht-buspreise-viel-kostet-kunftig-die-fahrt-zum-flughafen.html"
+      }
+    ],
+    "passes": [
+      "Tarjeta Única / intermodal card for EMT, TIB and trains (mainly worth it for residents and long stays)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "EMT Palma",
+      "TIB",
+      "Moovit"
+    ],
+    "rideshare": [
+      "Uber (licensed taxis and VTC)",
+      "Cabify"
+    ],
+    "bikes_scooters": "A flat seafront bike lane runs along the bay from Portixol to Cala Major; BiciPalma bike share and many rental shops.",
+    "night_transport": "The A1 airport bus runs into the small hours; otherwise a few EMT lines and taxis. Taxis are scarce at peak summer times."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town (Casc Antic)",
+      "vibe": "Cathedral, palaces and courtyards, La Lonja bars",
+      "stay_here_if": "You want the sights and nightlife on foot"
+    },
+    {
+      "name": "Santa Catalina",
+      "vibe": "Former fishermen's quarter, food market, bars and restaurants",
+      "stay_here_if": "You want the best food and evenings"
+    },
+    {
+      "name": "Portixol & El Molinar",
+      "vibe": "Seafront villages with cafés and a cycle path",
+      "stay_here_if": "You want a calm beachside base"
+    },
+    {
+      "name": "Sa Gerreria & La Calatrava",
+      "vibe": "Quieter, restored lanes in the eastern old town",
+      "stay_here_if": "You want old town without the crowds"
+    },
+    {
+      "name": "El Terreno",
+      "vibe": "Hillside below Bellver Castle, cheaper rooms",
+      "stay_here_if": "You want lower prices near the Paseo Marítimo"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "La Seu (Palma Cathedral)",
+      "category": "landmark",
+      "why": "A Gothic cathedral on the sea wall, with a Gaudí canopy and Miquel Barceló's ceramic chapel",
+      "price_note": "Paid; reduced tickets for students; rooftop terrace tours cost extra. Tourist visits closed on Sundays.",
+      "booking": "recommended"
+    },
+    {
+      "name": "Royal Palace of La Almudaina",
+      "category": "history",
+      "why": "Moorish fortress turned royal palace beside the cathedral",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Bellver Castle",
+      "category": "viewpoint",
+      "why": "A rare circular Gothic castle on a pine hill, with views over the bay",
+      "price_note": "Small fee; reported free on Sundays",
+      "booking": "none",
+      "student_tip": "Take a bus partway or walk up through the pine woods"
+    },
+    {
+      "name": "Es Baluard Museum",
+      "category": "museum",
+      "why": "Modern and contemporary art built into the Renaissance bastion, with terrace views",
+      "price_note": "Paid; reductions for students",
+      "booking": "none"
+    },
+    {
+      "name": "Fundació Miró Mallorca",
+      "category": "museum",
+      "why": "Joan Miró's studios, where he worked in his later decades",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Arab Baths (Banys Àrabs)",
+      "category": "history",
+      "why": "A small Moorish-era bathhouse in a garden",
+      "price_note": "Small fee",
+      "booking": "none"
+    },
+    {
+      "name": "Mercat de l'Olivar",
+      "category": "food",
+      "why": "Main market hall with fish, produce and tapas bars",
+      "price_note": "Free entry; closed Sundays",
+      "booking": "none"
+    },
+    {
+      "name": "Santa Catalina",
+      "category": "neighborhood",
+      "why": "Market, restaurants and bars in the old fishermen's quarter",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Ferrocarril de Sóller",
+      "category": "experience",
+      "why": "A wooden 1912 train through the Tramuntana mountains to Sóller",
+      "price_note": "Paid; tourist pricing, much dearer than the bus",
+      "booking": "recommended"
+    },
+    {
+      "name": "Paseo Marítimo & city beaches (Can Pere Antoni, Ciutat Jardí)",
+      "category": "outdoors",
+      "why": "Seafront promenade and the nearest beaches to the center",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Bellver Castle reported free on Sundays",
+    "Walk the sea walls (Dalt Murada) below the cathedral",
+    "Cycle or walk the seafront to Portixol",
+    "Patios of old-town mansions during open days",
+    "TIB bus to a beach or mountain village for a few euros"
+  ],
+  "student_discounts": [
+    "Reduced cathedral ticket for students",
+    "Student reductions at Es Baluard",
+    "Island transport cards for long-stay students who register"
+  ],
+  "hidden_gems": [
+    "Patios of the old town (Can Vivot, Can Oms)",
+    "El Molinar's old fishermen's huts",
+    "Pere Garau market, the locals' cheaper market",
+    "Sa Riera park walk",
+    "Cala Major's Miró studios at sunset"
+  ],
+  "day_trips": [
+    {
+      "name": "Sóller & Port de Sóller",
+      "minutes": 60,
+      "mode": "historic train or TIB bus, then tram",
+      "why": "Orange groves, a mountain town and a sheltered bay"
+    },
+    {
+      "name": "Valldemossa",
+      "minutes": 35,
+      "mode": "TIB bus",
+      "why": "Hill village where Chopin wintered"
+    },
+    {
+      "name": "Deià",
+      "minutes": 50,
+      "mode": "TIB bus",
+      "why": "Artists' village and a rocky cove"
+    },
+    {
+      "name": "Es Trenc beach",
+      "minutes": 60,
+      "mode": "TIB bus (summer)",
+      "why": "Long natural white-sand beach"
+    },
+    {
+      "name": "Caves of Drach & Porto Cristo",
+      "minutes": 75,
+      "mode": "TIB bus",
+      "why": "Cave lake with a short concert"
+    },
+    {
+      "name": "Alcúdia & Pollença",
+      "minutes": 60,
+      "mode": "TIB bus",
+      "why": "Walled old town, Roman ruins and the road to Formentor"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "ibiza",
+    "barcelona",
+    "valencia",
+    "madrid",
+    "seville",
+    "malaga"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Ensaïmada pastry",
+      "Sobrassada (soft paprika sausage)",
+      "Pa amb oli (bread with tomato and oil, with toppings)",
+      "Tumbet (vegetable bake)",
+      "Frit mallorquí",
+      "Arròs brut",
+      "Herbes liqueur"
+    ],
+    "cheap_eats": [
+      "Pa amb oli bars",
+      "Menú del día lunch (about EUR 13-17)",
+      "Tapas bars inside Mercat de l'Olivar and Mercat de Santa Catalina",
+      "Bakery ensaïmadas for breakfast"
+    ],
+    "coffee": [
+      "Historic cafés and pastry shops around Plaça Major",
+      "Specialty coffee bars in Santa Catalina"
+    ],
+    "markets": [
+      "Mercat de l'Olivar",
+      "Mercat de Santa Catalina",
+      "Mercat de Pere Garau"
+    ],
+    "typical_prices": {
+      "coffee": 1.8,
+      "beer": 3.5,
+      "cheap_meal": 15,
+      "sit_down_meal": 35,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "La Lonja (old town)",
+        "vibe": "Bars and cocktail spots in medieval lanes"
+      },
+      {
+        "name": "Santa Catalina",
+        "vibe": "Restaurants and bars, mixed local and expat crowd"
+      },
+      {
+        "name": "Paseo Marítimo",
+        "vibe": "Clubs facing the marina, late and dressy"
+      },
+      {
+        "name": "Playa de Palma / s'Arenal",
+        "vibe": "Mass-tourism party strip; strict drinking rules and fines"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Es Gremi",
+        "type": "concert venue",
+        "note": "Music center with three concert halls and the Riff Club café in the Son Castelló area; busy late-2026 program"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Only one venue could be confirmed open in late 2026; area guidance is more reliable.",
+    "typical_hours": "Dinner 9-11pm; bars to 2-3am; Paseo Marítimo clubs to 6am.",
+    "dress_code_note": "Smart-casual for Paseo Marítimo clubs; no swimwear or bare chests in town.",
+    "student_nights": "UIB and Erasmus nights rotate through old-town and Santa Catalina bars during term."
+  },
+  "cannabis": {
+    "status": "decriminalized in private; fined in public",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Street drinking is banned in designated tourist zones such as Playa de Palma, with large fines and night limits on takeaway alcohol sales there; elsewhere it can be fined under city bylaws.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Sant Antoni bonfires and demons across the island (16-17 January)",
+      "Sant Sebastià, Palma's patron saint festival with street concerts (20 January)"
+    ],
+    "Feb": [
+      "Carnival parade (Sa Rua)"
+    ],
+    "Apr": [
+      "Semana Santa processions in the old town (March or April)"
+    ],
+    "Jun": [
+      "Nit de Sant Joan beach bonfires (23 June)"
+    ],
+    "Sep": [
+      "Nit de l'Art gallery night"
+    ],
+    "Dec": [
+      "Christmas lights and market on Plaça Major"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Heat, cruise-ship crowds, peak prices and anti-tourism protests"
+      }
+    ],
+    "weather_summary": "Mediterranean: hot dry summers, mild winters; swimming May-October."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      65
+    ],
+    "budget_hotel": [
+      90,
+      160
+    ],
+    "mid_hotel": [
+      150,
+      260
+    ],
+    "daily_budget": 65,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in high season (1 May to 31 October): hostels EUR 1, 1-star EUR 2, 2-star EUR 2, 3-star EUR 2, 4-star EUR 3, 5-star EUR 4; short-term rentals EUR 2; campsites EUR 1. A 75% discount applies from 1 November to 30 April, stays pay half from the ninth night, and under-16s are exempt.",
+      "verification": "verified",
+      "sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+        "https://www.hostaway.com/es-ES/vacation-rental-guide/tourist-tax/spain/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe; petty theft in crowds and on beaches is the main issue.",
+    "pickpocket_hotspots": [
+      "Around the cathedral and Plaça Major",
+      "A1 airport bus",
+      "Playa de Palma and city beaches",
+      "Paseo Marítimo club exits"
+    ],
+    "scams": [
+      "Rosemary sprigs or 'free' bracelets pushed on you near the cathedral, then a demand for money",
+      "Unlicensed taxis and airport touts",
+      "Street sellers of fake sunglasses and watches on the beach"
+    ],
+    "areas_caution_night": [],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards nearly everywhere; cash useful at markets and small bars.",
+    "tap_water": "Safe but hard and salty-tasting; most people drink bottled or filtered.",
+    "plug": "Type C/F",
+    "closures": "Shops close about 1:30-5pm and on Sundays; the cathedral closes to tourist visits on Sundays.",
+    "lgbtq": "Friendly; a small scene in the old town and Paseo Marítimo.",
+    "accessibility": "Flat seafront and much of the old town; cobbles and steps around the cathedral."
+  },
+  "etiquette": [
+    "Cover up away from the beach",
+    "A few words of Catalan (bon dia, gràcies) are appreciated",
+    "Respect residents' quiet hours in the old town",
+    "Don't drink in the street in tourist zones"
+  ],
+  "rules_and_fines_2026": [
+    "Balearic tourist tax: EUR 1-4 per night in high season (May-October), 75% less November-April; reports of a 2026 summer surcharge were not in force in official texts as of July 2026",
+    "The city proposed raising the EMT cash single fare from EUR 2 to EUR 3 in October 2026",
+    "Street drinking banned in designated tourist zones, with heavy fines"
+  ],
+  "whats_new_2026": [
+    "Palma's council moved in October 2026 to raise bus fares for non-residents, including the airport trip",
+    "Whether island residents keep riding EMT buses free in 2027 depends on central-government funding"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "beach",
+      "architecture",
+      "hiking",
+      "food",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Best as a 3-4 day island trip combining Palma with Sóller and a beach. Boost May-June and September-October; the tourist tax is four times lower November-April. One June 2026 press report described a EUR 2 summer surcharge on the tax, but the consolidated law and a July 2026 check of official texts showed no change, so the base rates are used."
+  },
+  "sources": [
+    {
+      "label": "Spain.info: Palma airport transport",
+      "url": "https://www.spain.info/es/avion/aeropuerto-palma-mallorca/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "GetTransfer: Palma airport to the city (checked 9 November 2026)",
+      "url": "https://blog.gettransfer.com/how-to-get-from-mallorca-airport-to-palma-city-center-best-transport-options",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Mallorca Magazin: Palma raises bus fares (23 October 2026)",
+      "url": "https://www.mallorcamagazin.com/nachrichten/lokales/2026/10/23/158937/palma-mallorca-erhoht-buspreise-viel-kostet-kunftig-die-fahrt-zum-flughafen.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BOE: Balearic tourist stay tax law 2/2016 (consolidated)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hostaway: Spain tourist taxes, Balearic rates verified 28 July 2026",
+      "url": "https://www.hostaway.com/es-ES/vacation-rental-guide/tourist-tax/spain/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Moncloa.com: reported Balearic summer surcharge (9 June 2026)",
+      "url": "https://www.moncloa.com/2026/06/09/baleares-ecotasa-mallorca-3383347/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Es Gremi",
+      "url": "https://www.esgremi.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Whether the EMT fare rise to EUR 3 (and the airport fare change) was approved and when it applies",
+      "A1 card fare and journey time",
+      "Whether a 2026-27 summer surcharge on the Balearic tourist tax has been enacted; whether VAT is added on top",
+      "Cathedral, Almudaina, Bellver, Es Baluard and Miró prices and free days",
+      "Sóller train price",
+      "Street-drinking zone rules and fine amounts",
+      "Uber and Cabify availability",
+      "Event dates",
+      "venue list: only Es Gremi confirmed; Abaco (baroque cocktail bar) is a candidate once confirmed open"
+    ]
+  }
+}

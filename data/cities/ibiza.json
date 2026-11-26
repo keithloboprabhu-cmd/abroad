@@ -1,0 +1,497 @@
+{
+  "id": "ibiza",
+  "name": "Ibiza",
+  "country_code": "ES",
+  "region": "Southern Europe",
+  "lat": 38.9067,
+  "lng": 1.4206,
+  "timezone": "Europe/Madrid",
+  "currency": "EUR",
+  "languages": [
+    "Spanish",
+    "Catalan (Eivissenc)"
+  ],
+  "tagline": "World-famous superclubs and sunsets, a walled UNESCO old town and quiet coves; brilliant in season, expensive in August, half-closed in winter.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of the Balearic Islands (UIB) Ibiza campus"
+    ],
+    "note": "Almost no semester programs; students come on long weekends from Barcelona, Madrid or Valencia, mostly May to early October."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "IBZ",
+        "name": "Ibiza (Es Codolar)",
+        "km_to_center": 7
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "No trains on the island. Ferries from Ibiza port to Barcelona, Valencia, Dénia, Palma and Formentera; from Sant Antoni to the mainland in summer"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "IBZ",
+      "mode": "bus",
+      "route": "Line 10 (Eivissa-Sant Jordi-Airport)",
+      "to": "Ibiza town",
+      "minutes": 20,
+      "price": 3.6,
+      "currency": "EUR",
+      "notes": "The faster Aeroport Express 10E to the port and old town runs March-October for EUR 4. In summer, line 9 goes to Sant Antoni and line 24 to Santa Eulària (EUR 4 each).",
+      "verification": "verified",
+      "source": "https://www.spain.info/es/avion/aeropuerto-ibiza/"
+    },
+    {
+      "from_iata": "IBZ",
+      "mode": "taxi",
+      "route": "Taxi rank outside arrivals",
+      "to": "Ibiza town",
+      "minutes": 15,
+      "price": 20,
+      "currency": "EUR",
+      "notes": "Approximate fare given by the tourism board, including the EUR 1.85 airport supplement. Long queues in summer.",
+      "verification": "verified",
+      "source": "https://www.spain.info/es/avion/aeropuerto-ibiza/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Ibiza town is walkable; the rest of the island needs buses, which radiate from Ibiza town to Sant Antoni, Santa Eulària, the airport and the beaches. Summer adds night buses and beach boats; winter service is thin.",
+    "tickets": [
+      {
+        "name": "Island bus single (e.g. line 10 to the airport)",
+        "price": 3.6,
+        "currency": "EUR",
+        "notes": "Fares vary by route; most summer beach and town routes cost a few euros.",
+        "verification": "verified",
+        "source": "https://www.spain.info/es/avion/aeropuerto-ibiza/"
+      }
+    ],
+    "passes": [
+      "Rechargeable island bus cards with cheaper fares (mainly for residents)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Ibiza bus (Consell d'Eivissa)",
+      "Moovit",
+      "Baleària and Trasmed (ferries)"
+    ],
+    "rideshare": [
+      "Uber (licensed taxis and VTC)",
+      "Taxi apps; taxis are scarce in July-August"
+    ],
+    "bikes_scooters": "E-bike and scooter rentals in Ibiza town and Sant Antoni; roads are narrow and busy in summer.",
+    "night_transport": "In summer the Discobus night network links Ibiza town, Playa d'en Bossa, Sant Antoni and the clubs; otherwise taxis. Never get into unlicensed 'pirate' taxis."
+  },
+  "neighborhoods": [
+    {
+      "name": "Dalt Vila & La Marina (Ibiza town)",
+      "vibe": "Walled old town above the port, bars and boutiques",
+      "stay_here_if": "You want culture by day and the port bars at night"
+    },
+    {
+      "name": "Figueretes",
+      "vibe": "Small town beach, cheaper apartments, 15 minutes' walk from the center",
+      "stay_here_if": "You want a budget base in Ibiza town"
+    },
+    {
+      "name": "Playa d'en Bossa",
+      "vibe": "Long beach with the big daytime-to-night clubs",
+      "stay_here_if": "The clubs are the point"
+    },
+    {
+      "name": "Sant Antoni",
+      "vibe": "Sunset strip and the West End bars; younger and cheaper",
+      "stay_here_if": "You want sunsets and party nights on a budget"
+    },
+    {
+      "name": "Santa Eulària",
+      "vibe": "Calm family town on the east coast",
+      "stay_here_if": "You want quiet beaches and the hippy markets"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Dalt Vila",
+      "category": "landmark",
+      "why": "UNESCO-listed Renaissance walls and the old town above the port",
+      "price_note": "Free to wander",
+      "booking": "none"
+    },
+    {
+      "name": "Puig des Molins necropolis",
+      "category": "history",
+      "why": "Phoenician-Punic burial ground and museum, part of the UNESCO listing",
+      "price_note": "Cheap or free; check hours",
+      "booking": "none"
+    },
+    {
+      "name": "Ses Salines natural park",
+      "category": "outdoors",
+      "why": "Salt flats, flamingos and the Salines and Es Cavallet beaches",
+      "price_note": "Free; beach bars and sunbeds pricey",
+      "booking": "none"
+    },
+    {
+      "name": "Cala Comte",
+      "category": "outdoors",
+      "why": "Turquoise water and the island's favorite sunset spot",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Es Vedrà from Cala d'Hort",
+      "category": "viewpoint",
+      "why": "The mythical rock island off the southwest coast",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Las Dalias hippy market",
+      "category": "culture",
+      "why": "Long-running hippy craft market at Sant Carles, on Saturdays",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Sant Antoni sunset strip",
+      "category": "experience",
+      "why": "Sunset bars along the rocks of Caló des Moro",
+      "price_note": "Free to watch; drinks expensive",
+      "booking": "none",
+      "student_tip": "Watch from the rocks or the promenade and skip the bars' minimum spends"
+    },
+    {
+      "name": "The superclubs (Amnesia, Pacha, Hï, Ushuaïa, Privilege)",
+      "category": "experience",
+      "why": "The global capital of club culture",
+      "price_note": "Tickets are expensive and drinks more so; cheapest online in advance",
+      "booking": "recommended"
+    },
+    {
+      "name": "Formentera",
+      "category": "outdoors",
+      "why": "Caribbean-looking beaches a short ferry ride south",
+      "price_note": "Paid ferry; rent a bike or scooter there",
+      "booking": "recommended"
+    },
+    {
+      "name": "Cala Salada",
+      "category": "outdoors",
+      "why": "A pine-backed cove near Sant Antoni",
+      "price_note": "Free; summer access restrictions for cars",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walk Dalt Vila's walls at sunset",
+    "Sunsets at Cala Comte or the Sant Antoni rocks",
+    "Ses Salines beach by bus",
+    "Hippy markets (browsing is free)",
+    "Supermarket picnics on the beach instead of beach-club prices"
+  ],
+  "student_discounts": [
+    "Club guest lists and early-entry discounts booked online",
+    "Ferry fares cheaper booked ahead and off-peak",
+    "Island bus instead of taxis"
+  ],
+  "hidden_gems": [
+    "Sa Penya's old fishermen's lanes",
+    "Santa Agnès plateau almond blossom (late January-February)",
+    "Atlantis quarry coast (steep hike)",
+    "Sant Joan village Sunday market",
+    "Benirràs drum circle at sunset on Sundays"
+  ],
+  "day_trips": [
+    {
+      "name": "Formentera",
+      "minutes": 35,
+      "mode": "fast ferry from Ibiza port",
+      "why": "Ses Illetes beach and lighthouse rides"
+    },
+    {
+      "name": "Sant Antoni & Cala Salada",
+      "minutes": 25,
+      "mode": "bus",
+      "why": "Sunset strip and coves"
+    },
+    {
+      "name": "Santa Eulària & Es Canar hippy market",
+      "minutes": 30,
+      "mode": "bus",
+      "why": "Wednesday Punta Arabí market in season"
+    },
+    {
+      "name": "Ses Salines",
+      "minutes": 25,
+      "mode": "bus",
+      "why": "Salt flats and beaches"
+    },
+    {
+      "name": "Portinatx & the north coast",
+      "minutes": 50,
+      "mode": "bus",
+      "why": "Quieter coves and pine cliffs"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "palma",
+    "barcelona",
+    "valencia",
+    "madrid",
+    "malaga",
+    "seville"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Bullit de peix with arròs a banda (fish stew, then rice)",
+      "Sofrit pagès (meat and potato stew)",
+      "Flaó (mint and cheese tart)",
+      "Greixonera (bread pudding)",
+      "Hierbas ibicencas liqueur",
+      "Grilled fish at a beach chiringuito"
+    ],
+    "cheap_eats": [
+      "Bocadillos from bakeries and bars",
+      "Menú del día in Ibiza town backstreets (about EUR 15-20)",
+      "Supermarket picnics",
+      "Mercat Nou stalls"
+    ],
+    "coffee": [
+      "Port cafés in La Marina",
+      "Bakeries in Santa Gertrudis"
+    ],
+    "markets": [
+      "Mercat Vell (old market, Dalt Vila gate)",
+      "Mercat Nou",
+      "Las Dalias (Saturdays)",
+      "Punta Arabí (Wednesdays, seasonal)"
+    ],
+    "typical_prices": {
+      "coffee": 2.2,
+      "beer": 5,
+      "cheap_meal": 18,
+      "sit_down_meal": 45,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Playa d'en Bossa",
+        "vibe": "Open-air day-to-night clubs"
+      },
+      {
+        "name": "Sant Rafael",
+        "vibe": "Inland superclubs (Amnesia, Privilege)"
+      },
+      {
+        "name": "Ibiza town (Marina and port)",
+        "vibe": "Pre-party bars, Pacha nearby"
+      },
+      {
+        "name": "Sant Antoni (West End)",
+        "vibe": "Cheap bars, young crowds, sunset strip"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Amnesia",
+        "type": "superclub",
+        "note": "Two-room club on the Ibiza-Sant Antoni road at Sant Rafael, running 2026 residencies"
+      },
+      {
+        "name": "Pacha",
+        "type": "club",
+        "note": "Cherry-logo club by Ibiza town marina; events listed into December 2026"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; most clubs run May to early October, with opening and closing parties.",
+    "typical_hours": "Pre-drinks 10pm-midnight; clubs about midnight-6am; day clubs from late afternoon.",
+    "dress_code_note": "Anything goes at most clubs; no beachwear at night clubs.",
+    "student_nights": "Few student nights; save with early-bird tickets and free-entry promos, and budget for drinks."
+  },
+  "cannabis": {
+    "status": "decriminalized in private; fined in public",
+    "summary": "See country rules. Club security and police search for drugs; possession in public is fined and dealing is a crime.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Street drinking is banned in designated tourist zones of Sant Antoni, with large fines and night limits on takeaway alcohol sales; party-boat and pub-crawl promotions are restricted.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Sant Antoni Abat festival in Sant Antoni (17 January)"
+    ],
+    "Feb": [
+      "Almond blossom season"
+    ],
+    "May": [
+      "Ibiza Medieval festival in Dalt Vila",
+      "Club opening parties"
+    ],
+    "Jun": [
+      "Sant Joan bonfires (23-24 June)"
+    ],
+    "Aug": [
+      "Festes de la Terra in Ibiza town (around 5 August)",
+      "Sant Bartomeu fireworks in Sant Antoni (24 August)"
+    ],
+    "Oct": [
+      "Club closing parties"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak prices for beds, flights and clubs; heat and crowds"
+      },
+      {
+        "month": "Nov-Mar",
+        "why": "Most clubs, many hotels and restaurants are closed; buses are infrequent"
+      }
+    ],
+    "weather_summary": "Hot dry summers and mild winters; swimming May-October."
+  },
+  "costs": {
+    "hostel_bed": [
+      40,
+      110
+    ],
+    "budget_hotel": [
+      100,
+      220
+    ],
+    "mid_hotel": [
+      200,
+      400
+    ],
+    "daily_budget": 110,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night in high season (1 May to 31 October): hostels EUR 1, 1-star EUR 2, 2-star EUR 2, 3-star EUR 2, 4-star EUR 3, 5-star EUR 4; short-term rentals EUR 2; campsites EUR 1. A 75% discount applies from 1 November to 30 April, stays pay half from the ninth night, and under-16s are exempt.",
+      "verification": "verified",
+      "sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+        "https://www.hostaway.com/es-ES/vacation-rental-guide/tourist-tax/spain/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe; theft, drink spiking and overpriced or fake services in party areas are the main risks.",
+    "pickpocket_hotspots": [
+      "Sant Antoni West End",
+      "Club queues and dance floors",
+      "Playa d'en Bossa beach",
+      "Discobus stops at closing time"
+    ],
+    "scams": [
+      "Fake or resold club tickets from street promoters; buy from official sites",
+      "Unlicensed 'pirate' taxis at night",
+      "Street sellers of fake goods and 'massages' on beaches"
+    ],
+    "areas_caution_night": [],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely; carry some cash for buses and small bars.",
+    "tap_water": "Not pleasant to drink (desalinated and hard); locals buy bottled water.",
+    "plug": "Type C/F",
+    "closures": "Island shuts down substantially November-March; in season shops keep long hours.",
+    "lgbtq": "Very friendly; a long-established gay scene in Ibiza town and Figueretes.",
+    "accessibility": "Ibiza town's lower areas are fine; Dalt Vila is steep with cobbles."
+  },
+  "etiquette": [
+    "Don't drink in the street in Sant Antoni's restricted zones",
+    "Keep noise down in residential areas after clubs",
+    "Respect posidonia seagrass: no anchoring or picking it",
+    "Cover up away from the beach in Ibiza town"
+  ],
+  "rules_and_fines_2026": [
+    "Balearic tourist tax: EUR 1-4 per night in high season (May-October), 75% less November-April; reports of a 2026 summer surcharge were not in force in official texts as of July 2026",
+    "Street drinking banned in designated Sant Antoni zones, with heavy fines",
+    "Pirate taxis are illegal; passengers and drivers can be fined"
+  ],
+  "whats_new_2026": [
+    "Pacha lists events into December 2026, so Ibiza town has some winter club nights",
+    "Seasonal airport express bus 10E runs March to October"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "nightlife",
+      "beach",
+      "festivals",
+      "island"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Strongly seasonal: boost late May-June and September (opening and closing parties) and penalize November-March closures. Club tickets and drinks blow budgets; summer bed prices are among the highest in Europe. Combine with Formentera or Palma by ferry."
+  },
+  "sources": [
+    {
+      "label": "Spain.info: Ibiza airport transport",
+      "url": "https://www.spain.info/es/avion/aeropuerto-ibiza/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BOE: Balearic tourist stay tax law 2/2016 (consolidated)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4175",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hostaway: Spain tourist taxes, Balearic rates verified 28 July 2026",
+      "url": "https://www.hostaway.com/es-ES/vacation-rental-guide/tourist-tax/spain/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Amnesia Ibiza",
+      "url": "https://www.amnesia.es/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Pacha",
+      "url": "https://www.pacha.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Line 10 timetable and winter frequency",
+      "Whether a summer surcharge on the Balearic tourist tax has been enacted",
+      "Puig des Molins and cathedral prices",
+      "Ferry prices to Formentera",
+      "Discobus 2027 season",
+      "Sant Antoni street-drinking zones and fine amounts",
+      "Pirate-taxi fine amounts",
+      "Uber availability",
+      "Event dates",
+      "venue list"
+    ]
+  }
+}

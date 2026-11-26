@@ -1,0 +1,529 @@
+{
+  "id": "porto",
+  "name": "Porto",
+  "country_code": "PT",
+  "region": "Southern Europe",
+  "lat": 41.1579,
+  "lng": -8.6291,
+  "timezone": "Europe/Lisbon",
+  "currency": "EUR",
+  "languages": [
+    "Portuguese"
+  ],
+  "tagline": "Tiled churches, port-wine lodges and a riverfront stacked up a steep hillside; cheaper and more relaxed than Lisbon.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Porto (U.Porto)",
+      "Catholic University of Portugal, Porto campus",
+      "Polytechnic of Porto"
+    ],
+    "note": "A big Erasmus city with a growing number of US exchange and direct-enrollment students; low costs and a strong student culture."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "OPO",
+        "name": "Francisco Sá Carneiro",
+        "km_to_center": 15
+      }
+    ],
+    "main_rail_stations": [
+      "Porto Campanhã (Alfa Pendular and Intercidades to Lisbon, Coimbra, Braga)",
+      "Porto São Bento (central; regional trains to Guimarães, Braga, Aveiro and the Douro)"
+    ],
+    "intercity_bus": "FlixBus, Rede Expressos and Alsa from the Campanhã intermodal terminal (TIC); international coaches to Spain"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "OPO",
+      "mode": "metro",
+      "route": "Line E (Violet)",
+      "to": "Trindade (change for São Bento and Aliados)",
+      "minutes": 35,
+      "price": 2.3,
+      "currency": "EUR",
+      "notes": "A Z4 occasional ticket (2026 price, up from EUR 2.25). Tap a contactless bank card on line E validators or load a reusable Andante card at the machines.",
+      "verification": "verified",
+      "sources": [
+        "https://www.rtp.pt/noticias/economia/precos-dos-bilhetes-ocasionais-andante-da-amp-aumentam-em-2026-a-partir-do-titulo-z3_n1705995",
+        "https://andante.pt/en/purchase/visa-mastercard/"
+      ]
+    },
+    {
+      "from_iata": "OPO",
+      "mode": "taxi or ride-hailing",
+      "route": "Taxi rank or Uber/Bolt pickup zone",
+      "to": "City center",
+      "minutes": 25,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Ride-hailing is usually cheaper than taxis; prices surge late at night.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The center is walkable but very hilly. Six metro lines, STCP buses, the Guindais funicular and heritage trams (mostly for fun) fill the gaps; Andante tickets work across metro, buses and urban trains.",
+    "tickets": [
+      {
+        "name": "Andante Z2 occasional ticket",
+        "price": 1.4,
+        "currency": "EUR",
+        "notes": "Covers most of the city; unchanged for 2026 while longer zones rose (Z3 EUR 1.85, Z4 EUR 2.30). Loaded onto a reusable Andante card.",
+        "verification": "verified",
+        "source": "https://www.rtp.pt/noticias/economia/precos-dos-bilhetes-ocasionais-andante-da-amp-aumentam-em-2026-a-partir-do-titulo-z3_n1705995"
+      },
+      {
+        "name": "Contactless bank card trip (selected metro stations and STCP 500)",
+        "price": 2.3,
+        "currency": "EUR",
+        "notes": "Charged as a Z4 ticket, valid 1h15 for transfers, with a daily cap of EUR 7.75. Cheaper to use an Andante card for city trips.",
+        "verification": "verified",
+        "source": "https://andante.pt/en/purchase/visa-mastercard/"
+      }
+    ],
+    "passes": [
+      "Andante Tour 1 and Tour 3 (24h or 72h unlimited)",
+      "Andante monthly passes (prices unchanged in 2026; residents and long-stay students)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Anda (Andante)",
+      "STCP",
+      "Metro do Porto",
+      "CP",
+      "Moovit"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW"
+    ],
+    "bikes_scooters": "Hills limit cycling, but the riverside path to Foz is flat; e-scooter and e-bike apps operate.",
+    "night_transport": "Metro runs to about 1am; STCP night buses ('Madrugada' network) leave from Avenida dos Aliados; ride-hailing is cheap."
+  },
+  "neighborhoods": [
+    {
+      "name": "Ribeira",
+      "vibe": "Postcard riverfront, crowded and touristy",
+      "stay_here_if": "You want to wake up to the river views"
+    },
+    {
+      "name": "Baixa & Aliados",
+      "vibe": "Central grid, bars around Galerias de Paris",
+      "stay_here_if": "You want everything on foot and nightlife nearby"
+    },
+    {
+      "name": "Cedofeita & Miguel Bombarda",
+      "vibe": "Galleries, vintage shops, student cafés",
+      "stay_here_if": "You want a creative, local feel"
+    },
+    {
+      "name": "Bonfim",
+      "vibe": "Up-and-coming residential area with cheap eats",
+      "stay_here_if": "You want lower prices and a local scene"
+    },
+    {
+      "name": "Vila Nova de Gaia",
+      "vibe": "Port lodges across the river and the best view of Porto",
+      "stay_here_if": "You want views and port tastings"
+    },
+    {
+      "name": "Foz do Douro",
+      "vibe": "Seaside promenade where the river meets the Atlantic",
+      "stay_here_if": "You want calm and ocean sunsets"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Ribeira & Dom Luís I Bridge",
+      "category": "landmark",
+      "why": "The riverfront and the two-deck iron bridge; walk the top deck to Gaia",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "São Bento Station",
+      "category": "landmark",
+      "why": "Entrance hall lined with huge blue-and-white azulejo panels of Portuguese history",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Livraria Lello",
+      "category": "landmark",
+      "why": "Neo-Gothic bookshop with a crimson staircase",
+      "price_note": "Paid ticket that works as a voucher toward a book; timed slots",
+      "booking": "required",
+      "student_tip": "Go at opening time and use the voucher on a cheap paperback"
+    },
+    {
+      "name": "Clérigos Tower",
+      "category": "viewpoint",
+      "why": "Baroque bell tower with 360-degree views",
+      "price_note": "Paid; student reduction",
+      "booking": "recommended"
+    },
+    {
+      "name": "Port wine lodges in Vila Nova de Gaia",
+      "category": "food",
+      "why": "Cellar tours and tastings at the historic port houses",
+      "price_note": "Paid tours with tastings; prices vary by house",
+      "booking": "recommended"
+    },
+    {
+      "name": "Palácio da Bolsa",
+      "category": "history",
+      "why": "Stock exchange palace with the over-the-top Arab Room",
+      "price_note": "Paid guided tours only",
+      "booking": "recommended"
+    },
+    {
+      "name": "Serralves Museum & Park",
+      "category": "museum",
+      "why": "Contemporary art in Siza's building and an Art Deco villa in large gardens",
+      "price_note": "Paid; student reduction",
+      "booking": "none"
+    },
+    {
+      "name": "Sé Cathedral",
+      "category": "landmark",
+      "why": "Fortress-like cathedral with a tiled cloister and city views",
+      "price_note": "Church free; cloister paid",
+      "booking": "none"
+    },
+    {
+      "name": "Jardins do Palácio de Cristal",
+      "category": "outdoors",
+      "why": "Gardens with peacocks and river views",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Foz do Douro & Matosinhos beach",
+      "category": "outdoors",
+      "why": "Ocean promenade, beaches and grilled-fish restaurants",
+      "price_note": "Free; bus 500 or tram 1",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Azulejo walk: São Bento, Capela das Almas, Igreja do Carmo",
+    "Sunset from Jardim do Morro in Gaia",
+    "Miradouro da Vitória viewpoint",
+    "Bus 500 along the river to Foz for a city fare",
+    "Palácio de Cristal gardens"
+  ],
+  "student_discounts": [
+    "Student reductions at the Clérigos Tower and Serralves",
+    "Andante Tour passes for short stays; monthly passes for semester students",
+    "Cheap 'prato do dia' lunches near the universities"
+  ],
+  "hidden_gems": [
+    "Passeio das Virtudes sunset terrace",
+    "Rua das Flores side streets",
+    "Mercado do Bolhão, reopened after restoration",
+    "Casa da Música building tour",
+    "Afurada fishing village across the river"
+  ],
+  "day_trips": [
+    {
+      "name": "Douro Valley (Pinhão)",
+      "minutes": 150,
+      "mode": "regional train along the river",
+      "why": "Terraced vineyards and quinta tastings"
+    },
+    {
+      "name": "Guimarães",
+      "minutes": 75,
+      "mode": "regional train",
+      "why": "Medieval birthplace of Portugal"
+    },
+    {
+      "name": "Braga",
+      "minutes": 60,
+      "mode": "regional train",
+      "why": "Bom Jesus staircase and churches"
+    },
+    {
+      "name": "Aveiro & Costa Nova",
+      "minutes": 70,
+      "mode": "regional train",
+      "why": "Canals and striped beach houses"
+    },
+    {
+      "name": "Coimbra",
+      "minutes": 70,
+      "mode": "Alfa Pendular or Intercidades",
+      "why": "Historic university and library"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "lisbon",
+    "coimbra",
+    "lagos",
+    "madrid",
+    "salamanca",
+    "seville"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Francesinha (meat sandwich under cheese and beer sauce)",
+      "Tripas à moda do Porto",
+      "Bifana (pork sandwich)",
+      "Pastel de nata",
+      "Bacalhau (salt cod)",
+      "Port wine and vinho verde",
+      "Grilled sardines (June)"
+    ],
+    "cheap_eats": [
+      "Prato do dia lunch at tascas (about EUR 8-12)",
+      "Bifanas and prego sandwiches",
+      "Mercado do Bolhão stalls",
+      "Francesinha shared between two"
+    ],
+    "coffee": [
+      "Majestic Café (1920s Art Nouveau café on Rua Santa Catarina; pricey)",
+      "Neighborhood pastelarias for an espresso ('cimbalino')"
+    ],
+    "markets": [
+      "Mercado do Bolhão",
+      "Mercado Bom Sucesso (food hall)"
+    ],
+    "typical_prices": {
+      "coffee": 1,
+      "beer": 2.5,
+      "cheap_meal": 10,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Galerias de Paris & Rua Cândido dos Reis",
+        "vibe": "Street-party bar strip, the main student night out"
+      },
+      {
+        "name": "Ribeira",
+        "vibe": "Riverside bars, touristy but scenic"
+      },
+      {
+        "name": "Passos Manuel & Bolhão",
+        "vibe": "Alternative clubs and live music"
+      },
+      {
+        "name": "Bonfim",
+        "vibe": "Local bars and art spaces"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Maus Hábitos",
+        "type": "arts space, bar and club",
+        "note": "Fourth-floor art space, restaurant, concert room and club on Rua Passos Manuel; second space in Bonfim"
+      },
+      {
+        "name": "Hot Five Jazz & Blues Club",
+        "type": "live music club",
+        "note": "Long-running jazz and blues club with weekly jam sessions"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Dinner 8-10pm; bars to 2am (Galerias crowds spill outside); clubs to 6am on weekends.",
+    "dress_code_note": "Casual.",
+    "student_nights": "Erasmus organizations run weekly parties and pub crawls; Queima das Fitas in May is the big student festival."
+  },
+  "cannabis": {
+    "status": "decriminalized for personal use (no legal sales)",
+    "summary": "See country rules. Men offering hashish around Ribeira and the Baixa usually sell fakes; buying is still illegal.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Street drinking is common around Galerias de Paris, but the city restricts takeaway alcohol sales and glass late at night in parts of the center.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Fantasporto film festival (February-March)"
+    ],
+    "May": [
+      "Queima das Fitas student festival"
+    ],
+    "Jun": [
+      "São João: all-night street party with plastic hammers, grilled sardines and fireworks (23-24 June)",
+      "Primavera Sound Porto",
+      "Serralves em Festa"
+    ],
+    "Sep": [
+      "Wine harvest season in the Douro"
+    ],
+    "Dec": [
+      "Christmas lights and New Year's Eve on Avenida dos Aliados"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "Rainy, cold houses with little heating"
+      },
+      {
+        "month": "23 June",
+        "why": "São João is unmissable but beds book out and prices spike"
+      }
+    ],
+    "weather_summary": "Atlantic: warm, dry summers tempered by sea mist; wet, mild winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      45
+    ],
+    "budget_hotel": [
+      60,
+      110
+    ],
+    "mid_hotel": [
+      100,
+      180
+    ],
+    "daily_budget": 50,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 3 per person per night (guests over 13), charged for up to 7 consecutive nights.",
+      "verification": "verified",
+      "sources": [
+        "https://www.dn.pt/local-geral/taxa-turistica-do-porto-sobe-para-tres-euros-a-partir-de-hoje-mais-50",
+        "https://dinheirovivo.dn.pt/economia/municpios-arrecadam-receita-histrica-de-176-milhes-de-euros-com-taxa-turstica-em-2025"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe; petty theft in tourist crowds is the main issue.",
+    "pickpocket_hotspots": [
+      "Ribeira and the Dom Luís I bridge",
+      "São Bento station",
+      "Tram 1 and crowded metro trains",
+      "Galerias de Paris on weekend nights"
+    ],
+    "scams": [
+      "Fake hashish and cocaine sellers in the center",
+      "Unofficial 'guides' and petition signers",
+      "Overpriced port tastings on the Ribeira strip; go to the Gaia lodges"
+    ],
+    "areas_caution_night": [],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely; some tascas and market stalls are cash only. Use Multibanco ATMs, not Euronet.",
+    "tap_water": "Safe.",
+    "plug": "Type F",
+    "closures": "Some museums close on Mondays; small shops close for lunch and on Sundays.",
+    "lgbtq": "Friendly; a smaller scene than Lisbon.",
+    "accessibility": "Very steep streets, stairs and slippery cobbles; the metro and riverside are easier."
+  },
+  "etiquette": [
+    "Learn 'obrigado/obrigada' and don't speak Spanish by default",
+    "Lunch around 12:30-2pm, dinner from 8pm",
+    "The bread and olives brought to the table are charged if eaten",
+    "Wear grippy shoes on the calçada"
+  ],
+  "rules_and_fines_2026": [
+    "Tourist tax EUR 3 per night for guests over 13, up to 7 nights",
+    "Andante occasional tickets from Z3 upward rose in 2026 (Z4 airport trip now EUR 2.30); Z2 and monthly passes unchanged",
+    "Night limits on takeaway alcohol in parts of the center"
+  ],
+  "whats_new_2026": [
+    "The council plans to raise the tourist tax to EUR 4 per night; reviewed in 2026 but not yet in force",
+    "Andante fares updated for 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "food",
+      "wine",
+      "architecture",
+      "nightlife",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Boost 23-24 June (São João) and May (Queima das Fitas); a base for Douro, Braga and Guimarães day trips. Watch for the planned tourist-tax rise to EUR 4."
+  },
+  "sources": [
+    {
+      "label": "RTP: Andante occasional ticket prices for 2026",
+      "url": "https://www.rtp.pt/noticias/economia/precos-dos-bilhetes-ocasionais-andante-da-amp-aumentam-em-2026-a-partir-do-titulo-z3_n1705995",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Andante: paying with Visa and Mastercard",
+      "url": "https://andante.pt/en/purchase/visa-mastercard/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Diário de Notícias: Porto tourist tax rises to EUR 3",
+      "url": "https://www.dn.pt/local-geral/taxa-turistica-do-porto-sobe-para-tres-euros-a-partir-de-hoje-mais-50",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dinheiro Vivo: tourist tax revenue and Porto's planned rise (2 March 2026)",
+      "url": "https://dinheirovivo.dn.pt/economia/municpios-arrecadam-receita-histrica-de-176-milhes-de-euros-com-taxa-turstica-em-2025",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Maus Hábitos",
+      "url": "https://maushabitos.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hot Five Jazz & Blues Club",
+      "url": "https://www.hotfive.pt/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Majestic Café",
+      "url": "https://www.cafemajestic.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport taxi and ride-hailing fares",
+      "Andante card fee and Tour 1/Tour 3 prices for 2026",
+      "Whether contactless rules (stations, EUR 7.75 cap) still match the pilot terms",
+      "Whether the tourist tax has risen to EUR 4",
+      "Livraria Lello, Clérigos, Palácio da Bolsa and Serralves prices",
+      "Night bus network",
+      "Takeaway-alcohol restrictions",
+      "Event dates (Queima das Fitas, Primavera Sound, Fantasporto)",
+      "venue list"
+    ]
+  }
+}

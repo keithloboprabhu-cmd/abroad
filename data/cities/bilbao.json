@@ -1,0 +1,602 @@
+{
+  "id": "bilbao",
+  "name": "Bilbao",
+  "country_code": "ES",
+  "region": "Southern Europe",
+  "lat": 43.263,
+  "lng": -2.935,
+  "timezone": "Europe/Madrid",
+  "currency": "EUR",
+  "languages": [
+    "Spanish",
+    "Basque"
+  ],
+  "tagline": "A former steel town remade around the Guggenheim, with the best pintxo bars in Spain and green hills on every side.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Deusto",
+      "University of the Basque Country (UPV/EHU), Leioa and Bilbao campuses",
+      "USAC and API programs"
+    ],
+    "note": "Smaller than Madrid or Barcelona for US programs; students come for Spanish immersion, business at Deusto and an easy base for the Basque coast."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BIO",
+        "name": "Bilbao (Loiu)",
+        "km_to_center": 12
+      },
+      {
+        "iata": "SDR",
+        "name": "Santander Seve Ballesteros (some Ryanair routes)",
+        "km_to_center": 100
+      },
+      {
+        "iata": "VIT",
+        "name": "Vitoria-Gasteiz (a few budget routes)",
+        "km_to_center": 65
+      }
+    ],
+    "main_rail_stations": [
+      "Bilbao-Abando Indalecio Prieto (Renfe long distance to Madrid and Barcelona, Cercanías)",
+      "Bilbao-Concordia (narrow-gauge trains to Cantabria)",
+      "Euskotren stations at Zazpikaleak/Casco Viejo and Atxuri"
+    ],
+    "intercity_bus": "Bilbao Intermodal (Termibus) by San Mamés: PESA and Lurraldebus to San Sebastián, Alsa to Santander, Madrid and beyond, FlixBus"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BIO",
+      "mode": "bus",
+      "route": "Bizkaibus A3247",
+      "to": "Alameda Recalde, Plaza Moyúa, Gran Vía and Bilbao Intermodal (Termibus)",
+      "minutes": 25,
+      "price": 5,
+      "currency": "EUR",
+      "notes": "Single ticket bought on board (cash or contactless); much cheaper per ride with a Barik card. Runs from about 6am to midnight from the airport, every 15-20 minutes.",
+      "verification": "verified",
+      "sources": [
+        "https://www.nomadotravel.app/es/guides/bilbao-airport-guide",
+        "https://www.spain.info/en/aeroplane/bilbao-airport"
+      ]
+    },
+    {
+      "from_iata": "BIO",
+      "mode": "taxi",
+      "route": "Taxi rank outside arrivals",
+      "to": "City center",
+      "minutes": 15,
+      "price": null,
+      "currency": "EUR",
+      "notes": "The tourism board gives about EUR 27-30 to the center and EUR 32-35 to the Intermodal bus station.",
+      "verification": "verified",
+      "source": "https://www.spain.info/en/aeroplane/bilbao-airport"
+    },
+    {
+      "from_iata": "SDR",
+      "mode": "bus",
+      "route": "Alsa coach from Santander bus station (bus from the airport to Santander first)",
+      "to": "Bilbao Intermodal",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Only worth it for a much cheaper flight; allow about 2 hours door to door.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The center, the old town and the riverside museums are walkable. Two metro lines run down both banks of the river to the beaches at Getxo and Sopela, plus a riverside tram, Bilbobus city buses, Euskotren and the Artxanda funicular.",
+    "tickets": [
+      {
+        "name": "Metro trip with a Barik card (zone 1)",
+        "price": 0.61,
+        "currency": "EUR",
+        "notes": "2026 Barik fare, valid 21 February to 31 December 2026: EUR 0.71 for two zones, EUR 0.78 for three. The rechargeable Barik card is shared by metro, tram, Bilbobus, Bizkaibus and Euskotren; paper single tickets cost much more.",
+        "verification": "verified",
+        "source": "https://www.ctb.eus/en/fares-barik-14-july-31-december-2023"
+      },
+      {
+        "name": "Tram single (paper ticket)",
+        "price": 2,
+        "currency": "EUR",
+        "notes": "Approved 2026 fare; trips paid with a Barik card cost a fraction of this.",
+        "verification": "verified",
+        "source": "https://www.euskadi.eus/bopv2/datos/2026/04/2601569a.pdf"
+      },
+      {
+        "name": "Artxanda funicular single",
+        "price": 3.5,
+        "currency": "EUR",
+        "notes": "EUR 6 return (2026 fares).",
+        "verification": "verified",
+        "source": "https://www.euskadi.eus/bopv2/datos/2026/04/2601569a.pdf"
+      }
+    ],
+    "passes": [
+      "Barik card: pay-as-you-go across all Bizkaia transport, with cheaper trips the more you ride",
+      "Bidai monthly multimodal passes; the cheaper Gazte passes for under-26s require registration as a Bizkaia resident",
+      "Bilbao Bizkaia Card (tourist card with transport and museum entry)"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Metro Bilbao",
+      "Bizkaibus",
+      "Bilbobus",
+      "Moovit",
+      "Renfe"
+    ],
+    "rideshare": [
+      "Uber (limited; mostly taxis)",
+      "FREENOW (taxis)"
+    ],
+    "bikes_scooters": "Bilbaobizi municipal bike share and riverside bike lanes; the center is flat along the river but steep on both sides.",
+    "night_transport": "The metro runs all night on Saturday nights and Bilbobus runs night lines on weekends; otherwise taxis."
+  },
+  "neighborhoods": [
+    {
+      "name": "Casco Viejo (Siete Calles)",
+      "vibe": "Medieval lanes, Plaza Nueva pintxo bars, La Ribera market",
+      "stay_here_if": "You want to step out into the bars and old town"
+    },
+    {
+      "name": "Abando / Ensanche",
+      "vibe": "Elegant 19th-century grid, Gran Vía shopping, main station",
+      "stay_here_if": "You want central, safe and well connected"
+    },
+    {
+      "name": "Bilbao La Vieja & San Francisco",
+      "vibe": "Street art, galleries, alternative bars, multicultural",
+      "stay_here_if": "You want cheaper beds and creative nightlife"
+    },
+    {
+      "name": "Indautxu",
+      "vibe": "Residential, plenty of bars and restaurants",
+      "stay_here_if": "You want a local feel close to the center"
+    },
+    {
+      "name": "Deusto",
+      "vibe": "University district across the river from the Guggenheim",
+      "stay_here_if": "You are studying at Deusto or want a student area"
+    },
+    {
+      "name": "Getxo (Algorta, Las Arenas)",
+      "vibe": "Seaside suburb with beaches and the Vizcaya Bridge, 25 minutes by metro",
+      "stay_here_if": "You want the beach and surf over city nights"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Guggenheim Museum Bilbao",
+      "category": "museum",
+      "why": "Frank Gehry's titanium landmark, with Koons's 'Puppy' and Bourgeois's 'Maman' outside",
+      "price_note": "EUR 15; students 18-26 EUR 7.50; under 18 free; EUR 20 combined with the Fine Arts Museum (EUR 10 for students). Closed most Mondays outside summer.",
+      "booking": "recommended",
+      "student_tip": "Bring a student card for the half-price ticket; half price again in the last hours of an exhibition's final day",
+      "verification": "verified",
+      "source": "https://guggenheim-bilbao.eus/en/hours-and-admission"
+    },
+    {
+      "name": "Bilbao Fine Arts Museum (Bilbao Museoa)",
+      "category": "museum",
+      "why": "Spanish masters from El Greco and Goya to Basque modernists",
+      "price_note": "EUR 12, reduced EUR 6, under 18 free. Free on Tuesdays (part of the collection only). Open every day.",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://bilbaomuseoa.eus/visita/planifica-tu-visita"
+    },
+    {
+      "name": "Casco Viejo & Plaza Nueva",
+      "category": "neighborhood",
+      "why": "The Seven Streets and an arcaded square lined with pintxo bars",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Mercado de la Ribera",
+      "category": "food",
+      "why": "Huge riverside market hall with produce upstairs and a pintxo food hall",
+      "price_note": "Free entry",
+      "booking": "none"
+    },
+    {
+      "name": "Artxanda funicular & viewpoint",
+      "category": "viewpoint",
+      "why": "A short ride up to the best panorama of the city and the river",
+      "price_note": "EUR 3.50 single, EUR 6 return; or hike up free",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.euskadi.eus/bopv2/datos/2026/04/2601569a.pdf"
+    },
+    {
+      "name": "Riverside walk: Abandoibarra to Zubizuri",
+      "category": "outdoors",
+      "why": "The regenerated waterfront past Calatrava's white footbridge and the Guggenheim",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Vizcaya Bridge (Puente Colgante)",
+      "category": "landmark",
+      "why": "The world's oldest transporter bridge (1893), a UNESCO site at the river mouth",
+      "price_note": "Small fare for the gondola crossing; the top walkway costs extra",
+      "booking": "none",
+      "student_tip": "Metro to Areeta, walk across the top, then explore Getxo's old port"
+    },
+    {
+      "name": "Azkuna Zentroa (Alhóndiga)",
+      "category": "culture",
+      "why": "A wine warehouse turned culture center, with 43 columns all different and a glass-bottomed rooftop pool",
+      "price_note": "Free to enter; exhibitions and cinema vary",
+      "booking": "none"
+    },
+    {
+      "name": "San Mamés & Athletic Club Museum",
+      "category": "sports",
+      "why": "Home of Athletic Club, which fields only Basque-raised players",
+      "price_note": "Paid tours; match tickets sell fast",
+      "booking": "recommended"
+    },
+    {
+      "name": "Basilica of Begoña",
+      "category": "landmark",
+      "why": "Hilltop basilica reached by public lift from the old town",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Fine Arts Museum free on Tuesdays (part of the collection)",
+    "Puppy, Maman and the Guggenheim exterior are free to see",
+    "Hike up to Artxanda instead of taking the funicular",
+    "Doña Casilda park and the riverside promenade",
+    "Thursday 'pintxo-pote' evenings: a drink and a pintxo at a set low price in some districts",
+    "Metro to the beaches at Getxo and Sopela for a trip fare"
+  ],
+  "student_discounts": [
+    "Guggenheim student ticket (ages 18-26) at half price",
+    "Student combined ticket for the Guggenheim and Fine Arts Museum",
+    "Barik card fares far below paper tickets"
+  ],
+  "hidden_gems": [
+    "Street art and small galleries in Bilbao La Vieja",
+    "Zorrotzaurre, a former industrial island being reinvented",
+    "Etxebarria park viewpoint",
+    "Algorta old port in Getxo",
+    "La Ribera's lower-floor stalls for cheap lunch"
+  ],
+  "day_trips": [
+    {
+      "name": "San Sebastián",
+      "minutes": 75,
+      "mode": "PESA or Lurraldebus coach",
+      "why": "La Concha bay and the Parte Vieja pintxo bars"
+    },
+    {
+      "name": "San Juan de Gaztelugatxe",
+      "minutes": 70,
+      "mode": "Bizkaibus to Bermeo, then on foot",
+      "why": "A hermitage on a rocky islet reached by 241 steps; free entry needs a reservation in busy months"
+    },
+    {
+      "name": "Gernika & Urdaibai (Mundaka)",
+      "minutes": 50,
+      "mode": "Euskotren",
+      "why": "The town Picasso painted, the Assembly House oak and a famous surf wave"
+    },
+    {
+      "name": "Getxo & the Vizcaya Bridge",
+      "minutes": 25,
+      "mode": "metro",
+      "why": "Beaches, cliffs and the transporter bridge"
+    },
+    {
+      "name": "Vitoria-Gasteiz",
+      "minutes": 60,
+      "mode": "coach",
+      "why": "The Basque capital's medieval hill town and green belt"
+    },
+    {
+      "name": "Santander",
+      "minutes": 80,
+      "mode": "Alsa coach",
+      "why": "Bay beaches and the Magdalena peninsula"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "san-sebastian",
+    "bordeaux",
+    "madrid",
+    "barcelona",
+    "salamanca",
+    "porto"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pintxos at the bar (gilda, txistorra, croquetas)",
+      "Bacalao al pil-pil",
+      "Txangurro (spider crab)",
+      "Idiazabal cheese",
+      "Txakoli white wine poured from a height",
+      "Kalimotxo (red wine and cola)",
+      "Bollo de mantequilla and carolinas, Bilbao pastries"
+    ],
+    "cheap_eats": [
+      "Pintxo crawls in Plaza Nueva and Ledesma street",
+      "Menú del día lunch (about EUR 14-18)",
+      "La Ribera market food hall",
+      "Thursday pintxo-pote deals"
+    ],
+    "coffee": [
+      "Classic cafés along Gran Vía and the Jardines de Albia",
+      "Specialty coffee bars in Indautxu and Bilbao La Vieja"
+    ],
+    "markets": [
+      "Mercado de la Ribera",
+      "Sunday flea and flower market at Plaza Nueva"
+    ],
+    "typical_prices": {
+      "coffee": 1.8,
+      "beer": 2.8,
+      "cheap_meal": 15,
+      "sit_down_meal": 35,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Casco Viejo (Plaza Nueva, Calle Somera)",
+        "vibe": "Pintxo-and-drinks crawls that turn into late bars"
+      },
+      {
+        "name": "Bilbao La Vieja & San Francisco",
+        "vibe": "Alternative bars, live music, mixed crowd"
+      },
+      {
+        "name": "Licenciado Poza ('Pozas') near San Mamés",
+        "vibe": "Student and football bars"
+      },
+      {
+        "name": "Indautxu & Ledesma",
+        "vibe": "After-work pintxos and drinks"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Kafe Antzokia",
+        "type": "concert venue",
+        "note": "Basque-language cultural center and concert hall in a former cinema on San Vicente street"
+      },
+      {
+        "name": "Santana 27",
+        "type": "concert venue and club",
+        "note": "Big rock and electronic venue in an industrial unit on the Santa Ana estate; busy late-2026 calendar"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Pintxos 7-10pm; bars to 2-3am on weekends; clubs and concert venues to 5-6am.",
+    "dress_code_note": "Casual; clubs may refuse sportswear and flip-flops.",
+    "student_nights": "Erasmus and Deusto student nights run mid-week in the old town and Pozas; Thursday pintxo-pote is the cheapest night out."
+  },
+  "cannabis": {
+    "status": "decriminalized in private; fined in public",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Street drinking is restricted by city bylaw and can be fined, though rules are relaxed in festival zones during Aste Nagusia.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Carnival"
+    ],
+    "Jul": [
+      "Bilbao BBK Live music festival on Mount Kobetamendi"
+    ],
+    "Aug": [
+      "Aste Nagusia (Semana Grande): nine days of concerts, fireworks and street bars from the Saturday after 15 August"
+    ],
+    "Oct": [
+      "Bilbao Night Marathon"
+    ],
+    "Nov": [
+      "Zinebi documentary and short film festival",
+      "BIME music conference and festival"
+    ],
+    "Dec": [
+      "Santo Tomás fair: txistorra and cider stalls on 21 December"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Feb",
+        "why": "The wettest months on a very rainy coast; short days"
+      },
+      {
+        "month": "Aug",
+        "why": "Aste Nagusia is great fun but beds book out and prices jump"
+      }
+    ],
+    "weather_summary": "Mild and wet Atlantic climate: green all year, rarely hot, frequent drizzle; summers around the mid-20s °C."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      50
+    ],
+    "budget_hotel": [
+      70,
+      120
+    ],
+    "mid_hotel": [
+      120,
+      200
+    ],
+    "daily_budget": 55,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "Per person per night from 1 January 2027: hostels EUR 1, 1-star EUR 1, 2-star EUR 1.50, 3-star EUR 2, 4-star EUR 4, 5-star EUR 5; short-term rentals EUR 6.50. Charged for up to 6 consecutive nights; guests under 18 are exempt.",
+      "verification": "verified",
+      "sources": [
+        "https://www.hosteltur.com/177628_bilbao-cobrara-65-euros-por-persona-la-estancia-en-apartamentos-turisticos.html",
+        "https://www.eldiario.es/euskadi/impuesto-turistico-vasco-empieza-perfilarse-ayuntamientos-pisos-punto-mira_1_13428095.html",
+        "https://vivirediciones.es/?p=1125126"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe; petty theft in festival crowds and busy bars is the main risk.",
+    "pickpocket_hotspots": [
+      "Casco Viejo bars and Plaza Nueva on weekend nights",
+      "Aste Nagusia crowds in August",
+      "Abando station and the Intermodal bus station",
+      "Crowded metro trains after concerts and matches"
+    ],
+    "scams": [
+      "Fake short-term rental listings asking for bank-transfer deposits",
+      "Unlicensed taxis touting at the bus station; use the rank or an app"
+    ],
+    "areas_caution_night": [],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards nearly everywhere; a few old-school pintxo bars prefer cash for small rounds.",
+    "tap_water": "Safe and soft-tasting.",
+    "plug": "Type C/F",
+    "closures": "Small shops close about 1:30-4:30pm and on Sundays; the Guggenheim closes most Mondays outside summer.",
+    "lgbtq": "Friendly and relaxed; a small scene around the old town and Bilbao La Vieja.",
+    "accessibility": "The riverside, center and metro are accessible; the old town is flat but the hills on both sides are steep (public lifts help)."
+  },
+  "etiquette": [
+    "In pintxo bars, ask or point, keep track of what you ate and tell the bartender when you pay",
+    "A greeting in Basque goes down well: kaixo (hi), eskerrik asko (thank you)",
+    "Order a 'zurito' (small beer) to pace a pintxo crawl",
+    "Dinner starts around 9pm"
+  ],
+  "rules_and_fines_2026": [
+    "A tourist stay tax for all of Bizkaia was approved in 2026 and starts on 1 January 2027 (up to 6 nights; under-18s exempt)",
+    "Barik card fares for 2026 run from 21 February to 31 December; paper tickets cost several times more",
+    "Street drinking can be fined outside festival zones"
+  ],
+  "whats_new_2026": [
+    "Bilbao approved its 2027 fiscal ordinances on 24 September 2026, including the new tourist stay tax",
+    "2026 Barik metro fare: EUR 0.61 per zone-1 trip"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "architecture",
+      "art",
+      "food",
+      "day-trips",
+      "beach"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Pair with San Sebastián (75 minutes) for a Basque trip. Boost late August for Aste Nagusia and early July for BBK Live; warn about rain November-February. Tourist-tax figures come from the draft ordinance reported in July-August 2026; one report put tourist apartments at EUR 6.50 and another at EUR 3.50, so only the agreed EUR 6.50 rate for tourist flats is used."
+  },
+  "sources": [
+    {
+      "label": "Nomado Travel: Bilbao airport guide",
+      "url": "https://www.nomadotravel.app/es/guides/bilbao-airport-guide",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Spain.info: Bilbao airport transport",
+      "url": "https://www.spain.info/en/aeroplane/bilbao-airport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "CTB: Barik fares 21 February - 31 December 2026",
+      "url": "https://www.ctb.eus/en/fares-barik-14-july-31-december-2023",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BOPV 14 April 2026: Euskotren, tram and Artxanda funicular fares for 2026",
+      "url": "https://www.euskadi.eus/bopv2/datos/2026/04/2601569a.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Guggenheim Bilbao: hours and admission",
+      "url": "https://guggenheim-bilbao.eus/en/hours-and-admission",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bilbao Museoa: plan your visit",
+      "url": "https://bilbaomuseoa.eus/visita/planifica-tu-visita",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Hosteltur: Bilbao tourist tax rates (22 July 2026)",
+      "url": "https://www.hosteltur.com/177628_bilbao-cobrara-65-euros-por-persona-la-estancia-en-apartamentos-turisticos.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "elDiario.es: Basque tourist tax rates by city (4 August 2026)",
+      "url": "https://www.eldiario.es/euskadi/impuesto-turistico-vasco-empieza-perfilarse-ayuntamientos-pisos-punto-mira_1_13428095.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Vivir: Bilbao approves 2027 fiscal ordinances (24 September 2026)",
+      "url": "https://vivirediciones.es/?p=1125126",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Moncloa.com: Basque tourist tax from 1 January 2027 (5 August 2026)",
+      "url": "https://www.moncloa.com/2026/08/05/impuesto-turistico-euskadi-viviendas-turisticas-3411026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Kafe Antzokia",
+      "url": "https://www.kafeantzokia.eus/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Santana 27",
+      "url": "https://www.santana27.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Final Bilbao tourist-tax rates once the ordinance is published (figures are from the July-August 2026 draft; tourist-apartment rate conflicts: EUR 6.50 vs EUR 3.50)",
+      "Paper metro single ticket price (not found on an official page)",
+      "A3247 fare with a Barik card",
+      "Santander airport connection times",
+      "Gaztelugatxe reservation rules and dates",
+      "Vizcaya Bridge, Athletic museum prices",
+      "Night metro and Bilbobus night-line schedule",
+      "Street-drinking bylaw and fine amounts",
+      "Event dates (BBK Live, Aste Nagusia, Zinebi, BIME)",
+      "Uber availability in Bilbao",
+      "venue list"
+    ]
+  }
+}

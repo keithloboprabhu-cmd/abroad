@@ -1,0 +1,495 @@
+{
+  "id": "lagos",
+  "name": "Lagos and the Algarve",
+  "country_code": "PT",
+  "region": "Southern Europe",
+  "lat": 37.1028,
+  "lng": -8.673,
+  "timezone": "Europe/Lisbon",
+  "currency": "EUR",
+  "languages": [
+    "Portuguese"
+  ],
+  "tagline": "Golden sea stacks at Ponta da Piedade, kayak grottoes and a lively backpacker old town at the western end of the Algarve.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "University of the Algarve (Faro and Portimão campuses)"
+    ],
+    "note": "Not a study base; a classic spring-break and long-weekend trip from Lisbon, Seville or Madrid, best April to October."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "FAO",
+        "name": "Faro",
+        "km_to_center": 85
+      },
+      {
+        "iata": "LIS",
+        "name": "Lisbon (more long-haul flights)",
+        "km_to_center": 300
+      }
+    ],
+    "main_rail_stations": [
+      "Lagos (end of the Algarve line; regional trains to Portimão, Tunes, Faro and Vila Real de Santo António)"
+    ],
+    "intercity_bus": "Rede Expressos and FlixBus to Lisbon (about 4 hours) and Seville; Vamus regional buses to Sagres, Portimão and Faro from the bus station by the marina"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "FAO",
+      "mode": "bus",
+      "route": "Vamus Aerobus from Faro airport (via Albufeira, Lagoa and Portimão)",
+      "to": "Lagos",
+      "minutes": 115,
+      "price": 17,
+      "currency": "EUR",
+      "notes": "About 8 departures a day May-October but only 2 a day November-April; no reservations, cash to the driver or the ticket machine. Sources disagree on the line number (55 or 56).",
+      "verification": "verified",
+      "source": "https://www.portugalexpert.de/de/algarve-aerobus-56-vom-faro-airport-nach-albufeira-und-lagos/"
+    },
+    {
+      "from_iata": "FAO",
+      "mode": "bus + train",
+      "route": "Bus 16 to Faro station, then a direct regional train to Lagos",
+      "to": "Lagos station",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Since 19 July 2026 electric trains run straight through from Vila Real de Santo António and Faro to Lagos with no change. The best winter option; check CP fares and times.",
+      "verification": "verified",
+      "source": "https://www.cp.pt/info/en/w/algarve-line-eletric-trains"
+    },
+    {
+      "from_iata": "LIS",
+      "mode": "coach or train",
+      "route": "Rede Expressos/FlixBus from Sete Rios or Oriente, or Intercidades to Tunes and a regional train",
+      "to": "Lagos",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "About 4 hours either way; often cheaper flights into Lisbon offset the long transfer.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The old town, marina and town beaches are walkable; Ponta da Piedade is a 30-minute cliff walk. A Onda town buses reach the outer beaches and Luz; Vamus buses and regional trains run along the coast.",
+    "tickets": [
+      {
+        "name": "Vamus Aerobus single, Faro airport to Lagos",
+        "price": 17,
+        "currency": "EUR",
+        "notes": "The main regional bus fare most visitors pay.",
+        "verification": "verified",
+        "source": "https://www.portugalexpert.de/de/algarve-aerobus-56-vom-faro-airport-nach-albufeira-und-lagos/"
+      },
+      {
+        "name": "A Onda town bus single",
+        "price": null,
+        "currency": "EUR",
+        "notes": "Ten color-coded lines; the Blue line serves the beaches. Fares are published only as images on the operator's site. Under-23s can ride free with a Passe Jovem issued at the bus terminal (check eligibility for visitors).",
+        "verification": "verified",
+        "sources": [
+          "https://www.cm-lagos.pt/areas-de-atuacao/transportes-urbanos",
+          "https://www.aonda.pt/"
+        ]
+      }
+    ],
+    "passes": [
+      "Passe Jovem (free A Onda rides for under-23s with the pass)"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "CP",
+      "Moovit",
+      "Rede Expressos",
+      "FlixBus"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt"
+    ],
+    "bikes_scooters": "Bike and e-bike rentals for the coast road to Luz; cliff paths are walking only.",
+    "night_transport": "None to speak of; the old town is walkable, and taxis or ride-hailing cover the beaches."
+  },
+  "neighborhoods": [
+    {
+      "name": "Old Town (Centro Histórico)",
+      "vibe": "Whitewashed lanes, bars and hostels inside the walls",
+      "stay_here_if": "You want nightlife and everything on foot"
+    },
+    {
+      "name": "Marina & Meia Praia side",
+      "vibe": "Modern apartments by the long beach and the station",
+      "stay_here_if": "You want quieter nights and an early bus or train"
+    },
+    {
+      "name": "Ponta da Piedade / Porto de Mós",
+      "vibe": "Clifftop villas and apartments above the coves",
+      "stay_here_if": "You want sunrise views and beach walks"
+    },
+    {
+      "name": "Praia da Luz",
+      "vibe": "Small resort village 10 minutes west by bus",
+      "stay_here_if": "You want calm and a family-friendly beach"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Ponta da Piedade",
+      "category": "viewpoint",
+      "why": "Golden sea stacks, arches and grottoes with a lighthouse on top",
+      "price_note": "Free to walk; boat and kayak grotto tours paid",
+      "booking": "none",
+      "student_tip": "Go at sunrise or sunset to beat the tour groups"
+    },
+    {
+      "name": "Grotto boat or kayak tour",
+      "category": "experience",
+      "why": "Paddle or ride through the caves below Ponta da Piedade",
+      "price_note": "Paid; small boats from the marina and Ponta da Piedade steps",
+      "booking": "recommended"
+    },
+    {
+      "name": "Praia do Camilo",
+      "category": "outdoors",
+      "why": "Postcard cove reached by a long wooden staircase",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Praia Dona Ana",
+      "category": "outdoors",
+      "why": "Sheltered cove framed by rock stacks, close to town",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Meia Praia",
+      "category": "outdoors",
+      "why": "Four kilometers of sand east of town; water sports",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Old town walls & Forte da Ponta da Bandeira",
+      "category": "history",
+      "why": "17th-century fort guarding the harbor and restored town walls",
+      "price_note": "Small fee for the fort",
+      "booking": "none"
+    },
+    {
+      "name": "Mercado de Escravos (Slave Market Museum)",
+      "category": "museum",
+      "why": "Museum on the site of one of Europe's earliest slave markets, telling the story of the Atlantic slave trade",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Igreja de Santo António",
+      "category": "landmark",
+      "why": "Small church with gilded baroque woodwork, part of the municipal museum",
+      "price_note": "Paid (combined with the municipal museum)",
+      "booking": "none"
+    },
+    {
+      "name": "Seven Hanging Valleys Trail (Lagoa)",
+      "category": "outdoors",
+      "why": "Clifftop trail to Benagil and Marinha beach",
+      "price_note": "Free; bus or taxi to the trailhead",
+      "booking": "none"
+    },
+    {
+      "name": "Sagres & Cabo de São Vicente",
+      "category": "viewpoint",
+      "why": "Europe's southwestern tip, a fortress and surf beaches",
+      "price_note": "Fortress paid; cape free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Cliff walk from Praia da Batata to Ponta da Piedade",
+    "Beach-hopping the town coves",
+    "Sunset at Ponta da Piedade lighthouse",
+    "Saturday market by the bus station for fruit and picnic food",
+    "Coastal walk to Luz along the Rocha Negra cliffs"
+  ],
+  "student_discounts": [
+    "Passe Jovem free town buses for under-23s",
+    "Hostel-organized group kayak and boat trips",
+    "Cheap 'prato do dia' lunches in the old town"
+  ],
+  "hidden_gems": [
+    "Praia do Pinhão, a tiny cove below the cliffs",
+    "Canavial beach",
+    "Bensafrim and the Barão de São João forest inland",
+    "Odeceixe and the Costa Vicentina west coast",
+    "Fish auction and early-morning market"
+  ],
+  "day_trips": [
+    {
+      "name": "Sagres & Cabo de São Vicente",
+      "minutes": 50,
+      "mode": "Vamus bus",
+      "why": "Cape lighthouse, fortress and surf"
+    },
+    {
+      "name": "Benagil & Seven Hanging Valleys",
+      "minutes": 45,
+      "mode": "bus or taxi via Lagoa",
+      "why": "Sea caves and clifftop trail"
+    },
+    {
+      "name": "Portimão & Praia da Rocha",
+      "minutes": 20,
+      "mode": "regional train or bus",
+      "why": "Big beach and town"
+    },
+    {
+      "name": "Silves",
+      "minutes": 40,
+      "mode": "regional train",
+      "why": "Red Moorish castle and old capital of the Algarve"
+    },
+    {
+      "name": "Faro & the Ria Formosa",
+      "minutes": 110,
+      "mode": "regional train",
+      "why": "Old town, lagoon islands and the bone chapel"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "lisbon",
+    "seville",
+    "porto",
+    "malaga",
+    "granada",
+    "madrid"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Grilled sardines and fresh fish",
+      "Cataplana (seafood stew cooked in a copper pan)",
+      "Piri-piri chicken",
+      "Arroz de marisco",
+      "Medronho (strawberry-tree brandy)",
+      "Dom Rodrigo and almond-and-fig sweets",
+      "Pastel de nata"
+    ],
+    "cheap_eats": [
+      "Prato do dia at old-town tascas",
+      "Piri-piri chicken takeaways",
+      "Bifanas and tostas",
+      "Mercado Municipal produce for picnics"
+    ],
+    "coffee": [
+      "Old-town pastelarias for an espresso ('bica') and pastry",
+      "Brunch cafés aimed at surfers and backpackers"
+    ],
+    "markets": [
+      "Mercado Municipal (fish and produce, on the riverfront)",
+      "Saturday market near the bus station"
+    ],
+    "typical_prices": {
+      "coffee": 1.1,
+      "beer": 2.5,
+      "cheap_meal": 12,
+      "sit_down_meal": 28,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Old town (Rua 25 de Abril and around Praça Luís de Camões)",
+        "vibe": "Dense backpacker bar scene, pub crawls, late bars"
+      },
+      {
+        "name": "Marina",
+        "vibe": "Quieter terrace bars"
+      },
+      {
+        "name": "Meia Praia beach bars",
+        "vibe": "Sunset drinks in summer"
+      }
+    ],
+    "venues": [],
+    "venues_note": "Verify any venue is open before display. No individual bar could be confirmed open in late 2026; Lagos bars change hands often, so use area guidance.",
+    "typical_hours": "Dinner 7:30-10pm; bars to 2-4am in summer; quiet in winter.",
+    "dress_code_note": "Very casual; shoes and shirts required in town.",
+    "student_nights": "Hostel pub crawls run most nights from spring to autumn; drink deals are aimed squarely at backpackers."
+  },
+  "cannabis": {
+    "status": "decriminalized for personal use (no legal sales)",
+    "summary": "See country rules. Street offers in the old town are often fake and buying is still illegal.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not generally banned, but glass and drinking are restricted on beaches and in parts of town during summer; noise rules apply at night.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Carnival parades"
+    ],
+    "Apr": [
+      "Spring break and Easter crowds"
+    ],
+    "Jun": [
+      "Santos Populares street parties with grilled sardines"
+    ],
+    "Aug": [
+      "Summer concerts and town festivals; peak beach season"
+    ],
+    "Oct": [
+      "Autumn swell brings the surf season to Sagres and the west coast"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Aug",
+        "why": "Packed beaches, highest prices and Portuguese holiday crowds"
+      },
+      {
+        "month": "Nov-Mar",
+        "why": "Many bars, tours and the airport bus scale right back; cool for swimming"
+      }
+    ],
+    "weather_summary": "Sunny Mediterranean-Atlantic climate; warm, dry summers with cool Atlantic water; mild, quiet winters."
+  },
+  "costs": {
+    "hostel_bed": [
+      18,
+      45
+    ],
+    "budget_hotel": [
+      60,
+      120
+    ],
+    "mid_hotel": [
+      100,
+      200
+    ],
+    "daily_budget": 50,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Lagos as of this research.",
+      "verification": "verified",
+      "source": "https://postal.pt/algarve/ha-7-municipios-no-algarve-que-cobram-um-valor-extra-a-quem-quiser-la-dormir-saiba-quais-sao-e-quanto-se-paga/"
+    }
+  },
+  "safety": {
+    "overall": "Safe; theft from beach bags and rental cars, and rough seas, are the main risks.",
+    "pickpocket_hotspots": [
+      "Old-town bars on summer nights",
+      "Town beaches (bags left while swimming)",
+      "Parked cars at trailheads and beaches"
+    ],
+    "scams": [
+      "Fake drug sellers in the old town",
+      "Unlicensed boat-tour touts; book with licensed operators at the marina"
+    ],
+    "areas_caution_night": [],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards widely; cash for small cafés, buses and some boat tours.",
+    "tap_water": "Safe.",
+    "plug": "Type F",
+    "closures": "Much of the tourist trade slows or closes November-March; museums often close Mondays.",
+    "lgbtq": "Friendly and relaxed.",
+    "accessibility": "Steep staircases to most coves; the old town has cobbles and slopes; Meia Praia is flat."
+  },
+  "etiquette": [
+    "Respect red-flag swim warnings and cliff-edge signs",
+    "Don't climb or sit on unstable cliff edges for photos",
+    "Keep noise down walking back to residential streets",
+    "Speak Portuguese basics, not Spanish"
+  ],
+  "rules_and_fines_2026": [
+    "Lagos charges no tourist tax as of 2026, unlike seven Algarve municipalities including nearby Portimão, Lagoa and Albufeira",
+    "Algarve trains now run through to Lagos without changing at Faro (from 19 July 2026)"
+  ],
+  "whats_new_2026": [
+    "Electric trains on the Algarve line from 19 July 2026, with direct Vila Real de Santo António-Lagos services",
+    "Vamus Aerobus runs about 8 times daily in summer but only twice daily in winter"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "beach",
+      "hiking",
+      "nightlife",
+      "outdoors"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug"
+    ],
+    "notes": "Best April-June and September-October. Winter transport from Faro is thin (two airport buses a day), so suggest the train. Staying in neighboring Portimão, Lagoa or Albufeira adds their tourist tax (about EUR 2 a night in high season)."
+  },
+  "sources": [
+    {
+      "label": "Portugal Expert: Vamus Aerobus Faro airport to Lagos (2026)",
+      "url": "https://www.portugalexpert.de/de/algarve-aerobus-56-vom-faro-airport-nach-albufeira-und-lagos/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "CP: Algarve line electric trains (19 July 2026)",
+      "url": "https://www.cp.pt/info/en/w/algarve-line-eletric-trains",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Câmara Municipal de Lagos: A Onda urban buses",
+      "url": "https://www.cm-lagos.pt/areas-de-atuacao/transportes-urbanos",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "A Onda: passes",
+      "url": "https://www.aonda.pt/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Postal do Algarve: the seven Algarve municipalities with a tourist tax (21 August 2026)",
+      "url": "https://postal.pt/algarve/ha-7-municipios-no-algarve-que-cobram-um-valor-extra-a-quem-quiser-la-dormir-saiba-quais-sao-e-quanto-se-paga/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Vamus airport line number and current fare",
+      "Faro-Lagos train fare, frequency and journey time after electrification",
+      "Bus 16 fare from Faro airport",
+      "A Onda single fare",
+      "Whether Lagos has adopted a tourist tax since August 2026",
+      "Grotto tour, fort and Slave Market Museum prices",
+      "Beach alcohol and glass rules",
+      "Benagil cave access rules (landing restrictions reported)",
+      "Event dates",
+      "venue list: none confirmed"
+    ]
+  }
+}
