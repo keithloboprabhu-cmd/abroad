@@ -1,0 +1,622 @@
+{
+  "id": "frankfurt",
+  "name": "Frankfurt",
+  "country_code": "DE",
+  "region": "Central Europe",
+  "lat": 50.1109,
+  "lng": 8.6821,
+  "timezone": "Europe/Berlin",
+  "currency": "EUR",
+  "languages": [
+    "German (Hessian dialect)",
+    "English very widely spoken"
+  ],
+  "tagline": "Germany's skyscraper city: a dozen museums on one riverbank, apple wine taverns across the bridge, and the country's biggest airport 12 minutes away.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Goethe University Frankfurt",
+      "Frankfurt School of Finance & Management",
+      "Frankfurt University of Applied Sciences",
+      "Städelschule (art academy)"
+    ],
+    "note": "Goethe University is one of Germany's largest, with its main campus in leafy Westend; business and finance students come for the banking sector. Most students live in Bockenheim, Nordend and Bornheim, where rents are high by German standards."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "FRA",
+        "name": "Frankfurt Airport (Terminals 1, 2 and 3)",
+        "km_to_center": 12
+      },
+      {
+        "iata": "HHN",
+        "name": "Frankfurt-Hahn (Ryanair and other low-cost airlines; in the Hunsrück hills, far from Frankfurt)",
+        "km_to_center": 120
+      }
+    ],
+    "main_rail_stations": [
+      "Frankfurt (Main) Hauptbahnhof (one of Germany's busiest; ICE everywhere, TGV to Paris and Marseille)",
+      "Frankfurt Flughafen Fernbahnhof (long-distance station at the airport)",
+      "Frankfurt Süd (south bank, Sachsenhausen)"
+    ],
+    "intercity_bus": "FlixBus and the airport coaches use the long-distance bus station on Stuttgarter Strasse, on the south side of the Hauptbahnhof"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "FRA",
+      "mode": "train",
+      "route": "S-Bahn S8 or S9 from the Regionalbahnhof under Terminal 1",
+      "to": "Hauptbahnhof and Hauptwache",
+      "minutes": 12,
+      "price": 6.9,
+      "currency": "EUR",
+      "notes": "Airport to city is RMV price level 4: EUR 6.90 single (2026). The Airport-to-City day ticket (EUR 13.50, or EUR 22.50 for up to 5 people) covers the ride plus all city transport until 5am, so buy it if you will ride again that day. Terminal 3 (open since April 2026) is linked to Terminal 1 by the free Sky Line train. RMV notes that tap-and-go does not exist here: buy in the RMVgo app or at a machine. Deutschlandticket valid.",
+      "verification": "verified",
+      "sources": [
+        "https://www.vgf-ffm.de/fileadmin/VGF/Tickets__Tarife__Plaene/Fahrpreise/Images/Content/Preisliste_2026.pdf",
+        "https://www.rmv.de/s/en/airport-to-city"
+      ]
+    },
+    {
+      "from_iata": "FRA",
+      "mode": "train",
+      "route": "Regional or ICE trains from the long-distance or regional station",
+      "to": "Hauptbahnhof",
+      "minutes": 10,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Regional trains count as local transport on an RMV ticket; ICE trains need a DB long-distance ticket. Only worth it if a train is leaving sooner than the S-Bahn.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "HHN",
+      "mode": "bus",
+      "route": "Flibco coach via Frankfurt Airport (Terminal 1, stop P36)",
+      "to": "Frankfurt Hauptbahnhof long-distance bus station (Stuttgarter Strasse)",
+      "minutes": 130,
+      "price": null,
+      "currency": "EUR",
+      "notes": "About 2 hours 10 minutes, longer in rush hour; buses run day and night with luggage included. Flibco's page quotes online fares from about EUR 19-21 one way, depending on the date, so book ahead and check the bus that matches your flight.",
+      "verification": "verified",
+      "source": "https://www.flibco.com/de/lines/frankfurt-am-main-flughafen-frankfurt-hahn"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "U-Bahn, trams, S-Bahn and buses on RMV tickets. The whole city is one fare zone except trips to the airport, which cost more. No barriers; buy before boarding. The center, the Museumsufer and Sachsenhausen are all walkable.",
+    "tickets": [
+      {
+        "name": "Single ticket, Frankfurt city (price level 3)",
+        "price": 3.8,
+        "currency": "EUR",
+        "notes": "Unchanged in 2026; not valid to or from the airport. RMV is not raising fares on 1 January 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://www.vgf-ffm.de/fileadmin/VGF/Tickets__Tarife__Plaene/Fahrpreise/Images/Content/Preisliste_2026.pdf",
+          "https://www.hessenschau.de/wirtschaft/rmv-und-nvv-neue-oepnv-preise-in-hessen-fuer-bus--und-bahnfahrer-ab-2026-v1,rmv-nvv-fahrpreise-2026-100.html"
+        ]
+      },
+      {
+        "name": "Day ticket, Frankfurt city",
+        "price": 7.75,
+        "currency": "EUR",
+        "notes": "Up from EUR 7.40 in 2025; pays off on the third ride. Does not include the airport.",
+        "verification": "verified",
+        "sources": [
+          "https://www.vgf-ffm.de/fileadmin/VGF/Tickets__Tarife__Plaene/Fahrpreise/Images/Content/Preisliste_2026.pdf",
+          "https://www.hessenschau.de/wirtschaft/rmv-und-nvv-neue-oepnv-preise-in-hessen-fuer-bus--und-bahnfahrer-ab-2026-v1,rmv-nvv-fahrpreise-2026-100.html"
+        ]
+      },
+      {
+        "name": "Group day ticket, Frankfurt city (up to 5 people)",
+        "price": 14.8,
+        "currency": "EUR",
+        "verification": "verified",
+        "source": "https://www.vgf-ffm.de/fileadmin/VGF/Tickets__Tarife__Plaene/Fahrpreise/Images/Content/Preisliste_2026.pdf"
+      },
+      {
+        "name": "Airport-to-City day ticket (airport plus city, until 5am)",
+        "price": 13.5,
+        "currency": "EUR",
+        "notes": "EUR 22.50 for a group of up to 5. Bought on the day only, as a web ticket or wallet pass.",
+        "verification": "verified",
+        "source": "https://www.rmv.de/s/en/airport-to-city"
+      }
+    ],
+    "passes": [
+      "Deutschlandticket (see country rules) covers all RMV transport including the airport and regional trains to Heidelberg, Mainz and the Rhine valley",
+      "Frankfurt Card bundles transport with museum discounts; check whether the discounts beat a day ticket plus student prices",
+      "MuseumsuferTicket and MuseumsuferCard give entry to the riverside museums"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "RMVgo (tickets and journey planner)",
+      "DB Navigator"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW"
+    ],
+    "bikes_scooters": "Nextbike and Call a Bike bike share plus the usual e-scooter apps. The Main riverbank paths are the best cycling in town; streets in the center can be busy.",
+    "night_transport": "U-Bahn and trams run until about 1am; a night bus network covers the city every night, and S-Bahn lines run later on weekend nights. Check RMVgo for the night lines."
+  },
+  "neighborhoods": [
+    {
+      "name": "Sachsenhausen",
+      "vibe": "South bank: apple wine taverns, the Museumsufer and the rowdier pub lanes of Alt-Sachsenhausen",
+      "stay_here_if": "You want museums by day and cider taverns at night"
+    },
+    {
+      "name": "Nordend",
+      "vibe": "Leafy, well-kept old apartment blocks, cafes and bars around Oeder Weg and Berger Strasse",
+      "stay_here_if": "You want a calm, local base close to the center"
+    },
+    {
+      "name": "Bornheim",
+      "vibe": "Village-like main street (upper Berger Strasse) with taverns, a weekly market and young families",
+      "stay_here_if": "You want a neighborhood feel and cheaper food"
+    },
+    {
+      "name": "Bockenheim",
+      "vibe": "Student district around Leipziger Strasse near the old university campus, cheap eats and bars",
+      "stay_here_if": "You want to be among students"
+    },
+    {
+      "name": "Innenstadt and Altstadt",
+      "vibe": "Römerberg, the rebuilt old town, the Zeil shopping street and the skyline",
+      "stay_here_if": "You have a short stay and want everything on foot"
+    },
+    {
+      "name": "Bahnhofsviertel",
+      "vibe": "The cheapest hostels and a trendy bar and food scene, side by side with an open drug scene on some streets",
+      "stay_here_if": "Price and train access matter most and you are comfortable in a gritty area"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Römerberg and the new old town (DomRömer)",
+      "category": "landmark",
+      "why": "The half-timbered main square in front of the city hall, and the lanes between it and the cathedral, rebuilt in 2018 after their wartime destruction",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Kaiserdom St. Bartholomäus",
+      "category": "landmark",
+      "why": "Red sandstone cathedral where Holy Roman emperors were crowned; climb the tower for a view of the skyline",
+      "price_note": "Church free; small fee for the tower",
+      "booking": "none"
+    },
+    {
+      "name": "Städel Museum",
+      "category": "museum",
+      "why": "Seven centuries of European art, from Botticelli and Vermeer to Monet and Kirchner, on the Museumsufer",
+      "price_note": "EUR 19, EUR 17 for students (2026); everyone pays EUR 10 on Tuesdays 3-6pm. Under-18s free with an adult's online ticket. Closed Mondays; open until 9pm Thursdays",
+      "booking": "recommended",
+      "student_tip": "Go on Tuesday afternoon for EUR 10, or use a MuseumsuferTicket if you plan several museums",
+      "verification": "verified",
+      "source": "https://www.staedelmuseum.de/en/information-tickets"
+    },
+    {
+      "name": "Museumsufer (museum embankment)",
+      "category": "culture",
+      "why": "A row of museums along the south bank: film, architecture, applied arts, world cultures, the Liebieghaus sculpture collection and more",
+      "price_note": "Each museum paid separately, or one MuseumsuferTicket for all; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Main Tower viewing platform",
+      "category": "viewpoint",
+      "why": "Open-air platform 200 meters up on one of the skyscrapers, with the best view of the skyline and the Taunus hills",
+      "price_note": "Paid; reduced for students. Closes in bad weather",
+      "booking": "none"
+    },
+    {
+      "name": "Senckenberg Natural History Museum",
+      "category": "museum",
+      "why": "Dinosaur skeletons and one of Europe's biggest natural history collections, in Westend",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Goethe House",
+      "category": "history",
+      "why": "The rebuilt family home where Goethe was born, plus the Romantic museum next door",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Kleinmarkthalle",
+      "category": "food",
+      "why": "Covered food market with butchers, cheese and spice stalls and a wine terrace upstairs",
+      "price_note": "Free entry; closed Sundays",
+      "booking": "none"
+    },
+    {
+      "name": "Eiserner Steg",
+      "category": "viewpoint",
+      "why": "The 19th-century iron footbridge between the old town and Sachsenhausen, with skyline views both ways",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Apple wine tavern (Apfelweinwirtschaft)",
+      "category": "experience",
+      "why": "Long shared tables, sour local cider poured from a stoneware jug (Bembel) and Hessian food; Sachsenhausen and Bornheim have the classics",
+      "price_note": "Cheap by Frankfurt standards; pay per glass",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walk the Mainufer riverbanks and picnic on the lawns, the city's summer living room",
+    "Römerberg, the new old town and the Kaiserdom are free",
+    "Städel on Tuesday afternoons costs EUR 10 for everyone",
+    "Saturday flea market on the Museumsufer (it alternates with the Osthafen)",
+    "Grüneburgpark and the Palmengarten's free neighbor, the Botanical Garden",
+    "Cross the Eiserner Steg at dusk for the skyline lights",
+    "Lohrberg hill in the north, a vineyard with a free view over the city"
+  ],
+  "student_discounts": [
+    "Städel and most museums give student prices with ID",
+    "MuseumsuferTicket covers the riverside museums for two days at a reduced student price",
+    "Students enrolled at Goethe University and other Frankfurt colleges get the semester-ticket version of the Deutschlandticket"
+  ],
+  "hidden_gems": [
+    "Kleinmarkthalle's upstairs wine terrace on a Saturday morning",
+    "Upper Berger Strasse in Bornheim, a village high street inside the city",
+    "The Westhafen and Osthafen harbor areas, with riverside bars in summer",
+    "The Holbeinsteg and the Museumsufer gardens at sunset",
+    "The Liebieghaus sculpture museum and its garden cafe",
+    "Höchst old town, a separate medieval town now part of Frankfurt, with a castle and porcelain"
+  ],
+  "day_trips": [
+    {
+      "name": "Heidelberg",
+      "minutes": 55,
+      "mode": "ICE or IC (about 80 minutes by regional train)",
+      "why": "Castle ruin, old bridge and Germany's oldest university town"
+    },
+    {
+      "name": "Rüdesheim and the Rhine Gorge",
+      "minutes": 70,
+      "mode": "regional train via Wiesbaden (Deutschlandticket valid)",
+      "why": "Wine villages, castles and river cruises in the UNESCO-listed Middle Rhine valley"
+    },
+    {
+      "name": "Mainz",
+      "minutes": 35,
+      "mode": "S8 from Hauptbahnhof",
+      "why": "Romanesque cathedral, the Gutenberg Museum and wine taverns"
+    },
+    {
+      "name": "Wiesbaden",
+      "minutes": 40,
+      "mode": "S-Bahn S1 or S9, or regional train",
+      "why": "Elegant spa town with thermal baths and a hilltop funicular"
+    },
+    {
+      "name": "Darmstadt",
+      "minutes": 20,
+      "mode": "regional train or S3/S4",
+      "why": "The UNESCO-listed Mathildenhöhe art nouveau colony"
+    },
+    {
+      "name": "Marburg",
+      "minutes": 60,
+      "mode": "regional train",
+      "why": "Hilly university town with a castle and the Brothers Grimm connection"
+    },
+    {
+      "name": "Würzburg",
+      "minutes": 70,
+      "mode": "ICE",
+      "why": "Baroque Residenz palace and wine on the old Main bridge"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "heidelberg",
+    "cologne",
+    "strasbourg",
+    "munich",
+    "berlin",
+    "paris",
+    "amsterdam",
+    "zurich",
+    "freiburg"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Grüne Soße (cold herb sauce made with seven herbs, served with boiled eggs and potatoes)",
+      "Apfelwein (Ebbelwoi), sour local cider, in a ribbed glass",
+      "Handkäs mit Musik (marinated sour-milk cheese with onions)",
+      "Frankfurter Würstchen (the original frankfurters)",
+      "Frankfurter Rippchen (cured pork chop with sauerkraut)",
+      "Frankfurter Kranz (buttercream ring cake)",
+      "Bethmännchen (marzipan almond cookies at Christmas)"
+    ],
+    "cheap_eats": [
+      "Sausage and snack stalls in the Kleinmarkthalle",
+      "Cheap international food along Münchener Strasse and Kaiserstrasse in the station district",
+      "Goethe University cafeterias on the Westend campus",
+      "Döner and pizza along Leipziger Strasse in Bockenheim"
+    ],
+    "coffee": [
+      "Independent specialty coffee bars in Nordend, Bornheim and the Bahnhofsviertel",
+      "Bakery chains everywhere for a cheap coffee and pretzel"
+    ],
+    "markets": [
+      "Kleinmarkthalle (Monday to Saturday)",
+      "Farmers' market at Konstablerwache (Thursday and Saturday)",
+      "Saturday flea market on the Museumsufer or at the Osthafen",
+      "Christmas market around the Römerberg (late November to 22 December)"
+    ],
+    "typical_prices": {
+      "coffee": 3.6,
+      "beer": 5,
+      "cheap_meal": 12,
+      "sit_down_meal": 27,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Alt-Sachsenhausen",
+        "vibe": "Cobbled lanes of cheap pubs and party bars; loud and touristy on weekends"
+      },
+      {
+        "name": "Sachsenhausen (Schweizer Strasse)",
+        "vibe": "Traditional apple wine taverns with long shared tables"
+      },
+      {
+        "name": "Bahnhofsviertel",
+        "vibe": "The trendiest bar and food street scene in the city, in a gritty area"
+      },
+      {
+        "name": "Ostend (Hanauer Landstrasse)",
+        "vibe": "Clubs and late bars in warehouses near the European Central Bank"
+      },
+      {
+        "name": "Nordend and Bornheim",
+        "vibe": "Neighborhood bars and wine bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Apfelwein Wagner",
+        "type": "apple wine tavern",
+        "note": "Family-run since 1931 on Schweizer Strasse in Sachsenhausen; long shared tables, cider by the jug, open daily until about midnight"
+      },
+      {
+        "name": "Jazzkeller Frankfurt",
+        "type": "jazz club",
+        "note": "Historic jazz cellar on Kleine Bockenheimer Strasse with concerts most weekends and a monthly big band night"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; hours and programs were seen on listing and ticket sites.",
+    "typical_hours": "Taverns serve until about midnight. Bars run to 1-2am, later on weekends; clubs open around 11pm and run to 5-6am on Friday and Saturday.",
+    "dress_code_note": "Smart casual helps at the clubs in Ostend and the skyline bars; taverns and pubs are come-as-you-are. Big all-male groups get turned away at some club doors.",
+    "student_nights": "Weeknight student parties rotate through clubs during semester, and Goethe University's student union runs campus parties; in summer students drink on the Mainufer lawns instead."
+  },
+  "cannabis": {
+    "status": "legal for adults (no shops)",
+    "summary": "See country rules. There are no shops and no legal sales to visitors. Street dealing around the Bahnhofsviertel is illegal and heavily policed.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Legal in parks, on the riverbanks and in the street. Glass bottles are banned at some big events such as the New Year's Eve fireworks on the Main bridges and certain festivals.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Fastnacht (carnival), with the 'Klaa Pariser' parade in Heddernheim on Shrove Tuesday"
+    ],
+    "Apr": [
+      "Spring Dippemess funfair at the Ratsweg fairground"
+    ],
+    "May": [
+      "Wäldchestag, a forest folk festival on Whit Tuesday (some years in June)"
+    ],
+    "Aug": [
+      "Museumsuferfest, one of Germany's biggest street festivals along the Main (late August)",
+      "Mainfest on the Römerberg and riverbank"
+    ],
+    "Sep": [
+      "Autumn Dippemess funfair"
+    ],
+    "Oct": [
+      "Frankfurt Book Fair, the world's largest, with public days at the weekend"
+    ],
+    "Nov": [
+      "Christmas market opens at the Römerberg and Paulsplatz on 23 November 2026"
+    ],
+    "Dec": [
+      "Christmas market until 22 December 2026",
+      "New Year's Eve fireworks over the Main skyline"
+    ]
+  },
+  "events_verification": "Christmas market 2026 dates from travel and festival listings; the rest are recurring events from background knowledge (confirm yearly dates).",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Aug",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Oct",
+        "why": "Book Fair week sends hotel prices soaring and fills hostels; other big trade fairs do the same during the year, so check the Messe calendar before booking"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, gray and quiet; the riverbank life that makes the city fun is on hold"
+      }
+    ],
+    "weather_summary": "One of Germany's warmer cities: hot summers in the Rhine-Main basin, mild but gray winters with little snow, and rain spread across the year."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      55
+    ],
+    "budget_hotel": [
+      85,
+      150
+    ],
+    "mid_hotel": [
+      140,
+      240
+    ],
+    "daily_budget": 68,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 2 per person per night for all paid overnight stays (Tourismusbeitrag), business trips included.",
+      "verification": "verified",
+      "sources": [
+        "https://www.frankfurt-main.ihk.de/branchenthemen/portal-gastronomie-tourismus-und-gesundheitswirtschaft/wichtige-informationen-zur-tourismusbranche/fragen-und-antworten-zum-frankfurter-tourismusbeitrag-5249050",
+        "https://www.steuerzahler.de/fileadmin/user_upload/Kommunaldatenbank/2026/Bettensteuer/Anhang_-_Bettensteuer.pdf"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe for a big city, but the station district has a visible open drug scene and petty crime. Use common sense around the Hauptbahnhof at night and you will be fine.",
+    "pickpocket_hotspots": [
+      "Hauptbahnhof and the S-Bahn platforms below it",
+      "The Zeil shopping street and Hauptwache",
+      "The Christmas market at the Römerberg",
+      "S-Bahn trains to and from the airport, where luggage distracts people"
+    ],
+    "scams": [
+      "People offering to 'help' with ticket machines at the station and then asking for money",
+      "Clipboard petition collectors on the Zeil and at the Römerberg",
+      "Plainclothes ticket inspectors are real but always show ID; never pay cash to someone who will not"
+    ],
+    "areas_caution_night": [
+      "Parts of the Bahnhofsviertel (Taunusstrasse, Niddastrasse and side streets) late at night, where drug use and dealing are open and police run a weapons ban zone"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards are widely accepted, but apple wine taverns, kiosks and market stalls can be cash-only. Carry EUR 20-50.",
+    "tap_water": "Safe to drink; restaurants rarely serve it free.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming applies; prepaid SIMs need ID registration, so an eSIM is quicker for a short stay.",
+    "closures": "Shops close on Sundays and public holidays; the Hauptbahnhof and airport shops stay open. Most museums close on Mondays.",
+    "lgbtq": "Welcoming, with an established scene around Alte Gasse and Schäfergasse near Konstablerwache and a big Pride in July.",
+    "accessibility": "Most U-Bahn and S-Bahn stations have elevators and newer trams are low-floor. The rebuilt old town has some cobbles; the Museumsufer and riverbanks are flat."
+  },
+  "etiquette": [
+    "In an apple wine tavern sit wherever there is space on the long tables and say hello to your neighbors",
+    "Order a 'Schoppen' of apple wine; 'sauergespritzt' means topped up with sparkling water",
+    "Wait for the green man at crossings and keep out of bike lanes",
+    "Keep noise down after 10pm in residential streets"
+  ],
+  "rules_and_fines_2026": [
+    "Weapons and knives are banned in the Bahnhofsviertel ban zone at night; fines are steep and police check often",
+    "Ride with a valid ticket: the airport trip needs a price level 4 ticket, and a city ticket is not enough",
+    "Cannabis use is banned in pedestrian zones such as the Zeil from 7am to 8pm, and near schools and playgrounds",
+    "E-scooters may not be ridden on pavements, and riding after drinking is treated like drunk driving"
+  ],
+  "whats_new_2026": [
+    "Frankfurt Airport's Terminal 3 opened on 23 April 2026; the free Sky Line train links it to Terminal 1 and the S-Bahn",
+    "RMV fares 2026: the city single stayed at EUR 3.80 while the day ticket rose to EUR 7.75",
+    "RMV is not raising fares on 1 January 2027; a simpler tariff structure is planned for summer 2027",
+    "Städel admission is EUR 19 (EUR 17 students), with a EUR 10 slot on Tuesday afternoons",
+    "Frankfurt's Christmas market runs 23 November to 22 December 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "museums",
+      "skyline",
+      "apple-wine",
+      "food",
+      "transport-hub",
+      "day-trips",
+      "christmas-markets"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Aug",
+      "Oct",
+      "Dec"
+    ],
+    "notes": "The airport makes Frankfurt the natural first or last stop of a Germany trip. Two days covers the old town, the Museumsufer and a tavern night; use it as a base for Heidelberg, the Rhine valley and Mainz on the Deutschlandticket. Check the trade-fair calendar: hotel prices can double during big fairs."
+  },
+  "sources": [
+    {
+      "label": "RMV price list 2026 (via VGF)",
+      "url": "https://www.vgf-ffm.de/fileadmin/VGF/Tickets__Tarife__Plaene/Fahrpreise/Images/Content/Preisliste_2026.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RMV Airport-to-City ticket",
+      "url": "https://www.rmv.de/s/en/airport-to-city",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RMV and NVV fares from January 2026 (hessenschau)",
+      "url": "https://www.hessenschau.de/wirtschaft/rmv-und-nvv-neue-oepnv-preise-in-hessen-fuer-bus--und-bahnfahrer-ab-2026-v1,rmv-nvv-fahrpreise-2026-100.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RMV: no fare rise at the turn of the year, reform in 2027 (hessenschau)",
+      "url": "https://www.hessenschau.de/wirtschaft/rmv-erhoeht-ticketpreise-zum-jahreswechsel-nicht-v1,rmv-nvv-preise-100.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Terminal 3 joins the transport network (traffiQ/RMV press release)",
+      "url": "https://www.traffiq.de/fileadmin/user_upload/pdfs/Presse/2026/traffiQ_2026-065_Terminal3.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Flibco: Frankfurt to Hahn Airport",
+      "url": "https://www.flibco.com/de/lines/frankfurt-am-main-flughafen-frankfurt-hahn",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Städel Museum tickets and opening hours",
+      "url": "https://www.staedelmuseum.de/en/information-tickets",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "IHK Frankfurt: FAQ on the Frankfurt tourism contribution",
+      "url": "https://www.frankfurt-main.ihk.de/branchenthemen/portal-gastronomie-tourismus-und-gesundheitswirtschaft/wichtige-informationen-zur-tourismusbranche/fragen-und-antworten-zum-frankfurter-tourismusbeitrag-5249050",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bund der Steuerzahler: municipal bed taxes 2026",
+      "url": "https://www.steuerzahler.de/fileadmin/user_upload/Kommunaldatenbank/2026/Bettensteuer/Anhang_-_Bettensteuer.pdf",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport S-Bahn single fare: EUR 6.90 read from the 2026 price-level table (the airport counts as price level 4, consistent with the EUR 13.50 Airport-to-City day ticket); confirm in RMVgo",
+      "Hahn coach fare (Flibco shows EUR 18.99 and EUR 20.99 on the same page)",
+      "Night bus and late S-Bahn hours",
+      "Current hours and fines of the Bahnhofsviertel weapons ban zone",
+      "Kaiserdom tower, Main Tower, Senckenberg, Goethe House and MuseumsuferTicket prices",
+      "Christmas market 2026 dates (seen on secondary listings only) and Museumsuferfest 2027 dates",
+      "Alcohol and glass-ban rules at events",
+      "Venue list (Apfelwein Wagner, Jazzkeller)"
+    ]
+  }
+}

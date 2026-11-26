@@ -1,0 +1,542 @@
+{
+  "id": "dresden",
+  "name": "Dresden",
+  "country_code": "DE",
+  "region": "Central Europe",
+  "lat": 51.0504,
+  "lng": 13.7373,
+  "timezone": "Europe/Berlin",
+  "currency": "EUR",
+  "languages": [
+    "German (Saxon dialect)",
+    "English spoken by younger people; less common than in western German cities"
+  ],
+  "tagline": "Baroque skyline rebuilt on the Elbe, world-class art collections, and a scruffy, cheap and lively Neustadt across the river.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "TU Dresden (Technische Universität Dresden)",
+      "Dresden University of Applied Sciences (HTW Dresden)",
+      "Dresden Academy of Fine Arts (HfBK)",
+      "Carl Maria von Weber College of Music"
+    ],
+    "note": "TU Dresden is one of Germany's big technical universities and draws engineering and science exchange students. Living costs are lower than in Munich, Frankfurt or Cologne, and Prague and Berlin are both about two hours away."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "DRS",
+        "name": "Dresden Airport",
+        "km_to_center": 9
+      },
+      {
+        "iata": "BER",
+        "name": "Berlin Brandenburg Airport",
+        "km_to_center": 190
+      }
+    ],
+    "main_rail_stations": [
+      "Dresden Hauptbahnhof (south of the old town; trains to Berlin, Leipzig, Prague and Budapest)",
+      "Dresden-Neustadt (north bank, for the Neustadt district)"
+    ],
+    "intercity_bus": "FlixBus stops at the Hauptbahnhof (Bayrische Strasse) and at Dresden-Neustadt; buses to Prague, Berlin and Wroclaw are cheap"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "DRS",
+      "mode": "S-Bahn",
+      "route": "S2 from the station under the terminal",
+      "to": "Dresden-Neustadt and Dresden Hauptbahnhof",
+      "minutes": 25,
+      "price": 3.6,
+      "currency": "EUR",
+      "notes": "Every 30 minutes; about 15 minutes to Neustadt and 20-25 to the Hauptbahnhof. Price assumes the airport is inside the Dresden city fare zone (single ticket EUR 3.60 since 1 April 2026); check the machine before buying.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "BER",
+      "mode": "train",
+      "route": "Regional train or Flughafen-Express to Berlin, then EC/IC to Dresden; some direct regional connections",
+      "to": "Dresden Hauptbahnhof",
+      "minutes": 150,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Berlin has far more flights than Dresden. Regional legs are covered by the Deutschlandticket; long-distance trains need a separate ticket.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Trams, buses and Elbe ferries run by DVB within the VVO fare network. The old town is walkable and the Neustadt is a short walk across the Augustus Bridge. Fares changed on 1 April 2026: the paper short-trip ticket was replaced by a FAIRTIQ-only one and the night ticket was abolished.",
+    "tickets": [
+      {
+        "name": "Single ticket, Dresden fare zone",
+        "price": 3.6,
+        "currency": "EUR",
+        "notes": "From 1 April 2026 (EUR 3.30 in the other VVO zones). Validate paper tickets on board.",
+        "verification": "verified",
+        "source": "https://old.vvo-online.de/doc/pm/260324_PI_Tarif.pdf"
+      },
+      {
+        "name": "4-trip card, Dresden fare zone",
+        "price": 13,
+        "currency": "EUR",
+        "notes": "From 1 April 2026. Cheaper per ride than four singles.",
+        "verification": "verified",
+        "source": "https://old.vvo-online.de/doc/pm/260324_PI_Tarif.pdf"
+      },
+      {
+        "name": "Short trip (Kurzstrecke) via FAIRTIQ",
+        "price": 2.1,
+        "currency": "EUR",
+        "notes": "New from 1 April 2026 and only through the FAIRTIQ check-in app; a paper 4-trip short-trip card costs EUR 8.40.",
+        "verification": "verified",
+        "source": "https://old.vvo-online.de/doc/pm/260324_PI_Tarif.pdf"
+      }
+    ],
+    "passes": [
+      "Deutschlandticket (see country rules) covers DVB trams, buses and ferries plus regional trains to Meissen, Saxon Switzerland and Leipzig",
+      "Day tickets for one person or small groups (prices rose by EUR 0.30-1.80 on 1 April 2026)",
+      "Students at Dresden's universities get a semester ticket"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "DVB mobil",
+      "VVO mobil",
+      "FAIRTIQ (required for the short-trip fare)",
+      "DB Navigator"
+    ],
+    "rideshare": [
+      "Uber",
+      "FREENOW"
+    ],
+    "bikes_scooters": "Flat riverside cycling along the Elbe bike path. Bike-share and e-scooter apps operate in the center and Neustadt.",
+    "night_transport": "Trams run all night on the main lines on Friday and Saturday nights and roughly hourly on other nights; a separate night ticket no longer exists since April 2026, so a normal ticket is needed."
+  },
+  "neighborhoods": [
+    {
+      "name": "Äußere Neustadt",
+      "vibe": "Dense 19th-century blocks full of bars, street art, cheap restaurants and the Kunsthofpassage; the alternative heart of the city",
+      "stay_here_if": "You want nightlife and cheap food on the doorstep"
+    },
+    {
+      "name": "Innere Neustadt",
+      "vibe": "Baroque Königstrasse, the Golden Rider statue and the Japanese Palace, a few minutes over the bridge from the old town",
+      "stay_here_if": "You want calm and quick access to both banks"
+    },
+    {
+      "name": "Altstadt",
+      "vibe": "The rebuilt baroque core: Frauenkirche, Zwinger, Semperoper and the palace; full of tour groups by day and quiet at night",
+      "stay_here_if": "It is a short first visit and you want to walk to the sights"
+    },
+    {
+      "name": "Johannstadt",
+      "vibe": "Residential district east of the old town by the Elbe meadows and the Grosser Garten",
+      "stay_here_if": "You want a cheaper flat or room near the river"
+    },
+    {
+      "name": "Südvorstadt",
+      "vibe": "Student district around the TU Dresden campus south of the Hauptbahnhof",
+      "stay_here_if": "You are studying at TU Dresden"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Frauenkirche",
+      "category": "landmark",
+      "why": "The baroque Church of Our Lady, destroyed in 1945 and rebuilt from its rubble by 2005; the symbol of the city's recovery",
+      "price_note": "Church visits free during open-church hours; dome climb paid",
+      "booking": "none",
+      "student_tip": "Check the church's calendar: services and concerts close it to visitors at times"
+    },
+    {
+      "name": "Zwinger",
+      "category": "landmark",
+      "why": "Baroque palace courtyard with fountains and pavilions, home to the Old Masters gallery with Raphael's Sistine Madonna",
+      "price_note": "Courtyard free; museums paid with student reductions",
+      "booking": "none"
+    },
+    {
+      "name": "Residenzschloss and the Green Vault",
+      "category": "museum",
+      "why": "The royal palace holding Augustus the Strong's treasure chambers; the Historic Green Vault needs a timed ticket",
+      "price_note": "Paid; timed entry for the Historic Green Vault",
+      "booking": "recommended"
+    },
+    {
+      "name": "Semperoper",
+      "category": "landmark",
+      "why": "One of Europe's great opera houses, on the Theaterplatz",
+      "price_note": "Guided tours paid; cheap last-minute and standing tickets for some performances",
+      "booking": "recommended"
+    },
+    {
+      "name": "Brühl's Terrace",
+      "category": "viewpoint",
+      "why": "The 'Balcony of Europe', a raised promenade above the Elbe with views of the river and Neustadt",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Fürstenzug",
+      "category": "landmark",
+      "why": "A 102-meter mural of Saxon rulers made of porcelain tiles on the wall of the palace stables",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Kunsthofpassage",
+      "category": "neighborhood",
+      "why": "Neustadt courtyards with playful facades, including a wall where rain plays music through drainpipes",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Albertinum",
+      "category": "museum",
+      "why": "Romantic to modern art, from Caspar David Friedrich to Gerhard Richter",
+      "price_note": "Paid; student reductions",
+      "booking": "none"
+    },
+    {
+      "name": "Grosser Garten",
+      "category": "outdoors",
+      "why": "Huge baroque park with a summer palace and a narrow-gauge park railway",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Elbe meadows and the Blue Wonder bridge",
+      "category": "outdoors",
+      "why": "Walk or cycle along the river to the 1893 steel bridge at Blasewitz and ride the funicular to Loschwitz",
+      "price_note": "Meadows free; funiculars paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "The Frauenkirche during open-church hours, the Zwinger courtyard and Brühl's Terrace",
+    "Sunset on the Elbe meadows on the Neustadt bank, with the classic view of the old town skyline",
+    "Street art and courtyards around the Kunsthofpassage",
+    "The Grosser Garten park",
+    "Cheap food and drinks in the Äußere Neustadt",
+    "Walk the Elbe path to the Blue Wonder bridge"
+  ],
+  "student_discounts": [
+    "Dresden State Art Collections museums give student reductions with ID",
+    "The Semperoper sells reduced and last-minute tickets for some performances",
+    "Students at Dresden's universities get a semester ticket"
+  ],
+  "hidden_gems": [
+    "Pfunds Molkerei, a dairy shop covered in hand-painted tiles",
+    "The Yenidze, a former tobacco factory built to look like a mosque",
+    "The Loschwitz suspension railway and the views from the hills above the Blue Wonder",
+    "The Militärhistorisches Museum, with Daniel Libeskind's wedge cut through the old arsenal",
+    "Alaunpark in the Neustadt on summer evenings",
+    "The Elbe paddle steamers, the world's oldest fleet of its kind"
+  ],
+  "day_trips": [
+    {
+      "name": "Bastei and Saxon Switzerland",
+      "minutes": 40,
+      "mode": "S-Bahn S1 to Kurort Rathen, then the ferry and a climb",
+      "why": "Sandstone towers and the famous Bastei Bridge above the Elbe valley; great hiking"
+    },
+    {
+      "name": "Meissen",
+      "minutes": 40,
+      "mode": "S-Bahn S1",
+      "why": "Hilltop castle, cathedral and the porcelain manufactory"
+    },
+    {
+      "name": "Moritzburg Castle",
+      "minutes": 35,
+      "mode": "bus, or the narrow-gauge steam railway from Radebeul",
+      "why": "Baroque hunting lodge on a lake, known from the Czech fairy-tale film 'Three Wishes for Cinderella'"
+    },
+    {
+      "name": "Pillnitz Palace",
+      "minutes": 35,
+      "mode": "tram and bus, or paddle steamer in summer",
+      "why": "Chinoiserie summer palace and gardens on the Elbe"
+    },
+    {
+      "name": "Leipzig",
+      "minutes": 70,
+      "mode": "train",
+      "why": "Bach, the Peaceful Revolution of 1989 and a younger, creative scene"
+    },
+    {
+      "name": "Görlitz",
+      "minutes": 80,
+      "mode": "regional train",
+      "why": "Beautifully preserved old town on the Polish border, a regular film set"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "prague",
+    "berlin",
+    "cesky-krumlov",
+    "vienna",
+    "krakow",
+    "munich",
+    "hamburg",
+    "budapest"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Dresdner Christstollen (fruit stollen, sold from November to Christmas)",
+      "Dresdner Eierschecke (layered cake with quark and custard)",
+      "Sauerbraten with red cabbage and dumplings",
+      "Kartoffelsuppe (Saxon potato soup)",
+      "Wine from the Elbe valley vineyards around Radebeul and Meissen",
+      "Radeberger Pilsner and local brewpub beer"
+    ],
+    "cheap_eats": [
+      "Döner, falafel and burger places in the Äußere Neustadt",
+      "TU Dresden cafeterias (Mensa)",
+      "Bakeries for Eierschecke and filled rolls",
+      "Vietnamese restaurants, a legacy of East German contract workers"
+    ],
+    "coffee": [
+      "Neustadt cafes around Alaunstrasse and Görlitzer Strasse",
+      "Traditional cafes around the Altmarkt and Neumarkt for cake"
+    ],
+    "markets": [
+      "Striezelmarkt Christmas market on the Altmarkt (late November to 24 December)",
+      "Weekly farmers' markets, including at Lingnerplatz and Schillerplatz"
+    ],
+    "typical_prices": {
+      "coffee": 3.2,
+      "beer": 4.2,
+      "cheap_meal": 10,
+      "sit_down_meal": 22,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Äußere Neustadt",
+        "vibe": "The city's nightlife district: bars on every corner around Alaunstrasse, Louisenstrasse and Görlitzer Strasse"
+      },
+      {
+        "name": "Elbe meadows",
+        "vibe": "Summer drinks and open-air cinema and concerts by the river"
+      },
+      {
+        "name": "Südvorstadt",
+        "vibe": "Student clubs and cheap bars near the TU campus"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Scheune",
+        "type": "cultural center and club",
+        "note": "Neustadt institution for concerts, parties and festivals; reopened in September 2026 after renovation that began in 2022"
+      },
+      {
+        "name": "Ballhaus Watzke",
+        "type": "brewpub and event hall",
+        "note": "Historic ballroom with its own brewery on the Elbe in Pieschen; beer garden in summer and regular concerts"
+      }
+    ],
+    "venues_note": "Verify each venue's program and hours before display; Ballhaus Watzke details come from event listings only.",
+    "typical_hours": "Neustadt bars stay open until 2am or later; clubs open around 11pm and run until 5am or later on weekends.",
+    "dress_code_note": "Casual, especially in the Neustadt.",
+    "student_nights": "TU student clubs run cheap parties during semester; Neustadt bars are busy every night of the week. The Bunte Republik Neustadt street festival in June is the biggest party of the year."
+  },
+  "cannabis": {
+    "status": "legal for adults (no shops)",
+    "summary": "See country rules. There are no shops and no legal sales to visitors. Consumption is banned in pedestrian zones from 7am to 8pm, which covers much of the old town.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Legal in the street, in parks and on the Elbe meadows. Glass may be banned at big events and festivals.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Commemoration of the 13 February 1945 bombing, with a human chain around the old town"
+    ],
+    "Jun": [
+      "Bunte Republik Neustadt street festival (mid-June)",
+      "Dresden Music Festival (May to June)"
+    ],
+    "Jul": [
+      "Filmnächte am Elbufer open-air cinema and concerts on the riverbank (summer)"
+    ],
+    "Aug": [
+      "Dresden City Festival (Stadtfest) in the old town"
+    ],
+    "Oct": [
+      "Jazztage Dresden (autumn)"
+    ],
+    "Nov": [
+      "Striezelmarkt Christmas market opens on the Altmarkt (late November)"
+    ],
+    "Dec": [
+      "Striezelmarkt until 24 December",
+      "Dresden Stollenfest, with a giant stollen paraded through town (early December)"
+    ]
+  },
+  "events_verification": "Recurring events from background knowledge; 2026 Striezelmarkt dates (25 November to 24 December) were seen only in a search result because dresden.de was unavailable, so confirm yearly dates.",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep",
+      "Dec"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jan-Feb",
+        "why": "Cold, gray continental winter with short days"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Heat waves are common in the Elbe valley, and the Elbe can flood after heavy summer rain"
+      }
+    ],
+    "weather_summary": "Continental climate: warm to hot summers and cold winters with occasional snow, drier than western Germany."
+  },
+  "costs": {
+    "hostel_bed": [
+      20,
+      38
+    ],
+    "budget_hotel": [
+      65,
+      110
+    ],
+    "mid_hotel": [
+      100,
+      160
+    ],
+    "daily_budget": 55,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "6% of the room price (gross, including VAT) for all paid overnight stays.",
+      "verification": "verified",
+      "sources": [
+        "https://www.steuerzahler.de/fileadmin/user_upload/Kommunaldatenbank/2026/Bettensteuer/Anhang_-_Bettensteuer.pdf"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe for visitors. Pickpockets work the Christmas markets and the old town, and the Neustadt gets rowdy late at weekends. Far-right demonstrations happen occasionally; avoid them.",
+    "pickpocket_hotspots": [
+      "Striezelmarkt and the other Christmas markets",
+      "Neumarkt and the Frauenkirche square",
+      "Trams and the Hauptbahnhof",
+      "Busy Neustadt corners on weekend nights"
+    ],
+    "scams": [
+      "Clipboard petitioners asking for signatures and then donations",
+      "Plainclothes ticket inspectors are real but always show ID; never pay cash to someone who will not"
+    ],
+    "areas_caution_night": [
+      "Wiener Platz in front of the Hauptbahnhof late at night",
+      "The Neustadt's busiest corners in the early hours at weekends"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards are accepted more widely than a few years ago, but some Neustadt bars, bakeries and market stalls are cash only. Carry EUR 20-40.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming applies, including on trips to Czechia and Poland.",
+    "closures": "Shops close on Sundays and public holidays. Some State Art Collections museums close one day a week; check before going.",
+    "lgbtq": "A visible scene in the Neustadt and a Pride (CSD) in summer; more conservative attitudes in parts of Saxony outside the city.",
+    "accessibility": "The old town is flat but cobbled; most trams are low-floor. Hills in Loschwitz are served by funiculars."
+  },
+  "etiquette": [
+    "Wait for the green man at crossings, even when the road is empty",
+    "Do not walk in bike lanes",
+    "Say 'Guten Tag' entering small shops; Saxons may greet you with 'Gudn Tach'",
+    "The 13 February commemorations are solemn; keep a respectful distance"
+  ],
+  "rules_and_fines_2026": [
+    "Since 1 April 2026 the short-trip fare is only sold through FAIRTIQ and the night ticket no longer exists; ride with a normal ticket or Deutschlandticket",
+    "Riding without a valid ticket brings an on-the-spot penalty fare",
+    "Cannabis use is banned in pedestrian zones from 7am to 8pm and near schools and playgrounds",
+    "Overnight stays carry a city tax of 6% of the gross room price"
+  ],
+  "whats_new_2026": [
+    "New VVO fares from 1 April 2026: single in Dresden EUR 3.60, 4-trip card EUR 13, FAIRTIQ-only short trip EUR 2.10; old tickets were accepted until 30 June 2026",
+    "Weekly and monthly tickets no longer need validating",
+    "The Scheune cultural center in the Neustadt reopened in September 2026 after a renovation that began in October 2022",
+    "The Carolabrücke, which partly collapsed in September 2024, is still out of use; construction of a replacement is planned from 2028 with completion targeted for 2031, so cross the Elbe by the Augustus or Albert bridges"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "baroque",
+      "museums",
+      "nightlife",
+      "hiking",
+      "christmas-markets",
+      "budget",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jun",
+      "Aug"
+    ],
+    "notes": "Cheaper than most German cities. Combine with Prague (about 2 hours by EC train or bus) and Berlin. Spend a day on the old town museums, an evening in the Neustadt, and a day hiking in Saxon Switzerland."
+  },
+  "sources": [
+    {
+      "label": "VVO press release: fares from 1 April 2026",
+      "url": "https://old.vvo-online.de/doc/pm/260324_PI_Tarif.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bund der Steuerzahler: municipal bed taxes 2026",
+      "url": "https://www.steuerzahler.de/fileadmin/user_upload/Kommunaldatenbank/2026/Bettensteuer/Anhang_-_Bettensteuer.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Berliner Zeitung: new Carolabrücke by 2031",
+      "url": "https://www.berliner-zeitung.de/article/neue-carolabruecke-soll-bis-2031-stehen-2350050",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Volksstimme (dpa): Scheune reopens",
+      "url": "https://www.volksstimme.de/panorama/kulturzentrum-scheune-feiert-wiedereroffnung-4322161",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Frauenkirche Dresden: visitor information",
+      "url": "https://www.frauenkirche-dresden.de/en/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Whether Dresden Airport is inside the Dresden fare zone (EUR 3.60 transfer price) and the S2 timetable",
+      "2026 day ticket prices (VVO only said they rose EUR 0.30-1.80)",
+      "Frauenkirche free entry hours and dome climb price; State Art Collections (Zwinger, Green Vault, Albertinum) prices",
+      "Night tram frequencies",
+      "Striezelmarkt 2026 dates (25 November to 24 December, daily 10am-9pm per a city tender seen in search) and the Stollenfest date",
+      "Ballhaus Watzke program and hours",
+      "Whether Uber operates in Dresden",
+      "Recurring event dates for 2027"
+    ]
+  }
+}

@@ -1,0 +1,627 @@
+{
+  "id": "freiburg",
+  "name": "Freiburg",
+  "country_code": "DE",
+  "region": "Central Europe",
+  "lat": 47.999,
+  "lng": 7.8421,
+  "timezone": "Europe/Berlin",
+  "currency": "EUR",
+  "languages": [
+    "German (Alemannic dialect)",
+    "English widely spoken"
+  ],
+  "tagline": "Sunny, green student city at the edge of the Black Forest: a Gothic minster, little canals running through the streets, and France and Switzerland next door.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Freiburg (Albert-Ludwigs-Universität)",
+      "University of Education Freiburg",
+      "Freiburg University of Music",
+      "IES Abroad Freiburg (environmental and European studies programs)"
+    ],
+    "note": "One of Germany's oldest universities sets the tone: about one in seven residents is a student and the old town is full of bikes. Freiburg is famous for sustainability (the Vauban eco-district, solar housing), which draws environmental-studies programs."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BSL",
+        "name": "EuroAirport Basel-Mulhouse-Freiburg (in France, with a Swiss and a French exit)",
+        "km_to_center": 70
+      },
+      {
+        "iata": "FRA",
+        "name": "Frankfurt Airport",
+        "km_to_center": 270
+      }
+    ],
+    "main_rail_stations": [
+      "Freiburg (Breisgau) Hauptbahnhof (ICE on the Basel-Frankfurt-Cologne line; the Höllentalbahn into the Black Forest)"
+    ],
+    "intercity_bus": "FlixBus and the airport buses use the central bus station (ZOB) next to the Hauptbahnhof"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BSL",
+      "mode": "bus",
+      "route": "Freiburger Reisedienst airport bus from the French-sector exit",
+      "to": "Freiburg central bus station (next to the Hauptbahnhof)",
+      "minutes": 60,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Roughly hourly and about an hour. The airport does not publish the fare; book on the operator's site, where prices vary by date. Use the French-sector (EU) exit, which is the Schengen side for German buses.",
+      "verification": "verified",
+      "source": "https://www.euroairport.com/en/transport"
+    },
+    {
+      "from_iata": "BSL",
+      "mode": "taxi",
+      "route": "Taxi from the airport rank",
+      "to": "Central Freiburg",
+      "minutes": null,
+      "price": 155,
+      "currency": "EUR",
+      "notes": "The airport lists EUR 155-165 by day and EUR 225-235 at night to Freiburg (lower figure shown). The page does not date these fares.",
+      "verification": "verified",
+      "source": "https://www.euroairport.com/en/transport"
+    },
+    {
+      "from_iata": "BSL",
+      "mode": "bus + train",
+      "route": "BVB bus 50 to Basel SBB, tram to Basel Badischer Bahnhof, then a regional train or ICE",
+      "to": "Freiburg Hauptbahnhof",
+      "minutes": 90,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Bus 50 runs every 7-10 minutes from about 4:30am to midnight and takes about 20 minutes; the bus and tram are priced in Swiss francs. From Basel Badischer Bahnhof, German regional trains to Freiburg take about 45 minutes and are covered by the Deutschlandticket.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "FRA",
+      "mode": "train",
+      "route": "ICE from the airport long-distance station (direct trains run every one to two hours)",
+      "to": "Freiburg Hauptbahnhof",
+      "minutes": 120,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Saver fares in DB Navigator are much cheaper booked ahead. Often the easiest arrival from the US, since Frankfurt has the most transatlantic flights.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Trams and buses run by VAG on RVF tickets; the whole city is one fare zone. The old town is car-free and small enough to walk, and most locals cycle. Digital tickets in the VAG mobil, RVF mobil or DB Navigator apps are 10% cheaper than paper.",
+    "tickets": [
+      {
+        "name": "Single ticket, one zone (whole city)",
+        "price": 3.0,
+        "currency": "EUR",
+        "notes": "EUR 2.70 in the apps. Valid one hour in one direction. From 1 January 2027 the paper price rises to EUR 3.20 while the app price stays at EUR 2.70.",
+        "verification": "verified",
+        "sources": [
+          "https://www.vag-freiburg.de/ticket/einzelfahrschein",
+          "https://www.zughalt.de/2026/10/rvf-passt-tarife-zum-jahreswechsel-an/"
+        ]
+      },
+      {
+        "name": "Short trip (Kurzstrecke)",
+        "price": 1.9,
+        "currency": "EUR",
+        "notes": "For a few stops only (check the stop limit on the machine). Rises to EUR 2.00 on 1 January 2027.",
+        "verification": "verified",
+        "sources": [
+          "https://www.rvf.de/fahrkarten/einzel-und-tageskarten",
+          "https://www.zughalt.de/2026/10/rvf-passt-tarife-zum-jahreswechsel-an/"
+        ]
+      },
+      {
+        "name": "Day ticket Solo+, one zone",
+        "price": 6.91,
+        "currency": "EUR",
+        "notes": "Lowest price as listed by RVF; a Duo+ for two adults starts at EUR 10.46 and a group ticket for up to 5 at EUR 13.73.",
+        "verification": "verified",
+        "source": "https://www.rvf.de/fahrkarten/einzel-und-tageskarten"
+      },
+      {
+        "name": "Welcomekarte (3 days of transport plus city museums and the Schauinsland cable car)",
+        "price": 27,
+        "currency": "EUR",
+        "notes": "Starting price for the 3-day card; a good deal if you plan the Schauinsland trip.",
+        "verification": "verified",
+        "source": "https://www.rvf.de/fahrkarten/einzel-und-tageskarten"
+      }
+    ],
+    "passes": [
+      "Deutschlandticket (see country rules) covers VAG trams and buses and regional trains to Basel, Titisee and Offenburg",
+      "Welcomekarte for three days of transport plus museums and the Schauinsland cable car",
+      "Students at Freiburg's universities get a semester ticket"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "VAG mobil",
+      "RVF mobil",
+      "FAIRTIQ (check-in, best price capped)",
+      "DB Navigator"
+    ],
+    "rideshare": [
+      "Uber",
+      "FREENOW"
+    ],
+    "bikes_scooters": "Germany's classic bike city: separated lanes everywhere and the Frelo bike-share system run with VAG. E-scooter apps operate too. Watch out for the Bächle canals and tram rails when cycling in the old town.",
+    "night_transport": "Trams run until about 12:30am; on Friday and Saturday nights night buses and some tram services run through the night. Check the VAG app for night lines."
+  },
+  "neighborhoods": [
+    {
+      "name": "Altstadt",
+      "vibe": "Minster square, canals, gates and student bars; car-free and lively day and night",
+      "stay_here_if": "You want to walk everywhere and be near the bars"
+    },
+    {
+      "name": "Stühlinger",
+      "vibe": "Across the tracks from the old town by the Hauptbahnhof: student flats, cafes and a mixed, international feel",
+      "stay_here_if": "You want a cheaper base right by the station"
+    },
+    {
+      "name": "Wiehre",
+      "vibe": "Elegant 19th-century streets, cafes and the Dreisam river, south-east of the center",
+      "stay_here_if": "You want a calm, pretty neighborhood within walking distance"
+    },
+    {
+      "name": "Vauban",
+      "vibe": "The famous car-free eco-district with solar houses, co-ops and an alternative scene",
+      "stay_here_if": "You are curious about sustainable living and do not mind a tram ride in"
+    },
+    {
+      "name": "Herdern",
+      "vibe": "Leafy hillside district north of the old town, near the university's science campus",
+      "stay_here_if": "You want quiet and green streets"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Freiburg Minster (Münster)",
+      "category": "landmark",
+      "why": "Red sandstone Gothic minster whose 116-meter openwork tower is one of the finest in Europe",
+      "price_note": "Church free; small fee for the tower climb, which is closed in bad weather",
+      "booking": "none"
+    },
+    {
+      "name": "Münsterplatz market",
+      "category": "food",
+      "why": "Farmers' market around the minster every morning except Sunday, with produce, flowers and sausage stalls",
+      "price_note": "Free; mornings Monday to Saturday",
+      "booking": "none",
+      "student_tip": "Get a 'Lange Rote' sausage in a roll from the stands on the north side; it is the Freiburg lunch"
+    },
+    {
+      "name": "Bächle (the little canals)",
+      "category": "unique",
+      "why": "Narrow water channels running along the old town streets since the Middle Ages",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Schlossberg",
+      "category": "viewpoint",
+      "why": "Forested hill above the old town with a lookout tower and beer garden; ride the cable car or climb in 20 minutes",
+      "price_note": "Walk and lookout tower free; Schlossbergbahn cable car paid",
+      "booking": "none"
+    },
+    {
+      "name": "Augustinermuseum",
+      "category": "museum",
+      "why": "Medieval sculpture and painting in a former monastery, including original statues from the minster",
+      "price_note": "Paid; reduced for students; included in the Welcomekarte",
+      "booking": "none"
+    },
+    {
+      "name": "Schwabentor and Martinstor",
+      "category": "landmark",
+      "why": "The two surviving medieval city gates, with the old Fishermen's and Tanners' quarter (Insel) by the Schwabentor",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Historisches Kaufhaus",
+      "category": "landmark",
+      "why": "The striking red 16th-century merchants' hall on the south side of the minster square",
+      "price_note": "Free to view from outside",
+      "booking": "none"
+    },
+    {
+      "name": "Schauinsland cable car",
+      "category": "outdoors",
+      "why": "Germany's longest circulating cable car climbs to a 1,284-meter peak with Black Forest hiking and views to the Alps on clear days",
+      "price_note": "Paid; included in the Welcomekarte. Tram 2 and bus 21 from the center",
+      "booking": "none"
+    },
+    {
+      "name": "Vauban eco-district",
+      "category": "neighborhood",
+      "why": "A former French army base turned into a car-free model district of solar and passive houses",
+      "price_note": "Free to walk around; tram 3",
+      "booking": "none"
+    },
+    {
+      "name": "Seepark",
+      "category": "outdoors",
+      "why": "Lake park in the west of the city with a Japanese garden and a lookout tower; swimming spot in summer",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Climb the Schlossberg at sunset for the view over the minster and the Rhine plain",
+    "The Münster nave, the Bächle and the old town gates cost nothing",
+    "Augustinerplatz steps on summer evenings, the students' open-air living room",
+    "Walk or cycle along the Dreisam river",
+    "Seepark and its lookout tower",
+    "Lange Rote at the Münsterplatz market for a cheap lunch",
+    "Bring your own cup or box: takeaway packaging carries a city tax since 2026"
+  ],
+  "student_discounts": [
+    "Museums give student prices with ID",
+    "Digital transit tickets are 10% cheaper than paper",
+    "Students enrolled at Freiburg's universities get the semester ticket"
+  ],
+  "hidden_gems": [
+    "The Insel quarter by the Schwabentor, with its canal and old tanners' houses",
+    "Pebble mosaics in the old town pavements outside shops, showing what each trade sold",
+    "The Kanonenplatz lookout halfway up the Schlossberg",
+    "The Sternwald forest trails a short walk from Wiehre",
+    "The Colombischlössle archaeology museum in its small park",
+    "The Kaiserstuhl wine villages by train for a cheap tasting afternoon"
+  ],
+  "day_trips": [
+    {
+      "name": "Colmar (France)",
+      "minutes": 75,
+      "mode": "train to Breisach, then bus across the Rhine",
+      "why": "Half-timbered Alsatian old town, canals in 'Little Venice' and Alsace wine"
+    },
+    {
+      "name": "Basel (Switzerland)",
+      "minutes": 45,
+      "mode": "regional train (about 30 minutes by ICE)",
+      "why": "Art museums, the Rhine swim in summer and the old town"
+    },
+    {
+      "name": "Titisee",
+      "minutes": 40,
+      "mode": "Höllentalbahn regional train (Deutschlandticket valid)",
+      "why": "Black Forest lake with boating and the Ravenna Gorge walk nearby"
+    },
+    {
+      "name": "Schauinsland",
+      "minutes": 40,
+      "mode": "tram 2 and bus 21 to the cable car",
+      "why": "Freiburg's own mountain for hiking and views"
+    },
+    {
+      "name": "Staufen im Breisgau",
+      "minutes": 30,
+      "mode": "regional train",
+      "why": "Small wine town where Doctor Faust is said to have died"
+    },
+    {
+      "name": "Strasbourg (France)",
+      "minutes": 90,
+      "mode": "train via Offenburg",
+      "why": "Cathedral, Petite France and European institutions"
+    },
+    {
+      "name": "Triberg",
+      "minutes": 100,
+      "mode": "train via Offenburg",
+      "why": "Black Forest waterfalls and cuckoo-clock country"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "strasbourg",
+    "zurich",
+    "lucerne",
+    "interlaken",
+    "geneva",
+    "paris",
+    "heidelberg",
+    "munich"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Lange Rote (a long grilled red sausage in a roll from the Münsterplatz market)",
+      "Schwarzwälder Kirschtorte (Black Forest cake with cherries and kirsch)",
+      "Schäufele (cured, smoked pork shoulder, a Baden specialty)",
+      "Flammkuchen (Alsatian-style thin tart with crème fraîche, onions and bacon)",
+      "Baden wine from the Kaiserstuhl and Markgräflerland",
+      "Black Forest ham",
+      "Ganter, the local beer"
+    ],
+    "cheap_eats": [
+      "Lange Rote and other market stalls at the Münsterplatz",
+      "University cafeterias around the old town campus",
+      "Döner, falafel and pizza around the Bermuda Triangle bar streets",
+      "Bakery pretzels and filled rolls"
+    ],
+    "coffee": [
+      "Cafes around the university and Augustinerplatz",
+      "Wiehre's neighborhood cafes"
+    ],
+    "markets": [
+      "Münstermarkt around the minster (Monday to Saturday mornings)",
+      "Christmas market around the Rathausplatz (19 November to 23 December 2026)"
+    ],
+    "typical_prices": {
+      "coffee": 3.4,
+      "beer": 4.6,
+      "cheap_meal": 11,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Bermuda Triangle (around Martinstor and Löwenstrasse)",
+        "vibe": "Dense cluster of student pubs and bars in the old town"
+      },
+      {
+        "name": "Augustinerplatz",
+        "vibe": "Students sit on the steps with drinks on summer nights"
+      },
+      {
+        "name": "Stühlinger and the station area",
+        "vibe": "The Jazzhaus and a few clubs and late bars"
+      },
+      {
+        "name": "Wiehre",
+        "vibe": "Wine bars and quieter neighborhood pubs"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Jazzhaus Freiburg",
+        "type": "concert venue and club",
+        "note": "Vaulted cellar venue on Schnewlinstrasse for jazz, rock and club nights; co-organizes the Jazzfestival Freiburg in September"
+      },
+      {
+        "name": "Schlappen",
+        "type": "pub",
+        "note": "Long-established pub near the Martinstor with antique interiors; open to 1am in the week and 3am on Friday and Saturday"
+      },
+      {
+        "name": "Martin's Bräu",
+        "type": "brewpub",
+        "note": "Brewing its own cloudy beer since 1989 by the Martinstor, with regional food; open daily from 11am"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; hours were taken from Visit Freiburg listings.",
+    "typical_hours": "Pubs run until 1am in the week and 3am at weekends; clubs open around 11pm and run until 5am on Friday and Saturday.",
+    "dress_code_note": "Casual. It is a student town; nobody dresses up.",
+    "student_nights": "Weeknight student parties at the clubs during semester; Thursday is a big going-out night. In summer the Augustinerplatz steps and the Dreisam banks replace the bars."
+  },
+  "cannabis": {
+    "status": "legal for adults (no shops)",
+    "summary": "See country rules. There are no shops and no legal sales to visitors. Consumption is banned in the car-free old town's pedestrian zone from 7am to 8pm.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Legal in the street and in parks, including the popular Augustinerplatz steps; keep noise down late at night, as residents complain and police do respond.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Fasnet, the Swabian-Alemannic carnival with masked guild parades through the old town"
+    ],
+    "Apr": [
+      "Frühjahrsmess spring funfair (late April into May)"
+    ],
+    "Jul": [
+      "Zelt-Musik-Festival (ZMF), a big tent music festival at the Mundenhof (July)",
+      "Freiburger Weinfest wine festival on the Münsterplatz (early July)"
+    ],
+    "Sep": [
+      "Jazzfestival Freiburg at the Jazzhaus and other venues (late September)"
+    ],
+    "Oct": [
+      "Herbstmess autumn funfair"
+    ],
+    "Nov": [
+      "Christmas market opens 19 November 2026 (closed 22 November)"
+    ],
+    "Dec": [
+      "Christmas market until 23 December 2026: 10am-8:30pm on weekdays, 11:30am-7:30pm on Sundays"
+    ]
+  },
+  "events_verification": "Christmas market 2026 dates and hours verified on weihnachtsmarkt.freiburg.de; the rest are recurring events from background knowledge (confirm yearly dates).",
+  "events_sources": [
+    "https://weihnachtsmarkt.freiburg.de/en/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Aug",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov",
+        "why": "Gray and wet before the Christmas market starts, and Black Forest hiking is past its best"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Cold and short days in town; good for skiing at the Feldberg, but many hikes and boat trips are closed"
+      }
+    ],
+    "weather_summary": "Germany's sunniest city: warm, sometimes hot summers and mild winters in town, with snow on the Black Forest peaks above it. Thunderstorms roll in off the hills in summer."
+  },
+  "costs": {
+    "hostel_bed": [
+      28,
+      48
+    ],
+    "budget_hotel": [
+      85,
+      140
+    ],
+    "mid_hotel": [
+      130,
+      200
+    ],
+    "daily_budget": 62,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "5% of the net room price (excluding VAT) for paid overnight stays; guests under 18 are exempt.",
+      "verification": "verified",
+      "sources": [
+        "https://freiburg.de/servicebw/SATZUNG_Uebernachtungsteuer.pdf",
+        "https://www.steuerzahler.de/fileadmin/user_upload/Kommunaldatenbank/2026/Bettensteuer/Anhang_-_Bettensteuer.pdf"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe and relaxed. Bike theft is the most common crime visitors run into; pickpockets work the market and Christmas crowds.",
+    "pickpocket_hotspots": [
+      "Münsterplatz market on Saturday mornings",
+      "The Christmas market",
+      "Hauptbahnhof and the trams to the station",
+      "Busy trains to Basel and Titisee in summer"
+    ],
+    "scams": [
+      "Bike theft: use a solid lock and lock to something fixed",
+      "Plainclothes ticket inspectors are real but always show ID; never pay cash to someone who will not"
+    ],
+    "areas_caution_night": [
+      "Unlit forest paths on the Schlossberg after dark"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards are widely accepted, but market stalls and some pubs prefer cash. Carry EUR 20-40.",
+    "tap_water": "Safe to drink and good quality.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming applies; near the Swiss border your phone may switch to a Swiss network, which is not covered by EU roaming, so check your settings.",
+    "closures": "Shops close on Sundays and public holidays. The Münsterplatz market does not run on Sundays. Many museums close on Mondays.",
+    "lgbtq": "Open-minded student city with a small scene and a Pride (CSD) in summer.",
+    "accessibility": "The old town is flat but cobbled, with the Bächle canals along the streets; trams are mostly low-floor. The Schlossberg cable car avoids the climb."
+  },
+  "etiquette": [
+    "Legend says stepping into a Bächle means you will marry someone from Freiburg; locals will laugh if you do",
+    "Cyclists have priority on many paths, so do not walk in bike lanes",
+    "Separate your trash: the city takes recycling seriously",
+    "Keep the noise down on Augustinerplatz late at night; people live there"
+  ],
+  "rules_and_fines_2026": [
+    "Since 1 January 2026 takeaway food and drink carries a city packaging tax: 50 cents per disposable cup or container and 20 cents per set of disposable cutlery, which sellers pass on in prices",
+    "Paper transit tickets must be validated; riding without a ticket brings an on-the-spot penalty fare",
+    "Cannabis use is banned in the pedestrian zone from 7am to 8pm and near schools and playgrounds",
+    "Overnight stays carry a 5% city tax on the net room price (under-18s exempt)"
+  ],
+  "whats_new_2026": [
+    "Freiburg introduced a packaging tax on 1 January 2026 for disposable cups, containers and cutlery",
+    "RVF fares from 1 January 2027: paper single EUR 3.20, app single stays EUR 2.70, short trip EUR 2.00",
+    "Christmas market 2026: 19 November to 23 December, closed on 22 November"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "university-town",
+      "black-forest",
+      "hiking",
+      "wine",
+      "sustainability",
+      "day-trips",
+      "christmas-markets"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Small city, big surroundings: give it a day for the old town and Schlossberg, then use it as a base for the Black Forest, Colmar, Basel and Strasbourg. Arrive via Basel EuroAirport for cheap European flights or Frankfurt for long-haul."
+  },
+  "sources": [
+    {
+      "label": "VAG Freiburg: single ticket",
+      "url": "https://www.vag-freiburg.de/ticket/einzelfahrschein",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RVF: single and day tickets",
+      "url": "https://www.rvf.de/fahrkarten/einzel-und-tageskarten",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RVF fares from January 2027 (Zughalt)",
+      "url": "https://www.zughalt.de/2026/10/rvf-passt-tarife-zum-jahreswechsel-an/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RVF press release: fares from August 2025",
+      "url": "https://www.rvf.de/fileadmin/user_upload/ueber-rvf/presse/2025/rvf_2025_pm_tarifanpassung_final.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "EuroAirport: transport to Freiburg, Basel and Mulhouse",
+      "url": "https://www.euroairport.com/en/transport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Stadt Freiburg: overnight stay tax bylaw (2023)",
+      "url": "https://freiburg.de/servicebw/SATZUNG_Uebernachtungsteuer.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bund der Steuerzahler: municipal bed taxes 2026",
+      "url": "https://www.steuerzahler.de/fileadmin/user_upload/Kommunaldatenbank/2026/Bettensteuer/Anhang_-_Bettensteuer.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Freiburg packaging tax from January 2026 (Tageskarte)",
+      "url": "https://www.tageskarte.io/politik/detail/freiburg-fuehrt-verpackungssteuer-ein-kommunale-abgabe-startet-zum-jahreswechsel.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Freiburg Christmas market 2026",
+      "url": "https://weihnachtsmarkt.freiburg.de/en/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Freiburg: Schlappen",
+      "url": "https://visit.freiburg.de/en/schlappen",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Freiburg: Martin's Bräu",
+      "url": "https://visit.freiburg.de/en/martins-braeu",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Freiburger Reisedienst airport bus fare",
+      "Basel bus 50 plus train route and fares; Frankfurt Airport ICE journey time",
+      "Paper price of the Solo+ day ticket in 2026 (RVF lists EUR 6.91 as the lowest, app price)",
+      "Minster tower, Schlossbergbahn, Augustinermuseum and Schauinsland cable car prices",
+      "Night bus and tram hours",
+      "Whether Uber operates in Freiburg",
+      "Event dates for 2027 (Fasnet, ZMF, Weinfest, Jazzfestival)",
+      "Jazzhaus status (seen as the 2026 Jazzfestival venue on event listings)"
+    ]
+  }
+}

@@ -1,0 +1,621 @@
+{
+  "id": "cologne",
+  "name": "Cologne",
+  "country_code": "DE",
+  "region": "Central Europe",
+  "lat": 50.9375,
+  "lng": 6.9603,
+  "timezone": "Europe/Berlin",
+  "currency": "EUR",
+  "languages": [
+    "German (Kölsch dialect)",
+    "English widely spoken"
+  ],
+  "tagline": "A giant Gothic cathedral, small glasses of Kölsch that keep coming, and Germany's wildest carnival, with Amsterdam and Brussels a short train ride away.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Cologne (Universität zu Köln)",
+      "TH Köln (University of Applied Sciences)",
+      "German Sport University Cologne",
+      "Cologne University of Music and Dance"
+    ],
+    "note": "One of Germany's largest universities sits in the Lindenthal/Sülz area, so the student quarter (Kwartier Latäng, around Zülpicher Strasse) is full of cheap bars. Fewer US programs than Berlin or Munich, but a big exchange-student scene and an easy base for weekends in the Netherlands and Belgium."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "CGN",
+        "name": "Cologne Bonn Airport (Köln/Bonn)",
+        "km_to_center": 15
+      },
+      {
+        "iata": "DUS",
+        "name": "Düsseldorf Airport",
+        "km_to_center": 57
+      }
+    ],
+    "main_rail_stations": [
+      "Köln Hauptbahnhof (right next to the cathedral; ICE to Frankfurt, Berlin, Munich, Brussels and Amsterdam, Eurostar to Brussels and Paris via Brussels)",
+      "Köln Messe/Deutz (across the Rhine; many ICEs stop here instead of Hbf)"
+    ],
+    "intercity_bus": "FlixBus and other coaches stop at Cologne Airport and at the coach stop at Breslauer Platz/Hauptbahnhof area; check the booking for the exact stop"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "CGN",
+      "mode": "train",
+      "route": "S-Bahn S19 or regional trains from the station under the terminals",
+      "to": "Köln Hauptbahnhof",
+      "minutes": 15,
+      "price": 4.0,
+      "currency": "EUR",
+      "notes": "The airport station lies inside the Cologne city boundary, so a fare level 1b single (EUR 4.00 under the Rhineland fare since 1 June 2026) covers the ride. Trains run from early morning to around midnight; check DB Navigator for the last one. Deutschlandticket valid. Many ICEs also stop at the airport, but those need a long-distance ticket.",
+      "verification": "verified",
+      "sources": [
+        "https://www.vrs.de/en/tickets/ticket-assortment/single-ticket",
+        "https://www.bahn.de/angebot/verbuende/rlt"
+      ]
+    },
+    {
+      "from_iata": "DUS",
+      "mode": "train",
+      "route": "SkyTrain to Düsseldorf Flughafen station, then RE, S-Bahn or ICE",
+      "to": "Köln Hauptbahnhof",
+      "minutes": 45,
+      "price": null,
+      "currency": "EUR",
+      "notes": "About 30 minutes on a direct ICE and closer to an hour on regional trains. Regional trains are covered by the Deutschlandticket; otherwise buy an NRW-wide ticket in DB Navigator. Fares vary, so the price is left open.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "KVB light rail (partly underground, called U-Bahn locally), buses and S-Bahn trains on one ticket. Since 1 June 2026 the old VRS fares have been replaced by the simpler Rhineland fare: one city fare (level 1b) for any trip inside Cologne. No barriers; buy before boarding and validate paper tickets. The center inside the Ring is easy on foot.",
+    "tickets": [
+      {
+        "name": "Single ticket, fare level 1b (anywhere in Cologne)",
+        "price": 4.0,
+        "currency": "EUR",
+        "notes": "Rhineland fare from 1 June 2026; valid 90 minutes in one direction. Children 6-14 pay EUR 1.80.",
+        "verification": "verified",
+        "sources": [
+          "https://www.vrs.de/en/tickets/ticket-assortment/single-ticket",
+          "https://www.bahn.de/angebot/verbuende/rlt"
+        ]
+      },
+      {
+        "name": "Short trip (Kurzstrecke: boarding stop plus up to four more)",
+        "price": 2.9,
+        "currency": "EUR",
+        "notes": "Valid 20 minutes; not valid on S-Bahn or regional trains.",
+        "verification": "verified",
+        "sources": [
+          "https://www.vrs.de/en/tickets/ticket-assortment/single-ticket",
+          "https://www.vrs.de/en/tickets/ticket-knowledge/a-quick-guide-to-the-rhineland-tariff"
+        ]
+      },
+      {
+        "name": "eezy.nrw check-in/check-out (pay per kilometer in the app)",
+        "price": 1.66,
+        "currency": "EUR",
+        "notes": "Base price per trip plus EUR 0.27 per km as the crow flies (June 2026). A trip never costs more than the matching single ticket, a day never more than EUR 27.80 and a month never more than the Deutschlandticket. Good for a few random trips without thinking about fare levels.",
+        "verification": "verified",
+        "source": "https://www.vrs.de/en/tickets/our-selection-of-tickets/the-new-rhineland-fare"
+      }
+    ],
+    "passes": [
+      "Deutschlandticket (see country rules) covers KVB, S-Bahn and regional trains, including to Bonn, Düsseldorf and Aachen",
+      "24-hour tickets for 1 person or up to 5 people exist in each fare level; the 2026 prices were not confirmed, so check the KVB app",
+      "Students enrolled at a Cologne university get the semester ticket version of the Deutschlandticket"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "KVB app (tickets and live departures)",
+      "VRS app",
+      "eezy.nrw (check-in/check-out)",
+      "DB Navigator"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "FREENOW"
+    ],
+    "bikes_scooters": "KVB-Rad bike share has stations and free-floating bikes across the city, and the usual e-scooter apps (Lime, Voi, Dott, Bolt) operate. The Rhine paths are the nicest rides; the Ring roads are busy.",
+    "night_transport": "Light rail runs until roughly 1am on weeknights; on Friday and Saturday nights main lines and night buses keep running through the night at reduced frequency. Check the KVB app for night-network times."
+  },
+  "neighborhoods": [
+    {
+      "name": "Altstadt and Innenstadt",
+      "vibe": "Cathedral, Rhine promenade, brewhouses and shopping streets; busy by day, touristy at night",
+      "stay_here_if": "You have one or two nights and want to walk everywhere"
+    },
+    {
+      "name": "Kwartier Latäng (Zülpicher Viertel)",
+      "vibe": "The student quarter by the university: cheap bars, döner shops, packed streets on weekends",
+      "stay_here_if": "You want student nightlife on your doorstep"
+    },
+    {
+      "name": "Belgisches Viertel",
+      "vibe": "Pretty old streets with independent shops, cafes and cocktail bars around Brüsseler Platz",
+      "stay_here_if": "You want a stylish, central base with good bars"
+    },
+    {
+      "name": "Ehrenfeld",
+      "vibe": "Former industrial district west of the center with street art, Turkish bakeries, clubs and a young crowd",
+      "stay_here_if": "You like an alternative scene and cheaper food"
+    },
+    {
+      "name": "Südstadt (Severinsviertel)",
+      "vibe": "Local neighborhood with corner pubs, the Rheinauhafen nearby and a strong carnival tradition",
+      "stay_here_if": "You want a lived-in Cologne feel close to the river"
+    },
+    {
+      "name": "Deutz",
+      "vibe": "Across the Rhine from the cathedral, around the trade fair grounds; chain hotels and the best skyline view",
+      "stay_here_if": "You find a cheap deal (avoid trade-fair weeks, when prices jump)"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Cologne Cathedral (Kölner Dom)",
+      "category": "landmark",
+      "why": "Germany's most visited landmark: a Gothic cathedral that took over 600 years to finish, with the Shrine of the Three Kings and a 533-step tower climb",
+      "price_note": "Since 1 July 2026 tourists pay EUR 12 (EUR 6 for students and trainees, free under 14). Free for worship, and free for everyone from 6 January to the following Sunday, on 1 May, 3 October and during the Night of Open Churches. Tower and treasury have their own pages; check whether your ticket covers them",
+      "booking": "recommended",
+      "student_tip": "Bring a student ID for the EUR 6 ticket. To pray or light a candle you can use the north transept entrance by the station without a ticket",
+      "verification": "verified",
+      "sources": [
+        "https://www.evangelisch.de/inhalte/256000/02-06-2026/touristen-muessen-kuenftig-zwoelf-euro-eintritt-fuer-koelner-dom-zahlen",
+        "https://www.koelner-dom.de/aktuelles/aktuelle-information-zur-oeffnung-des-koelner-domes"
+      ]
+    },
+    {
+      "name": "Hohenzollern Bridge and Rheinboulevard",
+      "category": "viewpoint",
+      "why": "Walk the railway bridge past thousands of love locks to the wide steps on the Deutz bank, the classic sunset view of the cathedral",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Locals bring drinks to the Rheinboulevard steps on summer evenings"
+    },
+    {
+      "name": "Museum Ludwig",
+      "category": "museum",
+      "why": "Pop art, one of Europe's largest Picasso collections and German expressionism, next to the cathedral",
+      "price_note": "Paid; reduced ticket with student ID",
+      "booking": "none"
+    },
+    {
+      "name": "Wallraf-Richartz-Museum",
+      "category": "museum",
+      "why": "Medieval Cologne painting through to Impressionism in the old town",
+      "price_note": "Paid; reduced ticket with student ID",
+      "booking": "none"
+    },
+    {
+      "name": "Chocolate Museum (Schokoladenmuseum)",
+      "category": "museum",
+      "why": "Ship-shaped museum on the Rhine with a working production line and a chocolate fountain",
+      "price_note": "Paid and one of the pricier museums; reduced for students",
+      "booking": "recommended"
+    },
+    {
+      "name": "EL-DE-Haus (NS-Dokumentationszentrum)",
+      "category": "history",
+      "why": "The former Gestapo headquarters, with prison cells whose walls still carry prisoners' inscriptions",
+      "price_note": "Paid; reduced with student ID",
+      "booking": "none"
+    },
+    {
+      "name": "Romanesque churches",
+      "category": "culture",
+      "why": "Twelve big Romanesque churches ring the old town; St. Gereon, St. Maria im Kapitol and Groß St. Martin are the standouts",
+      "price_note": "Free to enter outside services",
+      "booking": "none"
+    },
+    {
+      "name": "Rheinauhafen",
+      "category": "neighborhood",
+      "why": "Old harbor turned into a promenade with the 'crane houses' office towers and cafes, a nice walk south from the old town",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Brewhouse culture (Kölsch)",
+      "category": "experience",
+      "why": "Traditional brewhouses serve Kölsch in small 0.2-liter glasses that the waiter (Köbes) replaces until you cover your glass with a coaster",
+      "price_note": "Pay per glass; the waiter marks your coaster",
+      "booking": "none"
+    },
+    {
+      "name": "Cologne Carnival",
+      "category": "experience",
+      "why": "The 'fifth season': six days of costumed street parties ending with the Rose Monday parade; the season opens every 11 November at 11:11",
+      "price_note": "Street carnival is free; costumes are expected",
+      "booking": "none",
+      "student_tip": "Book beds months ahead and wear something you do not mind getting beer on"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset on the Rheinboulevard steps in Deutz, looking across to the cathedral",
+    "The Romanesque churches and the cathedral's north transept (for prayer and candles) are free",
+    "Walk the Rhine promenade from the old town to the Rheinauhafen and the Chocolate Museum",
+    "Street art along Venloer Strasse and the side streets of Ehrenfeld",
+    "Picnic at the Aachener Weiher pond or in the Inner Green Belt, the student hangout in summer",
+    "The Flora botanical garden is free",
+    "Street carnival and the 11.11 opening are free to join"
+  ],
+  "student_discounts": [
+    "Cologne Cathedral costs EUR 6 instead of EUR 12 for students",
+    "Museums give a reduced ticket with a student ID (an ISIC helps where a US card is questioned)",
+    "Students enrolled at a Cologne university get the semester-ticket version of the Deutschlandticket"
+  ],
+  "hidden_gems": [
+    "Kolumba, the archdiocese's quiet art museum built over a bombed-out church",
+    "Melaten cemetery, a leafy 19th-century cemetery with grand tombs",
+    "The Heliosturm, an old lighthouse tower in the middle of Ehrenfeld",
+    "The Rhine cable car (seasonal) between the zoo and the Rheinpark",
+    "Brüsseler Platz on a summer evening, when the square fills with people",
+    "The old city wall gates of Eigelsteintorburg and Hahnentorburg"
+  ],
+  "day_trips": [
+    {
+      "name": "Bonn",
+      "minutes": 25,
+      "mode": "regional train or light rail line 16/18 (Deutschlandticket valid)",
+      "why": "Beethoven's birthplace, a university town on the Rhine and the former West German capital"
+    },
+    {
+      "name": "Düsseldorf",
+      "minutes": 25,
+      "mode": "regional train or S-Bahn",
+      "why": "The Altstadt 'longest bar in the world', the Rhine promenade and Altbier (do not mention Kölsch)"
+    },
+    {
+      "name": "Brühl palaces (Augustusburg and Falkenlust)",
+      "minutes": 20,
+      "mode": "regional train to Brühl",
+      "why": "UNESCO-listed rococo palaces and gardens"
+    },
+    {
+      "name": "Aachen",
+      "minutes": 55,
+      "mode": "regional train (about 35 minutes by ICE)",
+      "why": "Charlemagne's cathedral, thermal baths and the Printen gingerbread; close to the Dutch and Belgian borders"
+    },
+    {
+      "name": "Königswinter and the Drachenfels",
+      "minutes": 50,
+      "mode": "regional train or light rail via Bonn",
+      "why": "Hike or ride the rack railway up to a castle ruin with a view down the Rhine"
+    },
+    {
+      "name": "Koblenz and the Middle Rhine",
+      "minutes": 60,
+      "mode": "regional train along the Rhine",
+      "why": "Where the Rhine meets the Moselle, with castle-lined river valley beyond"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "amsterdam",
+    "brussels",
+    "bruges",
+    "ghent",
+    "maastricht",
+    "paris",
+    "berlin",
+    "hamburg",
+    "rotterdam"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Kölsch, the light local beer, in 0.2-liter Stangen glasses",
+      "Halve Hahn (despite the name, a rye roll with a thick slice of aged Gouda and mustard)",
+      "Himmel un Ääd ('heaven and earth': black pudding with mashed potato and apple)",
+      "Rievkooche (crispy potato pancakes with apple sauce)",
+      "Sauerbraten (marinated pot roast with a sweet-sour raisin sauce)",
+      "Hämchen (pork knuckle with sauerkraut)",
+      "Mettbrötchen (raw minced pork on a roll, a brewhouse classic)"
+    ],
+    "cheap_eats": [
+      "Döner and falafel along Zülpicher Strasse and in Ehrenfeld",
+      "Turkish bakeries and grills on Venloer Strasse",
+      "University cafeterias around the main campus",
+      "Rievkooche stalls at markets and Christmas markets"
+    ],
+    "coffee": [
+      "Independent specialty coffee bars cluster in the Belgian Quarter and Ehrenfeld",
+      "Bakery chains everywhere for cheap coffee and pastries"
+    ],
+    "markets": [
+      "Weekly market on Wilhelmplatz in Nippes (one of the city's biggest)",
+      "Christmas markets at the cathedral, Altstadt, Neumarkt, Rudolfplatz, Stadtgarten and the harbor (mid-November to late December)"
+    ],
+    "typical_prices": {
+      "coffee": 3.5,
+      "beer": 2.8,
+      "cheap_meal": 11,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Kwartier Latäng (Zülpicher Strasse)",
+        "vibe": "Student bars and cheap drinks; the epicenter of carnival and 11.11 street parties"
+      },
+      {
+        "name": "Belgisches Viertel",
+        "vibe": "Cocktail bars and wine bars, people spilling onto Brüsseler Platz"
+      },
+      {
+        "name": "Ehrenfeld",
+        "vibe": "Clubs, live music and late bars in old industrial buildings"
+      },
+      {
+        "name": "Altstadt",
+        "vibe": "Brewhouses and pubs on the old squares near the Rhine"
+      },
+      {
+        "name": "The Ring (Rudolfplatz to Friesenplatz) and Schaafenstrasse",
+        "vibe": "Mainstream clubs on the Ring; Schaafenstrasse is the heart of the LGBTQ+ bar scene"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Brauhaus Päffgen",
+        "type": "brewhouse",
+        "note": "Family brewery on Friesenstrasse brewing its own Kölsch since the 19th century; beer garden in summer"
+      },
+      {
+        "name": "Früh am Dom",
+        "type": "brewhouse",
+        "note": "Big traditional brewhouse a minute from the cathedral; touristy but the place to learn the Kölsch rituals"
+      }
+    ],
+    "venues_note": "Verify each venue is still open before display; hours were seen only on listing sites.",
+    "typical_hours": "Brewhouses open from late morning to midnight or later. Bars in the student quarter and Belgian Quarter run until 1-3am; clubs fill after midnight and run to 5am or later on weekends.",
+    "dress_code_note": "Relaxed. Brewhouses and student bars are come-as-you-are; some clubs on the Ring turn away large all-male groups. During carnival a costume is the dress code.",
+    "student_nights": "Weeknight student parties run in the bars and clubs around Zülpicher Strasse during semester; the biggest nights of the year are 11 November and carnival, when the student quarter becomes one street party."
+  },
+  "cannabis": {
+    "status": "legal for adults (no shops)",
+    "summary": "See country rules. There are no shops and no legal sales to visitors; buying on the street is illegal. Consumption is banned in pedestrian zones between 7am and 8pm, which covers most of the old town shopping streets.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Legal in parks, on the Rhine banks and in the street. During street carnival and on 11 November the city bans glass bottles and glasses in the old town, the student quarter and other party zones, so drinks are sold in cans or plastic.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Street carnival: Weiberfastnacht on 4 February 2027 through Rose Monday (8 February 2027) and Shrove Tuesday"
+    ],
+    "Mar": [
+      "lit.COLOGNE literature festival"
+    ],
+    "Apr": [
+      "Art Cologne art fair"
+    ],
+    "Jul": [
+      "Cologne Pride (CSD), one of Europe's biggest Pride parades, in early July",
+      "Kölner Lichter fireworks over the Rhine"
+    ],
+    "Aug": [
+      "Gamescom video game fair at the Messe (hotels get very expensive)"
+    ],
+    "Nov": [
+      "Carnival season opens 11 November at 11:11 in the Heumarkt and the student quarter",
+      "Christmas markets open: Stadtgarten and harbor market 13 November 2026, cathedral, Neumarkt and Rudolfplatz 16 November 2026, Altstadt 23 November 2026"
+    ],
+    "Dec": [
+      "Christmas markets until 23 December 2026 (harbor market to 3 January 2027, Altstadt to 10 January 2027)"
+    ]
+  },
+  "events_verification": "Christmas market dates 2026 from koeln.de; carnival 2027 dates calculated from Easter 2027 and the rest are recurring events from background knowledge (confirm yearly dates).",
+  "events_sources": [
+    "https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Aug",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Feb",
+        "why": "Carnival week is a highlight if you want it, but beds sell out and trains and streets are packed; book months ahead or come another time"
+      },
+      {
+        "month": "11 November",
+        "why": "Carnival season opening: the student quarter is closed off and overcrowded from the morning"
+      },
+      {
+        "month": "Aug",
+        "why": "Gamescom and other big trade fairs push hotel prices up sharply; check the Messe calendar before booking"
+      }
+    ],
+    "weather_summary": "Mild and damp: cool, gray winters that rarely freeze for long, and warm summers with occasional heat waves. Rain is possible in any month."
+  },
+  "costs": {
+    "hostel_bed": [
+      25,
+      50
+    ],
+    "budget_hotel": [
+      80,
+      140
+    ],
+    "mid_hotel": [
+      130,
+      220
+    ],
+    "daily_budget": 65,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "5% of the room price (gross, including VAT) for all paid overnight stays, business trips included (Kulturförderabgabe).",
+      "verification": "verified",
+      "sources": [
+        "https://www.stadt-koeln.de/politik-und-verwaltung/steuern-gebuehren/haeufig-gestellte-fragen-zur-uebernachtungssteuer-kulturfoerderabgabe-fuer-beherbergungen-ab-dem-1-juli-2024",
+        "https://www.steuerzahler.de/fileadmin/user_upload/Kommunaldatenbank/2026/Bettensteuer/Anhang_-_Bettensteuer.pdf"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe. The main risks are pickpockets in the crowds around the cathedral and station, and drunken crowds during carnival and on weekend nights on the Ring.",
+    "pickpocket_hotspots": [
+      "Hauptbahnhof and the cathedral square (Domplatte)",
+      "Christmas markets, especially at the cathedral and Altstadt",
+      "Carnival crowds and the 11.11 opening",
+      "Crowded light-rail trains to the Messe and the stadium"
+    ],
+    "scams": [
+      "Clipboard 'petition' or charity collectors around the cathedral square, used to distract or ask for cash",
+      "Plainclothes ticket inspectors are real but always show ID; never pay cash to someone who will not",
+      "Bike theft: lock to something fixed, even for a few minutes"
+    ],
+    "areas_caution_night": [
+      "The Ring and Zülpicher Strasse late on weekend nights: police run a weapons and knife ban zone there because of fights",
+      "The Rhine banks after drinking; the current is strong and swimming is dangerous"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in most shops and restaurants, but many brewhouses, kiosks and market stalls prefer cash. Carry EUR 20-50.",
+    "tap_water": "Safe to drink. Restaurants rarely serve free tap water; ask for 'Leitungswasser'.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming applies; prepaid SIMs need ID registration, so an eSIM is quicker for a short stay.",
+    "closures": "Shops close on Sundays and public holidays; station shops and kiosks stay open. During carnival many offices and some shops close on Weiberfastnacht afternoon and Rose Monday. Many museums close on Mondays.",
+    "lgbtq": "Very welcoming and one of Europe's biggest LGBTQ+ scenes, centered on Schaafenstrasse and the Rudolfplatz area; Cologne Pride draws huge crowds every July.",
+    "accessibility": "Most light-rail stations and the Hauptbahnhof have elevators, though some older stations and high-floor stops are tricky. The old town has cobbles; carnival crowds make the center hard to get through."
+  },
+  "etiquette": [
+    "In a brewhouse the waiter (Köbes) keeps bringing Kölsch until you put your coaster on top of the glass",
+    "Do not order Altbier or praise Düsseldorf in a Cologne brewhouse",
+    "The carnival cry is 'Kölle Alaaf', never 'Helau'",
+    "Keep quiet in the cathedral and stay out of areas roped off for worship",
+    "Wait for the green man at crossings and stay out of bike lanes"
+  ],
+  "rules_and_fines_2026": [
+    "Cologne Cathedral charges tourists EUR 12 (EUR 6 reduced) since 1 July 2026; buy online or at the Roncalliplatz ticket counter",
+    "Knives and weapons are banned at set weekend night times on the Ring and Zülpicher Strasse; fines can reach EUR 10,000",
+    "Glass bans apply in the old town and party zones during street carnival and on 11 November",
+    "Fare dodging costs a fixed penalty fare, so validate paper tickets or buy in the app before boarding",
+    "Cannabis use is banned in pedestrian zones from 7am to 8pm and near schools and playgrounds"
+  ],
+  "whats_new_2026": [
+    "Cologne Cathedral introduced paid admission for tourists on 1 July 2026: EUR 12, EUR 6 for students, free under 14",
+    "The Rhineland fare replaced the VRS tariff on 1 June 2026: a single ticket inside Cologne costs EUR 4.00 and a short trip EUR 2.90",
+    "eezy.nrw check-in/check-out pricing: EUR 1.66 per trip plus EUR 0.27 per km, capped per day and month",
+    "Christmas markets 2026 open from 13 November, with the Altstadt market running to 10 January 2027"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "beer",
+      "carnival",
+      "cathedral",
+      "museums",
+      "nightlife",
+      "lgbtq-friendly",
+      "christmas-markets",
+      "day-trips"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Feb",
+      "Jul",
+      "Aug",
+      "Nov",
+      "Dec"
+    ],
+    "notes": "Two days covers the cathedral, the museums and a brewhouse evening. A strong rail hub: Bonn, Düsseldorf and Aachen are under an hour on the Deutschlandticket, and Amsterdam, Brussels and Paris are direct high-speed trips. Treat carnival week and big trade-fair weeks as special cases for lodging prices."
+  },
+  "sources": [
+    {
+      "label": "VRS single ticket prices, Rhineland fare (June 2026)",
+      "url": "https://www.vrs.de/en/tickets/ticket-assortment/single-ticket",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rhineland fare overview and eezy.nrw prices (VRS)",
+      "url": "https://www.vrs.de/en/tickets/our-selection-of-tickets/the-new-rhineland-fare",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Quick guide to the Rhineland tariff (VRS)",
+      "url": "https://www.vrs.de/en/tickets/ticket-knowledge/a-quick-guide-to-the-rhineland-tariff",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rhineland tariff fare levels (Deutsche Bahn)",
+      "url": "https://www.bahn.de/angebot/verbuende/rlt",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cologne Cathedral admission from 1 July 2026 (evangelisch.de)",
+      "url": "https://www.evangelisch.de/inhalte/256000/02-06-2026/touristen-muessen-kuenftig-zwoelf-euro-eintritt-fuer-koelner-dom-zahlen",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cologne Cathedral: paid visits since 1 July 2026",
+      "url": "https://www.koelner-dom.de/aktuelles/aktuelle-information-zur-oeffnung-des-koelner-domes",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Stadt Köln: FAQ on the Kulturförderabgabe",
+      "url": "https://www.stadt-koeln.de/politik-und-verwaltung/steuern-gebuehren/haeufig-gestellte-fragen-zur-uebernachtungssteuer-kulturfoerderabgabe-fuer-beherbergungen-ab-dem-1-juli-2024",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Stadt Köln: notes on the Kulturförderabgabe",
+      "url": "https://www.stadt-koeln.de/artikel/07519/index.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bund der Steuerzahler: municipal bed taxes 2026",
+      "url": "https://www.steuerzahler.de/fileadmin/user_upload/Kommunaldatenbank/2026/Bettensteuer/Anhang_-_Bettensteuer.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cologne Christmas markets 2026 (koeln.de)",
+      "url": "https://www.koeln.de/weihnachten/weihnachtsmaerkte-koeln",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NRW: weapons ban zones in Cologne and Düsseldorf",
+      "url": "https://www.land.nrw/pressemitteilung/positive-bilanz-ein-jahr-waffenverbotszonen-koeln-und-duesseldorf",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Düsseldorf Airport to Cologne journey time and fare",
+      "Last S-Bahn and train times from Cologne Bonn Airport",
+      "24-hour ticket prices under the Rhineland fare",
+      "Whether the EUR 12 cathedral ticket includes the tower climb and treasury",
+      "Museum Ludwig, Wallraf-Richartz, Chocolate Museum and EL-DE-Haus prices",
+      "Carnival 2027 dates (4-9 February, calculated from Easter) and glass-ban zones for 2027",
+      "Current hours of the weapons ban zone on the Ring and Zülpicher Strasse",
+      "Alcohol rules, night transport hours and the fare-dodging penalty amount",
+      "Venue list (Päffgen, Früh am Dom)"
+    ]
+  }
+}

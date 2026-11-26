@@ -1,0 +1,594 @@
+{
+  "id": "heidelberg",
+  "name": "Heidelberg",
+  "country_code": "DE",
+  "region": "Central Europe",
+  "lat": 49.3988,
+  "lng": 8.6724,
+  "timezone": "Europe/Berlin",
+  "currency": "EUR",
+  "languages": [
+    "German",
+    "English widely spoken"
+  ],
+  "tagline": "Germany's oldest university town: a red sandstone castle ruin over the Neckar, an old bridge, student taverns and a philosophers' path with the best view in town.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Heidelberg University (Ruprecht-Karls-Universität, Germany's oldest university)",
+      "SRH University Heidelberg",
+      "Heidelberg University of Education",
+      "US semester programs such as the American Junior Year at Heidelberg"
+    ],
+    "note": "About a fifth of the town's population are students, so the old town is a campus as much as a sight. It is small and expensive to stay in, but well placed for weekend trips to Strasbourg, Frankfurt and the Black Forest."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "FRA",
+        "name": "Frankfurt Airport",
+        "km_to_center": 80
+      },
+      {
+        "iata": "FKB",
+        "name": "Karlsruhe/Baden-Baden (Baden Airpark; Ryanair and other low-cost flights)",
+        "km_to_center": 95
+      }
+    ],
+    "main_rail_stations": [
+      "Heidelberg Hauptbahnhof (in the west of town, about 2 km from the old town; ICE and IC, S-Bahn Rhein-Neckar)",
+      "Mannheim Hauptbahnhof (15 minutes away; the big ICE and TGV hub for Paris, Frankfurt and Munich)"
+    ],
+    "intercity_bus": "FlixBus stops near Heidelberg Hauptbahnhof; Mannheim has more routes"
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "FRA",
+      "mode": "train",
+      "route": "ICE or IC from the airport long-distance station, usually changing at Mannheim (some IC trains run direct)",
+      "to": "Heidelberg Hauptbahnhof",
+      "minutes": 55,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Fares depend on the train and how early you book; saver fares in DB Navigator are cheapest. Regional trains via Frankfurt Hbf or Darmstadt take closer to 1.5-2 hours but are covered by the Deutschlandticket. From the Hauptbahnhof take tram or bus to Bismarckplatz and the old town.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "FRA",
+      "mode": "private transfer",
+      "route": "Private car booked through Heidelberg Marketing",
+      "to": "Your Heidelberg address",
+      "minutes": 60,
+      "price": 165,
+      "currency": "EUR",
+      "notes": "Price per trip, not per person. Heidelberg Marketing also lists the shared TLS airport shuttle with fixed pick-up times; its fares are in a PDF that could not be opened.",
+      "verification": "verified",
+      "source": "https://www.heidelberg-marketing.de/en/plan/arrival-and-departure/airport-transfer"
+    },
+    {
+      "from_iata": "FKB",
+      "mode": "bus + train",
+      "route": "Bus to Baden-Baden station, then regional train or ICE via Karlsruhe or Mannheim",
+      "to": "Heidelberg Hauptbahnhof",
+      "minutes": null,
+      "price": null,
+      "currency": "EUR",
+      "notes": "Allow about two hours. Only worth it if the flight is much cheaper than flying into Frankfurt.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "Trams and buses run by rnv on VRN tickets; S-Bahn trains link the Hauptbahnhof with Mannheim and the Neckar valley. The old town is compact and walkable from Bismarckplatz. From 1 July 2026 the short-trip and district tickets were dropped; short hops are cheapest on the per-kilometer fare in the myVRN app.",
+    "tickets": [
+      {
+        "name": "Single ticket, Heidelberg city fare (Stadttarif HD)",
+        "price": 3.5,
+        "currency": "EUR",
+        "notes": "Prices from January 2026. A 5-trip ticket costs EUR 15.80 (EUR 3.16 a ride). Paper tickets must be stamped.",
+        "verification": "verified",
+        "source": "https://www.reilingen.de/fileadmin/Dateien/Cross7/Root/de/Leben/Nahverkehr/VRN_Plakate_Fahrpreise_1-2026_V02-FINAL.pdf"
+      },
+      {
+        "name": "Day ticket, Heidelberg city fare (1 person)",
+        "price": 9.3,
+        "currency": "EUR",
+        "notes": "EUR 12.70 for two people and EUR 19.40 for a group of up to 5.",
+        "verification": "verified",
+        "source": "https://www.reilingen.de/fileadmin/Dateien/Cross7/Root/de/Leben/Nahverkehr/VRN_Plakate_Fahrpreise_1-2026_V02-FINAL.pdf"
+      },
+      {
+        "name": "myVRN per-kilometer fare (check in and out in the app)",
+        "price": 1.74,
+        "currency": "EUR",
+        "notes": "Base price per trip plus EUR 0.31 per km as the crow flies; never more than the matching paper ticket per trip, EUR 15.92 per day or EUR 68 per month. The cheapest way to do short trips now that the short-trip ticket is gone.",
+        "verification": "verified",
+        "sources": [
+          "https://www.reilingen.de/fileadmin/Dateien/Cross7/Root/de/Leben/Nahverkehr/VRN_Plakate_Fahrpreise_1-2026_V02-FINAL.pdf",
+          "https://www.heidelberg.de/Stadtblatt/start/stadtblatt-artikel+in+der+uebersicht/17_06_2026+kurzstrecken-+und+stadtteil-tickets+entfallen.html"
+        ]
+      }
+    ],
+    "passes": [
+      "Deutschlandticket (see country rules) covers trams, buses, the S-Bahn and regional trains, but not the Bergbahn funicular",
+      "Heidelberg Card bundles transport with the castle and discounts; compare with the castle ticket plus a day ticket",
+      "Students enrolled at Heidelberg University get the semester ticket"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "myVRN (tickets, check-in fare, timetables)",
+      "DB Navigator"
+    ],
+    "rideshare": [
+      "Uber",
+      "FREENOW"
+    ],
+    "bikes_scooters": "VRNnextbike bike share has stations across town, and cycling along the Neckar is easy and flat. The old town lanes are crowded with pedestrians, so walk your bike there.",
+    "night_transport": "Trams run until about midnight to 1am; on Friday and Saturday nights some lines and night buses run later. Taxis wait at Bismarckplatz and the Hauptbahnhof."
+  },
+  "neighborhoods": [
+    {
+      "name": "Altstadt",
+      "vibe": "Castle, Hauptstrasse, student taverns and bars on Untere Strasse; crowded with day-trippers",
+      "stay_here_if": "You want to step out into the sights and the student bars"
+    },
+    {
+      "name": "Bergheim",
+      "vibe": "Between Bismarckplatz and the station, with university institutes, cafes and the old hospital quarter",
+      "stay_here_if": "You want a central base slightly cheaper than the old town"
+    },
+    {
+      "name": "Weststadt",
+      "vibe": "Handsome residential streets south of the station, local bakeries and restaurants",
+      "stay_here_if": "You want quiet, good-value lodging near the train"
+    },
+    {
+      "name": "Neuenheim",
+      "vibe": "North bank of the Neckar: cafes, the Neckarwiese riverside lawn and the start of the Philosophenweg",
+      "stay_here_if": "You want riverside picnics and a calmer, leafy base"
+    },
+    {
+      "name": "Bahnstadt",
+      "vibe": "New car-free district next to the Hauptbahnhof with modern hotels and apartments",
+      "stay_here_if": "You arrive late or leave early by train"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Heidelberg Castle",
+      "category": "landmark",
+      "why": "The romantic red sandstone ruin above the old town, with the Great Barrel (one of the world's largest wine casks) and the German Apothecary Museum",
+      "price_note": "Castle ticket EUR 11, reduced EUR 5.50 until 31 December 2026; EUR 12 and EUR 6 from 1 January 2027. Includes the Bergbahn funicular both ways, the courtyard, the Great Barrel and the museum. Guided tours of the interiors cost EUR 6 extra (EUR 3 reduced)",
+      "booking": "none",
+      "student_tip": "Students and trainees up to 28 pay the reduced price with ID. Walk up the steep Burgweg if you skip the funicular, but the ticket includes it anyway",
+      "verification": "verified",
+      "source": "https://www.schloss-heidelberg.de/besuchsinformation/preise"
+    },
+    {
+      "name": "Old Bridge (Karl-Theodor-Brücke)",
+      "category": "landmark",
+      "why": "18th-century stone bridge with a twin-towered gate and the bronze bridge monkey; the classic view back to the castle",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Philosophenweg",
+      "category": "viewpoint",
+      "why": "Path along the hillside on the north bank with the best panorama of the old town, castle and river",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Go late afternoon when the castle catches the light; climb via the steep Schlangenweg from the Old Bridge"
+    },
+    {
+      "name": "Königstuhl and the upper funicular",
+      "category": "viewpoint",
+      "why": "Hilltop 560 meters up, reached by a historic wooden funicular above the castle, with forest walks and views over the Rhine plain",
+      "price_note": "Upper funicular paid separately from the castle ticket",
+      "booking": "none"
+    },
+    {
+      "name": "Student Prison (Studentenkarzer) and Old University",
+      "category": "history",
+      "why": "Cells where rowdy students were locked up until 1914, their walls covered in graffiti and portraits; combined ticket with the university museum and the Old Aula",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Church of the Holy Spirit (Heiliggeistkirche)",
+      "category": "landmark",
+      "why": "Gothic church on the market square, once home to the Palatine library; climb the tower for a rooftop view",
+      "price_note": "Church free; small fee for the tower",
+      "booking": "none"
+    },
+    {
+      "name": "Hauptstrasse and the Marktplatz",
+      "category": "neighborhood",
+      "why": "One of Europe's longest pedestrian streets, running the length of the old town to the market square",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Kurpfälzisches Museum",
+      "category": "museum",
+      "why": "City museum in a baroque palace with a cast of the 600,000-year-old Heidelberg jaw and medieval art",
+      "price_note": "Paid; reduced for students",
+      "booking": "none"
+    },
+    {
+      "name": "Thingstätte and Heiligenberg",
+      "category": "history",
+      "why": "A Nazi-era open-air amphitheater and Celtic and monastery ruins in the forest above Neuenheim",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Neckar river cruise",
+      "category": "outdoors",
+      "why": "Boats run upriver past the castle to Neckarsteinach and its four castles",
+      "price_note": "Paid; seasonal (roughly spring to autumn)",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Philosophenweg and the Schlangenweg climb for the classic view",
+    "Picnic and sunbathe on the Neckarwiese lawn in Neuenheim, where students spend summer evenings",
+    "Walk up to the Thingstätte and the Heiligenberg ruins in the forest",
+    "The Old Bridge, Hauptstrasse and the churches cost nothing",
+    "University cafeterias in the old town are open to visitors at low prices",
+    "The castle ticket at the reduced student rate includes the funicular both ways"
+  ],
+  "student_discounts": [
+    "Heidelberg Castle: reduced ticket for students and trainees up to 28",
+    "Museums and the Student Prison give student prices with ID",
+    "Cave54 runs student Thursdays with free entry for students"
+  ],
+  "hidden_gems": [
+    "The Schlangenweg, a steep walled path from the Old Bridge to the Philosophenweg",
+    "The upper Bergbahn's century-old wooden cars to the Königstuhl",
+    "Handschuhsheim's old village center and its Tiefburg moated castle",
+    "The Bismarck tower on the Königstuhl side for a quieter viewpoint",
+    "The Neckar towpath east to Ziegelhausen by bike",
+    "Old student fraternity houses along the Hauptstrasse side streets"
+  ],
+  "day_trips": [
+    {
+      "name": "Schwetzingen Palace",
+      "minutes": 25,
+      "mode": "S-Bahn or bus",
+      "why": "Baroque summer palace with huge formal gardens and a garden mosque"
+    },
+    {
+      "name": "Speyer",
+      "minutes": 45,
+      "mode": "S-Bahn S3/S4",
+      "why": "The Romanesque imperial cathedral (UNESCO) and a big technology museum"
+    },
+    {
+      "name": "Neckarsteinach and the Neckar valley castles",
+      "minutes": 20,
+      "mode": "S-Bahn S1/S2 or river boat",
+      "why": "Four castles above one small town; hike between them"
+    },
+    {
+      "name": "Mannheim",
+      "minutes": 15,
+      "mode": "S-Bahn or tram",
+      "why": "Baroque palace (now the university), a grid-plan center and a bigger nightlife scene"
+    },
+    {
+      "name": "Worms",
+      "minutes": 50,
+      "mode": "regional train via Mannheim",
+      "why": "Romanesque cathedral and the oldest surviving Jewish cemetery in Europe"
+    },
+    {
+      "name": "Frankfurt",
+      "minutes": 55,
+      "mode": "ICE or IC",
+      "why": "Skyline, museums and apple wine taverns"
+    },
+    {
+      "name": "Baden-Baden",
+      "minutes": 60,
+      "mode": "train via Karlsruhe",
+      "why": "Spa town with thermal baths at the edge of the Black Forest"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "strasbourg",
+    "frankfurt",
+    "freiburg",
+    "munich",
+    "cologne",
+    "paris",
+    "zurich"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Heidelberger Studentenkuss (the 'student kiss' chocolate, sold in the old town since the 19th century)",
+      "Maultaschen (Swabian pasta pockets filled with meat and spinach)",
+      "Käsespätzle (egg noodles baked with cheese and fried onions)",
+      "Flammkuchen (thin tart with crème fraîche, onions and bacon)",
+      "Saumagen (stuffed pork stomach from the neighboring Palatinate)",
+      "Baden and Palatinate wine, served by the quarter liter"
+    ],
+    "cheap_eats": [
+      "University cafeterias (Mensa) in the old town, open to visitors",
+      "Döner and falafel on Hauptstrasse and around Bismarckplatz",
+      "Bakery pretzels and filled rolls for a cheap lunch",
+      "Student taverns' daily specials"
+    ],
+    "coffee": [
+      "Cafes along Hauptstrasse and the side streets around the university",
+      "Neuenheim's cafes near the Neckarwiese"
+    ],
+    "markets": [
+      "Farmers' market on the Marktplatz (Wednesday and Saturday mornings)",
+      "Christmas market across six old-town squares (late November to 22 December)"
+    ],
+    "typical_prices": {
+      "coffee": 3.5,
+      "beer": 4.8,
+      "cheap_meal": 11,
+      "sit_down_meal": 25,
+      "currency": "EUR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Untere Strasse (Altstadt)",
+        "vibe": "The student bar street parallel to Hauptstrasse, packed on weekends"
+      },
+      {
+        "name": "Hauptstrasse taverns",
+        "vibe": "Historic student taverns with carved tables and fraternity memorabilia"
+      },
+      {
+        "name": "Neckarwiese",
+        "vibe": "Summer evenings on the riverside lawn with drinks and music"
+      },
+      {
+        "name": "Bergheim and Bismarckplatz",
+        "vibe": "A few clubs and late bars; Mannheim, 15 minutes away, has the bigger club scene"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Zum Roten Ochsen",
+        "type": "historic student tavern",
+        "note": "Family-run tavern on Hauptstrasse where students have carved their names into the tables for centuries; opens in the evenings"
+      },
+      {
+        "name": "Cave54",
+        "type": "jazz cellar and student club",
+        "note": "Old-town cellar club with a jazz history going back to 1954; Tuesday jam sessions, comedy nights and student Thursdays; open until 3am, 5am on Fridays and Saturdays"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; Cave54's program was confirmed on its own site, the Roter Ochsen only on listing sites.",
+    "typical_hours": "Taverns serve until about midnight. Bars on Untere Strasse run until 1-3am; Cave54 stays open until 5am on weekends.",
+    "dress_code_note": "Casual everywhere; this is a student town.",
+    "student_nights": "Cave54 runs student Thursdays with free entry for students and cheap beer. During semester the student union and fraternities hold parties, and in summer the Neckarwiese is the default."
+  },
+  "cannabis": {
+    "status": "legal for adults (no shops)",
+    "summary": "See country rules. There are no shops and no legal sales to visitors. Consumption is banned in the old town's pedestrian zone between 7am and 8pm.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "16 beer/wine, 18 spirits",
+    "public_drinking": "Legal in the street, in parks and on the Neckarwiese. Glass may be banned at big events such as the castle illuminations and the Heidelberger Herbst festival.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Fasching parade through the old town on Shrove Tuesday"
+    ],
+    "Apr": [
+      "Heidelberger Frühling classical music festival (spring)"
+    ],
+    "Jun": [
+      "Castle illumination with fireworks over the Neckar (usually the first Saturday of June)",
+      "Heidelberger Schlossfestspiele open-air theater and concerts in the castle courtyard (summer)"
+    ],
+    "Jul": [
+      "Second castle illumination (usually the second Saturday of July)"
+    ],
+    "Sep": [
+      "Third castle illumination (usually the first Saturday of September)",
+      "Heidelberger Herbst, the big autumn street festival in the old town (late September)"
+    ],
+    "Nov": [
+      "Christmas market opens on six old-town squares on 23 November 2026, with an ice rink on Karlsplatz"
+    ],
+    "Dec": [
+      "Christmas market until 22 December 2026, daily 11am-9pm"
+    ]
+  },
+  "events_verification": "Christmas market 2026 dates from heidelberg24; castle illumination dates and the other festivals are recurring events from background knowledge (confirm yearly dates).",
+  "events_sources": [
+    "https://www.heidelberg24.de/heidelberg/heidelberger-weihnachtsmarkt-2026-termine-und-tipps-94539706.html"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Aug",
+        "why": "Peak day-tripper and tour-bus season: the castle and Hauptstrasse are crowded by midday, so go early or late. University holidays also empty the student bars"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Gray and quiet, with short days; the boats stop and the town loses its buzz"
+      }
+    ],
+    "weather_summary": "One of the warmest spots in Germany: early springs with blossom along the Bergstrasse, hot summers and mild, often gray winters with little snow."
+  },
+  "costs": {
+    "hostel_bed": [
+      28,
+      50
+    ],
+    "budget_hotel": [
+      85,
+      140
+    ],
+    "mid_hotel": [
+      130,
+      210
+    ],
+    "daily_budget": 65,
+    "currency": "EUR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "EUR 3.50 per person per night (guests 16 and over), charged for up to 5 consecutive nights at the same place.",
+      "verification": "verified",
+      "sources": [
+        "https://www.heidelberg.de/uebernachtungsteuer",
+        "https://www.steuerzahler.de/fileadmin/user_upload/Kommunaldatenbank/2026/Bettensteuer/Anhang_-_Bettensteuer.pdf"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Very safe. The main nuisances are pickpockets in tourist crowds and late-night drunkenness on weekends.",
+    "pickpocket_hotspots": [
+      "Hauptstrasse and the Marktplatz at peak times",
+      "The Old Bridge and the castle courtyard",
+      "The Bergbahn station queues",
+      "The Christmas market"
+    ],
+    "scams": [
+      "Clipboard 'petition' or charity collectors on Hauptstrasse asking for cash donations",
+      "Plainclothes ticket inspectors are real but always show ID; never pay cash to someone who will not"
+    ],
+    "areas_caution_night": [
+      "The Kurfürsten-Anlage and Belfortstrasse area between Bismarckplatz and the station, where the city runs an all-knife ban zone every evening from 5pm to 6am",
+      "The Neckar after drinking: the current is strong and swimming is dangerous"
+    ],
+    "emergency": "112",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in most places, but student taverns, bakeries and market stalls may want cash. Carry EUR 20-50.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type C/F",
+    "sim_esim": "EU roaming applies; prepaid SIMs need ID registration, so an eSIM is quicker for a short stay.",
+    "closures": "Shops close on Sundays and public holidays. Many museums close on Mondays; the castle courtyard is open daily.",
+    "lgbtq": "Accepting university-town atmosphere with a small scene; Mannheim and Frankfurt have more venues.",
+    "accessibility": "Mixed: the old town is flat but cobbled, the castle and Philosophenweg are uphill, and the Bergbahn helps with the castle. Trams are mostly low-floor."
+  },
+  "etiquette": [
+    "Ask 'Ist hier noch frei?' before sitting at a shared tavern table",
+    "Respect lecture halls and libraries: the old town is a working university",
+    "Wait for the green man at crossings and stay out of bike lanes",
+    "Keep noise down late at night; people live above the bars on Untere Strasse"
+  ],
+  "rules_and_fines_2026": [
+    "Knife ban zone around the Kurfürsten-Anlage and Belfortstrasse daily from 5pm to 6am: carrying any knife costs EUR 150-350, and items are confiscated",
+    "The short-trip and district tickets were scrapped on 1 July 2026; old tickets are valid until 31 December 2026",
+    "Overnight stays cost EUR 3.50 per person per night in city tax (under-16s exempt, up to 5 nights)",
+    "Paper transit tickets must be stamped, and riding without a valid ticket brings an on-the-spot penalty fare"
+  ],
+  "whats_new_2026": [
+    "Heidelberg's city tax (since 1 October 2025): EUR 3.50 per person per night for up to 5 nights",
+    "Short-trip and district transit tickets ended on 1 July 2026; the myVRN per-kilometer fare replaces them",
+    "VRN fares from January 2026: Heidelberg single EUR 3.50, day ticket EUR 9.30",
+    "The castle ticket rises to EUR 12 (EUR 6 reduced) on 1 January 2027",
+    "The knife ban zone near Bismarckplatz now applies every day from 5pm to 6am (since 1 October 2025)",
+    "Christmas market 2026: 23 November to 22 December"
+  ],
+  "optimizer": {
+    "min_stay_days": 1,
+    "ideal_stay_days": 2,
+    "trip_tags": [
+      "university-town",
+      "castles",
+      "romantic",
+      "history",
+      "hiking",
+      "day-trips",
+      "christmas-markets"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Easy as a day trip from Frankfurt, but an overnight lets you see the castle and bridge without the tour groups and enjoy the student bars. Good base for Speyer, Schwetzingen and the Neckar valley, with Mannheim's ICE and TGV connections 15 minutes away."
+  },
+  "sources": [
+    {
+      "label": "VRN fares from January 2026 (poster)",
+      "url": "https://www.reilingen.de/fileadmin/Dateien/Cross7/Root/de/Leben/Nahverkehr/VRN_Plakate_Fahrpreise_1-2026_V02-FINAL.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Stadt Heidelberg: short-trip and district tickets end",
+      "url": "https://www.heidelberg.de/Stadtblatt/start/stadtblatt-artikel+in+der+uebersicht/17_06_2026+kurzstrecken-+und+stadtteil-tickets+entfallen.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Stadt Heidelberg: overnight stay tax",
+      "url": "https://www.heidelberg.de/uebernachtungsteuer",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bund der Steuerzahler: municipal bed taxes 2026",
+      "url": "https://www.steuerzahler.de/fileadmin/user_upload/Kommunaldatenbank/2026/Bettensteuer/Anhang_-_Bettensteuer.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Heidelberg Castle prices",
+      "url": "https://www.schloss-heidelberg.de/besuchsinformation/preise",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Heidelberg Marketing: airport transfer",
+      "url": "https://www.heidelberg-marketing.de/en/plan/arrival-and-departure/airport-transfer",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Stadt Heidelberg: weapons ban zone",
+      "url": "https://www.heidelberg.de/HD/Rathaus/waffenverbotszone.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Heidelberg Christmas market 2026 (heidelberg24)",
+      "url": "https://www.heidelberg24.de/heidelberg/heidelberger-weihnachtsmarkt-2026-termine-und-tipps-94539706.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cave54 program and opening hours",
+      "url": "https://www.cave54.de/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Frankfurt Airport to Heidelberg train fares and journey times",
+      "TLS airport shuttle fares (PDF could not be opened)",
+      "Karlsruhe/Baden-Baden airport transfer route and time",
+      "Prices for the upper funicular, Student Prison, Heiliggeistkirche tower, Kurpfälzisches Museum and Neckar boats",
+      "Castle illumination dates for 2027 and Heidelberger Herbst date",
+      "Night tram and bus hours",
+      "Alcohol and glass rules at events",
+      "Zum Roten Ochsen opening (listing sites only)"
+    ]
+  }
+}
