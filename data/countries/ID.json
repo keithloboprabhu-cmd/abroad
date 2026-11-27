@@ -1,0 +1,95 @@
+{
+  "code": "ID",
+  "name": "Indonesia",
+  "schengen": false,
+  "eu": false,
+  "currency": "IDR (Indonesian rupiah)",
+  "languages": [
+    "Indonesian (Bahasa Indonesia)",
+    "Balinese, Javanese and hundreds of regional languages",
+    "English widely used in Bali's tourist areas, hostels and cafes; less so elsewhere"
+  ],
+  "entry_us_citizens": {
+    "summary": "US citizens need a visa, but can get the B1 Visa on Arrival: IDR 500,000 for a single entry and a stay of up to 30 days from arrival, extendable once for another 30 days (online for the electronic version, at an immigration office for one bought at the airport). Apply in advance as an e-VOA at evisa.imigrasi.go.id and pay by card, or buy it at the counter on arrival. You need a passport valid for at least six months and a return or onward ticket. Every traveler must also submit the free All Indonesia arrival card (customs, immigration and health in one form) within 3 days before arrival at allindonesia.imigrasi.go.id or in the All Indonesia app; it does not replace the visa. Visitors to Bali also pay the Bali tourist levy of IDR 150,000 per person, once per trip, before or on arrival at lovebali.baliprov.go.id (holders of student, KITAS/KITAP and some other visas are exempt). Overstaying is fined per day and can lead to detention and deportation (knowledge). Studying for a semester needs a student visa arranged through the host university.",
+    "cost": "IDR 500,000 Visa on Arrival; Bali levy IDR 150,000 per person per trip; arrival card free",
+    "verification": "verified",
+    "sources": [
+      "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/B1?lang=en-US",
+      "https://www.imigrasi.go.id/faq/visa?lang=en-US",
+      "https://evisa.imigrasi.go.id/web/home",
+      "https://lovebali.baliprov.go.id/faq"
+    ]
+  },
+  "entry_note": "Visa on Arrival fee, 30-day stay, single extension, six-month passport rule and onward-ticket requirement are from Indonesian Immigration's own B1 and FAQ pages; the US is on the e-VOA country list. The 3-day arrival-card rule is from the official e-Visa site; 'free' is from the All Indonesia portal's own wording as reported in search results. The Bali levy amount and exemptions are from the Love Bali site and FAQ. Overstay fines are background knowledge. Use only .go.id sites: many look-alike agents charge extra for the e-VOA, arrival card and levy.",
+  "tourist_entry_fee": "Bali tourist levy: IDR 150,000 per foreign visitor, paid once per trip to Bali (not per night), online at lovebali.baliprov.go.id or the Love Bali app before you fly, or at the airport. The voucher is a QR code sent by email. Holders of student, KITAS, KITAP, family-unification, Golden and diplomatic visas are exempt; some exemptions must be applied for in the Love Bali system. Spot checks happen at the airport and at attractions, where unpaid visitors are asked to pay on the spot. The FAQ does not say whether leaving Bali (for example to Lombok) and coming back triggers a second payment.",
+  "tourist_entry_fee_sources": [
+    "https://lovebali.baliprov.go.id/",
+    "https://lovebali.baliprov.go.id/faq"
+  ],
+  "drinking_age": "21 (knowledge)",
+  "alcohol_rules": "Alcohol is legal and easy to find in Bali, Jakarta's bars and tourist areas, but sales are restricted elsewhere: minimarkets in many regions cannot sell beer, and Aceh bans alcohol outright under Sharia law. Imported spirits and wine are heavily taxed, so cocktails and wine are expensive; Bintang beer is the cheap staple. Methanol poisoning has killed and blinded travelers who drank spirits in bars, shops and hotels in tourist areas, including well-known ones; you cannot detect it by taste or smell. Stick to beer, wine or sealed bottles of known brands, be wary of cheap cocktails, 'buckets' and local arak, and get medical help at once if you have vision problems, severe headache or vomiting after drinking.",
+  "alcohol_sources": [
+    "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security"
+  ],
+  "cannabis": {
+    "status": "illegal (very severe penalties, including death for trafficking)",
+    "summary": "Cannabis is a Class I narcotic in Indonesia, in any form, including in vape liquids. Penalties for any drug offence are severe: long prison sentences or the death penalty, and Indonesia has executed foreign drug traffickers. Bali police regularly arrest foreigners for small amounts, and visitors have been jailed for years for possession. Police can carry out urine tests, and a positive result is enough to be charged (knowledge). Never carry a bag or parcel for someone else, do not buy from anyone who offers drugs on the street or at clubs (sting operations and setups are reported), and do not bring CBD products or Thai cannabis edibles into the country.",
+    "verification": "verified",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security"
+    ]
+  },
+  "cannabis_note": "Severity of penalties (long prison terms or the death penalty) and the ban on cannabis in any form including vapes are from the UK FCDO's Indonesia travel advice (updated 18 September 2026). Executions of foreigners, urine testing, frequent arrests in Bali and sting operations are background knowledge.",
+  "laws_to_know": [
+    "The new Criminal Code (KUHP), in force since 2 January 2026, makes sex outside marriage punishable by up to one year in prison and unmarried cohabitation by up to six months. It applies to foreign visitors as well as citizens, but both are complaint-based offences: police can act only if a spouse, parent or child of one of the people involved files a complaint. In practice unmarried foreign couples sharing a hotel room are not checked, but be aware the law exists, and that same-sex couples cannot marry in Indonesia, so the provision affects them too.",
+    "The same code also criminalizes insulting the president, vice-president and state institutions, spreading 'fake news', and some forms of blasphemy; don't post or say anything that could be taken as insulting Islam or the state (knowledge, apart from the insult provision).",
+    "Bali Governor's Circular No. 7 of 2025 sets rules for foreign tourists: respect temples, sacred statues and ceremonies; dress modestly at temples, attractions and public places; do not enter the inner sanctums (Utamaning Mandala and Madyaning Mandala) unless you are praying in Balinese dress, and menstruating women must not enter them; do not climb sacred trees or monuments or take nude or inappropriate photos at holy sites; no littering and no single-use plastics; no rude or aggressive behavior; change money only at licensed changers with a Bank Indonesia QR code; use licensed transport and accommodation; and do not work without the right visa. Violators face legal action and deportation.",
+    "Carry your passport or stay permit at all times; police and immigration can ask for it.",
+    "Same-sex activity is not a national crime outside Aceh, where Sharia law punishes it with caning; police have raided LGBT+ gatherings elsewhere, so be discreet in public.",
+    "Working on a tourist visa or Visa on Arrival, including remote work for local clients, paid content creation or teaching surf or yoga, can lead to deportation; Bali has deported many foreigners for this and for bad behavior (knowledge).",
+    "Ramadan: avoid eating, drinking or smoking in public in daytime in Muslim-majority areas outside Bali. On Nyepi (Balinese New Year, a day in March), all of Bali, tourists included, must stay indoors with lights low for 24 hours, and Ngurah Rai airport closes for the day."
+  ],
+  "laws_sources": [
+    "https://www.pbs.org/newshour/world/indonesias-new-penal-code-takes-effect-marking-historic-break-with-colonial-law",
+    "https://disparda.baliprov.go.id/bali-cracks-down-on-unruly-tourists-governor-koster-issues-new-regulations/",
+    "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security"
+  ],
+  "emergency": {
+    "general": "112",
+    "police": "110",
+    "ambulance": "118 or 119",
+    "fire": "113",
+    "search_and_rescue": "115 (BASARNAS, sea and mountain rescue)"
+  },
+  "plugs": "Type C and F (round two-pin European), 230V. US devices need an adapter.",
+  "tipping": "Not required but appreciated. Restaurants in Bali's tourist areas usually add 10% tax plus a service charge ('++' on menus), so no extra tip is needed. At warungs, round up; tip drivers, guides and massage therapists IDR 20,000-50,000 for good service (estimate).",
+  "tap_water": "Not safe to drink anywhere in Indonesia. Use bottled or refill-station water (many cafes and hostels in Bali have refill stations, which also cuts plastic) and brush teeth with it if you have a sensitive stomach. Ice in established restaurants is factory-made and generally fine.",
+  "payments": "Cash in rupiah is needed for warungs, markets, small shops, temple donations and many drivers. Cards work at hotels, supermarkets, beach clubs and better restaurants, often with a 2-3% surcharge. ATMs inside banks, malls or minimarkets are safer than standalone ones; skimming is reported in Bali. Change money only at licensed money changers showing a Bank Indonesia logo and QR code; street changers in Kuta and Seminyak short-change tourists with sleight-of-hand. QRIS payments are everywhere but usually need an Indonesian bank or e-wallet account.",
+  "rideshare_apps": [
+    "Grab",
+    "Gojek",
+    "Maxim",
+    "Bluebird (MyBluebird app)"
+  ],
+  "rideshare_note": "Grab and Gojek offer cars, motorbike taxis and food delivery and are far cheaper than street drivers. In parts of Bali (some Ubud, Canggu and beach areas and some hotel driveways) local transport groups post 'no online taxi' signs and refuse app pick-ups; walk to a main road or use the official pick-up point. Bluebird is the trusted metered taxi company; check the driver's name matches the app.",
+  "health_notes": "See a travel clinic 4 to 6 weeks before you fly: routine shots plus hepatitis A and typhoid are commonly advised, and rabies and Japanese encephalitis are considered for longer stays. Rabies is present in Bali: do not touch dogs, cats or the monkeys at temples and forests, and get post-exposure treatment the same day after any bite or scratch. Dengue fever is common year-round, worse in the wet season (about November to March); use DEET or picaridin repellent. Malaria is not a risk in Bali's main tourist areas but exists in parts of eastern Indonesia (knowledge). Traveler's diarrhea ('Bali belly') is very common: drink only bottled or filtered water, wash hands, pick busy food stalls, and carry oral rehydration salts. Methanol poisoning from adulterated spirits has killed travelers. Scooter crashes are the main cause of injury for visitors; many insurers refuse claims if you rode without a valid motorcycle licence or helmet. Sunburn, coral cuts and strong rip currents on Bali's surf beaches are common problems; swim between flags. Volcanic eruptions (including on islands to the east of Bali) can close Ngurah Rai airport at short notice. Private hospitals and clinics in Bali are good for routine problems, but serious cases may be evacuated to Jakarta, Singapore or Australia, so carry insurance with medical evacuation.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.idn.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution, published 6 July 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. Reasons given are natural disasters (earthquakes, tsunamis, volcanic eruptions), frequent demonstrations that can turn violent, and terrorism, with targets that can include hotels, bars, nightclubs, markets, malls and places of worship. The advisory says do not travel to Central Papua (Papua Tengah) and Highland Papua (Papua Pegunungan) because of civil unrest; both are far from Bali.",
+  "sim": "Telkomsel, XL and Indosat sell tourist SIMs at Ngurah Rai arrivals and in town (passport needed); eSIMs work too. Phones bought abroad can use Indonesian SIMs for a limited period before the handset must be registered (IMEI) with customs, which matters for a semester (knowledge).",
+  "driving_side": "left",
+  "scooters": "Bali's tourist rules require a valid international or national driving licence, a helmet on a motorbike, obeying traffic signs, not overloading the bike and never riding drunk or high. Ride legally with an International Driving Permit that covers motorcycles plus your home motorcycle licence (knowledge); a US car licence alone does not cover a scooter. Police run checkpoints on main roads in Kuta, Seminyak, Canggu and Ubud and fine riders without a licence or helmet (knowledge). Traffic is chaotic and accidents are frequent; after a crash, wait for police, as foreigners in minor incidents can be targeted for extortion. If you have not ridden before, use Grab or Gojek bike taxis instead.",
+  "scooters_sources": [
+    "https://disparda.baliprov.go.id/bali-cracks-down-on-unruly-tourists-governor-koster-issues-new-regulations/",
+    "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security"
+  ],
+  "transit_note": "Domestic flights are the way to cover Indonesia's distances: Lion Air group, Citilink, Batik Air, Garuda, Super Air Jet and AirAsia fly from Bali to Jakarta, Yogyakarta, Lombok, Labuan Bajo (Komodo) and beyond. Fast boats run from Sanur and Padang Bai to Nusa Penida, Lombok and the Gili Islands; safety standards vary, so avoid overloaded boats and rough-weather crossings. Public ferries cross from Gilimanuk to Java. Inside Bali there is almost no rail and limited bus service, so most people use app rides, drivers or scooters.",
+  "student_cards": "Student discounts for foreigners are rare. Many temples and attractions charge foreigners a higher price than Indonesians (knowledge).",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "verification": "knowledge"
+}

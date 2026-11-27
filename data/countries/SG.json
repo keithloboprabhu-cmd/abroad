@@ -1,0 +1,91 @@
+{
+  "code": "SG",
+  "name": "Singapore",
+  "schengen": false,
+  "eu": false,
+  "currency": "SGD (Singapore dollar)",
+  "languages": [
+    "English (the working language; signs, transit and government all use it)",
+    "Mandarin",
+    "Malay",
+    "Tamil",
+    "Singlish, a local English-based creole, on the street"
+  ],
+  "entry_us_citizens": {
+    "summary": "US citizens do not need a visa for a tourist visit; the length of stay is set by the electronic visit pass issued at the checkpoint, usually up to 90 days (knowledge: the State Department's 90-day figure could not be opened directly). Every visitor must submit the free SG Arrival Card with its electronic health declaration within 3 days before arrival, counting the arrival day, on the official ICA e-Service or the MyICA app; commercial sites that charge a fee are not affiliated with ICA. Since 30 January 2026 ICA screens passenger data before departure and can issue a No-Boarding Directive telling an airline not to board a traveller who is prohibited or does not meet entry requirements. Plan on a passport valid six months beyond your stay and an onward or return ticket (knowledge). Studying for a semester needs a Student's Pass arranged through the host university before you arrive.",
+    "cost": "No fee for visa-free entry or the SG Arrival Card",
+    "verification": "verified",
+    "sources": [
+      "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card",
+      "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+      "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/ica-to-issue-no-boarding-directives-from-30-january-2026"
+    ]
+  },
+  "entry_note": "The SG Arrival Card rules (3-day window, free, ICA e-Service or MyICA app) are from ICA's own page. ICA's visa page confirms the US is not on the visa-required list and says the stay is set by the e-Pass at the checkpoint, but gives no day count; the 90-day figure, six-month passport validity and onward-ticket checks come from the State Department as quoted in search results and are background knowledge here. The No-Boarding Directive start date is from ICA's media release as reported in search results.",
+  "drinking_age": "18",
+  "alcohol_rules": "Drinking in any public place (parks, void decks, beaches, streets) is banned every day from 10:30pm to 7am; you can still drink at home and in licensed bars and restaurants during their licensed hours. Shops cannot sell takeaway alcohol in the same 10:30pm-7am window (knowledge). Little India and Geylang are Liquor Control Zones with longer bans on public drinking: from 7am Saturday to 7am Monday, and from 7pm on the eve of a public holiday to 7am the day after. Penalties are higher in those zones. Alcohol is heavily taxed, so bar drinks are expensive; happy hours are common.",
+  "alcohol_sources": [
+    "https://www.mha.gov.sg/media-room/newsroom/liquor-control-supply-and-consumption-act-to-take-effect-from-1-april-2015/"
+  ],
+  "cannabis": {
+    "status": "illegal (very severe penalties, including death for trafficking)",
+    "summary": "Cannabis and all other controlled drugs are illegal, and Singapore enforces its drug laws more strictly than almost anywhere. Under the Central Narcotics Bureau's published penalties, consuming cannabis carries a minimum of one year and up to 10 years in prison and a fine of up to SGD 20,000. Possession of under 330 g carries up to 10 years and/or a SGD 20,000 fine; trafficking, importing or exporting even small amounts carries a minimum of 5 years and 5 strokes of the cane; and trafficking, importing or exporting more than 500 g of cannabis makes you liable to the death penalty. Executions for drug trafficking are carried out, including of foreigners. Singapore citizens and permanent residents who take drugs abroad face the same penalties as if they had done so in Singapore. Officers can require a urine test, including at the border, and a positive test counts as consumption, even if you used the drug legally in another country before you flew (knowledge). CBD and hemp products are controlled too; do not bring any. Vapes are a separate, also serious offence: see laws_to_know.",
+    "verification": "verified",
+    "sources": [
+      "https://www.cnb.gov.sg/singapore-drug-situation/myths-and-facts-about-drugs/cannabis/singapore-s-anti-drug-laws-on-cannabis/"
+    ]
+  },
+  "cannabis_note": "Penalty bands and the overseas-consumption rule for citizens and PRs are from CNB's cannabis law page. That a urine test can be required and that a positive test is treated as consumption regardless of where the drug was taken, and that CBD products are controlled, are background knowledge; check before launch. The page does not name a separate penalty for CBD.",
+  "laws_to_know": [
+    "Vapes and e-cigarettes are banned: buying, using and possessing them is an offence, and bringing one in counts as importing. Foreigners caught with one have it seized and are issued a composition fine; Short-Term Visit Pass holders who reoffend are banned from re-entering Singapore, and long-term pass holders (including Student's Pass holders) can lose their pass and be deported on a third offence. Since 1 May 2026, under the Tobacco and Vaporisers Control Act, vapes laced with etomidate count as specified psychoactive substances: up to SGD 20,000 in fines and/or 10 years in prison for users, and foreigners caught with them or testing positive can be deported and banned. Leave every vape and pod at home. The SGD 500 first-offence composition sum often reported for adults is background knowledge.",
+    "Littering: first-time offenders are usually offered a SGD 300 composition fine; if prosecuted, the court can fine up to SGD 2,000 for a first conviction and order a Corrective Work Order of up to 12 hours cleaning public places in a bright vest.",
+    "Smoking is banned in most public places, including bus stops, covered walkways, within 5 m of building entrances, hawker centres, parks and the whole of Orchard Road outside marked yellow smoking boxes; the composition fine is about SGD 200 (knowledge).",
+    "Chewing gum: importing and selling it is banned (except some therapeutic gum from pharmacies); bringing a large quantity in can be treated as import. Chewing your own gum is not itself an offence, but don't spit it out or stick it anywhere (knowledge).",
+    "Jaywalking (crossing within 50 m of a crossing, bridge or underpass) can be fined; police do enforce it on busy roads (knowledge).",
+    "On the MRT and buses, eating and drinking are banned, as are flammable goods; durians are not allowed on trains. Signs state fines of up to SGD 500 for eating or drinking (knowledge).",
+    "Outrage of modesty, vandalism (including graffiti, which can bring caning for men), spitting, not flushing public toilets and feeding pigeons or monkeys all carry fines (knowledge).",
+    "Public protests and demonstrations need a police permit except at Speakers' Corner in Hong Lim Park, which is limited to citizens and PRs (knowledge).",
+    "Same-sex relations between men were decriminalized in 2022 when Section 377A was repealed; same-sex marriage is not recognized (knowledge)."
+  ],
+  "laws_sources": [
+    "https://www.gov.sg/stopvaping-penalties/",
+    "https://www.nea.gov.sg/media/news/news/index/stepped-up-enforcement-against-littering",
+    "https://www.nea.gov.sg/media/readers-letters/index/nea-takes-strict-enforcement-action-taken-against-those-who-are-caught-littering"
+  ],
+  "emergency": {
+    "general": "999 (police)",
+    "police": "999",
+    "ambulance": "995",
+    "fire": "995",
+    "non_emergency_ambulance": "1777"
+  },
+  "plugs": "Type G (UK-style three square pins), 230V. US devices need an adapter; most phone and laptop chargers handle 230V, but check hair dryers and straighteners.",
+  "tipping": "Not expected. Restaurants usually add a 10% service charge plus 9% GST to the bill (shown as '++' on menus); hawker stalls and food courts have no tip and no service charge. Taxi drivers don't expect tips (knowledge).",
+  "tap_water": "Safe to drink straight from the tap everywhere; carry a refillable bottle, as public water coolers are common in malls and parks.",
+  "payments": "Contactless cards and phone wallets work almost everywhere, including on the MRT and buses. Many hawker stalls now take NETS or PayNow QR codes, which need a Singapore bank account, so carry some cash (small notes and coins) for hawker centres and older shops. ATMs are everywhere. Decline dynamic currency conversion and pay in SGD.",
+  "rideshare_apps": [
+    "Grab",
+    "Gojek",
+    "Tada",
+    "Ryde",
+    "Zig (ComfortDelGro taxis)"
+  ],
+  "rideshare_note": "Grab and Gojek are the main ride-hailing apps; Zig books ComfortDelGro taxis. Changi Airport lists Grab, Gojek, Zig, Tada, Ryde and Geolah with dedicated pick-up points at all terminals. Metered taxis are plentiful and honest, but surcharges add up: peak hours add 25%, midnight to 6am adds 50%, and there are airport and city-area surcharges.",
+  "health_notes": "No special vaccinations are needed beyond routine ones; hepatitis A and typhoid are sometimes advised for wider Southeast Asia travel (knowledge). Dengue fever is present year-round, with outbreaks most common in the warmer, wetter months; use DEET or picaridin repellent, especially near parks and greenery, as there is no preventive pill. Singapore is malaria-free. Heat and humidity are constant (around 30C most days), so drink water and plan outdoor walks for early morning or evening. Smoke haze from fires in Indonesia can push air quality to unhealthy levels in some years, usually between about August and October; check the NEA air-quality readings and use an N95 mask on bad days. Healthcare is excellent but expensive for foreigners and you pay first, so carry travel or student health insurance. Bring prescription medicines in original packaging with a copy of the prescription; some common medicines (including certain sleeping pills, strong painkillers and ADHD stimulants) need prior approval from the Health Sciences Authority (knowledge).",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sgp.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 8 March 2026 (US Eastern time), read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. The advisory calls Singapore generally a safe destination.",
+  "sim": "Buy a tourist SIM from Singtel, StarHub or M1 at Changi arrivals or convenience stores (passport needed to register), or set up an eSIM before you fly. For a semester, a local prepaid or no-contract SIM-only plan is cheap.",
+  "driving_side": "left",
+  "transit_note": "The MRT and bus network covers the whole island and runs from about 5:30am to midnight. Pay by tapping a contactless bank card or phone (foreign Visa and Mastercard cards add a SGD 0.60 admin fee per day of use), an EZ-Link card, or the Singapore Tourist Pass. Fares are distance-based and rise again on 26 December 2026. Cross-border buses and the KTM Shuttle Tebrau train run to Johor Bahru in Malaysia; the new RTS Link between Woodlands North and Johor Bahru is now expected to open to passengers in February 2027.",
+  "student_cards": "Student fares on public transport are only for students at Singapore schools with a local concession card; foreign exchange students get a concession card through their host institution if eligible (knowledge). ISIC gets occasional discounts at private attractions. National museums are free for citizens and PRs; foreign visitors pay, though some have free evenings or days (knowledge).",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://www.changiairport.com/en/airport-guide/transport/leaving-the-airport.html",
+    "https://simplygo.com.sg/terms-and-conditions-simplygo-services"
+  ],
+  "verification": "knowledge"
+}

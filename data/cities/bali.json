@@ -1,0 +1,599 @@
+{
+  "id": "bali",
+  "name": "Bali",
+  "country_code": "ID",
+  "region": "Southeast Asia",
+  "lat": -8.6705,
+  "lng": 115.2126,
+  "timezone": "Asia/Makassar",
+  "currency": "IDR",
+  "languages": [
+    "Indonesian",
+    "Balinese",
+    "English widely used in tourist areas"
+  ],
+  "tagline": "Hindu temples, rice terraces, surf breaks and beach clubs on one island; cheap, beautiful and busy, with real rules about temples, scooters and drugs.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Udayana University (Denpasar)",
+      "SIT Study Abroad Indonesia (Bali-based program)"
+    ],
+    "note": "Small semester programs focus on Indonesian language, arts, religion and environmental studies; many more students visit on breaks from Singapore, Australia or elsewhere in Asia."
+  },
+  "entry_us_citizens": {
+    "summary": "See country rules for the Visa on Arrival and arrival card. Bali adds its own tourist levy: IDR 150,000 per foreign visitor, paid once per trip to Bali (not per night), online at lovebali.baliprov.go.id or in the Love Bali app before you fly, or at the airport counter. You get a QR voucher by email; keep it on your phone, as officers check it at the airport and at attractions and unpaid visitors are told to pay on the spot. Student, KITAS, KITAP and some other visa holders are exempt, and some exemptions must be applied for in the Love Bali system. The official FAQ does not say whether leaving Bali and returning (for example from Lombok or Java) means paying again.",
+    "cost": "IDR 150,000 per person per trip (levy), plus the national Visa on Arrival",
+    "verification": "verified",
+    "sources": [
+      "https://lovebali.baliprov.go.id/",
+      "https://lovebali.baliprov.go.id/faq"
+    ]
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "DPS",
+        "name": "Bali Ngurah Rai International (Denpasar), in Tuban just south of Kuta",
+        "km_to_center": 12
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "Long-distance buses and minibuses run from Mengwi and Ubung terminals to Java via the Gilimanuk ferry; most visitors use domestic flights instead. Fast boats from Sanur and Padang Bai serve Nusa Penida, Lombok and the Gili Islands."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "DPS",
+      "mode": "taxi",
+      "route": "Official airport taxi counter in arrivals (fixed fares by zone)",
+      "to": "Kuta (other areas cost more)",
+      "minutes": 15,
+      "price": 150000,
+      "currency": "IDR",
+      "notes": "Koptax runs the official fixed, zone-based fare counters in both terminals; pay the posted fare for a printed slip. Bali transfer operators' indicative fares (Wego, July 2026): Kuta IDR 150,000-200,000 (10-15 min), Legian/Seminyak IDR 200,000-300,000, Nusa Dua/Sanur IDR 220,000-350,000, Canggu IDR 350,000-500,000 (35-50 min) and Ubud IDR 450,000-650,000 (60-90 min) in normal traffic. The official counter tariff itself was not available; confirm at the counter. Ignore unofficial drivers inside the terminal.",
+      "verification": "estimate",
+      "source": "https://blog.wego.com/bali-airport-transfer/"
+    },
+    {
+      "from_iata": "DPS",
+      "mode": "ride-hail",
+      "route": "Grab or Gojek from the marked app pick-up area",
+      "to": "Anywhere on the island",
+      "minutes": null,
+      "price": null,
+      "currency": "IDR",
+      "notes": "Usually cheaper than the counter; the price is fixed in the app. Follow airport signs to the ride-hailing pick-up point and check the plate and driver name. Fares not confirmed.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "DPS",
+      "mode": "bus",
+      "route": "Trans Metro Dewata bus, corridor K2 (Bandara Ngurah Rai to Terminal Ubung)",
+      "to": "Denpasar (Ubung terminal), with connections to Kuta, Sanur and Ubud's Monkey Forest car park",
+      "minutes": null,
+      "price": 4400,
+      "currency": "IDR",
+      "notes": "Flat fare IDR 4,400 on all corridors as published in October 2025, paid with Indonesian e-money cards, QRIS or a single-trip card sold at stops; buses ran from about 5am to 6:30-7pm only. Services were reported suspended for a period in early 2026 and running again by March 2026 (not confirmed officially), so check the operator's app. Stops can be far from your accommodation.",
+      "verification": "verified",
+      "source": "https://www.metrotvnews.com/read/NgxCDX67-cuma-modal-rp4400-bisa-keliling-bali-yuk-naik-trans-metro-dewata-ini-jadwal-dan-rute-rutenya"
+    },
+    {
+      "from_iata": "DPS",
+      "mode": "pre-booked driver",
+      "route": "Hotel or hostel pick-up",
+      "to": "Your accommodation",
+      "minutes": null,
+      "price": null,
+      "currency": "IDR",
+      "notes": "Many hostels and villas arrange a driver with a name sign for a set price; the easiest choice for late arrivals and for Ubud or Uluwatu. Prices vary by property.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 1,
+    "transit_summary": "Bali has no rail and only six daytime Trans Metro Dewata bus corridors; distances are short on the map but traffic is slow. Most visitors use Grab or Gojek cars and bike taxis, hire a driver for the day, or rent a scooter (only with the right licence). Within Ubud, Seminyak or Canggu centres you can walk, though pavements are narrow and broken.",
+    "tickets": [
+      {
+        "name": "Trans Metro Dewata bus, single ride",
+        "price": 4400,
+        "currency": "IDR",
+        "notes": "Flat fare on all six corridors (K1-K6) as published in October 2025; students pay IDR 2,000. Pay with Indonesian e-money cards (Flazz, TapCash, BRIZZI), QRIS or a single-trip card sold at stops. Corridors link Kuta, the airport, Ubung, Sanur, Nusa Dua and Ubud's Monkey Forest car park; last buses around 6:30-7pm.",
+        "verification": "verified",
+        "source": "https://www.metrotvnews.com/read/NgxCDX67-cuma-modal-rp4400-bisa-keliling-bali-yuk-naik-trans-metro-dewata-ini-jadwal-dan-rute-rutenya"
+      }
+    ],
+    "passes": [
+      "No tourist transit pass; day hire of a car with driver is the usual 'pass' for sightseeing"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Grab",
+      "Gojek",
+      "Maxim",
+      "MyBluebird",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Grab",
+      "Gojek",
+      "Maxim",
+      "Bluebird taxis"
+    ],
+    "bikes_scooters": "Scooters are everywhere and cheap to rent, but you need a valid licence that covers motorcycles (an International Driving Permit with a motorcycle category plus your home motorcycle licence) and a helmet; Bali's rules for tourists require both, and police checkpoints in Kuta, Canggu, Seminyak and Ubud fine riders without them. Accidents are a leading cause of injury for visitors, and insurance often won't pay if you rode unlicensed. If you're not an experienced rider, use Gojek or Grab bike taxis. Cycling works on quiet roads around Ubud and Sanur.",
+    "night_transport": "No night buses; Grab, Gojek and Bluebird taxis run late in the south, but app pick-ups can be blocked near some beach clubs and in parts of Canggu and Ubud where local drivers enforce 'no online taxi' zones."
+  },
+  "neighborhoods": [
+    {
+      "name": "Canggu",
+      "vibe": "Surf, cafes, coworking, beach bars and digital nomads; traffic-clogged lanes",
+      "stay_here_if": "You want social hostels, surf lessons and nightlife"
+    },
+    {
+      "name": "Ubud",
+      "vibe": "Rice fields, temples, yoga, craft markets and dance performances in the hills",
+      "stay_here_if": "You want culture, nature and cooler, quieter evenings"
+    },
+    {
+      "name": "Seminyak",
+      "vibe": "Beach clubs, boutiques and restaurants; pricier",
+      "stay_here_if": "You want sunset beach clubs and polished dining"
+    },
+    {
+      "name": "Kuta / Legian",
+      "vibe": "Cheap hotels, beginner surf, rowdy bars and malls near the airport",
+      "stay_here_if": "You want the lowest prices and a party scene"
+    },
+    {
+      "name": "Uluwatu / Bingin",
+      "vibe": "Cliffs, world-class surf breaks and clifftop bars on the Bukit peninsula",
+      "stay_here_if": "You surf or want dramatic beaches"
+    },
+    {
+      "name": "Sanur",
+      "vibe": "Calm east-coast beach, sunrise walks and fast boats to Nusa Penida",
+      "stay_here_if": "You want relaxed and island-hopping access"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Sacred Monkey Forest Sanctuary (Ubud)",
+      "category": "outdoors",
+      "why": "Temples in a ravine of giant trees, home to hundreds of long-tailed macaques",
+      "price_note": "Paid; foreigners pay more than Indonesians",
+      "booking": "none",
+      "student_tip": "Hide food, sunglasses and loose items, don't touch the monkeys, and get rabies treatment the same day after any bite or scratch"
+    },
+    {
+      "name": "Tegallalang and Jatiluwih rice terraces",
+      "category": "outdoors",
+      "why": "Classic stepped rice paddies; Jatiluwih is UNESCO-listed and far less crowded",
+      "price_note": "Paid entry or donations at viewpoints and paths",
+      "booking": "none"
+    },
+    {
+      "name": "Uluwatu Temple and Kecak fire dance",
+      "category": "culture",
+      "why": "Clifftop sea temple with a sunset Kecak dance performance",
+      "price_note": "Paid temple entry, separate dance ticket; sarong included",
+      "booking": "recommended",
+      "student_tip": "The monkeys here steal glasses and phones and 'trade' them back for food; keep everything zipped"
+    },
+    {
+      "name": "Tirta Empul",
+      "category": "culture",
+      "why": "Water temple where Balinese bathe in holy springs; visitors may join with respect",
+      "price_note": "Paid; sarong required",
+      "booking": "none"
+    },
+    {
+      "name": "Tanah Lot",
+      "category": "landmark",
+      "why": "Sea temple on a rock reached at low tide; famous at sunset",
+      "price_note": "Paid; the inner temple is for worshippers only",
+      "booking": "none"
+    },
+    {
+      "name": "Mount Batur sunrise trek",
+      "category": "experience",
+      "why": "Pre-dawn hike up an active volcano for sunrise over the caldera lake",
+      "price_note": "Paid; local guides are required on the volcano",
+      "booking": "recommended"
+    },
+    {
+      "name": "Campuhan Ridge Walk (Ubud)",
+      "category": "outdoors",
+      "why": "Easy grassy ridge path between two river valleys",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Besakih (Mother Temple)",
+      "category": "culture",
+      "why": "Bali's largest and holiest temple complex on Mount Agung's slopes",
+      "price_note": "Paid; ignore unofficial 'guides' at the gate",
+      "booking": "none"
+    },
+    {
+      "name": "Ubud Palace and Ubud Art Market",
+      "category": "neighborhood",
+      "why": "Royal palace courtyard with evening Legong dances, and the craft market opposite",
+      "price_note": "Palace courtyard free; dance shows paid",
+      "booking": "none"
+    },
+    {
+      "name": "Uluwatu and Bukit beaches (Padang Padang, Bingin, Melasti)",
+      "category": "outdoors",
+      "why": "White-sand coves below limestone cliffs",
+      "price_note": "Free or small parking and entry fees",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Campuhan Ridge Walk at sunrise",
+    "Sunset on Echo Beach, Batu Bolong or Double Six",
+    "Sanur's beachfront path at sunrise",
+    "Temple ceremonies and processions seen respectfully from the roadside",
+    "Warung meals (nasi campur) for a few dollars",
+    "Free or donation-based dance rehearsals and gamelan in Ubud villages"
+  ],
+  "student_discounts": [
+    "Student discounts for foreigners are rare; holders of an Indonesian student visa are exempt from the Bali levy",
+    "Trans Metro Dewata buses charge students IDR 2,000 instead of IDR 4,400 (whether foreign student cards qualify is not confirmed)"
+  ],
+  "hidden_gems": [
+    "Sidemen valley's rice terraces and weaving villages",
+    "Munduk's waterfalls and clove plantations in the northern highlands",
+    "Amed's black-sand coast and USAT Liberty wreck snorkeling",
+    "Tukad Cepung waterfall in a cave",
+    "Pura Lempuyang early in the morning (come before the photo queues)",
+    "Jatiluwih rice terraces instead of Tegallalang"
+  ],
+  "day_trips": [
+    {
+      "name": "Nusa Penida",
+      "minutes": 45,
+      "mode": "fast boat from Sanur",
+      "why": "Kelingking cliff, manta ray snorkeling and Crystal Bay (roads are rough; consider staying a night)"
+    },
+    {
+      "name": "Mount Batur and Kintamani",
+      "minutes": 120,
+      "mode": "pre-booked tour pick-up around 2am",
+      "why": "Volcano sunrise trek and hot springs"
+    },
+    {
+      "name": "Sidemen",
+      "minutes": 90,
+      "mode": "hired driver or scooter",
+      "why": "Rice terraces with Mount Agung views and few tourists"
+    },
+    {
+      "name": "Munduk and Bedugul",
+      "minutes": 120,
+      "mode": "hired driver",
+      "why": "Ulun Danu Beratan lake temple, waterfalls and cool air"
+    },
+    {
+      "name": "Amed",
+      "minutes": 150,
+      "mode": "hired driver",
+      "why": "Easy shore snorkeling and diving on a WWII wreck at Tulamben"
+    },
+    {
+      "name": "Nusa Lembongan",
+      "minutes": 40,
+      "mode": "fast boat from Sanur",
+      "why": "Mangroves, snorkeling and the yellow bridge to Nusa Ceningan"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "singapore",
+    "kuala-lumpur",
+    "bangkok",
+    "ho-chi-minh-city",
+    "hong-kong"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Babi guling (Balinese spit-roast pork)",
+      "Nasi campur (rice with a mix of small dishes)",
+      "Sate lilit (minced fish or meat satay on lemongrass)",
+      "Bebek betutu (slow-cooked spiced duck)",
+      "Nasi goreng and mie goreng",
+      "Lawar (spiced mixed salad)",
+      "Gado-gado",
+      "Kopi Bali and Kintamani coffee"
+    ],
+    "cheap_eats": [
+      "Warungs (family-run cafes)",
+      "Night markets (Sindhu in Sanur, Gianyar)",
+      "Nasi jinggo rice parcels from street vendors",
+      "Padang restaurants"
+    ],
+    "coffee": [
+      "Kopi Bali (strong, grounds in the cup) at any warung",
+      "Specialty cafes in Canggu and Ubud using Kintamani beans",
+      "Skip caged-civet 'kopi luwak' plantations: animal-welfare problems and inflated prices"
+    ],
+    "markets": [
+      "Ubud Art Market",
+      "Badung Market (Denpasar)",
+      "Sindhu Night Market (Sanur)",
+      "Gianyar Night Market"
+    ],
+    "typical_prices": {
+      "coffee": 30000,
+      "beer": 35000,
+      "cheap_meal": 30000,
+      "sit_down_meal": 150000,
+      "currency": "IDR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Canggu (Batu Bolong, Berawa)",
+        "vibe": "Beach bars, sunset sessions and late clubs; the young traveler hub"
+      },
+      {
+        "name": "Seminyak and Petitenget",
+        "vibe": "Big beach clubs by day and sunset, cocktail bars at night"
+      },
+      {
+        "name": "Kuta and Legian",
+        "vibe": "Cheap, loud bars and clubs; rowdy and drunk late at night"
+      },
+      {
+        "name": "Uluwatu",
+        "vibe": "Clifftop sunset bars and weekend parties"
+      },
+      {
+        "name": "Ubud",
+        "vibe": "Low-key bars and live music; early nights"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Potato Head Beach Club",
+        "type": "beach club",
+        "note": "Seminyak beachfront club opened in 2010 at Desa Potato Head on Jalan Petitenget; still hosting DJ events in 2026"
+      },
+      {
+        "name": "Single Fin",
+        "type": "clifftop bar",
+        "note": "Long-running surf bar above the Uluwatu break, known for sunset and weekend nights; hosted the Single Fin Classic surf event in August 2026"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Beach clubs from late morning to around midnight; bars in Canggu and Seminyak to about 1-3am; Kuta clubs later (knowledge).",
+    "dress_code_note": "Beachwear is fine at beach clubs by day; cover up when leaving the beach and in towns, as Bali's tourist rules ask for modest dress in public places. Beach clubs may have minimum spends for daybeds.",
+    "student_nights": "Hostel bar crawls in Canggu and Kuta and happy hours at sunset are the budget way to go out. Stick to beer or sealed drinks because of methanol risk, and never accept drinks from strangers."
+  },
+  "cannabis": {
+    "status": "illegal (very severe penalties, including death for trafficking)",
+    "summary": "See country rules. Bali police regularly arrest foreign visitors for small amounts of drugs, including in clubs and via delivery offers; drug offences can bring years in Kerobokan prison.",
+    "verification": "verified",
+    "source": "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security"
+  },
+  "alcohol_rules": {
+    "drinking_age": "21",
+    "public_drinking": "Alcohol is sold freely in Bali's tourist areas. Methanol poisoning from adulterated spirits has killed and blinded travelers; drink beer, wine or sealed known-brand spirits, avoid cheap cocktails, buckets and arak, and get medical help at once for blurred vision or severe headache after drinking. Bali's tourist rules ban rowdy and drunk behavior in public, and riding drunk.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Nyepi, Balinese New Year: a 24-hour day of silence when everyone stays indoors and the airport closes (19 March in 2026; date changes yearly)",
+      "Ogoh-ogoh monster parades on the eve of Nyepi"
+    ],
+    "Jun": [
+      "Bali Arts Festival in Denpasar (June-July)"
+    ],
+    "Jul": [
+      "Kite festival season on the beaches around Sanur (July-August)"
+    ],
+    "Aug": [
+      "Indonesian Independence Day (17 August) with village games and parades"
+    ],
+    "Oct": [
+      "Ubud Writers and Readers Festival"
+    ]
+  },
+  "events_verification": "knowledge (Balinese ceremonies follow the 210-day pawukon and lunar calendars; Galungan and Kuningan fall twice in some years; confirm dates)",
+  "events_sources": [
+    "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security"
+  ],
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec-Feb",
+        "why": "Wet season peak: heavy rain, flooding in the south and rubbish washed onto west-coast beaches"
+      },
+      {
+        "month": "Mar",
+        "why": "Nyepi day of silence closes the airport and confines everyone indoors for 24 hours (date varies)"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Peak season: crowds, traffic and higher room prices"
+      }
+    ],
+    "weather_summary": "Tropical: dry season about April to October, wet season about November to March; around 27-31C on the coast, cooler in Ubud and the mountains."
+  },
+  "costs": {
+    "hostel_bed": [
+      100000,
+      300000
+    ],
+    "budget_hotel": [
+      300000,
+      700000
+    ],
+    "mid_hotel": [
+      700000,
+      1500000
+    ],
+    "daily_budget": 500000,
+    "currency": "IDR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "10% of the room price for all paid overnight stays (regional hotel and restaurant tax, usually shown with a service charge as '++'; budget homestays often quote tax-inclusive prices). The Bali tourist levy of IDR 150,000 is a separate one-off charge per person per trip, not per night.",
+      "verification": "verified",
+      "sources": [
+        "https://emerhub.com/bali/tax-obligations-for-a-hospitality-business-in-bali/",
+        "https://lovebali.baliprov.go.id/faq"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Generally safe and friendly, but visitors are hurt most by scooter crashes, methanol-laced drinks, rip currents and petty theft; drug arrests carry very heavy penalties.",
+    "pickpocket_hotspots": [
+      "Bag snatching from passing scooters in Kuta, Legian, Seminyak and Canggu",
+      "Crowded beaches and beach clubs (unattended phones and bags)",
+      "Ubud Monkey Forest and Uluwatu Temple (monkeys steal glasses and phones)"
+    ],
+    "scams": [
+      "Street money changers who short-change with sleight of hand; use licensed changers with a Bank Indonesia logo and QR code",
+      "ATM skimming and fake helpline numbers stuck on ATMs",
+      "Drink spiking in bars, linked to sexual assaults",
+      "Unofficial temple 'guides' and fake donation demands at Besakih and other temples",
+      "Scooter rental shops claiming damage on return; photograph the bike first",
+      "Look-alike levy and e-VOA websites charging extra fees"
+    ],
+    "areas_caution_night": [
+      "Kuta and Legian bar streets late at night: drink spiking and fights reported; go with friends and watch drinks being made",
+      "Unlit roads anywhere by scooter after dark"
+    ],
+    "emergency": "112 (police 110, ambulance 118 or 119)",
+    "verification": "verified",
+    "source": "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Carry rupiah for warungs, temples, parking, markets and drivers; cards at hotels, beach clubs and supermarkets, often with a surcharge. Use ATMs inside banks or minimarkets.",
+    "tap_water": "Not safe to drink; use bottled water or refill stations at hostels and cafes, and be careful with salads and ice outside established places if you want to avoid Bali belly.",
+    "plug": "Type C/F, 230V",
+    "sim_esim": "Telkomsel, XL or Indosat tourist SIM at the airport (passport needed), or an eSIM.",
+    "closures": "On Nyepi the entire island shuts, including the airport. Some temples close to visitors during ceremonies. Shops close early in villages; Canggu and Seminyak run late.",
+    "lgbtq": "Bali is the most relaxed part of Indonesia, with a small gay bar scene in Seminyak, but the 2026 Criminal Code criminalizes sex outside marriage (complaint-based) and same-sex marriage is not recognized; be discreet in public.",
+    "accessibility": "Poor: broken or missing pavements, steep temple steps, few ramps and heavy traffic; a car with driver is the practical way around."
+  },
+  "etiquette": [
+    "Wear a sarong and sash at temples (usually lent or rented at the entrance) and cover shoulders",
+    "Don't enter inner temple courtyards unless praying; menstruating women must not enter temple sanctums",
+    "Don't step on canang sari offerings on the pavement, and don't climb sacred trees, shrines or statues",
+    "Never touch someone's head; give and receive with the right hand",
+    "Dress modestly away from the beach, and stay off roads and indoors on Nyepi"
+  ],
+  "rules_and_fines_2026": [
+    "Bali tourist levy IDR 150,000 per person per trip; unpaid visitors can be refused entry to attractions and told to pay on the spot",
+    "Governor's Circular No. 7 of 2025: modest dress, respect for temples and ceremonies, no entry to inner sanctums, no climbing sacred trees or nude photos at holy sites, no single-use plastics, licensed money changers and transport only, no working without the right visa",
+    "A valid licence covering motorcycles and a helmet are required to ride a scooter; police checkpoints fine riders without them (fine amounts not confirmed)",
+    "New Criminal Code in force since 2 January 2026: sex outside marriage (up to 1 year) and cohabitation (up to 6 months) are crimes, prosecuted only on complaint by a spouse, parent or child",
+    "Drug offences bring long prison terms or the death penalty"
+  ],
+  "whats_new_2026": [
+    "Indonesia's new Criminal Code took effect on 2 January 2026, including the complaint-based ban on sex outside marriage and cohabitation, which applies to foreigners",
+    "Nyepi fell on 19 March 2026 with the airport closed all day; the 2027 date will differ",
+    "All Indonesia digital arrival card (customs, immigration and health) required within 3 days before arrival",
+    "Trans Metro Dewata buses resumed all six routes after a suspension (knowledge)",
+    "Bali stepped up levy checks and a crackdown on unlicensed tourist accommodation in 2026 (knowledge)"
+  ],
+  "optimizer": {
+    "min_stay_days": 4,
+    "ideal_stay_days": 7,
+    "trip_tags": [
+      "beach",
+      "surf",
+      "nature",
+      "culture",
+      "nightlife",
+      "budget"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Beds and food are very cheap, but beach clubs, imported drinks and drivers add up. Too far and slow-moving for a short stay; split nights between the south coast (Canggu, Uluwatu) and Ubud. Penalize the wet season and Nyepi."
+  },
+  "sources": [
+    {
+      "label": "Love Bali: official tourist levy site",
+      "url": "https://lovebali.baliprov.go.id/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Love Bali: levy FAQ",
+      "url": "https://lovebali.baliprov.go.id/faq",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bali tourism office: Governor's Circular No. 7 of 2025",
+      "url": "https://disparda.baliprov.go.id/bali-cracks-down-on-unruly-tourists-governor-koster-issues-new-regulations/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK FCDO: Indonesia safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/indonesia/safety-and-security",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wego: Bali airport transfers (July 2026)",
+      "url": "https://blog.wego.com/bali-airport-transfer/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Metro TV: Trans Metro Dewata fares and corridors (October 2025)",
+      "url": "https://www.metrotvnews.com/read/NgxCDX67-cuma-modal-rp4400-bisa-keliling-bali-yuk-naik-trans-metro-dewata-ini-jadwal-dan-rute-rutenya",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Emerhub: Bali hospitality tax obligations",
+      "url": "https://emerhub.com/bali/tax-obligations-for-a-hospitality-business-in-bali/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "PBS: Indonesia's new penal code takes effect",
+      "url": "https://www.pbs.org/newshour/world/indonesias-new-penal-code-takes-effect-marking-historic-break-with-colonial-law",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Indonesian Immigration: B1 Visa on Arrival",
+      "url": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/B1?lang=en-US",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Indonesian Immigration e-Visa site (arrival card rule)",
+      "url": "https://evisa.imigrasi.go.id/web/home",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Official Koptax airport taxi tariff by zone (only third-party indicative fares found)",
+      "Grab and Gojek airport fares and pick-up point",
+      "Trans Metro Dewata 2026 status, timetable and whether the IDR 4,400 fare still applies",
+      "Whether the levy is due again after leaving Bali and returning",
+      "Hotel tax rate by regency (Badung, Gianyar, Denpasar)",
+      "Scooter licence rules (IDP category) and checkpoint fines",
+      "Drinking age 21",
+      "Nyepi 2027 date and other ceremony dates",
+      "Venue list"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "code": "MY",
+  "name": "Malaysia",
+  "schengen": false,
+  "eu": false,
+  "currency": "MYR (Malaysian ringgit, written RM)",
+  "languages": [
+    "Malay (Bahasa Malaysia)",
+    "English widely spoken in cities, malls, hostels and on signs",
+    "Mandarin, Cantonese and Hokkien in Chinese communities",
+    "Tamil"
+  ],
+  "entry_us_citizens": {
+    "summary": "US citizens can generally visit Malaysia without a visa for tourism or business trips of up to 90 days; immigration officers make the final decision. Your passport needs at least six months' validity left, or you can be refused entry. All foreign visitors except Singapore citizens and a few other groups must submit the free Malaysia Digital Arrival Card (MDAC) online at imigresen-online.imi.gov.my/mdac within 3 days before arrival, by air, land or sea, including on day trips from Singapore. Use only the official site; look-alike sites charge fees. A semester of study needs a student pass arranged through the university via Education Malaysia Global Services before you arrive. Sabah and Sarawak on Borneo run their own immigration controls, so you get a fresh entry stamp flying there from the peninsula (knowledge).",
+    "cost": "No fee for visa-free entry or the MDAC",
+    "verification": "verified",
+    "sources": [
+      "https://my.usembassy.gov/denied-entry-to-malaysia/",
+      "https://my.usembassy.gov/message-for-u-s-citizens-changes-to-arrival-procedures-for-travelers-entering-malaysia/",
+      "https://www.kln.gov.my/web/aus_canberra/post/malaysia-digital-arrival-card-mdac--1"
+    ]
+  },
+  "entry_note": "The 90-day visa-free stay and six-month passport rule are from the US Embassy in Kuala Lumpur as quoted in search results. The MDAC rules (all foreign citizens, 3 days before arrival, from 1 January 2024, Singapore citizens exempt, official URL) are from the Malaysian High Commission in Canberra; the page does not state a fee, and 'free' comes from the MDAC site's wording as reported by guides. Sabah and Sarawak immigration and student-pass process are background knowledge.",
+  "tourist_entry_fee": "No entry fee. Foreign guests pay a national Tourism Tax of MYR 10 per room per night at hotels and other registered accommodation; Malaysian citizens and permanent residents are exempt. Some states add their own per-room fees (for example Melaka, Penang, Langkawi, Selangor and Pahang); Kuala Lumpur had none in the source checked.",
+  "tourist_entry_fee_sources": [
+    "https://www.thestar.com.my/lifestyle/travel/2026/11/18/travellers-be-more-awareof-various-tourist-taxes-added-on-to-your-bills"
+  ],
+  "drinking_age": "21 to buy alcohol (knowledge); Muslims are forbidden to drink under Islamic law",
+  "alcohol_rules": "Alcohol is legal for non-Muslims and sold in bars, restaurants, convenience stores and supermarkets in Kuala Lumpur, Penang, Melaka and Borneo, but it is heavily taxed, so a beer costs more than in Thailand or Vietnam. The legal purchase age is 21 (knowledge). Sale and consumption by Muslims is prohibited under state Islamic laws, which apply to Muslims only. Some states restrict alcohol more: Kelantan and Terengganu on the east coast ban it outside licensed non-Muslim premises (knowledge). Avoid drinking in public near mosques or in conservative areas, and expect some bars to be quieter during Ramadan. Langkawi and Labuan are duty-free islands where alcohol is cheap.",
+  "cannabis": {
+    "status": "illegal (very severe penalties, including death for trafficking)",
+    "summary": "Cannabis and other drugs are illegal under the Dangerous Drugs Act 1952, and penalties are among the harshest in the world. In 2023 Malaysia abolished the mandatory death penalty, but drug trafficking still carries the death penalty at the judge's discretion, or long prison terms and caning. Carrying more than a set amount (200 g for cannabis, much less for harder drugs) triggers a legal presumption that you were trafficking, and you must prove otherwise (knowledge). Police can order a urine test, and a positive result is an offence in itself even if the drug was taken abroad (knowledge). CBD products are treated as cannabis. Do not carry anything for anyone else through the airport, and never bring cannabis edibles from Thailand.",
+    "verification": "verified",
+    "sources": [
+      "https://www.hrw.org/news/2023/04/11/malaysia-repeals-mandatory-death-penalty"
+    ]
+  },
+  "cannabis_note": "That the 2023 reform ended the mandatory death penalty but kept it as a discretionary sentence for drug trafficking is from Human Rights Watch (April 2023) and legal summaries in search results. The 200 g presumption threshold, urine-test powers and treatment of CBD are background knowledge; check before launch.",
+  "laws_to_know": [
+    "Drugs: see cannabis. Drug trafficking can still bring the death penalty, and arrival cards and airport signs warn of it.",
+    "Vaping and smoking: the Control of Smoking Products for Public Health Act 2024 bans smoking and vaping in restaurants (including open-air hawker stalls), malls, public transport and many other public places, with fines; vapes are legal for adults but banned for under-18s (knowledge).",
+    "Dress and conduct at mosques: cover arms and legs, women cover their hair; robes and scarves are lent at the National Mosque and other big mosques. Remove shoes before entering mosques, temples and homes (knowledge).",
+    "Same-sex sexual activity is criminalized under the Penal Code and under Islamic laws for Muslims, and public displays of affection by any couple are frowned on; enforcement against foreign visitors is rare but LGBTQ+ travelers should be discreet (knowledge).",
+    "Close proximity (khalwat) and other Islamic offences apply to Muslims only, enforced by state religious officers (knowledge).",
+    "Criticizing the royal rulers (sedition) or making statements seen as stirring racial or religious tension is a crime, including online (knowledge).",
+    "Carry your passport or a copy; immigration and police run spot checks, especially on foreign workers (knowledge)."
+  ],
+  "laws_sources": [
+    "https://www.hrw.org/news/2023/04/11/malaysia-repeals-mandatory-death-penalty"
+  ],
+  "emergency": {
+    "general": "999",
+    "police": "999",
+    "ambulance": "999",
+    "fire": "994",
+    "from_mobile": "112 also connects from mobile phones",
+    "tourist_police": "Tourist police counters in KL city centre and at major sights"
+  },
+  "plugs": "Type G (UK-style three square pins), 240V. US devices need an adapter.",
+  "tipping": "Not expected. Restaurants and hotels often add a service charge and service tax to the bill (marked '++'), so there is no need to tip; rounding up for good service, a taxi or a hotel porter is a kind gesture (knowledge).",
+  "tap_water": "Kuala Lumpur's tap water is treated, but old pipes and storage tanks mean most locals filter or boil it; drink bottled or filtered water. Ice in restaurants is usually factory-made.",
+  "payments": "Cards and phone payments work in malls, chain restaurants, hotels and convenience stores. Hawker stalls, night markets and small shops are often cash-only or take DuitNow QR codes, which generally need a Malaysian bank or e-wallet account; carry cash in small notes. Touch 'n Go is the local transit card and e-wallet; the physical card is needed for Rapid KL trains and buses and for tolls. ATMs are everywhere. Decline dynamic currency conversion and pay in MYR.",
+  "rideshare_apps": [
+    "Grab",
+    "inDrive",
+    "AirAsia Ride"
+  ],
+  "rideshare_note": "Grab is the default for cars, food delivery and airport runs, takes foreign cards and shows the price upfront. Street taxis often refuse the meter for tourists; book in an app instead. At KLIA, follow signs to the official e-hailing pick-up point rather than going with touts in arrivals.",
+  "health_notes": "See a travel clinic 4 to 6 weeks before you fly: routine shots plus hepatitis A and typhoid are commonly advised, with rabies and Japanese encephalitis considered for longer or rural stays. Dengue fever is common year-round in Kuala Lumpur and the cities; use DEET or picaridin repellent day and night, as there is no preventive pill. Malaria is not a risk in Kuala Lumpur, Penang or Melaka; a small risk exists in remote forested parts of Sabah and Sarawak on Borneo, where a monkey-borne form occurs. Heat, humidity and afternoon thunderstorms are constant, so carry water and an umbrella. Smoke haze from fires in Indonesia can make the air unhealthy in some years, usually around August to October; check an air-quality app and use an N95 mask. Leptospirosis is a risk after wading through floodwater or swimming in rivers and waterfalls. Private hospitals in KL are good and relatively cheap by US standards, but you pay up front, so carry travel or student insurance. Avoid bootleg spirits; methanol poisoning has been reported in the region.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mys.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 21 February 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. The advisory asks travelers to exercise increased caution on the islands and coastal waters of eastern Sabah, from Kudat in the north to Tawau in the south, because of the risk of kidnapping. That area is far from Kuala Lumpur, Penang and Langkawi.",
+  "sim": "Prepaid SIMs from CelcomDigi, Maxis (Hotlink) and U Mobile are sold at KLIA arrivals and in malls; you need your passport to register. Data is cheap; a monthly prepaid plan from a carrier shop is far cheaper than the airport tourist packs (knowledge).",
+  "driving_side": "left",
+  "transit_note": "Long-distance travel is cheap. The ETS electric train runs from KL Sentral north to Ipoh, Butterworth (for Penang) and the Thai border, and south to Gemas; express buses from TBS (Terminal Bersepadu Selatan) reach Melaka, Singapore and every city. AirAsia, Batik Air and Firefly fly cheaply from KLIA Terminal 2, KLIA Terminal 1 and Subang to Penang, Langkawi, Borneo and across Southeast Asia. The RTS Link between Johor Bahru and Singapore's Woodlands North is now expected to open to passengers in February 2027.",
+  "student_cards": "Rapid KL's student concession pass is for Malaysian students; foreign students' existing discounts end by 31 December 2026. ISIC is rarely recognized; some museums and attractions charge foreigners more than Malaysians (knowledge).",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://paultan.org/2025/12/17/prices-of-some-rapid-kl-passes-to-be-adjusted-from-jan-1-2026-my50-emas-mesra-remains-unchanged/",
+    "https://www.nst.com.my/amp/news/nation/2026/10/1546266/johor-singapore-rts-link-passenger-service-start-february-2027"
+  ],
+  "verification": "knowledge"
+}

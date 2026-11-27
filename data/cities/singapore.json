@@ -1,0 +1,691 @@
+{
+  "id": "singapore",
+  "name": "Singapore",
+  "country_code": "SG",
+  "region": "Southeast Asia",
+  "lat": 1.3521,
+  "lng": 103.8198,
+  "timezone": "Asia/Singapore",
+  "currency": "SGD",
+  "languages": [
+    "English",
+    "Mandarin",
+    "Malay",
+    "Tamil"
+  ],
+  "tagline": "A spotless, English-speaking city-state of hawker food, garden skyscrapers and the best airport in Asia; the easy, safe launchpad for Southeast Asia.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "National University of Singapore (NUS)",
+      "Nanyang Technological University (NTU)",
+      "Singapore Management University (SMU)",
+      "Singapore University of Technology and Design (SUTD)"
+    ],
+    "note": "Popular for business, engineering and STEM exchanges taught in English; strict rules and high rents, but cheap food and flights to the region."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SIN",
+        "name": "Singapore Changi (four terminals plus the Jewel complex)",
+        "km_to_center": 20
+      },
+      {
+        "iata": "JHB",
+        "name": "Johor Bahru Senai, Malaysia (cheap Malaysian domestic flights; border crossing needed)",
+        "km_to_center": 50
+      }
+    ],
+    "main_rail_stations": [
+      "Woodlands Train Checkpoint (KTM Shuttle Tebrau to Johor Bahru JB Sentral, for Malaysian trains)"
+    ],
+    "intercity_bus": "Coaches to Kuala Lumpur, Melaka and Penang leave from Golden Mile Complex, Queen Street and other private terminals; cross-border buses (Causeway Link, SBS 170) run from Queen Street and Kranji to Johor Bahru."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SIN",
+      "mode": "MRT",
+      "route": "East-West Line branch from Changi Airport station, change at Tanah Merah",
+      "to": "City Hall / Raffles Place",
+      "minutes": 35,
+      "price": 2.27,
+      "currency": "SGD",
+      "notes": "Distance-based adult fare; the Changi Airport-City Hall trip is about 19-20 km, which the official table prices at SGD 2.24-2.27 by card (third-party guides quote SGD 2-2.50). Tap a contactless card or phone at the gate; foreign Visa or Mastercard cards add a SGD 0.60 admin fee per day of use. Fares rise 13 cents for trips over 3.2 km from 26 December 2026. First train 5:31am (5:59am Sundays and holidays); last train towards the city about 11:18pm.",
+      "verification": "estimate",
+      "sources": [
+        "https://www.ptc.gov.sg/fare-regulation/bus-rail/fare-structure/",
+        "https://www.changiairport.com/en/airport-guide/transport/leaving-the-airport.html",
+        "https://simplygo.com.sg/terms-and-conditions-simplygo-services"
+      ]
+    },
+    {
+      "from_iata": "SIN",
+      "mode": "bus",
+      "route": "Bus 36 (to Orchard Road via the Marina and Suntec area)",
+      "to": "Marina Centre and Orchard Road",
+      "minutes": null,
+      "price": null,
+      "currency": "SGD",
+      "notes": "Cheapest one-seat ride to Orchard hotels; same distance-based fares as the MRT by card, more by cash (exact change only). Slow in traffic; no overnight service. Journey time not confirmed.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "SIN",
+      "mode": "taxi",
+      "route": "Metered taxi from the terminal taxi stands",
+      "to": "City centre",
+      "minutes": 30,
+      "price": 25,
+      "currency": "SGD",
+      "notes": "Changi quotes SGD 25-45 on the meter, plus an airport surcharge of SGD 8 (5pm-11:59pm) or SGD 6 (other times); 25% peak surcharge on weekday mornings and every evening from 5pm, and 50% from midnight to 5:59am.",
+      "verification": "verified",
+      "source": "https://www.changiairport.com/en/airport-guide/transport/leaving-the-airport.html"
+    },
+    {
+      "from_iata": "SIN",
+      "mode": "ride-hail",
+      "route": "Grab, Gojek, Tada, Ryde or Zig from the marked pick-up points",
+      "to": "Anywhere in Singapore",
+      "minutes": 30,
+      "price": null,
+      "currency": "SGD",
+      "notes": "Fare shown upfront in the app; similar to or a little under a taxi off-peak, much more in surge. Good value split between three or four people.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "JHB",
+      "mode": "bus + border crossing",
+      "route": "Airport bus to JB Sentral, then KTM Shuttle Tebrau train or cross-border bus to Woodlands",
+      "to": "Woodlands, then MRT into the city",
+      "minutes": null,
+      "price": null,
+      "currency": "SGD",
+      "notes": "Senai often has cheaper flights within Malaysia, but you clear two immigration checks and the Causeway jams badly at weekend and holiday peaks. Allow at least 2-3 hours. Fill in Singapore's SG Arrival Card before crossing. The RTS Link train (Bukit Chagar to Woodlands North) is now expected to open in February 2027.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "One of the world's best metros: six MRT lines plus LRT feeders and a dense bus network reach almost everywhere, air-conditioned and on time. The centre is walkable, but heat and rain make the MRT and covered walkways your friend.",
+    "tickets": [
+      {
+        "name": "Adult card fare, shortest trips (up to 3.2 km), MRT or bus",
+        "price": 1.28,
+        "currency": "SGD",
+        "notes": "Distance-based; the same fare applies to a contactless bank card, phone or EZ-Link card. Rises 12 cents from 26 December 2026. Foreign Visa or Mastercard cards add SGD 0.60 per day of use.",
+        "verification": "verified",
+        "sources": [
+          "https://www.ptc.gov.sg/fare-regulation/bus-rail/fare-structure/",
+          "https://www.ptc.gov.sg/media-centre/newsroom/fare-review-exercise-2026/"
+        ]
+      },
+      {
+        "name": "Adult card fare, longest trips (over 40.2 km)",
+        "price": 2.57,
+        "currency": "SGD",
+        "notes": "The cap on any single journey, including transfers within the time limit. Rises 13 cents from 26 December 2026.",
+        "verification": "verified",
+        "source": "https://www.ptc.gov.sg/fare-regulation/bus-rail/fare-structure/"
+      },
+      {
+        "name": "Bus cash fare, shortest trips",
+        "price": 2.1,
+        "currency": "SGD",
+        "notes": "Exact change only; no transfer discount. Cash fares rise 20 cents from 26 December 2026. Tapping a card is always cheaper.",
+        "verification": "verified",
+        "source": "https://www.ptc.gov.sg/fare-regulation/bus-rail/fare-structure/"
+      },
+      {
+        "name": "Singapore Tourist Pass, 1 / 2 / 3 days",
+        "price": 17,
+        "currency": "SGD",
+        "notes": "SGD 17 for 1 day, SGD 24 for 2 days, SGD 29 for 3 days (also 4 and 5 days); unlimited basic bus and train rides. Only worth it if you ride a lot; most visitors spend less tapping a card.",
+        "verification": "verified",
+        "source": "https://simplygo.com.sg/travel-cards/"
+      },
+      {
+        "name": "EZ-Link card (SimplyGo)",
+        "price": 10,
+        "currency": "SGD",
+        "notes": "SGD 10 at ticket offices: SGD 5 non-refundable card cost plus SGD 5 stored value. Avoids the foreign-card fee for a semester; top up at stations and convenience stores.",
+        "verification": "verified",
+        "source": "https://simplygo.com.sg/travel-cards/"
+      }
+    ],
+    "passes": [
+      "Adult Monthly Travel Pass SGD 122 (cut from SGD 128 on 27 December 2025; unchanged in the December 2026 fare review)",
+      "Singapore Tourist Pass, 1 to 5 days",
+      "Students at Singapore institutions may qualify for a concession card through their school"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "SimplyGo",
+      "MyTransport.SG (LTA)",
+      "Citymapper",
+      "Google Maps",
+      "Grab",
+      "Gojek"
+    ],
+    "rideshare": [
+      "Grab",
+      "Gojek",
+      "Tada",
+      "Ryde",
+      "Zig (ComfortDelGro taxis)"
+    ],
+    "bikes_scooters": "Bike share (Anywheel, HelloRide) works well on the Park Connector Network and East Coast Park. Riding e-scooters on footpaths is banned and they cannot go on roads, so stick to bikes.",
+    "night_transport": "Trains and most buses stop around midnight; after that use Grab, Gojek or a taxi (50% midnight surcharge). A few NightRider buses run late on Fridays, Saturdays and eves of holidays (knowledge)."
+  },
+  "neighborhoods": [
+    {
+      "name": "Chinatown",
+      "vibe": "Shophouses, temples, hawker centres and the most hostels in town",
+      "stay_here_if": "You want cheap beds and food on the MRT"
+    },
+    {
+      "name": "Kampong Glam / Bugis",
+      "vibe": "Sultan Mosque, Arab Street cafes, Haji Lane murals and bars",
+      "stay_here_if": "You want a creative, central base with nightlife"
+    },
+    {
+      "name": "Little India / Jalan Besar / Lavender",
+      "vibe": "Spice shops, temples, 24-hour Mustafa Centre, budget hotels and capsule hostels",
+      "stay_here_if": "You want the best value beds close to the centre"
+    },
+    {
+      "name": "Clarke Quay / Robertson Quay",
+      "vibe": "Riverside bars and clubs, quieter waterfront restaurants upriver",
+      "stay_here_if": "You want nightlife on your doorstep"
+    },
+    {
+      "name": "Tiong Bahru",
+      "vibe": "Art deco flats, indie cafes, bakeries and a classic market",
+      "stay_here_if": "You want a calm, local-feeling neighborhood"
+    },
+    {
+      "name": "Marina Bay / Civic District",
+      "vibe": "Skyline, museums and the Esplanade; pricey hotels",
+      "stay_here_if": "You are splurging and want to be steps from the sights"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Gardens by the Bay",
+      "category": "outdoors",
+      "why": "Supertree Grove, the cooled Flower Dome and Cloud Forest with its indoor waterfall",
+      "price_note": "Outdoor gardens and Supertree Grove free; the conservatories and OCBC Skyway are paid, with higher prices for non-residents",
+      "booking": "recommended",
+      "student_tip": "Catch the free Garden Rhapsody light show under the Supertrees in the evening"
+    },
+    {
+      "name": "Marina Bay waterfront and Merlion",
+      "category": "landmark",
+      "why": "The skyline loop past Marina Bay Sands, the Merlion and the Helix Bridge",
+      "price_note": "Free; the Spectra light-and-water show at Marina Bay Sands is free nightly",
+      "booking": "none"
+    },
+    {
+      "name": "Hawker centres (Maxwell, Lau Pa Sat, Chinatown Complex, Old Airport Road)",
+      "category": "food",
+      "why": "Singapore's UNESCO-listed street-food culture: Michelin-recognized dishes for a few dollars",
+      "price_note": "Free entry; dishes cheap",
+      "booking": "none",
+      "student_tip": "'Chope' (reserve) a table with a tissue packet like locals do"
+    },
+    {
+      "name": "Singapore Botanic Gardens",
+      "category": "outdoors",
+      "why": "UNESCO World Heritage garden with rainforest trails",
+      "price_note": "Free; the National Orchid Garden inside is paid",
+      "booking": "none"
+    },
+    {
+      "name": "National Gallery Singapore",
+      "category": "museum",
+      "why": "Southeast Asian art in the old Supreme Court and City Hall; free rooftop bar views",
+      "price_note": "Paid for foreign visitors; free for citizens and PRs",
+      "booking": "none"
+    },
+    {
+      "name": "Chinatown, Kampong Glam and Little India",
+      "category": "neighborhood",
+      "why": "Three ethnic quarters with temples, mosques and shophouses within walking distance",
+      "price_note": "Free; dress modestly in temples and mosques",
+      "booking": "none"
+    },
+    {
+      "name": "Singapore Zoo and Night Safari (Mandai)",
+      "category": "experience",
+      "why": "Open-concept zoo and a nocturnal safari tram",
+      "price_note": "Paid; residents pay less; bundles with Bird Paradise and River Wonders",
+      "booking": "recommended"
+    },
+    {
+      "name": "Sentosa",
+      "category": "outdoors",
+      "why": "Beaches, Universal Studios and the cable car",
+      "price_note": "Walking in over the Sentosa Boardwalk is free; attractions paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Southern Ridges and Henderson Waves",
+      "category": "outdoors",
+      "why": "A 10 km elevated walk through forest canopy and over Singapore's highest pedestrian bridge",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Jewel Changi Airport",
+      "category": "unique",
+      "why": "The Rain Vortex, the world's tallest indoor waterfall, inside a glass dome",
+      "price_note": "Free to enter; Canopy Park attractions paid",
+      "booking": "none",
+      "student_tip": "Go on the way to a flight; the light show on the waterfall runs in the evenings"
+    }
+  ],
+  "free_and_cheap": [
+    "Supertree Grove and the Garden Rhapsody light show",
+    "Spectra light-and-water show at Marina Bay",
+    "Singapore Botanic Gardens and the MacRitchie Reservoir TreeTop Walk",
+    "Southern Ridges and Henderson Waves walk",
+    "East Coast Park by rented bike, ending at East Coast Lagoon Food Village",
+    "Haji Lane and Kampong Glam street art",
+    "Rooftop views from the free Marina Barrage roof garden"
+  ],
+  "student_discounts": [
+    "Student concession fares and passes for students enrolled at Singapore institutions (through the school)",
+    "Some museums and attractions give student rates on presentation of a valid student card; ask at the counter"
+  ],
+  "hidden_gems": [
+    "Pulau Ubin, a kampong-era island reached by bumboat from Changi Point",
+    "Haw Par Villa's bizarre Chinese mythology statues",
+    "Tiong Bahru Market and its art deco estate",
+    "Kranji countryside farms",
+    "Sungei Buloh Wetland Reserve (mudskippers, monitor lizards, sometimes crocodiles)",
+    "Coney Island Park in Punggol"
+  ],
+  "day_trips": [
+    {
+      "name": "Pulau Ubin",
+      "minutes": 60,
+      "mode": "MRT and bus to Changi Point, then bumboat",
+      "why": "Cycle dirt tracks past old villages and the Chek Jawa wetlands"
+    },
+    {
+      "name": "Johor Bahru, Malaysia",
+      "minutes": 90,
+      "mode": "cross-border bus or KTM Shuttle Tebrau from Woodlands",
+      "why": "Cheaper food, malls and massages; fill in the MDAC first and avoid weekend jams"
+    },
+    {
+      "name": "Sentosa",
+      "minutes": 30,
+      "mode": "MRT to HarbourFront, then walk the Boardwalk",
+      "why": "Beaches, Universal Studios and Fort Siloso"
+    },
+    {
+      "name": "Batam or Bintan, Indonesia",
+      "minutes": 60,
+      "mode": "ferry from HarbourFront or Tanah Merah",
+      "why": "Cheap seafood, beaches and resorts; Indonesian Visa on Arrival rules apply"
+    },
+    {
+      "name": "Mandai wildlife parks",
+      "minutes": 50,
+      "mode": "MRT plus Mandai Khatib shuttle bus",
+      "why": "Zoo, Night Safari, Bird Paradise and River Wonders"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "kuala-lumpur",
+    "bali",
+    "bangkok",
+    "ho-chi-minh-city",
+    "hanoi",
+    "hong-kong",
+    "chiang-mai"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Hainanese chicken rice",
+      "Chili crab or black pepper crab (pricey; share it)",
+      "Laksa",
+      "Char kway teow",
+      "Roti prata with curry",
+      "Kaya toast with soft-boiled eggs and kopi",
+      "Satay",
+      "Bak kut teh (peppery pork-rib soup)",
+      "Nasi lemak"
+    ],
+    "cheap_eats": [
+      "Hawker centres and kopitiams",
+      "Food courts in malls",
+      "Economy rice ('cai png') stalls",
+      "Prata shops (some open 24 hours)"
+    ],
+    "coffee": [
+      "Kopi at any kopitiam (learn the order code: kopi-o, kopi-c, kopi peng)",
+      "Ya Kun Kaya Toast (classic chain)",
+      "Nylon Coffee Roasters and the Tiong Bahru specialty cafes"
+    ],
+    "markets": [
+      "Tekka Centre (Little India)",
+      "Tiong Bahru Market",
+      "Chinatown Complex",
+      "Geylang Serai Market"
+    ],
+    "typical_prices": {
+      "coffee": 2,
+      "beer": 15,
+      "cheap_meal": 6,
+      "sit_down_meal": 35,
+      "currency": "SGD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Clarke Quay",
+        "vibe": "Riverside clubs and bars, big and touristy, with student and expat crowds"
+      },
+      {
+        "name": "Boat Quay and Circular Road",
+        "vibe": "Pubs and after-work drinks below the CBD towers"
+      },
+      {
+        "name": "Kampong Glam (Haji Lane, Bali Lane, Arab Street)",
+        "vibe": "Small bars, live music and cocktail spots; cheaper than the waterfront"
+      },
+      {
+        "name": "Keong Saik Road and Ann Siang Hill",
+        "vibe": "Cocktail bars in Chinatown shophouses"
+      },
+      {
+        "name": "Marina Bay rooftops",
+        "vibe": "Pricey skyline bars; go at sunset for one drink"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Zouk",
+        "type": "club",
+        "note": "Singapore's best-known superclub (founded 1991), now on Clarke Quay at 3C River Valley Road; renovated in 2026 and hosting events again by October 2026"
+      },
+      {
+        "name": "CÉ LA VI",
+        "type": "rooftop bar and club",
+        "note": "Club lounge and sky bar on Level 57 of Marina Bay Sands; ticketed party nights with one drink included"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to about 1-2am, later on weekends; clubs to 3-4am or later on Fridays and Saturdays.",
+    "dress_code_note": "Smart-casual for clubs and rooftops: no slippers, singlets or beach shorts; collared shirts help at rooftop bars. Carry your passport: clubs check ID for the 18+ rule.",
+    "student_nights": "Ladies' nights (usually Wednesdays) and happy hours (often 5-8pm) are the main way to drink cheaply; university clubs run their own nights. Drinks are expensive, so many students eat and drink at hawker centres before going out."
+  },
+  "cannabis": {
+    "status": "illegal (very severe penalties, including death for trafficking)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "No drinking in any public place from 10:30pm to 7am, every day; Little India and Geylang are Liquor Control Zones where the ban runs all weekend (7am Saturday to 7am Monday) and on public holidays and their eves. Drinking inside licensed bars and restaurants follows their licence hours.",
+    "verification": "verified",
+    "source": "https://www.mha.gov.sg/media-room/newsroom/liquor-control-supply-and-consumption-act-to-take-effect-from-1-april-2015/"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Thaipusam procession from Little India (January or February)",
+      "Chinese New Year bazaars in Chinatown (January or February)"
+    ],
+    "Feb": [
+      "Chinese New Year and the River Hongbao festival at The Float @ Marina Bay (date varies)",
+      "Chingay street parade"
+    ],
+    "Mar": [
+      "Hari Raya Puasa bazaar at Geylang Serai at the end of Ramadan (date moves earlier each year)"
+    ],
+    "May": [
+      "Vesak Day at Buddhist temples"
+    ],
+    "Jul": [
+      "Singapore Food Festival",
+      "Great Singapore Sale season"
+    ],
+    "Aug": [
+      "National Day parade and fireworks (9 August)",
+      "Hungry Ghost Festival street opera (getai)",
+      "Singapore Night Festival in the Bras Basah-Bugis arts district"
+    ],
+    "Sep": [
+      "Mid-Autumn lanterns in Chinatown and Gardens by the Bay"
+    ],
+    "Oct": [
+      "Formula 1 Singapore Grand Prix night race around Marina Bay (dates vary; hotel prices surge)",
+      "Deepavali lights in Little India (October or November)"
+    ],
+    "Nov": [
+      "Christmas light-up starts on Orchard Road"
+    ],
+    "Dec": [
+      "Christmas on Orchard Road",
+      "New Year's Eve countdown fireworks at Marina Bay"
+    ]
+  },
+  "events_verification": "knowledge (recurring; lunar and Islamic festivals move each year; confirm dates)",
+  "seasonality": {
+    "best_months": [
+      "Feb",
+      "Mar",
+      "Apr",
+      "Jul"
+    ],
+    "shoulder": [
+      "May",
+      "Jun",
+      "Aug",
+      "Sep"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-Jan",
+        "why": "Northeast monsoon: the wettest months, with heavy afternoon downpours (still warm, and indoor options abound)"
+      },
+      {
+        "month": "Aug-Oct",
+        "why": "Smoke haze from Indonesian fires in some years; check air quality"
+      },
+      {
+        "month": "Oct",
+        "why": "F1 Grand Prix weekend sends hotel prices soaring and closes roads around Marina Bay"
+      }
+    ],
+    "weather_summary": "Hot and humid all year (about 25-32C), with short heavy thunderstorms; no real cool season."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      65
+    ],
+    "budget_hotel": [
+      120,
+      220
+    ],
+    "mid_hotel": [
+      220,
+      400
+    ],
+    "daily_budget": 100,
+    "currency": "SGD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Singapore as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "One of the safest big cities in the world; violent crime against visitors is rare. The bigger risks are heat, the strict laws and fines, and online scams.",
+    "pickpocket_hotspots": [
+      "Packed MRT trains at rush hour",
+      "Chinatown and Bugis Street markets",
+      "Clarke Quay late at night (drunk crowds, lost phones)"
+    ],
+    "scams": [
+      "Electronics shops in Sim Lim Square and some tourist malls that add hidden 'warranty' charges or refuse refunds",
+      "Fake or paid look-alike SG Arrival Card websites; the official one is free",
+      "Phishing texts and fake ticket resellers for F1 and concerts",
+      "Unlicensed money changers; use those in malls like The Arcade or Mustafa Centre"
+    ],
+    "areas_caution_night": [
+      "Clarke Quay at closing time: fights and drink-related arrests happen; police patrol",
+      "Geylang and Little India Liquor Control Zones at weekends: public drinking is banned and police enforce it"
+    ],
+    "emergency": "999 (police), 995 (ambulance and fire)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Contactless works almost everywhere, including transit; keep SGD 20-30 in small notes for hawker stalls, which may take only cash or local QR payments.",
+    "tap_water": "Safe to drink from the tap.",
+    "plug": "Type G, 230V",
+    "sim_esim": "Tourist SIMs from Singtel, StarHub and M1 at Changi arrivals (passport needed), or an eSIM.",
+    "closures": "Little closes: malls open until about 10pm daily and many hawker centres run late. Hawker stalls take turns closing for cleaning, and many shut for several days around Chinese New Year.",
+    "lgbtq": "Generally safe and tolerant in the city; Section 377A was repealed in 2022, but same-sex marriage is not recognized and public displays of affection draw looks. Tanjong Pagar has the main gay bar scene.",
+    "accessibility": "Excellent: step-free MRT stations, lifts, accessible buses and flat, smooth pavements; humidity is the main challenge."
+  },
+  "etiquette": [
+    "No eating or drinking on the MRT or buses",
+    "Queue patiently and stand on the left on escalators",
+    "Return your tray at hawker centres; it is now enforced with warnings and fines (knowledge)",
+    "Cover shoulders and knees and remove shoes in temples and mosques",
+    "Don't jaywalk; use the crossings"
+  ],
+  "rules_and_fines_2026": [
+    "Vapes are banned; foreigners caught with one get a composition fine and short-term visitors who reoffend are barred from returning. Since 1 May 2026, etomidate-laced pods count as specified psychoactive substances (up to SGD 20,000 and/or 10 years for users; deportation for foreigners).",
+    "Littering: SGD 300 composition fine for a first offence, up to SGD 2,000 in court plus a Corrective Work Order",
+    "Public drinking banned 10:30pm-7am everywhere, and all weekend in the Geylang and Little India Liquor Control Zones",
+    "Drug consumption carries a minimum one-year prison sentence; trafficking more than 500 g of cannabis is a capital offence",
+    "Since 30 January 2026 airlines can be told not to board travelers who fail Singapore's entry requirements (No-Boarding Directive)",
+    "Eating or drinking on public transport, smoking outside designated areas and jaywalking can all be fined (knowledge)"
+  ],
+  "whats_new_2026": [
+    "Tobacco and Vaporisers Control Act in force from 1 May 2026 with harsher penalties for vape suppliers and importers and etomidate vapes reclassified",
+    "No-Boarding Directives for flights to Singapore from 30 January 2026",
+    "Bus and train fares rose 9-10 cents per card journey on 27 December 2025 and rise another 12-13 cents on 26 December 2026; monthly adult pass cut to SGD 122",
+    "Sustainable aviation fuel levy added to tickets sold from 1 October 2026 for flights departing Singapore from 1 January 2027",
+    "RTS Link train to Johor Bahru now expected to open to passengers in February 2027 (delayed from end-2026)",
+    "Zouk reopened after a 2026 renovation (knowledge)"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "food",
+      "city",
+      "nature",
+      "nightlife",
+      "architecture",
+      "gateway"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jan",
+      "Feb",
+      "Jun",
+      "Jul",
+      "Oct",
+      "Dec"
+    ],
+    "notes": "Rooms cost Paris-level prices but food and transit are cheap; best as a 3-4 day stop or a hub for cheap regional flights. Rain year-round rarely spoils a trip; penalize F1 weekend and haze years."
+  },
+  "sources": [
+    {
+      "label": "PTC fare structure for bus and rail",
+      "url": "https://www.ptc.gov.sg/fare-regulation/bus-rail/fare-structure/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "PTC Fare Review Exercise 2026",
+      "url": "https://www.ptc.gov.sg/media-centre/newsroom/fare-review-exercise-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Changi Airport: leaving the airport",
+      "url": "https://www.changiairport.com/en/airport-guide/transport/leaving-the-airport.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "SimplyGo terms (foreign bank card fee)",
+      "url": "https://simplygo.com.sg/terms-and-conditions-simplygo-services",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "SimplyGo travel cards and Singapore Tourist Pass",
+      "url": "https://simplygo.com.sg/travel-cards/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MHA: Liquor Control (Supply and Consumption) Act",
+      "url": "https://www.mha.gov.sg/media-room/newsroom/liquor-control-supply-and-consumption-act-to-take-effect-from-1-april-2015/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "gov.sg: higher penalties for vaping offences",
+      "url": "https://www.gov.sg/stopvaping-penalties/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NEA: stepped-up enforcement against littering",
+      "url": "https://www.nea.gov.sg/media/news/news/index/stepped-up-enforcement-against-littering",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "CNB: Singapore's anti-drug laws on cannabis",
+      "url": "https://www.cnb.gov.sg/singapore-drug-situation/myths-and-facts-about-drugs/cannabis/singapore-s-anti-drug-laws-on-cannabis/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "CAAS: SAF levy for flights departing from 1 January 2027",
+      "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-to-start-sustainable-aviation-fuel-levy-for-origin-destination-passengers-from-1-october-2026-for-flights-departing-from-1-january-2027/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ICA: SG Arrival Card",
+      "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NST: RTS Link passenger service from February 2027",
+      "url": "https://www.nst.com.my/amp/news/nation/2026/10/1546266/johor-singapore-rts-link-passenger-service-start-february-2027",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Landtransportguru: fare review 2025 (monthly pass)",
+      "url": "https://landtransportguru.net/public-transport-fare-review-2025/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Little Big Red Dot: Halloween 2026 at Zouk and CÉ LA VI",
+      "url": "https://littlebigreddot.com/halloween-2026-adults-singapore-zouk-celavi-avenue/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Exact Changi Airport-City Hall card fare (distance band) and fares after 26 December 2026",
+      "Bus 36 journey time and fare",
+      "Senai (JHB) transfer route and price",
+      "No overnight tourist tax (GST 9% and service charge apply to hotel bills)",
+      "Vape composition fine amount for adults",
+      "Smoking, chewing gum, jaywalking and MRT eating fines",
+      "Hawker tray-return enforcement",
+      "NightRider bus schedule",
+      "Event dates (lunar and Islamic calendars, F1 dates)",
+      "Venue list (Zouk post-renovation status)"
+    ]
+  }
+}

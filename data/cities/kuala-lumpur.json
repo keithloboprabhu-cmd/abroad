@@ -1,0 +1,641 @@
+{
+  "id": "kuala-lumpur",
+  "name": "Kuala Lumpur",
+  "country_code": "MY",
+  "region": "Southeast Asia",
+  "lat": 3.139,
+  "lng": 101.6869,
+  "timezone": "Asia/Kuala_Lumpur",
+  "currency": "MYR",
+  "languages": [
+    "Malay",
+    "English",
+    "Mandarin and Cantonese",
+    "Tamil"
+  ],
+  "tagline": "Twin towers, street food at every hour and Malay, Chinese and Indian Malaysia side by side, at some of the lowest prices of any big Asian city.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Universiti Malaya",
+      "Taylor's University",
+      "Sunway University",
+      "Monash University Malaysia",
+      "University of Nottingham Malaysia (Semenyih)"
+    ],
+    "note": "English-taught programs at private universities and branch campuses draw exchange students; cheap living and AirAsia's hub make it a budget base for Southeast Asia."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "KUL",
+        "name": "Kuala Lumpur International (KLIA Terminal 1 for full-service airlines, Terminal 2 for AirAsia and other low-cost carriers)",
+        "km_to_center": 50
+      },
+      {
+        "iata": "SZB",
+        "name": "Subang Sultan Abdul Aziz Shah (Firefly, Batik Air turboprops; flights to Penang, Singapore Seletar and more)",
+        "km_to_center": 20
+      }
+    ],
+    "main_rail_stations": [
+      "KL Sentral (KLIA Ekspres, ETS intercity trains, KTM Komuter, LRT, Monorail and MRT)"
+    ],
+    "intercity_bus": "Terminal Bersepadu Selatan (TBS, on the LRT and KLIA Transit) for buses south to Melaka and Singapore and north to Penang; some Singapore coaches also stop near Berjaya Times Square and KL Sentral."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "KUL",
+      "mode": "train",
+      "route": "KLIA Ekspres nonstop",
+      "to": "KL Sentral",
+      "minutes": 28,
+      "price": 55,
+      "currency": "MYR",
+      "notes": "MYR 55 one way, MYR 100 return, every 20 minutes; 28 minutes from Terminal 1 plus about 3 minutes from Terminal 2. Rises to MYR 65 one way (MYR 118 return) from 1 January 2027. Groups of 3 or more pay MYR 40 each on the Group Saver. From 11pm trains stop at all stations; last departures from the airport around 1am. Buy at the counter, kiosk or online.",
+      "verification": "verified",
+      "sources": [
+        "https://www.kliaekspres.com/products-fares/klia-ekspres/",
+        "https://www.kliaekspres.com/",
+        "https://www.thestar.com.my/news/nation/2026/10/01/klia-ekspres-transit-fares-up-from-jan-1"
+      ]
+    },
+    {
+      "from_iata": "KUL",
+      "mode": "train",
+      "route": "KLIA Transit (stopping service via Putrajaya and Bandar Tasik Selatan)",
+      "to": "KL Sentral",
+      "minutes": null,
+      "price": null,
+      "currency": "MYR",
+      "notes": "Same tracks with three intermediate stops; useful for Putrajaya or the TBS bus terminal. The January 2027 fare rise covers KLIA Transit too, but its own fares were not confirmed in this research. An extra late train leaves Terminal 2 at 10:48pm from January 2026.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "KUL",
+      "mode": "bus",
+      "route": "Airport coaches (Aerobus, Airport Coach, SkyBus and others)",
+      "to": "KL Sentral",
+      "minutes": null,
+      "price": null,
+      "currency": "MYR",
+      "notes": "The cheapest option; ticket aggregators list MYR 13-15 one way, but no operator fare page was confirmed. About an hour or more in traffic. Buy at the bus counters on the transport level.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "KUL",
+      "mode": "ride-hail",
+      "route": "Grab from the marked e-hailing pick-up points",
+      "to": "City centre",
+      "minutes": null,
+      "price": null,
+      "currency": "MYR",
+      "notes": "Fixed upfront fare in the app, including toll; a good deal for two to four people versus the train. Ignore touts in arrivals offering 'taxi' rides. Fare not confirmed in this research.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "SZB",
+      "mode": "ride-hail",
+      "route": "Grab, or the Skypark Link train from Terminal Skypark to Subang Jaya then KTM Komuter",
+      "to": "KL Sentral",
+      "minutes": null,
+      "price": null,
+      "currency": "MYR",
+      "notes": "Subang is much closer than KLIA; Grab is the simplest way in. Skypark Link frequency and fare not confirmed.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Rapid KL's LRT, MRT and Monorail lines link the main areas, with KTM Komuter trains to Batu Caves; distances, heat, traffic and patchy pavements mean you will mix trains with Grab rides. Bukit Bintang, KLCC, Chinatown and Merdeka Square are walkable with air-conditioned skywalks between some.",
+    "tickets": [
+      {
+        "name": "Single journey, LRT/MRT/Monorail",
+        "price": null,
+        "currency": "MYR",
+        "notes": "Distance-based. Third-party timetables list KL Sentral to KLCC at about MYR 2.20 with a Touch 'n Go card and MYR 2.40 for a token; no official fare table was opened. Tokens (cash) and QR tickets are sold at machines and counters.",
+        "verification": "knowledge"
+      },
+      {
+        "name": "Rapid Kembara 1-day / 3-day tourist pass",
+        "price": 25,
+        "currency": "MYR",
+        "notes": "MYR 25 for 1 day, MYR 55 for 3 days, unlimited Rapid KL rail and bus, priced for tourists from 1 January 2026.",
+        "verification": "verified",
+        "source": "https://paultan.org/2025/12/17/prices-of-some-rapid-kl-passes-to-be-adjusted-from-jan-1-2026-my50-emas-mesra-remains-unchanged/"
+      },
+      {
+        "name": "Rapid Bulanan 30-day pass (rail and bus)",
+        "price": 150,
+        "currency": "MYR",
+        "notes": "Unlimited Rapid KL rail and buses for 30 days, open to all users including foreigners and long-term visitors. The MYR 50 My50 pass is for Malaysians only.",
+        "verification": "verified",
+        "source": "https://paultan.org/2025/12/17/prices-of-some-rapid-kl-passes-to-be-adjusted-from-jan-1-2026-my50-emas-mesra-remains-unchanged/"
+      }
+    ],
+    "passes": [
+      "Rapid Kembara tourist pass MYR 25 (1 day) / MYR 55 (3 days)",
+      "Rapid Bulanan 30-day pass MYR 150",
+      "Free GoKL city buses loop through the centre (knowledge)"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "MyRapid PULSE (Rapid KL)",
+      "Touch 'n Go eWallet",
+      "Google Maps",
+      "Moovit",
+      "KTM ITS (intercity trains)",
+      "Grab"
+    ],
+    "rideshare": [
+      "Grab",
+      "inDrive",
+      "AirAsia Ride"
+    ],
+    "bikes_scooters": "Not a cycling city: few bike lanes, heavy traffic and heat. Some parks rent bikes; most visitors walk, ride trains and use Grab.",
+    "night_transport": "Rapid KL trains stop around midnight (times vary by line); after that use Grab, which runs all night and is cheap (knowledge)."
+  },
+  "neighborhoods": [
+    {
+      "name": "Bukit Bintang",
+      "vibe": "Malls, Jalan Alor street food, massage parlours and Changkat bars",
+      "stay_here_if": "You want food and nightlife on your doorstep"
+    },
+    {
+      "name": "Chinatown (Petaling Street)",
+      "vibe": "Markets, temples, street art and the most backpacker hostels",
+      "stay_here_if": "You want cheap beds near Central Market and the old town"
+    },
+    {
+      "name": "KLCC",
+      "vibe": "Petronas Towers, the park and Suria mall; polished and pricier",
+      "stay_here_if": "You want skyline views and easy sightseeing"
+    },
+    {
+      "name": "Brickfields / KL Sentral",
+      "vibe": "Little India's banana-leaf restaurants next to the main transport hub",
+      "stay_here_if": "You arrive late or leave early by KLIA Ekspres"
+    },
+    {
+      "name": "Bangsar",
+      "vibe": "Cafes, brunch spots, bars and expat-friendly streets",
+      "stay_here_if": "You want a relaxed neighborhood feel"
+    },
+    {
+      "name": "Kampung Baru",
+      "vibe": "Traditional Malay wooden houses beneath the towers; night food stalls",
+      "stay_here_if": "You want local Malay food and culture"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Petronas Twin Towers skybridge and observation deck",
+      "category": "landmark",
+      "why": "The 1998 twin towers' 41st-floor skybridge and 86th-floor deck",
+      "price_note": "Paid, timed tickets that sell out; KLCC Park and the evening fountain show are free",
+      "booking": "required",
+      "student_tip": "For free skyline photos go to KLCC Park at dusk or the Saloma Link bridge"
+    },
+    {
+      "name": "Batu Caves",
+      "category": "culture",
+      "why": "Hindu cave temples up 272 rainbow steps beside a giant golden statue of Lord Murugan",
+      "price_note": "Main Temple Cave free; side caves paid",
+      "booking": "none",
+      "student_tip": "Cover knees (sarongs rent at the bottom), go early to beat heat and crowds, and guard snacks from the monkeys"
+    },
+    {
+      "name": "Merdeka Square and Sultan Abdul Samad Building",
+      "category": "history",
+      "why": "Where independence was declared in 1957, ringed by Moorish-style colonial buildings",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Islamic Arts Museum Malaysia",
+      "category": "museum",
+      "why": "One of the best Islamic art collections in Asia, with superb domed galleries",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Masjid Negara (National Mosque)",
+      "category": "culture",
+      "why": "Modernist 1965 mosque with a star-shaped roof",
+      "price_note": "Free; non-Muslim visiting hours only, robes lent at the door",
+      "booking": "none"
+    },
+    {
+      "name": "Thean Hou Temple",
+      "category": "culture",
+      "why": "Six-tiered Chinese temple on a hill with city views and lanterns",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Jalan Alor night food street",
+      "category": "food",
+      "why": "A block of hawker stalls and open-air restaurants grilling satay and seafood",
+      "price_note": "Free to wander; check prices before ordering seafood",
+      "booking": "none"
+    },
+    {
+      "name": "KL Forest Eco Park and Menara KL",
+      "category": "outdoors",
+      "why": "Rainforest canopy walk in the city centre, below the KL Tower's observation deck",
+      "price_note": "Forest park entry fee for foreigners (knowledge); tower deck paid",
+      "booking": "none"
+    },
+    {
+      "name": "Central Market (Pasar Seni) and Kwai Chai Hong",
+      "category": "neighborhood",
+      "why": "Art-deco craft market and a restored 1960s Chinatown lane with murals",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Perdana Botanical Garden",
+      "category": "outdoors",
+      "why": "Lakeside gardens next to the bird park and the National Museum",
+      "price_note": "Free; KL Bird Park and National Museum paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Batu Caves main temple",
+    "KLCC Park and the Lake Symphony fountain show at night",
+    "Merdeka Square, Masjid Jamek and the River of Life light walk",
+    "Thean Hou Temple",
+    "Free GoKL buses around the centre",
+    "Street food at Jalan Alor, Kampung Baru and Brickfields",
+    "Perdana Botanical Garden"
+  ],
+  "student_discounts": [
+    "Some museums and attractions offer student rates with a valid student card; many have separate (higher) prices for foreigners, so ask",
+    "Rapid KL's Rapid Pelajar student pass is for Malaysian students only; foreign students' existing passes run out by 31 December 2026"
+  ],
+  "hidden_gems": [
+    "Kwai Chai Hong alley in Chinatown",
+    "Kampung Baru's wooden Malay houses",
+    "Lost Mall food court nights and Chow Kit market",
+    "The Thean Hou Temple rooftop at sunset",
+    "Bukit Tabur ridge hike (go with a guide; steep and exposed)",
+    "Sri Mahamariamman Temple, KL's oldest Hindu temple"
+  ],
+  "day_trips": [
+    {
+      "name": "Batu Caves",
+      "minutes": 40,
+      "mode": "KTM Komuter from KL Sentral",
+      "why": "Rainbow steps and Hindu cave temples"
+    },
+    {
+      "name": "Putrajaya",
+      "minutes": 40,
+      "mode": "KLIA Transit plus local bus, or Grab",
+      "why": "Pink Putra Mosque and grand government buildings on a lake"
+    },
+    {
+      "name": "Genting Highlands",
+      "minutes": 75,
+      "mode": "bus from KL Sentral or TBS, then Awana Skyway cable car",
+      "why": "Cool mountain air, theme park and Chin Swee Temple"
+    },
+    {
+      "name": "Kuala Selangor fireflies",
+      "minutes": 90,
+      "mode": "tour or Grab",
+      "why": "Night boat rides past firefly-lit mangroves and silvered leaf monkeys"
+    },
+    {
+      "name": "Ipoh",
+      "minutes": 150,
+      "mode": "ETS train from KL Sentral",
+      "why": "Old-town cafes, white coffee and cave temples"
+    },
+    {
+      "name": "Melaka",
+      "minutes": 150,
+      "mode": "bus from TBS",
+      "why": "UNESCO-listed colonial old town and Jonker Street night market (better as an overnight)"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "singapore",
+    "bali",
+    "bangkok",
+    "chiang-mai",
+    "ho-chi-minh-city",
+    "hanoi",
+    "hong-kong"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Nasi lemak (coconut rice with sambal, the national dish)",
+      "Roti canai with dhal",
+      "Char kway teow",
+      "Satay",
+      "Banana-leaf rice in Brickfields",
+      "Hokkien mee (KL's dark, soy-braised version)",
+      "Teh tarik (pulled milk tea)",
+      "Cendol",
+      "Durian, in season, if you dare"
+    ],
+    "cheap_eats": [
+      "Mamak restaurants (Indian-Muslim, many open 24 hours)",
+      "Hawker centres and kopitiams",
+      "Nasi campur (mixed rice) stalls",
+      "Pasar malam night markets"
+    ],
+    "coffee": [
+      "Kopi and teh tarik at any kopitiam or mamak",
+      "Ipoh-style white coffee",
+      "VCR and the Bangsar and Chinatown specialty cafes"
+    ],
+    "markets": [
+      "Central Market (Pasar Seni)",
+      "Chow Kit Market",
+      "Petaling Street",
+      "Taman Connaught night market (Wednesdays)"
+    ],
+    "typical_prices": {
+      "coffee": 4,
+      "beer": 20,
+      "cheap_meal": 12,
+      "sit_down_meal": 50,
+      "currency": "MYR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Changkat Bukit Bintang",
+        "vibe": "Strip of bars and pubs popular with backpackers and expats"
+      },
+      {
+        "name": "KLCC and city rooftops",
+        "vibe": "Skyline bars, pricey but spectacular"
+      },
+      {
+        "name": "TREC (Jalan Tun Razak)",
+        "vibe": "Clubbing and bar complex for big nights out"
+      },
+      {
+        "name": "Bangsar",
+        "vibe": "Local and expat bar scene, more relaxed"
+      },
+      {
+        "name": "Chinatown",
+        "vibe": "Hidden cocktail bars and hostel bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "SkyBar, Traders Hotel",
+        "type": "rooftop bar",
+        "note": "Level 33 pool bar facing the Petronas Towers; refurbished and relaunched in early 2026, open daily until 1-2am"
+      },
+      {
+        "name": "Heli Lounge Bar",
+        "type": "rooftop bar",
+        "note": "Drinks on a working helipad atop Menara KH on Jalan Sultan Ismail; closed Sundays; also trades as Helipad KL"
+      },
+      {
+        "name": "Marini's on 57",
+        "type": "rooftop bar and restaurant",
+        "note": "Bar on the 57th floor of Petronas Tower 3 since 2012; dressy, with close-up tower views"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars to about 1-3am; clubs to 3am or later on weekends (knowledge).",
+    "dress_code_note": "Smart-casual for rooftops and clubs: no shorts or flip-flops at Marini's or SkyBar. Bring ID; clubs check ages.",
+    "student_nights": "Ladies' nights and happy hours on Changkat Bukit Bintang are the cheap way to drink, as alcohol is heavily taxed. Many students start with cheap beer at Chinese restaurants or convenience stores."
+  },
+  "cannabis": {
+    "status": "illegal (very severe penalties, including death for trafficking)",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "21",
+    "public_drinking": "Legal for non-Muslims in Kuala Lumpur's bars and restaurants and sold in convenience stores; avoid drinking near mosques or in conservative Malay areas. Muslims are forbidden to drink. Beer at Chinese restaurants and 'beer promoters' in bars is the cheap option.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Thaipusam pilgrimage to Batu Caves, with hundreds of thousands of devotees (January or February)",
+      "Chinese New Year decorations in Chinatown and malls (January or February)"
+    ],
+    "Feb": [
+      "Chinese New Year open houses and lion dances (date varies)"
+    ],
+    "Mar": [
+      "Ramadan bazaars, then Hari Raya Aidilfitri open houses (dates move earlier each year)"
+    ],
+    "Aug": [
+      "Merdeka (Independence) Day parade at Merdeka Square (31 August)"
+    ],
+    "Sep": [
+      "Malaysia Day (16 September)",
+      "Mid-Autumn lanterns at Thean Hou Temple"
+    ],
+    "Oct": [
+      "Deepavali in Brickfields (October or November)",
+      "Petronas Grand Prix of Malaysia (MotoGP) at Sepang (dates vary)"
+    ],
+    "Dec": [
+      "Christmas decorations in Bukit Bintang malls",
+      "New Year's Eve fireworks at KLCC and Merdeka Square"
+    ]
+  },
+  "events_verification": "knowledge (recurring; lunar and Islamic festivals move each year; confirm dates)",
+  "seasonality": {
+    "best_months": [
+      "Jan",
+      "Feb",
+      "Jun",
+      "Jul"
+    ],
+    "shoulder": [
+      "Mar",
+      "May",
+      "Aug",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Oct-Nov",
+        "why": "Inter-monsoon: the wettest months, with violent afternoon thunderstorms and flash floods"
+      },
+      {
+        "month": "Apr",
+        "why": "Second inter-monsoon peak of afternoon storms"
+      },
+      {
+        "month": "Aug-Oct",
+        "why": "Smoke haze from Indonesian fires in some years; check air quality"
+      }
+    ],
+    "weather_summary": "Hot and humid year-round (about 24-33C) with frequent afternoon thunderstorms; no cool season."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      70
+    ],
+    "budget_hotel": [
+      100,
+      200
+    ],
+    "mid_hotel": [
+      200,
+      400
+    ],
+    "daily_budget": 150,
+    "currency": "MYR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "MYR 10 per night per room or unit (national Tourism Tax on foreign guests; Malaysian citizens and permanent residents are exempt). Hotels collect it at check-in, even on prepaid bookings.",
+      "verification": "verified",
+      "source": "https://www.thestar.com.my/lifestyle/travel/2026/11/18/travellers-be-more-awareof-various-tourist-taxes-added-on-to-your-bills"
+    }
+  },
+  "safety": {
+    "overall": "Generally safe for visitors; the main risks are bag snatching, pickpocketing in crowds, traffic and touts.",
+    "pickpocket_hotspots": [
+      "Bukit Bintang and Jalan Alor crowds",
+      "Petaling Street market",
+      "Packed LRT and Monorail trains at rush hour",
+      "KL Sentral"
+    ],
+    "scams": [
+      "Snatch thieves on motorbikes grabbing bags and phones from pedestrians; walk facing traffic and carry bags on the side away from the road",
+      "Taxis that refuse the meter or quote inflated fixed prices; use Grab",
+      "Airport touts offering rides in arrivals",
+      "Fake designer goods at Petaling Street (haggle, or skip)",
+      "Seafood priced by weight at tourist restaurants; confirm the price before it is cooked"
+    ],
+    "areas_caution_night": [
+      "Quiet backstreets around Chow Kit and Chinatown after midnight: take a Grab rather than walking (knowledge)"
+    ],
+    "emergency": "999 (112 also works from mobiles)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards in malls, chains and hotels; cash or local QR codes at hawker stalls and markets. Get a Touch 'n Go card at a station counter or convenience store for trains and buses.",
+    "tap_water": "Treated, but most locals filter or boil it; drink bottled or filtered water.",
+    "plug": "Type G, 240V",
+    "sim_esim": "Tourist SIMs from CelcomDigi, Maxis (Hotlink) and U Mobile at KLIA arrivals (passport needed), or an eSIM.",
+    "closures": "Malls open daily until about 10pm. Some offices and shops close early on Fridays for prayers; Chinese businesses close for several days at Chinese New Year and Malay ones at Hari Raya.",
+    "lgbtq": "Same-sex relations are criminalized and attitudes are conservative; discreet LGBTQ+ travelers rarely face problems, but avoid public displays of affection.",
+    "accessibility": "Mixed: newer MRT lines and malls are step-free, but pavements are uneven, often blocked and lack ramps, and crossing roads is hard."
+  },
+  "etiquette": [
+    "Remove shoes before entering homes, mosques and temples",
+    "Dress modestly at religious sites; cover shoulders and knees",
+    "Eat and pass things with your right hand",
+    "Don't point with your index finger; use your thumb",
+    "Avoid public displays of affection"
+  ],
+  "rules_and_fines_2026": [
+    "MDAC digital arrival card required within 3 days before every arrival",
+    "MYR 10 per room per night Tourism Tax for foreign hotel guests",
+    "Smoking and vaping banned in restaurants (including open-air stalls), malls and public transport under the 2024 smoking-products law, with fines (knowledge)",
+    "Drug trafficking still carries a discretionary death penalty; carrying more than threshold amounts is presumed trafficking",
+    "Durians, eating and drinking are banned on Rapid KL trains (knowledge)"
+  ],
+  "whats_new_2026": [
+    "Visit Malaysia 2026 tourism year, launched on 31 December 2025 with a countdown at Pavilion Kuala Lumpur and hundreds of events (knowledge)",
+    "Rapid KL pass prices changed on 1 January 2026: new Rapid Kembara tourist pass (MYR 25/55) and Rapid Bulanan 30-day pass (MYR 150)",
+    "KLIA Ekspres and KLIA Transit adult fare rises from MYR 55 to MYR 65 one way on 1 January 2027, the first rise since 2016",
+    "LRT3 Shah Alam Line started charging fares on 15 August 2026 after free trial rides (knowledge)",
+    "RTS Link between Johor Bahru and Singapore now expected to open in February 2027"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "food",
+      "city",
+      "culture",
+      "budget",
+      "gateway"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jan",
+      "Feb",
+      "Jun",
+      "Jul",
+      "Dec"
+    ],
+    "notes": "Cheapest big-city base in the region and AirAsia's hub; pair with Singapore (bus or flight) and Penang or Melaka. Penalize October-November storms and haze years."
+  },
+  "sources": [
+    {
+      "label": "KLIA Ekspres fares",
+      "url": "https://www.kliaekspres.com/products-fares/klia-ekspres/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "KLIA Ekspres home (frequency, late trains, fare adjustment notice)",
+      "url": "https://www.kliaekspres.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Star: KLIA Ekspres and Transit fares up from 1 January 2027",
+      "url": "https://www.thestar.com.my/news/nation/2026/10/01/klia-ekspres-transit-fares-up-from-jan-1",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Paul Tan: Rapid KL pass prices from 1 January 2026",
+      "url": "https://paultan.org/2025/12/17/prices-of-some-rapid-kl-passes-to-be-adjusted-from-jan-1-2026-my50-emas-mesra-remains-unchanged/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Lowyat: Rapid KL open payment status (May 2026)",
+      "url": "https://www.lowyat.net/2026/393567/prasarana-rapid-kl-open-payment-system-coming-soon/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Star: tourist taxes on hotel bills (Malaysia Tourism Tax)",
+      "url": "https://www.thestar.com.my/lifestyle/travel/2026/11/18/travellers-be-more-awareof-various-tourist-taxes-added-on-to-your-bills",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Malaysian High Commission Canberra: MDAC",
+      "url": "https://www.kln.gov.my/web/aus_canberra/post/malaysia-digital-arrival-card-mdac--1",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NST: RTS Link from February 2027",
+      "url": "https://www.nst.com.my/amp/news/nation/2026/10/1546266/johor-singapore-rts-link-passenger-service-start-february-2027",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Human Rights Watch: Malaysia repeals mandatory death penalty",
+      "url": "https://www.hrw.org/news/2023/04/11/malaysia-repeals-mandatory-death-penalty",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Rapid KL single-journey fares (official table)",
+      "KLIA Transit fares and the airport coach fares",
+      "Grab fare KLIA to city",
+      "Subang Skypark Link service",
+      "Drinking age 21 and alcohol rules",
+      "Smoking and vaping fines under the 2024 Act",
+      "GoKL free bus routes",
+      "Train closing times",
+      "KL Forest Eco Park foreigner fee",
+      "LRT3 fare start date",
+      "Event dates (lunar and Islamic calendars)",
+      "Venue list"
+    ]
+  }
+}
