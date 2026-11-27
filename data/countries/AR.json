@@ -1,0 +1,75 @@
+{
+  "code": "AR",
+  "name": "Argentina",
+  "schengen": false,
+  "eu": false,
+  "currency": "ARS (Argentine peso)",
+  "languages": [
+    "Spanish (Rioplatense Spanish in Buenos Aires: 'vos' instead of 'tú', 'sh' sound for 'll' and 'y')",
+    "English common in hostels, wineries and tourist businesses; limited elsewhere"
+  ],
+  "entry_us_citizens": {
+    "summary": "Argentina is outside Schengen, so Schengen rules do not apply. US citizens on a regular passport need no visa for tourism or business stays of up to 90 days; the passport must be valid and undamaged, and travellers with expired or damaged passports can be refused entry and sent back. Argentina's old reciprocity fee for US citizens is no longer charged. A May 2025 decree (DNU 366/2025) says foreigners entering must declare that they hold health insurance and that non-residents pay for routine care in national public hospitals (emergencies are always treated); in 2025 the implementing rules had not been issued and the declaration was not being collected at the border, so carry travel or student health insurance and proof of it. Students staying longer than 90 days or enrolling at an Argentine university need the visa or residence permit their program arranges.",
+    "cost": "No visa fee",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://www.chubb.com/cl-es/personas-y-familias/ideas/seguro-de-salud-para-viajar-a-argentina-obligatorio.html"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed on an official Argentine page in this research (migraciones.gob.ar was not opened): the reciprocity fee for US citizens was suspended in 2016 and has not returned; the 90-day stay can be extended once at the National Migration Directorate for a fee; overstaying brings a fine payable before departure. Whether the DNU 366/2025 insurance declaration is now asked for at the border was not confirmed for late 2026; the Chubb summary is a commercial page, not the decree text.",
+  "drinking_age": "18 (bars and clubs ask for ID; carry a copy of your passport)",
+  "cannabis": {
+    "status": "illegal; small private personal-use possession not punished under the 2009 Arriola ruling; medical cultivation only through the REPROCANN registry",
+    "summary": "Cannabis is illegal under the national drug law (Law 23.737), and there is no legal shop, club or delivery service for visitors. In 2009 the Supreme Court (the Arriola ruling) held that punishing an adult for holding a small amount for personal use is unconstitutional when it stays private and puts no one else at risk, but the law was never changed: police can still detain you and judges decide case by case. Courts have refused to apply Arriola to smoking in a plaza, at parties, clubs and stadiums, so public use is the main risk, and anything more than a small amount can be charged as dealing. Medical use is legal (Law 27.350): patients with a prescription buy products at authorised pharmacies, and home cultivation is allowed only for patients registered in REPROCANN, the Health Ministry's registry; the registry is built for people treated in Argentina's health system, not short-term visitors. Buying on the street exposes you to arrest, robbery and adulterated products. Do not carry cannabis across any border, including to Chile or Uruguay.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_Argentina",
+      "https://www.diariojudicial.com/news-62267-en-casa-si-en-la-plaza-no",
+      "https://www.argentina.gob.ar/salud/cannabis-medicinal/reprocann"
+    ]
+  },
+  "cannabis_note": "The Arriola ruling (Supreme Court, 2009) struck down the second paragraph of article 14 of Law 23.737 (possession for personal use) for private, small-amount cases; lower courts still split on cultivation and public use (the 2010 Federal Chamber case on smoking in a plaza is one example). That REPROCANN is in practice limited to people with Argentine health coverage or a local doctor is inferred from the Health Ministry page, which describes access through the Argentine health system and does not mention foreigners; not confirmed.",
+  "emergency": {
+    "general": "911 (police; national line in most provinces, including Buenos Aires City and Mendoza)",
+    "ambulance": "107 (SAME in Buenos Aires City)",
+    "fire": "100",
+    "tourist_police": "Buenos Aires City tourist police office on Av. Corrientes, with English-speaking officers (background knowledge)"
+  },
+  "emergency_note": "The State Department lists 911 for police. 107 and 100 are background knowledge; in Mendoza 911 is the single emergency number.",
+  "plugs": "Type I (angled flat pins, like Australia) and older Type C round-pin sockets, 220V 50Hz. US devices need an adapter; check that chargers accept 100-240V.",
+  "tipping": "About 10% in sit-down restaurants and cafes when service is not included; leave it in cash if you can, as card tips are not always possible. Some restaurants add a 'servicio de mesa' or 'cubierto' cover charge for bread and table service; that is not the tip. Round up taxis; tip tour guides and wine-tour drivers.",
+  "tap_water": "Safe to drink in Buenos Aires and Mendoza; some visitors prefer bottled at first because the taste differs.",
+  "payments": "Foreign Visa and Mastercard cards work in most restaurants, shops, hotels and with Uber. Since the April 2025 end of most currency controls, foreign cards are settled at or near the official rate, and in September 2026 the gap between the official, MEP and informal ('blue') dollar rates was only about 1-3%, so the old advice to bring stacks of US dollars and change them on the street no longer saves real money. Carry some pesos for small cafes, kiosks, markets and tips. ATMs give pesos but charge foreign cards a high flat fee per withdrawal and have low limits set by each bank. Many hotels, wineries and tour operators quote prices in US dollars. Peso prices rise every month, so treat any ARS figure in this guide as a snapshot from November 2026.",
+  "payments_sources": [
+    "https://www.riotimesonline.com/argentina-blue-dollar-convergence-expats-2026/",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "money_note": "Rates on 7 September 2026 (Rio Times, citing the central bank and market data): official ARS 1,480 buy / 1,530 sell; MEP (bond-market) dollar ARS 1,516.90 / 1,525.30; informal 'blue' dollar ARS 1,525 / 1,545. The State Department still describes the November 2022 central bank rule (Communication A 7630) that let card issuers settle foreign tourists' card purchases at the more favourable MEP rate; with the official and MEP rates now almost equal, that rule makes little difference, and it never applied to ATM withdrawals. You must show your passport to change money at banks and exchange houses; keep receipts. Background knowledge, not confirmed in this research: Western Union transfers sent to yourself and collected in pesos were popular when the gap was large; with today's narrow gap they rarely beat a no-foreign-fee card, and fees and payout rates should be compared on the day. Never change money with people on Calle Florida, where counterfeit notes are a known risk.",
+  "vat_lodging_note": "Background knowledge, not confirmed in this research: hotels can skip Argentina's 21% VAT on lodging for foreign tourists who pay with a foreign card or foreign bank transfer and show a foreign passport; ask the hotel whether the price includes VAT.",
+  "rideshare_apps": [
+    "Uber",
+    "Cabify",
+    "DiDi"
+  ],
+  "rideshare_note": "Uber, Cabify and DiDi work in Buenos Aires and Mendoza and are usually cheaper and safer than hailing a street taxi. The State Department reports scams with yellow-and-black taxis at airports and in Buenos Aires: use an app, a radio taxi called by your hotel, or a fixed-fare remis or taxi booked at the airport counter.",
+  "transit_note": "SUBE is the national rechargeable transit card used on buses, the Subte and trains in Buenos Aires and on buses and the Metrotranvía in Mendoza; buy it at kiosks and subway stations and top it up with cash or apps. Registered cards pay much less than unregistered ones. Long-distance travel is by overnight bus (semi-cama or cama seats) or domestic flights (Aerolíneas Argentinas, Flybondi, JetSMART).",
+  "health_notes": "Be up to date on routine vaccinations; the State Department lists hepatitis A, typhoid, rabies, dengue, hantavirus and yellow fever as present in parts of Argentina (yellow fever mainly in the northeast; ask a travel doctor before visiting Iguazú). From December to March mosquitoes spread dengue, and repellent can sell out, so pack DEET repellent in checked luggage. The CDC has a Level 1 notice for Andes virus (hantavirus), a very low risk for most travellers that is linked to rodents in rural Patagonia and the Andes. Private clinics in Buenos Aires and Mendoza are good but want payment up front; national public hospitals may charge non-residents for routine care under the 2025 decree, so carry insurance with medical evacuation. Altitude matters on Aconcagua trips: several experienced climbers have died on the mountain. Bring prescription medicines in their original packaging with the prescription.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.arg.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 9 July 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. The advisory calls Argentina generally safe, notes petty crime in tourist areas and throughout Buenos Aires, and flags violence linked to drug trafficking in Rosario (Santa Fe province).",
+  "safety_note": "From the State Department country page (updated 16 July 2026): street crime is a problem in Buenos Aires, Rosario and Mendoza; in Buenos Aires, San Telmo, La Boca, Retiro and the Florida Street area see more crime. Motorbike thieves ('motochorros') snatch phones and bags; keep phones off restaurant tables and bags on your lap. Thieves use dating apps and drinks at bars to drug and rob victims. Luggage theft is frequent at the Retiro and Mendoza bus stations. Protests ('piquetes') often block streets in Buenos Aires.",
+  "lgbtq_note": "Argentina legalised same-sex marriage in 2010, the first country in Latin America to do so, and Buenos Aires has a large scene and a big Pride march in November. The State Department reports no legal restrictions on same-sex relations or LGB events.",
+  "earthquake_note": "Western Argentina, including Mendoza, is an active earthquake zone (an 1861 earthquake destroyed colonial Mendoza); Buenos Aires is not. In a quake, drop, cover and hold on, and stay away from windows and old facades. (Background knowledge.)",
+  "sim": "US plans often include Argentina roaming at a daily fee. For a semester, a prepaid Personal, Claro or Movistar SIM bought with your passport, or an eSIM that names Argentina, is cheaper.",
+  "driving_side": "right",
+  "student_cards": "Most national museums are free. ISIC is accepted at some private museums and for some bus and tour discounts, but Argentine student discounts usually need a local university card; exchange students should ask their host university.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "verification": "knowledge"
+}

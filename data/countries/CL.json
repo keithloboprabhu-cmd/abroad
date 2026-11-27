@@ -1,0 +1,84 @@
+{
+  "code": "CL",
+  "name": "Chile",
+  "schengen": false,
+  "eu": false,
+  "currency": "CLP (Chilean peso)",
+  "languages": [
+    "Spanish (Chilean Spanish is fast and full of slang: 'po', 'cachai', 'al tiro')",
+    "English common in tourist businesses and hostels; limited elsewhere"
+  ],
+  "entry_us_citizens": {
+    "summary": "Chile is outside Schengen, so Schengen rules do not apply. US citizens on a tourist passport need no visa for stays of 90 days or fewer; the passport must be in good condition and valid for the whole stay. On arrival you receive a Tourist Card (Tarjeta de Turismo) valid for up to 90 days, which can be extended once for another 90 days by paying USD 100 at Chile's immigration service. Overstaying brings a fine that must be paid before you can leave. Chile no longer charges US citizens the reciprocity fee it collected on arrival before 2014. Students enrolling for a semester need the student visa their program arranges.",
+    "cost": "No visa fee (USD 100 to extend a tourist stay beyond 90 days)",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed on an official Chilean page in this research: the reciprocity fee for US citizens ended in 2014 when Chile joined the US Visa Waiver Program; the tourist card is now issued electronically by the PDI (investigations police) at the border, so keep the slip or download it, rather than a paper card to hand back as the State Department text still describes. Chile's farm-and-food inspection (SAG) is strict: declare all fruit, meat, honey, seeds and plant or animal products on the sworn declaration, or face a fine.",
+  "drinking_age": "18 (shops, bars and clubs must ask for ID; carry your passport or a copy)",
+  "cannabis": {
+    "status": "illegal to sell; private personal use not punished; public use is an offence",
+    "summary": "Cannabis sale and supply are crimes under the drug law (Law 20.000), with prison terms and large fines, and there is no legal shop, club or delivery service for visitors. Using cannabis in private, alone, is not punished. Using or carrying it in public or places open to the public (streets, plazas, bars, restaurants, hotels, stadiums, concerts, schools) is an offence punished with a fine of 1 to 10 UTM (Chile's monthly tax unit), a compulsory prevention or treatment programme, or community work, and the same applies to people who arrange to use it together in a private place. Carrying small amounts is a crime unless you can show they are for your own exclusive use in the near future, and courts decide that case by case. Growing plants without authorisation from the agriculture service (SAG) is a crime unless you prove the plants are for your own near-term use, in which case only the public-use penalties apply; a doctor's prescription justifies cultivation for medical treatment, but not smoking it. A May 2026 amendment (Law 21.817) toughens penalties for small amounts of drugs classed as highly toxic. Never carry cannabis or CBD products across the border with Argentina; the Andes crossing has sniffer dogs.",
+    "verification": "verified",
+    "sources": [
+      "https://www.bcn.cl/leychile/navegar?idNorma=235507"
+    ]
+  },
+  "cannabis_note": "From the consolidated text of Law 20.000 on BCN Ley Chile, read on 2026-11-26: article 4 (small amounts: 541 days to 5 years and 10-40 UTM unless for exclusive personal near-term use), article 8 (cultivation without SAG authorisation: higher prison terms and 40-400 UTM, unless for personal near-term use), article 50 (public use and carrying in public: fine of 1-10 UTM, prevention programme up to 60 days or treatment up to 180 days, or up to 30 hours of community work; also private use if 'concertado'). Law 21.817 (Diario Oficial 23 May 2026) adds a category of highly toxic substances to article 4. The UTM is about CLP 70,000 (background knowledge; it is adjusted monthly). A bill to regulate adult use was filed in June 2025 and is not law.",
+  "emergency": {
+    "general": "133 (Carabineros police)",
+    "ambulance": "131 (SAMU)",
+    "fire": "132 (Bomberos, a volunteer service)",
+    "investigations_police": "134 (PDI)",
+    "domestic_violence": "149"
+  },
+  "emergency_note": "The State Department lists 133 for police and 149 for domestic violence; 131, 132 and 134 are background knowledge. 112 from a mobile is redirected in many cases but do not rely on it.",
+  "plugs": "Type C and Type L (three round pins in a row), 220V 50Hz. US devices need an adapter; most Type C plugs fit Type L sockets.",
+  "tipping": "Restaurants add a suggested 10% 'propina' to the bill and the waiter asks whether to include it ('¿incluyo la propina?'); it is voluntary but expected for decent service. No tip at bar counters or in taxis beyond rounding up; supermarket baggers and gas-station attendants get small change.",
+  "tap_water": "Safe to drink in Santiago and Valparaíso; Santiago's water is hard and mineral-heavy, so some people prefer bottled or filtered for taste.",
+  "payments": "Cards and phone payments work almost everywhere in cities, including Santiago Metro gates since February 2026. Carry some cash for markets, small shops, ferias, ascensores in Valparaíso and long-distance bus terminals. ATMs charge foreign cards a flat fee per withdrawal. Prices are in pesos; US dollars are not widely accepted except at hotels.",
+  "vat_hotel_note": "Chile's VAT is 19%. Under article 12 E No. 17 of the VAT law, hotels and furnished-rental operators registered with the tax service (SII) do not charge VAT on income received in foreign currency for services to foreign tourists with no domicile or residence in Chile. In practice you get the exemption when you pay in US dollars (or with a foreign card billed in dollars) and show your passport and the PDI tourist card at check-in; paying in pesos means VAT is added. Chilean residents and students with a Chilean residence visa do not qualify. Hostels and Airbnb hosts that are not registered for it will not apply it.",
+  "vat_hotel_sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=6369"
+  ],
+  "lodging_tax_note": "There is no overnight tourist tax in Chile. A tourism bill approved by the Chamber of Deputies in 2024 would have added a 1.25% 'tasa de turismo' on lodging bought by foreign tourists, but in May 2026 the government filed amendments to remove it and the bill is not law.",
+  "lodging_tax_sources": [
+    "https://www.emol.com/noticias/Economia/2026/05/11/1199655/turismo-gobierno-kast-boric.html"
+  ],
+  "alcohol_note": "Drinking alcohol in streets, roads, plazas, beaches and other public places is banned and fined up to 1 UTM (Law 19.925, article 25); being visibly drunk in public is treated the same way. Selling alcohol to under-18s is a crime and staff must ask for ID. Chile has zero tolerance for drink-driving in practice: severe penalties and possible prison.",
+  "alcohol_sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=220208"
+  ],
+  "rideshare_apps": [
+    "Uber",
+    "Cabify",
+    "DiDi",
+    "inDrive"
+  ],
+  "rideshare_note": "Ride-hailing apps are widely used in Santiago and Valparaíso. The State Department advises using regulated taxis with orange or yellow plates or ride-share apps, and avoiding unmetered taxis and touts outside airports.",
+  "transit_note": "Santiago runs the integrated Red system (Metro, buses and the Tren Nos commuter line) on the bip! card; the Metro also takes contactless bank cards. Valparaíso and Viña del Mar have their own buses, the Merval commuter train and the historic funiculars (ascensores). Long-distance travel is by excellent buses (Turbus, Pullman, Condor) and low-cost flights (JetSMART, Sky, LATAM).",
+  "earthquake_note": "Chile is one of the most earthquake-prone countries on Earth and is also exposed to tsunamis, wildfires, landslides, floods and volcanic eruptions. SENAPRED, the national disaster service, sends emergency alerts to phones and posts guidance; buildings are built to strict codes. In a quake, drop, cover and hold on; on the coast, if shaking is long or strong enough that it is hard to stand, walk to high ground along the blue tsunami-evacuation signs without waiting for an alert. Summer (December to March) is wildfire season in central Chile.",
+  "earthquake_sources": [
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "protest_note": "Demonstrations are frequent, especially around 29 March, 1 May, 21 May, 11 September and 18 October, and can disrupt buses and the Santiago Metro. Most are peaceful but some turn violent; stay away. Foreigners can be expelled for damaging national heritage sites.",
+  "health_notes": "Be up to date on routine vaccinations; no special shots are required for mainland Chile (dengue is present on Easter Island, not the mainland). Medical care in Santiago is generally good; major private clinics accept credit cards, and Clínica Alemana is accredited by a US hospital body. Air pollution in Santiago is worst from May to August, and the ozone layer is thin over parts of Chile, so use strong sunscreen and sunglasses even on cloudy days. The CDC has a notice for Andes virus (hantavirus), an extremely low risk for most travellers, linked to rodents in rural and forest areas; do not sleep in abandoned cabins. Carry insurance with medical evacuation if you hike or ski in the Andes, where rescue can take a long time. Bring prescription medicines in original packaging with the prescription.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.chl.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution (crime, unrest and health), published 18 August 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. It notes common petty crime (mugging, pickpocketing, theft), some violent crime, demonstrations in Santiago and other cities that disrupt buses and the Metro, and a CDC health notice for Andes virus.",
+  "safety_note": "From the State Department country page (updated 2 July 2026): street crime is common in Santiago, Valparaíso and Viña del Mar; in Santiago take extra care at Cerro Santa Lucía, Cerro San Cristóbal, Mercado Central, Plaza de Armas, Bellavista, Yungay, Barrio Lastarria, Persa Bío Bío, Barrio Meiggs, Patronato, Estación Mapocho and Los Dominicos. Phones are snatched from restaurant tables and bags from chair backs; criminals have drugged and robbed US citizens; a 'mustard' or sticky-liquid spill on your clothes is a distraction trick. Do not resist a robbery.",
+  "lgbtq_note": "Same-sex marriage has been legal since 2022 (Law 21.400) and Santiago has an open scene, especially in Bellavista; the State Department notes some cases of discrimination and violence.",
+  "sim": "Prepaid SIMs from Entel, Movistar, Claro or WOM are cheap and sold in shops and pharmacies; you need a passport, and foreign phones must be registered within a set period of use (the carrier does this when you buy the SIM; background knowledge). An eSIM that names Chile works for short trips.",
+  "driving_side": "right",
+  "student_cards": "Student fares on Santiago transport (TNE) are only for students enrolled in Chilean institutions; exchange students should ask their host university. Many state museums are free; private ones sometimes accept ISIC.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "verification": "knowledge"
+}

@@ -1,0 +1,529 @@
+{
+  "id": "valparaiso",
+  "name": "Valparaíso",
+  "country_code": "CL",
+  "region": "Latin America",
+  "lat": -33.0472,
+  "lng": -71.6127,
+  "timezone": "America/Santiago",
+  "currency": "CLP",
+  "languages": [
+    "Spanish (Chilean)"
+  ],
+  "tagline": "A ramshackle UNESCO port of painted houses, murals and century-old funiculars climbing 40-odd hills above the Pacific.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Pontificia Universidad Católica de Valparaíso (PUCV)",
+      "Universidad de Valparaíso",
+      "Universidad Técnica Federico Santa María",
+      "Universidad de Viña del Mar",
+      "Universidad Adolfo Ibáñez (Viña del Mar campus)"
+    ],
+    "note": "A student city with several universities and US semester programs, often based in Valparaíso or neighboring Viña del Mar."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SCL",
+        "name": "Santiago Arturo Merino Benítez International (the nearest international airport)",
+        "km_to_center": 110
+      }
+    ],
+    "main_rail_stations": [
+      "Metro Valparaíso (Merval) commuter train along the bay from Puerto and Bellavista stations to Viña del Mar and Limache"
+    ],
+    "intercity_bus": "Terminal Rodoviario on Avenida Pedro Montt, with buses to Santiago (Terminal Alameda and Pajaritos) every few minutes by Turbus, Pullman and Condor, and long-distance routes north and south."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SCL",
+      "mode": "bus + bus",
+      "route": "Centropuerto airport bus to Intermodal Pajaritos, then an intercity bus to Valparaíso",
+      "to": "Valparaíso bus terminal (Avenida Pedro Montt)",
+      "minutes": 120,
+      "price": 2500,
+      "currency": "CLP",
+      "notes": "There is no direct public bus from the airport to the coast. Centropuerto to Pajaritos takes about 15 minutes and costs CLP 2,500 (the price shown); the Valparaíso buses that leave Terminal Alameda stop at Pajaritos, and their fare is paid separately (not confirmed). The total of about two hours is an estimate. Buy the coast ticket ahead in summer and on long weekends. Shared vans and private transfers run door to door for more.",
+      "verification": "verified",
+      "source": "https://www.centropuerto.cl/guias/aeropuerto-a-valparaiso-y-vina-del-mar"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "The flat 'plan' along the bay is walkable and served by micros (buses), trolleybuses and the Merval train to Viña del Mar. The hills (cerros) are steep: ride an ascensor (funicular) up, take a colectivo or micro, or climb stairways and lanes.",
+    "tickets": [
+      {
+        "name": "Gran Valparaíso micro (bus), local services",
+        "price": 450,
+        "currency": "CLP",
+        "notes": "Adult fare for most local services from 28 February 2026; routes that climb into the hills ('Cerro Plan') and express ('Directo') services cost more, about CLP 520-840 depending on the operator. Pay the driver in cash or with the Tarjeta Valparaíso where accepted.",
+        "verification": "verified",
+        "source": "https://www.elmostrador.cl/datos-utiles/2026/03/01/valparaiso-suben-tarifas-del-transporte-publico-desde-el-28-de-febrero/"
+      },
+      {
+        "name": "Ascensor (funicular) ride",
+        "price": null,
+        "currency": "CLP",
+        "notes": "Each ride costs a few hundred pesos, with a higher fare for foreign tourists than for residents on the municipal ascensores; current prices not confirmed. Pay in cash at the top or bottom station. About 23 of the city's historic ascensores were reported running in October 2026.",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "Tarjeta Valparaíso (integrated card for the Merval train, some buses, trolleybuses and municipal ascensores)",
+      "Merval train card for the commuter line to Viña del Mar"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Moovit",
+      "Google Maps",
+      "Uber",
+      "Cabify",
+      "DiDi"
+    ],
+    "rideshare": [
+      "Uber",
+      "Cabify",
+      "DiDi",
+      "Colectivos (shared taxis on fixed routes up the hills)"
+    ],
+    "bikes_scooters": "The hills make cycling hard; the seafront path to Viña del Mar is the exception. Bikes are allowed on some ascensores for an extra fee.",
+    "night_transport": "Micros and colectivos thin out late; ascensores stop in the evening. Use Uber, Cabify or a radio taxi to get up or down the hills at night rather than walking empty stairways."
+  },
+  "neighborhoods": [
+    {
+      "name": "Cerro Alegre",
+      "vibe": "Pastel houses, galleries, cafes and boutique hostels",
+      "stay_here_if": "You want the postcard Valparaíso and safe-feeling lanes"
+    },
+    {
+      "name": "Cerro Concepción",
+      "vibe": "Paseo Gervasoni and Atkinson viewpoints, restaurants and the Lutheran church",
+      "stay_here_if": "You want views and the Ascensor Concepción at your door"
+    },
+    {
+      "name": "Cerro Bellavista",
+      "vibe": "Open-air mural museum and Neruda's La Sebastiana",
+      "stay_here_if": "You want a quieter, artsy and local hill"
+    },
+    {
+      "name": "Barrio Puerto / El Plan",
+      "vibe": "Old port, Plaza Sotomayor, markets and historic bars",
+      "stay_here_if": "You want the cheapest beds and do not mind a gritty area at night"
+    },
+    {
+      "name": "Viña del Mar",
+      "vibe": "Beach resort with apartment towers, gardens and casinos, 15 minutes by train",
+      "stay_here_if": "You want beaches and a calmer, more modern base"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Cerros Alegre and Concepción",
+      "category": "neighborhood",
+      "why": "The UNESCO-listed historic quarter of painted houses, lanes and viewpoints",
+      "price_note": "Free to wander",
+      "booking": "none",
+      "student_tip": "Join a free tip-based walking tour; Valparaíso's street-art guides explain the murals"
+    },
+    {
+      "name": "The ascensores (funiculars)",
+      "category": "unique",
+      "why": "Wooden cars from the late 1800s and early 1900s; Reina Victoria, Concepción, El Peral, Artillería and the vertical Polanco lift are the classics",
+      "price_note": "A few hundred pesos per ride, more for foreign tourists; cash only",
+      "booking": "none",
+      "student_tip": "Ride up and walk down by day; some lines close for repairs, so check which are running"
+    },
+    {
+      "name": "La Sebastiana",
+      "category": "museum",
+      "why": "Pablo Neruda's five-floor house with sweeping bay views",
+      "price_note": "Paid audio-guided visits; closed Mondays",
+      "booking": "recommended"
+    },
+    {
+      "name": "Museo a Cielo Abierto (Cerro Bellavista)",
+      "category": "culture",
+      "why": "Open-air gallery of murals painted on houses and stairways",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Paseo 21 de Mayo (Cerro Artillería)",
+      "category": "viewpoint",
+      "why": "Balcony over the container port and the whole bay, by the Ascensor Artillería",
+      "price_note": "Free; the naval museum next door is paid",
+      "booking": "none"
+    },
+    {
+      "name": "Plaza Sotomayor & Muelle Prat",
+      "category": "landmark",
+      "why": "Naval monument, port buildings and short boat rides around the harbor",
+      "price_note": "Boat tours a few thousand pesos; agree the price first",
+      "booking": "none"
+    },
+    {
+      "name": "Palacio Baburizza (Museo de Bellas Artes)",
+      "category": "museum",
+      "why": "Art nouveau mansion on Cerro Alegre with Chilean painting",
+      "price_note": "Paid; small fee",
+      "booking": "none"
+    },
+    {
+      "name": "Cementerio de Disidentes & Cementerio N°1",
+      "category": "history",
+      "why": "Hilltop cemeteries of the city's British, German and Chilean founders",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Mercado Cardonal",
+      "category": "food",
+      "why": "The big produce market with cheap seafood lunches upstairs",
+      "price_note": "Free to browse",
+      "booking": "none"
+    },
+    {
+      "name": "Viña del Mar beaches and Quinta Vergara",
+      "category": "outdoors",
+      "why": "Beaches, the flower clock, the Wulff castle and the park that hosts the Viña festival",
+      "price_note": "Free; the Pacific is cold all year",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Free tip-based walking tours of the hills and the murals",
+    "Viewpoints: Paseo Gervasoni, Paseo Atkinson, Paseo 21 de Mayo, Paseo Yugoslavo",
+    "Museo a Cielo Abierto on Cerro Bellavista",
+    "Ascensor rides for a few hundred pesos",
+    "Sunset on the seafront path to Viña del Mar",
+    "Chorrillana shared between friends"
+  ],
+  "student_discounts": [
+    "Lower ascensor and museum fares are mainly for residents and Chilean students; ask with your host university card",
+    "Reduced student tickets at some museums with ID"
+  ],
+  "hidden_gems": [
+    "Ascensor Polanco, a vertical lift reached through a tunnel",
+    "Cerro Cordillera and the Museo del Lord Cochrane",
+    "Escalera Cienfuegos and other painted stairways",
+    "Caleta Portales fishing cove for fresh fish and sea lions",
+    "Pasaje Templeman and Pasaje Bavestrello lanes",
+    "Concón's empanada shops and sand dunes, north of Viña"
+  ],
+  "day_trips": [
+    {
+      "name": "Viña del Mar",
+      "minutes": 15,
+      "mode": "Merval train or micro",
+      "why": "Beaches, gardens and the Wulff castle next door"
+    },
+    {
+      "name": "Casablanca Valley wineries",
+      "minutes": 45,
+      "mode": "tour or car",
+      "why": "Cool-climate white wines halfway to Santiago"
+    },
+    {
+      "name": "Isla Negra",
+      "minutes": 90,
+      "mode": "bus",
+      "why": "Neruda's seaside house, the most loved of his three"
+    },
+    {
+      "name": "Concón and Reñaca",
+      "minutes": 40,
+      "mode": "micro",
+      "why": "Surf beaches, dunes and seafood empanadas"
+    },
+    {
+      "name": "Santiago",
+      "minutes": 105,
+      "mode": "bus every few minutes",
+      "why": "The capital's museums and hills"
+    },
+    {
+      "name": "La Campana National Park",
+      "minutes": 90,
+      "mode": "tour or car",
+      "why": "Hike the peak Darwin climbed, with Chilean palm forests"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "santiago",
+    "mendoza",
+    "buenos-aires",
+    "lima",
+    "cusco"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Chorrillana, said to have been invented in Valparaíso",
+      "Seafood empanadas (cheese and shrimp, machas)",
+      "Paila marina (seafood stew)",
+      "Chupe de jaiba (crab gratin)",
+      "Fresh fish at Caleta Portales",
+      "Pisco sour and a terremoto in an old port bar"
+    ],
+    "cheap_eats": [
+      "Upstairs cocinerías at Mercado Cardonal",
+      "Set lunches ('colación') in the plan",
+      "Empanadas from bakeries on the hills",
+      "Chorrillana to share at late-night spots"
+    ],
+    "coffee": [
+      "Cafes along Paseo Gervasoni and Cerro Alegre"
+    ],
+    "markets": [
+      "Mercado Cardonal",
+      "Feria de la Avenida Argentina (weekend street market)",
+      "Caleta Portales fish stalls"
+    ],
+    "typical_prices": {
+      "coffee": 2500,
+      "beer": 3500,
+      "cheap_meal": 7000,
+      "sit_down_meal": 18000,
+      "currency": "CLP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Plaza Aníbal Pinto and Avenida Almirante Montt",
+        "vibe": "Historic bohemian bars at the foot of Cerro Alegre"
+      },
+      {
+        "name": "Subida Ecuador",
+        "vibe": "Student bars and clubs climbing the hill; loud and cheap"
+      },
+      {
+        "name": "Cerro Alegre and Concepción",
+        "vibe": "Wine bars and terraces with views"
+      },
+      {
+        "name": "Viña del Mar",
+        "vibe": "Bigger clubs and beach bars in summer"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Bar Cinzano",
+        "type": "historic bar",
+        "note": "On Plaza Aníbal Pinto since 1896, with a dance floor, live music and seafood; reported open in February 2026"
+      },
+      {
+        "name": "J. Cruz",
+        "type": "late-night bar-restaurant",
+        "note": "Bohemian institution near Plaza Victoria (Condell 1466) that has claimed the original chorrillana for more than three decades"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars fill after 11pm; clubs on Subida Ecuador and in Viña run from about midnight to 4-5am.",
+    "dress_code_note": "Casual almost everywhere; Viña's clubs are a little dressier.",
+    "student_nights": "With several universities, weeknight promos and cheap pitchers are common on Subida Ecuador. Go up and down the hills by app ride at night, and never leave drinks or phones unattended."
+  },
+  "cannabis": {
+    "status": "private use not punished; public use an offence; sale illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in streets, stairways, plazas and on the beach is banned and fined up to 1 UTM; enforcement is heavy around New Year.",
+    "verification": "verified",
+    "source": "https://www.bcn.cl/leychile/navegar?idNorma=220208"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Summer high season on the coast"
+    ],
+    "Feb": [
+      "Festival Internacional de la Canción de Viña del Mar at the Quinta Vergara (22-27 February 2027)"
+    ],
+    "May": [
+      "Día de las Glorias Navales (21 May), naval parades for the Battle of Iquique"
+    ],
+    "Sep": [
+      "Fiestas Patrias (18-19 September) with fondas and cueca"
+    ],
+    "Oct": [
+      "Spring and the start of the cruise season"
+    ],
+    "Dec": [
+      "Año Nuevo en el Mar (31 December): one of the largest fireworks shows in South America over the bay"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates); Viña festival 2027 dates from Centropuerto",
+  "events_sources": [
+    "https://www.centropuerto.cl/guias/aeropuerto-a-valparaiso-y-vina-del-mar"
+  ],
+  "seasonality": {
+    "best_months": [
+      "Mar",
+      "Apr",
+      "Nov",
+      "Dec"
+    ],
+    "shoulder": [
+      "Jan",
+      "Feb",
+      "Oct",
+      "May"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Aug",
+        "why": "Cool, grey and wet winter; storms can close the ports and stairways get slippery"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Busy, pricey summer and wildfire season in the hills around Valparaíso and Viña del Mar"
+      },
+      {
+        "month": "31 December",
+        "why": "New Year fireworks bring huge crowds; lodging triples and buses sell out weeks ahead"
+      }
+    ],
+    "weather_summary": "Mild Mediterranean coast: cool mornings with sea fog, warm sunny summer afternoons, and cool rainy winters; the sea is cold all year."
+  },
+  "costs": {
+    "hostel_bed": [
+      12000,
+      22000
+    ],
+    "budget_hotel": [
+      35000,
+      65000
+    ],
+    "mid_hotel": [
+      65000,
+      120000
+    ],
+    "daily_budget": 40000,
+    "currency": "CLP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Valparaíso as of this research.",
+      "verification": "verified",
+      "source": "https://www.emol.com/noticias/Economia/2026/05/11/1199655/turismo-gobierno-kast-boric.html"
+    }
+  },
+  "safety": {
+    "overall": "Charming but rougher than Santiago: the State Department lists Valparaíso among Chilean cities with common street crime and carjackings. Stay on busy hills by day and ride at night.",
+    "pickpocket_hotspots": [
+      "Plaza Sotomayor and Barrio Puerto",
+      "Avenida Pedro Montt and the bus terminal",
+      "Ascensor queues and viewpoints",
+      "Crowds at New Year and the Viña festival",
+      "Restaurant terraces (phones on tables)"
+    ],
+    "scams": [
+      "Mustard or sticky-liquid distraction thefts",
+      "Unlicensed taxis at the bus terminal",
+      "Overpriced harbor boat rides without an agreed price"
+    ],
+    "areas_caution_night": [
+      "Empty stairways and lanes between hills after dark; take an app ride instead of walking down"
+    ],
+    "emergency": "133 (police); 131 (ambulance); 132 (fire). If strong shaking makes it hard to stand while you are in the plan or on the beach, walk uphill along the blue tsunami-evacuation signs.",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards in restaurants and hostels; carry coins and small notes for ascensores, micros, colectivos and market stalls. Registered hotels skip the 19% VAT when foreign tourists pay in US dollars.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type C/L, 220V",
+    "sim_esim": "Same as Santiago: prepaid Entel, Movistar, Claro or WOM SIM, or an eSIM that names Chile.",
+    "closures": "Museums close Mondays; some ascensores close for maintenance without much notice. Lunch is 1:30-3:30pm and dinner after 8:30pm.",
+    "lgbtq": "Relaxed and welcoming in the hills' cafe and bar scene; same-sex marriage legal since 2022.",
+    "accessibility": "Very hard for wheelchair users: steep hills, endless stairs and uneven paving; ascensores are the best way up but many have steps. The plan and Viña del Mar are flat."
+  },
+  "etiquette": [
+    "Ask before photographing people's homes and doorways in the residential hills",
+    "Do not add graffiti or tags: murals are artists' work and heritage damage can get foreigners expelled",
+    "Greet shopkeepers with 'hola' or 'buenas'",
+    "Locals call themselves 'porteños'; Valparaíso is 'Valpo'"
+  ],
+  "rules_and_fines_2026": [
+    "Drinking alcohol on streets, stairways and beaches is fined up to 1 UTM",
+    "Public cannabis use is an offence; see country rules",
+    "Damaging heritage sites can lead to expulsion for foreigners",
+    "Gran Valparaíso bus fares rose on 28 February 2026 (CLP 450 for most local services)"
+  ],
+  "whats_new_2026": [
+    "Gran Valparaíso micro fares rose on 28 February 2026; hill and express services now cost CLP 520-840",
+    "Several historic ascensores remain closed for repair; check which lines are running before you go"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "street-art",
+      "viewpoints",
+      "food",
+      "coast",
+      "nightlife"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jan",
+      "Feb",
+      "Dec"
+    ],
+    "notes": "Pairs with Santiago (under two hours by bus) and Viña del Mar; often a weekend from Santiago. Boost New Year's Eve fireworks and the late-February Viña festival; penalize winter storms. Steep hills: not for travelers with limited mobility."
+  },
+  "sources": [
+    {
+      "label": "Centropuerto: airport to Valparaíso and Viña del Mar",
+      "url": "https://www.centropuerto.cl/guias/aeropuerto-a-valparaiso-y-vina-del-mar",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Mostrador: Gran Valparaíso bus fares from 28 February 2026",
+      "url": "https://www.elmostrador.cl/datos-utiles/2026/03/01/valparaiso-suben-tarifas-del-transporte-publico-desde-el-28-de-febrero/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Emol: government drops tourism tax from the reactivation bill (May 2026)",
+      "url": "https://www.emol.com/noticias/Economia/2026/05/11/1199655/turismo-gobierno-kast-boric.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BCN Ley Chile: Law 19.925 on alcohol",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=220208",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Los Andes: Valparaíso food route, Bar Cinzano and J. Cruz (February 2026)",
+      "url": "https://www.losandes.com.ar/turismo/una-ruta-gastronomica-chile-poco-conocida-los-mejores-restaurantes-conocer-valparaiso-n5982197",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "CIPER (letter): ascensores in operation, October 2026",
+      "url": "https://www.ciperchile.cl/2026/10/19/el-teleferico-llega-la-tarifa-no/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information: Chile (updated July 2026)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Santiago-Valparaíso bus fare and journey time",
+      "Ascensor fares (resident and foreign-tourist rates) and which lines are running",
+      "Merval train fares and Tarjeta Valparaíso",
+      "Whether micros take contactless bank cards",
+      "La Sebastiana and Palacio Baburizza prices",
+      "Night-time caution areas in the hills and Barrio Puerto (not sourced; only general advice given)",
+      "Lodging bands and daily budget",
+      "Venue list",
+      "Event dates for 2027 (Viña festival dates from a transport site, not the organizer)"
+    ]
+  }
+}

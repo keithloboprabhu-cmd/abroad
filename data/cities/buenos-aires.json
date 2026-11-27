@@ -1,0 +1,662 @@
+{
+  "id": "buenos-aires",
+  "name": "Buenos Aires",
+  "country_code": "AR",
+  "region": "Latin America",
+  "lat": -34.6037,
+  "lng": -58.3816,
+  "timezone": "America/Argentina/Buenos_Aires",
+  "currency": "ARS",
+  "languages": [
+    "Spanish (Rioplatense)"
+  ],
+  "tagline": "Grand boulevards, late-night steak dinners, Sunday street markets and milongas where locals dance tango until 4am.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Universidad de Buenos Aires (UBA)",
+      "Universidad Torcuato Di Tella",
+      "Pontificia Universidad Católica Argentina (UCA)",
+      "Universidad de Belgrano",
+      "Universidad del Salvador",
+      "FLACSO Argentina",
+      "CIEE, IES Abroad, API and other program centers"
+    ],
+    "note": "The main US study-abroad city in South America, with semester programs in Spanish, Latin American studies, business and public health."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "EZE",
+        "name": "Ministro Pistarini (Ezeiza) International (most international flights)",
+        "km_to_center": 35
+      },
+      {
+        "iata": "AEP",
+        "name": "Aeroparque Jorge Newbery (domestic flights and some flights to Chile, Uruguay and Brazil)",
+        "km_to_center": 7
+      }
+    ],
+    "main_rail_stations": [
+      "Retiro (Mitre, Belgrano and San Martín commuter lines; Tigre via the Mitre line)",
+      "Constitución (Roca line to La Plata and the south)",
+      "Once (Sarmiento line west)"
+    ],
+    "intercity_bus": "Retiro bus terminal (Terminal de Ómnibus de Retiro) for all long-distance buses, including overnight services to Mendoza, Córdoba, Iguazú and Bariloche. Buquebus, Colonia Express and Seacat ferries to Colonia and Montevideo leave from Puerto Madero's Dársena Norte."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "EZE",
+      "mode": "bus",
+      "route": "Tienda León airport bus",
+      "to": "Tienda León Terminal Pellegrini (Carlos Pellegrini 971, near the Obelisco and Retiro)",
+      "minutes": 60,
+      "price": 16500,
+      "currency": "ARS",
+      "notes": "ARS 16,500 per person when bought online ('Promo Web'); ARS 20,000 list price at the counter. Pay by card, Mercado Pago, pesos or foreign currency. One 23 kg suitcase and a carry-on included. Tienda León also runs Ezeiza-Aeroparque (ARS 17,000 online) and 24-hour private remis cars. Prices seen on the operator's site on 2026-11-26; peso fares rise often.",
+      "verification": "verified",
+      "sources": [
+        "https://www.tiendaleon.com/",
+        "https://tiendaleon.com/preguntas-frecuentes/"
+      ]
+    },
+    {
+      "from_iata": "EZE",
+      "mode": "bus",
+      "route": "City bus line 8 (semi-rápido service)",
+      "to": "Plaza de Mayo, via San Telmo and the center",
+      "minutes": 75,
+      "price": null,
+      "currency": "ARS",
+      "notes": "The cheapest option: a little over an hour on the semi-rápido service, stopping outside Terminal C. Pay with a SUBE card or by tapping a debit or credit card. The fare depends on distance and was not confirmed; it is a small fraction of the Tienda León price. Slow in traffic and awkward with big luggage.",
+      "verification": "verified",
+      "source": "https://www.argentina.travel/novedades/como-llegar-desde-el-aeropuerto-de-ezeiza-al-centro-de-buenos-aires"
+    },
+    {
+      "from_iata": "EZE",
+      "mode": "taxi",
+      "route": "Taxi Ezeiza (official prepaid taxi) or a remis from the arrivals counters",
+      "to": "Any address in the city",
+      "minutes": 50,
+      "price": null,
+      "currency": "ARS",
+      "notes": "Pay a fixed fare at the Taxi Ezeiza stand in Terminal A or C before you get in (cash in pesos, dollars or euros, or card); open 24 hours. The fare depends on the destination and is quoted at the counter or online; not confirmed here. The drive takes 45 minutes to an hour, more in rain or rush hour. Uber and Cabify pick up at signed meeting points. Ignore touts in the arrivals hall.",
+      "verification": "verified",
+      "sources": [
+        "https://taxiezeizaoficial.com/",
+        "https://www.argentina.travel/novedades/como-llegar-desde-el-aeropuerto-de-ezeiza-al-centro-de-buenos-aires"
+      ]
+    },
+    {
+      "from_iata": "AEP",
+      "mode": "bus",
+      "route": "Tienda León airport bus",
+      "to": "Terminal Pellegrini (Carlos Pellegrini 971)",
+      "minutes": 30,
+      "price": 7500,
+      "currency": "ARS",
+      "notes": "ARS 7,500 online, ARS 9,000 list price. City buses (for example line 33 or 45) stop outside Aeroparque for a SUBE fare, and an Uber or taxi to Palermo or the center is short and cheap.",
+      "verification": "verified",
+      "source": "https://www.tiendaleon.com/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "Six Subte (metro) lines, the Premetro and a dense web of colectivo buses that run all night, plus commuter trains from Retiro, Constitución and Once. All use the SUBE card. Neighborhoods are walkable, but the city is huge: San Telmo to Palermo is about an hour on foot.",
+    "tickets": [
+      {
+        "name": "Subte single ride (registered SUBE, 1-20 rides a month)",
+        "price": 1887,
+        "currency": "ARS",
+        "notes": "From 1 November 2026 (up 3.9%). Unregistered SUBE cards pay much more: ARS 2,541.10 according to one report and ARS 2,624.03 according to another. Fares rise every month under a formula linked to inflation. Premetro ARS 660.45.",
+        "verification": "verified",
+        "sources": [
+          "https://www.canal26.com/economia/2026/11/01/desde-este-domingo-suben-los-boletos-de-colectivos-y-subtes-cuales-seran-las-nuevas-tarifas/",
+          "https://www.c5n.com/economia/aumenta-el-colectivo-cuanto-se-pagara-el-boleto-partir-este-1-noviembre-n253123"
+        ]
+      },
+      {
+        "name": "City bus (colectivo), City lines, 0-3 km (registered SUBE)",
+        "price": 956.38,
+        "currency": "ARS",
+        "notes": "From 1 November 2026: ARS 1,062.70 for 3-6 km, ARS 1,144.55 for 6-12 km and ARS 1,226.48 for 12-27 km; ARS 1,520.64 for the shortest ride on an unregistered card. Tell the driver your destination or the section before tapping on lines that still ask. National lines that cross into Buenos Aires province start at ARS 742.81.",
+        "verification": "verified",
+        "sources": [
+          "https://www.c5n.com/economia/aumenta-el-colectivo-cuanto-se-pagara-el-boleto-partir-este-1-noviembre-n253123",
+          "https://www.canal26.com/economia/2026/11/01/desde-este-domingo-suben-los-boletos-de-colectivos-y-subtes-cuales-seran-las-nuevas-tarifas/"
+        ]
+      },
+      {
+        "name": "Commuter train minimum fare (registered SUBE)",
+        "price": 480,
+        "currency": "ARS",
+        "notes": "Frozen minimum fare in November 2026; useful for the Mitre line to Tigre.",
+        "verification": "verified",
+        "source": "https://www.canal26.com/economia/2026/11/01/desde-este-domingo-suben-los-boletos-de-colectivos-y-subtes-cuales-seran-las-nuevas-tarifas/"
+      }
+    ],
+    "passes": [
+      "SUBE card, sold at Subte stations, kiosks and lottery shops; top up with cash at stations and kiosks or by app",
+      "Register the card to get the lower fare and the Red SUBE discount on connections made within two hours",
+      "Subte frequent-rider discounts after 20 rides in a month",
+      "No tourist day pass"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "BA Cómo Llego (city journey planner)",
+      "Mi SUBE / Carga SUBE",
+      "Google Maps",
+      "Moovit",
+      "Uber",
+      "Cabify",
+      "BA EcoBici"
+    ],
+    "rideshare": [
+      "Uber",
+      "Cabify",
+      "DiDi",
+      "Radio taxis (black and yellow)"
+    ],
+    "bikes_scooters": "Ecobici is the city's bike share, with stations across the center and Palermo and a large network of protected bike lanes; it is a pleasant way to cross Palermo's parks and Puerto Madero. Traffic is aggressive, so stick to the lanes.",
+    "night_transport": "The Subte closes around 11pm to midnight, but many colectivo lines run all night (less often after 1am). Uber, Cabify and radio taxis are the safest way home from Palermo or San Telmo in the small hours."
+  },
+  "neighborhoods": [
+    {
+      "name": "Palermo (Soho and Hollywood)",
+      "vibe": "Leafy streets, cafes, boutiques, bars and the big parks",
+      "stay_here_if": "You want nightlife, food and the student scene on your doorstep"
+    },
+    {
+      "name": "San Telmo",
+      "vibe": "Cobbled colonial streets, antiques, tango bars and the Sunday fair",
+      "stay_here_if": "You want old Buenos Aires character and cheap hostels"
+    },
+    {
+      "name": "Recoleta",
+      "vibe": "Elegant Parisian-style apartment blocks, museums and the famous cemetery",
+      "stay_here_if": "You want a safe, central base near UBA faculties"
+    },
+    {
+      "name": "Almagro and Villa Crespo",
+      "vibe": "Residential, cheaper, with milongas, outlet shops and good bars",
+      "stay_here_if": "You want a local neighborhood on Subte line B"
+    },
+    {
+      "name": "Belgrano",
+      "vibe": "Quiet, green and residential, with a small Chinatown",
+      "stay_here_if": "You are near a northern campus and want calm"
+    },
+    {
+      "name": "Microcentro / Monserrat",
+      "vibe": "Historic center around Plaza de Mayo; busy by day, empty at night",
+      "stay_here_if": "It is a short first visit and you want the cheapest central hotels"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Recoleta Cemetery",
+      "category": "history",
+      "why": "A city of marble mausoleums, including Eva Perón's family tomb",
+      "price_note": "Paid entry for foreign visitors since 2024, much higher than the rate for Argentines; card payment at the ticket office. Price not confirmed for late 2026.",
+      "booking": "none",
+      "student_tip": "Join a free tip-based walking tour to find the best stories, and go early before the heat"
+    },
+    {
+      "name": "Teatro Colón",
+      "category": "culture",
+      "why": "One of the world's great opera houses, with near-perfect acoustics",
+      "price_note": "Guided tours run daily with a higher price for foreigners than residents; cheap standing and upper-gallery seats for some performances",
+      "booking": "recommended",
+      "student_tip": "Book a tour a few days ahead in high season and look for last-minute gallery tickets"
+    },
+    {
+      "name": "Plaza de Mayo & Casa Rosada",
+      "category": "landmark",
+      "why": "The political heart of Argentina, the pink presidential palace and the Cabildo",
+      "price_note": "Free; Casa Rosada guided visits are free on weekends but must be booked online in advance with your passport",
+      "booking": "recommended",
+      "student_tip": "Thursday afternoons the Mothers of Plaza de Mayo still walk around the square"
+    },
+    {
+      "name": "San Telmo Sunday fair (Feria de San Telmo)",
+      "category": "culture",
+      "why": "Antiques, crafts, street tango and buskers along Calle Defensa every Sunday",
+      "price_note": "Free; Sundays from late morning to dusk",
+      "booking": "none",
+      "student_tip": "Keep your phone in a front pocket; the crowd is dense and pickpockets work the fair"
+    },
+    {
+      "name": "La Boca: Caminito & La Bombonera",
+      "category": "neighborhood",
+      "why": "Painted tin houses and Boca Juniors' legendary stadium and museum",
+      "price_note": "Caminito free; stadium museum and tour paid; match tickets are hard to get for visitors and mostly go through members or agencies",
+      "booking": "recommended",
+      "student_tip": "Visit by day, stay on Caminito and the stadium blocks, and take an app ride there and back"
+    },
+    {
+      "name": "MALBA (Museo de Arte Latinoamericano)",
+      "category": "museum",
+      "why": "Frida Kahlo, Diego Rivera, Xul Solar and modern Latin American art",
+      "price_note": "Paid; reduced price for students with ID and one discounted weekday; closed Tuesdays",
+      "booking": "none"
+    },
+    {
+      "name": "Museo Nacional de Bellas Artes",
+      "category": "museum",
+      "why": "Argentina's biggest art collection, from Goya to Argentine modernists",
+      "price_note": "Free; closed Mondays",
+      "booking": "none"
+    },
+    {
+      "name": "Palermo parks (Bosques de Palermo, El Rosedal, Japanese Garden)",
+      "category": "outdoors",
+      "why": "Lakes, rose gardens and weekend picnics; the city's green lung",
+      "price_note": "Parks and the rose garden free; the Japanese Garden charges entry, more for foreigners",
+      "booking": "none"
+    },
+    {
+      "name": "El Ateneo Grand Splendid",
+      "category": "unique",
+      "why": "A 1919 theater turned bookshop, with a cafe on the old stage",
+      "price_note": "Free to browse",
+      "booking": "none"
+    },
+    {
+      "name": "Reserva Ecológica Costanera Sur",
+      "category": "outdoors",
+      "why": "Wild wetland trails and river views right behind the Puerto Madero towers",
+      "price_note": "Free; closed Mondays",
+      "booking": "none",
+      "student_tip": "Rent a bike or join the free guided walks; finish at the choripán stands on the Costanera"
+    }
+  ],
+  "free_and_cheap": [
+    "Free tip-based walking tours of the center, Recoleta and San Telmo",
+    "Museo Nacional de Bellas Artes and many city museums for free",
+    "San Telmo Sunday fair and street tango on Plaza Dorrego",
+    "Palermo parks and El Rosedal",
+    "Reserva Ecológica Costanera Sur",
+    "Free outdoor milongas at La Glorieta in Barrancas de Belgrano on weekend evenings",
+    "Floralis Genérica, the giant steel flower in Recoleta"
+  ],
+  "student_discounts": [
+    "Reduced student tickets at MALBA and other private museums with ID",
+    "Argentine transit and many cultural discounts need a local student card; exchange students should ask their host university",
+    "Free or pay-what-you-can tango classes before many milongas"
+  ],
+  "hidden_gems": [
+    "Palacio Barolo, a Dante-inspired office tower with a lighthouse (guided tours)",
+    "Usina del Arte in La Boca, free concerts in a converted power station",
+    "Barrio Chino in Belgrano for cheap dumplings",
+    "Mercado de San Telmo, a 19th-century iron market hall with food stalls",
+    "Café Tortoni and the city's protected 'bares notables' (historic cafes)",
+    "Tigre delta by commuter train and river launch"
+  ],
+  "day_trips": [
+    {
+      "name": "Tigre and the Paraná Delta",
+      "minutes": 60,
+      "mode": "Mitre line train from Retiro, then river boats",
+      "why": "Islands, river launches, rowing clubs and the Puerto de Frutos market"
+    },
+    {
+      "name": "Colonia del Sacramento (Uruguay)",
+      "minutes": 75,
+      "mode": "fast ferry from Puerto Madero (bring your passport)",
+      "why": "A cobbled UNESCO-listed Portuguese colonial town across the river"
+    },
+    {
+      "name": "La Plata",
+      "minutes": 70,
+      "mode": "Roca line train from Constitución or bus",
+      "why": "Planned city with a huge neo-Gothic cathedral and a natural history museum"
+    },
+    {
+      "name": "San Antonio de Areco",
+      "minutes": 120,
+      "mode": "bus from Retiro",
+      "why": "Gaucho town with estancias, silversmiths and a big tradition festival in November"
+    },
+    {
+      "name": "Montevideo (Uruguay)",
+      "minutes": 140,
+      "mode": "direct ferry or ferry plus bus via Colonia",
+      "why": "Uruguay's relaxed capital with a long riverfront promenade; better as an overnight"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "mendoza",
+    "santiago",
+    "valparaiso",
+    "rio-de-janeiro",
+    "sao-paulo",
+    "lima",
+    "cusco"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Asado and bife de chorizo at a parrilla",
+      "Choripán from a street grill",
+      "Empanadas (each province claims the best)",
+      "Milanesa napolitana",
+      "Fugazzeta and pizza by the slice at a classic pizzeria",
+      "Medialunas with coffee in a historic cafe",
+      "Dulce de leche, alfajores and helado (Italian-style ice cream)",
+      "Malbec and Fernet con Coca"
+    ],
+    "cheap_eats": [
+      "Menú ejecutivo weekday lunch set menus in the center",
+      "Choripán and bondiola sandwiches at the Costanera Sur stands",
+      "Pizza by the slice on Avenida Corrientes",
+      "Empanadas to go from any rotisería",
+      "Barrio Chino in Belgrano"
+    ],
+    "coffee": [
+      "Café Tortoni (since 1858, on Avenida de Mayo)",
+      "Las Violetas (a 'café notable' founded in 1884, Almagro)",
+      "Specialty coffee bars across Palermo"
+    ],
+    "markets": [
+      "Mercado de San Telmo",
+      "Feria de San Telmo (Sundays)",
+      "Mercado de Belgrano",
+      "Feria de Mataderos (gaucho fair, Sundays in season)"
+    ],
+    "typical_prices": {
+      "coffee": 3000,
+      "beer": 4500,
+      "cheap_meal": 12000,
+      "sit_down_meal": 30000,
+      "currency": "ARS",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Palermo Soho and Palermo Hollywood",
+        "vibe": "Cocktail bars, craft beer, rooftops and clubs; the student default"
+      },
+      {
+        "name": "San Telmo",
+        "vibe": "Old bars, tango, cheap beer and live music"
+      },
+      {
+        "name": "Almagro and Villa Crespo",
+        "vibe": "Milongas, local bars and the alternative scene"
+      },
+      {
+        "name": "Costanera Norte",
+        "vibe": "Big riverside clubs that open very late"
+      },
+      {
+        "name": "Recoleta (Plaza Francia / Junín)",
+        "vibe": "Pubs and restaurants near the cemetery"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Niceto Club",
+        "type": "live music club",
+        "note": "Palermo Hollywood venue with more than 25 years of concerts and club nights, plus the smaller Humboldt room; shows listed through late November 2026"
+      },
+      {
+        "name": "La Viruta Tango Club",
+        "type": "milonga",
+        "note": "Basement tango club in Palermo (Armenia 1366), about 30 years old, with classes for all levels before the dancing; busiest on Fridays"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; milonga nights change, so check a daily listing such as Hoy Milonga.",
+    "typical_hours": "Dinner from 9:30pm, bars fill after midnight, clubs ('boliches') get going around 2am and close at 6-7am. Milongas run from about 10pm to 4am; afternoon milongas exist for beginners.",
+    "dress_code_note": "Casual in bars; clubs prefer smart-casual and may refuse sportswear or flip-flops. At milongas dress neatly and wear shoes that turn on a wooden floor; traditional milongas expect dressier clothes.",
+    "student_nights": "Hostels and promoters run pub crawls and free-entry-before-1am lists. Tango etiquette: sit at the tables and invite or accept with the cabeceo (eye contact and a nod), not by walking up; dance a full tanda of three or four songs and leave the floor at the cortina (the non-tango music break); follow the ronda counter-clockwise and never cut across the dance floor. Beginners should take the class before the milonga and dance at the edge."
+  },
+  "cannabis": {
+    "status": "illegal; private small-amount use not punished",
+    "summary": "See country rules. Smoking in parks, streets or at clubs and concerts is the most common way visitors get in trouble.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in the street is common at night in Palermo, but shops and kiosks in the city may not sell alcohol late at night, and police can fine or move on groups drinking in public. Drink-driving rules are strict.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Summer heat; many locals leave for the coast and the city is quieter"
+    ],
+    "Feb": [
+      "Carnival murgas (street bands) in neighborhood squares"
+    ],
+    "Mar": [
+      "Lollapalooza Argentina (March)",
+      "Day of Memory (24 March), huge march to Plaza de Mayo"
+    ],
+    "Apr": [
+      "BAFICI independent film festival"
+    ],
+    "May": [
+      "Feria del Libro, one of the world's biggest book fairs (late April to May)",
+      "Revolución de Mayo holiday (25 May)"
+    ],
+    "Aug": [
+      "Tango BA Festival y Mundial, the world tango championship (August)"
+    ],
+    "Sep": [
+      "arteBA contemporary art fair (around September)"
+    ],
+    "Oct": [
+      "Spring weekends in the parks"
+    ],
+    "Nov": [
+      "Marcha del Orgullo (Pride), early November",
+      "Noche de los Museos, one night with museums open free until late",
+      "Día de la Tradición gaucho festivities (around 10 November)"
+    ],
+    "Dec": [
+      "Christmas and New Year with fireworks; Argentines celebrate at midnight on the 24th and 31st"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Mar",
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "May",
+      "Sep",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jan-Feb",
+        "why": "Hot and humid, often above 30°C, with sudden thunderstorms; many locals and some restaurants leave for the coast"
+      },
+      {
+        "month": "Jun-Aug",
+        "why": "Cool, damp winter (around 5-15°C); fine for museums and tango, but pack a coat"
+      }
+    ],
+    "weather_summary": "Humid subtropical: seasons are the reverse of the US, with hot, sticky summers (December to February), mild springs and autumns and cool, damp winters without snow."
+  },
+  "costs": {
+    "hostel_bed": [
+      15000,
+      35000
+    ],
+    "budget_hotel": [
+      50000,
+      100000
+    ],
+    "mid_hotel": [
+      100000,
+      180000
+    ],
+    "daily_budget": 60000,
+    "currency": "ARS",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "USD 1.50 per person per night (foreign guests over 12).",
+      "verification": "verified",
+      "source": "https://turismo.buenosaires.gob.ar/es/article/derecho-de-uso-urbano"
+    }
+  },
+  "safety": {
+    "overall": "Mostly safe for alert visitors, but phone snatching, pickpocketing and occasional muggings are common; Argentina is at US State Department Level 1.",
+    "pickpocket_hotspots": [
+      "Calle Florida and the Microcentro",
+      "San Telmo, especially the Sunday fair",
+      "La Boca outside the Caminito blocks",
+      "Retiro bus and train stations",
+      "Crowded Subte cars and colectivos",
+      "Cafe and restaurant terraces (phones on tables, bags on chair backs)"
+    ],
+    "scams": [
+      "Mustard or a 'bird dropping' sprayed on your clothes while a helper robs you",
+      "Taxi drivers switching your good notes for counterfeits",
+      "A 'handler' at the airport takes payment and the driver demands more at the end",
+      "Street money changers ('arbolitos') on Calle Florida passing fake notes",
+      "Drinks spiked by strangers in bars or on dating-app dates, followed by robbery"
+    ],
+    "areas_caution_night": [
+      "La Boca after dark (violent robberies reported by day and night; stay on the main tourist streets and use a taxi or app)",
+      "San Telmo, Retiro and the Florida Street area, which the State Department says see higher crime",
+      "Villas (informal settlements), including the one beside Retiro station"
+    ],
+    "emergency": "911 (police); 107 (ambulance); 100 (fire)",
+    "verification": "verified",
+    "source": "https://cadataapi.state.gov/api/CountryTravelInformation"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and phone payments work in most places, and foreign cards now get close to the market rate; carry some pesos for kiosks, small cafes, fairs and tips. ATM fees for foreign cards are high, so withdraw larger amounts less often. Some hotels and tours quote in US dollars.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type I/C, 220V",
+    "sim_esim": "Prepaid Personal, Claro or Movistar SIMs with a passport, or an eSIM that names Argentina.",
+    "closures": "Many museums close Mondays (MALBA closes Tuesdays). Shops often open 10am-8pm and stay open late; restaurants do not serve dinner before about 8pm. Banks open weekday mornings only. Frequent protests can close streets around Plaza de Mayo and Congress.",
+    "lgbtq": "One of Latin America's most open cities; same-sex marriage since 2010, a big gay scene in Palermo and San Telmo, queer milongas and a huge Pride march in November.",
+    "accessibility": "Newer Subte stations have lifts, but many older ones do not; sidewalks are often broken by tree roots. Many colectivos are low-floor."
+  },
+  "etiquette": [
+    "Greet friends and even new acquaintances with a single kiss on the right cheek, men included",
+    "Dinner starts at 9 or 10pm; arriving at a party on time is early",
+    "Sharing mate is a ritual: the cebador refills and passes it, and saying 'gracias' means you are done",
+    "Avoid comparing Argentina to its neighbors or bringing up the Falklands (Malvinas) casually",
+    "At milongas, use the cabeceo and do not cross the dance floor"
+  ],
+  "rules_and_fines_2026": [
+    "Foreign guests over 12 pay the city's USD 1.50 per night accommodation charge (Derecho de Uso Urbano), itemised on the hotel bill",
+    "Unregistered SUBE cards pay roughly 40% more than registered ones on the Subte and city buses",
+    "Recoleta Cemetery charges foreign visitors a separate, higher entry price",
+    "Health insurance is required for foreigners under DNU 366/2025, and non-residents may be charged at national public hospitals (emergencies excepted)",
+    "Cannabis use in public can lead to arrest; see country rules"
+  ],
+  "whats_new_2026": [
+    "Subte and City bus fares rose 3.9% on 1 November 2026 (Subte ARS 1,887 with registered SUBE); fares move every month",
+    "The gap between the official and informal dollar narrowed to about 1-3% by September 2026, ending the advantage of changing cash on the street",
+    "Tienda León sells cheaper web fares on its airport buses (Ezeiza to the center ARS 16,500 online)"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "food",
+      "nightlife",
+      "culture",
+      "tango",
+      "architecture",
+      "study-abroad-hub"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "notes": "The main South American study-abroad base; pair with Colonia or Tigre day trips and flights to Mendoza, Iguazú or Patagonia. Boost the August tango championship and November (Pride, Noche de los Museos); penalize January-February heat. Peso prices change monthly; budget in dollars."
+  },
+  "sources": [
+    {
+      "label": "Tienda León: airport bus fares",
+      "url": "https://www.tiendaleon.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Tienda León: FAQ, payment and terminal address",
+      "url": "https://tiendaleon.com/preguntas-frecuentes/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Argentina Travel (national tourism board): Ezeiza to the center (September 2026)",
+      "url": "https://www.argentina.travel/novedades/como-llegar-desde-el-aeropuerto-de-ezeiza-al-centro-de-buenos-aires",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Taxi Ezeiza: official prepaid airport taxi",
+      "url": "https://taxiezeizaoficial.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Canal 26: transport fares from 1 November 2026",
+      "url": "https://www.canal26.com/economia/2026/11/01/desde-este-domingo-suben-los-boletos-de-colectivos-y-subtes-cuales-seran-las-nuevas-tarifas/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "C5N: Subte and City bus fares from 1 November 2026",
+      "url": "https://www.c5n.com/economia/aumenta-el-colectivo-cuanto-se-pagara-el-boleto-partir-este-1-noviembre-n253123",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Buenos Aires tourism board: Derecho de Uso Urbano (accommodation charge)",
+      "url": "https://turismo.buenosaires.gob.ar/es/article/derecho-de-uso-urbano",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information: Argentina (updated July 2026)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rio Times: official, MEP and blue dollar converge (September 2026)",
+      "url": "https://www.riotimesonline.com/argentina-blue-dollar-convergence-expats-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Niceto Club: venue and November 2026 agenda",
+      "url": "https://www.nicetoclub.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Time Out Buenos Aires: best milongas, La Viruta (December 2025)",
+      "url": "https://www.timeout.com/buenos-aires/the-best-milongas-to-enjoy-tango-in-buenos-aires-la-milonga-de-lucy-yira-yira-la-viruta",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Las Violetas: historic cafe",
+      "url": "https://www.lasvioletas.com/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Line 8 bus fare from Ezeiza (distance-based, not confirmed)",
+      "Taxi Ezeiza fixed fare to the center",
+      "Subte unregistered-card fare (ARS 2,541.10 vs ARS 2,624.03 between press reports)",
+      "Monthly Subte and bus fare changes after November 2026",
+      "Recoleta Cemetery foreigner entry price",
+      "Teatro Colón tour, MALBA and Japanese Garden prices",
+      "Casa Rosada weekend visit booking rules",
+      "City late-night alcohol sales rules and street-drinking enforcement",
+      "Whether foreigners can register a SUBE card with a passport",
+      "Lodging bands and daily budget (peso prices move monthly)",
+      "Venue list and milonga nights",
+      "Event dates for 2027"
+    ]
+  }
+}

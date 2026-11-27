@@ -1,0 +1,588 @@
+{
+  "id": "santiago",
+  "name": "Santiago",
+  "country_code": "CL",
+  "region": "Latin America",
+  "lat": -33.4489,
+  "lng": -70.6693,
+  "timezone": "America/Santiago",
+  "currency": "CLP",
+  "languages": [
+    "Spanish (Chilean)"
+  ],
+  "tagline": "A modern, efficient capital under the snowy Andes, with hilltop parks, Neruda's houses, wine valleys and the Pacific coast within two hours.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Pontificia Universidad Católica de Chile",
+      "Universidad de Chile",
+      "Universidad Diego Portales",
+      "Universidad Adolfo Ibáñez",
+      "Universidad Alberto Hurtado",
+      "CIEE, IES Abroad, SIT and other program centers"
+    ],
+    "note": "Chile's top universities make Santiago a steady US semester destination, often combined with Valparaíso or field trips to the Atacama and Patagonia."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SCL",
+        "name": "Arturo Merino Benítez International (Pudahuel); international flights use Terminal 2, domestic Terminal 1",
+        "km_to_center": 17
+      }
+    ],
+    "main_rail_stations": [
+      "Estación Central (EFE trains south to Rancagua, Talca and Chillán, and the Tren Nos commuter line)"
+    ],
+    "intercity_bus": "Terminal Alameda (Turbus and Pullman) and Terminal Sur (Santiago terminal) next to Metro Universidad de Santiago on the Alameda, for Valparaíso, Viña del Mar, the south and international buses over the Andes to Mendoza; Terminal San Borja and Pajaritos for some coastal routes."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SCL",
+      "mode": "bus",
+      "route": "Centropuerto, the official airport bus (T1 and T2) along the Alameda",
+      "to": "Pajaritos (about 16 min), USACH/Terminal Alameda (about 34 min), Estación Central and Metro República (about 48 min), all on Metro Line 1",
+      "minutes": 48,
+      "price": 2500,
+      "currency": "CLP",
+      "notes": "CLP 2,500 one way to any stop, CLP 4,300 return (open ticket valid 90 days). Buy online or pay on board by bank card. Every 10 minutes by day from about 6am to 11:35pm, plus a few overnight departures (00:35, 01:05, 02:05, 03:05, 04:05, 05:20; confirm when booking). Add 15-20 minutes at rush hour. Turbus also runs an airport bus to its Alameda terminal (fare not confirmed). There is no Metro to the airport.",
+      "verification": "verified",
+      "sources": [
+        "https://www.centropuerto.cl/guias/bus-aeropuerto-santiago-horarios-y-precios",
+        "https://www.centropuerto.cl/"
+      ]
+    },
+    {
+      "from_iata": "SCL",
+      "mode": "taxi",
+      "route": "Official taxi or shared-van counters inside arrivals, or Uber/Cabify/DiDi",
+      "to": "Any address (Providencia, Lastarria, Bellavista)",
+      "minutes": 30,
+      "price": null,
+      "currency": "CLP",
+      "notes": "Book only at the official counters inside the terminal or through an app; the State Department warns against unauthorized drivers and touts outside airports, which have led to theft. Fixed counter fares were not confirmed.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "A large, clean Metro (seven lines) and the Red bus network, integrated on the bip! card, plus the Tren Nos commuter line. Metro fares change by time of day. The central barrios (Centro, Lastarria, Bellavista, Providencia) are walkable, but the city is spread out.",
+    "tickets": [
+      {
+        "name": "Metro single, peak hours",
+        "price": 895,
+        "currency": "CLP",
+        "notes": "From 22 February 2026: CLP 895 peak, CLP 815 'valle' (off-peak) and CLP 735 'bajo' (early morning and late evening). Pay with bip!, a QR app, or since 13 February 2026 by tapping a contactless Visa or Mastercard card or phone at the gate, at the same adult fare. Card payment does not yet work on Red buses and does not link a Metro ride to a bus transfer.",
+        "verification": "verified",
+        "sources": [
+          "https://www.encancha.cl/enlahora/movilidad/2026/02/20/confirman-alza-de-25-en-el-transporte-publico-de-santiago-estas-seran-las-nuevas-tarifas-a-contar-de-este-domingo/",
+          "https://eldesconcierto.cl/2026/02/13/comenzo-el-pago-con-tarjeta-bancaria-en-el-metro-cuales-son-todas-las-dudas-y-limites-del-sistema"
+        ]
+      },
+      {
+        "name": "Red bus single",
+        "price": 795,
+        "currency": "CLP",
+        "notes": "Flat adult fare from 22 February 2026. Buses take only bip! or the QR app, not cash. Bus-Metro transfers within the time window on one bip! card pay only the difference.",
+        "verification": "verified",
+        "source": "https://www.encancha.cl/enlahora/movilidad/2026/02/20/confirman-alza-de-25-en-el-transporte-publico-de-santiago-estas-seran-las-nuevas-tarifas-a-contar-de-este-domingo/"
+      }
+    ],
+    "passes": [
+      "bip! card, bought at Metro ticket offices and topped up at stations and shops; needed for Red buses",
+      "QR payment app with a monthly maximum: after the cap (CLP 42,000 from March 2026) further rides are free within the month",
+      "Contactless bank cards on Metro and Tren Nos only (adult fare, no monthly cap)",
+      "TNE student fares only for students enrolled in Chilean institutions"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Red Movilidad (planner and bus arrivals)",
+      "Metro de Santiago",
+      "Moovit",
+      "Google Maps",
+      "Uber",
+      "Cabify"
+    ],
+    "rideshare": [
+      "Uber",
+      "Cabify",
+      "DiDi",
+      "inDrive",
+      "Licensed taxis (black with yellow roofs)"
+    ],
+    "bikes_scooters": "Bike lanes are growing, especially in Providencia and Santiago Centro, and the Mapocho river path is pleasant. Bike-share and e-scooter apps operate in the eastern districts. Sunday mornings some avenues close to cars for cyclists.",
+    "night_transport": "The Metro runs until about 11pm (shorter on Sundays). Some Red bus routes run all night, but most students use Uber, Cabify or DiDi after midnight."
+  },
+  "neighborhoods": [
+    {
+      "name": "Barrio Lastarria / Bellas Artes",
+      "vibe": "Cafes, theaters, museums and hostels below Cerro Santa Lucía",
+      "stay_here_if": "You want central, walkable and cultural"
+    },
+    {
+      "name": "Bellavista",
+      "vibe": "Bars, street art, Neruda's house and the climb to Cerro San Cristóbal",
+      "stay_here_if": "You want nightlife on your doorstep"
+    },
+    {
+      "name": "Providencia",
+      "vibe": "Safe, leafy and well connected, with restaurants and bars on Metro Line 1",
+      "stay_here_if": "You want an easy, comfortable base"
+    },
+    {
+      "name": "Barrio Italia / Ñuñoa",
+      "vibe": "Design shops, cafes and a young residential crowd",
+      "stay_here_if": "You are on a longer stay near Universidad Católica or U. de Chile campuses"
+    },
+    {
+      "name": "Barrio Brasil / Yungay",
+      "vibe": "Old mansions, cheap hostels and bohemian bars west of the center",
+      "stay_here_if": "You want the cheapest beds and do not mind a grittier area"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Cerro San Cristóbal (Parque Metropolitano)",
+      "category": "viewpoint",
+      "why": "The hilltop Virgin statue and the best view of the city and the Andes, reached by funicular or cable car",
+      "price_note": "Park free on foot; funicular and cable car paid",
+      "booking": "none",
+      "student_tip": "Walk up from Bellavista early in the morning, ride down, and go on a clear day after rain"
+    },
+    {
+      "name": "Cerro Santa Lucía",
+      "category": "viewpoint",
+      "why": "A small castle-topped hill in the center where the city was founded",
+      "price_note": "Free; visitors register with ID at the gate",
+      "booking": "none"
+    },
+    {
+      "name": "Palacio de La Moneda",
+      "category": "landmark",
+      "why": "The presidential palace bombed in the 1973 coup, with a cultural center underneath",
+      "price_note": "Courtyards and guided visits free with advance online booking; changing of the guard on alternate days",
+      "booking": "required"
+    },
+    {
+      "name": "Museo de la Memoria y los Derechos Humanos",
+      "category": "museum",
+      "why": "A powerful museum on the 1973-1990 dictatorship",
+      "price_note": "Free; closed Mondays",
+      "booking": "none"
+    },
+    {
+      "name": "Museo Chileno de Arte Precolombino",
+      "category": "museum",
+      "why": "Superb pre-Columbian art from across the Americas",
+      "price_note": "Paid, with reduced student tickets",
+      "booking": "none"
+    },
+    {
+      "name": "La Chascona",
+      "category": "museum",
+      "why": "Pablo Neruda's quirky Bellavista house",
+      "price_note": "Paid audio-guided visits; closed Mondays",
+      "booking": "recommended"
+    },
+    {
+      "name": "Mercado Central & La Vega Central",
+      "category": "food",
+      "why": "Seafood lunch in the iron market hall, then the vast, cheap produce market across the river",
+      "price_note": "Free to browse; eat in La Vega's cocinerías rather than the touts' restaurants",
+      "booking": "none",
+      "student_tip": "Keep phones and bags close; the State Department lists both areas for pickpocketing"
+    },
+    {
+      "name": "Museo Nacional de Bellas Artes & MAC",
+      "category": "museum",
+      "why": "Chilean art in a Beaux-Arts palace in Parque Forestal",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Sky Costanera",
+      "category": "viewpoint",
+      "why": "Observation deck at the top of South America's tallest building",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Maipo Valley wineries",
+      "category": "experience",
+      "why": "Historic wineries such as Concha y Toro and Santa Rita on the city's southern edge",
+      "price_note": "Paid tours and tastings; book ahead",
+      "booking": "required",
+      "student_tip": "Reach Concha y Toro by Metro Line 4 to Las Mercedes plus a short taxi"
+    }
+  ],
+  "free_and_cheap": [
+    "Hiking up Cerro San Cristóbal or Cerro Santa Lucía",
+    "Museo de la Memoria, Bellas Artes and the GAM cultural center for free",
+    "Free tip-based walking tours of the center and Bellavista",
+    "Parque Forestal and the Mapocho riverside",
+    "Street art in Bellavista and Barrio Yungay",
+    "Completo hot dogs and sopaipillas from street carts"
+  ],
+  "student_discounts": [
+    "Reduced student tickets at private museums with ID",
+    "Transit student fares (TNE) only for students enrolled in Chilean institutions",
+    "University cafeterias for cheap set lunches"
+  ],
+  "hidden_gems": [
+    "Barrio Yungay's old mansions and Plaza Yungay",
+    "Cementerio General, with the tombs of presidents and Víctor Jara",
+    "Persa Bío Bío weekend flea market (watch your bag)",
+    "Cajón del Maipo's turquoise Embalse El Yeso reservoir",
+    "Pueblito Los Dominicos craft village",
+    "Parque Bicentenario's flamingos in Vitacura"
+  ],
+  "day_trips": [
+    {
+      "name": "Valparaíso and Viña del Mar",
+      "minutes": 105,
+      "mode": "bus from Terminal Alameda or Pajaritos",
+      "why": "Painted hills and funiculars next to beach resorts"
+    },
+    {
+      "name": "Cajón del Maipo and Embalse El Yeso",
+      "minutes": 90,
+      "mode": "tour or bus to San José de Maipo",
+      "why": "Andes canyon with hiking, hot springs and a turquoise reservoir"
+    },
+    {
+      "name": "Casablanca Valley wineries",
+      "minutes": 60,
+      "mode": "tour or car on the Valparaíso road",
+      "why": "Cool-climate Sauvignon Blanc and Pinot Noir"
+    },
+    {
+      "name": "Valle Nevado and Farellones",
+      "minutes": 90,
+      "mode": "ski shuttle or tour",
+      "why": "Skiing June to September and mountain views in summer"
+    },
+    {
+      "name": "Isla Negra",
+      "minutes": 120,
+      "mode": "bus from Terminal Alameda",
+      "why": "Neruda's favorite house, full of ship figureheads, on the Pacific"
+    },
+    {
+      "name": "Pomaire",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "Pottery village famous for giant empanadas"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "valparaiso",
+    "mendoza",
+    "buenos-aires",
+    "lima",
+    "cusco",
+    "rio-de-janeiro"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Completo italiano (hot dog with avocado, tomato and mayonnaise)",
+      "Empanada de pino (beef, onion, egg, olive)",
+      "Pastel de choclo (corn pie, summer)",
+      "Chorrillana (fries piled with steak, onion and egg) to share",
+      "Caldillo de congrio and fresh seafood at Mercado Central",
+      "Pisco sour and a terremoto (pipeño wine with pineapple ice cream)",
+      "Mote con huesillo (summer drink of peach and wheat)"
+    ],
+    "cheap_eats": [
+      "Menú del día set lunches in the center and Providencia",
+      "La Vega Central's cocinerías",
+      "Fuente de soda diners for sandwiches like the chacarero and barros luco",
+      "Completos from Dominó and street carts"
+    ],
+    "coffee": [
+      "Specialty cafes in Lastarria and Barrio Italia",
+      "Classic 'café con piernas' stand-up coffee bars in the center (for the curious)"
+    ],
+    "markets": [
+      "Mercado Central",
+      "La Vega Central",
+      "Persa Bío Bío (weekends)",
+      "Weekly street ferias in each neighborhood"
+    ],
+    "typical_prices": {
+      "coffee": 2800,
+      "beer": 4000,
+      "cheap_meal": 8000,
+      "sit_down_meal": 20000,
+      "currency": "CLP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Bellavista (Pío Nono and Constitución)",
+        "vibe": "Cheap student bars, clubs and the LGBTQ+ scene"
+      },
+      {
+        "name": "Lastarria",
+        "vibe": "Wine bars and cocktail terraces"
+      },
+      {
+        "name": "Providencia (Manuel Montt, Suecia)",
+        "vibe": "Pubs and bars for an older student crowd"
+      },
+      {
+        "name": "Barrio Italia",
+        "vibe": "Laid-back bars and craft beer"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Blondie",
+        "type": "club and concert venue",
+        "note": "Multi-room club on the Alameda in central Santiago, running since the late 1980s, with indie, Britpop and 80s nights and live bands; concerts listed into late 2026"
+      },
+      {
+        "name": "Club de Jazz de Santiago",
+        "type": "jazz club",
+        "note": "Long-running jazz club (founded in 1943, background knowledge) in La Reina near Metro Plaza Egaña; co-organized a July 2026 concert series"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Dinner from 9pm, bars busy from 11pm, clubs from about 1am to 4-5am.",
+    "dress_code_note": "Casual in Bellavista; clubs in the east (Vitacura, Las Condes) are dressier and may refuse sportswear.",
+    "student_nights": "Bellavista bars run cheap pitchers ('schops') and promos midweek; hostels organize pub crawls. Keep bags in your lap and phones off tables; the State Department reports drink-spiking robberies."
+  },
+  "cannabis": {
+    "status": "private use not punished; public use an offence; sale illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in streets, plazas and parks is banned and fined up to 1 UTM under the national alcohol law, and Carabineros do enforce it in Bellavista and the parks.",
+    "verification": "verified",
+    "source": "https://www.bcn.cl/leychile/navegar?idNorma=220208"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Santiago a Mil international theater festival (January)"
+    ],
+    "Mar": [
+      "Lollapalooza Chile (March)",
+      "University term begins"
+    ],
+    "May": [
+      "Día del Patrimonio, with free entry to palaces and private buildings (late May)"
+    ],
+    "Jun": [
+      "Ski season opens in the nearby Andes (June to September)",
+      "We Tripantu, the Mapuche new year (around 24 June)"
+    ],
+    "Sep": [
+      "Fiestas Patrias (18-19 September): fondas, cueca dancing, empanadas and chicha for days"
+    ],
+    "Nov": [
+      "Santiago Pride march and spring festivals"
+    ],
+    "Dec": [
+      "Christmas and New Year; many head to Valparaíso for its fireworks"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Mar",
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Sep",
+      "Dec",
+      "May"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jan-Feb",
+        "why": "Hot, dry summer (often 30°C+), and many locals leave the city; central Chile's wildfire season"
+      },
+      {
+        "month": "Jun-Aug",
+        "why": "Cold mornings and the worst smog of the year; great for skiing, poor for city views"
+      },
+      {
+        "month": "18 September",
+        "why": "Fiestas Patrias: fun, but buses and flights sell out and many businesses close for several days"
+      }
+    ],
+    "weather_summary": "Mediterranean climate: hot, dry summers, mild springs and autumns, and cool winters with occasional rain and frequent smog; the Andes are snow-capped most of the year."
+  },
+  "costs": {
+    "hostel_bed": [
+      12000,
+      25000
+    ],
+    "budget_hotel": [
+      40000,
+      75000
+    ],
+    "mid_hotel": [
+      75000,
+      140000
+    ],
+    "daily_budget": 45000,
+    "currency": "CLP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Santiago as of this research.",
+      "verification": "verified",
+      "source": "https://www.emol.com/noticias/Economia/2026/05/11/1199655/turismo-gobierno-kast-boric.html"
+    }
+  },
+  "safety": {
+    "overall": "Safer than most big Latin American cities for visitors, but phone snatching, pickpocketing and some muggings are common; Chile is at US State Department Level 2.",
+    "pickpocket_hotspots": [
+      "Plaza de Armas and Paseo Ahumada",
+      "Mercado Central and La Vega",
+      "Cerro Santa Lucía and Cerro San Cristóbal",
+      "Bellavista and Barrio Lastarria at night",
+      "Crowded Metro Line 1 trains",
+      "Restaurant terraces (phones on tables, bags on chair backs)"
+    ],
+    "scams": [
+      "Mustard or a sticky liquid splashed on your clothes while a helper steals your bag",
+      "Unauthorized taxi drivers at the airport and bus terminals",
+      "Card skimming or cards charged out of sight",
+      "Drinks spiked by strangers, followed by robbery"
+    ],
+    "areas_caution_night": [
+      "Barrio Yungay, Barrio Meiggs and Estación Mapocho after dark (named by the State Department)",
+      "The Cerro San Cristóbal and Santa Lucía trails after dusk"
+    ],
+    "emergency": "133 (police); 131 (ambulance); 132 (fire)",
+    "verification": "verified",
+    "source": "https://cadataapi.state.gov/api/CountryTravelInformation"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and phone payments almost everywhere, including Metro gates; carry some pesos for ferias and street food. Pay hotels in US dollars with your passport and tourist card to skip the 19% VAT where the hotel is registered for the exemption.",
+    "tap_water": "Safe, but hard and mineral-tasting.",
+    "plug": "Type C/L, 220V",
+    "sim_esim": "Prepaid Entel, Movistar, Claro or WOM SIM with a passport, or an eSIM that names Chile.",
+    "closures": "Most museums close Mondays. Many businesses close for several days around Fiestas Patrias (18-19 September) and on 1 January. Demonstrations can close Metro stations around Plaza Baquedano (Plaza Italia) and the Alameda.",
+    "lgbtq": "Open and welcoming, especially in Bellavista; same-sex marriage legal since 2022.",
+    "accessibility": "Most Metro stations have lifts and the newer lines are fully step-free; sidewalks are generally good, but the hills are steep."
+  },
+  "etiquette": [
+    "Greet with one kiss on the right cheek (women) or a handshake (men meeting men)",
+    "Lunch is the main meal, around 1:30-3pm; 'once' is the early-evening tea and bread meal",
+    "Ask before adding the 10% tip on the card machine; waiters will ask '¿incluyo la propina?'",
+    "Politics, especially the 1973 coup and the dictatorship, is a sensitive topic; listen before offering opinions"
+  ],
+  "rules_and_fines_2026": [
+    "Drinking alcohol in public places is fined up to 1 UTM",
+    "Public cannabis use or carrying it in public is an offence with a fine of 1-10 UTM or a compulsory programme",
+    "Declare all food, plant and animal products at the airport (SAG); undeclared items are fined",
+    "Red buses do not take cash; use bip! or the QR app",
+    "Foreign tourists paying in US dollars at registered hotels are exempt from 19% VAT; paying in pesos means VAT is charged"
+  ],
+  "whats_new_2026": [
+    "Metro and Tren Nos accept contactless Visa and Mastercard cards and phones since 13 February 2026 (not yet on Red buses)",
+    "Transit fares rose on 22 February 2026: Metro CLP 735-895 by time band, Red buses CLP 795",
+    "The Teleférico Bicentenario cable car between Providencia (Tobalaba) and Huechuraba is in trial operation, with a fare of about CLP 1,000 per ride outside the bip! system and full opening planned for early 2027",
+    "The government moved in May 2026 to drop the proposed 1.25% tourism tax on lodging for foreign visitors"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "food",
+      "wine",
+      "mountains",
+      "history",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jan",
+      "Feb",
+      "Sep",
+      "Dec"
+    ],
+    "notes": "Base for Valparaíso, wine valleys and the Andes; pair with Mendoza over the Andes (pass can close June-August) and flights to Patagonia or the Atacama. Boost Fiestas Patrias (18 September) for culture, ski season for snow; penalize smoggy July and the January-February exodus."
+  },
+  "sources": [
+    {
+      "label": "Centropuerto: airport bus timetable and fares",
+      "url": "https://www.centropuerto.cl/guias/bus-aeropuerto-santiago-horarios-y-precios",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Centropuerto: official airport bus",
+      "url": "https://www.centropuerto.cl/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "En Cancha: Santiago transit fares from 22 February 2026",
+      "url": "https://www.encancha.cl/enlahora/movilidad/2026/02/20/confirman-alza-de-25-en-el-transporte-publico-de-santiago-estas-seran-las-nuevas-tarifas-a-contar-de-este-domingo/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Desconcierto: bank-card payment on the Metro from 13 February 2026",
+      "url": "https://eldesconcierto.cl/2026/02/13/comenzo-el-pago-con-tarjeta-bancaria-en-el-metro-cuales-son-todas-las-dudas-y-limites-del-sistema",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Emol: government drops tourism tax from the reactivation bill (May 2026)",
+      "url": "https://www.emol.com/noticias/Economia/2026/05/11/1199655/turismo-gobierno-kast-boric.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Emol: Teleférico Bicentenario fare and opening (October 2026)",
+      "url": "https://www.emol.com/noticias/Nacional/2026/10/24/1215013/impacto-teleferico-huechuraba-integracion-tarifas.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BCN Ley Chile: Law 19.925 on alcohol",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=220208",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "BCN Ley Chile: VAT law (DL 825), hotel exemption",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=6369",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information: Chile (updated July 2026)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rio Times: Bandalos Chinos at Blondie (2026)",
+      "url": "https://www.riotimesonline.com/bandalos-chinos-santiago-blondie-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Mostrador: Club de Jazz de Santiago concert series (July 2026)",
+      "url": "https://www.elmostrador.cl/cultura/agenda/2026/07/21/ciclo-de-jazz-y-copas-en-sala-scd-egana/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Official airport taxi counter fares and Turbus airport bus fare",
+      "Centropuerto overnight departures",
+      "Metro opening hours and all-night Red routes",
+      "Cerro San Cristóbal funicular and cable car prices",
+      "Museum prices (Precolombino, La Chascona, Sky Costanera) and La Moneda booking rules",
+      "Whether bank-card payment has reached Red buses",
+      "Teleférico Bicentenario opening date and fare",
+      "Lodging bands and daily budget",
+      "Venue list",
+      "Event dates for 2027"
+    ]
+  }
+}

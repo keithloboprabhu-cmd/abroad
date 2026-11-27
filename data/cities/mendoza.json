@@ -1,0 +1,498 @@
+{
+  "id": "mendoza",
+  "name": "Mendoza",
+  "country_code": "AR",
+  "region": "Latin America",
+  "lat": -32.8895,
+  "lng": -68.8458,
+  "timezone": "America/Argentina/Mendoza",
+  "currency": "ARS",
+  "languages": [
+    "Spanish"
+  ],
+  "tagline": "Argentina's wine capital: leafy plazas, Malbec tastings by bike and the Andes and Aconcagua on the doorstep.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Universidad Nacional de Cuyo (UNCuyo)",
+      "Universidad de Mendoza",
+      "Universidad del Aconcagua",
+      "Universidad Juan Agustín Maza"
+    ],
+    "note": "A smaller program base than Buenos Aires, popular for Spanish immersion, wine business and outdoor programs; also the main stop on the overland route between Buenos Aires and Santiago."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MDZ",
+        "name": "Gobernador Francisco Gabrielli (El Plumerillo) International",
+        "km_to_center": 11
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "Terminal del Sol (Mendoza bus terminal) in Guaymallén, just east of the center: overnight buses to Buenos Aires (about 14 hours) and Córdoba, and international buses over the Andes to Santiago (Andesmar, Cata, Turbus, El Rápido and others)."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MDZ",
+      "mode": "bus",
+      "route": "Colectivo line 680",
+      "to": "Mendoza bus terminal and the city center",
+      "minutes": null,
+      "price": 1680,
+      "currency": "ARS",
+      "notes": "The cheap option; pay with a SUBE card or a contactless bank card. ARS 1,680 is the Gran Mendoza general bus fare from 13 July 2026; that line 680 charges the general fare, and its route and frequency, were not confirmed. Buses are infrequent and slow with luggage.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "MDZ",
+      "mode": "taxi",
+      "route": "Taxi rank or Uber/Cabify/DiDi",
+      "to": "Downtown (Plaza Independencia, Arístides Villanueva)",
+      "minutes": 20,
+      "price": null,
+      "currency": "ARS",
+      "notes": "Taxis wait outside arrivals; app rides are usually cheaper. Fare not confirmed. Many hostels and wineries arrange pickups.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "A compact, flat downtown of tree-lined streets around Plaza Independencia, easy on foot. Mendotran buses and the Metrotranvía light rail (to Godoy Cruz, Luján de Cuyo and Maipú) all use SUBE. Wineries are spread across Maipú, Luján de Cuyo and the Uco Valley, so plan tours or rides.",
+    "tickets": [
+      {
+        "name": "Gran Mendoza bus and Metrotranvía fare (general)",
+        "price": 1680,
+        "currency": "ARS",
+        "notes": "From 13 July 2026, up 20% from ARS 1,400; the fare had risen 40% over 2026 by July. Pay with SUBE; validators were updated line by line, so some charged the old fare for a while.",
+        "verification": "verified",
+        "source": "https://www.elsol.com.ar/mendoza/el-boleto-de-colectivo-en-el-gran-mendoza-sube-a-1-680-pesos-desde-el-13-julio/"
+      }
+    ],
+    "passes": [
+      "SUBE card (the same national card used in Buenos Aires), sold at kiosks; the airport and bus terminal have outlets",
+      "Paying by app or contactless bank card sometimes earns promotional discounts"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Mendotran / Cuándo Llega",
+      "Mi SUBE",
+      "Google Maps",
+      "Moovit",
+      "Uber",
+      "Cabify"
+    ],
+    "rideshare": [
+      "Uber",
+      "Cabify",
+      "DiDi",
+      "Taxis and remises"
+    ],
+    "bikes_scooters": "Renting a bike in Maipú to ride between wineries and olive-oil makers is the classic budget wine day; the roads are flat but shared with trucks, so ride in daylight and keep tastings small. Downtown is easy on foot.",
+    "night_transport": "Buses thin out late at night; use Uber, Cabify or a taxi back from Arístides Villanueva or Chacras de Coria. Watch for the deep irrigation ditches (acequias) along the curbs in the dark."
+  },
+  "neighborhoods": [
+    {
+      "name": "Downtown (Plaza Independencia and Plaza España)",
+      "vibe": "Central plazas, pedestrian Sarmiento street, hostels and cafes",
+      "stay_here_if": "You want to walk everywhere and book tours easily"
+    },
+    {
+      "name": "Arístides Villanueva / Quinta Sección",
+      "vibe": "The bar and restaurant street near Parque San Martín",
+      "stay_here_if": "You want nightlife and the park nearby"
+    },
+    {
+      "name": "Chacras de Coria (Luján de Cuyo)",
+      "vibe": "Leafy village with boutique lodges and wineries close by",
+      "stay_here_if": "You want a quiet base in wine country"
+    },
+    {
+      "name": "Maipú",
+      "vibe": "Vineyard suburb with bike-and-wine rental shops",
+      "stay_here_if": "You plan to cycle between wineries"
+    },
+    {
+      "name": "Godoy Cruz",
+      "vibe": "Residential and local, on the Metrotranvía line",
+      "stay_here_if": "You are on a longer program and want lower rents"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Maipú wineries by bike",
+      "category": "experience",
+      "why": "Rent a bike and ride between family wineries, olive-oil and liqueur makers in Argentina's oldest wine area",
+      "price_note": "Bike rental plus a tasting fee at each winery; tastings are often priced in US dollars",
+      "booking": "recommended",
+      "student_tip": "Take the Metrotranvía or a bus to Maipú, start early and book the bigger wineries ahead"
+    },
+    {
+      "name": "Luján de Cuyo wineries",
+      "category": "experience",
+      "why": "Malbec heartland, from historic estates to modern architecture-led bodegas",
+      "price_note": "Tastings and tours paid, typically in US dollars; most wineries require a booking",
+      "booking": "required",
+      "student_tip": "Share an app ride or a small-group tour; never drive after tastings"
+    },
+    {
+      "name": "Uco Valley (Valle de Uco)",
+      "category": "experience",
+      "why": "High-altitude vineyards against the Andes, about 90 minutes south",
+      "price_note": "Full-day tours or a hired car; tastings and long lunches are the priciest wine experience in the region",
+      "booking": "required"
+    },
+    {
+      "name": "Parque General San Martín & Cerro de la Gloria",
+      "category": "outdoors",
+      "why": "A huge park with a rowing lake, rose garden and a hill topped by the Army of the Andes monument",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Walk or bike up the Cerro de la Gloria for sunset views over the city and the mountains"
+    },
+    {
+      "name": "Aconcagua Provincial Park",
+      "category": "outdoors",
+      "why": "Short trails to the Laguna de Horcones viewpoint below the highest mountain in the Americas (6,961 m)",
+      "price_note": "Entry permit required, higher for foreigners; day walks on the short circuit cost less than trekking permits",
+      "booking": "recommended",
+      "student_tip": "Combine with Puente del Inca and the Potrerillos reservoir on one long day; bring layers, sun cream and water"
+    },
+    {
+      "name": "Plaza Independencia and the four surrounding squares",
+      "category": "landmark",
+      "why": "The city was rebuilt around five plazas after the 1861 earthquake; Plaza España's tiles are the prettiest",
+      "price_note": "Free; weekend craft fairs",
+      "booking": "none"
+    },
+    {
+      "name": "Museo del Área Fundacional",
+      "category": "museum",
+      "why": "Ruins of the colonial city destroyed by the 1861 earthquake",
+      "price_note": "Small fee",
+      "booking": "none"
+    },
+    {
+      "name": "Cacheuta hot springs",
+      "category": "experience",
+      "why": "Thermal pools in a river canyon about an hour from the city",
+      "price_note": "Paid day pass; book ahead on weekends and in summer",
+      "booking": "recommended"
+    },
+    {
+      "name": "Potrerillos rafting",
+      "category": "outdoors",
+      "why": "White-water rafting on the Mendoza River below a turquoise reservoir",
+      "price_note": "Paid trips with operators; summer is the high-water season",
+      "booking": "recommended"
+    },
+    {
+      "name": "Mercado Central",
+      "category": "food",
+      "why": "The city's covered market for empanadas, cheese, cured meat and pizza",
+      "price_note": "Free to browse; cheap lunch stalls",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Parque General San Martín and the Cerro de la Gloria climb",
+    "The five plazas and the weekend craft fair on Plaza Independencia",
+    "Free walking tours of the downtown",
+    "Sunset from the Cerro de la Gloria or the Frank Romero Day amphitheater area",
+    "Picnics with a bottle of local wine bought at the supermarket"
+  ],
+  "student_discounts": [
+    "Some wineries and the Aconcagua park have reduced rates only for Argentine students or residents; foreign students should ask with their host university card",
+    "University cafeterias at UNCuyo for cheap meals"
+  ],
+  "hidden_gems": [
+    "Chacras de Coria's plaza and Sunday market",
+    "Olive-oil tastings in Maipú",
+    "Villavicencio nature reserve and its switchback road ('the year's curves')",
+    "Casa de Fader museum in a painted villa",
+    "Uspallata valley, where 'Seven Years in Tibet' was filmed",
+    "The Mendoza wine-region acequias, a pre-Hispanic irrigation system still in use"
+  ],
+  "day_trips": [
+    {
+      "name": "Maipú wine route",
+      "minutes": 40,
+      "mode": "Metrotranvía or bus, then bike",
+      "why": "Cheap DIY winery day by bike"
+    },
+    {
+      "name": "Uco Valley",
+      "minutes": 90,
+      "mode": "tour or hired car",
+      "why": "High-altitude vineyards with the Andes as a backdrop"
+    },
+    {
+      "name": "Aconcagua, Puente del Inca and Potrerillos",
+      "minutes": 180,
+      "mode": "tour, rental car or bus toward the Chilean border",
+      "why": "Mountain scenery along the Andes road to Chile"
+    },
+    {
+      "name": "Cacheuta hot springs",
+      "minutes": 60,
+      "mode": "bus or tour",
+      "why": "Thermal pools in a canyon"
+    },
+    {
+      "name": "Villavicencio and Uspallata",
+      "minutes": 120,
+      "mode": "tour or rental car",
+      "why": "Historic spa hotel, condors and a dramatic mountain road"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "santiago",
+    "valparaiso",
+    "buenos-aires",
+    "lima",
+    "cusco"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Malbec, plus Cabernet Franc and Torrontés",
+      "Asado and chivito (goat) at a family parrilla",
+      "Empanadas mendocinas (beef, onion, egg and olive, baked)",
+      "Tomaticán (tomato and egg stew)",
+      "Olive oil and local olives",
+      "Sopaipillas and tortitas mendocinas"
+    ],
+    "cheap_eats": [
+      "Mercado Central stalls",
+      "Empanadas from rotiserías",
+      "Menú del día weekday lunches downtown",
+      "Supermarket wine and picnic supplies for the park"
+    ],
+    "coffee": [
+      "Cafes along the pedestrian Sarmiento street",
+      "Specialty cafes on Arístides Villanueva"
+    ],
+    "markets": [
+      "Mercado Central",
+      "Plaza Independencia weekend craft fair",
+      "Chacras de Coria Sunday market"
+    ],
+    "typical_prices": {
+      "coffee": 2500,
+      "beer": 4000,
+      "cheap_meal": 10000,
+      "sit_down_meal": 25000,
+      "currency": "ARS",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Arístides Villanueva",
+        "vibe": "The bar street: craft beer, cocktails, pool bars and late openings"
+      },
+      {
+        "name": "Chacras de Coria",
+        "vibe": "Bars and beer gardens around the village plaza"
+      },
+      {
+        "name": "El Challao and Godoy Cruz",
+        "vibe": "Where the big clubs ('boliches') are, outside the center"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Antares Mendoza",
+        "type": "brewpub",
+        "note": "Branch of Argentina's best-known craft brewery at Arístides Villanueva 161, listed as active by the brewery in November 2026"
+      },
+      {
+        "name": "El Mercadito",
+        "type": "bistro-bar",
+        "note": "Corner bar-restaurant at Arístides Villanueva and Granaderos, open for more than a decade"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Dinner from 9:30pm, bars on Arístides fill after 11pm and run to about 3-4am; clubs outside the center open after 1am.",
+    "dress_code_note": "Casual on Arístides; clubs prefer smart-casual and turn away sportswear.",
+    "student_nights": "Hostels run asado nights and wine tastings; bars on Arístides have happy hours early in the evening. The big dance clubs are outside the center, so a big night out means an app ride to the suburbs."
+  },
+  "cannabis": {
+    "status": "illegal; private small-amount use not punished",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Provincial rules restrict late-night alcohol sales in shops and drinking in some public spaces. Argentina's national zero-alcohol driving law means you should never drive after winery tastings; book a tour or an app ride.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Peak Aconcagua climbing and summer rafting season"
+    ],
+    "Feb": [
+      "Harvest season begins; Vendimia celebrations start in each department"
+    ],
+    "Mar": [
+      "Fiesta Nacional de la Vendimia, the grape harvest festival, with a parade (Vía Blanca and Carrusel) and the main show in the Frank Romero Day amphitheater (late February to early March)"
+    ],
+    "Apr": [
+      "Malbec World Day (17 April)",
+      "Autumn colors in the vineyards"
+    ],
+    "Jul": [
+      "Winter holidays; snow on the Andes road to Chile and nearby ski areas"
+    ],
+    "Nov": [
+      "Spring; Aconcagua trekking season opens"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Mar",
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Feb",
+      "May",
+      "Sep",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jan",
+        "why": "Hot, often above 33°C; do wineries in the morning"
+      },
+      {
+        "month": "Jun-Aug",
+        "why": "Cold nights and snow that can close the Cristo Redentor pass to Chile for days; check before booking a bus to Santiago"
+      }
+    ],
+    "weather_summary": "Dry, sunny semi-desert climate with over 300 sunny days: hot summers, warm autumns for the harvest, cold clear winters with frost, and big day-night temperature swings."
+  },
+  "costs": {
+    "hostel_bed": [
+      12000,
+      28000
+    ],
+    "budget_hotel": [
+      40000,
+      80000
+    ],
+    "mid_hotel": [
+      80000,
+      150000
+    ],
+    "daily_budget": 50000,
+    "currency": "ARS",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Mendoza as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Relaxed and generally safe, but the State Department lists Mendoza among Argentine cities with street crime, and bag theft at the bus terminal is common.",
+    "pickpocket_hotspots": [
+      "Mendoza bus terminal (luggage and handbag theft)",
+      "Overhead racks on long-distance buses",
+      "Pedestrian Sarmiento street and the plazas at busy times",
+      "Phones on cafe tables"
+    ],
+    "scams": [
+      "Motorbike phone and bag snatchers ('motochorros')",
+      "Mustard or 'stain' distraction thefts",
+      "Unlicensed tour sellers; book wineries and Aconcagua trips through your hostel or established agencies"
+    ],
+    "areas_caution_night": [
+      "Quiet streets around the bus terminal after dark"
+    ],
+    "emergency": "911",
+    "verification": "verified",
+    "source": "https://cadataapi.state.gov/api/CountryTravelInformation"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in most restaurants and wineries; carry pesos for buses without SUBE top-up points, markets and small shops. Wineries and tours often quote in US dollars.",
+    "tap_water": "Safe to drink; Andes snowmelt.",
+    "plug": "Type I/C, 220V",
+    "sim_esim": "Same as Buenos Aires: prepaid Personal, Claro or Movistar SIM, or an eSIM that names Argentina.",
+    "closures": "Many shops close for siesta from about 1pm to 5pm and reopen until 9pm; Sundays are quiet. Most wineries close on Sundays or need advance booking, and some close on public holidays.",
+    "lgbtq": "Friendly in the city, more conservative in rural areas; Argentina has had same-sex marriage since 2010.",
+    "accessibility": "Flat, grid-pattern downtown, but deep open irrigation ditches line many streets and curbs are high; the Metrotranvía is step-free."
+  },
+  "etiquette": [
+    "Respect the siesta: do not expect shops or offices to answer between about 1pm and 5pm",
+    "At wineries, spit or pour out tastings if you are visiting several; nobody minds",
+    "Greet with a kiss on the right cheek",
+    "Book winery visits in advance; turning up unannounced is often refused"
+  ],
+  "rules_and_fines_2026": [
+    "Zero alcohol for drivers: do not drive after tastings",
+    "Aconcagua park entry needs a permit, with higher fees for foreigners; trekking and climbing permits are separate",
+    "Gran Mendoza bus fare rose to ARS 1,680 on 13 July 2026",
+    "Cannabis use in public can lead to arrest; see country rules"
+  ],
+  "whats_new_2026": [
+    "Bus and Metrotranvía fare up 20% to ARS 1,680 from 13 July 2026, a 40% rise over the year"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "wine",
+      "food",
+      "outdoors",
+      "mountains",
+      "day-trips"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Feb",
+      "Mar",
+      "Jul"
+    ],
+    "notes": "Wine and Andes base; pair with Santiago over the Andes by bus (check the pass in winter) or a flight to Buenos Aires. Boost harvest season and the Vendimia festival (late February to early March); penalize June-August if crossing to Chile. Winery tastings add a lot to the daily budget."
+  },
+  "sources": [
+    {
+      "label": "El Sol: Gran Mendoza bus fare ARS 1,680 from 13 July 2026",
+      "url": "https://www.elsol.com.ar/mendoza/el-boleto-de-colectivo-en-el-gran-mendoza-sube-a-1-680-pesos-desde-el-13-julio/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cervecería Antares: locations (Mendoza, Arístides Villanueva 161)",
+      "url": "https://www.cervezaantares.com/locales",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Time Out: places on Avenida Arístides Villanueva (January 2025)",
+      "url": "https://www.timeout.com/buenos-aires/mendoza/places-to-discover-avenida-aristides-villanueva-republica-bistro-birra-house-el-mercadito",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information: Argentina (updated July 2026)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport bus line 680 route, frequency and fare",
+      "Airport taxi and app fares",
+      "Tourist tax: no provincial or city overnight tax found, but absence not confirmed on an official page",
+      "Aconcagua park permit prices for foreigners",
+      "Winery tasting prices and booking rules",
+      "Provincial alcohol sale hours and the zero-alcohol driving rule in Mendoza",
+      "Vendimia 2027 dates",
+      "Lodging bands and daily budget (peso prices move monthly)",
+      "Venue list (El Mercadito not confirmed open in 2026)"
+    ]
+  }
+}
