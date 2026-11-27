@@ -245,13 +245,7 @@
       "why": "Historic spa hotel, condors and a dramatic mountain road"
     }
   ],
-  "weekend_trips_from_here": [
-    "santiago",
-    "valparaiso",
-    "buenos-aires",
-    "lima",
-    "cusco"
-  ],
+  "weekend_trips_from_here": ["valle-de-uco", "bariloche", "santiago", "valparaiso", "buenos-aires", "lima", "cusco"],
   "food_drink": {
     "must_try": [
       "Malbec, plus Cabernet Franc and Torrontés",

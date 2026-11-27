@@ -249,13 +249,7 @@
       "why": "Hike the peak Darwin climbed, with Chilean palm forests"
     }
   ],
-  "weekend_trips_from_here": [
-    "santiago",
-    "mendoza",
-    "buenos-aires",
-    "lima",
-    "cusco"
-  ],
+  "weekend_trips_from_here": ["vina-del-mar", "cajon-del-maipo", "santiago", "mendoza", "buenos-aires", "lima", "cusco"],
   "food_drink": {
     "must_try": [
       "Chorrillana, said to have been invented in Valparaíso",

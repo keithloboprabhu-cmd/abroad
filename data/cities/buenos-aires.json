@@ -324,15 +324,7 @@
       "why": "Uruguay's relaxed capital with a long riverfront promenade; better as an overnight"
     }
   ],
-  "weekend_trips_from_here": [
-    "mendoza",
-    "santiago",
-    "valparaiso",
-    "rio-de-janeiro",
-    "sao-paulo",
-    "lima",
-    "cusco"
-  ],
+  "weekend_trips_from_here": ["colonia-del-sacramento", "iguazu-falls", "montevideo", "salta-cafayate", "mendoza", "santiago", "valparaiso", "rio-de-janeiro", "sao-paulo", "lima", "cusco"],
   "food_drink": {
     "must_try": [
       "Asado and bife de chorizo at a parrilla",

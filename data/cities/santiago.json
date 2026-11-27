@@ -274,14 +274,7 @@
       "why": "Pottery village famous for giant empanadas"
     }
   ],
-  "weekend_trips_from_here": [
-    "valparaiso",
-    "mendoza",
-    "buenos-aires",
-    "lima",
-    "cusco",
-    "rio-de-janeiro"
-  ],
+  "weekend_trips_from_here": ["cajon-del-maipo", "san-pedro-de-atacama", "pucon", "torres-del-paine", "valparaiso", "mendoza", "buenos-aires", "lima", "cusco", "rio-de-janeiro"],
   "food_drink": {
     "must_try": [
       "Completo italiano (hot dog with avocado, tomato and mayonnaise)",
