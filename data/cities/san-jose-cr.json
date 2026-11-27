@@ -1,0 +1,557 @@
+{
+  "id": "san-jose-cr",
+  "name": "San José",
+  "country_code": "CR",
+  "region": "Latin America",
+  "lat": 9.9281,
+  "lng": -84.0907,
+  "timezone": "America/Costa_Rica",
+  "currency": "CRC",
+  "languages": [
+    "Spanish",
+    "English common in hostels, tour agencies and tourist businesses"
+  ],
+  "tagline": "Costa Rica's busy, spring-like capital in the Central Valley: gold and jade museums, craft-beer barrios and volcanoes an hour away.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universidad de Costa Rica (UCR), San Pedro",
+      "Universidad Nacional (UNA), Heredia",
+      "Universidad Veritas",
+      "Spanish-language schools and US program centers in San Pedro, Heredia and Escazú"
+    ],
+    "note": "Most semester students live in San Pedro near UCR or in Heredia and use San José as their transport hub for weekends at the beaches and volcanoes. Costa Rica is Level 2 in the US advisory (see country rules)."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SJO",
+        "name": "Juan Santamaría International, Alajuela",
+        "km_to_center": 17
+      }
+    ],
+    "main_rail_stations": [
+      "Estación al Atlántico (commuter trains east to Cartago and north to Heredia)",
+      "Estación al Pacífico (commuter trains west toward Belén and Alajuela)"
+    ],
+    "intercity_bus": "There is no single central terminal: each company leaves from its own station. The Terminal 7-10 and the Gran Terminal del Caribe serve many northern and Caribbean routes, the Coca-Cola area serves the west and Pacific, and MUSOC/Tracopa go south. Ask your hostel for the right terminal and buy ahead on holiday weekends. Shared shuttles (Interbus and others) pick up at hotels."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SJO",
+      "mode": "bus",
+      "route": "TUASA San José-Alajuela buses, from the stop on the highway side outside the terminal",
+      "to": "Central San José (TUASA terminal near La Merced)",
+      "minutes": 40,
+      "price": 810,
+      "currency": "CRC",
+      "notes": "Cheapest option. CRC 810 is the regulated San José-Alajuela express fare from 28 October 2026; other services on the route may cost a little less. Pay in colones on board. These are commuter buses with little luggage space and can be packed at rush hour (7-9am, 4-7pm), when the trip can take over an hour.",
+      "verification": "verified",
+      "source": "https://delfino.cr/2026/10/pasajes-de-autobus-subiran-687-este-miercoles-y-taxis-aumentaran-desde-el-martes"
+    },
+    {
+      "from_iata": "SJO",
+      "mode": "taxi",
+      "route": "Official orange Taxi Aeropuerto from the rank outside arrivals",
+      "to": "Anywhere in San José (metered)",
+      "minutes": 30,
+      "price": null,
+      "currency": "CRC",
+      "notes": "Metered at the regulated airport rate, which rose to a maximum of CRC 750 for the flag fall and each kilometre on 27 October 2026, plus waiting time; the total depends on traffic and distance (about 17 km to the center). Ignore drivers offering rides inside the hall. Uber and DiDi drop off at SJO and Uber began a pilot letting airport taxis take app bookings in 2026; app pickups may be directed to set points.",
+      "verification": "verified",
+      "sources": [
+        "https://delfino.cr/2026/10/pasajes-de-autobus-subiran-687-este-miercoles-y-taxis-aumentaran-desde-el-martes",
+        "https://www.teletica.com/amp/nacional/nueva-iniciativa-de-uber-para-integrar-taxistas-reabre-debate-sobre-regulacion-de-plataformas_412148"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "The compact downtown (Avenida Central, Plaza de la Cultura, Barrio Amón) is walkable by day; Barrio Escalante and San Pedro are a 20-30 minute walk east. A web of private bus routes with regulated fares links the city and suburbs, commuter trains run to Heredia and Cartago at rush hours, and Uber and DiDi are cheap and widely used.",
+    "tickets": [
+      {
+        "name": "City bus (example: San José-Pavas)",
+        "price": 550,
+        "currency": "CRC",
+        "notes": "Each route has its own fare set by the regulator ARESEP; short central routes cost about CRC 300-360 and the Cartago bus CRC 1,110 (fares from 28 October 2026). Pay the driver in colones; contactless bank-card payment is spreading but not on every route.",
+        "verification": "verified",
+        "source": "https://delfino.cr/2026/10/pasajes-de-autobus-subiran-687-este-miercoles-y-taxis-aumentaran-desde-el-martes"
+      },
+      {
+        "name": "Red taxi flag fall (and each km)",
+        "price": 870,
+        "currency": "CRC",
+        "notes": "Regulated maximum from 27 October 2026; the meter is called the 'maría', so ask the driver to switch it on.",
+        "verification": "verified",
+        "source": "https://delfino.cr/2026/10/pasajes-de-autobus-subiran-687-este-miercoles-y-taxis-aumentaran-desde-el-martes"
+      }
+    ],
+    "passes": [
+      "No integrated pass or city transit card; pay route by route"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Uber",
+      "DiDi",
+      "Moovit",
+      "Google Maps",
+      "Waze (locals use it for traffic)"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "inDrive"
+    ],
+    "bikes_scooters": "No large public bike share; traffic, hills and rain make cycling a hobby rather than transport.",
+    "night_transport": "Buses thin out after about 10pm. Use Uber, DiDi or a licensed red taxi at night rather than walking, even short distances downtown."
+  },
+  "neighborhoods": [
+    {
+      "name": "Barrio Escalante",
+      "vibe": "Restaurants, brewpubs and cocktail bars along Calle 33",
+      "stay_here_if": "You want food and nightlife within walking distance"
+    },
+    {
+      "name": "Barrio Amón and Barrio Otoya",
+      "vibe": "Historic mansions, galleries and boutique hotels north of downtown",
+      "stay_here_if": "You want central, characterful and close to the museums"
+    },
+    {
+      "name": "San Pedro (Montes de Oca)",
+      "vibe": "UCR's student district with cheap eats, bookshops and bars",
+      "stay_here_if": "You study at UCR or want the student scene"
+    },
+    {
+      "name": "La Sabana and Rohrmoser",
+      "vibe": "Next to the city's big park and the national stadium; quieter residential streets",
+      "stay_here_if": "You want green space and easy rides to the airport road"
+    },
+    {
+      "name": "Escazú and Santa Ana",
+      "vibe": "Affluent western suburbs with malls and US-style comforts",
+      "stay_here_if": "You want calm and safety and do not mind relying on apps"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Teatro Nacional",
+      "category": "culture",
+      "why": "Ornate 1890s theater paid for by coffee exports, with marble stairs, ceiling paintings and a fine cafe",
+      "price_note": "Paid guided tours; foreigners pay more than residents. Performances priced separately.",
+      "booking": "recommended"
+    },
+    {
+      "name": "Museos del Banco Central: Gold and Numismatic Museums",
+      "category": "museum",
+      "why": "Pre-Columbian gold figures and the story of Costa Rican money, under the Plaza de la Cultura",
+      "price_note": "Paid; separate, higher price for foreigners, with a student rate",
+      "booking": "none"
+    },
+    {
+      "name": "Museo Nacional de Costa Rica",
+      "category": "museum",
+      "why": "History and archaeology in the bullet-scarred Bellavista fortress, with a butterfly garden; the army was abolished here in 1948",
+      "price_note": "Paid; foreigners pay more than residents",
+      "booking": "none"
+    },
+    {
+      "name": "Museo del Jade",
+      "category": "museum",
+      "why": "The world's largest collection of pre-Columbian American jade in a striking modern building",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Mercado Central",
+      "category": "food",
+      "why": "Maze-like 1880 market of sodas (lunch counters), spices, coffee and the original 'helado de sorbetera'",
+      "price_note": "Free to wander; very cheap lunches",
+      "booking": "none",
+      "student_tip": "Keep your bag in front of you in the narrow aisles"
+    },
+    {
+      "name": "Poás Volcano National Park",
+      "category": "outdoors",
+      "why": "Look into one of the world's widest active craters with a steaming acid lake",
+      "price_note": "Tickets sold online only through the national parks service (SINAC) for timed slots; foreigners pay more than residents. Closures happen when the volcano is active; the park reopened on 29 January 2026 after a bridge on the access road was repaired.",
+      "booking": "required",
+      "student_tip": "Book the earliest slot: clouds usually cover the crater by late morning",
+      "verification": "verified",
+      "source": "https://delfino.cr/2026/01/reabren-el-parque-nacional-volcan-poas-tras-habilitacion-del-paso-por-el-puente-de-la-quebrada-tigre"
+    },
+    {
+      "name": "Irazú Volcano National Park",
+      "category": "outdoors",
+      "why": "Costa Rica's highest volcano, with a green crater lake and, on clear days, views of both oceans",
+      "price_note": "Online SINAC tickets; go early before the clouds",
+      "booking": "required"
+    },
+    {
+      "name": "Basílica de Nuestra Señora de los Ángeles, Cartago",
+      "category": "landmark",
+      "why": "The national shrine of the 'Negrita', reached by millions of pilgrims each August",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Parque Metropolitano La Sabana and the Museo de Arte Costarricense",
+      "category": "outdoors",
+      "why": "The city's big park, with the old airport terminal turned art museum",
+      "price_note": "Park free; museum free or low-cost",
+      "booking": "none"
+    },
+    {
+      "name": "Barrio Escalante food and craft beer",
+      "category": "neighborhood",
+      "why": "The city's dining district, for gastropubs, local craft beer and Costa Rican coffee",
+      "price_note": "Free to wander; prices close to US levels",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walking tour of Barrio Amón's mansions and street art",
+    "La Sabana park on a Sunday",
+    "Mercado Central lunch at a soda",
+    "Free concerts and events at the Plaza de la Cultura",
+    "Sunday Feria Verde organic market in Barrio Aranjuez",
+    "Commuter train to Cartago or Heredia for a cheap day out"
+  ],
+  "student_discounts": [
+    "Museums usually have a student rate; carry a physical student ID or ISIC",
+    "Local university IDs (UCR, UNA) get Costa Rican student prices at museums and some parks",
+    "Language schools and student programs book volcano and rafting trips at group rates"
+  ],
+  "hidden_gems": [
+    "Feria Verde de Aranjuez on Saturday mornings",
+    "Edificio Metálico, a prefabricated iron school shipped from Belgium",
+    "Cementerio General's ornate tombs (go by day)",
+    "Museo de los Niños in a former prison",
+    "Orosi Valley's colonial church and coffee farms",
+    "Coffee farm tours in the hills of Heredia"
+  ],
+  "day_trips": [
+    {
+      "name": "Poás Volcano",
+      "minutes": 75,
+      "mode": "car, tour or bus via Alajuela",
+      "why": "Active crater; book SINAC tickets first"
+    },
+    {
+      "name": "Cartago and Irazú Volcano",
+      "minutes": 90,
+      "mode": "train or bus to Cartago, then bus or tour to Irazú",
+      "why": "The old capital's basilica and ruins, then the summit crater"
+    },
+    {
+      "name": "Orosi Valley",
+      "minutes": 90,
+      "mode": "bus via Cartago or tour",
+      "why": "Coffee terraces, hot springs and Costa Rica's oldest working church"
+    },
+    {
+      "name": "La Paz Waterfall Gardens",
+      "minutes": 75,
+      "mode": "tour or car",
+      "why": "Cloud-forest waterfalls and wildlife rescue center (pricey private reserve)"
+    },
+    {
+      "name": "Sarchí and Grecia",
+      "minutes": 60,
+      "mode": "bus from the Coca-Cola area",
+      "why": "Painted oxcarts and the red metal church of Grecia"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "mexico-city",
+    "bogota",
+    "medellin"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Casado, the set plate of rice, beans, salad, plantain and a meat",
+      "Gallo pinto with eggs and Salsa Lizano for breakfast",
+      "Chifrijo, a bar snack of rice, beans, chicharrón and pico de gallo",
+      "Olla de carne beef and vegetable soup",
+      "Tamales at Christmas",
+      "Costa Rican coffee from Tarrazú or the West Valley",
+      "Agua dulce and fruit batidos (smoothies)"
+    ],
+    "cheap_eats": [
+      "Sodas: family lunch counters serving casados",
+      "Mercado Central and Mercado Borbón lunch stalls",
+      "Student cafes and sodas around UCR in San Pedro",
+      "Bakeries for empanadas and gallos"
+    ],
+    "coffee": [
+      "Specialty coffee bars in Barrio Escalante, Amón and San Pedro serving local single-origin beans"
+    ],
+    "markets": [
+      "Mercado Central",
+      "Mercado Borbón (wholesale produce)",
+      "Feria Verde de Aranjuez (organic, Saturday)",
+      "Weekend ferias del agricultor (farmers' markets) in every neighborhood"
+    ],
+    "typical_prices": {
+      "coffee": 1500,
+      "beer": 2000,
+      "cheap_meal": 4500,
+      "sit_down_meal": 12000,
+      "currency": "CRC",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Barrio Escalante (Calle 33)",
+        "vibe": "Brewpubs, wine bars and cocktail spots; busy on weekends"
+      },
+      {
+        "name": "Barrio La California",
+        "vibe": "Young crowd, bars, beer gardens and clubs with reggaetón and dancehall"
+      },
+      {
+        "name": "San Pedro (around UCR)",
+        "vibe": "Cheap student bars and live music"
+      },
+      {
+        "name": "Downtown salsa clubs",
+        "vibe": "Old-school dance halls where locals dance salsa and merengue"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Castro's",
+        "type": "dance club",
+        "note": "Classic multi-floor salsa, merengue and reggaetón club in Barrio México, popular with locals and open late"
+      },
+      {
+        "name": "Salsa 54",
+        "type": "salsa club",
+        "note": "Long-running salsa club north of the Plaza de la Cultura on Calle 3; come to watch skilled dancers or take a class"
+      },
+      {
+        "name": "Jazz Café",
+        "type": "live music bar",
+        "note": "Long-time favourite for jazz, blues, rock and Latin fusion by local bands"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Castro's and Salsa 54 were described as operating in a July 2026 guide to San José nightlife, and Jazz Café in a May 2026 one (ECIJA); exact opening years were not confirmed.",
+    "typical_hours": "Bars fill from about 8pm; clubs run to about 2:30am, later at weekends.",
+    "dress_code_note": "Smart-casual for clubs; some refuse shorts, sleeveless shirts and flip-flops. Bring your passport or a copy with your entry stamp, as clubs check age.",
+    "student_nights": "Ladies' nights and free entry before a set time are common; UCR-area bars run cheap beer nights midweek. Use an app ride home."
+  },
+  "cannabis": {
+    "status": "illegal (recreational); medical cannabis and hemp licensed since 2022",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in public streets and parks is prohibited and police can fine you and confiscate drinks; some holidays, notably Easter week in some municipalities, bring alcohol sale restrictions.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Fiestas de Palmares, a huge rural fair with concerts and bull-riding (mid-January)"
+    ],
+    "Mar": [
+      "Semana Santa (March or April): much of the country shuts and heads to the beach"
+    ],
+    "Aug": [
+      "Romería: overnight pilgrimage on foot to the Basilica in Cartago (around 2 August)"
+    ],
+    "Sep": [
+      "Independence Day: torch relay and children's lantern parades on the night of 14 September, school bands on 15 September"
+    ],
+    "Dec": [
+      "Festival de la Luz parade of lights in downtown San José (mid-December)",
+      "Tope Nacional horse parade (26 December) and the Zapote fiestas into early January"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Sep-Oct",
+        "why": "The wettest months: daily heavy rain, floods and landslides that close roads to the coasts and parks."
+      },
+      {
+        "month": "Dec-Jan",
+        "why": "Christmas and New Year holidays: buses and beach lodging fill up and prices rise; book transport early."
+      }
+    ],
+    "weather_summary": "Spring-like all year at about 1,150 m: mild days and cool nights. The dry season runs about December to April; the rainy season from May to November brings sunny mornings and heavy afternoon downpours, easing briefly in July."
+  },
+  "costs": {
+    "hostel_bed": [
+      7000,
+      15000
+    ],
+    "budget_hotel": [
+      25000,
+      45000
+    ],
+    "mid_hotel": [
+      45000,
+      90000
+    ],
+    "daily_budget": 30000,
+    "currency": "CRC",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in San José as of this research. Hotel and hostel prices carry Costa Rica's 13% value-added tax (IVA), charged at the full rate on tourism services since 1 July 2023; many places quote prices before tax.",
+      "verification": "verified",
+      "sources": [
+        "https://qcostarica.com/tourist-services-in-costa-rica-are-more-expensive-starting-this-month/",
+        "https://ticotimes.net/2026/09/09/costa-rica-vat-refund-overseas-hotel-bookings"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Costa Rica is Level 2 in the US advisory because of crime. In San José petty theft, bag snatching and phone grabs are common downtown, and armed robbery happens; stay alert, carry little, and use apps or licensed taxis after dark.",
+    "pickpocket_hotspots": [
+      "Avenida Central pedestrian street and the Plaza de la Cultura",
+      "Mercado Central and Mercado Borbón",
+      "Bus terminals, especially around the Coca-Cola terminal",
+      "Crowded city buses (the State Department goes as far as advising visitors to avoid public buses because of pickpocketing; most students ride them, carefully)",
+      "Parque Central"
+    ],
+    "scams": [
+      "People posing as police and asking for money; note their name and badge number and call 911",
+      "A 'flat tyre' stop after leaving the airport or a car park, where helpers rob the car",
+      "Unlicensed 'pirata' taxis; use red taxis with the yellow triangle, orange airport taxis or apps",
+      "Prices quoted in dollars with change given in colones at a poor rate"
+    ],
+    "areas_caution_night": [
+      "Downtown streets after shops close, including around the bus terminals; the State Department advises against walking alone in isolated areas at night",
+      "Parks such as Parque Central and La Sabana after dark"
+    ],
+    "emergency": "911",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in supermarkets, restaurants, bars and Uber; buses, markets and sodas want colones in cash. Dollars are widely accepted but change comes in colones, so pay in colones where you can.",
+    "tap_water": "San José's treated tap water is widely drunk by locals, but the US State Department advises bottled water; use bottled or filtered water if you have a sensitive stomach and always on the coasts.",
+    "plug": "Type A/B, 120V (US plugs fit)",
+    "sim_esim": "Kölbi, Claro and Liberty prepaid SIMs are sold at the airport and supermarkets with a passport; Kölbi has the widest rural coverage.",
+    "closures": "Easter week (Semana Santa) and the Christmas-New Year break close many offices and some museums; most museums close on Mondays.",
+    "lgbtq": "Same-sex marriage is legal and San José has the country's main gay bars and a Pride march in June; rural areas are more conservative.",
+    "accessibility": "Broken pavements, open drains and steep kerbs downtown; the State Department notes limited accessibility and unreliable wheelchair lifts on buses. Newer malls and hotels are accessible."
+  },
+  "etiquette": [
+    "'Pura vida' works as hello, thanks and goodbye",
+    "Greet with 'buenos días' and use 'usted' with older people; Ticos are polite and avoid confrontation",
+    "Addresses use landmarks ('100 metres north of the church'); share a map pin instead",
+    "Do not feed or touch wildlife in parks"
+  ],
+  "rules_and_fines_2026": [
+    "Bus fares rose 6.87% and taxi rates about 2% at the end of October 2026 (red taxis CRC 870 per flag and km, airport taxis CRC 750)",
+    "Foreigners may not join public demonstrations and can be detained or deported for doing so",
+    "Always carry a copy of your passport and entry stamp; police can ask for the original",
+    "Poás and Irazú tickets are sold online only through SINAC"
+  ],
+  "whats_new_2026": [
+    "Poás Volcano National Park reopened on 29 January 2026 after repairs to the access-road bridge",
+    "Bus and taxi fares rose in May and again on 27-28 October 2026 after fuel price changes",
+    "Uber began a pilot letting airport taxi drivers take app bookings at Juan Santamaría airport in 2026; a law to regulate ride-hailing apps was back before the Legislative Assembly in July 2026",
+    "Since 8 September 2026 Booking.com, Expedia and Agoda are on Costa Rica's VAT collection list for digital providers"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "museums",
+      "volcanoes",
+      "coffee",
+      "nature",
+      "day-trips",
+      "nightlife"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan",
+      "Mar",
+      "Jul"
+    ],
+    "notes": "Costa Rica's transport hub: most visitors use San José for a night or two between the airport, volcano day trips and buses to the beaches and cloud forests (Arenal, Monteverde, Manuel Antonio, Puerto Viejo, none yet in the KB). Prices are high for Central America, close to southern Europe for lodging and food. The listed weekend trips are flights. Penalize September-October rain; boost December-April dry season."
+  },
+  "entry_us_citizens": {
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "sources": [
+    {
+      "label": "Delfino: bus fares up 6.87% from 28 October 2026 and taxi rates from 27 October",
+      "url": "https://delfino.cr/2026/10/pasajes-de-autobus-subiran-687-este-miercoles-y-taxis-aumentaran-desde-el-martes",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Tico Times: bus and taxi fares rise after fuel price spike (May 2026)",
+      "url": "https://ticotimes.net/2026/05/23/costa-rica-bus-and-taxi-fares-rise-after-fuel-price-spike",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Teletica: Uber pilot integrating taxis at SJO (June 2026)",
+      "url": "https://www.teletica.com/amp/nacional/nueva-iniciativa-de-uber-para-integrar-taxistas-reabre-debate-sobre-regulacion-de-plataformas_412148",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Delfino: Poás Volcano National Park reopens (29 January 2026)",
+      "url": "https://delfino.cr/2026/01/reabren-el-parque-nacional-volcan-poas-tras-habilitacion-del-paso-por-el-puente-de-la-quebrada-tigre",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Q Costa Rica: 13% VAT on tourism services from 1 July 2023",
+      "url": "https://qcostarica.com/tourist-services-in-costa-rica-are-more-expensive-starting-this-month/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Tico Times: VAT on hotel bookings and platforms (September 2026)",
+      "url": "https://ticotimes.net/2026/09/09/costa-rica-vat-refund-overseas-hotel-bookings",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ECIJA: guide to nightlife in San José, part 1 (May 2026)",
+      "url": "https://www.ecija.com/en/news-and-insights/after-dark-in-the-capital-a-cultural-guide-to-nightlife-in-san-jose-part-1/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "ECIJA: guide to nightlife in San José, part 2 (July 2026)",
+      "url": "https://www.ecija.com/en/news-and-insights/after-dark-in-the-capital-a-cultural-guide-to-nightlife-in-san-jose-part-2/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information (data feed)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "TUASA fare and stop at the airport (CRC 810 is the San José-Alajuela express fare; regular-route fare not confirmed)",
+      "Typical metered airport taxi total to downtown",
+      "Which San José bus routes accept contactless bank cards",
+      "Teatro Nacional, Gold Museum, Museo Nacional and Jade Museum prices for foreigners and students",
+      "Poás and Irazú SINAC entry fees for foreigners",
+      "Public-drinking fine amounts",
+      "Venue list (Castro's, Salsa 54, Jazz Café)",
+      "Event dates for 2027"
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "code": "MX",
+  "name": "Mexico",
+  "schengen": false,
+  "eu": false,
+  "currency": "MXN (Mexican peso)",
+  "languages": [
+    "Spanish",
+    "Dozens of Indigenous languages (Nahuatl, Maya and Zapotec are widely spoken in central and southern Mexico and Yucatán)",
+    "English common in tourist businesses; limited elsewhere"
+  ],
+  "entry_us_citizens": {
+    "summary": "Mexico is outside Schengen, so Schengen rules do not apply. US citizens need no visa for tourism. Flying in, you need a passport book (a US passport card is not accepted for air travel). Mexico now issues the tourist entry permit digitally (FMMD, Forma Migratoria Múltiple Digital) at its international airports: there is no paper form to fill in, the immigration officer decides how many days you get and stamps that date in your passport, and some airports send you through self-service e-gates that print a receipt with a QR code. Keep the stamp or receipt, and you can download your FMMD record from the National Migration Institute (INM) site. The tourist permit allows up to 180 days but is not automatic: officers can give fewer days and may ask for a return ticket, where you are staying and proof of funds. Travelling by land, everyone needs an FMM, even inside the border zone. Customs: declare goods worth over USD 500 arriving by air; importing e-cigarettes and vapes is illegal and they are confiscated.",
+    "cost": "No visa fee; Mexico's non-resident visitor fee is normally built into international air tickets",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://www.record.com.mx/historia/mundial-2026-este-es-el-documento-que-deben-tramitar-los-turistas-para-entrar-a-mexico-2026042816472948787"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed on an official Mexican page in this research (inm.gob.mx and the consulate notices blocked automated fetches): the 180-day maximum comes from a Mexican news report (Récord, April 2026) and matches long-standing practice, but recent years have seen officers grant shorter stays, so ask for the days you need and check the stamp before leaving the desk. The visitor fee (DNR) built into air fares is background knowledge; its amount was not checked. Students staying over 180 days or enrolling in a Mexican university need a student visa from a Mexican consulate before travel.",
+  "drinking_age": "18 (bars and clubs check ID; carry a copy of your passport and keep the original safe)",
+  "cannabis": {
+    "status": "illegal to buy or sell; adult personal use protected by Supreme Court rulings but only with a federal permit",
+    "summary": "There is no legal cannabis market in Mexico: no shop, dispensary or delivery service can legally sell to you, and buying on the street funds criminal groups and exposes you to arrest, extortion and adulterated products. In 2021 the Supreme Court struck down the absolute ban on adult recreational use, but that ruling covers personal use only and works through permits from the federal health regulator COFEPRIS; Congress has never passed the law the Court asked for, so there are still no licences to sell. Under the General Health Law, 5 g of cannabis is the threshold for personal possession; carrying more can be charged as drug dealing unless you prove it is for your own use, with prison terms reported at 10 months to 13 years. Smoking in public is still policed: in Mexico City it is a civic offence that can bring a fine, a short arrest or community service, and police stops over cannabis are a known route to bribe demands. The US State Department warns that drug possession and use are illegal in Mexico and can lead to long jail sentences, and that importing any drug, including medical marijuana, is illegal. Do not bring cannabis, CBD vapes or any vape: e-cigarettes cannot be brought into Mexico at all.",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://politica.expansion.mx/mexico/2026/06/21/riesgos-consumo-cannabis-turistas-mundial-2026-mexico",
+      "https://mexiconewsdaily.com/mexico-living/puff-puff-pass-the-cloudy-legality-of-marijuana-in-mexico/",
+      "https://mley.mx/LGS/articulo/479/",
+      "https://www.nmas.com.mx/nacional/marihuana-en-mexico-cuantos-gramos-puedes-portar-sin-ser-detenido/",
+      "https://politica.expansion.mx/cdmx/2019/08/10/primeros-chilangos-cumplen-trabajo-comunitario-para-evitar-arresto-y-multas"
+    ]
+  },
+  "cannabis_note": "The 5 g table is article 479 of the General Health Law. In 2022 the Supreme Court's First Chamber (amparo en revisión 585/2020) held that carrying more than 5 g cannot automatically be treated as a crime if it is for personal use; prosecutors can still charge if they show otherwise. The 10-month-to-13-year range is from N+ (2023). Mexico City's public-use offence is from a 2019 Expansión report on the Civic Culture Law; current fine amounts were not checked. A COFEPRIS permit takes paperwork and usually a lawyer and is not a realistic option for a visitor.",
+  "emergency": {
+    "general": "911",
+    "tourist_assistance": "078 (free tourist information and help; also Green Angels roadside help on highways)"
+  },
+  "emergency_note": "911 operators do not always speak English; get a Spanish speaker to help if you can. To report a crime you must file a 'denuncia' with the Ministerio Público (public prosecutor); first responders do not take crime reports. Report a kidnapping or sexual assault of a US citizen to the US Embassy too.",
+  "plugs": "Type A and B (the same flat-pin plugs as the US), 127V. US chargers work without an adapter; some older sockets take only two-pin plugs.",
+  "tipping": "Expected. Restaurants: 10-15% for table service (check whether 'servicio' is already on the bill; it is voluntary and you can ask to remove it). Bars: about 10% or a few pesos a drink. Round up for taxis; tip baggage carriers, hotel cleaners and tour guides; give supermarket baggers a few pesos.",
+  "tap_water": "Do not drink the tap water. Use bottled or filtered water (garrafones in homes, filtered water stations in hostels); ice in restaurants is normally made from purified water, but ask in small street stalls.",
+  "payments": "Cash still rules at markets, street food stalls, small restaurants, pulquerías and colectivo buses; carry small notes and coins. Cards and phone payments work in chains, supermarkets, most restaurants in big cities and with Uber and DiDi. Withdraw pesos from ATMs inside bank branches or shopping centres during the day rather than street machines, refuse the machine's 'conversion' offer so your bank sets the rate, and watch for skimming devices. US dollars are accepted in some tourist businesses but at a poor rate.",
+  "atm_and_robbery_note": "The State Department reports that robbers in cities sometimes force victims to withdraw money from ATMs with their cards ('express kidnapping'), often after a ride in an unregistered taxi. Simple habits cut the risk: do not hail taxis on the street; use Uber, DiDi, Cabify or a taxi from an authorised stand ('sitio'); check the plate and car before you get in; carry one card and a day's cash, and keep a backup card elsewhere; know how to freeze your card in your bank app. Virtual kidnapping calls (a caller claims a relative or you are in danger and demands money) are a common extortion trick: hang up, contact the person directly and tell your program.",
+  "rideshare_apps": [
+    "Uber",
+    "DiDi",
+    "Cabify (Mexico City and some other cities)",
+    "inDrive"
+  ],
+  "rideshare_note": "Uber and DiDi are cheap and widely used in Mexico City, Mérida and Oaxaca; the State Department tells US government staff to use app-based services or regulated taxi stands and not to hail cabs on the street. Some airports restrict app pickups to set zones or only allow authorised taxis at the curb, and there have been confrontations between taxi drivers and app drivers: if one starts, get out and move somewhere safe.",
+  "transit_note": "Long-distance travel is by first-class bus (ADO, OCC, ETN, Primera Plus) or by low-cost airline (Viva, Volaris, Aeroméxico). The State Department advises travelling between cities only in daylight and choosing first-class or executive buses. The Tren Maya links Mérida with Campeche, Cancún and Palenque. Each city runs its own transit card: Mexico City's Tarjeta de Movilidad Integrada, Mérida's Va y Ven card.",
+  "altitude_note": "Mexico City sits at about 2,240 m (7,350 ft) and Oaxaca at about 1,550 m. Many visitors feel short of breath, tired or headachy for the first day or two, and alcohol hits harder; take it easy, drink water and see a doctor if symptoms are severe. The State Department flags high altitude and smog in Mexico City (background knowledge on the exact elevations).",
+  "earthquake_note": "Mexico is an active earthquake zone. Mexico City has a public seismic alert system (SASMEX) with loudspeaker sirens that can give tens of seconds of warning before shaking from coastal quakes, and national drills are held each year. When the alarm sounds, follow the 'zona de menor riesgo' signs or leave the building calmly if you can do so in time; do not use lifts. Hurricane and tropical storm season runs May to November and affects the Yucatán coast most (background knowledge on SASMEX details; earthquake and storm-season warnings from the State Department).",
+  "health_notes": "See a travel doctor about routine vaccinations (hepatitis A and typhoid are commonly advised). Do not drink tap water, go easy on uncooked salads and street ice at first, and carry oral rehydration salts for traveller's diarrhoea. Mexico City is at high altitude and has smog. Dengue is common in Yucatán and Oaxaca's lowlands, so use repellent. Excellent private hospitals exist in Mexico City and big cities, but most want payment up front and do not take US insurance; carry travel or student health insurance with medical evacuation. Some US medicines are controlled in Mexico (pseudoephedrine, found in Sudafed, is illegal), so check before you pack. Counterfeit pills sold as Xanax, Percocet or OxyContin in tourist areas may contain fentanyl; buy medicine only from established pharmacies. Contaminated alcohol and drink spiking have been reported. Dial 911 for an ambulance; in a big city a private car can be faster.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mex.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution (terrorism, crime and kidnapping), published 28 May 2026 (29 May in some reports), read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. The advisory is set state by state; the feed's summary does not list state levels, so these come from press reports of the 29 May 2026 update: Mexico City (CDMX) Level 2, Oaxaca state Level 2, Yucatán state Level 1 (Exercise Normal Precautions). Six states are Level 4 Do Not Travel (Colima, Guerrero, Michoacán, Sinaloa, Tamaulipas, Zacatecas) and four Level 3 (Baja California, Chihuahua, Guanajuato, Jalisco). US citizens are told to follow US government staff rules: no travel between cities after dark, use app rides or regulated taxi stands, avoid travelling alone in remote areas.",
+  "travel_advisory_sources": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://www.travelmarketreport.com/destinations/articles/us-updated-mexico-travel-advisory-2026-terrorism-crime-and-kidnapping",
+    "https://www.foxnews.com/travel/americans-warned-popular-travel-routes-this-summer-could-carry-crime-kidnapping-risks"
+  ],
+  "lodging_tax_note": "Each state charges its own lodging tax (Impuesto sobre Hospedaje, ISH) as a percentage of the room price, on top of 16% VAT. In 2026: Mexico City 3.5% for hotels and hostels and 5% for houses and apartments booked through a platform; Oaxaca 3% for hotels and hostels and 5% for houses and apartments (since its December 2025 reform); Yucatán 4.5% (cut from a higher rate on 1 January 2026). Quoted prices sometimes exclude both taxes; check the total before you book.",
+  "lodging_tax_sources": [
+    "https://praxiumconsultores.com/blog/impuesto-sobre-hospedaje-por-estado-2026",
+    "https://www.finanzasoaxaca.gob.mx/pdf/asistencia/leyes_fiscales/VIGENTES/pdf/LEY_ESTATAL_DE_HACIENDA%202026.pdf",
+    "https://aafy.yucatan.gob.mx/legislaciones/Decreto.1382025.porelquesemodificalaLeyGeneral_deHacienda_delEstadodeYucatan.pdf"
+  ],
+  "lgbtq_note": "Same-sex relationships are legal and same-sex marriage is recognised nationwide; Mexico City is one of Latin America's most open cities, with a huge Pride in June. The State Department notes occasional violence against gay and lesbian people; smaller towns are more conservative.",
+  "protest_note": "Foreigners are barred by Mexican law from political activity; joining a protest can lead to detention or deportation. Marches in Mexico City (often to the Zócalo) can close streets and metro stations at short notice.",
+  "sim": "Many US plans (AT&T, Verizon, T-Mobile) include Mexico roaming; check yours first. Otherwise a prepaid Telcel or AT&T México SIM from an OXXO shop or the carrier's store is cheap, and an eSIM that names Mexico works for short trips.",
+  "driving_side": "right",
+  "student_cards": "Federal museums and archaeological sites run by INAH give free or reduced entry to students and teachers with a Mexican school ID; foreign students with ISIC are sometimes, but not always, given the student rate. Sunday free entry at many INAH sites and museums applies to Mexican citizens and residents only.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "verification": "knowledge"
+}

@@ -1,0 +1,701 @@
+{
+  "id": "mexico-city",
+  "name": "Mexico City",
+  "country_code": "MX",
+  "region": "Latin America",
+  "lat": 19.4326,
+  "lng": -99.1332,
+  "timezone": "America/Mexico_City",
+  "currency": "MXN",
+  "languages": [
+    "Spanish"
+  ],
+  "tagline": "A high-altitude megacity of Aztec ruins, world-class museums, taco stands on every corner and leafy neighborhoods built for walking.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "Universidad Nacional Autónoma de México (UNAM)",
+      "Instituto Tecnológico Autónomo de México (ITAM)",
+      "Universidad Iberoamericana",
+      "Tecnológico de Monterrey (Mexico City campus)",
+      "US program centers and exchange partners of these universities"
+    ],
+    "note": "Mexico's capital and largest university city; UNAM's Ciudad Universitaria campus is a UNESCO World Heritage site. The US advisory for Mexico City is Level 2 (see country rules)."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MEX",
+        "name": "Benito Juárez International (AICM), Terminals 1 and 2",
+        "km_to_center": 8
+      },
+      {
+        "iata": "NLU",
+        "name": "Felipe Ángeles International (AIFA), Santa Lucía; used by some low-cost and cargo flights",
+        "km_to_center": 45
+      }
+    ],
+    "main_rail_stations": [
+      "Buenavista (Tren Suburbano commuter trains, including the line to AIFA airport)",
+      "Observatorio (El Insurgente interurban train to Toluca)"
+    ],
+    "intercity_bus": "Four main terminals by direction: Terminal Norte (Teotihuacán, Guanajuato, the north), TAPO (Puebla, Oaxaca, Veracruz, Yucatán), Terminal Sur Taxqueña (Taxco, Cuernavaca, Tepoztlán) and Terminal Poniente Observatorio (Toluca, Valle de Bravo). First-class lines: ADO, OCC, ETN, Primera Plus, Pullman de Morelos."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MEX",
+      "mode": "bus (Metrobús Line 4, Ruta Quetzalcóatl)",
+      "route": "Metrobús Line 4 from Terminal 1 (outside gate 7) and Terminal 2 (outside gate 4) via San Lázaro and the Centro Histórico",
+      "to": "Centro Histórico and Amajac station on Paseo de la Reforma",
+      "minutes": 60,
+      "price": 30,
+      "currency": "MXN",
+      "notes": "Cheapest direct ride into the center. Runs about 4:30am to midnight (from 5am on Sundays and holidays), every 7-10 minutes. No cash on board: pay with a Tarjeta de Movilidad Integrada (machines near gates 7-8 in T1 and 3-4 in T2; MXN 15 for the card plus the fare), a contactless bank card or a phone. Amajac to Terminal 1 took about an hour in a press test; allow 45-75 minutes. Since 16 November 2026 the ride between Terminals 1 and 2 alone costs MXN 6; trips to or from the city stay at MXN 30.",
+      "verification": "verified",
+      "sources": [
+        "https://www.chilango.com/noticias/transporte/nuevo-metrobus-quetzalcoatl-al-aeropuerto-de-cdmx-costo-ruta-y-tiempo/",
+        "https://emprendedor.com/ruta-quetzalcoatl-metrobus-cdmx-aicm-estaciones-costo-horarios/",
+        "https://www.record.com.mx/historia/oficial-anuncian-nueva-tarifa-para-el-metrobus-cuanto-cuesta-ahora-2026111818104250356"
+      ]
+    },
+    {
+      "from_iata": "MEX",
+      "mode": "metro",
+      "route": "Line 5 (yellow) from Terminal Aérea station, a short walk from Terminal 1",
+      "to": "Change at Pantitlán, Oceanía or La Raza for the center",
+      "minutes": 45,
+      "price": 5,
+      "currency": "MXN",
+      "notes": "The cheapest option at the flat MXN 5 metro fare, but crowded, with stairs and transfers; not practical with big luggage or at rush hour. There is no station at Terminal 2.",
+      "verification": "verified",
+      "source": "https://www.tvazteca.com/aztecanoticias/cuanto-cuesta-el-pasaje-en-cdmx-las-tarifas-actualizadas-metro-metrobus-trolebus-camiones-mundial-2026/"
+    },
+    {
+      "from_iata": "MEX",
+      "mode": "taxi",
+      "route": "Authorised airport taxi (taxi autorizado), prepaid at the company counters inside arrivals",
+      "to": "Roma Norte (fixed fare by zone)",
+      "minutes": 30,
+      "price": 370,
+      "currency": "MXN",
+      "notes": "Buy a ticket at an official counter inside the terminal and take the car from the rank; never go with someone who approaches you in the hall. Fares are fixed by destination zone and vehicle type: a March 2026 press comparison put a Yellow Cab sedan to Roma Norte at MXN 370 and to Polanco at MXN 440. In June 2026 the airport announced discounts by the 11 taxi companies and designated Uber and DiDi pickup zones at both terminals; app rides cost far less but pickup points change, so follow the airport signs. Expect 30-60 minutes depending on traffic.",
+      "verification": "verified",
+      "sources": [
+        "https://www.unotv.com/nacional/aicm-despliega-operativo-contra-uber-didi-revive-debate-tarifas-de-taxis-aeropuerto/",
+        "https://mexicobusiness.news/aerospace/news/aicm-cuts-taxi-fares-adds-uber-and-didi-pickup-zones"
+      ]
+    },
+    {
+      "from_iata": "NLU",
+      "mode": "train",
+      "route": "Tren Felipe Ángeles (Tren Suburbano extension) from AIFA-Clara Krause station",
+      "to": "Buenavista (connects with Metro Line B and Metrobús Lines 1 and 3)",
+      "minutes": 45,
+      "price": 110,
+      "currency": "MXN",
+      "notes": "Opened 26 April 2026 with a launch fare of MXN 45; the full Buenavista-AIFA fare became MXN 110 on 10 October 2026. About 43-45 minutes end to end. First trains around 5am on weekdays (later on weekends), last around midnight. Uses its own rechargeable card.",
+      "verification": "verified",
+      "sources": [
+        "https://www.cronica.com.mx/metropoli/2026/10/07/viajar-del-aifa-a-buenavista-costara-110-pesos-a-partir-del-10-de-octubre/",
+        "https://www.nmas.com.mx/economia/cuanto-costara-tren-suburbano-buenavista-aifa-estas-son-nuevas-tarifas-por-tipo-viaje/",
+        "https://www.unotv.com/nacional/sheinbaum-arranca-el-tren-al-aifa-con-recorrido-de-45-minutos-y-tarifa-promocional-de-lanzamiento/"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "A huge, very cheap Metro (12 lines, flat MXN 5) plus Metrobús rapid buses on their own lanes, trolleybuses, the Cablebús cable cars and a light rail to Xochimilco. Roma, Condesa, Juárez and the Centro Histórico are pleasant to walk; distances between neighborhoods are long, so most students mix walking, Metrobús and Uber or DiDi.",
+    "tickets": [
+      {
+        "name": "Metro single ride",
+        "price": 5,
+        "currency": "MXN",
+        "notes": "Flat fare with free transfers between Metro lines. Pay with the Tarjeta de Movilidad Integrada (TMI). The front cars are reserved for women and children at busy times.",
+        "verification": "verified",
+        "source": "https://www.tvazteca.com/aztecanoticias/cuanto-cuesta-el-pasaje-en-cdmx-las-tarifas-actualizadas-metro-metrobus-trolebus-camiones-mundial-2026/"
+      },
+      {
+        "name": "Metrobús single ride",
+        "price": 6,
+        "currency": "MXN",
+        "notes": "All lines except the airport service on Line 4 (MXN 30). Card only, no cash.",
+        "verification": "verified",
+        "source": "https://www.tvazteca.com/aztecanoticias/cuanto-cuesta-el-pasaje-en-cdmx-las-tarifas-actualizadas-metro-metrobus-trolebus-camiones-mundial-2026/"
+      },
+      {
+        "name": "Tarjeta de Movilidad Integrada (TMI) card",
+        "price": 15,
+        "currency": "MXN",
+        "notes": "One rechargeable card for Metro, Metrobús, Tren Ligero, Trolebús, Cablebús and Ecobici. Buy and top up at machines in Metro and Metrobús stations and at the airport. Share one card between friends if you like; it is not personal.",
+        "verification": "verified",
+        "source": "https://emprendedor.com/ruta-quetzalcoatl-metrobus-cdmx-aicm-estaciones-costo-horarios/"
+      },
+      {
+        "name": "Cablebús, Nochebús or Trolebús Elevado single",
+        "price": 7,
+        "currency": "MXN",
+        "notes": "Ordinary trolleybus lines cost MXN 4 and the Tren Ligero MXN 3.",
+        "verification": "verified",
+        "source": "https://www.tvazteca.com/aztecanoticias/cuanto-cuesta-el-pasaje-en-cdmx-las-tarifas-actualizadas-metro-metrobus-trolebus-camiones-mundial-2026/"
+      }
+    ],
+    "passes": [
+      "No unlimited tourist pass; at these fares a top-up on the TMI card is all you need",
+      "Ecobici bike-share plans (daily to annual) load onto the same TMI card or the app"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "App CDMX",
+      "Metro CDMX",
+      "Google Maps or Moovit (route planning)",
+      "Ecobici",
+      "Uber",
+      "DiDi"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "Cabify",
+      "inDrive"
+    ],
+    "bikes_scooters": "Ecobici, the public bike share, has hundreds of docks across Roma, Condesa, Juárez, Polanco, the Centro and Coyoacán; Paseo de la Reforma closes to cars for cyclists on Sunday mornings (Muévete en Bici). Traffic is heavy, so stick to bike lanes.",
+    "night_transport": "The Metro closes around midnight (background knowledge on exact hours). After that use Uber, DiDi or a taxi from a 'sitio' stand; the Nochebús night buses (MXN 7) run on a few main corridors. Do not hail taxis on the street, as the State Department advises."
+  },
+  "neighborhoods": [
+    {
+      "name": "Roma Norte",
+      "vibe": "Art-deco mansions, cafes, mezcal bars and taco stands",
+      "stay_here_if": "You want the classic student base, walkable and lively"
+    },
+    {
+      "name": "Condesa",
+      "vibe": "Tree-lined avenues around Parque México and Parque España, brunch and bars",
+      "stay_here_if": "You want leafy, safe-feeling streets with nightlife nearby"
+    },
+    {
+      "name": "Juárez",
+      "vibe": "Between Reforma and Roma; Korean food, cocktail bars and the Zona Rosa",
+      "stay_here_if": "You want central, well-connected and a bit cheaper than Roma"
+    },
+    {
+      "name": "Centro Histórico",
+      "vibe": "The Zócalo, cathedral, Templo Mayor, cantinas and the cheapest hostels",
+      "stay_here_if": "You want sights on your doorstep and do not mind quiet streets at night"
+    },
+    {
+      "name": "Coyoacán",
+      "vibe": "Colonial plazas, Frida Kahlo's Blue House, weekend markets, near UNAM",
+      "stay_here_if": "You study at UNAM or want a calmer, village-like base"
+    },
+    {
+      "name": "San Rafael and Santa María la Ribera",
+      "vibe": "Old residential barrios with theaters, a Moorish kiosk and local markets",
+      "stay_here_if": "You want lower rent and a neighborhood that feels local"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Museo Nacional de Antropología",
+      "category": "museum",
+      "why": "One of the world's great museums: the Aztec Sun Stone, Olmec heads and halls on every ancient Mexican culture",
+      "price_note": "INAH category I site: MXN 210 for foreign visitors and MXN 105 for Mexicans and foreign residents with proof in 2026. Sunday entry is free for Mexicans and residents only. Closed Mondays.",
+      "booking": "none",
+      "student_tip": "Give it a full morning and start with the Mexica (Aztec) hall in the middle of the ground floor",
+      "verification": "verified",
+      "source": "https://www.chilango.com/que-hacer/arte-y-cultura/precios-de-entrada-museos-cdmx-zonas-arqueologicas-del-pais-2026/"
+    },
+    {
+      "name": "Teotihuacán",
+      "category": "history",
+      "why": "The vast pre-Aztec city with the Pyramids of the Sun and Moon and the Avenue of the Dead, an hour north of the city",
+      "price_note": "MXN 210 for foreign visitors, MXN 105 for Mexicans and residents with proof; Sundays free for Mexicans and residents. INAH lists students and teachers with a valid ID as exempt; ask whether your foreign student card counts. Climbing the Pyramid of the Sun is not allowed.",
+      "booking": "none",
+      "student_tip": "Take an Autobuses Teotihuacán bus from Terminal Norte and arrive at opening to beat the heat and crowds; bring water, a hat and sunscreen",
+      "verification": "verified",
+      "source": "https://www.inah.gob.mx/images/boletines/2026/106/Boletin_106.pdf"
+    },
+    {
+      "name": "Zócalo, Metropolitan Cathedral and Templo Mayor",
+      "category": "landmark",
+      "why": "One of the world's biggest squares, the cathedral sinking into the old lakebed, and the excavated main temple of Aztec Tenochtitlan beside it",
+      "price_note": "Square and cathedral free. Templo Mayor museum is a paid INAH site; closed Mondays.",
+      "booking": "none"
+    },
+    {
+      "name": "Palacio de Bellas Artes",
+      "category": "culture",
+      "why": "Art-nouveau palace with murals by Rivera, Siqueiros and Orozco; the Ballet Folklórico performs here",
+      "price_note": "Paid entry to the murals and exhibitions; ballet tickets extra",
+      "booking": "recommended",
+      "student_tip": "The cafe on the top floor of the Sears building opposite has the classic view of the dome"
+    },
+    {
+      "name": "Bosque de Chapultepec and Chapultepec Castle",
+      "category": "outdoors",
+      "why": "A giant park with lakes, the hilltop castle (Museo Nacional de Historia) and several major museums",
+      "price_note": "Park free; the castle museum is a paid INAH site; closed Mondays",
+      "booking": "none"
+    },
+    {
+      "name": "Museo Frida Kahlo (Casa Azul), Coyoacán",
+      "category": "museum",
+      "why": "The blue house where Frida Kahlo was born, lived with Diego Rivera and died",
+      "price_note": "MXN 320 general, MXN 60 for students and teachers with valid ID, MXN 160 for Mexican residents. Tickets sold online only; no sales at the door. Closed Mondays.",
+      "booking": "required",
+      "student_tip": "Slots sell out days ahead; book as soon as your dates are fixed and bring your student ID",
+      "verification": "verified",
+      "source": "https://www.museofridakahlo.org.mx/en/visit/"
+    },
+    {
+      "name": "Xochimilco canals",
+      "category": "experience",
+      "why": "Ride a colourful trajinera boat through the last of the Aztec canals, with mariachis and food boats floating by",
+      "price_note": "Boats are hired by the hour at official per-boat rates posted at each embarcadero; split one with friends",
+      "booking": "none",
+      "student_tip": "Go on a weekday for quiet, a weekend for the party; take the Tren Ligero from Tasqueña"
+    },
+    {
+      "name": "Lucha libre at Arena México",
+      "category": "sports",
+      "why": "Masked wrestlers, a roaring crowd and cheap beer at the 'cathedral of lucha libre'",
+      "price_note": "Tickets at the box office or Ticketmaster; cheap seats for regular shows, more for big nights",
+      "booking": "recommended",
+      "student_tip": "Go with a group and take an app ride to and from the arena in Doctores"
+    },
+    {
+      "name": "Coyoacán and San Ángel",
+      "category": "neighborhood",
+      "why": "Cobbled colonial villages with plazas, markets, churros and weekend art markets",
+      "price_note": "Free to wander",
+      "booking": "none"
+    },
+    {
+      "name": "UNAM Ciudad Universitaria",
+      "category": "landmark",
+      "why": "UNESCO-listed campus with the mosaic-covered Central Library and the Olympic stadium",
+      "price_note": "Free to walk around; MUAC contemporary art museum is paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunday on Paseo de la Reforma when it closes to cars for cyclists and walkers",
+    "Free entry to many museums for everyone on Sundays; INAH sites are free on Sundays only for Mexicans and residents",
+    "Museo Soumaya in Plaza Carso, free",
+    "Parque México and Parque España in Condesa",
+    "Murals at the Secretaría de Educación Pública and San Ildefonso in the Centro",
+    "Noche de Museos on the last Wednesday of the month, with late openings and events"
+  ],
+  "student_discounts": [
+    "Museo Frida Kahlo: MXN 60 student ticket instead of MXN 320 with valid student ID",
+    "INAH sites list students with a valid ID as exempt; foreign student cards are accepted at some ticket desks and refused at others",
+    "Many private museums and theaters give a student rate; always ask for 'tarifa de estudiante'"
+  ],
+  "hidden_gems": [
+    "Biblioteca Vasconcelos, the 'mega library' with a whale skeleton",
+    "Mercado de Jamaica flower market",
+    "Casa Luis Barragán (book far ahead)",
+    "Museo Anahuacalli, Diego Rivera's volcanic-stone pyramid",
+    "Cablebús Line 2 over Iztapalapa's painted rooftops",
+    "Kiosco Morisco in Santa María la Ribera"
+  ],
+  "day_trips": [
+    {
+      "name": "Teotihuacán",
+      "minutes": 60,
+      "mode": "bus from Terminal Norte",
+      "why": "The Pyramids of the Sun and Moon"
+    },
+    {
+      "name": "Puebla and Cholula",
+      "minutes": 140,
+      "mode": "ADO bus from TAPO",
+      "why": "Talavera tiles, mole poblano and the giant pyramid under a church in Cholula"
+    },
+    {
+      "name": "Tepoztlán",
+      "minutes": 90,
+      "mode": "bus from Terminal Sur Taxqueña",
+      "why": "Hike to the Tepozteco hilltop temple and browse the weekend market"
+    },
+    {
+      "name": "Taxco",
+      "minutes": 170,
+      "mode": "bus from Terminal Sur Taxqueña",
+      "why": "White hill town of silver shops and a baroque church; go and return in daylight"
+    },
+    {
+      "name": "Nevado de Toluca",
+      "minutes": 120,
+      "mode": "tour or car via Toluca",
+      "why": "Crater lakes inside a 4,600 m volcano; dress warmly and go slowly at altitude"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "oaxaca",
+    "merida",
+    "san-jose-cr"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Tacos al pastor, carved from the spit with pineapple",
+      "Tlacoyos and quesadillas from a street griddle (in Mexico City they may come without cheese unless you ask)",
+      "Chilaquiles for breakfast",
+      "Tamales and atole from a morning street cart",
+      "Pozole",
+      "Churros with hot chocolate at El Moro",
+      "Pulque, the ancient fermented agave drink, in a pulquería"
+    ],
+    "cheap_eats": [
+      "Street taco stands, the cheapest full meal in town",
+      "Comida corrida: a set lunch of soup, rice, main and agua fresca at a fonda",
+      "Market food courts (fondas) in Mercado de Coyoacán and Mercado Medellín",
+      "Tortas and guajolotas from street stalls"
+    ],
+    "coffee": [
+      "Specialty cafes all over Roma and Condesa using Mexican beans from Chiapas, Veracruz and Oaxaca"
+    ],
+    "markets": [
+      "Mercado de San Juan (gourmet and exotic)",
+      "Mercado de Coyoacán (tostadas)",
+      "Mercado Medellín (Roma, Latin American produce)",
+      "Mercado de Jamaica (flowers)",
+      "La Merced (vast wholesale market; go by day with care for your bag)"
+    ],
+    "typical_prices": {
+      "coffee": 50,
+      "beer": 60,
+      "cheap_meal": 120,
+      "sit_down_meal": 350,
+      "currency": "MXN",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Roma Norte (around Álvaro Obregón and Colima)",
+        "vibe": "Mezcalerías, cocktail bars and small clubs; the student default"
+      },
+      {
+        "name": "Condesa (Tamaulipas and Nuevo León)",
+        "vibe": "Busy bar strip and late clubs"
+      },
+      {
+        "name": "Zona Rosa and Juárez",
+        "vibe": "The city's main LGBTQ+ nightlife around Calle Amberes"
+      },
+      {
+        "name": "Centro Histórico",
+        "vibe": "Old cantinas, rooftop bars and pulquerías; quieter late at night"
+      },
+      {
+        "name": "Plaza Garibaldi",
+        "vibe": "Mariachi bands for hire around the square; go in a group and take an app ride"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Salón Los Ángeles",
+        "type": "dance hall",
+        "note": "Legendary dance hall in colonia Guerrero, open since 1937, with live orchestras for danzón, salsa, mambo and swing; it celebrated its 89th anniversary in August 2026"
+      },
+      {
+        "name": "Arena México",
+        "type": "lucha libre arena",
+        "note": "Home of CMLL lucha libre since the 1950s, with shows several nights a week through 2026; a classic group night out"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Salón Los Ángeles was confirmed by August 2026 coverage of its anniversary program; Arena México by CMLL show listings during 2026.",
+    "typical_hours": "Dinner from about 8pm; bars fill from 10pm; clubs run to about 3am or later on Fridays and Saturdays.",
+    "dress_code_note": "Casual in Roma and Centro cantinas; some Polanco and Condesa clubs want smart shoes and no sportswear. Bring ID (a passport copy is usually accepted; some clubs want the original).",
+    "student_nights": "Bars run 2x1 ('dos por uno') drink deals early in the week; ask at the door. Watch your drink, keep track of the bill and take an app ride home."
+  },
+  "cannabis": {
+    "status": "illegal to buy or sell; personal use only under a federal permit",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in the street, parks and plazas is an offence under Mexico City's civic law and can bring a fine, a short arrest or community service. Shops stop selling alcohol at night, and 'ley seca' (dry law) closes sales on election days and some holidays.",
+    "verification": "verified",
+    "source": "https://politica.expansion.mx/cdmx/2019/08/10/primeros-chilangos-cumplen-trabajo-comunitario-para-evitar-arresto-y-multas"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Zona Maco contemporary art fair"
+    ],
+    "Mar": [
+      "Vive Latino rock festival",
+      "Spring equinox crowds at Teotihuacán"
+    ],
+    "Apr": [
+      "Semana Santa and the Passion play in Iztapalapa (March or April)"
+    ],
+    "Jun": [
+      "Marcha del Orgullo LGBTTTI (Pride), one of Latin America's biggest"
+    ],
+    "Sep": [
+      "Independence: El Grito in the Zócalo on the night of 15 September and the military parade on 16 September"
+    ],
+    "Oct": [
+      "Formula 1 Mexico City Grand Prix (late October or early November)"
+    ],
+    "Nov": [
+      "Día de Muertos: altars, the Zócalo offerings and the big parade (late October to 2 November)",
+      "Corona Capital music festival"
+    ],
+    "Dec": [
+      "Virgin of Guadalupe pilgrimage to the Basilica (12 December)",
+      "Posadas and Christmas lights"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Oct",
+      "Nov",
+      "Feb",
+      "Mar"
+    ],
+    "shoulder": [
+      "Dec",
+      "Jan",
+      "Apr",
+      "May"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Sep",
+        "why": "Rainy season: heavy afternoon storms most days, flooded streets and slower traffic; mornings are usually fine."
+      },
+      {
+        "month": "Apr-May",
+        "why": "The warmest, driest weeks bring the worst smog and occasional air-quality alerts; take it easy if you have asthma."
+      }
+    ],
+    "weather_summary": "Spring-like all year at 2,240 m: warm sunny days and cool nights, a dry season from about November to April and a rainy season with afternoon storms from about June to September. Winter nights can be chilly and most homes have no heating."
+  },
+  "costs": {
+    "hostel_bed": [
+      300,
+      600
+    ],
+    "budget_hotel": [
+      900,
+      1700
+    ],
+    "mid_hotel": [
+      1700,
+      3500
+    ],
+    "daily_budget": 1100,
+    "currency": "MXN",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "3.5% of the room price at hotels and hostels (Mexico City's lodging tax, ISH); houses and apartments rented through a platform or other intermediary pay 5%. Charged on top of 16% VAT.",
+      "verification": "verified",
+      "sources": [
+        "https://praxiumconsultores.com/blog/impuesto-sobre-hospedaje-por-estado-2026",
+        "https://www.elcontribuyente.mx/impuesto-sobre-hospedaje/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Mexico City is Level 2 in the US advisory, the same as the country overall. Most visits are trouble-free in the central neighborhoods; the main risks are pickpocketing and phone snatching, street-hailed taxis, and robbery with forced ATM withdrawals late at night.",
+    "pickpocket_hotspots": [
+      "Metro at rush hour, especially Lines 1, 2 and 3 and big transfer stations such as Pino Suárez, Hidalgo and Pantitlán",
+      "Metrobús Line 1 on Insurgentes",
+      "Centro Histórico streets around the Zócalo and Madero",
+      "Markets such as La Merced and Mercado de Sonora",
+      "Crowded events: Independence night, Día de Muertos parade, concerts"
+    ],
+    "scams": [
+      "Unregistered taxis hailed on the street, linked to robberies and 'express kidnappings'; use apps or a sitio stand",
+      "People approaching you inside the airport offering a cheaper ride; buy authorised taxis only at the counters",
+      "Virtual kidnapping calls claiming a friend or relative is held; hang up and contact them directly",
+      "ATM skimmers on street machines; use ATMs inside banks or malls",
+      "Bars that inflate the bill or add unordered items; check before paying"
+    ],
+    "areas_caution_night": [
+      "Quiet streets of the Centro Histórico once shops close; stick to busy streets or take an app ride",
+      "Plaza Garibaldi and Arena México's surroundings late at night; arrive and leave by app ride in a group"
+    ],
+    "emergency": "911",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in most restaurants, bars and shops in Roma, Condesa and Polanco; street food, markets, pulquerías and small fondas want cash. Carry small notes; vendors often cannot change a MXN 500 note.",
+    "tap_water": "Do not drink it; buy bottled or garrafón water. Restaurant ice is normally purified.",
+    "plug": "Type A/B, 127V (US plugs fit)",
+    "sim_esim": "Many US plans include Mexico; otherwise buy a Telcel prepaid SIM at an OXXO or an eSIM that names Mexico.",
+    "closures": "Most museums close on Mondays. Banks and offices close on national holidays (16 September, 20 November); 1-2 November and Christmas week change opening hours.",
+    "lgbtq": "Very open by Latin American standards: same-sex marriage is legal, the Zona Rosa is the gay district and Pride in June draws huge crowds.",
+    "accessibility": "Uneven pavements, high curbs and many Metro stations with only stairs make it hard going; Metrobús stations are mostly level-boarding with ramps. The altitude adds strain for people with heart or lung conditions."
+  },
+  "etiquette": [
+    "Greet with 'buenos días' or 'buenas tardes' when you enter a shop or taxi",
+    "Lunch (comida) is the main meal, roughly 2-4pm",
+    "Ask for the bill ('la cuenta, por favor'); it will not come until you do",
+    "Let people off the Metro before boarding and respect the women-only cars",
+    "Say 'provecho' to people eating as you pass their table"
+  ],
+  "rules_and_fines_2026": [
+    "Drinking in the street, parks and plazas is a civic offence that can mean a fine, a short arrest or community service",
+    "Smoking cannabis in public is also policed as a civic offence even though personal use has court protection (see country rules)",
+    "E-cigarettes and vapes may not be brought into Mexico; customs confiscates them",
+    "Foreigners may not take part in political demonstrations; joining one can lead to detention or deportation",
+    "Hoy No Circula keeps cars off the road one weekday a week by plate number (relevant if you rent a car)"
+  ],
+  "whats_new_2026": [
+    "Mexico City hosted the opening match of the 2026 FIFA World Cup on 11 June 2026 at the renamed Estadio Banorte (formerly Azteca)",
+    "Metrobús Line 4's Ruta Quetzalcóatl has linked both airport terminals with the Centro Histórico and Reforma (Amajac) since 30 January 2026, for MXN 30",
+    "The Tren Felipe Ángeles from Buenavista to AIFA airport opened on 26 April 2026; the full fare rose from a MXN 45 launch price to MXN 110 on 10 October 2026",
+    "INAH ticket prices rose for 2026: MXN 210 for foreign visitors at top sites such as Teotihuacán and the Anthropology Museum",
+    "In June 2026 AICM announced discounts on authorised airport taxis and designated Uber and DiDi pickup zones",
+    "Since 16 November 2026 the Metrobús between AICM Terminals 1 and 2 costs MXN 6"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 6,
+    "trip_tags": [
+      "museums",
+      "food",
+      "history",
+      "nightlife",
+      "street-food",
+      "day-trips"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Apr",
+      "Nov",
+      "Dec"
+    ],
+    "notes": "Mexico's main air hub and the cheapest base for flights around the country. Food and transit are very cheap; Roma and Condesa lodging has crept toward Lisbon prices. Boost late October to 2 November (Día de Muertos); penalize afternoon rain June-September. Allow a day to adjust to the altitude."
+  },
+  "entry_us_citizens": {
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "sources": [
+    {
+      "label": "Chilango: Metrobús Ruta Quetzalcóatl to the airport (February 2026)",
+      "url": "https://www.chilango.com/noticias/transporte/nuevo-metrobus-quetzalcoatl-al-aeropuerto-de-cdmx-costo-ruta-y-tiempo/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Emprendedor: Ruta Quetzalcóatl stations, card and hours",
+      "url": "https://emprendedor.com/ruta-quetzalcoatl-metrobus-cdmx-aicm-estaciones-costo-horarios/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Récord: AICM inter-terminal Metrobús cut to MXN 6 (November 2026)",
+      "url": "https://www.record.com.mx/historia/oficial-anuncian-nueva-tarifa-para-el-metrobus-cuanto-cuesta-ahora-2026111818104250356",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "TV Azteca: Mexico City transit fares 2026",
+      "url": "https://www.tvazteca.com/aztecanoticias/cuanto-cuesta-el-pasaje-en-cdmx-las-tarifas-actualizadas-metro-metrobus-trolebus-camiones-mundial-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Uno TV: AICM taxi fares vs Uber and DiDi (March 2026)",
+      "url": "https://www.unotv.com/nacional/aicm-despliega-operativo-contra-uber-didi-revive-debate-tarifas-de-taxis-aeropuerto/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Mexico Business News: AICM taxi discounts and app pickup zones (June 2026)",
+      "url": "https://mexicobusiness.news/aerospace/news/aicm-cuts-taxi-fares-adds-uber-and-didi-pickup-zones",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Crónica: Buenavista-AIFA train fare MXN 110 from 10 October 2026",
+      "url": "https://www.cronica.com.mx/metropoli/2026/10/07/viajar-del-aifa-a-buenavista-costara-110-pesos-a-partir-del-10-de-octubre/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "N+: Buenavista-AIFA fare table and timetable",
+      "url": "https://www.nmas.com.mx/economia/cuanto-costara-tren-suburbano-buenavista-aifa-estas-son-nuevas-tarifas-por-tipo-viaje/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Uno TV: Tren Felipe Ángeles opens, 45-minute trip",
+      "url": "https://www.unotv.com/nacional/sheinbaum-arranca-el-tren-al-aifa-con-recorrido-de-45-minutos-y-tarifa-promocional-de-lanzamiento/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Chilango: INAH museum and site prices 2026",
+      "url": "https://www.chilango.com/que-hacer/arte-y-cultura/precios-de-entrada-museos-cdmx-zonas-arqueologicas-del-pais-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "INAH Bulletin 106 (13 March 2026): Teotihuacán ticket prices and exemptions",
+      "url": "https://www.inah.gob.mx/images/boletines/2026/106/Boletin_106.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Museo Frida Kahlo: visit and ticket prices",
+      "url": "https://www.museofridakahlo.org.mx/en/visit/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Praxium: lodging tax by state 2026 (Mexico City art. 164 Código Fiscal)",
+      "url": "https://praxiumconsultores.com/blog/impuesto-sobre-hospedaje-por-estado-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Contribuyente: ISH rates by state 2026",
+      "url": "https://www.elcontribuyente.mx/impuesto-sobre-hospedaje/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Expansión: Mexico City civic offences (public drinking, cannabis)",
+      "url": "https://politica.expansion.mx/cdmx/2019/08/10/primeros-chilangos-cumplen-trabajo-comunitario-para-evitar-arresto-y-multas",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "La Jornada: Salón Los Ángeles in 2026",
+      "url": "https://www.jornada.com.mx/2026/08/02/espectaculos/a27n1esp",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Excélsior: Salón Los Ángeles 89th anniversary program",
+      "url": "https://www.excelsior.com.mx/ciudad-de-mexico/salon-angeles-aniversario",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Fox Sports México: CMLL shows at Arena México, 2026",
+      "url": "https://www.foxsports.com.mx/2026/06/04/que-eventos-tendra-el-cmll-durante-el-mundial-2026-cartelera-de-luchas-en-junio-y-julio/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Travel Market Report: Mexico advisory state levels (June 2026)",
+      "url": "https://www.travelmarketreport.com/destinations/articles/us-updated-mexico-travel-advisory-2026-terrorism-crime-and-kidnapping",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information (data feed)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Metro opening hours and whether Metro gates take contactless bank cards (metro.cdmx.gob.mx could not be opened)",
+      "Current AICM authorised taxi fares by zone after the June 2026 discount announcement (MXN 370 to Roma Norte is a March 2026 press figure)",
+      "Location of Uber and DiDi pickup zones at AICM",
+      "Templo Mayor, Chapultepec Castle and Bellas Artes 2026 prices",
+      "Whether foreign student IDs get free entry at INAH sites",
+      "Ecobici plan prices",
+      "Mexico City public-drinking fine amounts under the current Civic Culture Law",
+      "Lodging tax: confirm 3.5%/5% against the current Código Fiscal text",
+      "Venue list (Salón Los Ángeles, Arena México)",
+      "Event dates for 2027"
+    ]
+  }
+}

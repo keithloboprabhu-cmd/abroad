@@ -1,0 +1,534 @@
+{
+  "id": "oaxaca",
+  "name": "Oaxaca",
+  "country_code": "MX",
+  "region": "Latin America",
+  "lat": 17.0732,
+  "lng": -96.7266,
+  "timezone": "America/Mexico_City",
+  "currency": "MXN",
+  "languages": [
+    "Spanish",
+    "Zapotec and Mixtec are widely spoken in the surrounding valleys"
+  ],
+  "tagline": "A colourful colonial city in a mountain valley, famous for mole, mezcal, Zapotec ruins and Mexico's most moving Day of the Dead.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universidad Autónoma Benito Juárez de Oaxaca (UABJO)",
+      "Spanish-language schools in the Centro and Jalatlaco",
+      "US faculty-led and language programs"
+    ],
+    "note": "A favourite base for Spanish immersion, anthropology and food-studies programs; small enough to walk everywhere. The US advisory for Oaxaca state is Level 2 (see country rules)."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "OAX",
+        "name": "Oaxaca International (Xoxocotlán)",
+        "km_to_center": 8
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "ADO and OCC first-class buses use the 1st-class terminal on Calzada Niños Héroes de Chapultepec, north of the Centro: about 6-7 hours to Mexico City (TAPO), with night buses. Smaller lines and vans run to the coast (Puerto Escondido, Huatulco, Mazunte)."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "OAX",
+      "mode": "shared van (colectivo)",
+      "route": "Airport transport counter in arrivals; shared van drops at hotels",
+      "to": "Centro Histórico (zone 1)",
+      "minutes": 40,
+      "price": 135,
+      "currency": "MXN",
+      "notes": "Pay at the official transport booth inside arrivals (cash or card), not outside. Vans leave when full and drop passengers one by one, so allow 30-50 minutes. Zone 2 (outer neighborhoods) costs MXN 210. Late arrivals may find no van running. Price from an August 2026 travel guide; the airport operator does not publish fares.",
+      "verification": "verified",
+      "source": "https://www.mexicotravelandleisure.com/blog/oaxaca-airport-transportation/"
+    },
+    {
+      "from_iata": "OAX",
+      "mode": "taxi",
+      "route": "Private airport taxi (taxi especial), prepaid at the same booth",
+      "to": "Centro Histórico (zone 1)",
+      "minutes": 25,
+      "price": 490,
+      "currency": "MXN",
+      "notes": "Fixed fare by zone (MXN 715 to zone 2); hand the receipt to the driver outside. The better choice for two or more people or late at night. Do not count on Uber or DiDi at the airport. Price from an August 2026 travel guide.",
+      "verification": "verified",
+      "source": "https://www.mexicotravelandleisure.com/blog/oaxaca-airport-transportation/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 5,
+    "transit_summary": "The Centro, Jalatlaco, Xochimilco and the markets are all within a 20-minute walk. City buses, including the BinniBus network, reach outer areas; colectivo taxis and second-class buses run to the valley villages from around the Central de Abastos and Periférico.",
+    "tickets": [
+      {
+        "name": "BinniBus city bus (with card)",
+        "price": 8,
+        "currency": "MXN",
+        "notes": "MXN 10 if you pay cash (since 1 June 2026); students and seniors with a registered card pay MXN 4. Cards are sold at BinniBus service points and cashiers.",
+        "verification": "verified",
+        "source": "https://www.unotv.com/estados/oaxaca/tarifa-binnibus-aumenta-desde-hoy-1-junio-oaxaca-esto-pagaran-quienes-no-tengan-tarjeta/"
+      }
+    ],
+    "passes": [
+      "BinniBus card for the city network; registered student cards get half fare"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Google Maps",
+      "Moovit",
+      "DiDi"
+    ],
+    "rideshare": [
+      "DiDi (patchy)",
+      "Licensed taxis and taxi stands (sitios)"
+    ],
+    "bikes_scooters": "No large public bike share. Bike tours to the villages and mezcal distilleries are popular, and the Centro's cobbles and pedestrian streets make walking easier than cycling.",
+    "night_transport": "Buses thin out by about 10pm. Use a taxi from a sitio stand or one called by your hostel or bar; agree the fare before you get in, as most taxis have no meter. App rides are not reliably available."
+  },
+  "neighborhoods": [
+    {
+      "name": "Centro Histórico",
+      "vibe": "Andador Macedonio Alcalá, Santo Domingo, cafes, galleries and most hostels",
+      "stay_here_if": "You want everything on foot"
+    },
+    {
+      "name": "Jalatlaco",
+      "vibe": "Cobbled lanes, murals and small cafes a few blocks east of the Centro",
+      "stay_here_if": "You want quieter streets close to the action"
+    },
+    {
+      "name": "Xochimilco (Oaxaca)",
+      "vibe": "Old barrio north of Santo Domingo with an aqueduct, street art and local bakeries",
+      "stay_here_if": "You want a residential feel and cheaper rooms"
+    },
+    {
+      "name": "Barrio de la Soledad and Calle Independencia",
+      "vibe": "West side of the Centro near the Basílica de la Soledad and its ice-cream stands",
+      "stay_here_if": "You want to be near the markets and bus links"
+    },
+    {
+      "name": "Reforma",
+      "vibe": "Modern residential district north of the Centro with supermarkets and gyms",
+      "stay_here_if": "You are staying a semester and want an apartment"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Monte Albán",
+      "category": "history",
+      "why": "The Zapotec capital on a flattened mountaintop above the city, with plazas, temples and huge views over three valleys",
+      "price_note": "INAH category I site: MXN 210 for foreign visitors, MXN 105 for Mexicans and residents in 2026. Sunday free entry is for Mexicans and residents only.",
+      "booking": "none",
+      "student_tip": "Shuttle buses leave from the Centro in the morning; go early for cooler air and bring a hat and water",
+      "verification": "verified",
+      "source": "https://www.chilango.com/que-hacer/arte-y-cultura/precios-de-entrada-museos-cdmx-zonas-arqueologicas-del-pais-2026/"
+    },
+    {
+      "name": "Templo de Santo Domingo and Museo de las Culturas de Oaxaca",
+      "category": "museum",
+      "why": "A gilded baroque church and the former monastery beside it, holding the gold treasure of Monte Albán's Tomb 7",
+      "price_note": "Church free; the museum is a paid INAH site; closed Mondays",
+      "booking": "none"
+    },
+    {
+      "name": "Jardín Etnobotánico",
+      "category": "outdoors",
+      "why": "Cactus and agave garden in the old monastery grounds, shown on guided tours only",
+      "price_note": "Paid guided tours at set times; English tours run on fewer days",
+      "booking": "recommended"
+    },
+    {
+      "name": "Mercado 20 de Noviembre and Mercado Benito Juárez",
+      "category": "food",
+      "why": "Smoke-filled 'pasillo de carnes asadas' where you pick meat to grill, plus mole, chocolate and chapulines (grasshoppers)",
+      "price_note": "Free to wander; very cheap food",
+      "booking": "none"
+    },
+    {
+      "name": "Hierve el Agua",
+      "category": "outdoors",
+      "why": "Mineral springs and 'petrified waterfalls' on a cliff edge, with pools for swimming",
+      "price_note": "Small community entry fee, paid in cash; closures happen during local disputes, so check before going",
+      "booking": "none"
+    },
+    {
+      "name": "Mitla",
+      "category": "history",
+      "why": "Zapotec and Mixtec palaces covered in intricate stone mosaics, unlike anything else in Mexico",
+      "price_note": "Paid INAH site",
+      "booking": "none"
+    },
+    {
+      "name": "Árbol del Tule",
+      "category": "unique",
+      "why": "A Montezuma cypress with one of the widest trunks on Earth, in a churchyard 20 minutes from town",
+      "price_note": "Small entry fee",
+      "booking": "none"
+    },
+    {
+      "name": "Andador Macedonio Alcalá and the Zócalo",
+      "category": "neighborhood",
+      "why": "The pedestrian street from Santo Domingo to the shaded main square, with street musicians and evening crowds",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Mezcal distilleries (palenques) of Santiago Matatlán",
+      "category": "experience",
+      "why": "See agave roasted in earth pits and stone-milled in the self-styled 'world capital of mezcal'",
+      "price_note": "Tours and tastings vary by palenque; small family distilleries often charge little or ask you to buy a bottle",
+      "booking": "recommended",
+      "student_tip": "Go with a guide who knows small producers rather than the big roadside tasting rooms"
+    },
+    {
+      "name": "Teotitlán del Valle",
+      "category": "culture",
+      "why": "Zapotec weaving village where families dye wool with cochineal and indigo",
+      "price_note": "Free to visit workshops; rugs are priced by size and quality",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Evening paseo on the Andador Macedonio Alcalá",
+    "Free concerts and dancing in the Zócalo and outside the Basílica de la Soledad",
+    "Ice cream ('nieves') in the Plaza de la Danza by the Soledad",
+    "Street art walks through Jalatlaco and Xochimilco",
+    "Cerro del Fortín viewpoint above the Guelaguetza auditorium",
+    "Market lunches for a few dollars"
+  ],
+  "student_discounts": [
+    "Registered student cards ride BinniBus city buses for MXN 4",
+    "INAH sites list students with a valid ID as exempt; foreign student cards are accepted at some ticket desks and refused at others",
+    "Language schools often bundle cooking classes, dance lessons and excursions at student prices"
+  ],
+  "hidden_gems": [
+    "Biblioteca Andrés Henestrosa and its quiet courtyard",
+    "Centro Fotográfico Manuel Álvarez Bravo (free photography exhibitions)",
+    "Museo Textil de Oaxaca",
+    "San Agustín Etla's arts center in a converted textile mill",
+    "Sunday market at Tlacolula de Matamoros",
+    "Pueblos Mancomunados cloud-forest hiking in the Sierra Norte"
+  ],
+  "day_trips": [
+    {
+      "name": "Monte Albán",
+      "minutes": 25,
+      "mode": "shuttle bus or taxi",
+      "why": "Zapotec mountaintop city"
+    },
+    {
+      "name": "Mitla and Hierve el Agua",
+      "minutes": 100,
+      "mode": "tour van or colectivo",
+      "why": "Mosaic palaces and cliff-top mineral pools; combine with Tule and a palenque"
+    },
+    {
+      "name": "Tlacolula Sunday market",
+      "minutes": 45,
+      "mode": "colectivo or second-class bus",
+      "why": "One of the region's biggest Indigenous markets; try the barbacoa"
+    },
+    {
+      "name": "San Martín Tilcajete and San Antonio Arrazola",
+      "minutes": 45,
+      "mode": "taxi or tour",
+      "why": "Workshops carving and painting alebrijes, the bright wooden creatures"
+    },
+    {
+      "name": "Sierra Norte (Pueblos Mancomunados)",
+      "minutes": 100,
+      "mode": "community transport or tour",
+      "why": "Pine and cloud-forest trails between Zapotec villages with simple cabins"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "mexico-city",
+    "merida",
+    "san-jose-cr"
+  ],
+  "food_drink": {
+    "must_try": [
+      "The moles: negro, coloradito, amarillo and more",
+      "Tlayuda, the giant crisp tortilla with beans, quesillo and meat",
+      "Quesillo (Oaxacan string cheese)",
+      "Chapulines (toasted grasshoppers) with lime and chili",
+      "Tejate, a cold maize-and-cacao drink sold in markets",
+      "Hot chocolate ground with cinnamon and almonds",
+      "Mezcal, sipped slowly with orange and sal de gusano"
+    ],
+    "cheap_eats": [
+      "Pasillo de carnes asadas in Mercado 20 de Noviembre",
+      "Evening tlayuda stands, cooked over charcoal",
+      "Empanadas de amarillo and memelas from market fondas",
+      "Comida corrida set lunches near the markets"
+    ],
+    "coffee": [
+      "Specialty cafes in the Centro and Jalatlaco roasting beans from Oaxaca's own Pluma and Sierra Mazateca regions"
+    ],
+    "markets": [
+      "Mercado 20 de Noviembre (cooked food)",
+      "Mercado Benito Juárez (produce, chocolate, crafts)",
+      "Central de Abastos (vast wholesale market; go by day)",
+      "Tlacolula Sunday market",
+      "Mercado de la Merced (breakfasts)"
+    ],
+    "typical_prices": {
+      "coffee": 45,
+      "beer": 50,
+      "cheap_meal": 100,
+      "sit_down_meal": 300,
+      "currency": "MXN",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Centro Histórico (Alcalá, 5 de Mayo, Murguía)",
+        "vibe": "Mezcalerías, cocktail bars and rooftop terraces within a few blocks"
+      },
+      {
+        "name": "Jalatlaco",
+        "vibe": "Low-key bars and cafes for a quieter night"
+      },
+      {
+        "name": "Around the Zócalo",
+        "vibe": "Terraces, live music and street dancing on weekends"
+      }
+    ],
+    "venues": [
+      {
+        "name": "In Situ Mezcalería",
+        "type": "mezcal bar",
+        "note": "Ulises Torrentera's long-running mezcalería on Vicente Guerrero with well over a hundred traditional mezcals; a place to learn, not to party"
+      },
+      {
+        "name": "Mezcaloteca",
+        "type": "mezcal tasting room",
+        "note": "Small tasting room focused on traditional family producers; tastings are guided"
+      },
+      {
+        "name": "Sabina Sabe",
+        "type": "cocktail bar",
+        "note": "Mezcal-cocktail bar on 5 de Mayo that stays busy past midnight"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. All three were described as operating in an August 2026 Mezcalistas article on Oaxaca's bars; Mezcaloteca may need a reservation.",
+    "typical_hours": "Bars from about 7pm; most close around 1-2am, with a few clubs later on weekends.",
+    "dress_code_note": "Casual. Bring a layer: nights at 1,550 m are cool from November to February.",
+    "student_nights": "Language schools and hostels organise mezcal tastings, salsa nights and bar meetups; bars run 2x1 deals early in the week."
+  },
+  "cannabis": {
+    "status": "illegal to buy or sell; personal use only under a federal permit",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in the street and plazas is not allowed and can be fined by municipal police; sales are restricted at night and on 'ley seca' days such as elections.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Semana Santa processions (March or April)"
+    ],
+    "Jul": [
+      "Guelaguetza, Oaxaca's great festival of regional dance; in 2026 the Lunes del Cerro shows were on 20 and 27 July in the Guelaguetza Auditorium, with parades (convites) and mezcal fairs around them"
+    ],
+    "Oct": [
+      "Día de Muertos preparations: altars, marigold markets and comparsas start late in the month"
+    ],
+    "Nov": [
+      "Día de Muertos (31 October to 2 November): cemetery vigils in Xoxocotlán and comparsa street parades"
+    ],
+    "Dec": [
+      "Virgen de la Soledad, the city's patron (18 December)",
+      "Noche de Rábanos, carved-radish contest in the Zócalo (23 December)"
+    ]
+  },
+  "events_verification": "Guelaguetza 2026 dates verified; others knowledge (recurring; confirm yearly dates)",
+  "events_sources": [
+    "https://www.mexicodesconocido.com.mx/guelaguetza-2026.html",
+    "https://www.cronica.com.mx/estados/2026/05/21/gobierno-de-oaxaca-presenta-la-guelaguetza-2026-con-mas-de-140-actividades/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "Oct",
+      "Nov",
+      "Feb",
+      "Mar"
+    ],
+    "shoulder": [
+      "Jan",
+      "Apr",
+      "Jul",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Sep",
+        "why": "Rainy season with afternoon storms; Hierve el Agua and rural roads can close. July is still busy for the Guelaguetza."
+      },
+      {
+        "month": "Oct-Nov",
+        "why": "Día de Muertos week (about 28 October to 2 November) sells out months ahead and prices jump; book early."
+      },
+      {
+        "month": "May",
+        "why": "The hottest month, often above 30°C at midday, before the rains."
+      }
+    ],
+    "weather_summary": "Mild highland climate at about 1,550 m: warm sunny days all year, cool nights in winter, a hot dry spring and a rainy season with afternoon storms from about June to September."
+  },
+  "costs": {
+    "hostel_bed": [
+      250,
+      500
+    ],
+    "budget_hotel": [
+      700,
+      1400
+    ],
+    "mid_hotel": [
+      1400,
+      3000
+    ],
+    "daily_budget": 850,
+    "currency": "MXN",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "3% of the room price at hotels, hostels and guesthouses (Oaxaca state lodging tax); houses and apartments rented for short stays pay 5%, a rate set by the state's December 2025 reform and collected by platforms such as Airbnb. Charged on top of 16% VAT.",
+      "verification": "verified",
+      "source": "https://www.finanzasoaxaca.gob.mx/pdf/asistencia/leyes_fiscales/VIGENTES/pdf/LEY_ESTATAL_DE_HACIENDA%202026.pdf"
+    }
+  },
+  "safety": {
+    "overall": "Oaxaca state is Level 2 in the US advisory. The city itself is calm and walkable by day and evening; the most common disruption is protest marches and road blockades (often by the teachers' union) that can close streets or the airport road at short notice.",
+    "pickpocket_hotspots": [
+      "Mercado 20 de Noviembre and Benito Juárez",
+      "Central de Abastos",
+      "Crowds at the Guelaguetza convites and Día de Muertos comparsas",
+      "Second-class buses and colectivos to the villages"
+    ],
+    "scams": [
+      "'Mezcal tours' that only visit commission-paying tasting rooms",
+      "Taxis without meters quoting high fares to visitors; agree the price first or use a sitio",
+      "Rugs and alebrijes passed off as handmade or naturally dyed; buy in the villages from the makers"
+    ],
+    "areas_caution_night": [
+      "Empty streets on the edges of the Centro and around the Central de Abastos late at night; take a taxi back"
+    ],
+    "emergency": "911",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cash for markets, street food, colectivos, village workshops and community sites like Hierve el Agua; cards in most restaurants, bars and hotels in the Centro. ATMs are in the Centro; withdraw in town before heading to the villages.",
+    "tap_water": "Do not drink it; use bottled or filtered water. Hostels usually have a garrafón to refill bottles.",
+    "plug": "Type A/B, 127V (US plugs fit)",
+    "sim_esim": "Telcel has the best coverage in the valleys and the Sierra; buy a prepaid SIM at an OXXO.",
+    "closures": "Most museums close on Mondays. Shops and some restaurants close during big festival days; blockades can delay buses and flights.",
+    "lgbtq": "Generally welcoming in the Centro, with a small bar scene; Oaxaca's Isthmus is known for the muxe, a recognised third-gender identity. The villages are more conservative.",
+    "accessibility": "Narrow, high pavements and cobbles in the Centro; the main pedestrian street is flat and smooth. Many guesthouses have stairs and no lift."
+  },
+  "etiquette": [
+    "Greet shopkeepers and fellow diners with 'buenos días' or 'buenas tardes'",
+    "Ask before photographing people, especially in markets and villages; some will ask for a small tip",
+    "At Día de Muertos, cemeteries are family vigils: keep a respectful distance, no flash, no posing on graves",
+    "Sip mezcal slowly; it is not a shot"
+  ],
+  "rules_and_fines_2026": [
+    "Oaxaca's lodging tax for houses and apartments rented through platforms is 5%, against 3% for hotels and hostels, under the state's December 2025 reform",
+    "Cash fares on the BinniBus rose to MXN 10 on 1 June 2026; card users pay MXN 8",
+    "E-cigarettes and vapes may not be brought into Mexico; customs confiscates them",
+    "Foreigners may not take part in political demonstrations; joining one can lead to detention or deportation"
+  ],
+  "whats_new_2026": [
+    "Oaxaca raised the lodging tax on short-term rentals of houses and apartments to 5% under its December 2025 tax reform; hotels stay at 3%",
+    "BinniBus cash fares rose to MXN 10 on 1 June 2026",
+    "INAH ticket prices rose for 2026: MXN 210 for foreign visitors at Monte Albán",
+    "The Guelaguetza 2026 ran over two Mondays, 20 and 27 July, with more than 140 related events"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 6,
+    "trip_tags": [
+      "food",
+      "mezcal",
+      "history",
+      "culture",
+      "crafts",
+      "day-trips"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "notes": "Small, walkable and cheap, with a ring of day trips (Monte Albán, Mitla, Hierve el Agua, market villages). Boost late October to 2 November for Día de Muertos and late July for the Guelaguetza, but both need booking months ahead. Fly or take an overnight ADO bus from Mexico City; the coast (Puerto Escondido, Mazunte) is a separate weekend."
+  },
+  "entry_us_citizens": {
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "sources": [
+    {
+      "label": "Mexico Travel and Leisure: Oaxaca airport transport prices (updated August 2026)",
+      "url": "https://www.mexicotravelandleisure.com/blog/oaxaca-airport-transportation/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Uno TV: BinniBus fares from 1 June 2026",
+      "url": "https://www.unotv.com/estados/oaxaca/tarifa-binnibus-aumenta-desde-hoy-1-junio-oaxaca-esto-pagaran-quienes-no-tengan-tarjeta/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Secretaría de Finanzas de Oaxaca: Ley Estatal de Hacienda (last reform 10 December 2025), arts. 52-56 lodging tax",
+      "url": "https://www.finanzasoaxaca.gob.mx/pdf/asistencia/leyes_fiscales/VIGENTES/pdf/LEY_ESTATAL_DE_HACIENDA%202026.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Chilango: INAH museum and site prices 2026",
+      "url": "https://www.chilango.com/que-hacer/arte-y-cultura/precios-de-entrada-museos-cdmx-zonas-arqueologicas-del-pais-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "México Desconocido: Guelaguetza 2026 dates",
+      "url": "https://www.mexicodesconocido.com.mx/guelaguetza-2026.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Crónica: Guelaguetza 2026 program presented",
+      "url": "https://www.cronica.com.mx/estados/2026/05/21/gobierno-de-oaxaca-presenta-la-guelaguetza-2026-con-mas-de-140-actividades/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Mezcalistas: the evolution of Oaxaca's bars (August 2026)",
+      "url": "https://www.mezcalistas.com/?p=91801",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Travel Market Report: Mexico advisory state levels (June 2026)",
+      "url": "https://www.travelmarketreport.com/destinations/articles/us-updated-mexico-travel-advisory-2026-terrorism-crime-and-kidnapping",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport colectivo and taxi fares (from a travel guide; the airport publishes none)",
+      "Whether Uber operates in Oaxaca city (DiDi availability reported as patchy)",
+      "Museo de las Culturas, Mitla, Hierve el Agua, Tule and Jardín Etnobotánico prices",
+      "Whether foreign student IDs get free entry at INAH sites",
+      "Public-drinking fines in Oaxaca de Juárez",
+      "ADO journey time and fares to Mexico City",
+      "Venue list (In Situ, Mezcaloteca, Sabina Sabe)",
+      "Event dates for 2027 (Guelaguetza, Día de Muertos)"
+    ]
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "id": "merida",
+  "name": "Mérida",
+  "country_code": "MX",
+  "region": "Latin America",
+  "lat": 20.9674,
+  "lng": -89.5926,
+  "timezone": "America/Merida",
+  "currency": "MXN",
+  "languages": [
+    "Spanish",
+    "Yucatec Maya is widely spoken in the city and surrounding villages"
+  ],
+  "tagline": "The Yucatán's hot, laid-back capital of pastel mansions and free street fiestas, a base for Maya ruins, cenotes and flamingo lagoons.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universidad Autónoma de Yucatán (UADY)",
+      "Universidad Modelo",
+      "Universidad Anáhuac Mayab",
+      "Spanish-language schools and US faculty-led programs"
+    ],
+    "note": "Popular for Spanish immersion, Maya studies and public-health programs; Yucatán state is Level 1 in the US advisory, the lowest level (see country rules)."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MID",
+        "name": "Mérida International (Manuel Crescencio Rejón)",
+        "km_to_center": 7
+      }
+    ],
+    "main_rail_stations": [
+      "Mérida-Teya (Tren Maya, east of the city): trains to Izamal, Chichén Itzá, Valladolid, Cancún, Campeche and Palenque"
+    ],
+    "intercity_bus": "ADO first-class buses leave from the CAME terminal (Calle 70 x 69, Centro): about 2 hours to Chichén Itzá, 2.5 to Valladolid, 4-5 to Cancún and Campeche. Second-class and colectivo vans to Progreso, Celestún and the villages leave from smaller terminals around the Centro."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MID",
+      "mode": "electric bus (Ie-Tram, Va y Ven network)",
+      "route": "Ie-Tram airport route",
+      "to": "Centro Histórico (Plaza Grande, Parque de Santa Ana, Gran Parque La Plancha)",
+      "minutes": null,
+      "price": 45,
+      "currency": "MXN",
+      "notes": "Started 14 April 2026. Pay with a contactless bank card, a Va y Ven card or a single-use QR ticket; a kiosk inside the terminal sells and reloads Va y Ven cards. Reduced fares for registered students. Journey time and hours were not published in the source; expect roughly 30-40 minutes.",
+      "verification": "verified",
+      "source": "https://yucatanmagazine.com/merida-ie-tram-airport-route/"
+    },
+    {
+      "from_iata": "MID",
+      "mode": "taxi",
+      "route": "Prepaid airport taxi from the counters in arrivals",
+      "to": "Centro and Paseo de Montejo (fixed fare by zone)",
+      "minutes": 20,
+      "price": null,
+      "currency": "MXN",
+      "notes": "Buy at the official counter inside arrivals and avoid offers in the hall. No official fare table was found; press and blog figures range widely, so check the price at the counter. Uber and DiDi work in the city, but airport pickup rules change; follow the signs if you use them.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The Centro's grid of numbered streets (even numbers run north-south, odd east-west) is easy to walk early and late in the day. The Va y Ven bus network, including the electric Ie-Tram lines, covers the city and takes cards only; Uber and DiDi are cheap for longer hops and in the midday heat.",
+    "tickets": [
+      {
+        "name": "Va y Ven bus single",
+        "price": 12,
+        "currency": "MXN",
+        "notes": "No cash. Pay with a Va y Ven card, the Va y Ven app or a contactless bank card. With the physical card, a second ride within two hours costs MXN 6 and the third and fourth are free. Registered students pay MXN 5. Cards sold at Oxxo and supermarkets (Súper Akí, Súper Willys, Dunosusa).",
+        "verification": "verified",
+        "source": "https://yucatantoday.com/en/blog/merida-va-y-ven-transportation-guide"
+      },
+      {
+        "name": "Ie-Tram airport route single",
+        "price": 45,
+        "currency": "MXN",
+        "notes": "The only Va y Ven route at this fare.",
+        "verification": "verified",
+        "source": "https://yucatanmagazine.com/merida-ie-tram-airport-route/"
+      }
+    ],
+    "passes": [
+      "Va y Ven card: transfer discounts within two hours; register as a student for MXN 5 rides"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Va y Ven",
+      "Google Maps",
+      "Tren Maya",
+      "ADO",
+      "Uber",
+      "DiDi"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "inDrive"
+    ],
+    "bikes_scooters": "Paseo de Montejo closes to cars on Sunday mornings for the Biciruta, and there is a monthly night ride; otherwise few bike lanes and strong sun make cycling a morning-only plan.",
+    "night_transport": "Buses thin out late in the evening; Uber and DiDi are cheap and easy at night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Centro Histórico",
+      "vibe": "Plaza Grande, colonial churches, Calle 60's bars and most hostels",
+      "stay_here_if": "You want to walk to everything and to the weekend street parties"
+    },
+    {
+      "name": "Santa Ana",
+      "vibe": "Small park with food stands, galleries and cafes just north of the center",
+      "stay_here_if": "You want central but a little calmer, near Paseo de Montejo"
+    },
+    {
+      "name": "Santiago",
+      "vibe": "Local market, park dances and casual bars west of the center",
+      "stay_here_if": "You want neighborhood life and cheap market food"
+    },
+    {
+      "name": "Paseo de Montejo",
+      "vibe": "Grand boulevard of early-1900s mansions, museums and restaurants",
+      "stay_here_if": "You want a nicer hotel or guesthouse on a leafy avenue"
+    },
+    {
+      "name": "García Ginerés and Itzimná",
+      "vibe": "Leafy residential districts with houses for rent and modern cafes",
+      "stay_here_if": "You are staying a semester and want an apartment"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Chichén Itzá",
+      "category": "history",
+      "why": "The great Maya-Toltec city with the El Castillo pyramid, the ball court and the sacred cenote",
+      "price_note": "Since 27 March 2026 one ticket covers the federal and state fees: MXN 697 for foreign visitors, MXN 310 for Mexican nationals and MXN 105 for Yucatán residents. Sundays are free for Mexican nationals only, so they are the busiest day.",
+      "booking": "none",
+      "student_tip": "Arrive at opening by early ADO bus or Tren Maya to beat tour buses and heat; bring cash for the parking and lockers in case cards fail",
+      "verification": "verified",
+      "source": "https://www.xataka.com.mx/otros-1/mayor-dolor-cabeza-para-entrar-a-chichen-itza-desaparece-solo-pago-sola-fila"
+    },
+    {
+      "name": "Uxmal",
+      "category": "history",
+      "why": "Elegant Puuc-style Maya city with the oval Pyramid of the Magician and carved palaces, often quieter than Chichén Itzá",
+      "price_note": "MXN 586 for foreign visitors and MXN 269 for Mexican nationals in 2026 (federal plus state fee)",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.poresto.com/yucatan/2026/1/7/acceso-a-zonas-arqueologicas-de-yucatan-sube-en-2026-cuanto-cuesta-entrar-a-chichen-itza-uxmal-y-ek-balam.html"
+    },
+    {
+      "name": "Plaza Grande and the Cathedral of San Ildefonso",
+      "category": "landmark",
+      "why": "One of the oldest cathedrals in the Americas, built with stones from the Maya city it replaced, plus the Casa de Montejo",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Palacio de Gobierno murals",
+      "category": "culture",
+      "why": "Fernando Castro Pacheco's huge murals of Yucatán's history in the state government palace on the main square",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Paseo de Montejo",
+      "category": "neighborhood",
+      "why": "Boulevard of mansions from the henequen boom; Casa Montejo-style palaces, sculpture and the Palacio Cantón museum",
+      "price_note": "Free to walk; museums charge",
+      "booking": "none"
+    },
+    {
+      "name": "Gran Museo del Mundo Maya",
+      "category": "museum",
+      "why": "Modern museum on Maya history and culture, with an evening light show on its facade",
+      "price_note": "Paid, with reduced prices for Yucatán residents",
+      "booking": "none"
+    },
+    {
+      "name": "Cenotes of Cuzamá and Homún",
+      "category": "outdoors",
+      "why": "Swim in underground limestone pools lit by holes in the cave roof",
+      "price_note": "Each cenote or group of cenotes charges a small entry fee, in cash",
+      "booking": "none",
+      "student_tip": "Go on a weekday, bring cash and biodegradable sunscreen only, and shower before swimming"
+    },
+    {
+      "name": "Mérida en Domingo and Noche Mexicana",
+      "category": "experience",
+      "why": "Free weekly street parties: Sunday market and dancing on the Plaza Grande, Saturday night folk shows on Paseo de Montejo",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Celestún",
+      "category": "outdoors",
+      "why": "Boat trips through mangroves to see flamingo flocks on the Gulf coast",
+      "price_note": "Boats are priced per boat; share one with other travellers",
+      "booking": "none"
+    },
+    {
+      "name": "Izamal",
+      "category": "neighborhood",
+      "why": "The 'yellow city' with a huge Franciscan convent built on a Maya pyramid",
+      "price_note": "Free to walk; small fees for the convent museum and pyramids",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Mérida en Domingo on the Plaza Grande",
+    "Noche Mexicana on Saturday evenings",
+    "Palacio de Gobierno murals",
+    "Weekly free folk dance and music events in the city's parks",
+    "Monday vaquería dances at the Palacio Municipal",
+    "Marquesitas (crispy rolled crepes) from park carts"
+  ],
+  "student_discounts": [
+    "Registered students ride Va y Ven buses for MXN 5 and get reduced Ie-Tram fares",
+    "State museums and some sites give student and resident discounts; ask at the ticket desk",
+    "Yucatán residents (including students with a local residence card) pay far less at Chichén Itzá and Uxmal"
+  ],
+  "hidden_gems": [
+    "Dzibilchaltún ruins with a swimming cenote, 25 minutes north",
+    "Ruta Puuc sites (Kabah, Sayil, Labná) beyond Uxmal",
+    "Mercado Lucas de Gálvez for cochinita breakfasts",
+    "Parque de La Mejorada and the Museo de la Canción Yucateca",
+    "Hacienda ruins from the henequen era around the city",
+    "Progreso's malecón and pier on a weekday"
+  ],
+  "day_trips": [
+    {
+      "name": "Chichén Itzá",
+      "minutes": 120,
+      "mode": "ADO bus from CAME or Tren Maya",
+      "why": "The most famous Maya site; combine with a cenote such as Ik Kil"
+    },
+    {
+      "name": "Uxmal and the Ruta Puuc",
+      "minutes": 80,
+      "mode": "bus from the TAME terminal, tour or car",
+      "why": "Puuc-style Maya cities in the hills"
+    },
+    {
+      "name": "Cuzamá and Homún cenotes",
+      "minutes": 60,
+      "mode": "colectivo or tour",
+      "why": "Swimming in cave cenotes"
+    },
+    {
+      "name": "Progreso",
+      "minutes": 40,
+      "mode": "bus from the Progreso terminal",
+      "why": "Mérida's beach town on the Gulf"
+    },
+    {
+      "name": "Celestún",
+      "minutes": 100,
+      "mode": "second-class bus or tour",
+      "why": "Flamingos and mangroves"
+    },
+    {
+      "name": "Izamal",
+      "minutes": 70,
+      "mode": "bus or Tren Maya",
+      "why": "Yellow convent town on a pyramid"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "mexico-city",
+    "oaxaca",
+    "san-jose-cr"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Cochinita pibil, achiote-marinated pork slow-cooked in banana leaves",
+      "Panuchos and salbutes, fried tortillas with turkey or cochinita",
+      "Sopa de lima",
+      "Poc chuc, grilled citrus-marinated pork",
+      "Relleno negro, turkey in a burnt-chili sauce",
+      "Papadzules",
+      "Marquesitas from a street cart"
+    ],
+    "cheap_eats": [
+      "Cochinita tacos and tortas at morning stands and markets (they sell out by midday)",
+      "Mercado Lucas de Gálvez and Mercado de Santiago fondas",
+      "Evening panucho and salbute stands in Parque de Santa Ana and Santiago"
+    ],
+    "coffee": [
+      "Specialty cafes around Santa Ana, Santa Lucía and Paseo de Montejo"
+    ],
+    "markets": [
+      "Mercado Lucas de Gálvez (main market)",
+      "Mercado de Santiago",
+      "Mercado de Santa Ana",
+      "Mercado 60 (evening food hall with bars and salsa)"
+    ],
+    "typical_prices": {
+      "coffee": 45,
+      "beer": 45,
+      "cheap_meal": 100,
+      "sit_down_meal": 300,
+      "currency": "MXN",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Calle 60 (Plaza Grande to Calle 55)",
+        "vibe": "Pedestrianised Thursday to Sunday evenings, with bars and live music spilling onto the street"
+      },
+      {
+        "name": "Santa Lucía and Santa Ana",
+        "vibe": "Terraces, cocktail bars and park dances"
+      },
+      {
+        "name": "Barrio de Santiago",
+        "vibe": "Alternative bars and a pulquería, local crowd"
+      },
+      {
+        "name": "Prolongación Paseo de Montejo",
+        "vibe": "Clubs and big bars, reached by app ride"
+      }
+    ],
+    "venues": [
+      {
+        "name": "La Negrita",
+        "type": "cantina",
+        "note": "Mérida's best-known cantina on Calle 62 x 49, open since 1917, with afternoon live salsa and rock"
+      },
+      {
+        "name": "Mercado 60",
+        "type": "food hall and bar",
+        "note": "Evening food market with bars and salsa dancing on Calle 60 between 51 and 55"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Neither was confirmed in a 2026-dated source: La Negrita's last dated confirmation found was November 2024 (Posta); Mercado 60 was recommended for salsa in a May 2025 Posta article.",
+    "typical_hours": "Bars from early evening; Calle 60 is busiest 9pm to 1am; clubs on Prolongación Montejo run to about 3am on weekends.",
+    "dress_code_note": "Casual and light because of the heat; clubs may refuse shorts and flip-flops. Carry ID.",
+    "student_nights": "Bars and clubs run 2x1 drinks and free entry before a set time, often for women; language schools organise salsa nights."
+  },
+  "cannabis": {
+    "status": "illegal to buy or sell; personal use only under a federal permit",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in streets and parks is not allowed, and Yucatán restricts shop sales of alcohol to daytime and evening hours; 'ley seca' applies on election days.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Mérida Fest, the city's anniversary festival around 6 January"
+    ],
+    "Feb": [
+      "Carnaval (February or early March)"
+    ],
+    "Mar": [
+      "Spring equinox at Chichén Itzá, when a shadow 'serpent' descends El Castillo (around 21 March)"
+    ],
+    "Oct": [
+      "Hanal Pixán preparations and the Paseo de las Ánimas procession to the General Cemetery (late October)"
+    ],
+    "Nov": [
+      "Hanal Pixán, the Maya Day of the Dead, with altars and mucbipollo (1-2 November)"
+    ],
+    "Dec": [
+      "Virgin of Guadalupe pilgrimages and runners (12 December)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "shoulder": [
+      "Mar",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Apr-May",
+        "why": "The hottest months, often near 40°C by afternoon; plan sights for early morning and rest at midday."
+      },
+      {
+        "month": "Jun-Nov",
+        "why": "Hurricane and tropical storm season (the State Department gives May to November for Mexico), with the highest risk usually August to October; heavy rain and humidity."
+      }
+    ],
+    "weather_summary": "Hot and humid all year on the flat Yucatán plain: the most comfortable weeks are November to February, the fiercest heat April and May, and the rainy, stormy season June to October."
+  },
+  "costs": {
+    "hostel_bed": [
+      250,
+      500
+    ],
+    "budget_hotel": [
+      700,
+      1400
+    ],
+    "mid_hotel": [
+      1400,
+      3000
+    ],
+    "daily_budget": 850,
+    "currency": "MXN",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "4.5% of the room price for paid overnight stays in hotels, hostels and other lodging (Yucatán state lodging tax, cut to 4.5% by a decree in force since the start of 2026). Charged on top of 16% VAT.",
+      "verification": "verified",
+      "source": "https://aafy.yucatan.gob.mx/legislaciones/Decreto.1382025.porelquesemodificalaLeyGeneral_deHacienda_delEstadodeYucatan.pdf"
+    }
+  },
+  "safety": {
+    "overall": "Yucatán state is Level 1 (Exercise Normal Precautions) in the US advisory, and Mérida is calm by day and night. The main risks are heat, petty theft in crowds and road safety; use normal big-city sense late at night.",
+    "pickpocket_hotspots": [
+      "Mercado Lucas de Gálvez and the streets around it",
+      "Crowds at Mérida en Domingo and Noche Mexicana",
+      "ADO terminals"
+    ],
+    "scams": [
+      "Touts near the Plaza Grande steering you to 'cooperative' craft shops or a 'Maya festival' that is really a hammock sales pitch",
+      "Taxis without meters quoting high fares; agree a price or use an app",
+      "Unofficial guides and parking 'helpers' at ruins and cenotes"
+    ],
+    "areas_caution_night": [
+      "Streets around the main market and bus terminals after shops close are empty; take an app ride"
+    ],
+    "emergency": "911",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in most restaurants and shops in the Centro and on Paseo de Montejo; markets, food carts, colectivos, cenotes and small villages want cash. Va y Ven buses take cards only.",
+    "tap_water": "Do not drink it; use bottled or filtered water.",
+    "plug": "Type A/B, 127V (US plugs fit)",
+    "sim_esim": "Telcel has the best coverage across the peninsula; buy a prepaid SIM at an OXXO.",
+    "closures": "Many museums close on Mondays; some shops close for the midday heat. Hurricane warnings can close sites and the coast.",
+    "lgbtq": "Generally relaxed in Mérida, with a small gay bar scene; the villages are more conservative. Same-sex marriage is legal in Yucatán.",
+    "accessibility": "Narrow, high and broken pavements in the Centro make wheelchairs hard going; Paseo de Montejo is smoother. Many old houses have steps and no lift."
+  },
+  "etiquette": [
+    "Greet with 'buenos días' or 'buenas tardes'; Yucatecos are courteous and unhurried",
+    "Dress modestly in churches and cover shoulders",
+    "Ask before photographing people in villages and markets",
+    "Rinse off sunscreen before swimming in a cenote and do not touch the formations"
+  ],
+  "rules_and_fines_2026": [
+    "Chichén Itzá switched to a single combined ticket on 27 March 2026: MXN 697 for foreign visitors",
+    "Va y Ven buses accept no cash: card, app or contactless bank card only",
+    "Most cenotes require a shower before entry and ban sunscreen that is not biodegradable",
+    "E-cigarettes and vapes may not be brought into Mexico; customs confiscates them"
+  ],
+  "whats_new_2026": [
+    "Yucatán cut its lodging tax to 4.5% on 1 January 2026",
+    "An electric Ie-Tram route has linked the airport with the Centro Histórico since 14 April 2026 (MXN 45)",
+    "Chichén Itzá's federal and state fees were merged into a single ticket from 27 March 2026",
+    "Entry fees at Yucatán's major ruins rose for 2026 (Uxmal MXN 586 and Ek Balam MXN 691 for foreign visitors)"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 6,
+    "trip_tags": [
+      "maya-ruins",
+      "cenotes",
+      "food",
+      "culture",
+      "day-trips",
+      "beach"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan",
+      "Mar",
+      "Jul"
+    ],
+    "notes": "Cheap, safe base for the northern Yucatán: Chichén Itzá, Uxmal, cenotes and the Gulf coast by bus or Tren Maya. Best November to February; penalize April-May heat and August-October storm risk. Pair with Valladolid, Bacalar or Cancún (not yet KB entries) by ADO or Tren Maya."
+  },
+  "entry_us_citizens": {
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "sources": [
+    {
+      "label": "Yucatán Magazine: Ie-Tram airport route from 14 April 2026",
+      "url": "https://yucatanmagazine.com/merida-ie-tram-airport-route/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Yucatán Today: Va y Ven transport guide (April 2026)",
+      "url": "https://yucatantoday.com/en/blog/merida-va-y-ven-transportation-guide",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Diario Oficial de Yucatán, Decreto 138/2025: lodging tax 4.5% from 1 January 2026",
+      "url": "https://aafy.yucatan.gob.mx/legislaciones/Decreto.1382025.porelquesemodificalaLeyGeneral_deHacienda_delEstadodeYucatan.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Xataka México: Chichén Itzá single ticket from 27 March 2026",
+      "url": "https://www.xataka.com.mx/otros-1/mayor-dolor-cabeza-para-entrar-a-chichen-itza-desaparece-solo-pago-sola-fila",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Por Esto: Yucatán archaeological site prices 2026",
+      "url": "https://www.poresto.com/yucatan/2026/1/7/acceso-a-zonas-arqueologicas-de-yucatan-sube-en-2026-cuanto-cuesta-entrar-a-chichen-itza-uxmal-y-ek-balam.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Posta: La Negrita cantina (November 2024)",
+      "url": "https://www.posta.com.mx/mexico/turismo-en-merida-la-negrita-un-lugar-imperdible-en-el-corazon-de-la-ciudad/vl1630793",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Posta: secret bars in central Mérida (Mercado 60)",
+      "url": "https://www.posta.com.mx/yucatan/3-bares-secretos-en-el-centro-de-merida-para-ir-de-fiesta-con-tus-amigos/vl2033368",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Travel Market Report: Mexico advisory state levels (June 2026)",
+      "url": "https://www.travelmarketreport.com/destinations/articles/us-updated-mexico-travel-advisory-2026-terrorism-crime-and-kidnapping",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Prepaid airport taxi fare (no official table found)",
+      "Ie-Tram airport route hours and journey time",
+      "Gran Museo del Mundo Maya and Dzibilchaltún prices",
+      "Tren Maya fares from Mérida-Teya",
+      "Shop alcohol sale hours in Yucatán",
+      "Whether Yucatán's 4.5% lodging tax applies at the same rate to platform rentals",
+      "Venue list (La Negrita, Mercado 60): no 2026-dated confirmation found",
+      "Event dates for 2027"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "code": "CR",
+  "name": "Costa Rica",
+  "schengen": false,
+  "eu": false,
+  "currency": "CRC (Costa Rican colón); US dollars widely accepted",
+  "languages": [
+    "Spanish",
+    "English common in tourism businesses; Mekatelyu (Limonese Creole) on the Caribbean coast"
+  ],
+  "entry_us_citizens": {
+    "summary": "Costa Rica is outside Schengen, so Schengen rules do not apply. US citizens need no visa. You need a passport valid for your whole stay (immigration can refuse a damaged one) and a return ticket or proof of onward travel to another country; airlines often check the onward ticket at check-in in the US. Immigration may let you stay up to 180 days, but the number of days is the officer's decision and is not guaranteed: check the stamp before you leave the desk. Overstaying brings fines and can lead to deportation and a future entry ban. People who owe money in Costa Rica, including unpaid medical or car-accident bills, can be stopped from leaving. Carry a copy of your passport and entry stamp at all times; police may ask for the original and can detain you to check your status.",
+    "cost": "No visa fee; Costa Rica's departure tax is normally built into air tickets",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed on an official Costa Rican page in this research (migracion.go.cr did not respond to automated fetches): airlines and immigration may also ask for proof of funds (figures of about USD 100 per month of stay circulate on law-firm sites); the departure tax is built into most air fares; semester students on a program longer than the days granted need a student permit arranged through the host university. Re-check before launch.",
+  "drinking_age": "18 (bars and clubs check ID)",
+  "cannabis": {
+    "status": "illegal (recreational); medical cannabis and hemp licensed since 2022",
+    "summary": "Recreational cannabis is illegal in Costa Rica, and the US State Department warns of heavy fines and jail time for having, using or selling illegal drugs. Law 10113 (2022) created a licensing system for medical and therapeutic cannabis and for hemp, but it gives visitors no right to buy, and there is no legal shop or dispensary for recreational use. Costa Rica does not recognise US medical-marijuana cards. Police and courts have tended not to prosecute adults for very small amounts kept strictly for personal use, but there is no fixed legal amount, the drug is confiscated and the officer decides; selling, sharing or growing without a licence is a serious crime. Do not bring any cannabis or THC product into or out of the country.",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://leap.unep.org/en/countries/cr/national-legislation/ley-no-10113-ley-del-cannabis-para-uso-medicinal-y-terapeutico-y"
+    ]
+  },
+  "cannabis_note": "The personal-use leniency comes from secondary sources (Wikipedia, a Costa Rican news site and law-firm guides) that disagree on how far it goes; treat it as background knowledge. Law 10113's 2022 date is from the UNEP legal database.",
+  "emergency": {
+    "general": "911",
+    "us_embassy_san_jose": "+506 2519-2000"
+  },
+  "emergency_note": "911 covers police, ambulance and fire. To open a criminal case you must file a 'denuncia' with the OIJ (judicial investigation police), which has an app called OIJ CR Safe; tourist police at San José's Central Park and the airports can help you start. A police report with a case number is needed for insurance claims.",
+  "plugs": "Type A and B (the same flat-pin plugs as the US), 120V. US chargers work without an adapter; some older sockets take only two-pin plugs.",
+  "tipping": "Restaurants add a 10% service charge by law, plus 13% VAT, so the menu price is not what you pay; extra tipping is optional. Tip tour guides, drivers and hotel staff if the service was good; taxis do not expect a tip.",
+  "tap_water": "Officially treated tap water in San José and most of the Central Valley is widely drunk by locals, but the US State Department says tap water is often not safe and advises bottled water, especially outside the main cities and on the coasts. When in doubt, use bottled or filtered water.",
+  "payments": "Prices are often shown in both colones and US dollars. Cards work in supermarkets, restaurants, hotels and with Uber and DiDi; buses, markets, sodas (small local restaurants) and roadside stalls are mostly cash. Pay in colones where you can: change in dollars is often given in colones at the shop's own rate. Withdraw colones from ATMs inside banks or shopping centres in daylight. Ticos pay each other with SINPE Móvil, which needs a local bank account.",
+  "rideshare_apps": [
+    "Uber",
+    "DiDi",
+    "inDrive"
+  ],
+  "rideshare_note": "Uber and DiDi are cheap and widely used around San José, but no law regulates them yet: a bill was back before the Legislative Assembly in July 2026. Licensed red taxis (with a yellow triangle on the door) use a meter called a 'maría'; ask the driver to switch it on. Orange taxis are the official airport service. The State Department advises using only licensed taxis or well-known ride-hailing apps.",
+  "rideshare_sources": [
+    "https://delfino.cr/2026/07/proyecto-para-regular-plataformas-tipo-uber-supera-282-mociones-y-vuelve-al-plenario",
+    "https://www.teletica.com/amp/nacional/nueva-iniciativa-de-uber-para-integrar-taxistas-reabre-debate-sobre-regulacion-de-plataformas_412148"
+  ],
+  "transit_note": "Costa Rica has no long-distance passenger trains. Public buses from San José reach almost every town and beach cheaply, each route run by a different company from a different terminal; check the operator's own page or ask your hostel. Shared shuttle vans (Interbus, Caribe Shuttle and others) are faster and cost far more. Domestic flights (SANSA, Green Airways) reach the beaches and the Osa Peninsula. The State Department advises care on public buses because of pickpocketing and against driving outside cities at night.",
+  "lodging_tax_note": "There is no separate tourist or lodging tax. Hotel and hostel prices carry Costa Rica's 13% value-added tax (IVA), which tourism services have paid at the full rate since 1 July 2023 after a reduced transitional rate. Many lodgings quote prices before tax, so check the total.",
+  "lodging_tax_sources": [
+    "https://qcostarica.com/tourist-services-in-costa-rica-are-more-expensive-starting-this-month/",
+    "https://ticotimes.net/2026/09/09/costa-rica-vat-refund-overseas-hotel-bookings"
+  ],
+  "natural_hazards_note": "Costa Rica is an active earthquake and volcano zone; Rincón de la Vieja, Turrialba and Poás have been more active and eruptions can close parks and disrupt flights. The rainy season (roughly May to November) brings floods and landslides; rip currents at Pacific and Caribbean beaches drown several US tourists a year and most beaches have no lifeguard.",
+  "health_notes": "See a travel doctor about routine vaccinations; hepatitis A and typhoid are commonly advised. Dengue, Zika and chikungunya are present, so use insect repellent, especially in the rainy season and at the coasts. Proof of yellow fever vaccination is required if you arrive from certain countries in South America or Africa. Medical care in San José is good, but hospitals often want payment or proof of insurance first and staff in public hospitals may speak little English; carry travel or student health insurance that covers adventure sports and medical evacuation. Tainted alcohol has been reported: drink from sealed bottles at reputable bars. Avoid ayahuasca and other 'ceremony' hallucinogens, which the State Department links to assaults and serious injuries. Dial 911 for an ambulance.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cri.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution due to crime, published 1 April 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. The advisory says petty crime is common throughout Costa Rica and that violent crime, including armed robbery, homicide and sexual assault, also affects tourists.",
+  "lgbtq_note": "Same-sex relations are legal and same-sex marriage has been recognised since 2020 (background knowledge on the date). San José has the country's main gay scene; rural areas are more conservative.",
+  "protest_note": "Foreigners are not allowed to take part in public demonstrations and can be detained or deported for doing so; strikes and road blockades can disrupt buses and fuel supplies.",
+  "sim": "Kölbi (state-owned), Claro and Liberty sell cheap prepaid SIMs at the airport, supermarkets and their shops; bring your passport. Some US plans include Costa Rica roaming, and an eSIM that names Costa Rica works for short trips. Coverage is patchy in national parks and remote beaches.",
+  "driving_side": "right",
+  "student_cards": "National parks and museums charge foreigners much more than residents; ISIC sometimes gets a student rate at museums, rarely at national parks. Costa Rican university IDs get local student prices.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "verification": "knowledge"
+}
