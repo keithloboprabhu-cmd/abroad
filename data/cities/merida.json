@@ -265,11 +265,7 @@
       "why": "Yellow convent town on a pyramid"
     }
   ],
-  "weekend_trips_from_here": [
-    "mexico-city",
-    "oaxaca",
-    "san-jose-cr"
-  ],
+  "weekend_trips_from_here": ["valladolid-mx", "tulum", "bacalar", "mexico-city", "oaxaca", "san-jose-cr"],
   "food_drink": {
     "must_try": [
       "Cochinita pibil, achiote-marinated pork slow-cooked in banana leaves",

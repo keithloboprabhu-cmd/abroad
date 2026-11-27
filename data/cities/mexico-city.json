@@ -330,11 +330,7 @@
       "why": "Crater lakes inside a 4,600 m volcano; dress warmly and go slowly at altitude"
     }
   ],
-  "weekend_trips_from_here": [
-    "oaxaca",
-    "merida",
-    "san-jose-cr"
-  ],
+  "weekend_trips_from_here": ["puebla", "guanajuato", "san-miguel-de-allende", "oaxaca", "merida", "san-jose-cr"],
   "food_drink": {
     "must_try": [
       "Tacos al pastor, carved from the spit with pineapple",

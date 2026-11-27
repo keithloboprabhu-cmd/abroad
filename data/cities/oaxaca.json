@@ -243,11 +243,7 @@
       "why": "Pine and cloud-forest trails between Zapotec villages with simple cabins"
     }
   ],
-  "weekend_trips_from_here": [
-    "mexico-city",
-    "merida",
-    "san-jose-cr"
-  ],
+  "weekend_trips_from_here": ["puerto-escondido", "puebla", "mexico-city", "merida", "san-jose-cr"],
   "food_drink": {
     "must_try": [
       "The moles: negro, coloradito, amarillo and more",

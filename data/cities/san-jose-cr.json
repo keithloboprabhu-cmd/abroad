@@ -261,11 +261,7 @@
       "why": "Painted oxcarts and the red metal church of Grecia"
     }
   ],
-  "weekend_trips_from_here": [
-    "mexico-city",
-    "bogota",
-    "medellin"
-  ],
+  "weekend_trips_from_here": ["la-fortuna-arenal", "monteverde", "manuel-antonio", "puerto-viejo", "mexico-city", "bogota", "medellin"],
   "food_drink": {
     "must_try": [
       "Casado, the set plate of rice, beans, salad, plantain and a meat",
