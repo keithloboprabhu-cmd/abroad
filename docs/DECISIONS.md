@@ -5,6 +5,12 @@ picking this up would otherwise have to rediscover. Newest first.
 
 ## Knowledge base (KB)
 
+**2026-11-26 · A tourist tax may be set in USD or EUR.**
+Buenos Aires charges foreign guests USD 1.50 a night, converted to pesos on
+the day. The validator accepts a tax in the city's currency, USD or EUR, and
+the index carries `tourist_tax_currency` when it differs, so the estimate
+converts from the right currency.
+
 **2026-11-26 · Tourist taxes carry announced changes and per-room grids.**
 Spring 2027 semesters fall after several announced rises (Riga doubles on
 1 January 2027, Vienna goes to 8% on 1 July 2027, Amsterdam to 16% in 2027).

@@ -155,6 +155,8 @@ export const KbIndexEntry = z.object({
       costs_currency: z.string(),
       /** Null when the city has no overnight tax. In the city's currency. */
       tourist_tax: TouristTaxRule.nullable(),
+      /** Set when the tax is fixed in another currency (Buenos Aires charges USD); otherwise `currency`. */
+      tourist_tax_currency: z.string().optional(),
       /** The usual way in from the main airport (the first priced one listed), in the city's currency. */
       airport_transfer: z.number().nullable(),
       quality: z.number().int().min(0).max(100),

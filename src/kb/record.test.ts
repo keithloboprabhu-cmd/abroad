@@ -179,6 +179,9 @@ describe("guide costs in the trip estimate", () => {
     expect(guideExtras(london, CITIES.amsterdam, 3, 40).tax).toBe(10);
     // Prague: CZK 50 a night, converted.
     expect(guideExtras(london, CITIES.prague, 3, 20).tax).toBeCloseTo(100 / RATES.CZK, 5);
+    // Buenos Aires fixes its charge in USD (1.50 a night), not pesos.
+    expect(CITIES["buenos-aires"].kb?.touristTaxCurrency).toBe("USD");
+    expect(guideExtras(london, CITIES["buenos-aires"], 3, 20).tax).toBeCloseTo(3 / RATES.USD, 5);
 
     const cost = estimateTripCost(CITIES.florence, 3, 80, 35, florence);
     expect(cost).toMatchObject({ flights: 80, stay: 70, daily: 90, tax: 8, nights: 2 });

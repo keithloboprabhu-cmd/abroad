@@ -73,6 +73,7 @@ const index = catalog.map((city) => {
             hostel_bed: guide.costs.hostel_bed,
             costs_currency: guide.costs.currency,
             tourist_tax: tax?.kind === "rule" ? tax.rule : null,
+            ...(tax?.kind === "rule" && tax.currency && tax.currency !== guide.currency ? { tourist_tax_currency: tax.currency } : {}),
             // Guides list the usual way in first; the cheapest can be a night bus.
             airport_transfer: priced.length ? priced[0] : null,
             quality: quality(guide, today).score,

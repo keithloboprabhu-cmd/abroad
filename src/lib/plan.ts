@@ -66,8 +66,9 @@ export function guideExtras(home: City, city: City, days: number, nightlyEur: nu
   const kb = city.kb;
   if (!kb) return {};
   const nights = Math.max(1, days - 1);
-  const nightlyLocal = convert(nightlyEur, "EUR", kb.currency, RATES);
-  const tax = toEur(touristTax(kb.touristTax, { nights, nightlyRate: nightlyLocal, accommodationType: "hostel", date }), kb.currency);
+  const taxCurrency = kb.touristTaxCurrency ?? kb.currency;
+  const nightlyInTaxCurrency = convert(nightlyEur, "EUR", taxCurrency, RATES);
+  const tax = toEur(touristTax(kb.touristTax, { nights, nightlyRate: nightlyInTaxCurrency, accommodationType: "hostel", date }), taxCurrency);
   const there = kb.airportTransfer !== null ? 2 * toEur(kb.airportTransfer, kb.currency) : 0;
   const back = home.kb && home.kb.airportTransfer !== null ? 2 * toEur(home.kb.airportTransfer, home.kb.currency) : 0;
   // Never less than 40% of the day, in case the hostel range runs high.

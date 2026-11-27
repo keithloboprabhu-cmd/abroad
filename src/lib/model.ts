@@ -54,8 +54,10 @@ export interface CityGuideFacts {
   dailyBudget: number;
   hostelBed: [number, number];
   costsCurrency: string;
-  /** Null when there is no overnight tax. Amounts are in the city's currency. */
+  /** Null when there is no overnight tax. Amounts are in `touristTaxCurrency`. */
   touristTax: TouristTaxRule | null;
+  /** The tax's own currency: usually `currency`, but some cities fix it in USD. */
+  touristTaxCurrency?: string;
   /** The usual way in from the main airport (the first priced one listed), in the city's currency. */
   airportTransfer: number | null;
   quality: number;

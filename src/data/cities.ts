@@ -60,6 +60,7 @@ export const CITY_LIST: City[] = KB_INDEX.map((c, i) => ({
     hostelBed: c.guide.hostel_bed,
     costsCurrency: c.guide.costs_currency,
     touristTax: c.guide.tourist_tax,
+    touristTaxCurrency: c.guide.tourist_tax_currency ?? c.guide.currency,
     airportTransfer: c.guide.airport_transfer,
     quality: c.guide.quality,
     lastResearched: c.guide.last_researched,

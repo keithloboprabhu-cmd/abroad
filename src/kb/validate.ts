@@ -110,7 +110,9 @@ export function validateCity(raw: unknown, ctx: ValidationContext, expectedId?: 
   // Things the app parses.
   const tax = parseTouristTax(r.costs.tourist_tax.summary);
   if (tax.kind === "unparsed") error("costs.tourist_tax.summary", "Cannot be parsed into a rule. Follow the patterns in docs/KB.md.");
-  if (tax.kind === "rule" && tax.currency && tax.currency !== r.currency) error("costs.tourist_tax.summary", `Tax is in ${tax.currency}; the city's currency is ${r.currency}.`);
+  // A few cities fix the tax in a hard currency (Buenos Aires: USD, converted on the day).
+  if (tax.kind === "rule" && tax.currency && ![r.currency, "USD", "EUR"].includes(tax.currency))
+    error("costs.tourist_tax.summary", `Tax is in ${tax.currency}; use the city's currency (${r.currency}), or USD or EUR if that is how it is set.`);
   r.seasonality.avoid_or_caution.forEach((a, i) => {
     if (spanMonths(a.month) === null) error(`seasonality.avoid_or_caution[${i}].month`, `"${a.month}" is not a month, a span like "Jul-Aug" or a date like "27 April".`);
   });
