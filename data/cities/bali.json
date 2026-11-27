@@ -286,13 +286,7 @@
       "why": "Mangroves, snorkeling and the yellow bridge to Nusa Ceningan"
     }
   ],
-  "weekend_trips_from_here": [
-    "singapore",
-    "kuala-lumpur",
-    "bangkok",
-    "ho-chi-minh-city",
-    "hong-kong"
-  ],
+  "weekend_trips_from_here": ["nusa-penida", "gili-islands", "yogyakarta", "singapore", "kuala-lumpur", "bangkok", "ho-chi-minh-city", "hong-kong"],
   "food_drink": {
     "must_try": [
       "Babi guling (Balinese spit-roast pork)",

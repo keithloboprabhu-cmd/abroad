@@ -337,15 +337,7 @@
       "why": "Zoo, Night Safari, Bird Paradise and River Wonders"
     }
   ],
-  "weekend_trips_from_here": [
-    "kuala-lumpur",
-    "bali",
-    "bangkok",
-    "ho-chi-minh-city",
-    "hanoi",
-    "hong-kong",
-    "chiang-mai"
-  ],
+  "weekend_trips_from_here": ["bintan", "melaka", "kuala-lumpur", "bali", "bangkok", "ho-chi-minh-city", "hanoi", "hong-kong", "chiang-mai"],
   "food_drink": {
     "must_try": [
       "Hainanese chicken rice",

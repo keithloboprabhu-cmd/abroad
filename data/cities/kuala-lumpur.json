@@ -320,15 +320,7 @@
       "why": "UNESCO-listed colonial old town and Jonker Street night market (better as an overnight)"
     }
   ],
-  "weekend_trips_from_here": [
-    "singapore",
-    "bali",
-    "bangkok",
-    "chiang-mai",
-    "ho-chi-minh-city",
-    "hanoi",
-    "hong-kong"
-  ],
+  "weekend_trips_from_here": ["penang", "melaka", "langkawi", "singapore", "bali", "bangkok", "chiang-mai", "ho-chi-minh-city", "hanoi", "hong-kong"],
   "food_drink": {
     "must_try": [
       "Nasi lemak (coconut rice with sambal, the national dish)",
