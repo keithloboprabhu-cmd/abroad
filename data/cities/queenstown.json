@@ -248,13 +248,7 @@
       "why": "Hooker Valley track to the foot of New Zealand's highest peak; better overnight"
     }
   ],
-  "weekend_trips_from_here": [
-    "auckland",
-    "sydney",
-    "melbourne",
-    "brisbane",
-    "cairns"
-  ],
+  "weekend_trips_from_here": ["milford-sound", "wanaka", "aoraki-mount-cook", "auckland", "sydney", "melbourne", "brisbane", "cairns"],
   "food_drink": {
     "must_try": [
       "Fergburger (expect a queue)",

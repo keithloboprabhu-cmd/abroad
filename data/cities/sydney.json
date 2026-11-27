@@ -322,13 +322,7 @@
       "why": "Sand dunes, dolphin cruises and sandboarding"
     }
   ],
-  "weekend_trips_from_here": [
-    "melbourne",
-    "brisbane",
-    "queenstown",
-    "auckland",
-    "cairns"
-  ],
+  "weekend_trips_from_here": ["blue-mountains", "melbourne", "brisbane", "queenstown", "auckland", "cairns"],
   "food_drink": {
     "must_try": [
       "Flat white and smashed avocado on toast",

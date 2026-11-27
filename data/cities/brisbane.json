@@ -283,13 +283,7 @@
       "why": "The Irwin family's zoo on the Sunshine Coast"
     }
   ],
-  "weekend_trips_from_here": [
-    "sydney",
-    "cairns",
-    "melbourne",
-    "auckland",
-    "queenstown"
-  ],
+  "weekend_trips_from_here": ["byron-bay", "gold-coast", "sydney", "cairns", "melbourne", "auckland", "queenstown"],
   "food_drink": {
     "must_try": [
       "Moreton Bay bugs (local slipper lobster)",

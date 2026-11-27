@@ -289,13 +289,7 @@
       "why": "Snorkel straight off the beach in a no-take reserve"
     }
   ],
-  "weekend_trips_from_here": [
-    "queenstown",
-    "sydney",
-    "melbourne",
-    "brisbane",
-    "cairns"
-  ],
+  "weekend_trips_from_here": ["rotorua", "bay-of-islands", "wellington", "queenstown", "sydney", "melbourne", "brisbane", "cairns"],
   "food_drink": {
     "must_try": [
       "Flat white (New Zealand claims it)",

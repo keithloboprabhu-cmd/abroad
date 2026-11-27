@@ -253,13 +253,7 @@
       "why": "Island hiking and beach snorkelling"
     }
   ],
-  "weekend_trips_from_here": [
-    "brisbane",
-    "sydney",
-    "melbourne",
-    "auckland",
-    "queenstown"
-  ],
+  "weekend_trips_from_here": ["port-douglas-daintree", "whitsundays", "brisbane", "sydney", "melbourne", "auckland", "queenstown"],
   "food_drink": {
     "must_try": [
       "Barramundi and chips",

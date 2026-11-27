@@ -295,13 +295,7 @@
       "why": "Hot springs, beaches and coastal walks"
     }
   ],
-  "weekend_trips_from_here": [
-    "sydney",
-    "brisbane",
-    "queenstown",
-    "auckland",
-    "cairns"
-  ],
+  "weekend_trips_from_here": ["tasmania", "sydney", "brisbane", "queenstown", "auckland", "cairns"],
   "food_drink": {
     "must_try": [
       "Flat white from a specialty roaster",
