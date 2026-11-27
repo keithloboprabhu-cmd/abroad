@@ -1,0 +1,628 @@
+{
+  "id": "sydney",
+  "name": "Sydney",
+  "country_code": "AU",
+  "region": "Oceania",
+  "lat": -33.8688,
+  "lng": 151.2093,
+  "timezone": "Australia/Sydney",
+  "currency": "AUD",
+  "languages": [
+    "English"
+  ],
+  "tagline": "Harbour ferries, surf beaches you can reach by bus, and Australia's biggest study-abroad scene.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "University of Sydney",
+      "UNSW Sydney",
+      "University of Technology Sydney (UTS)",
+      "Macquarie University",
+      "Western Sydney University",
+      "many US provider programs (CIS Abroad, IES, CEA, API)"
+    ],
+    "note": "Australia's largest city and its biggest destination for US semester students; terms run roughly late February to June and late July to November, the reverse of the US calendar."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "SYD",
+        "name": "Sydney Kingsford Smith (international T1, domestic T2 and T3)",
+        "km_to_center": 9
+      },
+      {
+        "iata": "WSI",
+        "name": "Western Sydney International (Nancy-Bird Walton), opened October 2026; Jetstar, Air New Zealand and Singapore Airlines so far",
+        "km_to_center": 45
+      }
+    ],
+    "main_rail_stations": [
+      "Central (Sydney Trains, Sydney Metro and NSW TrainLink regional and interstate trains to Melbourne and Brisbane)"
+    ],
+    "intercity_bus": "Greyhound and FlixBus from the coach bays at Central station (Eddy Avenue and Pitt Street). Domestic flights are often cheaper and much faster for Melbourne or Brisbane."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "SYD",
+      "mode": "train",
+      "route": "T8 Airport & South Line (Domestic or International station)",
+      "to": "Central / Museum / St James / Circular Quay",
+      "minutes": 15,
+      "price": 22.94,
+      "currency": "AUD",
+      "notes": "Fastest. The price is the AUD 4.33 peak train fare for 0-10 km plus the AUD 18.61 station access fee charged by the private company that owns the airport stations; the off-peak fare is AUD 3.03. Tap on and off with a contactless card or Opal. A single-trip paper ticket costs more (access fee AUD 19). The access fee is not counted towards Opal daily caps but has its own weekly cap of AUD 37.75. Trains run about 5am to midnight.",
+      "verification": "verified",
+      "sources": [
+        "https://transportnsw.info/travel-info/airport-travel/getting-to-from-sydney-airport",
+        "https://transportnsw.info/tickets-fares/fares/adult-opal-fares"
+      ]
+    },
+    {
+      "from_iata": "SYD",
+      "mode": "bus",
+      "route": "Route 350 (Domestic terminal to Bondi Junction via Mascot, Maroubra and Coogee) or route 420 (both terminals to Mascot station, Rockdale and Burwood)",
+      "to": "Coogee / Bondi Junction, or Mascot station for a train into the city",
+      "minutes": null,
+      "price": null,
+      "currency": "AUD",
+      "notes": "Cheapest: ordinary Opal bus fares (AUD 3.30 to 5.77 by distance at peak, 30% less off-peak) and no station access fee. Route 350 runs at least every 10 minutes by day and suits travellers staying in Coogee or Bondi. Both routes run from early morning to about midnight; night bus N20 serves the International terminal from midnight to 4am. That catching a train onward from Mascot avoids the airport fee is background knowledge; the Trip Planner shows the exact fare.",
+      "verification": "verified",
+      "sources": [
+        "https://transportnsw.info/travel-info/airport-travel/getting-to-from-sydney-airport",
+        "https://transportnsw.info/tickets-fares/fares/adult-opal-fares"
+      ]
+    },
+    {
+      "from_iata": "SYD",
+      "mode": "taxi",
+      "route": "Flat-fare taxi from the official ranks",
+      "to": "Sydney CBD",
+      "minutes": 25,
+      "price": 60,
+      "currency": "AUD",
+      "notes": "A flat-fare trial began on 3 November 2025: AUD 60 for a standard taxi (AUD 80 for a maxi taxi or five or more people) to the CBD, tolls included but card surcharges extra. Transport for NSW still lists it; confirm it is running before quoting. Uber and DiDi pick up from signed rideshare zones. Journey time depends heavily on traffic.",
+      "verification": "verified",
+      "source": "https://transportnsw.info/travel-info/airport-travel/getting-to-from-sydney-airport"
+    },
+    {
+      "from_iata": "WSI",
+      "mode": "bus + train",
+      "route": "WSI Link fare-free bus to St Marys station, then T1 Western Line train",
+      "to": "Central",
+      "minutes": null,
+      "price": null,
+      "currency": "AUD",
+      "notes": "The WSI Link bus is free and runs every 30 minutes from 4:30am to midnight (to 1am on Fridays and Saturdays) until the airport metro line opens; the train from St Marys is an ordinary Opal fare. There is no direct train yet. Allow well over an hour to the CBD.",
+      "verification": "verified",
+      "source": "https://transportnsw.info/travel-info/airport-travel/getting-to-from-western-sydney-international-airport-wsi"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Trains, the driverless Metro, buses, light rail and the harbour ferries all use one Opal system: tap on and off with a contactless bank card, phone or Opal card. Fares are by distance, 30% cheaper off-peak and on Fridays and weekends, with daily and weekly caps.",
+    "tickets": [
+      {
+        "name": "Train or Metro, 0-10 km (adult, peak)",
+        "price": 4.33,
+        "currency": "AUD",
+        "notes": "AUD 3.03 off-peak. Most inner-city trips fall in this band.",
+        "verification": "verified",
+        "source": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares"
+      },
+      {
+        "name": "Bus or light rail, 0-3 km (adult, peak)",
+        "price": 3.3,
+        "currency": "AUD",
+        "notes": "AUD 2.31 off-peak; AUD 4.49 for 3-8 km.",
+        "verification": "verified",
+        "source": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares"
+      },
+      {
+        "name": "Ferry, 0-9 km (adult)",
+        "price": 7.35,
+        "currency": "AUD",
+        "notes": "Covers Circular Quay to Manly; AUD 9.20 for longer ferry trips.",
+        "verification": "verified",
+        "source": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares"
+      },
+      {
+        "name": "Daily cap, Monday to Thursday (adult)",
+        "price": 19.3,
+        "currency": "AUD",
+        "notes": "AUD 9.65 on Fridays, weekends and public holidays; AUD 50 weekly cap (Monday to Sunday). Caps cover trains, Metro, buses, ferries and light rail across Sydney, the Blue Mountains, Central Coast, Newcastle and Wollongong, but not the airport station fee.",
+        "verification": "verified",
+        "source": "https://transportnsw.info/tickets-fares/fares"
+      }
+    ],
+    "passes": [
+      "There is no tourist pass worth buying: tap one contactless card or phone for everything and the caps do the work.",
+      "The AUD 9.65 Friday-to-Sunday cap makes weekends the time for long trips: the Blue Mountains, Wollongong or a Manly ferry all count.",
+      "Opal concession fares are for Australian tertiary students; check with your host university whether your visa and enrolment make you eligible before applying."
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Opal Travel",
+      "TripView",
+      "Transit",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "13cabs"
+    ],
+    "bikes_scooters": "Lime and other dockless e-bikes are common in the inner city; helmets are compulsory by law. Separated cycleways are patchy outside the CBD and inner east.",
+    "night_transport": "NightRide buses replace most train lines between about midnight and 4:30am, stopping near stations; some Metro and bus routes run late, especially on weekends. Rideshare is widely used after midnight."
+  },
+  "neighborhoods": [
+    {
+      "name": "Surry Hills / Darlinghurst",
+      "vibe": "Cafes, small bars, pubs and the Oxford Street LGBTQ+ strip, walking distance from Central",
+      "stay_here_if": "You want inner-city nightlife and food on foot"
+    },
+    {
+      "name": "Newtown / Glebe / Camperdown",
+      "vibe": "Student heartland next to the University of Sydney: thrift shops, street art, live music, cheap Thai",
+      "stay_here_if": "You want an alternative, student-priced neighborhood"
+    },
+    {
+      "name": "Bondi / Coogee",
+      "vibe": "Surf beaches, backpacker hostels, the coastal walk; buses only (no train)",
+      "stay_here_if": "The beach matters more than the commute"
+    },
+    {
+      "name": "Haymarket / CBD / The Rocks",
+      "vibe": "Chinatown food courts, the harbour, Opera House and big hostels near Central",
+      "stay_here_if": "It's a short stay and you want to walk to the sights"
+    },
+    {
+      "name": "Manly",
+      "vibe": "Beach town 30 minutes by ferry from Circular Quay, laid-back surf culture",
+      "stay_here_if": "You want a beach base with a scenic commute"
+    },
+    {
+      "name": "Potts Point / Kings Cross",
+      "vibe": "Former red-light district now full of cafes, wine bars and hostels, on the train line",
+      "stay_here_if": "You want a central, cheaper base close to the harbour"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Sydney Opera House",
+      "category": "landmark",
+      "why": "The city's icon; walk around the sails for free or take a guided tour inside",
+      "price_note": "Free to walk around; guided tours and performances are paid. Look for last-minute and under-30 rush tickets for shows.",
+      "booking": "recommended",
+      "student_tip": "Drinks at the waterfront bars below the steps cost the same as anywhere in the CBD and the view is the best in town"
+    },
+    {
+      "name": "Sydney Harbour Bridge",
+      "category": "viewpoint",
+      "why": "Walk the free eastern footpath from The Rocks to Milsons Point for harbour views",
+      "price_note": "Footpath free; the Pylon Lookout is paid; BridgeClimb is expensive",
+      "booking": "none",
+      "student_tip": "Walk north across, then catch a ferry back from Milsons Point or Kirribilli"
+    },
+    {
+      "name": "Bondi to Coogee coastal walk",
+      "category": "outdoors",
+      "why": "Six kilometres of clifftop path, ocean pools and beaches",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Start at Bondi in the morning, swim at Bronte or Clovelly, and bus back from Coogee"
+    },
+    {
+      "name": "Manly ferry",
+      "category": "experience",
+      "why": "The classic harbour ride past the Opera House and the Heads to Manly beach",
+      "price_note": "Ordinary Opal ferry fare; on Fridays and weekends the low daily cap makes it a bargain",
+      "booking": "none",
+      "student_tip": "Sit outside on the left going out for Opera House photos"
+    },
+    {
+      "name": "Royal Botanic Garden and Mrs Macquarie's Chair",
+      "category": "outdoors",
+      "why": "Harbourside gardens with the postcard view of the Opera House and Bridge together",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Art Gallery of New South Wales (Sydney Modern)",
+      "category": "museum",
+      "why": "Australian, Aboriginal and international art across two buildings in the Domain",
+      "price_note": "Free general entry; some exhibitions paid",
+      "booking": "none",
+      "student_tip": "Late openings on Wednesday nights often include free talks and music"
+    },
+    {
+      "name": "Taronga Zoo",
+      "category": "experience",
+      "why": "Koalas, kangaroos and platypus with a harbour view, a 12-minute ferry ride from Circular Quay",
+      "price_note": "Paid; online tickets are cheaper than at the gate",
+      "booking": "recommended"
+    },
+    {
+      "name": "The Rocks",
+      "category": "history",
+      "why": "Sydney's oldest streets, sandstone pubs and a weekend market under the Bridge",
+      "price_note": "Free to explore",
+      "booking": "none"
+    },
+    {
+      "name": "Australian Museum",
+      "category": "museum",
+      "why": "Natural history and the 200 Treasures and First Nations galleries",
+      "price_note": "Free general entry; some exhibitions paid",
+      "booking": "none"
+    },
+    {
+      "name": "Sydney Cricket Ground or a rugby league game",
+      "category": "sports",
+      "why": "See an AFL, NRL or cricket match with local crowds",
+      "price_note": "Paid; general-admission tickets are the cheapest",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "Ocean pools such as Bondi Icebergs (paid), Bronte and Giles Baths (free)",
+    "The Bondi to Coogee and Spit to Manly walks",
+    "Free entry to the Art Gallery of NSW, Australian Museum and Museum of Contemporary Art",
+    "Weekend ferry trips on the AUD 9.65 cap",
+    "Watching the sunset from Observatory Hill",
+    "Free City Sydney walking tours (tip-based)"
+  ],
+  "student_discounts": [
+    "Student prices at museums, the zoo and cinemas with ISIC or university ID",
+    "Under-30 and student rush tickets for theatre, Sydney Opera House and the Sydney Theatre Company",
+    "UNiDAYS and Student Beans codes work at many Australian retailers"
+  ],
+  "hidden_gems": [
+    "Wendy's Secret Garden in Lavender Bay",
+    "Cockatoo Island by ferry (convict history, camping)",
+    "Wylie's Baths in Coogee",
+    "Chinatown night market (Friday nights)",
+    "Barangaroo Reserve headland park",
+    "Paddington Reservoir Gardens"
+  ],
+  "day_trips": [
+    {
+      "name": "Blue Mountains (Katoomba)",
+      "minutes": 120,
+      "mode": "train from Central",
+      "why": "Three Sisters lookout, eucalyptus valleys and bushwalks; covered by the Opal cap"
+    },
+    {
+      "name": "Royal National Park via Bundeena",
+      "minutes": 75,
+      "mode": "train to Cronulla + ferry",
+      "why": "Coastal track, Wedding Cake Rock area, swimming holes"
+    },
+    {
+      "name": "Wollongong and the Sea Cliff Bridge",
+      "minutes": 90,
+      "mode": "train from Central",
+      "why": "Beaches and the cliff-hugging coast road"
+    },
+    {
+      "name": "Palm Beach and the Barrenjoey Lighthouse",
+      "minutes": 90,
+      "mode": "bus from Wynyard",
+      "why": "Northern beaches peninsula and a lighthouse walk"
+    },
+    {
+      "name": "Hunter Valley",
+      "minutes": 150,
+      "mode": "car or day tour",
+      "why": "Wine region; tours bundle tastings (drinking age 18)"
+    },
+    {
+      "name": "Port Stephens",
+      "minutes": 150,
+      "mode": "car or day tour",
+      "why": "Sand dunes, dolphin cruises and sandboarding"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "melbourne",
+    "brisbane",
+    "queenstown",
+    "auckland",
+    "cairns"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Flat white and smashed avocado on toast",
+      "Meat pie (Harry's Cafe de Wheels in Woolloomooloo is the classic)",
+      "Barramundi and chips at the beach",
+      "Thai in Newtown and Haymarket",
+      "Yum cha in Chinatown",
+      "Tim Tams, Vegemite and a lamington from any bakery"
+    ],
+    "cheap_eats": [
+      "Haymarket and Chinatown food courts",
+      "Thai and Vietnamese on King Street, Newtown",
+      "Pub schnitzel and lunch specials",
+      "Lebanese bakeries in Lakemba and Bankstown",
+      "Too Good To Go for end-of-day bakery boxes"
+    ],
+    "coffee": [
+      "Single O (Surry Hills)",
+      "Reuben Hills (Surry Hills)",
+      "Edition Coffee Roasters"
+    ],
+    "markets": [
+      "Carriageworks Farmers Market (Saturday, Eveleigh)",
+      "Paddy's Markets (Haymarket)",
+      "The Rocks Markets (weekends)",
+      "Glebe Markets (Saturday)",
+      "Paddington Markets (Saturday)"
+    ],
+    "typical_prices": {
+      "coffee": 5.5,
+      "beer": 10,
+      "pint": 14,
+      "cheap_meal": 20,
+      "sit_down_meal": 45,
+      "currency": "AUD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Newtown / Enmore",
+        "vibe": "Live music, pubs, queer-friendly late bars, student crowd"
+      },
+      {
+        "name": "Surry Hills / Darlinghurst / Oxford Street",
+        "vibe": "Small bars, pubs and the LGBTQ+ clubs on Oxford Street"
+      },
+      {
+        "name": "CBD laneways and The Rocks",
+        "vibe": "Hidden cocktail bars, historic pubs and harbourside drinks"
+      },
+      {
+        "name": "Kings Cross / Potts Point",
+        "vibe": "Late bars and backpacker nights, quieter than before 2014's lockout laws"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Oxford Art Factory",
+        "type": "live music venue and club",
+        "note": "Darlinghurst indie and electronic venue running since 2007"
+      },
+      {
+        "name": "The Lord Nelson Brewery Hotel",
+        "type": "historic pub",
+        "note": "Sandstone pub in The Rocks brewing its own ales; one of the city's oldest licensed hotels"
+      },
+      {
+        "name": "Opera Bar",
+        "type": "bar",
+        "note": "Open-air bar under the Opera House with harbour and Bridge views; free live music most days"
+      }
+    ],
+    "venues_note": "Venues open and close often; verify each is still open before display.",
+    "typical_hours": "Pubs usually close 11pm-midnight on weeknights and later on weekends; clubs and late bars run to about 3-4am. Bottle shops close by 11pm.",
+    "dress_code_note": "Pubs are casual; clubs often refuse thongs (flip-flops), singlets and sportswear. Bring a passport or other photo ID that venues accept.",
+    "student_nights": "University bars (Manning Bar at the University of Sydney, The Roundhouse at UNSW) run cheap student events during term; pubs advertise weeknight trivia and cheap-meal nights."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Recreational cannabis is illegal in New South Wales; the ACT's personal-use law does not apply in Sydney. Police run drug-detection dogs at stations and festivals, and roadside drug tests are common.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking is banned in signed alcohol-free zones across much of the inner city and on many beaches and parks, and on all public transport. Bars must refuse service to intoxicated people, and showing up drunk can get you turned away. Bottle shops close by 11pm. (Background knowledge; check the City of Sydney map of alcohol-free zones.)",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Sydney Festival (arts, most of January)",
+      "Australia Day (26 January), with harbour events"
+    ],
+    "Feb": [
+      "Sydney Gay and Lesbian Mardi Gras festival, parade in late February or early March",
+      "Lunar New Year in Haymarket"
+    ],
+    "Apr": [
+      "Sydney Royal Easter Show"
+    ],
+    "May": [
+      "Vivid Sydney light festival (late May to mid June)"
+    ],
+    "Jun": [
+      "Vivid Sydney continues",
+      "Sydney Film Festival"
+    ],
+    "Aug": [
+      "City2Surf fun run from the CBD to Bondi"
+    ],
+    "Oct": [
+      "Sculpture by the Sea on the Bondi coastal walk (October-November)"
+    ],
+    "Dec": [
+      "Sydney to Hobart yacht race start (26 December)",
+      "New Year's Eve harbour fireworks"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Mar",
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Feb",
+      "May",
+      "Sep",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec-Jan",
+        "why": "School holidays, peak prices and crowds; heatwaves and bushfire smoke possible"
+      },
+      {
+        "month": "31 December",
+        "why": "New Year's Eve: harbour foreshore spots fill by midday and many are ticketed; lodging prices spike"
+      },
+      {
+        "month": "Jun-Aug",
+        "why": "Winter is mild but too cool for most to swim; fine for city sightseeing"
+      }
+    ],
+    "weather_summary": "Mild winters (June to August) and warm, humid summers (December to February) with storms. The seasons are the reverse of the US. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      40,
+      75
+    ],
+    "budget_hotel": [
+      150,
+      250
+    ],
+    "mid_hotel": [
+      250,
+      400
+    ],
+    "daily_budget": 120,
+    "currency": "AUD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Sydney as of this research; New South Wales has debated an accommodation levy but has not adopted one.",
+      "verification": "knowledge",
+      "source": "https://www.roommaster.com/hotel-tax/australia"
+    }
+  },
+  "safety": {
+    "overall": "Very safe by big-city standards. Ocean hazards and sunburn cause more harm to visitors than crime.",
+    "pickpocket_hotspots": [
+      "Circular Quay and the Opera House forecourt",
+      "Central station and Chinatown",
+      "Bondi Beach (bags left on the sand)",
+      "Crowded events such as New Year's Eve and Vivid"
+    ],
+    "scams": [
+      "Fake ETA websites charging far more than the official app",
+      "Rental scams asking for a bond before you have seen the room: use university housing lists and never pay by wire",
+      "Unlicensed drivers touting at the airport arrivals hall"
+    ],
+    "areas_caution_night": [
+      "Kings Cross and George Street around Central late on weekend nights, when drunken fights happen",
+      "Quiet beaches after dark"
+    ],
+    "emergency": "000",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone almost everywhere; expect small card surcharges and a Sunday or public-holiday surcharge at many cafes and restaurants.",
+    "tap_water": "Safe; free bubblers (fountains) along beaches and parks.",
+    "plug": "Type I, 230V",
+    "sim_esim": "See country rules.",
+    "closures": "Shops open seven days; most close around 5-6pm except Thursday late-night shopping. Many cafes close mid-afternoon. Christmas Day and Good Friday close almost everything.",
+    "lgbtq": "Very LGBTQ+ friendly; Oxford Street, Darlinghurst and Newtown are hubs, and Mardi Gras is one of the world's largest Pride events.",
+    "accessibility": "Most Metro, light rail and newer train stations are step-free; check station access in the Trip Planner. Older stations and some ferry wharves have stairs only. Many beaches have beach matting or beach wheelchairs."
+  },
+  "etiquette": [
+    "Swim between the red and yellow flags and follow lifeguard instructions",
+    "Stand on the left on escalators and let passengers off first",
+    "Buy rounds ('shouts') at the pub when drinking in a group",
+    "Shoes and shirts on inside shops and pubs, even near the beach"
+  ],
+  "rules_and_fines_2026": [
+    "Tap on and off: forgetting to tap off charges the default maximum fare, and riding without a valid fare can bring an on-the-spot fine",
+    "Drinking alcohol in alcohol-free zones and on public transport is an offence",
+    "Helmets are compulsory on bikes and e-bikes",
+    "Smoking and vaping are banned at beaches, in outdoor dining areas, near playgrounds and at transport stops"
+  ],
+  "whats_new_2026": [
+    "Western Sydney International Airport opened to passengers on 25 October 2026 (Jetstar first; Air New Zealand to Auckland and Singapore Airlines to Singapore since); a fare-free WSI Link bus runs to St Marys station until the airport metro opens",
+    "A flat-fare taxi trial from Sydney Airport to the CBD (AUD 60) has run since November 2025"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "beaches",
+      "harbour",
+      "outdoors",
+      "food",
+      "nightlife",
+      "lgbtq",
+      "museums"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan"
+    ],
+    "notes": "Lodging is the big cost; hostels in Bondi and Kings Cross keep it manageable, and the Friday-to-Sunday transit cap makes weekend day trips cheap. Domestic flights to Melbourne and Brisbane are frequent and often cheaper than the train."
+  },
+  "sources": [
+    {
+      "label": "Transport for NSW: getting to and from Sydney Airport",
+      "url": "https://transportnsw.info/travel-info/airport-travel/getting-to-from-sydney-airport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Transport for NSW: adult Opal fares",
+      "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Transport for NSW: fares and caps",
+      "url": "https://transportnsw.info/tickets-fares/fares",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Transport for NSW: getting to Western Sydney International",
+      "url": "https://transportnsw.info/travel-info/airport-travel/getting-to-from-western-sydney-international-airport-wsi",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "AeroCorner: Western Sydney Airport opens with Jetstar JQ362",
+      "url": "https://aerocorner.com/news/western-sydney-airport-opens-jetstar-jq362-gold-coast/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Roommaster: hotel tax in Australia 2026 (no NSW levy)",
+      "url": "https://www.roommaster.com/hotel-tax/australia",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Oxford Art Factory gig listings (open, Dec 2026 dates)",
+      "url": "https://www.oxfordartfactory.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Lord Nelson Brewery Hotel",
+      "url": "https://www.lordnelsonbrewery.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Opera Bar",
+      "url": "https://operabar.com.au/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Sydney Airport flat-fare taxi trial still running",
+      "No NSW accommodation levy adopted",
+      "Alcohol-free zone rules",
+      "Attraction prices (Opera House tours, Taronga Zoo, BridgeClimb)",
+      "Venue list",
+      "Event dates for the study year",
+      "Opal concession eligibility for international students"
+    ]
+  }
+}

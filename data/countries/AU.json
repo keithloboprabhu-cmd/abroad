@@ -1,0 +1,64 @@
+{
+  "code": "AU",
+  "name": "Australia",
+  "schengen": false,
+  "eu": false,
+  "currency": "AUD (Australian dollar)",
+  "languages": [
+    "English"
+  ],
+  "entry_us_citizens": {
+    "summary": "US citizens need a valid passport and a visa or an approved Electronic Travel Authority (ETA, subclass 601) before boarding. The ETA covers tourism and short business visits and lets you stay up to 3 months at a time. Apply only through the official AustralianETA app; most results come back at once, but do not book travel until it is granted. Websites that 'apply for you' charge several times the real price. Overstaying even briefly can lead to detention, removal and a ban. A semester of study longer than 3 months needs a Student visa (subclass 500), which your program or host university guides you through months in advance. Chip passports let travellers 16 and over use the SmartGate e-gates on arrival.",
+    "cost": "AUD 20 app service charge; no other charge for the ETA itself",
+    "verification": "verified",
+    "sources": [
+      "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed on an official page during this research (the Home Affairs student visa page would not load): an ETA is valid for 12 months from grant for multiple visits; study of up to 3 months is allowed on an ETA; the Student visa (subclass 500) application charge is AUD 2,000 (raised on 1 July 2025) and requires Overseas Student Health Cover. Check before launch.",
+  "biosecurity": "Australia has some of the strictest arrival rules in the world. You must declare all food (including packaged snacks, dried fruit, nuts, meat, dairy, eggs, seeds), plants, wood, feathers, soil on hiking boots and medicines on the Incoming Passenger Declaration. Declaring costs nothing: officers inspect and usually hand most items back. Not declaring something they then find can bring an on-the-spot infringement notice running into thousands of dollars, and serious or deliberate cases can lead to visa cancellation. Bins before the inspection point let you dump fruit and sandwiches from the plane. Inside Australia, some states (notably South Australia's Riverland and parts of Tasmania and Western Australia) ban carrying fresh fruit across their borders. (Background knowledge: the Department of Agriculture's penalty pages could not be opened during this research, so no dollar amount is given here.)",
+  "drinking_age": "18 (ID checked at bars, clubs and bottle shops; carry your passport or an approved photo card, as some venues refuse foreign driver's licences)",
+  "cannabis": {
+    "status": "illegal (limited personal use allowed under territory law in the ACT only)",
+    "summary": "Recreational cannabis is illegal in every state and in the Northern Territory, and penalties for drug possession, use and trafficking are strict. The one exception is the Australian Capital Territory (Canberra): since 31 January 2020 adults 18 and over may possess up to 50 g of dried (150 g fresh) cannabis and grow up to 2 plants per person, 4 per household, at home in a non-public area. Even in the ACT you may not buy, sell or give it away, use it in a public place, use it near anyone under 18, or drive with it in your system, and federal (Commonwealth) law still makes possession an offence. None of this applies in Sydney, Melbourne, Brisbane, Cairns or anywhere else outside the ACT. Roadside drug testing is common nationwide. A drug conviction can cost you your visa.",
+    "verification": "verified",
+    "sources": [
+      "https://adf.org.au/insights/cannabis-act/",
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "vaping_note": "Since 2024 nicotine vapes are legally sold only in pharmacies (with the pharmacist's check or a prescription), and vapes sold in convenience stores are illegal imports. Smoking and vaping are banned in enclosed public places, on public transport and on many beaches and outdoor dining areas. (Background knowledge; check the TGA before launch.)",
+  "emergency": {
+    "general": "000",
+    "mobile_alt": "112 also works from mobile phones",
+    "police_non_urgent": "131 444"
+  },
+  "plugs": "Type I (two flat angled pins, often with an earth pin), 230V. US plugs need an adapter, and only dual-voltage devices (most phone and laptop chargers) work without a converter.",
+  "tipping": "Not expected: staff earn a full award wage. Rounding up or 10% for great table service in a nicer restaurant is a kind gesture, not an obligation. Nobody tips at bars, cafes or in taxis.",
+  "tap_water": "Safe to drink in all cities; free refill fountains are common.",
+  "payments": "Australia is close to cashless: contactless card and phone payments work almost everywhere, including market stalls. Many businesses add a card surcharge of about 1-2%, and many restaurants and cafes add a 10-15% surcharge on Sundays and public holidays; it must be shown on the menu or at the till. Carry a little cash for some country pubs and markets. (Surcharge levels are background knowledge.)",
+  "rideshare_apps": [
+    "Uber",
+    "DiDi",
+    "13cabs (taxis)"
+  ],
+  "rideshare_note": "Uber and DiDi work in all big cities and most regional towns, including Cairns. Ola left Australia in 2024. Taxis are metered and can be hailed or booked by app.",
+  "transit_note": "Each city has its own card or contactless system: Opal in Sydney, myki in Melbourne, go card (with contactless) in South East Queensland. Concession fares are generally for Australian students only, so international visitors on short stays usually pay adult fares, though a student visa holder enrolled full-time may qualify in some states.",
+  "outdoor_safety": "Sun: UV is extreme for much of the year, even on cloudy days; use SPF 50+, a hat and sunglasses, and avoid the midday sun. Beaches: swim only between the red and yellow flags, which mark the area patrolled by lifeguards. Rip currents are the biggest hazard on Australian beaches; if caught, do not swim against it, float, raise an arm for help, or swim parallel to the shore. In tropical Queensland, marine stingers (box jellyfish and Irukandji) are a risk roughly November to May: swim inside stinger nets and wear a stinger suit on reef trips. Saltwater crocodiles live in rivers, estuaries and some beaches from around Rockhampton north: obey warning signs and never swim where they are posted. Snakes and spiders are rarely a problem in cities; on bushwalks wear closed shoes and leave snakes alone. Driving: traffic keeps left, distances are vast, and kangaroos and other animals are a real danger at dawn and dusk on country roads. Bushfire and flood warnings are issued through state apps and local radio.",
+  "health_notes": "No special vaccinations are needed beyond routine ones. Healthcare is excellent but expensive for visitors, who are not covered by Medicare (the US has no reciprocal agreement), so carry travel insurance or, on a student visa, the required Overseas Student Health Cover. Sunburn and heat exhaustion are the most common health problems for visitors: UV levels are among the highest in the world. Mosquito-borne diseases such as Ross River virus and occasional dengue outbreaks occur in tropical Queensland; use repellent. Bring prescription medicines in original packaging with your prescription and check that they are legal in Australia with the Australian Border Force. Dial 000 for an ambulance; pharmacies (chemists) handle minor problems.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.aus.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 17 August 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. The State Department's country page (updated 13 August 2026) notes bar brawls and drink spiking in big-city entertainment areas, strict drug penalties, strict customs and quarantine rules, and natural hazards such as bushfires, floods and severe storms.",
+  "sim": "Telstra has the widest coverage outside cities (it matters in the Outback and on reef trips); Optus, Vodafone and budget brands on their networks are cheaper in cities. Prepaid SIMs and eSIMs are sold at airports and supermarkets and need passport ID.",
+  "driving_side": "left",
+  "student_cards": "ISIC and university ID get student prices at many attractions, tours and cinemas. Public transport concessions are mostly limited to Australian tertiary students, so expect to pay adult fares on a short visit.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "verification": "knowledge"
+}

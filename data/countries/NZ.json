@@ -1,0 +1,66 @@
+{
+  "code": "NZ",
+  "name": "New Zealand",
+  "schengen": false,
+  "eu": false,
+  "currency": "NZD (New Zealand dollar)",
+  "languages": [
+    "English",
+    "Māori (te reo Māori)",
+    "New Zealand Sign Language"
+  ],
+  "entry_us_citizens": {
+    "summary": "US citizens travel visa-free but must hold a New Zealand Electronic Travel Authority (NZeTA) before boarding, even when only transiting. Request it through the official NZeTA app or the Immigration New Zealand website; processing can take up to 72 hours, so do it well before you fly. An NZeTA is valid for multiple visits over 2 years. When you request it you also pay the International Visitor Conservation and Tourism Levy (IVL), which applies to tourists, short business visitors and some student programmes but not to transit passengers. Both charges are non-refundable. Visa-free visits by US citizens are limited to 3 months; a semester of study longer than that needs a student visa arranged through your programme.",
+    "cost": "NZeTA NZD 17 in the app or NZD 23 online, plus the IVL of NZD 100 (about NZD 117 in total through the app)",
+    "verification": "verified",
+    "sources": [
+      "https://www.customs.govt.nz/media/elbktvir/schedule-of-fees.pdf",
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://www.newzealand.com.au/info/frequently-asked-questions/how-do-i-pay-the-international-visitor-levy"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed on an official page during this research (immigration.govt.nz blocks automated fetches): the 3-month visa-free limit for US citizens; that up to 3 months of study is allowed as a visitor; the student visa application fee. Check before launch. The IVL rose from NZD 35 to NZD 100 on 1 October 2024; NZ Customs' fee schedule (rates as at 30 June 2026) lists the NZeTA at NZD 17 in the app and NZD 23 online.",
+  "biosecurity": "New Zealand's border biosecurity is very strict. Declare all food, plants, seeds, honey, fresh fruit, animal products, outdoor gear and hiking boots with soil on the arrival declaration, or throw them in the amnesty bins before inspection. Declared items are checked and often returned; if you fail to declare a risk item that officers find, you get an instant NZD 400 fine. Clean your boots, tent and fishing gear before you fly. Customs officers may also examine phones, laptops and cameras and ask you to unlock them; refusing can bring a fine of up to NZD 5,000.",
+  "drinking_age": "18 to buy alcohol (ID checked; carry your passport or a Kiwi Access card, as some venues refuse foreign driver's licences)",
+  "cannabis": {
+    "status": "illegal",
+    "summary": "Recreational cannabis is illegal everywhere in New Zealand. It is a controlled drug under the Misuse of Drugs Act 1975; possessing any amount is an offence carrying up to 3 months in prison or a NZD 500 fine, and having 28 g or more is presumed to be for supply, which is punished far more heavily. A national referendum on legalising it failed narrowly in 2020 and the law has not changed. Medicinal cannabis is available only on a New Zealand doctor's prescription, and CBD products also need a prescription. Police sometimes give first offenders a warning, but that is discretion, not a right. A drug conviction can lead to removal and future visa refusals.",
+    "verification": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cannabis_in_New_Zealand",
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "alcohol_note": "Most city and town centres, including central Auckland and Queenstown, have local liquor bans that make drinking in public streets and parks an offence at least at night, with fines. Supermarkets sell beer and wine but not spirits; bottle stores sell spirits. (Background knowledge; check each council's bylaw before launch.)",
+  "emergency": {
+    "general": "111",
+    "police_non_urgent": "105"
+  },
+  "plugs": "Type I (two flat angled pins, often with an earth pin), 230V, the same as Australia. US plugs need an adapter.",
+  "tipping": "Not expected. Wages include service; tipping for exceptional service in a restaurant is appreciated but uncommon. Some restaurants add a surcharge on public holidays, shown on the menu.",
+  "tap_water": "Safe in towns and cities. In the backcountry, treat or boil stream water because of giardia.",
+  "payments": "Cards and phone payments are accepted almost everywhere. Paying by tap often adds a small surcharge, and EFTPOS (local debit) is cheapest for locals. Carry a little cash for small rural shops, honesty boxes at roadside stalls and some campsites. (Surcharge practice is background knowledge.)",
+  "rideshare_apps": [
+    "Uber",
+    "Zoomy"
+  ],
+  "rideshare_note": "Uber operates in Auckland, Queenstown and the other main cities; Zoomy is a smaller New Zealand-owned app in some cities. Outside cities there is no rideshare and taxis are scarce, so plan transport ahead. (Coverage is background knowledge.)",
+  "transit_note": "Auckland uses the AT HOP card and contactless bank cards on trains, buses and ferries. Queenstown's Orbus buses take a Bee Card or cash. Long-distance travel is by InterCity coach, domestic flights or a rental car or campervan; scenic trains (Northern Explorer, Coastal Pacific, TranzAlpine) are tourist services rather than commuter links.",
+  "outdoor_safety": "Sun: New Zealand's UV is very strong in summer (thin ozone and clear air); burning can take 15 minutes, so use SPF 50, a hat and sunglasses. Beaches: swim between the red and yellow flags at patrolled beaches; rip currents are common, especially on the west coast (Piha and Muriwai near Auckland). Mountains and lakes: weather changes fast at any time of year, so check MetService and the DOC (Department of Conservation) track status, tell someone your plans, and carry warm layers; personal locator beacons can be hired. Lakes and rivers are cold enough to cause cold-water shock even in summer. Driving: traffic keeps left, roads are mostly narrow two-lane highways with sharp bends, one-lane bridges and long stretches without phone coverage, and driving on the wrong side is a leading cause of serious crashes for US visitors; distances take longer than maps suggest. There are no snakes and no dangerous land animals; the main wildlife rules are to keep your distance from seals, penguins and kea (alpine parrots that damage cars and should not be fed). Earthquakes happen: drop, cover and hold. Volcanic Whakaari/White Island is closed and should be avoided.",
+  "health_notes": "No special vaccinations are needed beyond routine ones. Medical care is good; the ACC scheme covers some accident treatment costs for visitors, but not illness, follow-up care at home or evacuation, so carry travel insurance. Sunburn, adventure-sport injuries and hypothermia on hikes are the most common problems for visitors. Bring prescription medicines in original packaging with your prescription and check that they are allowed with Medsafe. Dial 111 for an ambulance; pharmacies handle minor problems. Care is thinner in rural areas such as Fiordland.",
+  "health_notes_unverified": "The ACC visitor cover detail is background knowledge; check acc.co.nz before launch.",
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.nzl.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 28 April 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. The State Department's country page (updated 7 May 2026) stresses driving on the left as a leading cause of serious injury and death for US tourists, fast-changing mountain weather, earthquakes and volcanic hazards, low drink-driving limits and strict biosecurity.",
+  "sim": "One NZ, Spark and 2degrees sell prepaid SIMs and eSIMs at Auckland and Queenstown airports. Spark and One NZ cover more of the rural South Island, but expect no signal on long stretches of mountain highway and in Milford Sound.",
+  "driving_side": "left",
+  "student_cards": "ISIC and university ID get student rates at some museums, tours, InterCity coaches and adventure operators; ask before booking. Auckland's tertiary concession fares are for students enrolled at New Zealand institutions.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "verification": "knowledge"
+}

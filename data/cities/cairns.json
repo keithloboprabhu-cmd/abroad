@@ -1,0 +1,537 @@
+{
+  "id": "cairns",
+  "name": "Cairns",
+  "country_code": "AU",
+  "region": "Oceania",
+  "lat": -16.9186,
+  "lng": 145.7781,
+  "timezone": "Australia/Brisbane",
+  "currency": "AUD",
+  "languages": [
+    "English"
+  ],
+  "tagline": "Backpacker gateway to the Great Barrier Reef and the Daintree rainforest, with a free swimming lagoon on the seafront.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "James Cook University (Cairns campus; marine biology and tropical science)",
+      "Field-study programs such as The School for Field Studies (Yungaburra, Atherton Tablelands)"
+    ],
+    "note": "Few semester students are based here, but it is the top weekend and spring-break trip for students in Brisbane, Sydney and Melbourne, and a base for reef and rainforest field courses."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "CNS",
+        "name": "Cairns Airport (domestic T2 and international T1)",
+        "km_to_center": 7
+      }
+    ],
+    "main_rail_stations": [
+      "Cairns station (Queensland Rail Spirit of Queensland to Brisbane, about 25 hours; Kuranda Scenic Railway)"
+    ],
+    "intercity_bus": "Greyhound and Premier coaches down the coast to Townsville, Airlie Beach and Brisbane from the Reef Fleet Terminal area. Most visitors fly from Brisbane, Sydney or Melbourne."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "CNS",
+      "mode": "bus",
+      "route": "Translink route 100",
+      "to": "Cairns City bus station (Lake Street) and the Esplanade Lagoon",
+      "minutes": 21,
+      "price": 0.5,
+      "currency": "AUD",
+      "notes": "Cheapest: 50 cents each way, every 30 minutes from 4am to 10pm daily (not Good Friday or Christmas Day), 18 to 24 minutes to the Lagoon. Pay on board with cash or a contactless card; go cards do not work on Cairns buses. The stop is on the covered walkway between T1 and T2.",
+      "verification": "verified",
+      "source": "https://www.cairnsairport.com.au/travelling/parking-and-transport/transport-options/public-bus/"
+    },
+    {
+      "from_iata": "CNS",
+      "mode": "taxi",
+      "route": "Cairns Taxis from the terminal ranks",
+      "to": "City centre and Esplanade hotels",
+      "minutes": 12,
+      "price": null,
+      "currency": "AUD",
+      "notes": "Metered; the airport adds a ground access charge of AUD 4 (domestic pick-up) or AUD 5 (international pick-up) to the meter. Use the Cairns Taxis fare estimator. Private shuttles to the city, Palm Cove and Port Douglas can be booked with each operator; Uber and DiDi use the ride-share pick-up zone.",
+      "verification": "verified",
+      "source": "https://www.cairnsairport.com.au/travelling/parking-and-transport/transport-options/taxis/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The compact centre and Esplanade are walkable. Sunbus local buses (Translink) run to the northern beaches and suburbs for a flat 50 cents, paid on board by cash or contactless card. Reef boats leave from the Reef Fleet Terminal, a few minutes' walk from most hostels, and most tours include hostel pickups.",
+    "tickets": [
+      {
+        "name": "Any Translink bus trip in Cairns",
+        "price": 0.5,
+        "currency": "AUD",
+        "notes": "Flat fare on all Translink services in Queensland, including Cairns buses. Go cards are not accepted in Cairns.",
+        "verification": "verified",
+        "sources": [
+          "https://translink.com.au/tickets-and-fares/fares-and-zones/current-fares",
+          "https://www.cairnsairport.com.au/travelling/parking-and-transport/transport-options/public-bus/"
+        ]
+      }
+    ],
+    "passes": [
+      "No transit pass needed at 50 cents a ride.",
+      "Combo tickets for Kuranda (Scenic Railway up, Skyrail down) are cheaper than buying separately; compare with hostel tour desks.",
+      "A rental car for two or three days is the cheapest way to see the Tablelands and Daintree if split between friends."
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "MyTranslink",
+      "Google Maps",
+      "BOM Weather (cyclone and storm warnings)"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "Cairns Taxis"
+    ],
+    "bikes_scooters": "Hire bikes along the Esplanade boardwalk; e-scooter share schemes come and go, so check what is running. Helmets are compulsory.",
+    "night_transport": "Translink night buses run from Cairns Central on weekend nights (routes 110N, 120N, 131N and 140N to the northern beaches and suburbs); otherwise use taxis or rideshare."
+  },
+  "neighborhoods": [
+    {
+      "name": "Esplanade / City centre",
+      "vibe": "Backpacker hostels, the Lagoon, night markets and bars, all walkable to the reef boats",
+      "stay_here_if": "It's your first trip and you want everything on foot"
+    },
+    {
+      "name": "Parramatta Park / Cairns North",
+      "vibe": "Quieter streets with cheaper hostels and motels 10-15 minutes' walk from the Esplanade",
+      "stay_here_if": "You want lower prices and some sleep"
+    },
+    {
+      "name": "Palm Cove",
+      "vibe": "Beach village 30 minutes north with palm-lined esplanade and resorts",
+      "stay_here_if": "You want a beach stay rather than a backpacker scene"
+    },
+    {
+      "name": "Trinity Beach / Clifton Beach",
+      "vibe": "Northern beaches with stinger nets and a local feel, on the bus line",
+      "stay_here_if": "You're staying longer and want beach living"
+    },
+    {
+      "name": "Port Douglas (an hour north)",
+      "vibe": "Upmarket resort town closer to the outer reef and the Daintree",
+      "stay_here_if": "You're splitting your stay to explore the Daintree"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Great Barrier Reef day trip (outer reef)",
+      "category": "outdoors",
+      "why": "Snorkel or dive coral reefs with turtles, reef sharks and giant clams on a full-day boat from the Reef Fleet Terminal",
+      "price_note": "Full-day snorkel trips are the city's biggest single expense; intro dives cost extra, and a per-person reef Environmental Management Charge is added to every ticket. Compare boats by group size, reef sites and what's included.",
+      "booking": "recommended",
+      "student_tip": "From November to May wear the stinger suit the boat provides; book a smaller boat for better reefs and less crowding, and pick a calm-weather day if you get seasick"
+    },
+    {
+      "name": "Cairns Esplanade Lagoon",
+      "category": "outdoors",
+      "why": "Huge free saltwater lagoon pool on the seafront, the safest place to swim in town",
+      "price_note": "Free; lifeguarded",
+      "booking": "none",
+      "student_tip": "The beachfront in town is mudflat with crocodile warnings: swim in the Lagoon instead"
+    },
+    {
+      "name": "Kuranda Scenic Railway and Skyrail",
+      "category": "experience",
+      "why": "Historic train through gorges and waterfalls up to the rainforest village of Kuranda, cable car over the canopy back down",
+      "price_note": "Paid; combo tickets save money",
+      "booking": "recommended"
+    },
+    {
+      "name": "Daintree Rainforest and Cape Tribulation",
+      "category": "outdoors",
+      "why": "World's oldest tropical rainforest meeting the reef; boardwalks, river croc cruises and empty beaches",
+      "price_note": "Free to visit the national park; tours, the river ferry and croc cruises are paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Mossman Gorge",
+      "category": "outdoors",
+      "why": "Clear river and rainforest walks on Kuku Yalanji Country, with Aboriginal-guided Dreamtime walks",
+      "price_note": "Shuttle bus from the centre is paid; guided walks paid",
+      "booking": "none"
+    },
+    {
+      "name": "Fitzroy Island or Green Island",
+      "category": "outdoors",
+      "why": "Reef islands 45 minutes by ferry with beach snorkelling and turtles",
+      "price_note": "Paid ferry; snorkel hire extra",
+      "booking": "recommended"
+    },
+    {
+      "name": "Atherton Tablelands waterfalls",
+      "category": "outdoors",
+      "why": "Millaa Millaa Falls, Lake Eacham crater lake and platypus spotting",
+      "price_note": "Free; need a car or tour",
+      "booking": "none"
+    },
+    {
+      "name": "Cairns Aquarium",
+      "category": "museum",
+      "why": "Reef and rainforest species if weather stops your boat trip",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Rusty's Markets",
+      "category": "food",
+      "why": "Weekend tropical fruit and food market",
+      "price_note": "Free entry; open Friday to Sunday",
+      "booking": "none"
+    },
+    {
+      "name": "Crystal Cascades",
+      "category": "outdoors",
+      "why": "Freshwater swimming holes in rainforest 20 minutes from town",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Esplanade Lagoon swimming and the free outdoor fitness classes along the Esplanade",
+    "Crystal Cascades and Stoney Creek swimming holes",
+    "The 50-cent bus to Palm Cove or Trinity Beach",
+    "Cairns Botanic Gardens and the Red Arrow rainforest walk",
+    "Watching flying foxes leave the city trees at dusk",
+    "Night Markets on the Esplanade"
+  ],
+  "student_discounts": [
+    "Hostel tour desks bundle reef, Kuranda and Daintree trips and often beat online prices",
+    "Student and backpacker rates for dive courses and some tours with ISIC or a VIP or YHA card",
+    "Many hostel bars give free or cheap meals to guests"
+  ],
+  "hidden_gems": [
+    "Babinda Boulders (swim only in the marked area)",
+    "Josephine Falls rock slide",
+    "Lake Eacham crater lake",
+    "Yungaburra platypus viewing platform at dawn",
+    "Barron Gorge hydro walk",
+    "Ellis Beach on the coast road to Port Douglas"
+  ],
+  "day_trips": [
+    {
+      "name": "Outer Great Barrier Reef",
+      "minutes": 90,
+      "mode": "boat from the Reef Fleet Terminal",
+      "why": "Snorkelling and diving on the outer reef"
+    },
+    {
+      "name": "Kuranda",
+      "minutes": 110,
+      "mode": "Kuranda Scenic Railway (or 30 minutes by car)",
+      "why": "Rainforest village, markets, Skyrail down"
+    },
+    {
+      "name": "Port Douglas and Mossman Gorge",
+      "minutes": 70,
+      "mode": "car or shuttle along the coast road",
+      "why": "Four Mile Beach, Sunday market, gorge swimming"
+    },
+    {
+      "name": "Daintree and Cape Tribulation",
+      "minutes": 150,
+      "mode": "day tour or car",
+      "why": "Rainforest boardwalks, croc cruise, beaches"
+    },
+    {
+      "name": "Atherton Tablelands waterfall circuit",
+      "minutes": 90,
+      "mode": "car or day tour",
+      "why": "Waterfalls, crater lakes, platypus"
+    },
+    {
+      "name": "Fitzroy Island",
+      "minutes": 45,
+      "mode": "ferry",
+      "why": "Island hiking and beach snorkelling"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "brisbane",
+    "sydney",
+    "melbourne",
+    "auckland",
+    "queenstown"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Barramundi and chips",
+      "Fresh prawns from the marina",
+      "Tropical fruit: mangoes, rambutans, dragonfruit, soursop at Rusty's",
+      "Kangaroo or crocodile on a pub menu",
+      "Mango or local ice cream (Daintree Ice Cream Company)",
+      "Coffee and tea grown on the Atherton Tablelands"
+    ],
+    "cheap_eats": [
+      "Hostel bar meal deals",
+      "Night Markets food court on the Esplanade",
+      "Rusty's Markets food stalls (Friday to Sunday)",
+      "Pub lunch specials",
+      "Fish and chips by the marina"
+    ],
+    "coffee": [
+      "Caffiend (Grafton Street laneway)",
+      "Prasad",
+      "Tablelands-grown beans at Skybury and Jaques plantations"
+    ],
+    "markets": [
+      "Rusty's Markets (Friday to Sunday)",
+      "Cairns Night Markets (nightly)",
+      "Port Douglas Sunday Market",
+      "Kuranda Markets"
+    ],
+    "typical_prices": {
+      "coffee": 5,
+      "beer": 9,
+      "pint": 12,
+      "cheap_meal": 18,
+      "sit_down_meal": 40,
+      "currency": "AUD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Shields Street and the Esplanade",
+        "vibe": "Backpacker bars, dancing on tables, cheap jugs"
+      },
+      {
+        "name": "Marina and Pier",
+        "vibe": "Waterfront bars for sunset drinks"
+      },
+      {
+        "name": "Grafton Street laneways",
+        "vibe": "Smaller cocktail and wine bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "The Woolshed",
+        "type": "backpacker bar",
+        "note": "Long-running Shields Street party bar known for cheap meals and dancing on the tables"
+      },
+      {
+        "name": "Gilligan's",
+        "type": "backpacker bar and club",
+        "note": "Huge hostel bar with live music, sport on screens and a Saturday club upstairs"
+      },
+      {
+        "name": "Salt House",
+        "type": "waterfront bar",
+        "note": "Marina bar and restaurant for sunset cocktails and weekend DJs"
+      }
+    ],
+    "venues_note": "Venues open and close often; verify each is still open before display.",
+    "typical_hours": "Bars to midnight on weeknights; backpacker bars and clubs to about 3am on weekends.",
+    "dress_code_note": "Very casual; some clubs refuse thongs (flip-flops) and singlets late at night. ID is checked.",
+    "student_nights": "Hostels run nightly themed parties and pub crawls, often with free entry and drink deals for guests."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Recreational cannabis is illegal in Queensland; the ACT's personal-use law does not apply here.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in public places, including the Esplanade and beaches, is an offence in Queensland unless signed otherwise, and police fine people. Reef boats serve alcohol after snorkelling only. (Background knowledge; check before launch.)",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jun": [
+      "Ironman Cairns triathlon (usually June)"
+    ],
+    "Jul": [
+      "Cairns Indigenous Art Fair (CIAF, usually July)",
+      "Cairns Show (July, with a local show holiday)"
+    ],
+    "Aug": [
+      "Cairns Festival (late August to early September)"
+    ],
+    "Nov": [
+      "Coral spawning on the reef a few nights after the November full moon (some operators run night trips)"
+    ],
+    "Dec": [
+      "Christmas and New Year events on the Esplanade and Lagoon"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "May",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Nov-May",
+        "why": "Marine stinger season: box jellyfish and Irukandji risk is highest, so swim only inside stinger nets or in the Lagoon and wear a stinger suit on reef trips"
+      },
+      {
+        "month": "Jan-Mar",
+        "why": "Wet season peak: heavy rain, flooding that can cut roads, possible cyclones, cancelled boat trips and hot humid days"
+      }
+    ],
+    "weather_summary": "Tropical: warm and dry from May to October (the best reef visibility and calmest seas), hot and wet from December to April with monsoon rain and cyclone risk. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      28,
+      50
+    ],
+    "budget_hotel": [
+      110,
+      180
+    ],
+    "mid_hotel": [
+      180,
+      280
+    ],
+    "daily_budget": 85,
+    "currency": "AUD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Cairns as of this research. Reef trips add the federal Great Barrier Reef Environmental Management Charge per person per day, collected in the tour price rather than by hotels.",
+      "verification": "knowledge",
+      "source": "https://www.roommaster.com/hotel-tax/australia"
+    }
+  },
+  "safety": {
+    "overall": "Safe and laid-back; nature is the main hazard: stingers, crocodiles, sun, heat and storms. Petty theft and drunken scuffles happen around the late bars.",
+    "pickpocket_hotspots": [
+      "Hostel dorms (use lockers)",
+      "The Esplanade and Night Markets",
+      "Bags left on the beach or by the Lagoon"
+    ],
+    "scams": [
+      "Unlicensed tour sellers and fake discount reef tickets: book with established operators or your hostel desk",
+      "Fake ETA websites charging far more than the official app",
+      "Car rental damage claims: photograph the car before and after"
+    ],
+    "areas_caution_night": [
+      "Shields Street and the Esplanade around bar closing time",
+      "Unlit waterfront and creeks after dark (crocodiles)"
+    ],
+    "emergency": "000",
+    "verification": "knowledge",
+    "source": "https://www.qld.gov.au/emergency/safety/recreation/dangerous-marine"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone almost everywhere; a little cash helps at Rusty's and roadside fruit stalls.",
+    "tap_water": "Safe.",
+    "plug": "Type I, 230V",
+    "sim_esim": "Telstra has the best coverage on the reef boats, the Tablelands and the Daintree; others drop out north of Port Douglas.",
+    "closures": "Shops and tours run daily; wet-season storms and cyclone warnings can close boats, roads and the Daintree ferry at short notice. Queensland has no daylight saving.",
+    "lgbtq": "Welcoming, with a small scene; Tropical Pride runs in Cairns.",
+    "accessibility": "The Esplanade, Lagoon and Reef Fleet Terminal are flat and accessible; some reef boats and island ferries have accessible decks, but snorkel platforms and rainforest tracks vary. Ask operators directly."
+  },
+  "etiquette": [
+    "Never touch, stand on or take coral; follow the boat crew's reef rules",
+    "Obey crocodile warning signs and never swim in creeks or estuaries",
+    "Keep a respectful distance from wildlife, including cassowaries on rainforest roads",
+    "Ask before photographing people on Aboriginal-guided tours"
+  ],
+  "rules_and_fines_2026": [
+    "Marine park zoning rules ban taking coral, shells or fish in protected zones; fines are heavy",
+    "Swim only between the flags and inside stinger nets in season",
+    "Drinking in public places is an offence in Queensland",
+    "Feeding or approaching crocodiles and cassowaries is illegal"
+  ],
+  "whats_new_2026": [
+    "Route 100 airport bus costs 50 cents each way under Queensland's flat Translink fare and takes contactless cards",
+    "Queensland government advice for the 2026-27 season: marine stingers are present year-round, with the highest risk November to May; pour vinegar on stings and call 000"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "reef",
+      "snorkeling",
+      "diving",
+      "rainforest",
+      "outdoors",
+      "backpacker",
+      "wildlife"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Sep"
+    ],
+    "notes": "Lodging is cheap but tours are costly: budget for at least one full-day reef trip plus Kuranda or the Daintree. Dry season (May to October) is best; in stinger season the reef is still great with a suit."
+  },
+  "sources": [
+    {
+      "label": "Cairns Airport: public bus (route 100)",
+      "url": "https://www.cairnsairport.com.au/travelling/parking-and-transport/transport-options/public-bus/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cairns Airport: taxis",
+      "url": "https://www.cairnsairport.com.au/travelling/parking-and-transport/transport-options/taxis/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Translink: 50 cent fares",
+      "url": "https://translink.com.au/tickets-and-fares/fares-and-zones/current-fares",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Translink: late night services (Cairns night routes)",
+      "url": "https://translink.com.au/plan-your-journey/late-night-services",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Queensland Government: dangerous marine life (stingers, crocodiles)",
+      "url": "https://www.qld.gov.au/emergency/safety/recreation/dangerous-marine",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Roommaster: hotel tax in Australia 2026",
+      "url": "https://www.roommaster.com/hotel-tax/australia",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Woolshed",
+      "url": "https://www.thewoolshed.com.au/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Gilligan's",
+      "url": "https://www.gilligans.com.au/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Salt House",
+      "url": "https://www.salthouse.com.au/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Great Barrier Reef Environmental Management Charge amount (search snippets point to AUD 8.50 per full day from 1 April 2026; gbrmpa.gov.au could not be opened)",
+      "Reef day-trip, Kuranda and Daintree tour prices",
+      "No Queensland visitor levy adopted",
+      "Public drinking rules",
+      "Event dates for the study year",
+      "Venue list"
+    ]
+  }
+}

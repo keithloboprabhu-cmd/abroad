@@ -1,0 +1,588 @@
+{
+  "id": "auckland",
+  "name": "Auckland",
+  "country_code": "NZ",
+  "region": "Oceania",
+  "lat": -36.8509,
+  "lng": 174.7645,
+  "timezone": "Pacific/Auckland",
+  "currency": "NZD",
+  "languages": [
+    "English",
+    "Māori (te reo Māori)"
+  ],
+  "tagline": "Harbour city of volcanic cones, island ferries and black-sand surf beaches, with a brand-new underground rail link.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "University of Auckland",
+      "Auckland University of Technology (AUT)",
+      "Massey University (Auckland campus)",
+      "US provider programs (IES, CEA, CIS Abroad, API, Arcadia)"
+    ],
+    "note": "New Zealand's largest city and main study-abroad hub; semesters run roughly late February to June and July to November."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "AKL",
+        "name": "Auckland Airport (international and domestic terminals)",
+        "km_to_center": 21
+      }
+    ],
+    "main_rail_stations": [
+      "Waitematā (Britomart) and the new City Rail Link stations Te Waihorotiu and Karanga-a-Hape",
+      "The Strand (Northern Explorer scenic train to Wellington)"
+    ],
+    "intercity_bus": "InterCity coaches from the SkyCity coach terminal on Hobson Street to Rotorua, Waitomo, the Bay of Islands and Wellington."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "AKL",
+      "mode": "bus + train",
+      "route": "AirportLink bus to Puhinui station, then train",
+      "to": "Waitematā (Britomart) and the city-centre CRL stations",
+      "minutes": 55,
+      "price": 6.5,
+      "currency": "NZD",
+      "notes": "Cheapest. The orange AirportLink runs every 10 minutes from 4:30am to 12:40am daily; Puhinui to the domestic terminal takes 13 to 17 minutes and to the international terminal 18 to 20 minutes. Tag on and off with a contactless card, phone or AT HOP card and you pay one fare for the whole journey. NZD 6.50 is AT's 3-zone HOP/contactless fare; that the airport-city trip counts as 3 zones, and the total journey time, are background knowledge, so check the AT Journey Planner. Paper cash fares cost more.",
+      "verification": "knowledge",
+      "sources": [
+        "https://at.govt.nz/AirportLink",
+        "https://at.govt.nz/bus-train-ferry/fares-discounts/bus-and-train-fares"
+      ]
+    },
+    {
+      "from_iata": "AKL",
+      "mode": "bus",
+      "route": "Route 38 via Māngere Town Centre",
+      "to": "Onehunga (connect to trains)",
+      "minutes": null,
+      "price": null,
+      "currency": "NZD",
+      "notes": "Runs every 15 to 20 minutes during the day, 365 days a year, from the same stops as the AirportLink. Useful for Onehunga and the south-west isthmus.",
+      "verification": "verified",
+      "source": "https://at.govt.nz/AirportLink"
+    },
+    {
+      "from_iata": "AKL",
+      "mode": "taxi or rideshare",
+      "route": "Taxi rank or Uber pick-up zone",
+      "to": "City centre",
+      "minutes": 35,
+      "price": null,
+      "currency": "NZD",
+      "notes": "Metered taxis and Uber are expensive for one person and slow in motorway traffic; fine for a group splitting the fare. No fare was verified.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Trains, buses and ferries run by Auckland Transport (AT) are paid by zones with an AT HOP card or by tapping a contactless card or phone. Since September 2026 the City Rail Link runs trains through new underground city-centre stations instead of ending at Britomart. Hilly and spread out; buses fill the gaps.",
+    "tickets": [
+      {
+        "name": "Bus or train, 1 zone (adult, HOP or contactless)",
+        "price": 3,
+        "currency": "NZD",
+        "notes": "2 zones NZD 4.90, 3 zones NZD 6.50, 4 or more NZD 7.90. Cash or paper fares are higher (NZD 4 for 1 zone). Fares from 1 February 2026.",
+        "verification": "verified",
+        "source": "https://at.govt.nz/bus-train-ferry/fares-discounts/bus-and-train-fares"
+      },
+      {
+        "name": "CityLink bus (city centre loop)",
+        "price": 0.95,
+        "currency": "NZD",
+        "notes": "HOP or contactless fare; NZD 1 cash.",
+        "verification": "verified",
+        "source": "https://at.govt.nz/bus-train-ferry/fares-discounts/bus-and-train-fares"
+      },
+      {
+        "name": "Contactless daily cap",
+        "price": 20,
+        "currency": "NZD",
+        "notes": "Applies automatically to contactless cards and phones. AT HOP users get a NZD 50 seven-day cap instead. Transfers within 30 minutes are free as part of one journey (up to 4 hours).",
+        "verification": "verified",
+        "source": "https://at.govt.nz/farechanges"
+      }
+    ],
+    "passes": [
+      "For a week or more, an AT HOP card (NZD 5) with its NZD 50 seven-day cap beats contactless; for a few days, just tap your bank card.",
+      "Tertiary concessions (40% off) are only for students enrolled full time at an Auckland institution with a registered AT HOP card; a semester student at the University of Auckland or AUT should register.",
+      "Ferries to Waiheke and Rangitoto are run by private operators at separate, higher fares."
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "AT Mobile",
+      "Google Maps",
+      "Transit"
+    ],
+    "rideshare": [
+      "Uber",
+      "Zoomy"
+    ],
+    "bikes_scooters": "Lime e-scooters and e-bikes are widespread; helmets are compulsory on bikes (not legally required on e-scooters). Cycleways along the waterfront, Karangahape Road and the Northwestern path.",
+    "night_transport": "From 22 November 2026 trains run every 15 minutes until 11pm on Friday and Saturday nights; most buses and trains stop around midnight, so plan rideshare after that."
+  },
+  "neighborhoods": [
+    {
+      "name": "City Centre / Wynyard Quarter",
+      "vibe": "Waterfront, the University of Auckland and AUT, hostels and the Viaduct bars",
+      "stay_here_if": "You want to walk to ferries and campus"
+    },
+    {
+      "name": "Karangahape Road (K Road)",
+      "vibe": "Alternative strip of vintage shops, cheap eats, queer bars and live music",
+      "stay_here_if": "You want nightlife and a creative crowd"
+    },
+    {
+      "name": "Ponsonby / Grey Lynn",
+      "vibe": "Cafes, boutiques and bars along Ponsonby Road, Victorian villas",
+      "stay_here_if": "You want a trendier, leafier base close to the city"
+    },
+    {
+      "name": "Mount Eden / Kingsland",
+      "vibe": "Village shops below the Maungawhau volcano, near Eden Park",
+      "stay_here_if": "You want a calm student flatting area on the train line"
+    },
+    {
+      "name": "Parnell / Newmarket",
+      "vibe": "Old shops and the Domain on one side, malls and the train hub on the other",
+      "stay_here_if": "You want convenience and the museum on your doorstep"
+    },
+    {
+      "name": "Devonport",
+      "vibe": "Seaside village 12 minutes by ferry, with two small volcanoes and beaches",
+      "stay_here_if": "You want a quiet base with a scenic commute"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Waiheke Island",
+      "category": "outdoors",
+      "why": "Beaches, coastal walks and vineyards 40 minutes by ferry",
+      "price_note": "Paid private ferry (return fares are much higher than AT fares); local buses on the island take AT HOP",
+      "booking": "recommended",
+      "student_tip": "Skip the wine tours and walk the Matiatia to Oneroa coastal track, then swim at Onetangi"
+    },
+    {
+      "name": "Rangitoto Island",
+      "category": "outdoors",
+      "why": "Climb a 600-year-old volcano through lava fields for harbour views",
+      "price_note": "Paid ferry; island is free. Bring food and water: there are no shops",
+      "booking": "recommended"
+    },
+    {
+      "name": "Maungawhau / Mount Eden",
+      "category": "viewpoint",
+      "why": "Volcanic crater with 360-degree city views; summit is closed to cars",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Go at sunset and stay off the crater floor, which is sacred to Māori"
+    },
+    {
+      "name": "Auckland War Memorial Museum",
+      "category": "museum",
+      "why": "Māori and Pacific treasures, volcano gallery and a cultural performance",
+      "price_note": "Paid for international visitors (free for NZ residents)",
+      "booking": "none"
+    },
+    {
+      "name": "Auckland Art Gallery Toi o Tāmaki",
+      "category": "museum",
+      "why": "New Zealand and Māori art in a striking building by Albert Park",
+      "price_note": "Free general entry; some exhibitions paid",
+      "booking": "none"
+    },
+    {
+      "name": "Piha and the west coast beaches",
+      "category": "outdoors",
+      "why": "Wild black-sand surf beach and Lion Rock in the Waitākere Ranges",
+      "price_note": "Free; no public transport, so drive or join a tour",
+      "booking": "none",
+      "student_tip": "Strong rips: swim only between the flags when lifeguards are on duty"
+    },
+    {
+      "name": "Sky Tower",
+      "category": "viewpoint",
+      "why": "The city's landmark tower: observation deck, SkyWalk and SkyJump",
+      "price_note": "Paid; SkyJump and SkyWalk cost much more",
+      "booking": "recommended"
+    },
+    {
+      "name": "Devonport and North Head",
+      "category": "history",
+      "why": "Ferry to a Victorian village with military tunnels on a volcano",
+      "price_note": "AT ferry fare; North Head free",
+      "booking": "none"
+    },
+    {
+      "name": "Wynyard Quarter and Viaduct Harbour",
+      "category": "neighborhood",
+      "why": "Waterfront promenade, fish market, bars and sailing boats",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Eden Park rugby or cricket",
+      "category": "sports",
+      "why": "See the All Blacks, the Blues or a cricket match at New Zealand's national stadium",
+      "price_note": "Paid; Super Rugby tickets are affordable",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "Climbing the volcanic cones: Maungawhau, Maungakiekie (One Tree Hill), North Head",
+    "Auckland Art Gallery and Auckland Domain Wintergardens",
+    "Takapuna to Milford coastal walk",
+    "Free outdoor movies and concerts in summer",
+    "Wynyard Quarter and the waterfront",
+    "Cheap AT ferry to Devonport for skyline views"
+  ],
+  "student_discounts": [
+    "40% tertiary concession on AT buses, trains and ferries for full-time students at Auckland institutions (registered AT HOP card)",
+    "Student prices at the Sky Tower, cinemas and many tours with ISIC or university ID",
+    "Student rush and under-30 tickets for Auckland Theatre Company and NZ Opera"
+  ],
+  "hidden_gems": [
+    "Karekare beach and waterfall",
+    "Tiritiri Mātangi island bird sanctuary (ferry)",
+    "Cornwall Park sheep under One Tree Hill",
+    "Mission Bay and the Tāmaki Drive waterfront",
+    "Te Henga (Bethells Beach) dunes",
+    "Ponsonby Central food hall"
+  ],
+  "day_trips": [
+    {
+      "name": "Waiheke Island",
+      "minutes": 40,
+      "mode": "ferry",
+      "why": "Beaches, walks and vineyards"
+    },
+    {
+      "name": "Piha and the Waitākere Ranges",
+      "minutes": 45,
+      "mode": "car or tour",
+      "why": "Black-sand surf, waterfalls and rainforest tracks"
+    },
+    {
+      "name": "Hobbiton Movie Set (Matamata)",
+      "minutes": 120,
+      "mode": "car or tour",
+      "why": "The Shire from the Lord of the Rings films; tours must be booked"
+    },
+    {
+      "name": "Waitomo Glowworm Caves",
+      "minutes": 150,
+      "mode": "car, coach or tour",
+      "why": "Boat rides and black-water rafting under glowworms"
+    },
+    {
+      "name": "Rotorua",
+      "minutes": 180,
+      "mode": "InterCity coach or car",
+      "why": "Geysers, mud pools, Māori culture; better as an overnight"
+    },
+    {
+      "name": "Goat Island Marine Reserve",
+      "minutes": 75,
+      "mode": "car",
+      "why": "Snorkel straight off the beach in a no-take reserve"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "queenstown",
+    "sydney",
+    "melbourne",
+    "brisbane",
+    "cairns"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Flat white (New Zealand claims it)",
+      "Mince and cheese pie from a bakery",
+      "Fish and chips on the beach",
+      "Hāngī (Māori earth-oven meal) at a cultural event",
+      "Hokey pokey ice cream",
+      "Green-lipped mussels and Pacific Island food in South Auckland"
+    ],
+    "cheap_eats": [
+      "Dominion Road Chinese and dumpling restaurants",
+      "Food courts in the city centre and Sandringham Road curries",
+      "Otara Market food stalls (Saturday)",
+      "Bakery pies for lunch",
+      "Ponsonby Central and Commercial Bay food halls"
+    ],
+    "coffee": [
+      "Kokako (organic, Grey Lynn)",
+      "Allpress Espresso",
+      "Eighthirty"
+    ],
+    "markets": [
+      "La Cigale French Market (Parnell, weekends)",
+      "Otara Market (Saturday)",
+      "Avondale Sunday Market",
+      "Auckland Fish Market (Wynyard Quarter)"
+    ],
+    "typical_prices": {
+      "coffee": 5.5,
+      "beer": 11,
+      "pint": 13,
+      "cheap_meal": 20,
+      "sit_down_meal": 40,
+      "currency": "NZD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Karangahape Road (K Road)",
+        "vibe": "Clubs, live music, queer bars, late-night dancing"
+      },
+      {
+        "name": "Ponsonby Road",
+        "vibe": "Cocktail and wine bars, dressier crowd"
+      },
+      {
+        "name": "Viaduct Harbour and Britomart",
+        "vibe": "Waterfront bars, pubs and big weekend crowds"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Neck of the Woods",
+        "type": "club and live music venue",
+        "note": "K Road club with DJs, hip-hop and electronic nights"
+      },
+      {
+        "name": "Galatos",
+        "type": "live music venue",
+        "note": "Multi-room K Road gig venue for touring bands and metal and indie shows"
+      },
+      {
+        "name": "Danny Doolan's",
+        "type": "Irish pub",
+        "note": "Viaduct pub with live music seven nights a week"
+      }
+    ],
+    "venues_note": "Venues open and close often; verify each is still open before display.",
+    "typical_hours": "Bars to about 1am; K Road clubs to 3-4am on weekends. Licensing rules restrict entry and serving late at night in some areas.",
+    "dress_code_note": "Casual on K Road; Viaduct and Ponsonby bars may refuse jandals (flip-flops), singlets and sportswear. Bring your passport or a Kiwi Access card: some venues refuse foreign driver's licences.",
+    "student_nights": "University of Auckland and AUT student associations run events and orientation parties in term; K Road clubs and pubs run weeknight student deals."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18 to buy alcohol",
+    "public_drinking": "Auckland's alcohol bylaw creates alcohol-ban areas covering the city centre and many beaches, parks and town centres, some all day and some at night; police can fine you or pour out your drinks. Supermarkets sell beer and wine only, not spirits. (Background knowledge; check Auckland Council's alcohol-ban map.)",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Auckland Anniversary Day regatta (late January public holiday)",
+      "ASB Classic tennis"
+    ],
+    "Feb": [
+      "Auckland Pride Festival",
+      "Lunar New Year lantern festival (dates vary, February or March)"
+    ],
+    "Mar": [
+      "Pasifika Festival",
+      "Polyfest secondary schools Pacific festival"
+    ],
+    "Jun": [
+      "Matariki (Māori New Year) public holiday and events (June or July)"
+    ],
+    "Oct": [
+      "Diwali festival in the city centre (October or November)"
+    ],
+    "Nov": [
+      "Farmers Santa Parade"
+    ],
+    "Dec": [
+      "New Year's Eve fireworks from the Sky Tower"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Feb",
+      "Mar",
+      "Apr",
+      "Nov"
+    ],
+    "shoulder": [
+      "Jan",
+      "May",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Aug",
+        "why": "Mild but wet and windy winter; fewer ferry and beach days"
+      },
+      {
+        "month": "Dec-Jan",
+        "why": "Summer holidays: lodging and ferry prices peak and many locals leave town; strong sun"
+      }
+    ],
+    "weather_summary": "Mild and humid with frequent showers; warm summers (December to March), cool wet winters, rarely frosty. UV is very high in summer. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      35,
+      60
+    ],
+    "budget_hotel": [
+      130,
+      200
+    ],
+    "mid_hotel": [
+      200,
+      320
+    ],
+    "daily_budget": 100,
+    "currency": "NZD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Auckland as of this research. A bed-night levy has been discussed in Auckland's regional deal with the government but is not law; visitors already pay the national NZD 100 International Visitor Levy with their NZeTA.",
+      "verification": "verified",
+      "source": "https://thespinoff.co.nz/politics/09-09-2026/nationals-tourism-pitch-international-visitor-levy-redistribution-in-bed-tax-out"
+    }
+  },
+  "safety": {
+    "overall": "Safe overall; car break-ins at beaches and trailheads and petty theft in the city centre are the main risks, with some late-night disorder downtown.",
+    "pickpocket_hotspots": [
+      "Queen Street and Britomart",
+      "Viaduct bars on weekend nights",
+      "Cars parked at Piha, Muriwai and other trailheads (leave nothing visible)"
+    ],
+    "scams": [
+      "Fake NZeTA websites charging far more than the official app",
+      "Rental scams asking for a bond before a viewing: use university housing lists",
+      "Used-car and campervan scams on online marketplaces"
+    ],
+    "areas_caution_night": [
+      "Lower Queen Street and Fort Street late at night"
+    ],
+    "emergency": "111",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone everywhere; no cash on AT buses (use contactless or HOP).",
+    "tap_water": "Safe.",
+    "plug": "Type I, 230V",
+    "sim_esim": "See country rules.",
+    "closures": "Shops open daily; on Good Friday, Easter Sunday, Anzac Day morning and Christmas Day most shops must close by law. Some public transport runs reduced timetables on public holidays.",
+    "lgbtq": "Very LGBTQ+ friendly; K Road is the hub and Pride runs in February.",
+    "accessibility": "Trains, the new CRL stations and most buses are accessible; the hilly centre and volcano paths are tough. AT Mobile shows accessible stops."
+  },
+  "etiquette": [
+    "Learn a few Māori words: kia ora (hello), whānau (family); place names are pronounced the Māori way",
+    "Don't sit or stand on the tops of the sacred volcanic cones' crater floors",
+    "Take off shoes when entering a marae or someone's home",
+    "Say thanks to the bus driver when you get off"
+  ],
+  "rules_and_fines_2026": [
+    "Tag on and off with the same card or phone; travelling without a valid fare can be fined",
+    "Drinking in alcohol-ban areas can bring fines",
+    "Helmets are compulsory on bicycles and e-bikes",
+    "Biosecurity: clean shoes and gear and stay on paths in the Waitākere Ranges, where tracks close to stop kauri dieback"
+  ],
+  "whats_new_2026": [
+    "The City Rail Link opened on 13 September 2026 with new underground stations at Te Waihorotiu, Karanga-a-Hape and Maungawhau; trains now run through the city centre",
+    "From 22 November 2026 trains run every 15 minutes until 11pm on Friday and Saturday nights",
+    "AT fares rose by an average of 5.1% on 1 February 2026; contactless daily cap NZD 20, HOP seven-day cap NZD 50"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "harbour",
+      "islands",
+      "volcanoes",
+      "beaches",
+      "outdoors",
+      "food",
+      "nightlife"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "notes": "Arrival hub for New Zealand: spend a few days, then fly or drive south. The best North Island sights (Rotorua, Waitomo, Hobbiton) are long day trips, so overnights work better. Cheaper than Sydney."
+  },
+  "sources": [
+    {
+      "label": "Auckland Transport: AirportLink and route 38",
+      "url": "https://at.govt.nz/AirportLink",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Auckland Transport: bus and train fares",
+      "url": "https://at.govt.nz/bus-train-ferry/fares-discounts/bus-and-train-fares",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Auckland Transport: public transport fare changes 2026",
+      "url": "https://at.govt.nz/farechanges",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Auckland Transport: CRL opening 13 September (6 August 2026)",
+      "url": "https://at.govt.nz/about-us/news-events/media-centre/2026-media-releases/all-aboard-what-you-need-to-know-about-city-rail-link-opening-13-september",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Auckland Transport: two million trips in CRL's first month (14 October 2026)",
+      "url": "https://at.govt.nz/about-us/news-events/media-centre/2026-media-releases/from-curiosity-to-routine-over-two-million-train-trips-in-first-month-of-crl",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Auckland Transport: more evening trains from 22 November (5 November 2026)",
+      "url": "https://at.govt.nz/about-us/news-events/media-centre/2026-media-releases/more-evening-trains-and-peak-services-with-city-rail-link-boost",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Spinoff: IVL redistribution in, bed tax out (9 September 2026)",
+      "url": "https://thespinoff.co.nz/politics/09-09-2026/nationals-tourism-pitch-international-visitor-levy-redistribution-in-bed-tax-out",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Neck of the Woods",
+      "url": "https://www.neckofthewoods.co.nz/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Galatos",
+      "url": "https://www.galatos.co.nz/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Danny Doolan's",
+      "url": "https://www.dannydoolans.co.nz/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport-to-city zone count and total fare (Journey Planner)",
+      "Airport taxi and Uber fares",
+      "Auckland Museum international visitor price",
+      "Waiheke and Rangitoto ferry fares",
+      "Alcohol-ban areas",
+      "Bed-night levy status after the 2026 regional-deal debate",
+      "Venue list",
+      "Event dates for the study year"
+    ]
+  }
+}

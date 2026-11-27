@@ -1,0 +1,599 @@
+{
+  "id": "melbourne",
+  "name": "Melbourne",
+  "country_code": "AU",
+  "region": "Oceania",
+  "lat": -37.8136,
+  "lng": 144.9631,
+  "timezone": "Australia/Melbourne",
+  "currency": "AUD",
+  "languages": [
+    "English"
+  ],
+  "tagline": "Laneway coffee, free CBD trams, live music most nights and a sports obsession to match.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "University of Melbourne",
+      "Monash University",
+      "RMIT University",
+      "Deakin University",
+      "La Trobe University",
+      "Swinburne University of Technology",
+      "US provider programs (IES, CEA, CIS Abroad, Arcadia)"
+    ],
+    "note": "A major student city with a huge international student population; Australian terms run roughly late February to June and late July to November."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MEL",
+        "name": "Melbourne Tullamarine (international and domestic)",
+        "km_to_center": 23
+      },
+      {
+        "iata": "AVV",
+        "name": "Avalon (Jetstar and some low-cost international flights)",
+        "km_to_center": 55
+      }
+    ],
+    "main_rail_stations": [
+      "Southern Cross (V/Line regional trains, NSW TrainLink XPT to Sydney, SkyBus terminal)",
+      "Flinders Street (metro trains, City Loop)"
+    ],
+    "intercity_bus": "Greyhound and FlixBus from Southern Cross Coach Terminal. Spirit of Tasmania overnight ferries sail to Devonport, Tasmania."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MEL",
+      "mode": "express bus",
+      "route": "SkyBus Melbourne City Express",
+      "to": "Southern Cross station",
+      "minutes": 30,
+      "price": 25.9,
+      "currency": "AUD",
+      "notes": "Fastest door-to-CBD option; fixed fare, departures about every 10 minutes (it also runs through the night, which is background knowledge). AUD 43.40 return (AUD 21.70 each way). Buy online, in the SkyBus app or at kerbside kiosks (card only); myki and contactless public transport fares are not accepted. Allow longer in peak traffic. There is no airport train yet.",
+      "verification": "verified",
+      "source": "https://www.skybus.com.au/fares/"
+    },
+    {
+      "from_iata": "MEL",
+      "mode": "bus + train",
+      "route": "Route 901 SmartBus to Broadmeadows station, then Craigieburn line train",
+      "to": "City Loop (Southern Cross, Flinders Street)",
+      "minutes": 60,
+      "price": 2.85,
+      "currency": "AUD",
+      "notes": "Cheapest by far: one 2-hour Zone 1+2 fare covers the bus and train. AUD 2.85 is the half-price fare in force from 1 June 2026 to 1 January 2027 inclusive; the standard fare is AUD 5.70. Tap a contactless card or myki on the bus and at the station (contactless works on route 901 and the Craigieburn line). Journey time is background knowledge; slower and less frequent at night and on Sundays.",
+      "verification": "verified",
+      "source": "https://www.vic.gov.au/sites/default/files/2026-07/Victorian-Fares-and-Ticketing-Conditions-16-July-2026.docx"
+    },
+    {
+      "from_iata": "AVV",
+      "mode": "express bus",
+      "route": "SkyBus Avalon City Express",
+      "to": "Southern Cross station",
+      "minutes": 50,
+      "price": 29,
+      "currency": "AUD",
+      "notes": "Timed to flights; AUD 54.80 return. Journey time is background knowledge.",
+      "verification": "verified",
+      "source": "https://www.skybus.com.au/fares/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The world's largest tram network plus metro trains and buses, all on myki. Since 2026 you can also tap a contactless bank card or phone on all metro trains, trams and most buses. Trams inside the CBD Free Tram Zone are free and need no tap.",
+    "tickets": [
+      {
+        "name": "2-hour fare, Zone 1+2 (myki or contactless)",
+        "price": 2.85,
+        "currency": "AUD",
+        "notes": "Half price from 1 June 2026 to 1 January 2027 inclusive; the standard 2026 fare is AUD 5.70. Covers unlimited trains, trams and buses for two hours.",
+        "verification": "verified",
+        "source": "https://www.vic.gov.au/sites/default/files/2026-07/Victorian-Fares-and-Ticketing-Conditions-16-July-2026.docx"
+      },
+      {
+        "name": "Daily cap, Zone 1+2 (weekdays)",
+        "price": 5.7,
+        "currency": "AUD",
+        "notes": "Half price until 1 January 2027 inclusive (standard AUD 11.40). Weekend and public-holiday cap AUD 4.00 (standard AUD 8.00).",
+        "verification": "verified",
+        "source": "https://www.vic.gov.au/sites/default/files/2026-07/Victorian-Fares-and-Ticketing-Conditions-16-July-2026.docx"
+      },
+      {
+        "name": "Free Tram Zone (CBD and Docklands)",
+        "price": 0,
+        "currency": "AUD",
+        "notes": "Tram trips entirely inside the zone are free and need no ticket. If your trip starts inside and ends outside, tap on before you leave the zone.",
+        "verification": "verified",
+        "source": "https://www.vic.gov.au/sites/default/files/2026-07/Victorian-Fares-and-Ticketing-Conditions-16-July-2026.docx"
+      }
+    ],
+    "passes": [
+      "With caps this low through 1 January 2027 there is no pass worth buying for a short stay; just tap a contactless card or phone.",
+      "A myki card is still needed for concession fares and on some regional buses; a 7-day myki Pass suits long stays after fares return to normal.",
+      "Concession myki fares are for Australian students (and some full-time international students with eligible enrolment); check with your host university."
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "PTV (trip planner, live departures)",
+      "myki app (Mobile myki on Android and Apple)",
+      "TramTracker",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "13cabs"
+    ],
+    "bikes_scooters": "Lime e-bikes and e-scooters; helmets are compulsory by Victorian law. Riding on footpaths is illegal for adults. Watch for tram tracks, which catch bike wheels.",
+    "night_transport": "On Friday and Saturday nights the Night Network runs trains all night on most lines, plus some trams and night buses (background knowledge; check the PTV app). On other nights services wind down around midnight."
+  },
+  "neighborhoods": [
+    {
+      "name": "CBD",
+      "vibe": "Laneways, rooftop bars, cheap Asian food, the Free Tram Zone",
+      "stay_here_if": "You want to walk everywhere and ride trams free"
+    },
+    {
+      "name": "Fitzroy / Collingwood",
+      "vibe": "Brunswick and Smith Street bars, vintage shops, live music and street art",
+      "stay_here_if": "You want the hip, creative inner north"
+    },
+    {
+      "name": "Carlton / Parkville",
+      "vibe": "University of Melbourne campus, Lygon Street Italian restaurants, gardens",
+      "stay_here_if": "You're studying at Melbourne Uni or want a calm student area"
+    },
+    {
+      "name": "St Kilda",
+      "vibe": "Beachside backpacker hub with the pier penguins, Acland Street cakes and nightlife",
+      "stay_here_if": "You want beach and budget hostels"
+    },
+    {
+      "name": "Brunswick",
+      "vibe": "Cheaper, multicultural, Sydney Road cafes and Lebanese bakeries, gigs",
+      "stay_here_if": "You're staying longer and want local prices"
+    },
+    {
+      "name": "South Yarra / Prahran / Windsor",
+      "vibe": "Chapel Street shopping, clubs and Prahran Market",
+      "stay_here_if": "Nightlife and shopping are the priority"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Laneways and street art (Hosier Lane, Degraves Street, AC/DC Lane)",
+      "category": "neighborhood",
+      "why": "Graffiti-covered lanes, hole-in-the-wall cafes and bars",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Free walking tours start at the State Library most mornings"
+    },
+    {
+      "name": "Queen Victoria Market",
+      "category": "food",
+      "why": "Open-air market since the 1870s; hot jam doughnuts and a summer night market",
+      "price_note": "Free entry; closed Mondays and Wednesdays",
+      "booking": "none"
+    },
+    {
+      "name": "National Gallery of Victoria",
+      "category": "museum",
+      "why": "Australia's oldest and most visited gallery, across NGV International and the Ian Potter Centre at Federation Square",
+      "price_note": "Free collection; major exhibitions paid",
+      "booking": "none"
+    },
+    {
+      "name": "Melbourne Cricket Ground (MCG)",
+      "category": "sports",
+      "why": "100,000-seat home of AFL football and Boxing Day cricket; tours and the Australian Sports Museum",
+      "price_note": "AFL general admission is cheap by US standards; tours paid",
+      "booking": "recommended",
+      "student_tip": "Go to an AFL game between March and September even if you don't know the rules"
+    },
+    {
+      "name": "Royal Botanic Gardens and the Shrine of Remembrance",
+      "category": "outdoors",
+      "why": "Lawns, lakes and a city view from the Shrine's balcony",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "State Library Victoria",
+      "category": "culture",
+      "why": "The domed La Trobe Reading Room; free study space and wifi",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "St Kilda pier and beach",
+      "category": "outdoors",
+      "why": "Little penguins return to the breakwater at dusk; Luna Park nearby",
+      "price_note": "Free; watch penguins only from the boardwalk, no flash",
+      "booking": "none"
+    },
+    {
+      "name": "Melbourne Museum and the Royal Exhibition Building",
+      "category": "museum",
+      "why": "Natural and First Nations history next to a World Heritage 1880 exhibition hall",
+      "price_note": "Paid entry with concession prices",
+      "booking": "none"
+    },
+    {
+      "name": "Australian Centre for the Moving Image (ACMI)",
+      "category": "museum",
+      "why": "Film, TV and video games museum at Federation Square",
+      "price_note": "Free permanent exhibition",
+      "booking": "none"
+    },
+    {
+      "name": "Eureka Skydeck",
+      "category": "viewpoint",
+      "why": "Southern Hemisphere's highest public observation deck over the CBD",
+      "price_note": "Paid; cheaper online",
+      "booking": "recommended"
+    }
+  ],
+  "free_and_cheap": [
+    "Free Tram Zone rides, including the City Circle heritage tram",
+    "NGV collection, ACMI and State Library for free",
+    "Sunset penguins at St Kilda breakwater",
+    "Queen Victoria Market's summer Wednesday night market",
+    "Free gigs in pubs most nights of the week",
+    "Walks along the Yarra River and through Fitzroy Gardens"
+  ],
+  "student_discounts": [
+    "Concession prices at museums, the zoo and Melbourne Museum with ISIC or university ID",
+    "Student rush and under-30 tickets for the Melbourne Theatre Company and arts festivals",
+    "UNiDAYS and Student Beans codes at many retailers"
+  ],
+  "hidden_gems": [
+    "Abbotsford Convent arts precinct and Collingwood Children's Farm",
+    "Rooftop cinema in summer on Swanston Street",
+    "Ceres Community Environment Park in Brunswick East",
+    "Williamstown by ferry or train for skyline views",
+    "Fitzroy's Rose Street Artists' Market on weekends",
+    "The Tan running track around the Botanic Gardens"
+  ],
+  "day_trips": [
+    {
+      "name": "Great Ocean Road and the Twelve Apostles",
+      "minutes": 210,
+      "mode": "day tour or rental car",
+      "why": "Cliffs, surf beaches and rainforest; a long day, better split over two"
+    },
+    {
+      "name": "Phillip Island Penguin Parade",
+      "minutes": 120,
+      "mode": "day tour or car",
+      "why": "Little penguins waddling ashore at dusk"
+    },
+    {
+      "name": "Yarra Valley",
+      "minutes": 60,
+      "mode": "tour or car",
+      "why": "Wineries, cheese and Healesville Sanctuary for native animals"
+    },
+    {
+      "name": "Dandenong Ranges and Puffing Billy",
+      "minutes": 75,
+      "mode": "train to Belgrave",
+      "why": "Steam train through fern forest, mountain-ash walks, tearooms"
+    },
+    {
+      "name": "Ballarat and Sovereign Hill",
+      "minutes": 80,
+      "mode": "V/Line train from Southern Cross",
+      "why": "Gold-rush town and living history museum"
+    },
+    {
+      "name": "Mornington Peninsula",
+      "minutes": 90,
+      "mode": "car or tour",
+      "why": "Hot springs, beaches and coastal walks"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "sydney",
+    "brisbane",
+    "queenstown",
+    "auckland",
+    "cairns"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Flat white from a specialty roaster",
+      "Brunch: smashed avo or a big breakfast",
+      "Souvlaki or a halal snack pack (HSP) after a night out",
+      "Dumplings and noodles in Chinatown",
+      "Italian on Lygon Street",
+      "Hot jam doughnuts at Queen Victoria Market"
+    ],
+    "cheap_eats": [
+      "Chinatown and Swanston Street dumplings and ramen",
+      "Vietnamese in Footscray and Richmond (Victoria Street)",
+      "Lebanese bakeries on Sydney Road, Brunswick",
+      "Pub parmas (chicken parmigiana) with weeknight specials",
+      "Too Good To Go bakery boxes"
+    ],
+    "coffee": [
+      "Market Lane",
+      "Seven Seeds",
+      "Patricia Coffee Brewers",
+      "Industry Beans"
+    ],
+    "markets": [
+      "Queen Victoria Market (closed Mondays and Wednesdays)",
+      "South Melbourne Market",
+      "Prahran Market",
+      "Rose Street Artists' Market (weekends)"
+    ],
+    "typical_prices": {
+      "coffee": 5.5,
+      "beer": 10,
+      "pint": 13,
+      "cheap_meal": 20,
+      "sit_down_meal": 45,
+      "currency": "AUD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "CBD laneways",
+        "vibe": "Hidden cocktail bars, rooftops and rock bars"
+      },
+      {
+        "name": "Fitzroy / Collingwood",
+        "vibe": "Pubs, band rooms and late bars along Brunswick and Smith Streets"
+      },
+      {
+        "name": "Chapel Street (South Yarra / Prahran / Windsor)",
+        "vibe": "Clubs and big weekend crowds"
+      },
+      {
+        "name": "St Kilda",
+        "vibe": "Backpacker bars and live music by the beach"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Cherry Bar",
+        "type": "rock bar",
+        "note": "Long-running rock'n'roll bar in AC/DC Lane with live bands and late club nights"
+      },
+      {
+        "name": "Corner Hotel",
+        "type": "live music pub",
+        "note": "Richmond band room and rooftop bar on Swan Street, a fixture of the gig circuit"
+      },
+      {
+        "name": "Revolver Upstairs",
+        "type": "club",
+        "note": "Prahran club and Thai kitchen famous for running from Friday night into Monday morning"
+      },
+      {
+        "name": "Young and Jackson",
+        "type": "historic pub",
+        "note": "Pub opposite Flinders Street station, home of the 'Chloe' painting since 1909"
+      }
+    ],
+    "venues_note": "Venues open and close often; verify each is still open before display.",
+    "typical_hours": "Pubs to about 11pm-1am; bars and clubs to 3am and later, some through the weekend.",
+    "dress_code_note": "Casual in Fitzroy and band rooms; Chapel Street clubs may refuse thongs (flip-flops), singlets and sportswear. Bring accepted photo ID.",
+    "student_nights": "University unions run cheap events in term; many pubs have weeknight trivia and AUD-saving parma nights."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Recreational cannabis is illegal in Victoria; the ACT's personal-use law does not apply here.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "The City of Melbourne bans drinking in public places across the CBD and nearby areas, and drinking is banned on all public transport. Some beaches and parks, including St Kilda foreshore at set times, also have bans. (Background knowledge; check council maps.)",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Australian Open tennis (second half of January)",
+      "Midsumma LGBTQ+ festival (January-February)"
+    ],
+    "Mar": [
+      "Formula 1 Australian Grand Prix at Albert Park",
+      "Moomba festival (Labour Day weekend)",
+      "Melbourne International Comedy Festival begins (to April)",
+      "AFL season starts"
+    ],
+    "Aug": [
+      "Melbourne International Film Festival"
+    ],
+    "Sep": [
+      "AFL Grand Final (last Saturday of September or close to it)"
+    ],
+    "Oct": [
+      "Melbourne Fringe and RISING festivals (dates vary)"
+    ],
+    "Nov": [
+      "Melbourne Cup (first Tuesday of November, a public holiday in Melbourne)"
+    ],
+    "Dec": [
+      "Boxing Day cricket Test at the MCG (26 December)",
+      "New Year's Eve fireworks"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Mar",
+      "Apr",
+      "Nov"
+    ],
+    "shoulder": [
+      "Feb",
+      "May",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Aug",
+        "why": "Cold, grey and windy winter (but peak AFL season)"
+      },
+      {
+        "month": "Jan-Feb",
+        "why": "Occasional 40 C heatwaves and bushfire smoke; Australian Open crowds and high hotel prices in late January"
+      }
+    ],
+    "weather_summary": "Famous for 'four seasons in one day': mild summers broken by hot northerly days and sudden cool changes, cool damp winters. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      35,
+      65
+    ],
+    "budget_hotel": [
+      130,
+      220
+    ],
+    "mid_hotel": [
+      220,
+      350
+    ],
+    "daily_budget": 105,
+    "currency": "AUD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Melbourne for hotels, motels and hostels as of this research. Victoria's 7.5% short stay levy applies only to short-stay rentals such as Airbnb (stays of less than 28 consecutive days) and is charged on the total booking fee.",
+      "verification": "verified",
+      "sources": [
+        "https://www.sro.vic.gov.au/owning-property/short-stay-levy/understanding-short-stay-levy",
+        "https://www.sro.vic.gov.au/owning-property/short-stay-levy/calculation-guide-with-examples"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safe for a big city; petty theft and late-night drunken trouble in nightlife strips are the main issues.",
+    "pickpocket_hotspots": [
+      "Flinders Street station and Federation Square",
+      "Bourke Street Mall",
+      "Queen Victoria Market",
+      "Crowded trams during events"
+    ],
+    "scams": [
+      "Fake ETA websites charging far more than the official app",
+      "Rental scams on social media asking for a bond before a viewing",
+      "Fake SkyBus or event tickets sold online: buy from official sites only"
+    ],
+    "areas_caution_night": [
+      "King Street and Chapel Street at club closing time on weekends",
+      "Flinders Street station surrounds late at night"
+    ],
+    "emergency": "000",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone almost everywhere; expect small card surcharges and weekend or public-holiday surcharges at many cafes.",
+    "tap_water": "Safe and some of the best-tasting in Australia.",
+    "plug": "Type I, 230V",
+    "sim_esim": "See country rules.",
+    "closures": "Shops open daily; many close by 5-6pm except Thursday and Friday late nights. Queen Victoria Market closes Mondays and Wednesdays. Melbourne Cup Day (first Tuesday in November) is a local public holiday.",
+    "lgbtq": "Very LGBTQ+ friendly; Fitzroy, Collingwood, Prahran and St Kilda have queer venues, and Midsumma is the big festival.",
+    "accessibility": "Low-floor trams have level boarding at platform stops, but many older trams and stops still have steps; check the PTV app for accessible services. Train stations are mostly accessible with ramps or lifts."
+  },
+  "etiquette": [
+    "Let passengers off trams first and move down inside",
+    "When driving, CBD intersections use the 'hook turn': turn right from the left lane",
+    "Pick an AFL team carefully: club loyalty is serious",
+    "Buy rounds ('shouts') when drinking in a group"
+  ],
+  "rules_and_fines_2026": [
+    "Tap on with myki or a contactless card before travel outside the Free Tram Zone; ticket inspectors issue on-the-spot fines",
+    "Use one card per person: tapping a card in a wallet with others can charge the wrong one",
+    "Drinking is banned in CBD public places and on public transport",
+    "Helmets are compulsory on bikes and e-scooters"
+  ],
+  "whats_new_2026": [
+    "Public transport fares are half price from 1 June 2026 to 1 January 2027 inclusive (2-hour fare AUD 2.85, daily cap AUD 5.70)",
+    "Contactless bank cards and phones work on all metro trains (from June 2026), all trams (from 21 June 2026) and most metro buses (from late July 2026), including the 901 airport bus",
+    "The Metro Tunnel's five new stations (Anzac, Arden, Parkville, State Library and Town Hall) are in service"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "coffee",
+      "food",
+      "live-music",
+      "street-art",
+      "sports",
+      "nightlife",
+      "museums"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jan",
+      "Mar",
+      "Dec"
+    ],
+    "notes": "Slightly cheaper than Sydney for lodging. Half-price fares and the Free Tram Zone make getting around very cheap through 1 January 2027. The Great Ocean Road is best as an overnight trip rather than a day trip."
+  },
+  "sources": [
+    {
+      "label": "SkyBus fares",
+      "url": "https://www.skybus.com.au/fares/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Victorian Fares and Ticketing Conditions, 16 July 2026 (Schedule 1, 1A and 3)",
+      "url": "https://www.vic.gov.au/sites/default/files/2026-07/Victorian-Fares-and-Ticketing-Conditions-16-July-2026.docx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "State Revenue Office Victoria: understanding the short stay levy",
+      "url": "https://www.sro.vic.gov.au/owning-property/short-stay-levy/understanding-short-stay-levy",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "State Revenue Office Victoria: short stay levy calculation guide",
+      "url": "https://www.sro.vic.gov.au/owning-property/short-stay-levy/calculation-guide-with-examples",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Cherry Bar gig guide",
+      "url": "https://www.cherrybar.com.au/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Corner Hotel",
+      "url": "https://cornerhotel.com/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Revolver Upstairs",
+      "url": "https://www.revolverupstairs.com.au/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Young and Jackson",
+      "url": "https://www.youngandjacksons.com.au/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Fares after 1 January 2027 (half-price period ends; annual fare change may apply)",
+      "Night Network hours",
+      "Airport bus and SkyBus journey times",
+      "Public drinking ban areas",
+      "Attraction prices (Melbourne Museum, Eureka Skydeck)",
+      "Venue list",
+      "Event dates for the study year"
+    ]
+  }
+}

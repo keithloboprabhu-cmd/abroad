@@ -1,0 +1,516 @@
+{
+  "id": "queenstown",
+  "name": "Queenstown",
+  "country_code": "NZ",
+  "region": "Oceania",
+  "lat": -45.0312,
+  "lng": 168.6626,
+  "timezone": "Pacific/Auckland",
+  "currency": "NZD",
+  "languages": [
+    "English",
+    "Māori (te reo Māori)"
+  ],
+  "tagline": "Lakeside adventure capital: bungy, jetboats, ski fields and Milford Sound, with a backpacker party scene after dark.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "No university campus; students visit from Dunedin (University of Otago), Christchurch and Auckland",
+      "Some outdoor-education and field programs base here briefly"
+    ],
+    "note": "The classic mid-semester and spring-break trip for students in New Zealand and Australia, and a winter ski base from June to October."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "ZQN",
+        "name": "Queenstown Airport (Frankton; flights from Auckland, Wellington, Christchurch, Sydney, Melbourne and Brisbane)",
+        "km_to_center": 8
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "InterCity coaches to Christchurch, Dunedin, Wanaka, Te Anau and Milford Sound, plus smaller shuttle operators. There is no passenger rail."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "ZQN",
+      "mode": "bus",
+      "route": "Orbus public bus (Route 1) via Frankton",
+      "to": "Queenstown town centre",
+      "minutes": 20,
+      "price": 2.5,
+      "currency": "NZD",
+      "notes": "Cheapest: NZD 2.50 for an adult with a registered Bee Card, NZD 10 in cash on airport journeys (NZD 4 cash elsewhere on the network). Bank cards are not accepted on board, so buy a Bee Card online in advance or at the PaperPlus store in the terminal. Buses run about every 15 minutes by day and every 30 minutes in the evening; one free transfer within 45 minutes when tagging on and off with the same Bee Card. Journey time is background knowledge.",
+      "verification": "verified",
+      "source": "https://www.queenstownairport.co.nz/public-bus-transport"
+    },
+    {
+      "from_iata": "ZQN",
+      "mode": "taxi or rideshare",
+      "route": "Taxi rank or Uber pick-up area outside the terminal",
+      "to": "Town centre",
+      "minutes": 15,
+      "price": null,
+      "currency": "NZD",
+      "notes": "Quick but expensive for one; worth it with a group or late at night when buses are infrequent. No fare was verified.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The town centre is small and walkable. Orbus buses link the centre with Frankton, the airport, Arrowtown, Jacks Point and Arthurs Point; pay with a Bee Card or cash. Most adventure operators and ski fields run their own shuttles from town.",
+    "tickets": [
+      {
+        "name": "Orbus adult fare (registered Bee Card)",
+        "price": 2.5,
+        "currency": "NZD",
+        "notes": "NZD 4 in cash; airport journeys are NZD 2.50 by Bee Card or NZD 10 cash. Free transfer within 45 minutes.",
+        "verification": "verified",
+        "source": "https://www.queenstownairport.co.nz/public-bus-transport"
+      }
+    ],
+    "passes": [
+      "A Bee Card (the Otago and regional bus card) cuts every fare; register it online.",
+      "Ski-season shuttles to Coronet Peak and The Remarkables are sold with or separately from lift passes; compare with the multi-mountain passes for longer stays.",
+      "Activity combo deals (for example bungy plus jetboat) are sold by operators and backpacker hostels; book directly with registered operators."
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Transit (Orbus timetables)",
+      "MetService (mountain forecasts)",
+      "NZ Transport Agency road conditions (Milford Road and Crown Range closures)"
+    ],
+    "rideshare": [
+      "Uber",
+      "local taxis"
+    ],
+    "bikes_scooters": "E-bike hire and the Queenstown Trail network (lakeside paths to Frankton, Arrowtown and Gibbston); mountain biking at the Skyline Bike Park in summer. Helmets are compulsory on bikes.",
+    "night_transport": "Buses wind down in the evening (roughly every 30 minutes) and stop late at night; walk in town or use taxis and Uber, which get scarce at bar closing time in peak season."
+  },
+  "neighborhoods": [
+    {
+      "name": "Town centre",
+      "vibe": "Lakefront, bars, Fergburger queues and most hostels",
+      "stay_here_if": "You want to walk to everything and go out at night"
+    },
+    {
+      "name": "Fernhill / Sunshine Bay",
+      "vibe": "Hillside apartments and lodges with lake views, 5 minutes by bus",
+      "stay_here_if": "You want a quieter, cheaper base with views"
+    },
+    {
+      "name": "Frankton",
+      "vibe": "Near the airport and supermarkets, lakeside walk into town",
+      "stay_here_if": "You have a car or an early flight"
+    },
+    {
+      "name": "Arthurs Point",
+      "vibe": "Small village by the Shotover River, close to Coronet Peak",
+      "stay_here_if": "You're here to ski or jetboat"
+    },
+    {
+      "name": "Arrowtown",
+      "vibe": "Gold-rush village 25 minutes away with autumn colours and good pubs",
+      "stay_here_if": "You want calm and charm over nightlife"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Bungy jumping (Kawarau Bridge, Nevis, Ledge)",
+      "category": "experience",
+      "why": "The Kawarau Bridge is where commercial bungy began; the Nevis is the big one",
+      "price_note": "Expensive; check student and combo prices and book a day or two ahead in peak season",
+      "booking": "required",
+      "student_tip": "Pick an operator on WorkSafe's adventure activity register and follow weight and health rules; don't jump hungover"
+    },
+    {
+      "name": "Skyline Gondola and Luge",
+      "category": "viewpoint",
+      "why": "Gondola up Bob's Peak for the classic lake view, then race down on the luge",
+      "price_note": "Paid; gondola-plus-luge combos save money. Walking up the Tiki Trail and paying only for the luge is the cheap option",
+      "booking": "recommended"
+    },
+    {
+      "name": "Milford Sound / Piopiotahi",
+      "category": "outdoors",
+      "why": "Fiordland's famous fiord with waterfalls and sheer cliffs",
+      "price_note": "Paid coach-and-cruise day trips are long (about 12 hours); scenic flights cost much more. Weather and avalanches can close the road",
+      "booking": "required",
+      "student_tip": "Rainy days are spectacular for waterfalls; staying overnight in Te Anau splits the drive"
+    },
+    {
+      "name": "Shotover jetboat",
+      "category": "experience",
+      "why": "High-speed jetboat spins through a narrow river canyon",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Ben Lomond or Queenstown Hill track",
+      "category": "outdoors",
+      "why": "Big-view day hikes straight from town (Queenstown Hill takes a few hours; Ben Lomond is a full day)",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Start early, carry water and layers, and check the forecast; the summit can be snowy outside summer"
+    },
+    {
+      "name": "Skiing at Coronet Peak or The Remarkables",
+      "category": "sports",
+      "why": "Two ski fields within 45 minutes of town (season roughly June to October)",
+      "price_note": "Paid lift passes and shuttles; student and multi-day passes are cheaper",
+      "booking": "recommended"
+    },
+    {
+      "name": "Glenorchy and the Lake Wakatipu road",
+      "category": "outdoors",
+      "why": "Lakeside drive to a tiny town at the head of the lake, gateway to the Routeburn Track",
+      "price_note": "Free (drive or tour)",
+      "booking": "none"
+    },
+    {
+      "name": "Arrowtown",
+      "category": "history",
+      "why": "Gold-rush main street and the restored Chinese miners' settlement",
+      "price_note": "Free; reachable by Orbus",
+      "booking": "none"
+    },
+    {
+      "name": "TSS Earnslaw steamship",
+      "category": "experience",
+      "why": "1912 coal-fired steamer across the lake to Walter Peak farm",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Queenstown Gardens and lakefront",
+      "category": "outdoors",
+      "why": "Peninsula park with frisbee golf, lake swimming spots and mountain views",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Queenstown Hill and Tiki Trail hikes",
+    "Frisbee golf in Queenstown Gardens",
+    "Lake swim off the town beach in summer (very cold)",
+    "Queenstown Trail bike and walking paths",
+    "Moke Lake and Lake Hayes loop walks",
+    "Sunset at the Earnslaw wharf or Bob's Peak lookout"
+  ],
+  "student_discounts": [
+    "Student and backpacker rates for some adventure activities and ski passes with ISIC, university ID or a YHA/BBH card",
+    "Hostel tour desks sell combo and standby deals",
+    "Happy hours and backpacker meal deals at town bars"
+  ],
+  "hidden_gems": [
+    "Moke Lake (swim, camp, walk)",
+    "Bob's Cove track near Closeburn",
+    "Wilson Bay picnic spot",
+    "Arrowtown's Chinese Settlement",
+    "Onsen-style hot tubs at Arthurs Point (paid, book ahead)",
+    "Lake Alta in The Remarkables (summer hike)"
+  ],
+  "day_trips": [
+    {
+      "name": "Milford Sound",
+      "minutes": 240,
+      "mode": "coach tour or car via Te Anau",
+      "why": "Fiord cruise; one of New Zealand's must-sees"
+    },
+    {
+      "name": "Glenorchy and the Routeburn Track (day section)",
+      "minutes": 75,
+      "mode": "car or shuttle",
+      "why": "Lakeside scenery and alpine track to Routeburn Falls"
+    },
+    {
+      "name": "Wanaka",
+      "minutes": 75,
+      "mode": "car or bus over the Crown Range",
+      "why": "Roys Peak hike, lake town vibe"
+    },
+    {
+      "name": "Arrowtown",
+      "minutes": 25,
+      "mode": "Orbus bus",
+      "why": "Gold-rush village and walks"
+    },
+    {
+      "name": "Gibbston Valley",
+      "minutes": 25,
+      "mode": "bike trail, shuttle or tour",
+      "why": "Pinot noir wineries and the Kawarau Bridge bungy"
+    },
+    {
+      "name": "Aoraki / Mount Cook National Park",
+      "minutes": 210,
+      "mode": "car or tour",
+      "why": "Hooker Valley track to the foot of New Zealand's highest peak; better overnight"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "auckland",
+    "sydney",
+    "melbourne",
+    "brisbane",
+    "cairns"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Fergburger (expect a queue)",
+      "Central Otago pinot noir (drinking age 18)",
+      "Lamb or venison",
+      "Mince and cheese pie",
+      "Cookie Time cookies, a Queenstown institution",
+      "Hokey pokey ice cream by the lake"
+    ],
+    "cheap_eats": [
+      "Fergbaker and Fergburger",
+      "Supermarket cooking at your hostel (Frankton supermarkets are cheapest)",
+      "Bar happy hours and backpacker meal deals",
+      "Pizza at Winnies"
+    ],
+    "coffee": [
+      "Bespoke Kitchen",
+      "Vudu Cafe",
+      "Joe's Garage"
+    ],
+    "markets": [
+      "Queenstown Creative Market (Saturdays at Earnslaw Park)",
+      "Remarkables Market (Frankton, summer weekends)"
+    ],
+    "typical_prices": {
+      "coffee": 6,
+      "beer": 12,
+      "pint": 14,
+      "cheap_meal": 22,
+      "sit_down_meal": 45,
+      "currency": "NZD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Town centre (Church Street, The Mall, Searle Lane)",
+        "vibe": "Backpacker bars, pub crawls and late clubs, all within a few blocks"
+      },
+      {
+        "name": "Steamer Wharf and lakefront",
+        "vibe": "Bars with lake views and live music"
+      }
+    ],
+    "venues": [
+      {
+        "name": "The World Bar",
+        "type": "bar",
+        "note": "Church Street backpacker institution with burgers, teapot cocktails and DJs"
+      },
+      {
+        "name": "Winnies",
+        "type": "pizza bar",
+        "note": "Long-running bar on The Mall with a retractable roof, pizza and late nights"
+      },
+      {
+        "name": "Pub on Wharf",
+        "type": "pub",
+        "note": "Lakefront Steamer Wharf pub with live music and sport"
+      }
+    ],
+    "venues_note": "Venues open and close often; verify each is still open before display.",
+    "typical_hours": "Bars open from mid-afternoon; most close around 2-4am, with one-way door rules in the town centre late at night.",
+    "dress_code_note": "Casual everywhere; bring warm layers for walking between bars in winter. Carry your passport or a Kiwi Access card for ID.",
+    "student_nights": "Nightly hostel pub crawls and backpacker specials; ski-season nights are busiest from July to September."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18 to buy alcohol",
+    "public_drinking": "The Queenstown town centre and lakefront are covered by a liquor ban under the district's alcohol bylaw, so drinking in streets, the gardens and on the beach can bring a fine. Late-night one-way door rules mean you may not be let into a new bar after a set hour. (Background knowledge; check QLDC's bylaw map.)",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Arrowtown Autumn Festival (late April) and autumn colours"
+    ],
+    "Jun": [
+      "Ski fields open (usually mid-June)",
+      "Queenstown Winter Festival (late June)",
+      "Matariki public holiday (June or July)"
+    ],
+    "Jul": [
+      "Peak ski season and school holidays"
+    ],
+    "Aug": [
+      "Winter Pride (late August to early September)"
+    ],
+    "Dec": [
+      "New Year's Eve on the lakefront (busy; book lodging early)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Feb",
+      "Mar",
+      "Apr",
+      "Jul",
+      "Aug"
+    ],
+    "shoulder": [
+      "Jan",
+      "May",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Sep",
+        "why": "Winter: snow and ice on the Crown Range and Milford Road (chains may be required, closures happen), and peak ski-season prices"
+      },
+      {
+        "month": "Dec-Jan",
+        "why": "Summer peak: lodging sells out and prices jump; strong UV"
+      },
+      {
+        "month": "May",
+        "why": "Quiet gap between seasons: some activities and the ski fields are not yet running"
+      }
+    ],
+    "weather_summary": "Alpine-lake climate: warm dry summers with long evenings, crisp snowy winters, and fast-changing mountain weather in every season. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      40,
+      75
+    ],
+    "budget_hotel": [
+      160,
+      260
+    ],
+    "mid_hotel": [
+      260,
+      420
+    ],
+    "daily_budget": 130,
+    "currency": "NZD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Queenstown as of this research. The district council has long proposed a local visitor levy on accommodation, but it is not law; the national government's 2026 position favours sharing the existing International Visitor Levy with councils instead of a bed tax.",
+      "verification": "verified",
+      "source": "https://thespinoff.co.nz/politics/09-09-2026/nationals-tourism-pitch-international-visitor-levy-redistribution-in-bed-tax-out"
+    }
+  },
+  "safety": {
+    "overall": "Very safe for crime; the real risks are adventure-sport accidents, alpine weather, cold lakes, winter roads and drinking too much.",
+    "pickpocket_hotspots": [
+      "Hostel dorms and lockers",
+      "Crowded bars at closing time",
+      "Cars parked at trailheads"
+    ],
+    "scams": [
+      "Unregistered 'cheap' activity operators: check WorkSafe's adventure activity register",
+      "Fake NZeTA websites charging far more than the official app",
+      "Campervan and car-hire damage claims: photograph the vehicle"
+    ],
+    "areas_caution_night": [
+      "Town-centre streets at bar closing time in peak season",
+      "Lakefront edges after dark when drinking (cold water)"
+    ],
+    "emergency": "111",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards everywhere except Orbus buses (Bee Card or cash); carry some cash for the bus if you have no Bee Card.",
+    "tap_water": "Safe in town; treat stream water on backcountry hikes.",
+    "plug": "Type I, 230V",
+    "sim_esim": "Coverage is good in town but drops out on the Milford Road, in Fiordland and on many tracks; download offline maps.",
+    "closures": "Activities and shops open daily in season; the Milford Road and Crown Range can close for snow or avalanche risk. Some operators pause in May and November between seasons.",
+    "lgbtq": "Welcoming; Winter Pride (late August to early September) is one of New Zealand's biggest queer events.",
+    "accessibility": "The flat lakefront and town centre are accessible; the gondola has accessible cabins, but many tracks and adventure activities are not. Ask operators directly."
+  },
+  "etiquette": [
+    "Don't feed the ducks or the kea (alpine parrots)",
+    "Respect Fergburger and bar queues",
+    "Leave no trace on tracks and use proper toilets",
+    "Pull over to let faster cars pass on mountain roads"
+  ],
+  "rules_and_fines_2026": [
+    "Adventure activity operators must pass safety audits and be on WorkSafe's public register; check before booking",
+    "Drinking in the town-centre liquor ban area can be fined",
+    "Freedom camping is only allowed in signed areas and with a certified self-contained vehicle; fines apply",
+    "Carry snow chains when driving the Crown Range or Milford Road in winter if signs require them"
+  ],
+  "whats_new_2026": [
+    "Orbus airport fares are NZD 2.50 with a registered Bee Card or NZD 10 in cash (Queenstown Airport, March 2026)",
+    "The proposed Queenstown visitor levy remains unlegislated; in September 2026 National proposed sharing International Visitor Levy revenue with councils from July 2027 instead"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "adventure",
+      "outdoors",
+      "hiking",
+      "skiing",
+      "lakes",
+      "nightlife",
+      "backpacker"
+    ],
+    "budget_tier": 4,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jan",
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Lodging and activities make this the most expensive stop in New Zealand: budget separately for bungy, jetboat, skiing or Milford Sound. Free hikes balance it out. Flying in from Sydney, Melbourne or Brisbane is often as quick as from Auckland."
+  },
+  "sources": [
+    {
+      "label": "Queenstown Airport: Orbus public bus (13 March 2026)",
+      "url": "https://www.queenstownairport.co.nz/public-bus-transport",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Spinoff: IVL redistribution in, bed tax out (9 September 2026)",
+      "url": "https://thespinoff.co.nz/politics/09-09-2026/nationals-tourism-pitch-international-visitor-levy-redistribution-in-bed-tax-out",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The World Bar",
+      "url": "https://www.theworldbar.co.nz/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Winnies",
+      "url": "https://www.winnies.co.nz/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Pub on Wharf",
+      "url": "https://www.pubonwharf.co.nz/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Airport taxi and Uber fares",
+      "Activity prices (bungy, jetboat, gondola, Milford Sound tours, lift passes)",
+      "WorkSafe adventure activity register link and rules",
+      "Town-centre liquor ban and one-way door rules",
+      "Freedom camping rules",
+      "Ski season dates and event dates",
+      "Visitor levy status after the 2026 election",
+      "Venue list"
+    ]
+  }
+}

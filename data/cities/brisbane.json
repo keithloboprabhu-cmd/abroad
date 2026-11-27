@@ -1,0 +1,580 @@
+{
+  "id": "brisbane",
+  "name": "Brisbane",
+  "country_code": "AU",
+  "region": "Oceania",
+  "lat": -27.4698,
+  "lng": 153.0251,
+  "timezone": "Australia/Brisbane",
+  "currency": "AUD",
+  "languages": [
+    "English"
+  ],
+  "tagline": "Subtropical river city with 50-cent public transport, free riverside lagoons and the Gold Coast an hour away.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "University of Queensland (UQ)",
+      "Queensland University of Technology (QUT)",
+      "Griffith University",
+      "US provider programs (IES, CEA, CIS Abroad, API)"
+    ],
+    "note": "UQ and QUT host large numbers of US semester students; terms run roughly late February to June and late July to November."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BNE",
+        "name": "Brisbane Airport (international and domestic terminals)",
+        "km_to_center": 13
+      },
+      {
+        "iata": "OOL",
+        "name": "Gold Coast Airport (Coolangatta; budget domestic and Asia flights)",
+        "km_to_center": 100
+      }
+    ],
+    "main_rail_stations": [
+      "Roma Street (Queensland Rail long-distance and NSW TrainLink XPT to Sydney, coach terminal)",
+      "Central and Fortitude Valley (Citytrain and Airtrain)"
+    ],
+    "intercity_bus": "Greyhound, Premier and FlixBus from the Brisbane Coach Terminal at Roma Street, north to Noosa, Airlie Beach and Cairns and south to Byron Bay and Sydney."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BNE",
+      "mode": "train",
+      "route": "Airtrain (private operator) from the Domestic or International station",
+      "to": "Fortitude Valley / Central / Roma Street / South Brisbane",
+      "minutes": 20,
+      "price": 23.3,
+      "currency": "AUD",
+      "notes": "Fares from AUD 23.30 to any Brisbane City station since 27 April 2026. Tap a contactless Visa or Mastercard or a go card at the gates, or buy online (15% online discount; groups of two or more pay AUD 17 each when pre-purchased). Airtrain is not part of Queensland's 50-cent fares. Trains run about 4:30am to 10pm, every 15 minutes at peak and 30 minutes off-peak.",
+      "verification": "verified",
+      "sources": [
+        "https://translink.com.au/travel-with-us/airport-services",
+        "https://www.airtrain.com.au/travel-info/frequency-and-hours/"
+      ]
+    },
+    {
+      "from_iata": "BNE",
+      "mode": "shuttle + bus",
+      "route": "Free Terminals-Skygate bus, then Translink route 590",
+      "to": "Northern suburbs, connecting to trains and buses into the city",
+      "minutes": null,
+      "price": 0.5,
+      "currency": "AUD",
+      "notes": "Cheapest but slow: Translink fares are a flat 50 cents. Pay by contactless card or go card (no cash on buses). Only worth it with light luggage; check the journey planner for the connection.",
+      "verification": "verified",
+      "sources": [
+        "https://translink.com.au/travel-with-us/airport-services",
+        "https://translink.com.au/tickets-and-fares/fares-and-zones/current-fares"
+      ]
+    },
+    {
+      "from_iata": "OOL",
+      "mode": "bus + tram + train",
+      "route": "Route 777 bus to Broadbeach South, G:link tram to Helensvale, then train to Brisbane",
+      "to": "Roma Street / Central",
+      "minutes": null,
+      "price": null,
+      "currency": "AUD",
+      "notes": "All Translink services charge the flat 50-cent fare per trip, so this costs very little; allow over two hours. Many flights to Coolangatta suit Gold Coast or Byron Bay trips better than Brisbane.",
+      "verification": "verified",
+      "sources": [
+        "https://translink.com.au/travel-with-us/airport-services",
+        "https://translink.com.au/tickets-and-fares/fares-and-zones/current-fares"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Citytrain, buses, the Brisbane Metro electric bus lines, Gold Coast trams and the river CityCat ferries all cost a flat 50 cents per trip, however far you go. Tap a contactless card or go card on and off.",
+    "tickets": [
+      {
+        "name": "Any Translink trip (bus, train, ferry, tram)",
+        "price": 0.5,
+        "currency": "AUD",
+        "notes": "Flat rate across the whole Translink network (Brisbane, Gold Coast, Sunshine Coast, Cairns and other Queensland towns) whatever the distance or payment method. Excludes Airtrain.",
+        "verification": "verified",
+        "source": "https://translink.com.au/tickets-and-fares/fares-and-zones/current-fares"
+      }
+    ],
+    "passes": [
+      "No pass needed: at 50 cents a trip, just tap a contactless card or phone.",
+      "A go card is only worth it for Airtrain discounts or if your bank card charges foreign transaction fees on each tap."
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "MyTranslink",
+      "Google Maps",
+      "Transit"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "13cabs"
+    ],
+    "bikes_scooters": "Beam and Neuron e-scooters and Lime e-bikes are everywhere along the river paths; helmets are compulsory and speed limits are enforced on footpaths. The Riverwalk and bridges make cycling easy.",
+    "night_transport": "NightLink buses run from Fortitude Valley and the CBD between midnight and 5am on Friday and Saturday nights, picking up at most stops and dropping off anywhere safe along the route. Trains and CityCats stop around midnight."
+  },
+  "neighborhoods": [
+    {
+      "name": "South Bank / West End",
+      "vibe": "Parklands, free lagoon beach, museums, West End cafes and Saturday markets",
+      "stay_here_if": "You want sights, cheap eats and walkable riverside living"
+    },
+    {
+      "name": "Fortitude Valley",
+      "vibe": "Nightlife district with clubs, live music, rooftop bars and big hostels",
+      "stay_here_if": "Nightlife is the priority"
+    },
+    {
+      "name": "St Lucia / Toowong / Taringa",
+      "vibe": "Around UQ's riverside campus; quieter, student share houses",
+      "stay_here_if": "You're studying at UQ"
+    },
+    {
+      "name": "Kangaroo Point",
+      "vibe": "Cliffs, climbing, river views and a short ferry to the CBD",
+      "stay_here_if": "You want calm with fast access to the city"
+    },
+    {
+      "name": "New Farm / Teneriffe",
+      "vibe": "Leafy riverside suburb, New Farm Park, cafes and the Powerhouse arts venue",
+      "stay_here_if": "You want a nicer, quieter base near the Valley"
+    },
+    {
+      "name": "CBD",
+      "vibe": "Queen Street Mall, Botanic Gardens and the Howard Smith Wharves dining strip",
+      "stay_here_if": "It's a short stay and you want everything on foot"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "South Bank Parklands and Streets Beach",
+      "category": "outdoors",
+      "why": "Free lifeguarded lagoon beach in the middle of the city, plus riverside gardens",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Weekend Collective Markets run on Friday nights and weekends"
+    },
+    {
+      "name": "Queensland Art Gallery and Gallery of Modern Art (QAGOMA)",
+      "category": "museum",
+      "why": "Two major galleries side by side, strong on Aboriginal and Asia-Pacific art",
+      "price_note": "Free; some exhibitions paid",
+      "booking": "none"
+    },
+    {
+      "name": "Lone Pine Koala Sanctuary",
+      "category": "experience",
+      "why": "Koalas, kangaroos you can feed, platypus and birds of prey",
+      "price_note": "Paid; cheaper online",
+      "booking": "recommended",
+      "student_tip": "Get there by bus or the Mirimbah river cruise; Queensland rules let you hold a koala only at licensed sanctuaries, so check what is currently offered"
+    },
+    {
+      "name": "CityCat river ferry",
+      "category": "experience",
+      "why": "Cruise the Brisbane River from UQ to Northshore Hamilton for 50 cents",
+      "price_note": "Flat 50-cent Translink fare",
+      "booking": "none"
+    },
+    {
+      "name": "Mount Coot-tha Summit Lookout",
+      "category": "viewpoint",
+      "why": "City and Moreton Bay views, botanic gardens and bush walks below",
+      "price_note": "Free; bus 471 runs to the summit",
+      "booking": "none"
+    },
+    {
+      "name": "Kangaroo Point Cliffs",
+      "category": "outdoors",
+      "why": "Free floodlit climbing and abseiling cliffs with skyline views",
+      "price_note": "Free (guided climbs paid)",
+      "booking": "none"
+    },
+    {
+      "name": "Story Bridge Adventure Climb",
+      "category": "viewpoint",
+      "why": "Climb the cantilever bridge for 360-degree views",
+      "price_note": "Paid",
+      "booking": "recommended"
+    },
+    {
+      "name": "Queensland Museum Kurilpa",
+      "category": "museum",
+      "why": "Dinosaurs, natural history and the free Sparklab science centre",
+      "price_note": "Free general entry",
+      "booking": "none"
+    },
+    {
+      "name": "Howard Smith Wharves",
+      "category": "food",
+      "why": "Restaurants, a brewery and bars under the Story Bridge",
+      "price_note": "Free to wander",
+      "booking": "none"
+    },
+    {
+      "name": "Roma Street Parkland and City Botanic Gardens",
+      "category": "outdoors",
+      "why": "Subtropical gardens on either side of the CBD",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Streets Beach lagoon at South Bank",
+    "50-cent CityCat rides along the river",
+    "Free galleries and museums at the Cultural Centre",
+    "Kangaroo Point Cliffs at sunset",
+    "Free gigs at The Triffid's garden on December Sundays and many pub courtyards",
+    "Picnic barbecues (free electric grills in most parks)"
+  ],
+  "student_discounts": [
+    "Concession prices at Lone Pine, galleries' paid exhibitions and cinemas with ISIC or university ID",
+    "Student nights and cheap meals at UQ and QUT union bars",
+    "UNiDAYS and Student Beans codes"
+  ],
+  "hidden_gems": [
+    "Brisbane Powerhouse arts centre in New Farm",
+    "Davies Park Market in West End (Saturday)",
+    "Wynnum and Manly waterfront on Moreton Bay",
+    "D'Aguilar National Park walks and Enoggera Reservoir swimming",
+    "Shorncliffe Pier",
+    "Eat Street Northshore container market (Friday to Sunday)"
+  ],
+  "day_trips": [
+    {
+      "name": "Gold Coast (Surfers Paradise, Burleigh Heads)",
+      "minutes": 75,
+      "mode": "train to Helensvale + G:link tram",
+      "why": "Surf beaches and nightlife, all on the 50-cent fare"
+    },
+    {
+      "name": "North Stradbroke Island (Minjerribah)",
+      "minutes": 120,
+      "mode": "train to Cleveland + ferry",
+      "why": "Gorge walk with whale and dolphin spotting, beaches"
+    },
+    {
+      "name": "Moreton Island (Mulgumpin)",
+      "minutes": 75,
+      "mode": "ferry from Pinkenba",
+      "why": "Tangalooma wrecks snorkelling, sand dunes and sandboarding"
+    },
+    {
+      "name": "Noosa and the Sunshine Coast",
+      "minutes": 120,
+      "mode": "car or train + bus",
+      "why": "Noosa National Park coastal walk, surfing, koalas in the wild"
+    },
+    {
+      "name": "Springbrook and Lamington National Parks",
+      "minutes": 105,
+      "mode": "car or tour",
+      "why": "Gondwana rainforest, waterfalls and glow worms"
+    },
+    {
+      "name": "Australia Zoo",
+      "minutes": 75,
+      "mode": "car or tour",
+      "why": "The Irwin family's zoo on the Sunshine Coast"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "sydney",
+    "cairns",
+    "melbourne",
+    "auckland",
+    "queenstown"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Moreton Bay bugs (local slipper lobster)",
+      "Fish and chips by the water",
+      "Pub parma or a 'chicken schnitty'",
+      "Tropical fruit in season: mangoes, lychees, custard apples",
+      "Flat white and a brunch in West End",
+      "XXXX beer, the Queensland classic"
+    ],
+    "cheap_eats": [
+      "Sunnybank's Asian food courts",
+      "West End cafes and Greek restaurants",
+      "Pub lunch specials",
+      "Eat Street Northshore and the Collective Markets",
+      "Too Good To Go bakery boxes"
+    ],
+    "coffee": [
+      "Sol Breads and Coffee (West End)",
+      "Bellissimo (Fortitude Valley)",
+      "Merlo Coffee"
+    ],
+    "markets": [
+      "Davies Park Market, West End (Saturday)",
+      "Jan Powers Farmers Market at the Powerhouse (Saturday)",
+      "Collective Markets South Bank (weekends)",
+      "Eat Street Northshore (Friday to Sunday)"
+    ],
+    "typical_prices": {
+      "coffee": 5,
+      "beer": 9,
+      "pint": 12,
+      "cheap_meal": 18,
+      "sit_down_meal": 40,
+      "currency": "AUD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Fortitude Valley",
+        "vibe": "The main nightlife precinct: clubs, live music, laneway bars, ID scanners at the door"
+      },
+      {
+        "name": "West End",
+        "vibe": "Pubs, craft breweries and live music, more relaxed"
+      },
+      {
+        "name": "Howard Smith Wharves and the CBD",
+        "vibe": "Riverside bars and rooftops"
+      },
+      {
+        "name": "Paddington / Milton (Caxton Street)",
+        "vibe": "Student pubs near QUT Kelvin Grove and Suncorp Stadium"
+      }
+    ],
+    "venues": [
+      {
+        "name": "The Tivoli",
+        "type": "live music venue",
+        "note": "Fortitude Valley theatre that has hosted touring bands for more than 35 years"
+      },
+      {
+        "name": "The Triffid",
+        "type": "live music venue and beer garden",
+        "note": "Newstead gig venue in a converted wartime hangar, with free garden gigs"
+      },
+      {
+        "name": "Story Bridge Hotel",
+        "type": "historic pub",
+        "note": "Kangaroo Point pub under the bridge, trading since the 1880s"
+      },
+      {
+        "name": "Regatta Hotel",
+        "type": "historic pub",
+        "note": "Riverside Toowong pub near UQ with weekend courtyard music and Monday trivia"
+      }
+    ],
+    "venues_note": "Venues open and close often; verify each is still open before display.",
+    "typical_hours": "Pubs to about midnight; Valley clubs to 3am. Venues inside Safe Night Precincts that trade late scan ID at the door.",
+    "dress_code_note": "Casual in pubs; Valley clubs may refuse thongs (flip-flops) and singlets. Bring your passport or other accepted photo ID for the ID scanners.",
+    "student_nights": "UQ and QUT union bars run cheap student events; Caxton Street and Valley venues advertise weeknight student specials."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules. Recreational cannabis is illegal in Queensland; the ACT's personal-use law does not apply here.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Queensland law bans drinking in public places such as streets, parks and beaches unless an area is specifically signed as allowed, and police issue fines. Drinking is banned on public transport. In Safe Night Precincts such as Fortitude Valley, late-trading venues must scan ID on entry and banned patrons are refused. (Background knowledge; check before launch.)",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Australia Day (26 January) riverside events"
+    ],
+    "Mar": [
+      "NRL rugby league season starts (Broncos and Dolphins home games at Suncorp Stadium)"
+    ],
+    "Jun": [
+      "State of Origin rugby league (Queensland vs New South Wales, June-July)"
+    ],
+    "Aug": [
+      "Ekka (Royal Queensland Show), with a Brisbane public holiday"
+    ],
+    "Sep": [
+      "Brisbane Festival and Riverfire fireworks",
+      "BIGSOUND music festival in Fortitude Valley (September or early October; confirm yearly)",
+      "Brisbane Pride"
+    ],
+    "Oct": [
+      "Jacaranda trees bloom purple across the city (late October to mid November)"
+    ],
+    "Dec": [
+      "Christmas lights and South Bank's summer events",
+      "New Year's Eve fireworks at South Bank"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec-Feb",
+        "why": "Hot, humid wet season with heavy thunderstorms and occasional floods or cyclone remnants"
+      }
+    ],
+    "weather_summary": "Subtropical: warm sunny winters (June to August) ideal for sightseeing, hot humid summers with afternoon storms. UV is high year-round. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      32,
+      60
+    ],
+    "budget_hotel": [
+      120,
+      200
+    ],
+    "mid_hotel": [
+      200,
+      320
+    ],
+    "daily_budget": 90,
+    "currency": "AUD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Brisbane as of this research; Queensland has discussed a visitor levy but has not adopted one.",
+      "verification": "knowledge",
+      "source": "https://www.roommaster.com/hotel-tax/australia"
+    }
+  },
+  "safety": {
+    "overall": "Safe and relaxed; the main risks are late-night alcohol-fuelled trouble in the Valley, sun and storms.",
+    "pickpocket_hotspots": [
+      "Queen Street Mall",
+      "South Bank on busy weekends",
+      "Fortitude Valley at closing time"
+    ],
+    "scams": [
+      "Fake ETA websites charging far more than the official app",
+      "Rental scams asking for a bond before a viewing",
+      "Fake concert and State of Origin tickets sold on social media"
+    ],
+    "areas_caution_night": [
+      "Brunswick Street Mall and Chinatown Mall in Fortitude Valley at club closing time on weekends"
+    ],
+    "emergency": "000",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Card and phone almost everywhere; no cash on Translink buses.",
+    "tap_water": "Safe.",
+    "plug": "Type I, 230V",
+    "sim_esim": "See country rules.",
+    "closures": "Shops open daily with a late-night Friday in the CBD and Thursday in the suburbs; Queensland does not use daylight saving time, so Brisbane is an hour behind Sydney and Melbourne from October to April.",
+    "lgbtq": "LGBTQ+ friendly; Fortitude Valley and West End have queer venues and Brisbane Pride runs in September.",
+    "accessibility": "Brisbane Metro, CityCats and most train stations are accessible; some older stations and hilly suburbs are harder. South Bank and the Riverwalk are flat and step-free."
+  },
+  "etiquette": [
+    "Wave down buses at the stop; drivers may not stop otherwise",
+    "Swim between the flags at beaches and follow lifeguards",
+    "Say thanks to the bus driver when you get off",
+    "Choose a side in State of Origin: Queensland wears maroon"
+  ],
+  "rules_and_fines_2026": [
+    "Drinking in public places is an offence in Queensland and fines apply",
+    "Late-trading venues in Safe Night Precincts scan ID; carry a passport or accepted photo card",
+    "Helmets are compulsory on bikes and e-scooters, and footpath speed limits apply to e-scooters",
+    "Tap on and off: failing to tap off can charge a higher fare, and travelling without a valid fare can be fined"
+  ],
+  "whats_new_2026": [
+    "Airtrain fares changed on 27 April 2026: from AUD 23.30 between the airport and Brisbane City stations",
+    "Queensland's flat 50-cent fare on all Translink services continues in 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "outdoors",
+      "river",
+      "museums",
+      "nightlife",
+      "live-music",
+      "wildlife",
+      "beaches"
+    ],
+    "budget_tier": 3,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan",
+      "Jul"
+    ],
+    "notes": "Cheaper than Sydney and Melbourne, and the 50-cent transport fare makes the Gold Coast and Sunshine Coast very cheap day trips. Gateway for flights to Cairns and the Whitsundays."
+  },
+  "sources": [
+    {
+      "label": "Translink: airport services (Airtrain fare from 27 April 2026)",
+      "url": "https://translink.com.au/travel-with-us/airport-services",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Translink: 50 cent fares",
+      "url": "https://translink.com.au/tickets-and-fares/fares-and-zones/current-fares",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Translink: late night services (NightLink)",
+      "url": "https://translink.com.au/plan-your-journey/late-night-services",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Airtrain: frequency and hours",
+      "url": "https://www.airtrain.com.au/travel-info/frequency-and-hours/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Roommaster: hotel tax in Australia 2026",
+      "url": "https://www.roommaster.com/hotel-tax/australia",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Tivoli",
+      "url": "https://thetivoli.com.au/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Triffid",
+      "url": "https://thetriffid.com.au/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Story Bridge Hotel",
+      "url": "https://www.storybridgehotel.com.au/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Regatta Hotel",
+      "url": "https://www.regattahotel.com.au/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "No Queensland visitor levy adopted",
+      "Public drinking and Safe Night Precinct ID scanning rules",
+      "Koala holding rules at Lone Pine",
+      "Attraction prices (Lone Pine, Story Bridge climb)",
+      "BIGSOUND and Brisbane Festival dates",
+      "Venue list"
+    ]
+  }
+}
