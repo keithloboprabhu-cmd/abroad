@@ -372,8 +372,12 @@
   },
   "alcohol_rules": {
     "drinking_age": "18",
-    "public_drinking": "Shops sell alcohol only from 10:00 to 22:00. Drinking in streets, parks and other public places is banned except at licensed outdoor events and terraces (background knowledge); police fine offenders.",
-    "verification": "knowledge"
+    "public_drinking": "Shops may sell alcohol only from 10:00 to 22:00. Drinking alcohol in public places is banned, except in bars, restaurants and terraces that serve it, at public events where the city allows sales, and in places the city designates.",
+    "verification": "verified",
+    "sources": [
+      "https://www.riigiteataja.ee/akt/103072026033",
+      "https://www.riigiteataja.ee/en/eli/ee/528072023002/consolide"
+    ]
   },
   "events_by_month": {
     "Feb": [
@@ -583,6 +587,16 @@
       "label": "Meduza: Estonia closing border from 1 December",
       "url": "https://meduza.io/en/feature/2026/11/16/estonia-is-closing-its-border-with-russia-after-an-alleged-sabotage-attempt-and-preparing-to-move-government-services-to-the-cloud-in-case-of-invasion",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Estonian Alcohol Act (Alkoholiseadus), version in force 31 Oct 2026",
+      "url": "https://www.riigiteataja.ee/akt/103072026033",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "Estonian Law Enforcement Act, public behaviour rules",
+      "url": "https://www.riigiteataja.ee/en/eli/ee/528072023002/consolide",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

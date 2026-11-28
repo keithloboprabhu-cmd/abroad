@@ -366,9 +366,13 @@
     "source": "https://en.wikipedia.org/wiki/Cannabis_in_Latvia"
   },
   "alcohol_rules": {
-    "drinking_age": "18 (shops must check ID for buyers aged 18-25)",
-    "public_drinking": "Shops sell alcohol only 10:00-20:00 Monday to Saturday and 10:00-18:00 on Sunday (since 1 August 2025). Drinking in streets and parks is banned outside licensed terraces and events (background knowledge); police fine offenders.",
-    "verification": "knowledge"
+    "drinking_age": "18 (buyers aged 18-25 must show ID)",
+    "public_drinking": "Shops sell alcohol only 10:00-20:00 Monday to Saturday and 10:00-18:00 on Sunday (since 1 August 2025). Drinking alcohol in public places is punishable by a warning or a fine, except where the city or the State Revenue Service has allowed on-site sales.",
+    "verification": "verified",
+    "sources": [
+      "https://likumi.lv/ta/id/88009",
+      "https://likumi.lv/ta/id/314808"
+    ]
   },
   "events_by_month": {
     "May": [
@@ -575,6 +579,16 @@
       "label": "Rome2rio: Tallinn to Riga",
       "url": "https://www.rome2rio.com/s/Tallinn/Riga",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Latvian Alcoholic Beverages Circulation Law",
+      "url": "https://likumi.lv/ta/id/88009",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "Latvian Administrative Penalties Law (public order), section 10",
+      "url": "https://likumi.lv/ta/id/314808",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

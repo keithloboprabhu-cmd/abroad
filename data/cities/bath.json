@@ -68,13 +68,14 @@
     {
       "from_iata": "BRS",
       "mode": "taxi",
-      "route": "Airport taxi desk or pre-booked private hire",
+      "route": "Zoom Cars, the airport's official taxi partner",
       "to": "Central Bath",
-      "minutes": 45,
+      "minutes": null,
       "price": null,
       "currency": "GBP",
-      "notes": "Several times the bus fare; only worth it for a group of three or four, or after a late arrival.",
-      "verification": "knowledge"
+      "notes": "Book online, by phone on 0117 955 5555, or at the Zoom Cars office on the forecourt between the Transport Interchange and the terminal. Cars pick up from bays in the Drop Off & Pick Up car park on the top level of the Transport Interchange.",
+      "verification": "verified",
+      "source": "https://www.bristolairport.co.uk/to-and-from-the-airport/taxis/"
     }
   ],
   "getting_around": {
@@ -627,6 +628,11 @@
     {
       "label": "GOV.UK: drug possession penalties",
       "url": "https://www.gov.uk/penalties-drug-possession-dealing",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "Bristol Airport: taxis",
+      "url": "https://www.bristolairport.co.uk/to-and-from-the-airport/taxis/",
       "accessed": "2026-11-28"
     }
   ],

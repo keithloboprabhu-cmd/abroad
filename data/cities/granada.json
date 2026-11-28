@@ -101,10 +101,11 @@
       },
       {
         "name": "Metro single",
-        "price": null,
+        "price": 1.35,
         "currency": "EUR",
-        "notes": "Price not confirmed in this research; tickets are sold at platform machines.",
-        "verification": "knowledge"
+        "notes": "Single (univiaje) fare loaded on a reusable flexible card, which costs EUR 0.30 from the station machines; valid 90 minutes from entry. Stored value on the same card costs EUR 0.49 a trip under Royal Decree-Law 1/2025.",
+        "verification": "verified",
+        "source": "https://metropolitanogranada.es/index.php/tarifas"
       }
     ],
     "passes": [
@@ -577,6 +578,11 @@
     {
       "label": "Andalusian law 7/2006 on leisure in open spaces (BOE)",
       "url": "https://www.boe.es/boe/dias/2006/11/30/pdfs/A42133-42136.pdf",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "Metropolitano de Granada: fares",
+      "url": "https://metropolitanogranada.es/index.php/tarifas",
       "accessed": "2026-11-28"
     }
   ],

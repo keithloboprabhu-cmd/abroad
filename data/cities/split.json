@@ -63,14 +63,15 @@
     },
     {
       "from_iata": "SPU",
-      "mode": "taxi or rideshare",
-      "route": "Uber, Bolt or airport taxi",
-      "to": "Old Town",
-      "minutes": 30,
+      "mode": "taxi",
+      "route": "Taxi point near the main terminal building",
+      "to": "Split",
+      "minutes": null,
       "price": null,
       "currency": "EUR",
-      "notes": "Uber and Bolt usually undercut the taxi rank; summer traffic on the coast road can double the time.",
-      "verification": "knowledge"
+      "notes": "Taxis wait near the main terminal during airport opening hours. The airport is 20 km from Split, and summer traffic towards Split can be heavy.",
+      "verification": "verified",
+      "source": "https://www.split-airport.hr/to-from-the-airport/"
     }
   ],
   "getting_around": {
@@ -277,7 +278,15 @@
       "why": "Stone old town and St. James Cathedral"
     }
   ],
-  "weekend_trips_from_here": ["hvar", "plitvice-lakes", "dubrovnik", "zagreb", "kotor", "ljubljana", "rome"],
+  "weekend_trips_from_here": [
+    "hvar",
+    "plitvice-lakes",
+    "dubrovnik",
+    "zagreb",
+    "kotor",
+    "ljubljana",
+    "rome"
+  ],
   "food_drink": {
     "must_try": [
       "Soparnik (Swiss-chard pie from nearby Poljica)",
@@ -547,6 +556,11 @@
       "label": "Hemingway Bar",
       "url": "https://www.hemingway.hr",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Split Airport: to and from the airport",
+      "url": "https://www.split-airport.hr/to-from-the-airport/",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {
