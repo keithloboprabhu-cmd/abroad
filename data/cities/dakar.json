@@ -289,13 +289,7 @@
       "why": "Kora-accompanied mass on Sunday mornings"
     }
   ],
-  "weekend_trips_from_here": [
-    "lisbon",
-    "paris",
-    "madrid",
-    "marrakech",
-    "accra"
-  ],
+  "weekend_trips_from_here": ["goree", "saint-louis-sn", "sine-saloum", "saly", "lisbon", "paris", "madrid", "marrakech", "accra"],
   "food_drink": {
     "must_try": [
       "Thieboudienne (fish and rice, the national dish, usually at lunch)",

@@ -287,11 +287,7 @@
       "why": "Swim in a warm spring"
     }
   ],
-  "weekend_trips_from_here": [
-    "nairobi",
-    "cape-town",
-    "johannesburg"
-  ],
+  "weekend_trips_from_here": ["serengeti", "ngorongoro", "tarangire", "moshi-kilimanjaro", "zanzibar", "nairobi"],
   "food_drink": {
     "must_try": [
       "Nyama choma (grilled meat) with ndizi (plantain)",

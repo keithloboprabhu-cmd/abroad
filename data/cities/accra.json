@@ -287,13 +287,7 @@
       "why": "Estuary of the Volta, sandbar beaches and turtle season"
     }
   ],
-  "weekend_trips_from_here": [
-    "dakar",
-    "lisbon",
-    "marrakech",
-    "nairobi",
-    "johannesburg"
-  ],
+  "weekend_trips_from_here": ["cape-coast", "volta-region", "dakar", "lisbon", "marrakech", "nairobi", "johannesburg"],
   "food_drink": {
     "must_try": [
       "Jollof rice (and the Ghana-vs-Nigeria jollof debate)",

@@ -315,12 +315,7 @@
       "why": "Kenya's best game viewing and the wildebeest migration (about Jul-Oct); 2-3 nights minimum"
     }
   ],
-  "weekend_trips_from_here": [
-    "arusha",
-    "cape-town",
-    "johannesburg",
-    "accra"
-  ],
+  "weekend_trips_from_here": ["masai-mara", "lake-naivasha", "amboseli", "diani", "lamu", "arusha", "cape-town", "johannesburg", "accra"],
   "food_drink": {
     "must_try": [
       "Nyama choma (grilled goat or beef) with kachumbari salad",
