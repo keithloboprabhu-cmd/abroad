@@ -1,0 +1,80 @@
+{
+  "code": "PE",
+  "name": "Peru",
+  "schengen": false,
+  "eu": false,
+  "currency": "PEN (Peruvian sol)",
+  "languages": [
+    "Spanish",
+    "Quechua (widely spoken around Cusco and in the southern Andes)",
+    "Aymara (around Lake Titicaca)",
+    "English common in tourist businesses in Lima, Cusco and the Sacred Valley; limited elsewhere"
+  ],
+  "entry_us_citizens": {
+    "summary": "Peru is outside Schengen, so Schengen rules do not apply. US citizens need no visa for tourism. Your passport must be valid for at least six months from the day you enter, or you will be refused entry. The border officer decides how many days you get, so ask for what you need and check the number. Make sure your entry is recorded (Peru now issues the Andean Migration Card, TAM, electronically): without an entry record you cannot leave until Migraciones confirms when and where you arrived, which can take weeks and bring a fine and a re-entry ban. Overstays are fined at departure. Keep the TAM record: hotels use it, with your passport, to sell you a room without Peru's 18% sales tax (see igv_lodging_note).",
+    "cost": "No visa fee",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed on an official Peruvian page in this research (gob.pe blocks automated fetches): tourists may stay up to 183 days in any 365-day period, and officers often grant fewer (90 days is common), so a semester student should ask for enough days at the desk or enter on the student visa their program arranges. You can check the days granted in your TAM Virtual record on the Migraciones website. Students enrolling at a Peruvian university for credit beyond a tourist stay need the visa their program advises.",
+  "drinking_age": "18 (bars and clubs check ID; carry a copy of your passport and the entry record)",
+  "cannabis": {
+    "status": "illegal; possession of a small amount for immediate personal use is not punished",
+    "summary": "Cannabis is illegal to sell, buy or grow for others, and there is no legal recreational market. Article 299 of the Penal Code makes possession for your own immediate use non-punishable up to 8 g of marijuana or 2 g of its derivatives; above that, or with signs of sale, police treat it as drug trafficking, which brings long pre-trial detention and long prison terms. Peru legalised medical cannabis products in 2017 (Law 30681), but only through licensed pharmacies and patients registered with the health authorities, not for visitors. The US State Department warns that drug penalties in Peru are severe, that airports screen strictly for drug smuggling, and that you should never carry a package for anyone. Coca leaf is a different case: chewing coca and drinking coca tea (mate de coca) are legal and traditional in Peru and served in Cusco hotels for altitude, but coca is a controlled substance in the US, it can show up in drug tests, and you must not take leaves, tea bags or coca sweets home. The State Department now advises US travellers not to use coca products at all. It also warns against ayahuasca and kambo ceremonies, which have led to deaths, assaults and robberies.",
+    "verification": "verified",
+    "sources": [
+      "https://ius360.com/high-times/",
+      "https://en.wikipedia.org/wiki/Cannabis_in_Peru",
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://cadataapi.state.gov/api/TravelAdvisories"
+    ]
+  },
+  "cannabis_note": "The 8 g and 2 g figures are quoted from article 299 by IUS360 (a Peruvian law portal) and match Wikipedia's 'under 8 grams'. Law 30681 (2017) amended article 299 to add medical cannabis; whether any later law changed the gram limits was not checked on an official text (the Congress PDF is a scan and lpderecho.pe blocks fetches). The rule that holding two or more different drugs at once removes the exemption is background knowledge. The legality of coca chewing and coca tea in Peru is background knowledge; the State Department warning against coca products and ayahuasca is from its advisory of 3 September 2026.",
+  "emergency": {
+    "general": "105 (National Police)",
+    "police": "105",
+    "tourist_police": "0800-22221 (free)",
+    "fire": "116",
+    "ambulance": "106 (SAMU)"
+  },
+  "emergency_note": "The State Department lists 105 for the National Police and 0800-22221 for the tourist police, and says ambulances are unreliable outside Lima and major cities, so a taxi to the nearest private clinic is often faster. Fire (116) and SAMU ambulance (106) are background knowledge. iPerú, the state tourist information and assistance service, answers 24/7 on WhatsApp at +51 944 492 314. US Embassy Lima: +51 1 618 2000.",
+  "plugs": "Type A (US flat two-pin) and Type C (round two-pin), 220V. US plugs often fit, but check that your charger accepts 100-240V before plugging in; hair dryers and straighteners made for 110V will burn out. (Background knowledge.)",
+  "tipping": "Not obligatory. In sit-down restaurants about 10% is normal when no service charge is on the bill; upmarket places may add one. Round up or leave a few soles in cafes. Taxi drivers are not tipped. Tip tour guides, Inca Trail porters and cooks: trekking companies give guidance on amounts. (Background knowledge.)",
+  "tap_water": "Do not drink it. The State Department says tap water is not potable in many areas and that restaurants may serve tap water or make ice from it unless you ask for bottled. Use bottled or filtered water, including for brushing teeth in rural areas.",
+  "payments": "Cards work in chain restaurants, supermarkets, hotels and many tourist businesses in Lima and Cusco, often with a small surcharge for foreign cards; markets, menú restaurants, combis and small shops are cash only, so carry small notes and coins (sellers often cannot change S/ 100 or S/ 200 notes). Use ATMs inside banks or shopping centres in daylight; the State Department warns about card skimming and robberies after withdrawals. US dollars in good condition are accepted by many hotels and tour agencies; check notes and coins for fakes. Yape and Plin, the local payment apps, need a Peruvian bank account. (Background knowledge apart from the State Department warnings.)",
+  "rideshare_apps": [
+    "Uber",
+    "Cabify",
+    "DiDi",
+    "inDrive"
+  ],
+  "rideshare_note": "The State Department advises using app-based taxis, phoned taxis or a hotel's service rather than hailing a cab on the street, after robberies in unknown taxis, including express kidnappings in which victims are driven to ATMs. Uber, Cabify, DiDi and inDrive all run in Lima; in Cusco Uber, DiDi and inDrive are common (background knowledge on which apps run where). Street taxis have no meters, so agree the fare before getting in.",
+  "transit_note": "Long-distance travel is by plane (LATAM, Sky Airline, JetSMART) or by overnight bus with companies such as Cruz del Sur and Oltursa; the State Department allows its own staff night bus travel only with commercial companies on the Pan-American Highway, to Huaraz and on the Lima-Arequipa-Cusco corridor, and otherwise bans night driving. Trains run from Cusco and Ollantaytambo to Machu Picchu (PeruRail, Inca Rail). Strikes and protests can close roads, trains and airports without warning.",
+  "igv_lodging_note": "Peru's sales tax (IGV) is 18%. A foreign tourist who is not resident in Peru pays no IGV on hotel lodging and hotel meals for up to 60 days per entry: Peruvian tax law treats the stay as an export of services. The hotel needs a copy of your passport and of the TAM entry record from your most recent arrival (if your TAM is electronic, the tax authority checks it with Migraciones). So show your passport at check-in and ask for the 'tarifa sin IGV' or 'exonerado de IGV'. The saving only applies at establishments set up for the scheme (most hotels; many small hostels and private rentals are not), and online booking prices sometimes already show the foreigner rate. Residents and anyone without an entry record pay the full tax.",
+  "igv_lodging_sources": [
+    "https://www.sunat.gob.pe/legislacion/oficios/2017/informe-oficios/i050-2017-7T0000.pdf"
+  ],
+  "tourist_tax_note": "No overnight tourist tax was found in Lima, Cusco or anywhere else in Peru as of November 2026. Searches of national and Cusco press found no municipal lodging levy in force or planned. (Not confirmed on a municipal page.)",
+  "health_notes": "Altitude is the main health issue for most visitors: Cusco sits at about 3,400 m (11,150 ft), Puno and Lake Titicaca higher still, and the State Department and CDC both warn about altitude sickness. Take it easy for the first 48 hours, drink water, go light on alcohol, consider sleeping in the Sacred Valley (lower) first, and talk to a doctor before the trip about acetazolamide; descend if symptoms get worse. CDC recommends yellow fever vaccine for travellers aged 9 months and over going below 2,300 m east of the Andes, including the Amazon around Puerto Maldonado and Iquitos, but not for Lima, Cusco city, the Inca Trail or Machu Picchu; Peru itself does not require proof. Malaria tablets are advised for the Amazon lowlands below 2,500 m but not for Lima, Cusco or Machu Picchu. Hepatitis A is recommended and typhoid worth considering. Do not drink tap water. Dengue and, in the north and Amazon, leptospirosis are reported; use repellent. Lima has serious smog. Medical care is adequate in Lima's private clinics, which want payment up front; elsewhere it is limited and rescue in the mountains can take hours or days, so carry insurance with medical evacuation. Avoid ayahuasca, kambo and 'healers'. Counterfeit medicine is common: buy from established pharmacies.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.per.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution (crime, unrest, kidnapping and terrorism), published 3 September 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. Level 4 Do Not Travel areas: the Colombia-Peru border area in Loreto; the VRAEM valley (Apurímac, Ene and Mantaro rivers, including Vilcabamba); and the cities of Abancay, Ayacucho, Huancavelica and Huancayo. The advisory states that Cusco city, the Sacred Valley, the Inca Trail and Machu Picchu are outside these areas. It warns of petty and violent crime even in daylight, rare express kidnappings, criminal roadblocks outside Lima, and frequent demonstrations that close roads, trains and airports without warning.",
+  "lgbtq_note": "Same-sex relations are legal, but Peru does not allow or recognise same-sex marriage (State Department). Lima's Miraflores and Barranco have an open scene and Lima holds a large Pride march each June; smaller towns are conservative, so public affection draws attention.",
+  "earthquake_note": "Peru is an active earthquake zone. Learn the 'zona segura' signs in your building; Peru's national emergency centre (COEN) and the Geophysical Institute post alerts. Rainy-season landslides (December to March) cut roads and the Machu Picchu railway; in August 2026 unusual rains forced the Inca Trail to close for about three weeks.",
+  "sim": "Many US plans roam in Peru at a daily fee; check yours. A prepaid Claro, Movistar, Entel or Bitel SIM needs your passport and is cheap; an eSIM that names Peru works for short trips. Coverage is poor on parts of the Inca Trail and in the Amazon. (Background knowledge.)",
+  "driving_side": "right",
+  "student_cards": "Peru's student rates at Machu Picchu are for students from Andean Community countries (Peru, Bolivia, Colombia, Ecuador) only, so a US student pays the full foreign price there. Cusco's Boleto Turístico has a foreign-student price for ages 18-25 with a valid student card or ISIC. Many Lima museums give a student rate with ID. A Peruvian university student card (carné universitario) gives half fare on Lima's Metropolitano and many city buses.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/peru",
+    "https://andina.pe/agencia/noticia-iras-a-machu-picchu-2026-ten-cuenta-estas-medidas-para-una-optima-visita-1056293.aspx",
+    "http://cosituccusco.pe/tarifario/",
+    "https://elbuho.pe/?p=417666"
+  ],
+  "verification": "knowledge"
+}

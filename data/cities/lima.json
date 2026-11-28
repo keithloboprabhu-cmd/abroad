@@ -1,0 +1,605 @@
+{
+  "id": "lima",
+  "name": "Lima",
+  "country_code": "PE",
+  "region": "Latin America",
+  "lat": -12.0464,
+  "lng": -77.0428,
+  "timezone": "America/Lima",
+  "currency": "PEN",
+  "languages": [
+    "Spanish"
+  ],
+  "tagline": "Peru's sprawling Pacific capital: Latin America's best food city, cliff-top parks, adobe pyramids and a colonial core.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Pontificia Universidad Católica del Perú (PUCP)",
+      "Universidad del Pacífico",
+      "Universidad de Lima",
+      "Universidad Peruana de Ciencias Aplicadas (UPC)"
+    ],
+    "note": "The main base for semesters in Peru, often paired with a Cusco or Amazon field trip. Most students live in Miraflores, San Isidro, Barranco or near PUCP in San Miguel."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "LIM",
+        "name": "Jorge Chávez International Airport (new terminal, Callao)",
+        "km_to_center": 11
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "No central bus station: each company has its own terminal. Cruz del Sur and Oltursa leave from Javier Prado Este and Paseo de la República (La Victoria/San Isidro side); many northbound buses use the Gran Terminal Terrestre Plaza Norte in Independencia, which AeroDirecto links to the airport."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "LIM",
+      "mode": "bus",
+      "route": "Airport Express Lima (official airport shuttle), boarding at its module on floor 1 of the terminal",
+      "to": "Miraflores: Larcomar/Marriott, Tourist Information Center (Larco and San Martín), Parque Kennedy, Hotel Boulevard (Pardo and Jorge Chávez)",
+      "minutes": 60,
+      "price": 20,
+      "currency": "PEN",
+      "notes": "S/ 20 for one passenger, S/ 15 each for two or more; book online for either direction. The easiest safe option into Miraflores. The airport page does not give hours or frequency; travel time is about an hour and much longer at rush hour (background knowledge).",
+      "verification": "verified",
+      "source": "https://www.lima-airport.com/pasajeros/transporte/buses"
+    },
+    {
+      "from_iata": "LIM",
+      "mode": "bus",
+      "route": "AeroDirecto public airport buses (ATU), boarding on floor 2; Sur route via La Marina, Javier Prado and San Felipe to Galería Brasil (Jesús María)",
+      "to": "Pueblo Libre, San Isidro (Javier Prado) and Jesús María; other routes to Lima Norte, Plaza Norte bus terminal, Ventanilla and the city centre (Quilca)",
+      "minutes": null,
+      "price": 5,
+      "currency": "PEN",
+      "notes": "Cheapest option. Fares when the service began in June 2025: S/ 5 on the long routes (Norte, Sur, Ventanilla), S/ 2 for the Centro and Quilca stops; fares may differ on Sundays and holidays. Six routes were running in 2026 (3.5 million trips January to September). It connects with the Metropolitano and the corridor buses but does not reach Miraflores directly. Check current fares with ATU.",
+      "verification": "verified",
+      "sources": [
+        "https://andina.pe/agencia/noticia-aerodirecto-conoce-ruta-mas-barata-y-mas-cara-para-llegar-al-nuevo-aeropuerto-1032087.aspx",
+        "https://elperuano.pe/noticia/304840-aerodirecto-supera-los-35-mllns-de-viajes-en-2026-y-terminal-norte-se-acerca-al-millon-de-usuarios",
+        "https://www.lima-airport.com/pasajeros/transporte/buses"
+      ]
+    },
+    {
+      "from_iata": "LIM",
+      "mode": "taxi",
+      "route": "Authorized airport taxi, booked at the counters in the arrivals halls (taxi modules on floor 3)",
+      "to": "Any district, door to door",
+      "minutes": null,
+      "price": null,
+      "currency": "PEN",
+      "notes": "Staff take you to the driver in a dedicated parking area. The airport page lists phone numbers but no fares; quotes vary by district and company, so ask the price before you pay. Do not accept rides from people approaching you in the hall. App rides (Uber, Cabify, DiDi) also work from the airport. The State Department warns of window-smash robberies in traffic on the airport roads: keep bags in the trunk and phones out of sight.",
+      "verification": "verified",
+      "sources": [
+        "https://www.lima-airport.com/pasajeros/transporte/taxi",
+        "https://cadataapi.state.gov/api/CountryTravelInformation"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 2,
+    "transit_summary": "Lima is huge and traffic is notorious. The Metropolitano bus rapid transit line runs north-south from Lima Norte through the historic centre and along the Vía Expresa to Barranco and Chorrillos, the most useful route for visitors. Corridor buses (Azul, Rojo, Morado) and private combis fill the gaps. Metro Line 1 (elevated) and the first stretch of Line 2 (underground, far east) serve outer districts. Within Miraflores and Barranco you can walk the cliff-top malecón; most students use app rides at night.",
+    "tickets": [
+      {
+        "name": "Metropolitano single (trunk line)",
+        "price": 3.2,
+        "currency": "PEN",
+        "notes": "S/ 3.20 on the trunk line; S/ 3.50 integrated fare when you start on a feeder bus, valid for connections within two hours (from 30 May 2026). A January 2026 RPP report gave S/ 3.50 as the regular fare, so expect some confusion. You need a rechargeable Metropolitano or Lima Pass card; no cash on board. Half fare only with a Peruvian student card.",
+        "verification": "verified",
+        "sources": [
+          "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+          "https://elperuano.pe/noticia/286786-atu-conoce-las-tarifas-integradas-y-trasbordos-para-ahorrar-en-el-metropolitano-y-los-corredores",
+          "https://rpp.pe/lima/actualidad/metropolitano-activa-servicio-playero-usuarios-podran-llegar-a-agua-dulce-por-s-350-desde-cualquier-estacion-noticia-1670046"
+        ]
+      },
+      {
+        "name": "Corridor bus short trip ('Aquisito nomás' promotional fare)",
+        "price": 1,
+        "currency": "PEN",
+        "notes": "S/ 1 or S/ 1.50 depending on distance for short trips on the Azul, Rojo and Morado corridors (Azul runs along Avenida Arequipa between the centre and Miraflores). One payment covers transfers within the same corridor for two hours.",
+        "verification": "verified",
+        "source": "https://elperuano.pe/noticia/286786-atu-conoce-las-tarifas-integradas-y-trasbordos-para-ahorrar-en-el-metropolitano-y-los-corredores"
+      },
+      {
+        "name": "Metro Line 2, first stretch (Ate to Santa Anita)",
+        "price": 0,
+        "currency": "PEN",
+        "notes": "Still in trial operation ('marcha blanca') in July 2026: no fare is charged, but you need a Tarjeta Interoperable de Transporte (TIT) to pass the gates. Five stations in the far east of the city; useful only if you live or study out there.",
+        "verification": "verified",
+        "source": "https://elperuano.pe/noticia/300272-linea-2-del-metro-de-lima-y-callao-movilizo-a-41-millones-de-pasajeros-en-primera-etapa"
+      }
+    ],
+    "passes": [
+      "Metropolitano card or Lima Pass card, rechargeable; needed for the Metropolitano and its integrated fares, and accepted on the corridors",
+      "Peruvian university student card (carné universitario) for half fares; foreign student IDs are not accepted"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Uber",
+      "Cabify",
+      "DiDi",
+      "inDrive",
+      "Moovit",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "Cabify",
+      "DiDi",
+      "inDrive"
+    ],
+    "bikes_scooters": "Miraflores, San Isidro and Barranco have bike lanes, and the cliff-top malecón path is popular for cycling and running; bike rental shops operate near Parque Kennedy. Traffic elsewhere is dangerous for cyclists.",
+    "night_transport": "The Metropolitano and corridor buses stop running late in the evening (no night network); AeroDirecto's Terminal Norte route runs 24 hours. After dark use Uber, Cabify, DiDi or a phoned taxi rather than hailing one, as the State Department advises."
+  },
+  "neighborhoods": [
+    {
+      "name": "Miraflores",
+      "vibe": "Cliff-top parks, ocean views, cafes, most hostels and the Airport Express stops",
+      "stay_here_if": "It is your first visit and you want safe, walkable and central to everything"
+    },
+    {
+      "name": "Barranco",
+      "vibe": "Bohemian old seaside district: colonial mansions, street art, galleries, the best bars",
+      "stay_here_if": "You want nightlife and character within walking distance of Miraflores"
+    },
+    {
+      "name": "San Isidro",
+      "vibe": "Business district with the El Olivar olive grove, quieter streets and good restaurants",
+      "stay_here_if": "You study nearby or want calm and safe"
+    },
+    {
+      "name": "Centro Histórico (Cercado de Lima)",
+      "vibe": "UNESCO-listed colonial centre, churches, balconies, cheap eats and Chinatown",
+      "stay_here_if": "You are focused on history and budget, and you will take rides home at night"
+    },
+    {
+      "name": "Pueblo Libre and Magdalena",
+      "vibe": "Residential, local markets, Museo Larco, closer to PUCP",
+      "stay_here_if": "You are on a semester near PUCP and want lower rents and local life"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Plaza Mayor and the historic centre",
+      "category": "landmark",
+      "why": "UNESCO-listed core with the Cathedral, Government Palace, carved wooden balconies and the changing of the guard",
+      "price_note": "Free to walk; the Cathedral and churches charge a few soles. Free walking tours start nearby.",
+      "booking": "none",
+      "student_tip": "Go in daylight and combine with lunch in Barrio Chino (Chinatown) two blocks away"
+    },
+    {
+      "name": "Convento de San Francisco and catacombs",
+      "category": "history",
+      "why": "Baroque monastery with a famous library and bone-lined catacombs under the church",
+      "price_note": "Paid, guided entry only (tours in English and Spanish); no photos inside.",
+      "booking": "none"
+    },
+    {
+      "name": "Museo Larco",
+      "category": "museum",
+      "why": "Pre-Columbian gold, textiles and ceramics in an 18th-century mansion with gardens, including the famous erotic pottery gallery",
+      "price_note": "S/ 50 general; S/ 25 for students (and ages 9-17). Open daily 9am-7pm, shorter hours on some holidays.",
+      "booking": "none",
+      "student_tip": "Bring a student ID to pay half; the garden cafe is pricey, eat in Pueblo Libre instead",
+      "verification": "verified",
+      "source": "https://www.museolarco.org/en/"
+    },
+    {
+      "name": "Huaca Pucllana",
+      "category": "history",
+      "why": "A 1,500-year-old adobe pyramid in the middle of Miraflores, visited with a site guide",
+      "price_note": "Modest entry fee, guided visits only; closed one day a week. The terrace restaurant is upmarket.",
+      "booking": "none"
+    },
+    {
+      "name": "Malecón de Miraflores and Parque del Amor",
+      "category": "viewpoint",
+      "why": "Six kilometres of cliff-top parks over the Pacific, with paragliders, surfers below and sunsets",
+      "price_note": "Free; tandem paragliding is paid",
+      "booking": "none",
+      "student_tip": "Walk or bike from Parque del Amor south to Barranco for sunset"
+    },
+    {
+      "name": "Barranco",
+      "category": "neighborhood",
+      "why": "Puente de los Suspiros, street murals, the MATE (Mario Testino) and MAC museums, and bars in old mansions",
+      "price_note": "Free to wander; museums charge entry",
+      "booking": "none"
+    },
+    {
+      "name": "Museo de Arte de Lima (MALI)",
+      "category": "museum",
+      "why": "Peru's main art museum, from ancient textiles to modern painting, in a 19th-century palace in Parque de la Exposición",
+      "price_note": "Paid, with reduced prices for students; check the museum's free-entry days.",
+      "booking": "none"
+    },
+    {
+      "name": "Circuito Mágico del Agua",
+      "category": "experience",
+      "why": "Park of illuminated fountains with an evening light and laser show in Parque de la Reserva",
+      "price_note": "Small entry fee, tickets sold online by the city parks service (SERPAR) and at the gate; open evenings, closed some weekdays.",
+      "booking": "none",
+      "student_tip": "Arrive for the first evening show and take an app ride back"
+    },
+    {
+      "name": "Lugar de la Memoria (LUM)",
+      "category": "museum",
+      "why": "Moving museum on the 1980-2000 internal conflict, in a striking building on the Miraflores cliffs",
+      "price_note": "Free entry; closed Mondays.",
+      "booking": "none"
+    },
+    {
+      "name": "Mercado No. 1 de Surquillo",
+      "category": "food",
+      "why": "Chefs' market for Amazon fruit, ceviche counters and cheap lunch, just across Avenida Angamos from Miraflores",
+      "price_note": "Free to browse; ceviche plates cost a fraction of Miraflores restaurant prices",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset walk along the Miraflores and Barranco malecón",
+    "Changing of the guard at the Government Palace, Plaza Mayor (around noon)",
+    "Free walking tours of the historic centre (tip-based)",
+    "Lugar de la Memoria, free museum on the Miraflores cliffs",
+    "Bosque El Olivar, a centuries-old olive grove in San Isidro",
+    "Menú lunch: soup, main and drink at a neighbourhood restaurant"
+  ],
+  "student_discounts": [
+    "Museo Larco: half price for students",
+    "MALI and most private museums give a student rate with ID",
+    "Half fares on the Metropolitano and buses require a Peruvian university card, so ask your host university for one"
+  ],
+  "hidden_gems": [
+    "Muelle de Pescadores in Chorrillos: fishermen's pier with very fresh, cheap ceviche at lunchtime",
+    "Huaca Huallamarca, a small adobe pyramid hidden among San Isidro apartment blocks",
+    "Casa de Aliaga, a colonial mansion owned by the same family since the 1530s, next to Plaza Mayor",
+    "Pantanos de Villa wetlands for birdwatching in the southern suburbs",
+    "Barrio Chino (Calle Capón) for chifa, Peru's Chinese-Peruvian cooking",
+    "Parque Kennedy in Miraflores and its resident cats"
+  ],
+  "day_trips": [
+    {
+      "name": "Pachacamac",
+      "minutes": 60,
+      "mode": "car, app ride or tour (south along the Panamericana)",
+      "why": "Huge pre-Inca and Inca sanctuary of adobe temples on the desert coast, with a site museum"
+    },
+    {
+      "name": "Palomino Islands",
+      "minutes": 45,
+      "mode": "taxi to Callao, then a boat tour",
+      "why": "Swim with sea lions off Callao (wetsuits provided); calmer seas in summer"
+    },
+    {
+      "name": "Paracas and the Ballestas Islands",
+      "minutes": 240,
+      "mode": "bus (Cruz del Sur, Oltursa) or tour",
+      "why": "Boat trip to the 'poor man's Galápagos' (sea lions, penguins, boobies) and the Paracas desert reserve; best as an overnight"
+    },
+    {
+      "name": "Caral",
+      "minutes": 210,
+      "mode": "tour or car north via the Panamericana",
+      "why": "Pyramids of the Americas' oldest known city, about 5,000 years old (UNESCO)"
+    },
+    {
+      "name": "Lunahuaná",
+      "minutes": 180,
+      "mode": "car, colectivo or tour south then inland",
+      "why": "River valley for whitewater rafting, pisco bodegas and sunshine during Lima's grey winter"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "cusco",
+    "quito",
+    "bogota",
+    "medellin",
+    "santiago"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Ceviche (lunch only: locals never eat it at night)",
+      "Lomo saltado (stir-fried beef with fries and rice)",
+      "Ají de gallina (creamy chili chicken)",
+      "Causa limeña (layered potato terrine)",
+      "Anticuchos (grilled beef-heart skewers) from street carts",
+      "Pisco sour and chilcano",
+      "Chifa (Chinese-Peruvian food)",
+      "Picarones (pumpkin and sweet-potato doughnuts)"
+    ],
+    "cheap_eats": [
+      "Menú del día lunch at neighbourhood restaurants (soup, main and drink)",
+      "Cevicherías in Mercado de Surquillo and at the Chorrillos fishermen's pier",
+      "Barrio Chino chifas",
+      "Sanguchería sandwiches (pan con chicharrón for breakfast)",
+      "Anticucho and picarones carts in the evening"
+    ],
+    "coffee": [
+      "Tostaduría Bisetti (Barranco roaster)",
+      "Specialty cafes around Parque Kennedy and in Barranco"
+    ],
+    "markets": [
+      "Mercado No. 1 de Surquillo",
+      "Mercado Central and Barrio Chino (historic centre)",
+      "Mercado de Magdalena",
+      "Inka Market and the craft markets on Avenida Petit Thouars (souvenirs)"
+    ],
+    "typical_prices": {
+      "coffee": 9,
+      "beer": 12,
+      "cheap_meal": 15,
+      "sit_down_meal": 60,
+      "currency": "PEN",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Barranco",
+        "vibe": "The heart of Lima nightlife: bars in old mansions, live music, the pedestrian Bulevar Sánchez Carrión"
+      },
+      {
+        "name": "Miraflores",
+        "vibe": "Around Parque Kennedy and Calle de las Pizzas: pubs, karaoke, hostel crowds"
+      },
+      {
+        "name": "San Isidro",
+        "vibe": "Cocktail bars and pisco bars, smarter and pricier"
+      },
+      {
+        "name": "Centro Histórico",
+        "vibe": "Old-school bars and early evening drinks; leave by app ride"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Juanito de Barranco",
+        "type": "historic bar",
+        "note": "Decades-old neighbourhood bodega on Barranco's main square known for ham sandwiches and pisco; cash only"
+      },
+      {
+        "name": "La Noche de Barranco",
+        "type": "bar and live music venue",
+        "note": "Long-running bar and cultural space in an old house at the end of the Barranco bar strip, with regular live bands"
+      },
+      {
+        "name": "Ayahuasca Restobar",
+        "type": "cocktail bar",
+        "note": "Pisco cocktails in the lounges of a restored 19th-century Barranco mansion (named after the plant; no connection to ceremonies)"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Dinner from about 8pm; bars fill from 10-11pm and clubs run to around 3am or later on Fridays and Saturdays.",
+    "dress_code_note": "Casual in Barranco bars; clubs in Miraflores and San Isidro expect smart-casual and may refuse sandals or sportswear.",
+    "student_nights": "Hostels in Miraflores and Barranco run pub crawls, and bars along the Barranco strip push 2-for-1 drink deals early in the evening, mostly Thursday to Saturday. Agree prices before you order and never leave a drink unattended."
+  },
+  "cannabis": {
+    "status": "illegal; possession of a small amount for immediate personal use is not punished",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in streets, parks and on beaches is banned by Lima's district ordinances and fined, and police enforce it along the Miraflores and Barranco malecón. National 'ley seca' rules ban alcohol sales for about two days around elections.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Lima's founding anniversary (18 January)",
+      "Summer beach season on the Costa Verde"
+    ],
+    "Feb": [
+      "Carnival weekends (water fights in some districts)"
+    ],
+    "Mar": [
+      "Semana Santa processions in the historic centre (March or April)"
+    ],
+    "Jun": [
+      "Lima Pride march (late June or early July)",
+      "Día del Campesino and Inti Raymi trips to Cusco (24 June)"
+    ],
+    "Jul": [
+      "Fiestas Patrias, Peru's independence days (28-29 July), with a military parade"
+    ],
+    "Aug": [
+      "Santa Rosa de Lima, the city's patron saint (30 August, public holiday)"
+    ],
+    "Oct": [
+      "Señor de los Milagros: huge purple-robed processions through the centre on several days in October",
+      "Día de la Canción Criolla, Creole music night (31 October)"
+    ],
+    "Dec": [
+      "Christmas and New Year on the beaches and in Miraflores parks"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr"
+    ],
+    "shoulder": [
+      "May",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jun-Sep",
+        "why": "Lima's winter: mild (about 15-19°C) but under a grey, damp sea fog ('garúa') for weeks, with little sun. Fine for museums and food, not for the beach."
+      }
+    ],
+    "weather_summary": "Desert coast with almost no rain: warm, sunny summers (December-April) and cool, overcast winters (June-September)."
+  },
+  "costs": {
+    "hostel_bed": [
+      35,
+      80
+    ],
+    "budget_hotel": [
+      120,
+      250
+    ],
+    "mid_hotel": [
+      250,
+      450
+    ],
+    "daily_budget": 160,
+    "currency": "PEN",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Lima as of this research. Hotel prices are subject to Peru's 18% IGV sales tax, but non-resident foreign tourists are exempt on lodging and hotel meals for up to 60 days per entry if they show their passport and their entry record (TAM); ask for the rate without IGV at check-in.",
+      "verification": "knowledge",
+      "source": "https://www.sunat.gob.pe/legislacion/oficios/2017/informe-oficios/i050-2017-7T0000.pdf"
+    }
+  },
+  "safety": {
+    "overall": "Manageable with care. Phone snatching, pickpocketing and robbery are common, even in daylight, and the State Department rates Peru Level 2. Miraflores, San Isidro and Barranco are the safest areas for visitors; use app rides after dark everywhere.",
+    "pickpocket_hotspots": [
+      "Jirón de la Unión and the streets around Plaza Mayor",
+      "Mercado Central and Barrio Chino",
+      "Metropolitano buses and stations at rush hour",
+      "Parque Kennedy and Larcomar area in Miraflores (phones on cafe tables)",
+      "Traffic on the airport roads (window-smash thefts from cars)"
+    ],
+    "scams": [
+      "Unlicensed taxis at the airport or hailed on the street; express kidnappings to ATMs have happened",
+      "Fake soles and US dollar notes given as change, especially large bills",
+      "Card skimming when a card is taken out of sight",
+      "Drinks spiked with scopolamine or other drugs in bars, sometimes via new 'friends' or dating-app dates",
+      "Romance and financial scams on dating apps"
+    ],
+    "areas_caution_night": [
+      "The historic centre away from Plaza Mayor and Plaza San Martín after dark",
+      "Beaches and the Costa Verde below the cliffs at night"
+    ],
+    "emergency": "105 (police); tourist police 0800-22221",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards in Miraflores restaurants, supermarkets and malls (sometimes with a surcharge); cash for markets, menú lunches, combis and street food. Withdraw inside banks or malls.",
+    "tap_water": "Not safe to drink; use bottled or filtered water.",
+    "plug": "Type A/C, 220V",
+    "sim_esim": "Prepaid Claro, Movistar, Entel or Bitel SIMs from their stores with your passport; eSIMs work too.",
+    "closures": "Many museums close on Mondays (Museo Larco opens daily). Banks and offices close for national holidays on 28-29 July and 30 August. Ceviche restaurants usually close by late afternoon.",
+    "lgbtq": "Barranco and Miraflores are relaxed and there is a gay bar scene; same-sex marriage is not recognised in Peru and public affection draws stares in conservative areas.",
+    "accessibility": "Pavements in Miraflores and San Isidro are reasonable, the historic centre less so. Metropolitano stations have ramps but crowds are heavy; app rides are the practical option for wheelchair users."
+  },
+  "etiquette": [
+    "Lunch (1-3pm) is the main meal; ceviche is a lunchtime dish",
+    "Greet with 'buenos días' or 'buenas tardes' when you enter a shop or taxi",
+    "Ask for the bill ('la cuenta, por favor'); it will not come until you do",
+    "Keep your phone out of sight on the street and do not use it at car windows",
+    "Expect social plans to start late; arriving 15-30 minutes after the time is normal at parties"
+  ],
+  "rules_and_fines_2026": [
+    "Keep your passport and electronic entry record (TAM): you need them to leave Peru and to get the IGV-free hotel rate",
+    "The Metropolitano takes only its rechargeable cards (no cash on board), and Line 2 needs a TIT card even while rides are free",
+    "Street and beach drinking is fined by Lima's districts",
+    "Do not take coca leaves, coca tea or coca sweets back to the US: coca is a controlled substance there",
+    "Overstaying your permitted days is fined when you leave"
+  ],
+  "whats_new_2026": [
+    "The new Jorge Chávez airport terminal, open since June 2025, is reached by the Airport Express Lima shuttle (S/ 15-20 to Miraflores) and the AeroDirecto public buses, which carried 3.5 million trips in January-September 2026",
+    "Metropolitano integrated fare of S/ 3.50 covering feeder buses plus the trunk line for two hours, from 30 May 2026",
+    "Metro Line 2's first stretch is still running free in trial mode; the next sections were over 90% built in mid-2026 with no confirmed opening date",
+    "The Metropolitano ran a weekend 'Playero' beach service to Agua Dulce in summer 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "food",
+      "history",
+      "museums",
+      "coast",
+      "nightlife"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jan",
+      "Feb",
+      "Jul",
+      "Dec"
+    ],
+    "notes": "Gateway to Peru: most international flights land here and continue to Cusco. Two or three days is enough for food and museums. Boost December-April (sunny), late July (Fiestas Patrias) and October (Señor de los Milagros); winter is grey but not a reason to skip."
+  },
+  "sources": [
+    {
+      "label": "Lima Airport: buses (Airport Express Lima fares, AeroDirecto)",
+      "url": "https://www.lima-airport.com/pasajeros/transporte/buses",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Lima Airport: authorized taxis",
+      "url": "https://www.lima-airport.com/pasajeros/transporte/taxi",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Andina: AeroDirecto routes and fares (June 2025)",
+      "url": "https://andina.pe/agencia/noticia-aerodirecto-conoce-ruta-mas-barata-y-mas-cara-para-llegar-al-nuevo-aeropuerto-1032087.aspx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Peruano: AeroDirecto passes 3.5 million trips in 2026",
+      "url": "https://elperuano.pe/noticia/304840-aerodirecto-supera-los-35-mllns-de-viajes-en-2026-y-terminal-norte-se-acerca-al-millon-de-usuarios",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Líbero: Metropolitano S/ 3.20 trunk and S/ 3.50 integrated fare from 30 May 2026",
+      "url": "https://libero.pe/tiempoextra/2026/05/30/metropolitano-anuncia-pasaje-unico-30-de-mayo-cual-es-tarifa-integrada-rutas-paraderos-1877280",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Peruano: ATU integrated fares and corridor promotional fares (January 2026)",
+      "url": "https://elperuano.pe/noticia/286786-atu-conoce-las-tarifas-integradas-y-trasbordos-para-ahorrar-en-el-metropolitano-y-los-corredores",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "RPP: Metropolitano Playero summer service and fare",
+      "url": "https://rpp.pe/lima/actualidad/metropolitano-activa-servicio-playero-usuarios-podran-llegar-a-agua-dulce-por-s-350-desde-cualquier-estacion-noticia-1670046",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Peruano: Metro Line 2 first stage still in free trial (July 2026)",
+      "url": "https://elperuano.pe/noticia/300272-linea-2-del-metro-de-lima-y-callao-movilizo-a-41-millones-de-pasajeros-en-primera-etapa",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Museo Larco: tickets and hours",
+      "url": "https://www.museolarco.org/en/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "SUNAT: IGV exemption on lodging for non-domiciled foreigners (Informe 050-2017)",
+      "url": "https://www.sunat.gob.pe/legislacion/oficios/2017/informe-oficios/i050-2017-7T0000.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department: Peru country information (safety, crime, airport road)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: no municipal overnight tax found in Lima, but absence not confirmed on a municipal page",
+      "Airport taxi fares to Miraflores and the centre (no official fare list found)",
+      "Airport Express Lima hours and frequency, and the airport-to-Miraflores travel time (about an hour is background knowledge)",
+      "AeroDirecto fares in 2026 (S/ 5 and S/ 2 are from the June 2025 launch)",
+      "Metropolitano single fare (S/ 3.20 per Líbero, S/ 3.50 per RPP) and card price",
+      "Prices and closing days for San Francisco, Huaca Pucllana, MALI and the Circuito Mágico del Agua; LUM free entry",
+      "Street-drinking fines and ley seca rules",
+      "Coffee shop list",
+      "Venue list",
+      "Event dates for 2027"
+    ]
+  }
+}

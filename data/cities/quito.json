@@ -1,0 +1,613 @@
+{
+  "id": "quito",
+  "name": "Quito",
+  "country_code": "EC",
+  "region": "Latin America",
+  "lat": -0.1807,
+  "lng": -78.4678,
+  "timezone": "America/Guayaquil",
+  "currency": "USD",
+  "languages": [
+    "Spanish",
+    "Kichwa"
+  ],
+  "tagline": "Ecuador's Andean capital at 2,850 m: a vast colonial old town, volcano views, the equator next door and flights to the Galápagos.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universidad San Francisco de Quito (USFQ, Cumbayá), which also runs the Galápagos Institute for the Arts and Sciences",
+      "Pontificia Universidad Católica del Ecuador (PUCE)",
+      "Universidad Andina Simón Bolívar",
+      "Spanish schools and US program centres"
+    ],
+    "note": "Ecuador's main study-abroad base, popular for Spanish immersion, environmental and Andean studies, and Galápagos field semesters. Prices are in US dollars."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "UIO",
+        "name": "Mariscal Sucre International Airport (Tababela)",
+        "km_to_center": 18
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "Quitumbe terminal in the far south (buses to the south, the coast and Baños; Metro station Quitumbe) and Carcelén terminal in the north (Otavalo, Ibarra, Mindo and Colombia)."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "UIO",
+      "mode": "bus",
+      "route": "Airport bus cooperatives (Reina del Quinche, Puembo, Yaruquí and others): Aeropuerto-Río Coca route, now extended to the El Labrador multimodal station; other routes to Quitumbe and Carcelén",
+      "to": "El Labrador station (Metro, Trolebús and Ecovía) or Río Coca Ecovía station, then Metro to the old town",
+      "minutes": null,
+      "price": 2.45,
+      "currency": "USD",
+      "notes": "Expreso (February 2026) cites a USD 2.45 fare; buses run roughly every 20-25 minutes, Monday-Friday 4:45am-10pm, Saturday 5am-11pm, Sunday and holidays 6am-8pm per El Comercio, but passengers report few buses after 7pm, especially at weekends. The old direct Aeroservicios bus (USD 8) ended in 2024. Allow about an hour to the north of the city in normal traffic (background knowledge), more to the old town.",
+      "verification": "verified",
+      "sources": [
+        "https://www.expreso.ec/quito/pasajeros-piden-mejoras-en-rutas-al-aeropuerto-mariscal-sucre-de-quito-274603.html",
+        "https://www.elcomercio.com/actualidad/quito/metro-quito-suma-conexion-directa-hacia-aeropuerto/"
+      ]
+    },
+    {
+      "from_iata": "UIO",
+      "mode": "taxi",
+      "route": "Airport taxi rank or an app ride (Uber, DiDi, Cabify)",
+      "to": "La Floresta, La Mariscal or the old town",
+      "minutes": 45,
+      "price": null,
+      "currency": "USD",
+      "notes": "The airport is out in the Tumbaco valley, about 18 km from the city in a straight line and much further by road. Passengers quoted in Expreso (February 2026) paid USD 20-25 to the city; no official fixed fare was found. Late arrivals should prebook a ride through their hostel: the State Department reports armed robberies of travellers on arrival at Quito airport. Travel time is about 45 minutes with no traffic (background knowledge) and often over an hour.",
+      "verification": "verified",
+      "sources": [
+        "https://www.expreso.ec/quito/pasajeros-piden-mejoras-en-rutas-al-aeropuerto-mariscal-sucre-de-quito-274603.html",
+        "https://cadataapi.state.gov/api/CountryTravelInformation"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Quito is long and thin, squeezed between volcano and valley. Metro Line 1 (opened 2023) runs underground for about 30 minutes through 15 stations from Quitumbe in the south to El Labrador in the north, stopping at San Francisco in the old town and La Carolina in the business district. The Trolebús and Ecovía bus rapid transit lines and city buses cover the rest. The old town and La Floresta-La Mariscal are walkable, but hills and altitude slow you down.",
+    "tickets": [
+      {
+        "name": "Metro de Quito single",
+        "price": 0.45,
+        "currency": "USD",
+        "notes": "USD 0.45 general; USD 0.22 for ages 5-17 and over-65s. Pay with a Tarjeta Ciudad, a QR code from the app or authorised platforms, or a paper ticket from the station office; bank cards can top up but are not tapped at the gates. Hours: Monday-Friday 5:30am-11pm, Saturday 7am-11pm, Sunday and holidays 7am-10pm.",
+        "verification": "verified",
+        "source": "https://www.expreso.ec/quito/guia-metro-quito-tarifas-estaciones-horarios-recargar-tarjeta-ciudad-2026-284362.html"
+      },
+      {
+        "name": "City bus single",
+        "price": 0.35,
+        "currency": "USD",
+        "notes": "USD 0.35 since 2021, kept through 31 December 2026 with a city subsidy. The city council approved a rise to USD 0.40 from January 2027, conditional on operators meeting service and card-payment requirements. The Trolebús and Ecovía have been folded into the same Tarjeta Ciudad payment system since April 2026.",
+        "verification": "verified",
+        "sources": [
+          "https://www.expreso.ec/quito/alza-pasaje-quito-cuanto-costara-subiria-tarifa-290537.html",
+          "https://www.expreso.ec/quito/14-votos-favor-concejo-aprueba-alza-pasaje-quito-295059.html"
+        ]
+      }
+    ],
+    "passes": [
+      "Tarjeta Ciudad: one card for the Metro, Trolebús and Ecovía; the first card is free with a minimum top-up and a Cuenta Ciudad account (top up at stations, ATMs in stations, online or in the Metro app)",
+      "No tourist day pass"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Metro de Quito",
+      "Uber",
+      "DiDi",
+      "Cabify",
+      "inDrive",
+      "Moovit"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "Cabify",
+      "inDrive"
+    ],
+    "bikes_scooters": "BiciQuito public bikes run in the north-central districts, and on Sundays the 'Ciclopaseo' closes a long north-south route to cars. Altitude and hills make cycling hard work.",
+    "night_transport": "The Metro closes at 11pm (10pm on Sundays) and buses thin out after about 9-10pm. Use Uber, DiDi, Cabify or a registered yellow taxi with a meter; do not hail cabs on the street at night, as the State Department advises."
+  },
+  "neighborhoods": [
+    {
+      "name": "Centro Histórico (old town)",
+      "vibe": "UNESCO-listed colonial core of churches, plazas and the Metro's San Francisco station",
+      "stay_here_if": "You want sightseeing on foot; streets empty out early, so plan rides at night"
+    },
+    {
+      "name": "La Floresta",
+      "vibe": "Leafy, artsy residential area with cafes, an arthouse cinema and small bars",
+      "stay_here_if": "You want a calmer, local base close to the universities and nightlife"
+    },
+    {
+      "name": "La Mariscal",
+      "vibe": "The old backpacker district around Plaza Foch: cheapest hostels, bars and tour agencies, but declining and rougher at night",
+      "stay_here_if": "Budget is everything and you use rides after dark"
+    },
+    {
+      "name": "La Carolina / González Suárez",
+      "vibe": "Modern north: parks, malls, high-rise hotels and the Metro",
+      "stay_here_if": "You want safe, modern and easy transport"
+    },
+    {
+      "name": "Guápulo",
+      "vibe": "Steep colonial village tucked below González Suárez, with views and bohemian cafes",
+      "stay_here_if": "You want quiet character and do not mind stairs"
+    },
+    {
+      "name": "Cumbayá",
+      "vibe": "Valley suburb, warmer and lower, around USFQ with restaurants and bars",
+      "stay_here_if": "You study at USFQ"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Centro Histórico and Plaza Grande",
+      "category": "landmark",
+      "why": "One of the largest and best-preserved colonial centres in the Americas, with the Presidential Palace, the cathedral and dozens of churches",
+      "price_note": "Free to walk; churches and museums charge a few dollars each.",
+      "booking": "none",
+      "student_tip": "Go in the daytime, ride the Metro to San Francisco station and finish with a canelazo in La Ronda before dark"
+    },
+    {
+      "name": "Iglesia de la Compañía de Jesús",
+      "category": "landmark",
+      "why": "Jesuit church with an interior covered in gold leaf, Quito's baroque showpiece",
+      "price_note": "Paid entry for foreigners; no photos inside.",
+      "booking": "none"
+    },
+    {
+      "name": "Basílica del Voto Nacional",
+      "category": "viewpoint",
+      "why": "Neo-Gothic basilica with Ecuadorian animals as gargoyles; climb ladders into the towers for the city view",
+      "price_note": "Small fee for the tower climb.",
+      "booking": "none",
+      "student_tip": "Not for anyone afraid of heights: the last section is an open ladder"
+    },
+    {
+      "name": "Iglesia y Convento de San Francisco",
+      "category": "history",
+      "why": "The oldest large church in the Americas, on a vast cobbled plaza above the Metro station",
+      "price_note": "Church free at service times; the convent museum charges entry.",
+      "booking": "none"
+    },
+    {
+      "name": "TelefériQo",
+      "category": "viewpoint",
+      "why": "Cable car up the side of Pichincha volcano to about 4,000 m for views over the city and volcanoes, and the start of the Rucu Pichincha hike",
+      "price_note": "Paid round trip; reduced prices for children.",
+      "booking": "none",
+      "student_tip": "Go early on a clear morning and only after a couple of days in Quito; the hike to Rucu Pichincha (about 4,700 m) is serious"
+    },
+    {
+      "name": "Ciudad Mitad del Mundo and the Intiñan museum",
+      "category": "unique",
+      "why": "The equator monument north of the city, and the small private museum nearby with egg-balancing and water-swirl demonstrations",
+      "price_note": "Both charge entry; reduced prices for children.",
+      "booking": "none",
+      "student_tip": "Take the Metro to El Labrador and a bus north rather than a tour"
+    },
+    {
+      "name": "Capilla del Hombre and Casa Museo Guayasamín",
+      "category": "museum",
+      "why": "Oswaldo Guayasamín's monumental paintings on Latin American history, and his house, above the Bellavista hills",
+      "price_note": "Paid entry; student discount with ID.",
+      "booking": "none"
+    },
+    {
+      "name": "El Panecillo",
+      "category": "viewpoint",
+      "why": "Hill crowned by an aluminium Virgin with views over the old town",
+      "price_note": "Free to visit; small fee to go inside the statue.",
+      "booking": "none",
+      "student_tip": "Take a taxi up and down rather than walking the stairs from the old town"
+    },
+    {
+      "name": "Calle La Ronda",
+      "category": "neighborhood",
+      "why": "Restored colonial lane of craft shops, canelazo stands and music, liveliest on Thursday to Saturday evenings",
+      "price_note": "Free; a cup of canelazo costs a couple of dollars",
+      "booking": "none"
+    },
+    {
+      "name": "Galápagos Islands (by air from Quito)",
+      "category": "outdoors",
+      "why": "Giant tortoises, sea lions, marine iguanas and some of the world's best snorkelling, about two hours by plane from Quito via Guayaquil",
+      "price_note": "USD 200 national park entry for foreign adults (USD 50 for foreign students enrolled at an Ecuadorian institution), paid in cash on arrival, plus the USD 20 Transit Control Card bought online or at Quito airport before the flight; flights and boats are the big costs.",
+      "booking": "required",
+      "student_tip": "Base yourself on Santa Cruz or San Cristóbal and do day trips; land-based trips cost far less than cruises. Ask your Ecuadorian university for proof of enrolment to get the student park rate.",
+      "verification": "verified",
+      "sources": [
+        "https://www.chubb.com/ec-es/personas-y-familias/ideas/requisitos-viajar-galapagos.html",
+        "https://www.primicias.ec/sociedad/viajes-galapagos-tarjeta-control-transito-registro-ecuador-97309/"
+      ]
+    }
+  ],
+  "free_and_cheap": [
+    "Walking the old town's plazas and church exteriors",
+    "Parque La Carolina and Parque Metropolitano Guangüiltagua (huge eucalyptus park with volcano views)",
+    "Sunday Ciclopaseo bike route",
+    "Itchimbía park viewpoint and its glass Crystal Palace",
+    "Almuerzo set lunches for a few dollars",
+    "Canelazo in La Ronda"
+  ],
+  "student_discounts": [
+    "Galápagos park entry USD 50 for foreign students enrolled at an Ecuadorian institution",
+    "Student rates at Guayasamín's Capilla del Hombre and many museums with ID",
+    "Reduced Metro and bus fares apply only to children and seniors, not students"
+  ],
+  "hidden_gems": [
+    "Guápulo's colonial church and the steep lanes below González Suárez",
+    "Museo Casa del Alabado, pre-Columbian art in a colonial house",
+    "Hervidos and canelazo in the bars around La Ronda",
+    "Mercado Central for locro de papa and fresh juices",
+    "Cumbayá's old train line path (Chaquiñán) for walking and cycling",
+    "Itchimbía hill at sunset"
+  ],
+  "day_trips": [
+    {
+      "name": "Mitad del Mundo",
+      "minutes": 60,
+      "mode": "Metro to El Labrador, then bus north",
+      "why": "Equator monument and museums"
+    },
+    {
+      "name": "Otavalo",
+      "minutes": 120,
+      "mode": "bus from Carcelén terminal",
+      "why": "Indigenous craft and food market, biggest on Saturdays, plus crater lakes nearby"
+    },
+    {
+      "name": "Cotopaxi National Park",
+      "minutes": 120,
+      "mode": "tour or bus south plus taxi",
+      "why": "Hiking and biking below one of the world's highest active volcanoes"
+    },
+    {
+      "name": "Mindo",
+      "minutes": 120,
+      "mode": "bus from the Ofelia terminal or tour",
+      "why": "Cloud forest with birds, butterflies, waterfalls and chocolate tours"
+    },
+    {
+      "name": "Papallacta",
+      "minutes": 90,
+      "mode": "bus east or tour",
+      "why": "Thermal pools at about 3,300 m in the páramo"
+    },
+    {
+      "name": "Quilotoa Lagoon",
+      "minutes": 210,
+      "mode": "bus via Latacunga or tour",
+      "why": "Turquoise crater lake; better as an overnight hiking loop"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "lima",
+    "cusco",
+    "bogota",
+    "medellin",
+    "cartagena"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Locro de papa (potato and cheese soup with avocado)",
+      "Hornado (slow-roast pork) with llapingachos (potato patties)",
+      "Fanesca, the Holy Week grain-and-salt-cod soup (Lent only)",
+      "Encebollado (fish and yuca soup), the hangover cure",
+      "Empanadas de viento with sugar",
+      "Canelazo (hot cinnamon and naranjilla drink, with or without aguardiente)",
+      "Colada morada and guaguas de pan around 2 November",
+      "Ecuadorian chocolate"
+    ],
+    "cheap_eats": [
+      "Almuerzo set lunch (soup, main, juice) at small restaurants",
+      "Mercado Central and Mercado Santa Clara food stalls",
+      "Empanadas and humitas from bakeries",
+      "Hornado stands"
+    ],
+    "coffee": [
+      "Specialty cafes in La Floresta and the old town serving Ecuadorian beans from Loja and Pichincha"
+    ],
+    "markets": [
+      "Mercado Central (old town)",
+      "Mercado Santa Clara",
+      "Mercado Iñaquito (north)",
+      "Otavalo market (day trip)"
+    ],
+    "typical_prices": {
+      "coffee": 2.5,
+      "beer": 3,
+      "cheap_meal": 4,
+      "sit_down_meal": 15,
+      "currency": "USD",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "La Floresta",
+        "vibe": "Small bars, craft beer and clubs, popular with university students"
+      },
+      {
+        "name": "Centro Histórico (La Ronda, San Blas)",
+        "vibe": "Canelazo, live music and rooftops, mostly early evening to about 11pm"
+      },
+      {
+        "name": "La Mariscal (Plaza Foch, Calama, Reina Victoria)",
+        "vibe": "The former party zone: some clubs still open on Calama and Reina Victoria, but many venues closed and insecurity is a problem"
+      },
+      {
+        "name": "Cumbayá",
+        "vibe": "Bars and restaurants around USFQ in the valley"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Bandido Brewing",
+        "type": "craft brewery and taproom",
+        "note": "Quito craft-beer pioneer opened by Americans in 2012-2013 in a former chapel in La Tola, on the edge of the old town"
+      },
+      {
+        "name": "Hervidos El Tropical",
+        "type": "traditional bar",
+        "note": "Family hervido and canelazo bar near La Ronda, running since 1948; reported open Thursday to Saturday evenings"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Bars from about 7pm; clubs fill after 11pm and close around 2-3am at weekends. The old town winds down by about 11pm.",
+    "dress_code_note": "Casual; bring a jacket because nights at 2,850 m are cold.",
+    "student_nights": "University crowds go out Thursday to Saturday in La Floresta and Cumbayá. Some La Mariscal clubs charge as little as USD 3 entry including a drink, but the area has thinned out; go in a group and take an app ride door to door."
+  },
+  "cannabis": {
+    "status": "illegal to sell or buy; personal use not a crime in principle, but no legal amount you can safely carry",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in public spaces is banned and enforced: in 2025 Quito's municipal control agency removed more than 7,500 people for drinking in public, 40% of them in La Mariscal, and seized 5,600 litres of alcohol. Alcohol sales are banned around elections.",
+    "verification": "verified",
+    "source": "https://www.extra.ec/noticia/ecuador/ocaso-mariscal-quito-apaga-vida-nocturna-barrio-131580.html"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Carnival (foam and water fights; national holiday, often in February or March)"
+    ],
+    "Mar": [
+      "Semana Santa: the Jesús del Gran Poder procession through the old town on Good Friday (March or April), fanesca season"
+    ],
+    "Jun": [
+      "Inti Raymi solstice celebrations in Indigenous towns north of Quito (Cayambe, Otavalo)"
+    ],
+    "Aug": [
+      "10 August national holiday (first cry of independence, 1809)"
+    ],
+    "Nov": [
+      "Día de los Difuntos (2 November): colada morada and guaguas de pan"
+    ],
+    "Dec": [
+      "Fiestas de Quito, the city's founding week, with street parties and chivas party buses (up to 6 December)",
+      "Año Viejo: burning of effigies at midnight on 31 December"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Dec",
+      "Jan",
+      "May",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Mar-Apr",
+        "why": "Wettest months: heavy afternoon storms, cloud hiding the volcanoes and slippery hiking trails."
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Dry and sunny but windy; Ecuadorian and foreign holidaymakers fill the Galápagos and Cotopaxi."
+      }
+    ],
+    "weather_summary": "Spring-like all year at 2,850 m: days around 18-22°C, cold nights, strong sun, a drier June-September season and afternoon rain the rest of the year."
+  },
+  "costs": {
+    "hostel_bed": [
+      10,
+      20
+    ],
+    "budget_hotel": [
+      30,
+      60
+    ],
+    "mid_hotel": [
+      60,
+      120
+    ],
+    "daily_budget": 40,
+    "currency": "USD",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Quito as of this research. Registered hotels and restaurants add 15% IVA (VAT) and usually a 10% service charge; the IVA on tourism services drops to 8% on national holiday weekends by decree.",
+      "verification": "knowledge",
+      "source": "https://www.elcomercio.com/actualidad/negocios/reduccion-del-iva-al-8-servicios-turisticos-feriado-noviembre-2026/"
+    }
+  },
+  "safety": {
+    "overall": "Use more care than in Lima or Cusco. Ecuador is at State Department Level 2, with violent crime concentrated on the coast, but Quito has frequent theft and armed robbery. Daytime sightseeing in the old town and life in La Floresta, La Carolina and Cumbayá are fine with normal precautions; take app rides at night.",
+    "pickpocket_hotspots": [
+      "Trolebús and Ecovía buses at rush hour",
+      "Old town plazas and the streets around Mercado Central",
+      "La Mariscal around Plaza Foch at night",
+      "Quitumbe and Carcelén bus terminals and intercity buses",
+      "Arrivals at Quito airport (armed robberies of travellers reported)"
+    ],
+    "scams": [
+      "Street taxis used for express kidnappings to ATMs; use apps or call a taxi",
+      "Drinks or snacks drugged with scopolamine, sometimes by new 'friends' or dating-app dates",
+      "Distraction thefts: a spilled substance on your clothes and a 'helpful' stranger",
+      "Fake police asking to see your money or passport",
+      "Bags stolen from overhead racks or under seats on long-distance buses"
+    ],
+    "areas_caution_night": [
+      "La Mariscal around Plaza Foch: drug dealing and robberies of street drinkers reported in 2025",
+      "The old town after about 10pm, away from La Ronda and the main plazas",
+      "The stairs and paths up El Panecillo"
+    ],
+    "emergency": "911",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "US dollars in small bills; cards in malls, supermarkets and mid-range restaurants. Buses, markets and small shops are cash only, and many refuse USD 50 and 100 notes.",
+    "tap_water": "Quito's municipal water is treated, but most visitors drink bottled or filtered water; elsewhere in Ecuador do not drink the tap water.",
+    "plug": "Type A/B, 120V",
+    "sim_esim": "Claro or Movistar prepaid SIMs with your passport, or an eSIM.",
+    "closures": "Many museums close on Mondays. National holidays (Carnival, Holy Week, 10 August, early November, Christmas) shut offices and fill buses. Protests and strikes can close roads into the city.",
+    "lgbtq": "Legal protections and same-sex marriage; Quito has a visible scene and a Pride march. Public affection draws attention outside the north and La Floresta.",
+    "accessibility": "Metro stations have lifts; the hilly old town has steep, uneven cobbles. Altitude adds to fatigue."
+  },
+  "etiquette": [
+    "Greet with 'buenos días' or 'buenas tardes' before asking anything",
+    "Lunch (almuerzo) around 1pm is the main meal",
+    "Ask before photographing Indigenous people, especially in markets",
+    "Carry small bills: paying a USD 0.35 bus fare with a USD 20 note is a problem",
+    "Dress a little smarter than at the beach; locals rarely wear shorts in the city"
+  ],
+  "rules_and_fines_2026": [
+    "Public drinking is banned and policed, especially in La Mariscal",
+    "Galápagos: carry the Transit Control Card and cash for the USD 200 park fee; fresh fruit, seeds and animal products are banned on the islands",
+    "Coming from Peru, Colombia, Brazil or Bolivia after more than 10 days there: bring a yellow fever certificate",
+    "Carry a copy of your passport photo page and entry stamp at all times",
+    "La Mariscal bars and clubs that do not meet the new land-use plan must close or move by 31 December 2026"
+  ],
+  "whats_new_2026": [
+    "Tarjeta Ciudad integrated card for the Metro, Trolebús and Ecovía since 1 April 2026",
+    "Airport bus route extended to the El Labrador Metro station",
+    "Bus fare held at USD 0.35 through 2026; a rise to USD 0.40 is approved from January 2027 on conditions",
+    "La Mariscal urban plan (February 2026) gives non-compliant bars, clubs and liquor stores until 31 December 2026 to close or relocate",
+    "IVA cut to 8% on tourism services over 2026 holiday weekends, most recently 31 October-3 November",
+    "Online Galápagos Transit Control Card since May 2025"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "history",
+      "unesco",
+      "mountains",
+      "hiking",
+      "nature"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Good base for day trips to Otavalo, Cotopaxi, Mindo and the equator, and the starting point for the Galápagos (fly via Guayaquil; plan four or more days). Allow a day to adjust to the altitude. Penalise March-April rain; boost June-September and Fiestas de Quito in early December."
+  },
+  "health_notes": "Quito is at about 2,850 m (9,400 ft): expect breathlessness and headaches for a day or two, drink water and go easy on alcohol. Day trips go higher (TelefériQo about 4,000 m, Cotopaxi and Quilotoa above 3,800 m). CDC does not recommend yellow fever vaccine or malaria tablets for Quito or the Galápagos, but does for parts of the Amazon. The equatorial sun at altitude burns fast.",
+  "sources": [
+    {
+      "label": "Expreso: Quito airport routes and fares (February 2026)",
+      "url": "https://www.expreso.ec/quito/pasajeros-piden-mejoras-en-rutas-al-aeropuerto-mariscal-sucre-de-quito-274603.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Comercio: airport bus extended to El Labrador Metro station",
+      "url": "https://www.elcomercio.com/actualidad/quito/metro-quito-suma-conexion-directa-hacia-aeropuerto/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Expreso: Metro de Quito guide 2026 (fares, hours, Tarjeta Ciudad)",
+      "url": "https://www.expreso.ec/quito/guia-metro-quito-tarifas-estaciones-horarios-recargar-tarjeta-ciudad-2026-284362.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Expreso: bus fare USD 0.35 through 2026, proposed rise",
+      "url": "https://www.expreso.ec/quito/alza-pasaje-quito-cuanto-costara-subiria-tarifa-290537.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Expreso: council approves USD 0.40 fare from January 2027",
+      "url": "https://www.expreso.ec/quito/14-votos-favor-concejo-aprueba-alza-pasaje-quito-295059.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Chubb Ecuador: Galápagos entry fee and Transit Control Card",
+      "url": "https://www.chubb.com/ec-es/personas-y-familias/ideas/requisitos-viajar-galapagos.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Primicias: online Galápagos Transit Control Card (May 2025)",
+      "url": "https://www.primicias.ec/sociedad/viajes-galapagos-tarjeta-control-transito-registro-ecuador-97309/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Extra: decline and insecurity in La Mariscal; public-drinking enforcement (June 2025)",
+      "url": "https://www.extra.ec/noticia/ecuador/ocaso-mariscal-quito-apaga-vida-nocturna-barrio-131580.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Primicias: La Mariscal venues must comply by 31 December 2026",
+      "url": "https://www.primicias.ec/quito/mariscal-bares-discotecas-licoreria-recuperacion-drogas-poligono-administrador-leandro-buratovich-120078/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Extra: old town nightlife revival and security (January 2026)",
+      "url": "https://www.extra.ec/noticia/quito/centro-historico-quito-nuevas-propuestas-revitalizan-vida-nocturna-144881.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Expreso: Bandido Brewing in La Tola (August 2024)",
+      "url": "https://www.expreso.ec/quito/ryan-hood-bandido-brewing-sueno-cervecero-corazon-209175.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Expreso: traditional canelazo bars, including Hervidos El Tropical (December 2025)",
+      "url": "https://www.expreso.ec/quito/donde-tomar-el-mejor-canelazo-en-quito-tres-lugares-que-mantienen-viva-la-tradicion-266436.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Comercio: IVA cut to 8% for the November 2026 holiday (Decree 526)",
+      "url": "https://www.elcomercio.com/actualidad/negocios/reduccion-del-iva-al-8-servicios-turisticos-feriado-noviembre-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department: Ecuador country information",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wikipedia: Mariscal Sucre International Airport (distance from Quito)",
+      "url": "https://en.wikipedia.org/wiki/Mariscal_Sucre_International_Airport",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: none found, but absence not confirmed on a municipal page; Quito's 'tasa de turismo' appears to be charged to registered businesses, not per guest",
+      "Airport bus fare by route (USD 2.45 is the one fare Expreso cites) and the taxi fare (USD 20-25 from passenger quotes; no official fare)",
+      "Airport-to-city travel times (background knowledge)",
+      "Trolebús and Ecovía fares in 2026",
+      "Prices for La Compañía, the Basílica towers, TelefériQo, Mitad del Mundo, Intiñan and the Guayasamín museums",
+      "Whether the La Mariscal closures by 31 December 2026 go ahead",
+      "Coffee shop list",
+      "Venue list",
+      "Event dates for 2027"
+    ]
+  }
+}

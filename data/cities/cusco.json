@@ -1,0 +1,631 @@
+{
+  "id": "cusco",
+  "name": "Cusco",
+  "country_code": "PE",
+  "region": "Latin America",
+  "lat": -13.5319,
+  "lng": -71.9675,
+  "timezone": "America/Lima",
+  "currency": "PEN",
+  "languages": [
+    "Spanish",
+    "Quechua"
+  ],
+  "tagline": "The old Inca capital at 3,400 m: colonial churches on Inca walls, the Sacred Valley next door and the gateway to Machu Picchu.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Universidad Nacional de San Antonio Abad del Cusco (UNSAAC)",
+      "Spanish-language schools and US program field centres (anthropology, public health, Andean studies)"
+    ],
+    "note": "Few full semesters, but a stop on almost every Peru program and a base for summer field schools and Spanish immersion. Lima-based students usually come for a long weekend plus Machu Picchu."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "CUZ",
+        "name": "Alejandro Velasco Astete International Airport",
+        "km_to_center": 5
+      }
+    ],
+    "main_rail_stations": [
+      "Wanchaq (PeruRail to Puno and Lake Titicaca)",
+      "San Pedro and Poroy (trains toward Ollantaytambo and Machu Picchu; most Machu Picchu trains actually leave from Ollantaytambo, 90 minutes away by road)"
+    ],
+    "intercity_bus": "Terminal Terrestre on Avenida Velasco Astete, near the airport, for buses to Lima, Arequipa, Puno and La Paz; colectivos to the Sacred Valley leave from streets near Avenida Grau and Pavitos."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "CUZ",
+      "mode": "taxi",
+      "route": "Street taxi outside the terminal gate (agree the price first) or a prepaid taxi from the counters inside",
+      "to": "Plaza de Armas and the historic centre",
+      "minutes": 20,
+      "price": 20,
+      "currency": "PEN",
+      "notes": "Taxis have no meters. A 2026 travel guide puts a negotiated street fare at about S/ 15-25 and prepaid counter taxis inside the terminal at about S/ 40-60 for two people; no official fare list was found. Trip time is 10-20 minutes. Uber and other apps also pick up at the airport. Do not accept offers from touts inside the arrivals hall. The airport is about 5 km from the Plaza de Armas.",
+      "verification": "estimate",
+      "source": "https://www.thetraveler.org/cusco-airport-to-city-center-best-transfer-options-guide/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The historic centre, San Blas and San Pedro market are walkable, but steep and at high altitude, so go slowly at first. Private city buses and combis run along the main avenues for a flat fare; taxis are cheap but unmetered. Colectivos (shared vans) and buses serve the Sacred Valley; trains run to Machu Picchu.",
+    "tickets": [
+      {
+        "name": "City bus single (urban route)",
+        "price": 1.2,
+        "currency": "PEN",
+        "notes": "General fare rose from S/ 1.00 to S/ 1.20 in March 2026 after fuel price rises; the university fare went from S/ 0.50 to S/ 0.70, and some companies charge more than S/ 1.20. Pay cash to the conductor; fares were disputed with protests and strikes in spring 2026.",
+        "verification": "verified",
+        "sources": [
+          "https://elbuho.pe/?p=417666",
+          "https://larepublica.pe/sociedad/2026/04/29/estudiantes-de-la-unsaac-toman-campus-universitario-siguen-protestas-por-alza-de-pasajes-en-cusco-1220465"
+        ]
+      }
+    ],
+    "passes": [
+      "Boleto Turístico del Cusco (BTC): one ticket for 16 sites in three circuits; integral S/ 130 for 10 days, S/ 70 for foreign students with a student card or ISIC; partial circuits S/ 70",
+      "No transit pass: buses are pay-per-ride in cash"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Uber",
+      "DiDi",
+      "inDrive",
+      "PeruRail",
+      "Inca Rail",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "inDrive"
+    ],
+    "bikes_scooters": "No bike share; the centre is steep, cobbled and at altitude. Mountain-bike tours in the Sacred Valley and to Moray and Maras are popular.",
+    "night_transport": "City buses wind down in the evening. Use an app ride or a taxi called by your hostel or the bar, rather than hailing one outside a club late at night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Centro Histórico (around the Plaza de Armas)",
+      "vibe": "Inca walls, churches, restaurants and the main bars",
+      "stay_here_if": "It is a short visit and you want everything on foot"
+    },
+    {
+      "name": "San Blas",
+      "vibe": "Steep artisans' quarter with whitewashed houses, cafes and views",
+      "stay_here_if": "You want charm and quieter nights (and do not mind stairs)"
+    },
+    {
+      "name": "San Pedro / San Cristóbal",
+      "vibe": "Around the central market and the station; cheaper and more local",
+      "stay_here_if": "You are on a tight budget and want hostels near the market"
+    },
+    {
+      "name": "Calle Plateros and Procuradores",
+      "vibe": "Backpacker strip next to the Plaza: hostels, bars, travel agencies",
+      "stay_here_if": "You want the party hostels and pub crawls"
+    },
+    {
+      "name": "Sacred Valley (Urubamba, Ollantaytambo, Pisac)",
+      "vibe": "Lower (about 2,800-2,900 m), greener valley towns closer to the Machu Picchu trains",
+      "stay_here_if": "You want to acclimatise lower and start early for Machu Picchu"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Machu Picchu",
+      "category": "history",
+      "why": "The Inca citadel in the cloud forest, one of the world's great sights",
+      "price_note": "Entry is by route and timed slot. Foreign adults paid about S/ 163 in total on the standard routes from 1 May 2026 (S/ 152 citadel ticket plus the S/ 11 conservation fee of the Machu Picchu Historic Sanctuary); the mountain routes (Huayna Picchu, Montaña Machu Picchu, Gran Caverna) cost more. The sanctuary fee is waived from 14 November to 31 December 2026. Student prices apply only to students from Andean Community countries, so US students pay the full foreign price. Daily cap: 4,500 visitors, rising to 5,600 on high-season dates (1 January, 2-5 April, 19 June-2 November, 30-31 December in 2026). Three circuits with ten routes; some routes run only in high season. The bus from Aguas Calientes up to the site is about US$12 each way for foreigners (paid separately).",
+      "booking": "required",
+      "student_tip": "Buy only on the Ministry of Culture's site, tuboleto.cultura.pe (the sanctuary fee is now sold there too), with your passport details; book weeks or months ahead for June to October. About 1,000 tickets a day are sold in person at the cultural centre in Machu Picchu Pueblo (Aguas Calientes), since May 2026 up to three days ahead, but they sell out in peak season. Bags must be under 40x35x20 cm; no food, walking poles, tripods, selfie sticks or drones.",
+      "verification": "verified",
+      "sources": [
+        "https://elperuano.pe/noticia/282176-machu-picchu-ministerio-de-cultura-fija-aforo-maximo-de-5600-visitantes-diarios-para-2026",
+        "https://andina.pe/agencia/noticia-iras-a-machu-picchu-2026-ten-cuenta-estas-medidas-para-una-optima-visita-1056293.aspx",
+        "https://andina.pe/agencia/noticia-machu-picchu-venderan-boletos-presenciales-hasta-tres-dias-anticipacion-1074117.aspx",
+        "https://www.primicias.ec/internacional/machu-picchu-entradas-precios-turistas-peru-mayo2026-115604/",
+        "https://elperuano.pe/noticia/301047-unifican-unifican-proceso-de-compra-de-boletos-para-ingreso-a-machu-picchu-y-garantizar-su-conservacion",
+        "https://gestion.pe/economia/machu-picchu-turistas-ingresaran-gratis-hasta-fin-de-ano-y-estos-seran-los-precios-en-2027-noticia/",
+        "https://www.machupicchu.gob.pe/normas-de-conducta/",
+        "https://www.machupicchu.gob.pe/boletos-de-ingreso-online/",
+        "https://www.perurail.com/how-to-plan-your-trip-to-machu-picchu-independently/"
+      ]
+    },
+    {
+      "name": "Inca Trail (Camino Inca) to Machu Picchu",
+      "category": "outdoors",
+      "why": "The classic four-day trek from km 82 over Dead Woman's Pass to the Sun Gate",
+      "price_note": "Permits are sold only to licensed tour operators, who package them with guide, porters and camping; the number of permits per day is capped (Andina reports about 500 people a day on the trail, porters and guides included) and they sell out months ahead for May to September. The trail closes every February for maintenance (31 January to 1 March in 2026) and closed again from 18 August to early September 2026 after unusual rains and landslides. Shorter one- and two-day versions start nearer the site.",
+      "booking": "required",
+      "student_tip": "Book through a licensed operator six months ahead for the dry season, and spend two or three days in Cusco first to acclimatise",
+      "verification": "verified",
+      "sources": [
+        "https://andina.pe/ingles/noticia-inca-trail-to-machu-picchu-will-close-to-visitors-on-jan-31-for-maintenance-1060273.aspx",
+        "https://andina.pe/ingles/noticia-peru-machu-picchu-inca-trail-reopens-with-more-than-400-tourists-guides-porters-1090695.aspx",
+        "https://www.teletica.com/amp/internacional/reanudan-visitas-al-camino-inca-de-machu-picchu-tras-cierre_416804"
+      ]
+    },
+    {
+      "name": "Sacsayhuamán",
+      "category": "history",
+      "why": "Zigzag Inca walls of giant fitted stones on the hill above town, and the Inti Raymi stage",
+      "price_note": "Included in the Boleto Turístico (integral S/ 130, foreign students S/ 70, or the S/ 70 partial Circuit I ticket valid 5 days, which also covers Q'enqo, Puka Pukara and Tambomachay).",
+      "booking": "none",
+      "student_tip": "Walk up from San Blas early, then take a taxi to Tambomachay and walk back down past the other sites",
+      "verification": "verified",
+      "source": "http://cosituccusco.pe/tarifario/"
+    },
+    {
+      "name": "Qorikancha and Santo Domingo",
+      "category": "history",
+      "why": "The Incas' Temple of the Sun, with perfect stonework inside a Dominican convent",
+      "price_note": "The convent and temple charge their own entry (not in the Boleto Turístico); the Qorikancha site museum below the gardens is in the Boleto.",
+      "booking": "none"
+    },
+    {
+      "name": "Plaza de Armas and the Cathedral",
+      "category": "landmark",
+      "why": "The Inca ceremonial square turned colonial plaza, with the Cathedral and La Compañía church",
+      "price_note": "Plaza free; the Cathedral charges entry (a combined religious-circuit ticket covers several churches).",
+      "booking": "none"
+    },
+    {
+      "name": "Sacred Valley: Pisac and Ollantaytambo",
+      "category": "history",
+      "why": "Inca terraces and fortresses above valley towns, plus Pisac's craft market",
+      "price_note": "Pisac, Ollantaytambo, Chinchero and Moray are in the Boleto Turístico Circuit III (partial ticket S/ 70 for two days).",
+      "booking": "none",
+      "student_tip": "Do it by colectivo rather than a tour: cheaper and you set the pace",
+      "verification": "verified",
+      "source": "http://cosituccusco.pe/tarifario/"
+    },
+    {
+      "name": "Moray and the Maras salt pans",
+      "category": "unique",
+      "why": "Concentric Inca farming terraces and thousands of terraced salt pools on a hillside",
+      "price_note": "Moray is in the Boleto Turístico; the Maras salt pans charge their own community entry fee.",
+      "booking": "none"
+    },
+    {
+      "name": "Rainbow Mountain (Vinicunca)",
+      "category": "outdoors",
+      "why": "Striped mineral mountain at about 5,000 m, reached by a steep hike",
+      "price_note": "Day tours leave Cusco around 4am; a local community entry fee is paid on site.",
+      "booking": "recommended",
+      "student_tip": "Only after several days at altitude; turn back if you get a bad headache or dizziness"
+    },
+    {
+      "name": "San Pedro Market",
+      "category": "food",
+      "why": "Cusco's central market for juice stalls, soups, fresh cheese, bread and cheap set lunches",
+      "price_note": "Free to browse; very cheap food. Watch your bag.",
+      "booking": "none"
+    },
+    {
+      "name": "San Blas",
+      "category": "neighborhood",
+      "why": "Artisans' barrio with the 12-angled stone on Hatunrumiyoc on the way up and views over the rooftops",
+      "price_note": "Free",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "The 12-angled stone on Calle Hatunrumiyoc and Inca walls along Loreto street",
+    "Sunset from the San Cristóbal church viewpoint or the Cristo Blanco statue",
+    "Lunch menú at San Pedro Market",
+    "Free walking tours from the Plaza de Armas (tip-based)",
+    "Sunday morning in Plaza de Armas, with parades and flag ceremonies",
+    "Colectivo to the Sacred Valley instead of a tour"
+  ],
+  "student_discounts": [
+    "Boleto Turístico integral for foreign students: S/ 70 instead of S/ 130 (ages 18-25 with a valid student card or ISIC)",
+    "Machu Picchu student and youth prices apply only to students from Andean Community countries; US students pay the foreign price",
+    "Some museums and churches give a student rate with ID"
+  ],
+  "hidden_gems": [
+    "Tipón, Inca water-channel gardens south of the city (Boleto Turístico Circuit II)",
+    "Pikillaqta, a pre-Inca Wari city near Tipón",
+    "Museo de Arte Precolombino, small and excellent",
+    "Humantay Lake, a turquoise glacier lake on a day hike",
+    "Chinchero's Sunday market and weaving cooperatives",
+    "Huchuy Qosqo, a two-day hike to Inca ruins above the Sacred Valley"
+  ],
+  "day_trips": [
+    {
+      "name": "Machu Picchu",
+      "minutes": 210,
+      "mode": "taxi or van to Ollantaytambo, then PeruRail or Inca Rail to Aguas Calientes, then a 25-30 minute bus",
+      "why": "Doable as a very long day, but most people stay a night in Aguas Calientes"
+    },
+    {
+      "name": "Pisac",
+      "minutes": 60,
+      "mode": "colectivo or bus",
+      "why": "Inca terraces above the town and its craft market"
+    },
+    {
+      "name": "Ollantaytambo",
+      "minutes": 90,
+      "mode": "colectivo or taxi",
+      "why": "Living Inca town with a temple fortress; the main departure point for Machu Picchu trains"
+    },
+    {
+      "name": "Moray and Maras",
+      "minutes": 75,
+      "mode": "tour, taxi or colectivo plus taxi",
+      "why": "Circular Inca terraces and hillside salt pans"
+    },
+    {
+      "name": "Rainbow Mountain (Vinicunca)",
+      "minutes": 180,
+      "mode": "tour van",
+      "why": "Striped mountain hike at about 5,000 m"
+    },
+    {
+      "name": "Humantay Lake",
+      "minutes": 150,
+      "mode": "tour van",
+      "why": "Turquoise glacier lake below Salkantay, a steep morning hike"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "lima",
+    "bogota",
+    "santiago",
+    "quito",
+    "medellin"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Cuy al horno (roast guinea pig), a festive Andean dish",
+      "Alpaca steak",
+      "Chiri uchu, the Corpus Christi cold platter",
+      "Rocoto relleno (stuffed hot pepper)",
+      "Quinoa soup and chicharrón",
+      "Mate de coca or muña tea for the altitude",
+      "Chicha morada (purple-corn drink)",
+      "Pisco sour"
+    ],
+    "cheap_eats": [
+      "Menú del día at San Pedro Market and around San Pedro station",
+      "Fresh fruit juices at the San Pedro juice stalls",
+      "Pollerías (rotisserie chicken)",
+      "Bakeries for chuta bread from Oropesa"
+    ],
+    "coffee": [
+      "Specialty cafes in San Blas and around Calle Plateros serving beans from Peru's Quillabamba and Cusco valleys"
+    ],
+    "markets": [
+      "San Pedro Market",
+      "Wanchaq market",
+      "Pisac craft market (Sacred Valley)",
+      "Chinchero Sunday market"
+    ],
+    "typical_prices": {
+      "coffee": 8,
+      "beer": 10,
+      "cheap_meal": 12,
+      "sit_down_meal": 50,
+      "currency": "PEN",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Plaza de Armas and Calle Plateros",
+        "vibe": "Clubs and pubs around the square, packed with backpackers and locals"
+      },
+      {
+        "name": "Calle Procuradores",
+        "vibe": "Narrow 'gringo alley' of bars, happy hours and hostel crowds"
+      },
+      {
+        "name": "San Blas",
+        "vibe": "Smaller bars and live music, more relaxed"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Paddy's Irish Bar",
+        "type": "pub",
+        "note": "Long-running Irish pub on the corner of the Plaza de Armas that bills itself as the world's highest Irish-owned pub"
+      },
+      {
+        "name": "Mama Africa",
+        "type": "club",
+        "note": "Long-established dance club near the Plaza de Armas, a backpacker staple"
+      },
+      {
+        "name": "Ukukus",
+        "type": "live music bar",
+        "note": "Bar on Calle Plateros running for about three decades, with live rock, reggae, salsa and Andean bands"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display.",
+    "typical_hours": "Happy hours from early evening; clubs fill after 11pm and close around 3am or later.",
+    "dress_code_note": "Casual everywhere; hiking gear is normal. Bring a warm layer: nights are near freezing in the dry season.",
+    "student_nights": "Promoters on the Plaza hand out free-entry and free-drink cards every night, and hostels run pub crawls. Alcohol hits much harder at 3,400 m, so pace yourself, and watch your drink: the State Department reports drugged drinks and sexual assaults in tourist areas."
+  },
+  "cannabis": {
+    "status": "illegal; possession of a small amount for immediate personal use is not punished",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in streets and squares is banned and fined by the municipality, and alcohol is prohibited at Machu Picchu and other archaeological sites. Ley seca bans alcohol sales around elections.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Peak of the rainy season; Machu Picchu high-season cap applies on 1 January"
+    ],
+    "Feb": [
+      "Inca Trail closed for maintenance all month",
+      "Carnival water and foam fights"
+    ],
+    "Mar": [
+      "Señor de los Temblores procession on Holy Monday (March or April)"
+    ],
+    "May": [
+      "Qoyllur Rit'i pilgrimage to the Sinakara glacier (May or June)"
+    ],
+    "Jun": [
+      "Corpus Christi processions (May or June)",
+      "Inti Raymi, the Inca sun festival, at Qorikancha, the Plaza de Armas and Sacsayhuamán (24 June)",
+      "Whole month of street parades and parties for Cusco's festivities"
+    ],
+    "Jul": [
+      "Virgen del Carmen festival in Paucartambo (around 16 July)",
+      "Fiestas Patrias (28-29 July)"
+    ],
+    "Dec": [
+      "Santurantikuy Christmas market in the Plaza de Armas (24 December)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec-Mar",
+        "why": "Rainy season: afternoon storms, muddy trails and landslides that can cut the Machu Picchu railway and roads; fewer crowds and green hills."
+      },
+      {
+        "month": "Feb",
+        "why": "The Inca Trail is closed all month for maintenance."
+      },
+      {
+        "month": "Jun-Aug",
+        "why": "Peak season and Inti Raymi: Machu Picchu and Inca Trail permits sell out, prices rise, nights drop below freezing."
+      }
+    ],
+    "weather_summary": "Highland climate at 3,400 m: dry, sunny days and frosty nights from May to September; mild, wet summers from December to March."
+  },
+  "costs": {
+    "hostel_bed": [
+      30,
+      70
+    ],
+    "budget_hotel": [
+      100,
+      220
+    ],
+    "mid_hotel": [
+      220,
+      450
+    ],
+    "daily_budget": 140,
+    "currency": "PEN",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Cusco as of this research. Hotels add Peru's 18% IGV sales tax, but non-resident foreign tourists are exempt on lodging and hotel meals for up to 60 days per entry if they show their passport and entry record (TAM); ask for the rate without IGV.",
+      "verification": "knowledge",
+      "source": "https://www.sunat.gob.pe/legislacion/oficios/2017/informe-oficios/i050-2017-7T0000.pdf"
+    }
+  },
+  "safety": {
+    "overall": "Generally safe for visitors, with pickpocketing, bag theft and drink spiking the main risks; the bigger dangers are altitude and adventure-tour accidents. The State Department confirms Cusco, the Sacred Valley, the Inca Trail and Machu Picchu are outside Peru's Do Not Travel areas.",
+    "pickpocket_hotspots": [
+      "San Pedro Market",
+      "Plaza de Armas and Calle Plateros at night",
+      "Overnight buses and the Terminal Terrestre",
+      "Train stations and colectivo stops",
+      "Festival crowds (Inti Raymi, Corpus Christi)"
+    ],
+    "scams": [
+      "Unlicensed tour agencies selling fake or overpriced Machu Picchu, Inca Trail or train tickets; buy entry only on tuboleto.cultura.pe and trains from PeruRail or Inca Rail",
+      "Photo fees demanded after posing with women and llamas in traditional dress (agree a price first; a sol or two is normal)",
+      "Ayahuasca 'ceremonies' sold to tourists, which the State Department warns against",
+      "Counterfeit soles and dollars given as change",
+      "Unofficial taxis outside clubs late at night"
+    ],
+    "areas_caution_night": [
+      "Walking alone from the Plaza de Armas clubs back to hostels in the early hours",
+      "The Cristo Blanco and Sacsayhuamán hillsides after dark"
+    ],
+    "emergency": "105 (police); tourist police 0800-22221",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cash for markets, colectivos, taxis, small restaurants and the Boleto Turístico at some points; cards at hotels, agencies and better restaurants. Carry small notes.",
+    "tap_water": "Not safe to drink; use bottled or filtered water.",
+    "plug": "Type A/C, 220V",
+    "sim_esim": "Buy a Claro, Movistar or Entel SIM in Cusco with your passport; coverage drops on treks.",
+    "closures": "The Inca Trail closes every February. Machu Picchu opens daily. Many sites and shops close or change hours for festivals in June. Strikes and road blockades occasionally stop trains to Machu Picchu.",
+    "lgbtq": "Tolerant in the tourist centre, with a small scene; conservative in rural communities. Same-sex marriage is not recognised in Peru.",
+    "accessibility": "Very hard for wheelchair users: steep cobbled streets, stairs and altitude. Machu Picchu has only partial access on some routes, by arrangement."
+  },
+  "etiquette": [
+    "Ask before photographing people, and expect to pay a small fee to those posing in traditional dress",
+    "Do not climb on or touch Inca walls; guards will stop you",
+    "Greet shopkeepers and taxi drivers with 'buenos días' or 'buenas tardes'",
+    "Bargain politely in craft markets, not in food markets",
+    "Tip trekking porters and cooks at the end of the trek; they earn little"
+  ],
+  "rules_and_fines_2026": [
+    "Machu Picchu: buy only on tuboleto.cultura.pe; timed entry by route; no bags over 40x35x20 cm, food, poles, tripods, selfie sticks, drones, alcohol or vaping; breaking the rules means removal without refund",
+    "The Inca Trail can only be hiked with a licensed operator and a permit",
+    "Exporting pre-Columbian artefacts is illegal in Peru and they are seized by US customs",
+    "Do not take coca leaves or coca tea home: coca is a controlled substance in the US",
+    "Keep your TAM entry record and passport to get the IGV-free hotel rate"
+  ],
+  "whats_new_2026": [
+    "Machu Picchu price rise from 1 May 2026: foreign adults pay about S/ 163 on standard routes, including a new S/ 11 sanctuary conservation fee",
+    "The sanctuary fee was added to the official TuBoleto site in July 2026, so all Machu Picchu entry is bought in one place",
+    "In-person Machu Picchu tickets can be bought up to three days ahead in Aguas Calientes since May 2026 (1,000 a day)",
+    "The sanctuary fee is waived from 14 November to 31 December 2026 and set at S/ 11 for foreign adults from 1 January 2027",
+    "Machu Picchu capacity of 5,600 a day on 2026 high-season dates, 4,500 otherwise",
+    "The Inca Trail closed from 18 August to early September 2026 after unusual rains and landslides",
+    "City bus fares rose to S/ 1.20 in March 2026",
+    "Chinchero's new international airport was about 40% built in January 2026; opening is now expected in late 2027 or early 2028"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "history",
+      "hiking",
+      "unesco",
+      "mountains",
+      "adventure"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "notes": "Plan at least two days to acclimatise before hard hikes. Machu Picchu needs one night in Aguas Calientes or a 4am start. Penalise February for Inca Trail plans and December-March for rain; boost late June (Inti Raymi) but warn about sold-out tickets. The best regional trips (Lake Titicaca, Arequipa, the Amazon at Puerto Maldonado) are not in the catalog yet."
+  },
+  "health_notes": "Cusco is at about 3,400 m. Spend the first day resting, drink plenty of water, avoid heavy meals and alcohol, and consider sleeping lower in the Sacred Valley first. Coca tea is legal and offered everywhere, but the State Department advises US travellers not to use coca products (they can affect drug tests and interact with medicines). Ask a doctor before the trip about acetazolamide, and go down if symptoms worsen. Yellow fever and malaria precautions are not needed for Cusco, Machu Picchu or the Inca Trail (CDC). The sun is fierce at altitude.",
+  "sources": [
+    {
+      "label": "El Peruano: Machu Picchu 2026 capacity (5,600 high season, 4,500 otherwise)",
+      "url": "https://elperuano.pe/noticia/282176-machu-picchu-ministerio-de-cultura-fija-aforo-maximo-de-5600-visitantes-diarios-para-2026",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Andina: Machu Picchu 2026 circuits, routes and in-person sales",
+      "url": "https://andina.pe/agencia/noticia-iras-a-machu-picchu-2026-ten-cuenta-estas-medidas-para-una-optima-visita-1056293.aspx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Andina: in-person tickets up to three days ahead (May 2026)",
+      "url": "https://andina.pe/agencia/noticia-machu-picchu-venderan-boletos-presenciales-hasta-tres-dias-anticipacion-1074117.aspx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Primicias: Machu Picchu prices for foreigners from May 2026",
+      "url": "https://www.primicias.ec/internacional/machu-picchu-entradas-precios-turistas-peru-mayo2026-115604/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Peruano: sanctuary fee added to TuBoleto (July 2026)",
+      "url": "https://elperuano.pe/noticia/301047-unifican-unifican-proceso-de-compra-de-boletos-para-ingreso-a-machu-picchu-y-garantizar-su-conservacion",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Gestión: sanctuary fee waived 14 November-31 December 2026; 2027 rates",
+      "url": "https://gestion.pe/economia/machu-picchu-turistas-ingresaran-gratis-hasta-fin-de-ano-y-estos-seran-los-precios-en-2027-noticia/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Machu Picchu official site: rules of conduct",
+      "url": "https://www.machupicchu.gob.pe/normas-de-conducta/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Machu Picchu official site: online tickets",
+      "url": "https://www.machupicchu.gob.pe/boletos-de-ingreso-online/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "PeruRail: planning Machu Picchu independently (stations, Consettur bus fares)",
+      "url": "https://www.perurail.com/how-to-plan-your-trip-to-machu-picchu-independently/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Andina: Inca Trail February 2026 maintenance closure",
+      "url": "https://andina.pe/ingles/noticia-peru-inca-trail-to-machu-picchu-will-close-to-visitors-on-jan-31-for-maintenance-1060273.aspx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Andina: Inca Trail reopens after August 2026 rains",
+      "url": "https://andina.pe/ingles/noticia-peru-machu-picchu-inca-trail-reopens-with-more-than-400-tourists-guides-porters-1090695.aspx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Teletica (DW): Inca Trail closed from 18 August after landslides",
+      "url": "https://www.teletica.com/amp/internacional/reanudan-visitas-al-camino-inca-de-machu-picchu-tras-cierre_416804",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "COSITUC: Boleto Turístico del Cusco tariffs",
+      "url": "http://cosituccusco.pe/tarifario/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Búho: Cusco city bus fare rises to S/ 1.20 (March 2026)",
+      "url": "https://elbuho.pe/?p=417666",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "La República: UNSAAC student protests over fares (April 2026)",
+      "url": "https://larepublica.pe/sociedad/2026/04/29/estudiantes-de-la-unsaac-toman-campus-universitario-siguen-protestas-por-alza-de-pasajes-en-cusco-1220465",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Andina: Chinchero airport about 40% built, opening late 2027 or early 2028",
+      "url": "https://andina.pe/agencia/noticia-cusco-aeropuerto-chinchero-presenta-avance-del-40-informa-mtc-1059300.aspx",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "The Traveler: Cusco airport to city transfer prices (2026 guide)",
+      "url": "https://www.thetraveler.org/cusco-airport-to-city-center-best-transfer-options-guide/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "SUNAT: IGV exemption on lodging for non-domiciled foreigners",
+      "url": "https://www.sunat.gob.pe/legislacion/oficios/2017/informe-oficios/i050-2017-7T0000.pdf",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "CDC: Peru traveler health (yellow fever, malaria, altitude)",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/peru",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Machu Picchu foreign adult price: S/ 152 citadel ticket is derived from press totals (S/ 163 minus the S/ 11 sanctuary fee); confirm on tuboleto.cultura.pe, plus mountain-route prices",
+      "Consettur bus fare Aguas Calientes-Machu Picchu (US$12 each way per PeruRail; one travel guide says US$23)",
+      "Inca Trail daily permit cap (Andina gives about 500 people a day including staff; not confirmed as the legal cap), permit price and whether it closes again in February 2027",
+      "Tourist tax: no municipal overnight tax found, but absence not confirmed on a municipal page",
+      "Airport taxi fares (no official list; estimate from travel guides)",
+      "Qorikancha, Cathedral, Maras and Rainbow Mountain entry fees",
+      "Street-drinking fines",
+      "Coffee shop list",
+      "Venue list (Ukukus showed as closed on one listing site)",
+      "Event dates for 2027"
+    ]
+  }
+}

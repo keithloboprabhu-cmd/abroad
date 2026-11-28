@@ -1,0 +1,79 @@
+{
+  "code": "EC",
+  "name": "Ecuador",
+  "schengen": false,
+  "eu": false,
+  "currency": "USD (US dollar; Ecuador also mints its own centavo coins, worth the same as US coins and used side by side)",
+  "languages": [
+    "Spanish",
+    "Kichwa (Quichua) and other Indigenous languages, including Shuar",
+    "English in tourist businesses in Quito, the Galápagos and Baños; limited elsewhere"
+  ],
+  "entry_us_citizens": {
+    "summary": "Ecuador is outside Schengen, so Schengen rules do not apply. US citizens visiting for tourism need no visa for stays of up to 90 days in any 12-month period; you can ask a provincial migration office for an extension, and longer stays (a semester of study beyond 90 days, for example) need a visa obtained in advance. Entering overland from Colombia or Peru, Ecuador asks for an apostilled criminal record check covering the past five years, with an apostilled Spanish translation; if you cannot show one, migration checks your record electronically. Carry a photocopy of your passport photo page and entry stamp at all times. If you have spent more than 10 days in Peru, Colombia, Brazil or Bolivia, you also need a yellow fever vaccination certificate (see health_notes). The Galápagos have their own entry fee and transit card.",
+    "cost": "No visa fee for stays up to 90 days",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ecuador"
+    ]
+  },
+  "entry_notes_unverified": "Background knowledge, not confirmed on an official Ecuadorian page in this research (the Ministry of Foreign Affairs and Interior sites were not fetched): Ecuador's Human Mobility Law requires visitors to hold health insurance for their stay; airlines and border officers rarely ask, but carry proof of your travel or student insurance. Officers can ask for a return or onward ticket.",
+  "drinking_age": "18 (ID is checked at clubs; carry a passport copy)",
+  "cannabis": {
+    "status": "illegal to sell or buy; personal use not a crime in principle, but no legal amount you can safely carry",
+    "summary": "There is no legal cannabis market. Selling, buying and trafficking any drug are crimes punished with long prison terms, and the US State Department warns that penalties are severe. Ecuador's Constitution treats drug use as a public health issue, and in June 2025 the interior minister said consumption itself is not penalised. The catch is possession: the 2013 table of 'personal use' amounts that police and judges used was scrapped by a decree of President Noboa in November 2023, and the 2025 National Solidarity Law left new reference amounts to a joint resolution of the health ministry, prosecutors and judiciary. No gram limit was found in force as of November 2026, so any amount can lead to arrest and it is up to prosecutors and judges to decide whether you are a user or a dealer. A citizens' bill to legalise medical and adult cannabis passed a first Assembly step in April 2026 but is not law. Hemp-derived CBD products are sold, but bringing any cannabis or vape product into the country is not worth the risk. The State Department also warns against ayahuasca and San Pedro ceremonies, which are unregulated and have led to serious illness, deaths, assaults and robberies.",
+    "verification": "verified",
+    "sources": [
+      "https://www.elcomercio.com/actualidad/seguridad/cambio-tabla-consumo-drogas-ecuador-ley-solidaridad/",
+      "https://primicias.ec/noticias/politica/daniel-noboa-eliminacion-tabla-drogas",
+      "https://elmercurio.com.ec/?p=1250844",
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "cannabis_note": "Ecuador's personal-possession thresholds have changed repeatedly. The CONSEP table of 2013 (Resolution 001-CONSEP-CD-2013, widely reported as allowing 10 g of cannabis) was eliminated by executive decree on 24 November 2023 (Primicias); jurists said the decree clashed with article 364 of the Constitution and a Constitutional Court ruling. The National Solidarity Law (2025) amended the Penal Code to have the health ministry, prosecutors and judiciary set new reference parameters (El Comercio, June 2025). Whether that joint resolution has since been issued, and with what amounts, was not found; check before launch. CBD legality is background knowledge.",
+  "emergency": {
+    "general": "911 (ECU 911: police, ambulance and fire)"
+  },
+  "emergency_note": "The State Department lists 911 for emergencies and for reporting crimes, and says ambulances are unreliable outside Quito, so a taxi to a major private hospital can be faster. Quito has tourist security service attention centres for visitors who are robbed. US Embassy Quito: +593 2 398 5000; US Consulate General Guayaquil: +593 4 371 7000.",
+  "plugs": "Type A and B (the same flat-pin plugs as the US), 120V, 60Hz. US chargers and appliances work without an adapter. (Background knowledge.)",
+  "tipping": "Restaurants that charge 15% IVA usually add a 10% service charge to the bill as well, so check before tipping more; in small places leaving loose change is enough. Tip guides, drivers and Galápagos boat crews; ask your operator for norms. Taxi drivers are not tipped. (Background knowledge.)",
+  "tap_water": "The State Department says tap water is not potable in many areas, that restaurants may serve tap water unless you ask for bottled, and that ice may be made from tap water. Quito's municipal water company treats the city's supply, and many residents drink it, but old pipes in buildings vary, so most visitors stick to bottled or filtered water (background knowledge on Quito).",
+  "payments": "The currency is the US dollar, so bring clean, untorn bills: small shops, buses and taxis often refuse USD 50 and 100 notes and cannot change USD 20s, so carry fives, ones and coins (US dollar coins and Ecuadorian centavos both circulate). Cards work in supermarkets, malls, hotels and mid-range restaurants, sometimes with a surcharge; markets, buses and small eateries are cash only. Use ATMs inside banks or malls in daylight; the State Department warns of skimming and of robbers forcing victims to withdraw cash. (Background knowledge apart from the State Department warnings.)",
+  "rideshare_apps": [
+    "Uber",
+    "DiDi",
+    "Cabify",
+    "inDrive"
+  ],
+  "rideshare_note": "The State Department advises against hailing taxis on the street, after robberies and express kidnappings in taxis, and suggests ordering a taxi by phone or through a hotel; app rides are the usual alternative. Uber, DiDi, Cabify and inDrive operate in Quito and Guayaquil (background knowledge). Official taxis in Quito are yellow with orange plates and must use a meter (taxímetro).",
+  "transit_note": "Long-distance buses leave from Quito's Quitumbe (south) and Carcelén (north) terminals; the State Department reports that armed criminals sometimes board city and intercity buses and that bus passengers are frequent theft victims, so keep valuables on you, not in overhead racks. Domestic flights (LATAM, Avianca) are short and the only way to the Galápagos apart from cruises. Demonstrations and road blockades happen without warning.",
+  "galapagos_note": "Foreign non-resident visitors over 12 pay a USD 200 Galápagos National Park entry fee (USD 100 under 12) since 1 August 2024, in cash on arrival at Baltra or San Cristóbal; foreign students enrolled at an Ecuadorian institution pay USD 50. Before the flight you also need the USD 20 Transit Control Card (TCT), bought online from the Galápagos government (since May 2025) or at its counter at Quito or Guayaquil airport, plus a return ticket. Bags are X-rayed for biosecurity: no fresh fruit, seeds, plants or animal products. The State Department warns that many Galápagos tour boats do not meet international safety standards and that the islands' two hospitals cannot handle major cases; evacuation can cost USD 60,000 or more.",
+  "galapagos_sources": [
+    "https://www.chubb.com/ec-es/personas-y-familias/ideas/requisitos-viajar-galapagos.html",
+    "https://www.primicias.ec/sociedad/viajes-galapagos-tarjeta-control-transito-registro-ecuador-97309/",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "vat_note": "IVA (VAT) is 15% and is normally included in shop prices but often added on top in restaurants and hotels, together with a 10% service charge. Through 2026 the government has cut IVA on registered tourism services (hotels, restaurants and bars, tour agencies, tourist transport) to 8% over national holiday weekends by decree, most recently 31 October to 3 November 2026 (Decree 526). The cut does not apply to unregistered app rentals.",
+  "vat_sources": [
+    "https://www.elcomercio.com/actualidad/negocios/reduccion-del-iva-al-8-servicios-turisticos-feriado-noviembre-2026/"
+  ],
+  "health_notes": "Quito sits at about 2,850 m (9,400 ft), and nearby trips (Cotopaxi, Quilotoa, the TelefériQo to about 4,000 m) go much higher: expect breathlessness and headaches for the first days, drink water, go easy on alcohol and see a doctor before travel about altitude medicine. Yellow fever: CDC recommends the vaccine for the Amazon and eastern lowland provinces below 2,300 m (Napo, Orellana, Pastaza, Sucumbíos, Morona-Santiago, Zamora-Chinchipe, Tungurahua) but not for Quito, the highlands or the Galápagos; Ecuador requires proof of vaccination from travellers aged 1 to 60 who have spent more than 10 days in Peru, Colombia, Brazil or Bolivia, given at least 10 days before arrival, which matters if you come up from Peru. Malaria tablets are advised only for lowland areas below 1,500 m in six provinces (including Orellana, Pastaza and Sucumbíos), not for Quito or the Galápagos. Hepatitis A and B are recommended and typhoid worth considering. Do not drink untreated water outside Quito. Dengue, chikungunya and Zika occur in the lowlands; use repellent. Quito and Guayaquil have adequate private hospitals that want payment or insurance up front; care elsewhere and in the Galápagos is limited, so carry insurance with evacuation. Avoid ayahuasca and San Pedro ceremonies. Counterfeit medicine is common. Several volcanoes are active (Cotopaxi near Quito, Tungurahua above Baños); follow local alerts. Dial 911.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ecu.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution (crime, terrorism, unrest and kidnapping), published 17 August 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. Level 4 Do Not Travel: in Guayaquil, the Nueva Prosperina and Pascuales districts and everything south of Portete de Tarqui Avenue; Durán; Huaquillas and Arenillas (El Oro); Quevedo, Quinsaloma and Pueblo Viejo (Los Ríos); Esmeraldas city and the area north of it to the Colombian border and east to Carchi. Level 3 Reconsider Travel: the rest of Guayaquil; the rest of El Oro and Los Ríos; Esmeraldas province south of Esmeraldas city; Sucumbíos, Manabí, Santa Elena and Santo Domingo provinces. Quito, the central highlands and the Galápagos are at the national Level 2. Drug-trafficking violence is concentrated on the coast; US citizens have been kidnapped and extorted; tourists have been robbed at gunpoint on beaches, on hiking trails and on arrival at Quito and Guayaquil airports.",
+  "lgbtq_note": "Same-sex relations are legal (State Department) and Ecuador recognises same-sex marriage (background knowledge, since a 2019 Constitutional Court ruling). Quito has an active scene and a Pride march; attitudes outside the big cities are more conservative.",
+  "protest_note": "Large national strikes, often led by Indigenous organisations, have shut roads, fuel supplies and parts of Quito for days at a time in recent years. Avoid demonstrations, keep a few days' food and water, and follow your program's instructions.",
+  "sim": "Many US plans charge daily roaming in Ecuador. A prepaid Claro or Movistar SIM (bought with your passport) or an eSIM that names Ecuador is cheap; coverage is patchy in the Amazon and between Galápagos islands. (Background knowledge.)",
+  "driving_side": "right",
+  "student_cards": "Student discounts in Ecuador mostly apply to students of Ecuadorian institutions: Galápagos park entry drops to USD 50 for foreign students enrolled in Ecuador. ISIC is accepted at some museums and churches but not reliably. Ask your host university for a local student ID.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ecuador",
+    "https://www.expreso.ec/quito/guia-metro-quito-tarifas-estaciones-horarios-recargar-tarjeta-ciudad-2026-284362.html"
+  ],
+  "verification": "knowledge"
+}
