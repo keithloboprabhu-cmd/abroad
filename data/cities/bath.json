@@ -385,7 +385,8 @@
   "cannabis": {
     "status": "illegal",
     "summary": "See country rules.",
-    "verification": "knowledge"
+    "verification": "verified",
+    "source": "https://www.gov.uk/penalties-drug-possession-dealing"
   },
   "alcohol_rules": {
     "drinking_age": "18",
@@ -622,6 +623,11 @@
       "label": "The Raven, Bath",
       "url": "https://www.theravenofbath.co.uk/",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "GOV.UK: drug possession penalties",
+      "url": "https://www.gov.uk/penalties-drug-possession-dealing",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

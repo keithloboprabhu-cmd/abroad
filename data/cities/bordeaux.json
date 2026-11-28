@@ -392,7 +392,8 @@
   "cannabis": {
     "status": "illegal",
     "summary": "See country rules.",
-    "verification": "knowledge"
+    "verification": "verified",
+    "source": "https://www.justice.fr/fiche/risque-on-usage-drogues"
   },
   "alcohol_rules": {
     "drinking_age": "18",
@@ -583,6 +584,11 @@
       "label": "Bordeaux Secret: IBOAT closure and Ublo opening",
       "url": "https://bordeauxsecret.com/en/ublo-the-iboat-bordeauxs-legendary-electronic-music-boat-is-set-to-rise-from-the-ashes/",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "French Ministry of Justice: penalties for drug use",
+      "url": "https://www.justice.fr/fiche/risque-on-usage-drogues",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

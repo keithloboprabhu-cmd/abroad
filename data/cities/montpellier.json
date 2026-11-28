@@ -409,7 +409,8 @@
   "cannabis": {
     "status": "illegal",
     "summary": "See country rules.",
-    "verification": "knowledge"
+    "verification": "verified",
+    "source": "https://www.justice.fr/fiche/risque-on-usage-drogues"
   },
   "alcohol_rules": {
     "drinking_age": "18",
@@ -607,6 +608,11 @@
       "label": "Occitanie tourism: Musée Fabre prices 2026",
       "url": "https://www.tourisme-occitanie.com/fr/fiche/patrimoine-culturel/musee-fabre-de-montpellier-mediterranee-metropole-montpellier_TFOPCULAR0340000045/",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "French Ministry of Justice: penalties for drug use",
+      "url": "https://www.justice.fr/fiche/risque-on-usage-drogues",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

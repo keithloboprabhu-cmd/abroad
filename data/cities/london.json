@@ -456,8 +456,9 @@
   },
   "cannabis": {
     "status": "illegal",
-    "summary": "See country rules: illegal (Class B). CBD shops are legal. Drug offences can affect visas.",
-    "verification": "knowledge"
+    "summary": "See country rules.",
+    "verification": "verified",
+    "source": "https://www.gov.uk/penalties-drug-possession-dealing"
   },
   "alcohol_rules": {
     "drinking_age": "18",
@@ -624,6 +625,11 @@
       "label": "UK ETA fee rise to GBP 20",
       "url": "https://visasnews.com/?p=36712",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "GOV.UK: drug possession penalties",
+      "url": "https://www.gov.uk/penalties-drug-possession-dealing",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

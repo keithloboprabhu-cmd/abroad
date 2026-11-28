@@ -420,7 +420,8 @@
   "cannabis": {
     "status": "illegal",
     "summary": "See country rules.",
-    "verification": "knowledge"
+    "verification": "verified",
+    "source": "https://www.justice.fr/fiche/risque-on-usage-drogues"
   },
   "alcohol_rules": {
     "drinking_age": "18",
@@ -614,6 +615,11 @@
       "label": "City of Toulouse: Musée des Augustins Gothic rooms reopen",
       "url": "https://metropole.toulouse.fr/espace-presse/reouverture-des-salles-gothiques-du-musee-des-augustins-et-lancement-de-lexposition-de-nicolas-dhervillers",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "French Ministry of Justice: penalties for drug use",
+      "url": "https://www.justice.fr/fiche/risque-on-usage-drogues",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

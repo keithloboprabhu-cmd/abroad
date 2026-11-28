@@ -402,7 +402,8 @@
   "cannabis": {
     "status": "illegal",
     "summary": "See country rules.",
-    "verification": "knowledge"
+    "verification": "verified",
+    "source": "https://www.justice.fr/fiche/risque-on-usage-drogues"
   },
   "alcohol_rules": {
     "drinking_age": "18",
@@ -580,6 +581,11 @@
       "label": "Paris Plages and Seine swimming 2026",
       "url": "https://parisjetaime.com/eng/article/paris-plages-a962",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "French Ministry of Justice: penalties for drug use",
+      "url": "https://www.justice.fr/fiche/risque-on-usage-drogues",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {
