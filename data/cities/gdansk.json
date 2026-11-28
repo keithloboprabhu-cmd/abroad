@@ -50,25 +50,26 @@
     {
       "from_iata": "GDN",
       "mode": "train",
-      "route": "PKM train from Gdańsk Port Lotniczy to Gdańsk Wrzeszcz, changing to SKM for Gdańsk Główny",
-      "to": "Gdańsk Wrzeszcz / Gdańsk Główny",
+      "route": "POLREGIO train from Gdańsk Port Lotniczy to Gdańsk Wrzeszcz, then the SKM fast urban railway from platform 3",
+      "to": "Gdańsk Główny or Gdańsk Śródmieście",
       "minutes": null,
       "price": null,
       "currency": "PLN",
-      "notes": "The station is next to the terminal. Visitors need a train ticket: ordinary ZTM city tickets are not valid on PKM (only Gdańsk residents with registered season tickets ride free). Fare and journey time not confirmed in this research.",
-      "verification": "knowledge",
-      "source": "https://ztm.gda.pl/bilety/skm-polregio,a,6042"
+      "notes": "The station is directly in front of the terminal, reached by a covered footbridge. Buy tickets from the platform machines (cash or card), in apps such as Polregio, jakdojade.pl, moBiLET or SkyCash, or through the Fala system.",
+      "verification": "verified",
+      "source": "https://www.airport.gdansk.pl/en/before-travel/getting-to-the-airport/train"
     },
     {
       "from_iata": "GDN",
-      "mode": "rideshare",
-      "route": "Uber or Bolt",
+      "mode": "taxi",
+      "route": "Neptun Taxi, the airport's taxi partner",
       "to": "Main Town",
-      "minutes": 25,
+      "minutes": null,
       "price": null,
       "currency": "PLN",
-      "notes": "Usually cheaper than a street taxi; price varies with demand.",
-      "verification": "knowledge"
+      "notes": "Order on +48 585 111 555; card payment accepted.",
+      "verification": "verified",
+      "source": "https://www.airport.gdansk.pl/en/before-travel/getting-to-the-airport/taxi"
     }
   ],
   "getting_around": {
@@ -266,7 +267,15 @@
       "why": "Shifting sand dunes by the Baltic"
     }
   ],
-  "weekend_trips_from_here": ["malbork", "warsaw", "krakow", "berlin", "copenhagen", "stockholm", "vilnius"],
+  "weekend_trips_from_here": [
+    "malbork",
+    "warsaw",
+    "krakow",
+    "berlin",
+    "copenhagen",
+    "stockholm",
+    "vilnius"
+  ],
   "food_drink": {
     "must_try": [
       "Pierogi and żurek",
@@ -513,6 +522,16 @@
       "label": "Klub Kwadratowa",
       "url": "https://kwadratowa.pl/",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Gdańsk Airport: train",
+      "url": "https://www.airport.gdansk.pl/en/before-travel/getting-to-the-airport/train",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "Gdańsk Airport: taxi",
+      "url": "https://www.airport.gdansk.pl/en/before-travel/getting-to-the-airport/taxi",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

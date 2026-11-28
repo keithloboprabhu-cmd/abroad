@@ -102,24 +102,29 @@
     {
       "from_iata": "NRT",
       "mode": "train",
-      "route": "Keisei Access Express or Keisei Main Line rapid limited express (no surcharge)",
-      "to": "Ueno, Nippori, or through to Asakusa, Nihombashi and Shinagawa",
+      "route": "Keisei Main Line rapid limited express, or Access Express via the Narita Sky Access line (no surcharge)",
+      "to": "Ueno and Nippori, or through to Asakusa, Nihombashi and Shinagawa",
       "minutes": null,
-      "price": null,
+      "price": 1030,
       "currency": "JPY",
-      "notes": "The cheapest train: ordinary fare only, roughly half the Skyliner price but slower (about 60-75 minutes). Fare not confirmed on an official page.",
-      "verification": "knowledge"
+      "notes": "JPY 1,030 to Ueno on the Main Line (JPY 1,025 with Suica or PASMO). Access Express costs more: JPY 1,240 to Ueno, 1,290 to Asakusa, 1,330 to Nihombashi, 1,520 to Shinagawa.",
+      "verification": "verified",
+      "sources": [
+        "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/main_fares.php",
+        "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/express_fares.php"
+      ]
     },
     {
       "from_iata": "NRT",
       "mode": "train",
       "route": "JR Narita Express (N'EX)",
       "to": "Tokyo Station, Shinagawa, Shibuya, Shinjuku",
-      "minutes": 60,
-      "price": null,
+      "minutes": null,
+      "price": 3140,
       "currency": "JPY",
-      "notes": "Reserved seats; covered by the Japan Rail Pass. Fare roughly JPY 3,000 to Tokyo Station, not confirmed on JR East's site (it blocks automated fetches).",
-      "verification": "knowledge"
+      "notes": "JPY 3,140 to Tokyo Station in an ordinary car (Green Car JPY 3,910); JPY 3,330 to Shinagawa, Shibuya or Shinjuku. Same price all year; unreserved-seat tickets cost the same as reserved seats.",
+      "verification": "verified",
+      "source": "https://www.jreast.co.jp/en/multi/nex/tickets/"
     }
   ],
   "getting_around": {
@@ -349,7 +354,16 @@
       "why": "'Little Edo' streets of clay-walled merchant houses"
     }
   ],
-  "weekend_trips_from_here": ["hakone", "nikko", "kyoto", "osaka", "seoul", "taipei", "hong-kong", "shanghai"],
+  "weekend_trips_from_here": [
+    "hakone",
+    "nikko",
+    "kyoto",
+    "osaka",
+    "seoul",
+    "taipei",
+    "hong-kong",
+    "shanghai"
+  ],
   "food_drink": {
     "must_try": [
       "Ramen (shoyu, tonkotsu, tsukemen dipping noodles)",
@@ -673,6 +687,21 @@
       "label": "Hobgoblin Roppongi",
       "url": "https://www.hobgoblin.jp/",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Keisei: rapid limited express fares",
+      "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/main_fares.php",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "Keisei: Access Express fares",
+      "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/express_fares.php",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "JR East: N'EX tickets",
+      "url": "https://www.jreast.co.jp/en/multi/nex/tickets/",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

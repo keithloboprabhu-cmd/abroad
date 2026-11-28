@@ -81,14 +81,15 @@
     },
     {
       "from_iata": "KRK",
-      "mode": "rideshare",
-      "route": "Uber or Bolt from the pick-up zone",
+      "mode": "taxi",
+      "route": "Kraków Airport Taxi, the only official taxi service at the airport",
       "to": "Old Town",
-      "minutes": 30,
+      "minutes": null,
       "price": null,
       "currency": "PLN",
-      "notes": "Usually cheaper than a street taxi; price varies with demand.",
-      "verification": "knowledge"
+      "notes": "Flat fares by distance zone, whatever the time or day: PLN 49 up to 2.9 km, rising in steps to PLN 129 for 12-14.9 km, PLN 149 for 15-18.9 km and PLN 189 for 23-27 km. Book online or on +48 12 258 0 258 (6:00-22:00); all payment cards accepted.",
+      "verification": "verified",
+      "source": "https://krakowairport.pl/en/passenger/transport-en/directions/from-to-krakow-airport/krakow-airport-taxi-service-en"
     }
   ],
   "getting_around": {
@@ -290,7 +291,15 @@
       "why": "Industrial heritage turned culture zone, Silesian Museum"
     }
   ],
-  "weekend_trips_from_here": ["zakopane", "warsaw", "prague", "budapest", "vienna", "gdansk", "bratislava"],
+  "weekend_trips_from_here": [
+    "zakopane",
+    "warsaw",
+    "prague",
+    "budapest",
+    "vienna",
+    "gdansk",
+    "bratislava"
+  ],
   "food_drink": {
     "must_try": [
       "Pierogi (try ruskie: potato and cheese)",
@@ -541,6 +550,11 @@
       "label": "Klub Pod Jaszczurami",
       "url": "https://www.podjaszczurami.pl/",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Kraków Airport: taxi service",
+      "url": "https://krakowairport.pl/en/passenger/transport-en/directions/from-to-krakow-airport/krakow-airport-taxi-service-en",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

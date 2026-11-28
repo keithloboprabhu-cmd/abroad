@@ -51,24 +51,29 @@
     {
       "from_iata": "STN",
       "mode": "coach",
-      "route": "National Express from the airport coach station",
-      "to": "Parkside (Parker's Piece)",
+      "route": "National Express from Stansted Airport",
+      "to": "Cambridge Parkside bus station",
       "minutes": 45,
-      "price": null,
+      "price": 7.5,
       "currency": "GBP",
-      "notes": "Drops closer to the centre than the train and covers hours when trains are not running; fares move with demand, so book ahead.",
-      "verification": "knowledge"
+      "notes": "Lowest advertised one-way fare, with limited availability and a GBP 1.50 booking fee included (fares correct for travel until 24 March 2027). The airport lists the coach as 45 minutes, direct. Parkside has a taxi rank and buses into the centre.",
+      "verification": "verified",
+      "sources": [
+        "https://www.nationalexpress.com/en/destinations/cambridge/stansted-to-cambridge",
+        "https://www.stanstedairport.com/getting-to-and-from/cambridge/"
+      ]
     },
     {
       "from_iata": "STN",
       "mode": "taxi",
-      "route": "Pre-booked private hire via the M11",
+      "route": "Street Cars Taxis desk in the international arrivals concourse, or pre-book online",
       "to": "Central Cambridge",
-      "minutes": 40,
+      "minutes": null,
       "price": null,
       "currency": "GBP",
-      "notes": "Several times the train fare; pre-book a Cambridge firm rather than taking the airport rank.",
-      "verification": "knowledge"
+      "notes": "Street Cars is the airport's on-site taxi firm (book ahead on 01279 211111; a courtesy phone in domestic baggage reclaim connects to the desk). The airport's website also compares quotes from other firms through minicabit.",
+      "verification": "verified",
+      "source": "https://www.stanstedairport.com/getting-to-and-from/by-taxi/"
     }
   ],
   "getting_around": {
@@ -610,6 +615,21 @@
     {
       "label": "GOV.UK: drug possession penalties",
       "url": "https://www.gov.uk/penalties-drug-possession-dealing",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "National Express: Stansted to Cambridge",
+      "url": "https://www.nationalexpress.com/en/destinations/cambridge/stansted-to-cambridge",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "London Stansted: getting to and from Cambridge",
+      "url": "https://www.stanstedairport.com/getting-to-and-from/cambridge/",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "London Stansted: travel by taxi",
+      "url": "https://www.stanstedairport.com/getting-to-and-from/by-taxi/",
       "accessed": "2026-11-28"
     }
   ],
