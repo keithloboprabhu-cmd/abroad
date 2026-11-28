@@ -355,8 +355,12 @@
   },
   "alcohol_rules": {
     "drinking_age": "18",
-    "public_drinking": "Banned in parts of the center and some parks; fines apply.",
-    "verification": "knowledge"
+    "public_drinking": "Drinking alcohol, or carrying an opened bottle or can, is banned day and night in the city centre (Vredenburg, Oudegracht, Catharijnesingel and around), on Weerdsingel and Bemuurde Weerd, around Anne Frankplein and at the Overvecht, Gagelhof, Overkapel and Lunetten shopping centres. On the Westerkade and Oosterkade quays the ban applies from 11pm to 6am.",
+    "verification": "verified",
+    "sources": [
+      "https://www.government.nl/themes/family-health-and-care/alcohol/question-and-answer/how-old-do-i-need-to-be-to-buy-alcohol-or-have-it-in-my-possession-in-public",
+      "https://lokaleregelgeving.overheid.nl/CVDR675909"
+    ]
   },
   "events_by_month": {
     "Apr": [
@@ -547,6 +551,16 @@
       "label": "Café Olivier Utrecht (official site)",
       "url": "https://www.cafe-olivier.be/en/utrecht/",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Government.nl: age limit for buying alcohol",
+      "url": "https://www.government.nl/themes/family-health-and-care/alcohol/question-and-answer/how-old-do-i-need-to-be-to-buy-alcohol-or-have-it-in-my-possession-in-public",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "Utrecht alcohol ban designation (APV art. 2:28), CVDR675909",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR675909",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

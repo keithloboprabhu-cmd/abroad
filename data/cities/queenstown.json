@@ -47,13 +47,14 @@
     {
       "from_iata": "ZQN",
       "mode": "taxi or rideshare",
-      "route": "Taxi rank or Uber pick-up area outside the terminal",
+      "route": "Signposted taxi ranks and rideshare zones close to the terminal (Uber is the only app operator)",
       "to": "Town centre",
-      "minutes": 15,
+      "minutes": null,
       "price": null,
       "currency": "NZD",
-      "notes": "Quick but expensive for one; worth it with a group or late at night when buses are infrequent. No fare was verified.",
-      "verification": "knowledge"
+      "notes": "The airport quotes about NZD 50-85 to the town centre (NZD 25-40 to Frankton), including its NZD 9.10 charge per ride.",
+      "verification": "verified",
+      "source": "https://www.queenstownairport.co.nz/parking-transport/transport-options/taxis-rideshare/"
     }
   ],
   "getting_around": {
@@ -248,7 +249,16 @@
       "why": "Hooker Valley track to the foot of New Zealand's highest peak; better overnight"
     }
   ],
-  "weekend_trips_from_here": ["milford-sound", "wanaka", "aoraki-mount-cook", "auckland", "sydney", "melbourne", "brisbane", "cairns"],
+  "weekend_trips_from_here": [
+    "milford-sound",
+    "wanaka",
+    "aoraki-mount-cook",
+    "auckland",
+    "sydney",
+    "melbourne",
+    "brisbane",
+    "cairns"
+  ],
   "food_drink": {
     "must_try": [
       "Fergburger (expect a queue)",
@@ -323,8 +333,12 @@
   },
   "alcohol_rules": {
     "drinking_age": "18 to buy alcohol",
-    "public_drinking": "The Queenstown town centre and lakefront are covered by a liquor ban under the district's alcohol bylaw, so drinking in streets, the gardens and on the beach can bring a fine. Late-night one-way door rules mean you may not be let into a new bar after a set hour. (Background knowledge; check QLDC's bylaw map.)",
-    "verification": "knowledge"
+    "public_drinking": "Parts of Queenstown are alcohol-free areas under the council's Alcohol-Free Areas in Public Places Bylaw 2018: every day from 6pm to 6am, all day from 6am on 25 December to 6am on 6 January, and all day on Crate Day. Check the council's map for the exact streets.",
+    "verification": "verified",
+    "sources": [
+      "https://www.legislation.govt.nz/act/public/2012/120/en/latest/",
+      "https://www.qldc.govt.nz/services/alcohol-licensing/alcohol-free-areas-in-public-places"
+    ]
   },
   "events_by_month": {
     "Apr": [
@@ -492,6 +506,21 @@
       "label": "Pub on Wharf",
       "url": "https://www.pubonwharf.co.nz/",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Sale and Supply of Alcohol Act 2012, s 5 (purchase age)",
+      "url": "https://www.legislation.govt.nz/act/public/2012/120/en/latest/",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "QLDC: alcohol-free areas in public places",
+      "url": "https://www.qldc.govt.nz/services/alcohol-licensing/alcohol-free-areas-in-public-places",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "Queenstown Airport: taxis and rideshare",
+      "url": "https://www.queenstownairport.co.nz/parking-transport/transport-options/taxis-rideshare/",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

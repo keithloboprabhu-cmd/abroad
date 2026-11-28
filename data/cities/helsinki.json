@@ -58,12 +58,13 @@
       "from_iata": "HEL",
       "mode": "bus",
       "route": "HSL bus 600",
-      "to": "Railway Square (Helsinki Central)",
-      "minutes": 45,
+      "to": "Helsinki city centre",
+      "minutes": null,
       "price": null,
       "currency": "EUR",
-      "notes": "Same ABC ticket as the train; slower but useful for stops along Mannerheimintie.",
-      "verification": "knowledge"
+      "notes": "Needs the same ABC ticket as the train (the airport is in zone C, the centre in zone A); pay contactless at the card reader. Slower than the I train (about 27 minutes) or P train (about 32).",
+      "verification": "verified",
+      "source": "https://www.hsl.fi/en/travelling/visitors/airport-train"
     },
     {
       "from_iata": "HEL",
@@ -561,6 +562,11 @@
       "label": "Bar Loose program",
       "url": "https://www.barloose.com/",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "HSL: airport train",
+      "url": "https://www.hsl.fi/en/travelling/visitors/airport-train",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

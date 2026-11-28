@@ -67,14 +67,15 @@
     },
     {
       "from_iata": "DBV",
-      "mode": "taxi or rideshare",
-      "route": "Airport taxi rank or Uber/Bolt",
+      "mode": "taxi",
+      "route": "Taxi rank in front of Terminal B arrivals",
       "to": "Old Town",
-      "minutes": 30,
+      "minutes": null,
       "price": null,
       "currency": "EUR",
-      "notes": "The airport posts taxi prices at the information window in Terminal B; Uber and Bolt are usually cheaper.",
-      "verification": "knowledge"
+      "notes": "Fares are on the price board at the Terminal B entrance, or ask by phone on +385 20 640 100.",
+      "verification": "verified",
+      "source": "https://www.dbv.hr/hr/taxi-i-rent-a-car/58"
     }
   ],
   "getting_around": {
@@ -278,7 +279,15 @@
       "why": "Walled island town and white wine"
     }
   ],
-  "weekend_trips_from_here": ["korcula", "mostar", "kotor", "split", "zagreb", "belgrade", "istanbul"],
+  "weekend_trips_from_here": [
+    "korcula",
+    "mostar",
+    "kotor",
+    "split",
+    "zagreb",
+    "belgrade",
+    "istanbul"
+  ],
   "food_drink": {
     "must_try": [
       "Black cuttlefish risotto",
@@ -537,6 +546,11 @@
       "label": "Banje Beach Dubrovnik",
       "url": "https://banjebeach.com/",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dubrovnik Airport: taxi and rent-a-car",
+      "url": "https://www.dbv.hr/hr/taxi-i-rent-a-car/58",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

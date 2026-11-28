@@ -279,7 +279,18 @@
       "why": "High pasture with herders' huts and big views"
     }
   ],
-  "weekend_trips_from_here": ["lake-bled", "piran", "zagreb", "vienna", "venice", "salzburg", "budapest", "split", "lake-garda", "verona"],
+  "weekend_trips_from_here": [
+    "lake-bled",
+    "piran",
+    "zagreb",
+    "vienna",
+    "venice",
+    "salzburg",
+    "budapest",
+    "split",
+    "lake-garda",
+    "verona"
+  ],
   "food_drink": {
     "must_try": [
       "Kranjska klobasa (Carniolan sausage)",
@@ -425,8 +436,9 @@
     "currency": "EUR",
     "verification": "estimate",
     "tourist_tax": {
-      "summary": "EUR 3.13 per person per night (tourist tax EUR 2.50 plus national promotion tax EUR 0.63; half rate for children aged 7-17).",
-      "verification": "knowledge"
+      "summary": "EUR 3.13 per person per night (tourist tax EUR 2.50 plus promotion tax EUR 0.63; half rate for ages 7 to 18 and for ages 18 to 30 in IYHF youth hostels, under 7 free).",
+      "verification": "verified",
+      "source": "https://www.visitljubljana.com/en/visitors/travel-information/turisticna-taksa-v-ljubljani/"
     }
   },
   "safety": {
@@ -518,6 +530,11 @@
       "label": "Orto Bar",
       "url": "https://www.orto-bar.com",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Ljubljana: tourist tax in Ljubljana",
+      "url": "https://www.visitljubljana.com/en/visitors/travel-information/turisticna-taksa-v-ljubljani/",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {
