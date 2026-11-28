@@ -1,0 +1,63 @@
+/* KB review queue: one row per guide, opened for the detail. */
+.admin .chips {
+  margin: 0 0 14px;
+}
+.admin code {
+  font-size: 0.92em;
+}
+.admin-queue {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.admin-row > summary {
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  min-height: 56px;
+  padding-block: 8px;
+}
+.admin-name {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-heavy);
+}
+.admin-meta {
+  margin-left: auto;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+.admin-detail {
+  display: grid;
+  gap: 14px;
+}
+.admin-detail h3 {
+  margin: 0 0 4px;
+  font-size: var(--fs-sm);
+}
+.admin-detail p {
+  margin: 0;
+}
+.admin-reports {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.admin-reports li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  padding: 8px 10px;
+  border-radius: var(--r-md);
+  background: var(--paper);
+  box-shadow: inset 0 0 0 2px var(--line);
+}
+.admin-reports li[data-kind="unsafe"] {
+  box-shadow: inset 0 0 0 2px var(--coral);
+}
+.admin-reports q {
+  flex-basis: 100%;
+}

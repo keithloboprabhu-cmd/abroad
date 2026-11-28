@@ -3,7 +3,7 @@
  * sourced, the city's status, completeness and quality score, and the months
  * its seasonality names.
  */
-import { MONTHS, type CityRecord, type KbStatus, type Verification } from "../../packages/kb-schema/src/index.ts";
+import { KB_YEAR, MONTHS, NEWS_KEY, RULES_KEY, type CityRecord, type KbStatus, type Verification } from "../../packages/kb-schema/src/index.ts";
 
 export interface VolatileField {
   path: string;
@@ -14,6 +14,12 @@ export interface VolatileField {
 }
 
 type Sourced = { verification?: Verification; source?: string; sources?: string[] };
+
+/** This year's rules and fines, whatever year the guide is on. */
+export const rulesOf = (r: CityRecord): string[] => r[RULES_KEY];
+/** This year's news. */
+export const newsOf = (r: CityRecord): string[] => r[NEWS_KEY];
+export { KB_YEAR };
 
 const sourcesOf = (f: Sourced) => [...(f.source ? [f.source] : []), ...(f.sources ?? [])];
 const defers = (text: string | undefined) => /^see country rules/i.test(text ?? "");
@@ -98,8 +104,21 @@ const has = (s: string | undefined | null) => Boolean(s && s.trim());
 export function coverage(r: CityRecord): GroupCoverage[] {
   const p = r.practical;
   const groups: [string, number, boolean[]][] = [
-    ["Getting in", 2, [r.getting_there.airports.length > 0, r.airport_to_center.some((t) => t.minutes !== null), r.airport_to_center.some((t) => t.price !== null), r.getting_there.main_rail_stations.length > 0 || has(r.getting_there.intercity_bus)]],
-    ["Getting around", 2, [has(r.getting_around.transit_summary), r.getting_around.tickets.some((t) => t.price !== null), r.getting_around.apps.length > 0, has(r.getting_around.night_transport)]],
+    [
+      "Getting in",
+      2,
+      [
+        r.getting_there.airports.length > 0,
+        r.airport_to_center.some((t) => t.minutes !== null),
+        r.airport_to_center.some((t) => t.price !== null),
+        r.getting_there.main_rail_stations.length > 0 || has(r.getting_there.intercity_bus),
+      ],
+    ],
+    [
+      "Getting around",
+      2,
+      [has(r.getting_around.transit_summary), r.getting_around.tickets.some((t) => t.price !== null), r.getting_around.apps.length > 0, has(r.getting_around.night_transport)],
+    ],
     ["See and do", 2, [r.top_attractions.length >= 8]],
     ["Costs", 2, [r.costs.daily_budget > 0, r.costs.hostel_bed[0] > 0, has(r.costs.tourist_tax.summary)]],
     ["Safety", 2, [has(r.safety.overall), r.safety.pickpocket_hotspots.length > 0, r.safety.scams.length > 0, has(r.safety.emergency)]],
@@ -111,7 +130,7 @@ export function coverage(r: CityRecord): GroupCoverage[] {
     ["Laws", 1, [has(r.cannabis.summary), has(r.alcohol_rules.public_drinking)]],
     ["Trips", 1, [r.day_trips.length >= 4, r.weekend_trips_from_here.length >= 5]],
     ["Events and seasons", 1, [Object.keys(r.events_by_month).length >= 4, r.seasonality.best_months.length > 0, has(r.seasonality.weather_summary)]],
-    ["Rules and news", 1, [r.rules_and_fines_2026.length >= 1, r.whats_new_2026.length >= 1]],
+    ["Rules and news", 1, [rulesOf(r).length >= 1, newsOf(r).length >= 1]],
     ["Etiquette", 1, [r.etiquette.length >= 2]],
     ["Sources", 1, [r.sources.length >= 3]],
   ];

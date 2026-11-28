@@ -23,7 +23,10 @@
     "kb:seed": "node --no-warnings scripts/kb/seed.ts",
     "kb:airports": "node scripts/kb/fetch-airports.mjs",
     "kb:places": "node scripts/kb/geocode-places.mjs",
-    "kb:research": "node --no-warnings scripts/kb/research-city.ts"
+    "kb:research": "node --no-warnings scripts/kb/research-city.ts",
+    "kb:freshness": "node --no-warnings scripts/kb/freshness.ts",
+    "kb:export": "node --no-warnings scripts/kb/export.ts",
+    "kb:rollover": "node --no-warnings scripts/kb/rollover.ts"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",

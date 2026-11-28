@@ -354,3 +354,28 @@ Maybe 0.3). Saves from before tiers count as Must.
 Oxford, Siena, Interlaken and similar have made-up three-letter codes so the
 sample fare cache has a key. Before real fares, map each to its nearest
 airport city.
+
+**2026-11-28 · KB upkeep runs locally until Supabase is connected.**
+Student reports are kept on the device (`abroad-kb-reports-v1`) and go to
+`kb_reports` once accounts exist. The review queue at `/admin/kb` exists only
+in development and is read-only, because there is no admin sign-in yet;
+promote, edit and roll back are database functions in the `kb_upkeep`
+migration. No Postgres or Supabase CLI is installed here, so that migration was
+reviewed by hand and has not been run.
+
+**2026-11-28 · The change log comes from git history.**
+The prompt has `kb_city_versions` hold change notes. Until the live KB exists,
+`kb:index` diffs each guide against its earlier committed versions (up to five)
+and writes plain notes to `public/kb/changes/`. The live view
+`kb_city_changes` replaces it later with the same note text.
+
+**2026-11-28 · Refreshes can target single facts.**
+The prompt refreshes whole guides at twelve months. Facts go stale sooner
+(six months), so `kb:freshness --live --queue` also queues field-level jobs
+(`kb_research_jobs.fields`) for guides with only a few old facts.
+
+**2026-11-28 · Year-stamped keys use one constant plus a rollover script.**
+`rules_and_fines_2026` and `whats_new_2026` stay as the prompt names them.
+The schema builds them from `KB_YEAR`, and `kb:rollover` rewrites every guide
+and bumps the constant each January, keeping past years under `history`.
+

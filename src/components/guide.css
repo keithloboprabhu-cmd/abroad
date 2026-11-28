@@ -874,11 +874,17 @@
 }
 
 .gx-year li[data-state="best"] .gx-bar,
-.gx-key [data-state="best"]::before { background: var(--mint); }
+.gx-key [data-state="best"]::before {
+  background: var(--mint);
+}
 .gx-year li[data-state="shoulder"] .gx-bar,
-.gx-key [data-state="shoulder"]::before { background: var(--sky); }
+.gx-key [data-state="shoulder"]::before {
+  background: var(--sky);
+}
 .gx-year li[data-state="avoid"] .gx-bar,
-.gx-key [data-state="avoid"]::before { background: var(--coral); }
+.gx-key [data-state="avoid"]::before {
+  background: var(--coral);
+}
 
 .gx-temp {
   color: var(--ink-soft);
@@ -1022,4 +1028,66 @@
   margin: 24px 0 8px;
   color: var(--ink-soft);
   font-size: var(--fs-sm);
+}
+
+/* ---- Upkeep: what changed, and reporting something wrong ---- */
+.gx-changes {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.gx-changes time {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+.gx-changes .guide-list {
+  margin-top: 4px;
+}
+.gx-report {
+  margin-top: 8px;
+}
+.gx-report-form .chips {
+  flex-wrap: wrap;
+}
+.gx-report-form fieldset {
+  margin-inline: 0;
+  padding: 0;
+  border: 0;
+}
+.gx-report-form legend {
+  margin-bottom: 6px;
+  padding: 0;
+}
+.gx-report-form textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--fs-base);
+  resize: vertical;
+}
+.gx-report-form textarea:focus-visible {
+  border-color: var(--ink);
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 1px;
+}
+.gx-report-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.gx-report-done {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.gx-report-done p {
+  margin: 0;
 }

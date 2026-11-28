@@ -1,12 +1,12 @@
 "use client";
 
-import { useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import type { CityRecord, CountryRecord, Verification } from "@kb/schema";
 import { CITIES, CITY_LIST, KB_INDEX, REGIONS } from "@/data/cities";
 import { weatherSummary } from "@/kb/climate";
-import { monthNumbers, spanMonths } from "@/kb/record";
+import { KB_YEAR, monthNumbers, newsOf, rulesOf, spanMonths } from "@/kb/record";
 import { searchCities } from "@/kb/search";
 import { useGuide, type GuideData } from "@/kb/useGuide";
 import { useCityPlaces } from "@/kb/usePlaces";
@@ -16,6 +16,7 @@ import { useSemester } from "@/lib/store";
 import { CityMap, type MapPin } from "./map/CityMap";
 import { CATEGORY_LABEL, Glyph } from "./map/glyphs";
 import { navFrom } from "./nav";
+import { ReportIssue } from "./ReportIssue";
 import { Sheet, TopicSwitch } from "./Sheet";
 import { TagBoard, TagLink, type TagDef } from "./Tags";
 import { WishlistEditor } from "./WishlistEditor";
@@ -237,9 +238,9 @@ function Overview({ city, data }: { city: City; data: GuideData }) {
         {r.study_abroad.host_institutions.length > 0 && <p className="panel-note">Programs include {r.study_abroad.host_institutions.join(", ")}.</p>}
       </Panel>
 
-      {r.whats_new_2026.length > 0 && (
-        <Panel title="New in 2026">
-          <Bullets items={r.whats_new_2026} />
+      {newsOf(r).length > 0 && (
+        <Panel title={`New in ${KB_YEAR}`}>
+          <Bullets items={newsOf(r)} />
         </Panel>
       )}
     </>
@@ -567,8 +568,8 @@ function Practical({ data }: { data: GuideData }) {
   const health = r.health_notes ?? country?.health_notes;
   return (
     <>
-      <Panel title="Rules and fines in 2026">
-        <Bullets items={r.rules_and_fines_2026} />
+      <Panel title={`Rules and fines in ${KB_YEAR}`}>
+        <Bullets items={rulesOf(r)} />
       </Panel>
       <Panel title="Staying safe">
         <p>{r.safety.overall}</p>
@@ -1161,6 +1162,34 @@ function TripsSection({ data }: { data: GuideData }) {
   );
 }
 
+/** The guide's recent changes, newest first, from its version history. */
+function WhatChanged({ cityId }: { cityId: string }) {
+  const [entries, setEntries] = useState<{ date: string; notes: string[] }[] | null>(null);
+  useEffect(() => {
+    let live = true;
+    fetch(`/kb/changes/${cityId}.json`)
+      .then((res) => (res.ok ? res.json() : []))
+      .catch(() => [])
+      .then((list) => live && setEntries(list));
+    return () => {
+      live = false;
+    };
+  }, [cityId]);
+  if (!entries?.length) return null;
+  return (
+    <Panel title="What changed">
+      <ol className="gx-changes">
+        {entries.map((e) => (
+          <li key={e.date + e.notes[0]}>
+            <time dateTime={e.date}>{longDate(e.date)}</time>
+            <Bullets items={e.notes} />
+          </li>
+        ))}
+      </ol>
+    </Panel>
+  );
+}
+
 const TOPICS = [
   { id: "see", label: "See & do" },
   { id: "stay", label: "Where to stay" },
@@ -1193,7 +1222,10 @@ function guideTags(city: City, data: GuideData): TagDef[] {
       id: "see",
       label: "See & do",
       answer: `${r.top_attractions.length} sights`,
-      sub: r.top_attractions.slice(0, 2).map((a) => a.name).join(", "),
+      sub: r.top_attractions
+        .slice(0, 2)
+        .map((a) => a.name)
+        .join(", "),
       icon: "see",
       accent: "coral",
     },
@@ -1218,8 +1250,24 @@ function guideTags(city: City, data: GuideData): TagDef[] {
     },
     area ? { id: "night", label: "Nights out", answer: area.name, sub: r.nightlife.typical_hours, icon: "night", accent: "blue" } : null,
     { id: "know", label: "Need to know", answer: r.safety.emergency, sub: "Emergency number. Money, laws and safety inside.", icon: "know", accent: "mint" },
-    { id: "when", label: "When to go", answer: best || "Any time", sub: caution ? `Take care: ${caution.month}` : r.seasonality.weather_summary, icon: "when", accent: "sunflower" },
-    trip ? { id: "trips", label: "Day trips", answer: `${r.day_trips.length} day trips`, sub: `${trip.name}, ${tripTime(trip.minutes)} by ${trip.mode}`, icon: "trips", accent: "mint" } : null,
+    {
+      id: "when",
+      label: "When to go",
+      answer: best || "Any time",
+      sub: caution ? `Take care: ${caution.month}` : r.seasonality.weather_summary,
+      icon: "when",
+      accent: "sunflower",
+    },
+    trip
+      ? {
+          id: "trips",
+          label: "Day trips",
+          answer: `${r.day_trips.length} day trips`,
+          sub: `${trip.name}, ${tripTime(trip.minutes)} by ${trip.mode}`,
+          icon: "trips",
+          accent: "mint",
+        }
+      : null,
   ];
   return tags.filter((t): t is TagDef => t !== null);
 }
@@ -1321,9 +1369,11 @@ function Guide({ city }: { city: City }) {
             {topic === "about" && (
               <section className="gx-section" aria-label="About this guide">
                 <Overview city={city} data={state.data} />
+                <WhatChanged cityId={city.id} />
                 <Sources data={state.data} />
               </section>
             )}
+            {topic && <ReportIssue key={topic} cityId={city.id} cityName={city.name} topic={topic} />}
           </Sheet>
         </>
       )}

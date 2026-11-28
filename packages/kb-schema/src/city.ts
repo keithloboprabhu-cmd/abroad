@@ -16,6 +16,19 @@ const iata = z.string().regex(/^[A-Z]{3}$/, "Use a three-letter IATA code");
 const currency = z.string().regex(/^[A-Z]{3}$/, "Use a three-letter currency code");
 const amount = z.number().nonnegative();
 
+/**
+ * The year a guide's "rules and fines" and "what's new" lists are written for.
+ * Their keys carry it (`rules_and_fines_2026`). Each January
+ * `npm run kb:rollover -- <year>` moves every guide to the new year, keeps the
+ * old lists under `history`, and bumps this constant.
+ */
+export const KB_YEAR = 2026;
+export const RULES_KEY = `rules_and_fines_${KB_YEAR}` as const;
+export const NEWS_KEY = `whats_new_${KB_YEAR}` as const;
+
+/** Last year's lists, kept when a guide rolls over to a new year. */
+export const YearHistory = z.record(z.string().regex(/^\d{4}$/), z.strictObject({ rules_and_fines: z.array(z.string().min(1)), whats_new: z.array(z.string().min(1)) }));
+
 export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"] as const;
 export const MonthName = z.enum(MONTHS);
 export type MonthName = z.infer<typeof MonthName>;
@@ -195,8 +208,9 @@ export const CityRecord = z.strictObject({
   }),
 
   etiquette: z.array(text).min(1),
-  rules_and_fines_2026: z.array(text).min(1),
-  whats_new_2026: z.array(text),
+  [RULES_KEY]: z.array(text).min(1),
+  [NEWS_KEY]: z.array(text),
+  history: YearHistory.optional(),
 
   optimizer: z.strictObject({
     min_stay_days: z.number().int().min(1).max(7),
@@ -255,8 +269,6 @@ export const CountriesFile = z.strictObject({
   meta: z.looseObject({ last_researched: isoDate }),
   schengen_area: z.strictObject({ rule_90_180: text, ees: SchengenNote, etias: SchengenNote }),
   countries: z.array(CountryRecord).min(1),
-  global_student_travel_2026: z.array(
-    z.strictObject({ topic: text, fact: text, verification: Verification, sources: z.array(url).min(1) }),
-  ),
+  global_student_travel_2026: z.array(z.strictObject({ topic: text, fact: text, verification: Verification, sources: z.array(url).min(1) })),
 });
 export type CountriesFile = z.infer<typeof CountriesFile>;

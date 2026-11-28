@@ -140,6 +140,58 @@ and listed for checking. Never present an unverified entry rule as fact.
   15% source diversity (full marks at six publishers), 15% freshness (falls
   after six months). Under 50 shows a "Limited info" note.
 
+## Upkeep
+
+Guides go stale. These keep them current.
+
+- **Freshness.** `npm run kb:freshness` lists guides with facts older than six
+  months (a fact's age is its source's `accessed` date) and guides not
+  researched in twelve. Facts that defer to country rules are skipped. Add
+  `--today 2027-07-01` to look ahead, `--json` for a machine list. With
+  Supabase keys in `.env`, `--live` reads the live KB and student demand, and
+  `--live --queue` adds a refresh job for each, most-wanted first. The
+  `kb_upkeep` migration also schedules a nightly job (03:00 UTC) that queues
+  guides past twelve months.
+- **Student reports.** Every guide topic ends with "Something wrong or out of
+  date?": what's wrong (out of date, wrong, closed for good, something missing,
+  unsafe advice), which part, and an optional note of up to 500 characters. Ten
+  a day per student. Until accounts are switched on, reports stay on the
+  device. Live, three open reports on one field put the guide under review
+  (the guide says "Being checked"). A note is never shown to other students and
+  never given to the research model as an instruction.
+- **Review queue.** `/admin/kb` (development only for now; it is a 404 in
+  production) lists every guide in the order to look at it: unsafe reports,
+  then popular auto-researched guides (10+ requests), then guides under review,
+  then other reports, then lowest quality. Each row says what blocks
+  verification, what to check before launch and which facts are getting old.
+  It is read-only until Supabase; fix a guide by editing its file.
+- **Promotion.** A guide becomes `verified` only when every volatile fact is
+  verified or an explicit estimate and no unsafe report is open (`kb_promote`).
+  `kb_rollback` restores an earlier version as a new version.
+- **Change log.** The About topic shows "What changed": the last five versions
+  of the guide with plain notes (prices, new sights, laws, entry rules, facts
+  newly verified). `npm run kb:index` builds it from git history into
+  `public/kb/changes/`.
+- **Export.** `npm run kb:export` writes guides students added in the live KB
+  back to `data/cities/` so they are reviewed in git (`--all` includes seeds,
+  `--dry-run` shows what would change). Needs Supabase keys.
+
+### Each January
+
+Rules and news are stamped with the year (`rules_and_fines_2026`,
+`whats_new_2026`). In the first week of January run:
+
+```bash
+npm run kb:rollover -- 2027 --dry-run
+npm run kb:rollover -- 2027
+```
+
+This moves each guide's lists under `history.2026`, carries the rules forward
+to `rules_and_fines_2027`, starts `whats_new_2027` empty, adds "Rules and fines
+for 2027" to every guide's check list and bumps `KB_YEAR` in
+`packages/kb-schema/src/city.ts`. Then run `npm run kb:validate` and re-check
+the rules city by city. `kb:freshness` reminds you once the year has turned.
+
 ## Licences
 
 - Weather: Open-Meteo, CC BY 4.0. Credited on every guide.

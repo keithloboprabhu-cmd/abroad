@@ -11,6 +11,8 @@
 import { createHash } from "node:crypto";
 import { cityStatus, completeness, monthNumbers, quality, volatileFields } from "../../src/kb/record.ts";
 import { parseTouristTax } from "../../src/kb/touristTaxParse.ts";
+import { changeNotes } from "../../src/kb/upkeep.ts";
+import { CityRecord } from "../../packages/kb-schema/src/index.ts";
 import { load, readJson } from "./_load.ts";
 
 const dryRun = process.argv.includes("--dry-run");
@@ -48,13 +50,26 @@ async function rest(path: string, init: RequestInit & { prefer?: string } = {}) 
 const upsert = (table: string, rows: unknown[], conflict: string) =>
   rows.length ? rest(`${table}?on_conflict=${conflict}`, { method: "POST", body: JSON.stringify(rows), prefer: "resolution=merge-duplicates,return=minimal" }) : null;
 
+/** "What changed" for the version history, in the words the guide shows. */
+const noteFor = (prev: unknown, next: CityRecord) => {
+  if (!prev) return "First seed";
+  const parsed = CityRecord.safeParse(prev);
+  const notes = parsed.success ? changeNotes(parsed.data, next) : [];
+  return notes.length ? notes.join("; ") : "Seed file changed";
+};
+
 const catalogById = new Map(catalog.map((c) => [c.id, c]));
 const existing: Map<string, { version: number; record: unknown }> = dryRun
   ? new Map()
   : new Map(((await rest("kb_cities?select=id,version,record")) as { id: string; version: number; record: unknown }[]).map((r) => [r.id, r]));
 
 // Countries first: cities reference them.
-const countryRows = countriesFile.countries.map((c) => ({ code: c.code, record: c, status: c.verification === "verified" ? "verified" : "auto_researched", last_researched: countriesFile.meta.last_researched }));
+const countryRows = countriesFile.countries.map((c) => ({
+  code: c.code,
+  record: c,
+  status: c.verification === "verified" ? "verified" : "auto_researched",
+  last_researched: countriesFile.meta.last_researched,
+}));
 
 const cityRows = [];
 const versionRows = [];
@@ -72,13 +87,21 @@ for (const { id, record } of cities) {
   }
   const version = (before?.version ?? 0) + 1;
   const q = quality(r, today);
+  const readOn = new Map(r.sources.map((s) => [s.url, s.accessed]));
   const fieldSources = Object.fromEntries(
     volatileFields(r)
       .filter((f) => f.sources.length)
-      .map((f) => [f.path, f.sources.map((url) => ({ source_id: hash(url).slice(0, 16), url, accessed: r.meta.last_researched, method: "manual" }))]),
+      .map((f) => [f.path, f.sources.map((url) => ({ source_id: hash(url).slice(0, 16), url, accessed: readOn.get(url) ?? r.meta.last_researched, method: "manual" }))]),
   );
   for (const s of r.sources) {
-    sourceRows.set(s.url, { id: hash(s.url).slice(0, 16), url: s.url, title: s.label, publisher: new URL(s.url).hostname.replace(/^www\./, ""), license: "proprietary-terms", fetched_at: s.accessed });
+    sourceRows.set(s.url, {
+      id: hash(s.url).slice(0, 16),
+      url: s.url,
+      title: s.label,
+      publisher: new URL(s.url).hostname.replace(/^www\./, ""),
+      license: "proprietary-terms",
+      fetched_at: s.accessed,
+    });
   }
   cityRows.push({
     id,
@@ -101,7 +124,7 @@ for (const { id, record } of cities) {
     last_verified: cityStatus(r) === "verified" ? r.meta.last_researched : null,
     version,
   });
-  versionRows.push({ city_id: id, version, record: r, field_sources: fieldSources, changed_by: "seed", change_note: before ? "Seed file changed" : "First seed" });
+  versionRows.push({ city_id: id, version, record: r, field_sources: fieldSources, changed_by: "seed", change_note: noteFor(before?.record, r) });
   const tax = parseTouristTax(r.costs.tourist_tax.summary);
   if (tax.kind === "rule") taxRows.push({ city_id: id, rule: tax.rule });
   for (const [name, events] of Object.entries(r.events_by_month)) {
@@ -116,12 +139,18 @@ const stubRows = catalog
   .map((c) => ({ id: c.id, name: c.name, aliases: c.aliases, country_code: c.country_code, location: point(c.lng, c.lat), timezone: c.timezone, status: "stub", origin: "seed" }));
 const stubCountries = [...new Set(stubRows.map((s) => s.country_code))].filter((code) => !countryRows.some((c) => c.code === code));
 
-console.log(`${countryRows.length} countries, ${cityRows.length} cities to write (${unchanged} unchanged), ${stubRows.length} stubs, ${taxRows.length} tax rules, ${eventRows.length} events, ${sourceRows.size} sources.`);
+console.log(
+  `${countryRows.length} countries, ${cityRows.length} cities to write (${unchanged} unchanged), ${stubRows.length} stubs, ${taxRows.length} tax rules, ${eventRows.length} events, ${sourceRows.size} sources.`,
+);
 if (stubCountries.length) console.log(`Stub cities need country rows first; placeholder rows will be added for: ${stubCountries.join(", ")}`);
 if (dryRun) process.exit(0);
 
 await upsert("kb_countries", countryRows, "code");
-await upsert("kb_countries", stubCountries.map((code) => ({ code, record: { code }, status: "stub" })), "code");
+await upsert(
+  "kb_countries",
+  stubCountries.map((code) => ({ code, record: { code }, status: "stub" })),
+  "code",
+);
 await upsert("kb_sources", [...sourceRows.values()], "id");
 await upsert("kb_cities", cityRows, "id");
 await upsert("kb_cities", stubRows, "id");
@@ -131,9 +160,18 @@ for (const id of new Set(eventRows.map((e) => e.city_id))) await rest(`kb_events
 if (eventRows.length) await rest("kb_events", { method: "POST", body: JSON.stringify(eventRows), prefer: "return=minimal" });
 await upsert(
   "kb_destination_stubs",
-  (readJson("data/destination-stubs.json") as { id: string; name: string; lat: number; lng: number; tagline: string; top_3: string[]; how_to_get_there: string; nearest_city_id: string }[]).map(
-    ({ lat, lng, ...s }) => ({ ...s, location: point(lng, lat) }),
-  ),
+  (
+    readJson("data/destination-stubs.json") as {
+      id: string;
+      name: string;
+      lat: number;
+      lng: number;
+      tagline: string;
+      top_3: string[];
+      how_to_get_there: string;
+      nearest_city_id: string;
+    }[]
+  ).map(({ lat, lng, ...s }) => ({ ...s, location: point(lng, lat) })),
   "id",
 );
 console.log(`Seeded. ${stubs.length} destination stubs.`);
