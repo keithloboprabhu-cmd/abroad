@@ -1,0 +1,71 @@
+{
+  "code": "ZA",
+  "name": "South Africa",
+  "schengen": false,
+  "eu": false,
+  "currency": "ZAR (South African rand)",
+  "languages": [
+    "Twelve official languages, including English, Afrikaans, isiZulu, isiXhosa, Sesotho, Setswana and South African Sign Language",
+    "English is the language of business, signs and tourism everywhere; Afrikaans is widely spoken in the Western Cape, isiXhosa in Cape Town's townships, isiZulu and Sesotho in Johannesburg"
+  ],
+  "entry_us_citizens": {
+    "summary": "South Africa is outside Schengen, so Schengen rules do not apply. US passport holders are visa-exempt for visits of up to 90 days, with no visa fee. Your passport must be valid for at least 30 days after you leave South Africa and must have two consecutive completely blank visa pages on arrival (endorsement pages at the back do not count); airlines and border officers refuse travellers who do not have them. If you arrive from a country with yellow fever risk, including after a transit there, you must show a yellow fever vaccination certificate. Students staying longer than 90 days or enrolling at a South African university need a study visa from a South African mission before travel; it cannot be switched from visitor status on arrival.",
+    "cost": "No visa fee for visits up to 90 days",
+    "verification": "verified",
+    "sources": [
+      "https://www.dha.gov.za/index.php/immigration-services/exempt-countries",
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "entry_notes_unverified": "The 90-day exemption is from the Department of Home Affairs' exempt-countries list and the passport validity, two-blank-page and yellow-fever rules from the State Department's country information feed, both read on 2026-11-26. That a study visa must be obtained before travel and cannot be changed on arrival is background knowledge; check with your program and the South African embassy. Special documentation rules for travelling minors exist but are unlikely to apply to college students.",
+  "drinking_age": "18 (bars, bottle stores and clubs ask for ID; carry a copy of your passport)",
+  "cannabis": {
+    "status": "private adult use and cultivation not a crime; public use and any buying or selling illegal",
+    "summary": "In the 2018 Prince judgment the Constitutional Court ruled that adults may use, possess and grow cannabis for their own consumption in private, and struck down the criminal ban on private use. The Cannabis for Private Purposes Act (Act 7 of 2024), signed on 29 May 2024, writes that into law: adults may grow and use cannabis privately, while smoking it in public and selling it remain criminal offences, and the Act sets up a way to expunge old possession convictions. The Act's quantity limits are set by regulations; the Justice Department published draft regulations in February 2026 proposing up to 750 g and five plants per adult in a private place, and the most recent reports found say Parliament still had to approve them before the Act is brought fully into force. There is no legal retail market: any shop, 'club', dispensary or delivery service that sells cannabis or takes 'membership fees' for it operates in a legal grey area at best and can be raided, and buyers are not protected. Do not smoke in public, in cars, on beaches or at university residences, never drive after using it, and do not try to take cannabis or CBD products across any border.",
+    "verification": "verified",
+    "sources": [
+      "https://cms.law/en/int/expert-guides/cms-expert-guide-to-A-legal-roadmap-to-cannabis/south-africa",
+      "https://www.gov.za/news/media-statements/justice-and-constitutional-development-draft-regulations-under-cannabis",
+      "https://www.businessday.co.za/news/2026-02-04-proposed-rules-cap-private-cannabis-possession-at-750g/",
+      "https://norml.org/news/2024/06/13/south-africa-legislation-becomes-law-regulating-personal-cannabis-use/"
+    ]
+  },
+  "cannabis_note": "The Act was gazetted on 3 June 2024 (from search results; the SAFLII law-library page refused automated fetches). Public smoking and sale being offences under the Act is from the CMS law-firm guide (June 2024); the 750 g and five-plant draft limits from BusinessDay (4 February 2026); the comment deadline (5 March 2026) from the Justice Department's statement of 3 February 2026. No report confirming Parliament's approval of the final regulations or a commencement proclamation was found as of 2026-11-26, so check the current status. Whether a commercial cannabis market will be legalised under the government's hemp and cannabis policy is undecided.",
+  "emergency": {
+    "general": "10111 (police; the State Department lists it for all emergencies)",
+    "ambulance": "10177 (public ambulance)",
+    "mobile": "112 from any mobile phone"
+  },
+  "emergency_note": "10111 is from the State Department's country information. 10177 and 112 are background knowledge. Public ambulances can be slow outside the big cities; private ambulance services (ER24, Netcare 911) are faster if your insurance covers them, and the State Department notes many travellers take a taxi or car to hospital instead. The US Embassy in Pretoria is on 012 431 4000; there are consulates in Johannesburg, Cape Town and Durban.",
+  "plugs": "Type M (big three round pins) is the standard wall socket, with Type N and the two-pin Type C 'Europlug' also common; 230V. Buy a Type M adapter on arrival at a supermarket or pharmacy; many hostels and hotels also have Type C outlets.",
+  "tipping": "Expected. 10-15% for table service in restaurants (check whether a service charge is already on the bill, which is common for groups). Petrol attendants who fill up and clean the windscreen get about R10-R20, and informal car guards in parking areas expect a few rand when you leave. Round up for app rides, and tip tour guides.",
+  "tap_water": "Municipal tap water in Cape Town, Stellenbosch and Johannesburg meets national drinking standards and is safe to drink. Outside the big cities, or if there are local notices of contamination after floods or burst pipes, use bottled water. Cape Town came close to running dry in the 2018 'Day Zero' drought; water is still treated as precious there, so keep showers short.",
+  "tap_water_note": "The State Department says tap water is not safe in many areas of South Africa; that refers mostly to rural areas and small towns. Metro water quality is background knowledge, not checked against a municipal report in this research.",
+  "payments": "Cards and phone payments (Apple Pay, Google Pay, contactless) are accepted almost everywhere in cities, including many market stalls. Carry a little cash in small notes for car guards, tips, minibus taxis and informal traders. Never let a card leave your sight; staff bring a portable card machine to the table. Use ATMs inside malls, banks or busy shops in daylight, refuse help from strangers at an ATM, and cover the keypad: the State Department warns that skimming devices are common and that thieves pose as helpers at 'broken' machines to swap or steal cards.",
+  "rideshare_apps": [
+    "Uber",
+    "Bolt",
+    "inDrive"
+  ],
+  "rideshare_note": "Uber and Bolt are cheap, widely used and the safest everyday way to get around after dark in all three cities. Check the plate, car and driver's name before you get in, sit in the back, share your trip, and do not accept offers from people who approach you claiming to be your driver, a known problem at Cape Town airport. The State Department tells its staff not to hail taxis on the street or use minibus taxis or taxi ranks, and advises pickups away from taxi ranks because of tensions between taxi and app drivers.",
+  "transit_note": "Public transport is patchy. Cape Town has the MyCiTi bus network (card-based) and Johannesburg-Pretoria has the Gautrain rapid rail and its buses; both are safe and modern. Metrorail commuter trains are cheap but the State Department bars its own staff from using them because of crime. Minibus taxis carry most South Africans but are unregulated and accident-prone; use them only with someone local who knows the routes. Long distances are covered by low-cost flights (FlySafair, Lift, Airlink) or intercity coaches. Drive on the left; a valid US state licence is accepted for stays under six months.",
+  "safety_note": "The State Department rates South Africa Level 2 because of crime, terrorism, unrest and kidnapping. Practical habits matter more than avoiding whole areas: use Uber or Bolt rather than walking after dark, even for short distances; keep your phone out of sight on the street and away from car windows; never leave anything visible in a parked car (smash-and-grab thefts at traffic lights and car break-ins are common); keep windows up and doors locked when driving and avoid driving at night outside cities; carry one card and a day's cash; and visit townships with a licensed local guide or organisation rather than on your own. Hike popular routes in groups, never alone. Protests and strikes can block roads at short notice: avoid them.",
+  "load_shedding_note": "Rolling blackouts ('load shedding') hit South Africa hard until 2024. Eskom's 2026 Winter Outlook projected no load shedding for April to August 2026, and on 29 June 2026 the government reported 406 consecutive days without it. Local 'load reduction' cuts in some high-risk neighbourhoods have continued separately, though Eskom said in April 2026 that the Western Cape had been fully removed from load reduction schedules. If cuts return, the EskomSePush app shows schedules; traffic lights go out, so treat dark intersections as four-way stops and keep a power bank charged.",
+  "health_notes": "See a travel doctor a month before you go about routine vaccines; hepatitis A, hepatitis B and typhoid are commonly advised, and rabies for long rural stays. Cape Town, Stellenbosch and Johannesburg have no malaria, but Kruger National Park and the north-east lowveld do, especially from about October to May: take antimalarials and repellent for a safari there. You need a yellow fever certificate only if you arrive from a yellow fever risk country. HIV prevalence is very high; use condoms, and seek post-exposure prophylaxis (PEP) within 72 hours after any possible exposure or sexual assault. Tuberculosis is common. Private hospitals in the cities are good but want a deposit or card before admitting you, while public hospitals are overstretched, so carry travel or student health insurance with medical evacuation. Johannesburg is at about 1,750 m (5,751 ft); some people feel short of breath for a day or two. The sun is strong all year: use sunscreen and carry water on hikes. Bring prescriptions in their original packaging. Dial 10177 for a public ambulance or use a private service.",
+  "health_notes_note": "Disease list, yellow fever rule, hospital deposits and Johannesburg's altitude are from the State Department's country information feed (2026-11-26). Malaria-free status of the three cities and the Kruger malaria season are background knowledge from CDC guidance, not reopened in this research.",
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zaf.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution, due to crime, terrorism, unrest and kidnapping; advisory published 26 May 2025 and still current, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. It notes that US government staff need special authorisation to visit many informal settlements (townships) in and around Cape Town.",
+  "sim": "Buy a prepaid SIM from Vodacom, MTN, Cell C or Telkom at the airport or any mall; by law (RICA) you must show your passport and an address to register it. An eSIM that names South Africa works for short trips. Data is relatively expensive, so buy bundles rather than paying out of bundle.",
+  "driving_side": "left",
+  "student_cards": "Bring your university ID and an ISIC card. Some student rates accept any valid student card (the Table Mountain cableway's ticket-office student fare takes international cards), but others are for students at South African institutions only (Kirstenbosch), and many sights and national parks charge non-South Africans a higher rate than locals.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://www.eskom.co.za/media-statement-winter-outlook-for-power-grid-again-predicts-no-loadshedding-system-stability-enables-key-energy-security-decisions-to-be-updated/",
+    "https://www.sanews.gov.za/node/82507"
+  ],
+  "verification": "knowledge"
+}

@@ -1,0 +1,706 @@
+{
+  "id": "cape-town",
+  "name": "Cape Town",
+  "country_code": "ZA",
+  "region": "Africa",
+  "lat": -33.9249,
+  "lng": 18.4241,
+  "timezone": "Africa/Johannesburg",
+  "currency": "ZAR",
+  "languages": [
+    "English",
+    "Afrikaans",
+    "isiXhosa"
+  ],
+  "tagline": "A flat-topped mountain over the city, two oceans, penguins, winelands next door and a rand that makes eating out cheap.",
+  "study_abroad": {
+    "hub_level": "major",
+    "host_institutions": [
+      "University of Cape Town (UCT)",
+      "University of the Western Cape (UWC)",
+      "Cape Peninsula University of Technology (CPUT)",
+      "Stellenbosch University (50 km away)",
+      "US program centers (CIEE, SIT, IES and others) based around UCT and in Rondebosch"
+    ],
+    "note": "South Africa's most popular study-abroad city for US students. UCT's campus sits on the slopes of Devil's Peak, and most students live in Rondebosch, Observatory or Claremont. The US advisory for South Africa is Level 2 (see country rules)."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "CPT",
+        "name": "Cape Town International",
+        "km_to_center": 20
+      }
+    ],
+    "main_rail_stations": [
+      "Cape Town station (Shosholoza Meyl long-distance trains to Johannesburg; Metrorail commuter lines)"
+    ],
+    "intercity_bus": "Intercity coaches (Intercape, Greyhound-successor lines and others) leave from the coach terminal beside Cape Town station for the Garden Route, Johannesburg and Namibia; the Baz Bus hop-on hop-off backpacker service runs along the Garden Route."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "CPT",
+      "mode": "rideshare (Uber or Bolt)",
+      "route": "Request in the app and walk to the designated e-hailing pickup area in the parkade; follow the airport signs",
+      "to": "City Bowl, V&A Waterfront or Sea Point",
+      "minutes": 28,
+      "price": 197,
+      "currency": "ZAR",
+      "notes": "Uber says an average UberX ride from CPT over the past six months took 28 minutes and cost R197; there is no flat rate, and rush hour adds time and surge pricing. This is the cheapest practical option now that the MyCiTi airport bus is suspended. Do not accept offers from people in the arrivals hall who say they are Uber drivers: in June 2026 travellers reported fake drivers charging ten times the normal fare. Check the plate and driver's name in the app before getting in.",
+      "verification": "verified",
+      "sources": [
+        "https://www.uber.com/global/en/r/airports/cpt/taxi",
+        "https://www.ewn.co.za/2026/06/18/cape-town-airport-passengers-warned-about-fake-uber-drivers"
+      ]
+    },
+    {
+      "from_iata": "CPT",
+      "mode": "bus (MyCiTi A01)",
+      "route": "MyCiTi A01 Airport to Civic Centre",
+      "to": "Civic Centre station, city centre",
+      "minutes": null,
+      "price": null,
+      "currency": "ZAR",
+      "notes": "Suspended. The City of Cape Town halted the MyCiTi airport service on 1 December 2022 because of fuel costs and low ridership, and the official MyCiTi airport page still says the service is temporarily suspended as of November 2026; the 2026/27 MyCiTi fare table has no airport fare. Check myciti.org.za before you fly in case it returns.",
+      "verification": "verified",
+      "sources": [
+        "https://www.myciti.org.za/en/routes/",
+        "https://www.myciti.org.za/en/contact/media-releases/myciti-airport-service-suspended-as-of-1-december-2022/",
+        "https://www.myciti.org.za/en/contact/media-releases/fare-adjustments-2026/"
+      ]
+    },
+    {
+      "from_iata": "CPT",
+      "mode": "metered taxi or pre-booked shuttle",
+      "route": "Licensed airport taxis from the official rank outside arrivals, or a hotel or hostel transfer booked ahead",
+      "to": "Anywhere in the city",
+      "minutes": 30,
+      "price": null,
+      "currency": "ZAR",
+      "notes": "Use only the marked taxi rank or a pre-booked transfer; agree the fare or confirm the meter before setting off. Usually dearer than Uber or Bolt. Many hostels arrange pickups; useful if you land late at night without data.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "MyCiTi buses (card only, no cash, no bank cards) cover the City Bowl, V&A Waterfront, Sea Point, Camps Bay, Hout Bay and the northern suburbs. They do not reach the southern suburbs around UCT, where students rely on Uber and Bolt, the free Jammie Shuttle (UCT students) and Golden Arrow buses. Most visitors use ride-hailing after dark.",
+    "tickets": [
+      {
+        "name": "MyCiTi Mover fare, 0-5 km, off-peak (saver)",
+        "price": 15,
+        "currency": "ZAR",
+        "notes": "R19.50 in the weekday peaks (06:45-08:00 and 16:15-17:30); 5-10 km costs R19.50 off-peak, R25.50 peak. Load Mover value on a my connect card and tap in and out; free transfers within 45 minutes. Fares from 1 July 2026.",
+        "verification": "verified",
+        "sources": [
+          "https://www.myciti.org.za/en/contact/media-releases/fare-adjustments-2026/",
+          "https://www.myciti.org.za/en/myconnect-fares/pay-as-you-go/"
+        ]
+      },
+      {
+        "name": "my connect card",
+        "price": 40,
+        "currency": "ZAR",
+        "notes": "Needed for every MyCiTi trip; sold at station kiosks and some retailers. The new card launched on 14 February 2026 does not expire; card vending machines were withdrawn on 13 February 2026, so load value at kiosks or shops.",
+        "verification": "verified",
+        "sources": [
+          "https://www.myciti.org.za/en/myconnect-fares/get-your-myconnect-card/",
+          "https://www.myciti.org.za/en/campaigns/payment-system-changes-and-improvements/"
+        ]
+      },
+      {
+        "name": "MyCiTi Day Pass (1, 3 or 7 days)",
+        "price": 130,
+        "currency": "ZAR",
+        "notes": "1 day R130, 3 days R290, 7 days R420; unlimited travel on all routes. Only worth it if you ride a lot (for example the Sea Point-Camps Bay-Hout Bay coast).",
+        "verification": "verified",
+        "source": "https://www.myciti.org.za/en/myconnect-fares/multi-day-packages/"
+      }
+    ],
+    "passes": [
+      "Load Mover value rather than Standard value: Mover fares are cheaper at all times.",
+      "Monthly Pass R1,500 for heavy commuters on MyCiTi routes.",
+      "UCT students get the free Jammie Shuttle between campus and nearby residences and suburbs."
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "MyCiTi (official app with live bus times)",
+      "Uber",
+      "Bolt",
+      "Google Maps",
+      "EskomSePush (power-cut alerts, if load shedding returns)"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "inDrive"
+    ],
+    "bikes_scooters": "Few bike lanes away from the Sea Point promenade and the city's newer routes; bike hire shops rent for the promenade and Cape Point. No large dockless scooter scheme to rely on.",
+    "night_transport": "MyCiTi buses stop running in the evening (times vary by route; check the app). After dark, use Uber or Bolt door to door rather than walking, even short distances in the city centre."
+  },
+  "neighborhoods": [
+    {
+      "name": "City Bowl / Gardens / Tamboerskloof",
+      "vibe": "Hostels, cafes and bars on Kloof and Bree streets under Table Mountain",
+      "stay_here_if": "You want central, walkable-by-day and close to the cableway and Lion's Head"
+    },
+    {
+      "name": "Sea Point / Green Point",
+      "vibe": "Seafront promenade, tidal pools, cheap eats, MyCiTi buses",
+      "stay_here_if": "You want ocean runs and sunsets with good transport"
+    },
+    {
+      "name": "Observatory ('Obs')",
+      "vibe": "Bohemian student suburb near UCT with cheap bars and backpackers",
+      "stay_here_if": "You are studying at UCT and want a student scene on a budget"
+    },
+    {
+      "name": "Rondebosch / Claremont / Newlands",
+      "vibe": "Leafy southern suburbs around UCT, malls and student residences",
+      "stay_here_if": "You want quiet, near campus and Kirstenbosch"
+    },
+    {
+      "name": "Woodstock / Salt River",
+      "vibe": "Street art, design studios, Saturday Neighbourgoods-style markets",
+      "stay_here_if": "You like creative districts; go by car or app ride after dark"
+    },
+    {
+      "name": "Muizenberg",
+      "vibe": "Colourful beach huts, beginner surf, laid-back False Bay town",
+      "stay_here_if": "You want to learn to surf and do not mind being 30-40 minutes out"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Table Mountain (cableway or hike)",
+      "category": "viewpoint",
+      "why": "The city's icon: views over both oceans from the flat summit; ride the rotating cable car or hike up Platteklip Gorge (2-3 hours).",
+      "price_note": "Cableway 2026/27: online adult return R475 (one way R300); ticket office R530. Students with a valid international or local student card pay R320 return at the Lower Station ticket office only. Tickets valid for 7 days. Hiking is free.",
+      "booking": "recommended",
+      "student_tip": "Bring your student card and buy at the ticket office for the R320 rate. The cableway closes in high wind, so check its status the morning you go; hike only in a group, start early and carry water and a jacket.",
+      "verification": "verified",
+      "source": "https://www.tablemountain.net/plan-your-visit/ticket-prices"
+    },
+    {
+      "name": "Robben Island",
+      "category": "history",
+      "why": "The prison island where Nelson Mandela spent 18 of his 27 years in jail; tours are led by former political prisoners.",
+      "price_note": "Ferry and guided tour from the Nelson Mandela Gateway at the V&A Waterfront, about 3.5 hours in all. Non-South Africans pay a higher rate than South Africans; check the current price on robben-island.org.za.",
+      "booking": "required",
+      "student_tip": "Book on the official site days ahead in summer; ferries are cancelled in rough seas, so do not leave it to your last day.",
+      "verification": "knowledge"
+    },
+    {
+      "name": "Cape Point and the Cape of Good Hope",
+      "category": "outdoors",
+      "why": "Cliffs, baboons, ostriches and empty beaches at the tip of the peninsula, via Chapman's Peak Drive.",
+      "price_note": "SANParks conservation fee for foreign adults R592 per day from 1 November 2026 to 31 October 2027 (cheaper for South Africans).",
+      "booking": "none",
+      "student_tip": "Split a rental car or an app ride with friends and combine with Boulders Beach the same day. Never feed or carry food near the baboons.",
+      "verification": "verified",
+      "source": "https://www.riotimesonline.com/kruger-cape-point-park-fees-1-november-2026/"
+    },
+    {
+      "name": "Boulders Beach penguins (Simon's Town)",
+      "category": "outdoors",
+      "why": "A colony of endangered African penguins on boardwalks and a sheltered swimming beach.",
+      "price_note": "Foreign adults R282 per day from 1 November 2026 (2026/27 SANParks fee).",
+      "booking": "none",
+      "student_tip": "Go early to beat tour buses; Foxy Beach boardwalk has the best views, Boulders Beach itself lets you swim near the birds.",
+      "verification": "verified",
+      "source": "https://www.riotimesonline.com/kruger-cape-point-park-fees-1-november-2026/"
+    },
+    {
+      "name": "Kirstenbosch National Botanical Garden",
+      "category": "outdoors",
+      "why": "Gardens of fynbos and proteas on the back of Table Mountain, the Boomslang canopy walkway and summer sunset concerts.",
+      "price_note": "International adults R270 (2026-27); South African students R60. Card or online only, no cash. Open 08:00-19:00 September-March, 08:00-18:00 April-August.",
+      "booking": "none",
+      "student_tip": "Hike up Skeleton Gorge or Nursery Ravine to the summit from here, in a group of five or more, and bring a picnic for a Sunday concert in summer.",
+      "verification": "verified",
+      "source": "https://www.sanbi.org/gardens/kirstenboch/visitor-information/information/"
+    },
+    {
+      "name": "Lion's Head",
+      "category": "outdoors",
+      "why": "The city's favourite hike: a spiral path with chains and ladders to a 360-degree summit; full-moon and sunrise hikes are a ritual.",
+      "price_note": "Free (part of Table Mountain National Park's open-access area).",
+      "booking": "none",
+      "student_tip": "Go up for sunrise or sunset with a headlamp and a group; the last section is steep and gets crowded on full-moon nights."
+    },
+    {
+      "name": "Bo-Kaap",
+      "category": "neighborhood",
+      "why": "Steep cobbled streets of brightly painted houses, the heart of the Cape Malay community, mosques and spice shops.",
+      "price_note": "Free to walk; Bo-Kaap Museum is paid.",
+      "booking": "none",
+      "student_tip": "Take a Cape Malay cooking class or eat a koesister on a Sunday morning; it is a residential area, so be respectful with photos."
+    },
+    {
+      "name": "District Six Museum",
+      "category": "museum",
+      "why": "The story of the mixed inner-city community bulldozed under apartheid, told partly by former residents.",
+      "price_note": "Paid; small entry fee (check the museum's site).",
+      "booking": "none",
+      "student_tip": "Go before Robben Island or a township tour for context."
+    },
+    {
+      "name": "V&A Waterfront and Zeitz MOCAA",
+      "category": "museum",
+      "why": "Harbour shops, food market and seals, plus Africa's largest contemporary art museum in a carved-out grain silo.",
+      "price_note": "Waterfront free; Zeitz MOCAA paid (check prices on its site). Museum open daily 10:00-18:00; free one-hour tours on weekdays at 12:30.",
+      "booking": "none",
+      "student_tip": "Join the free weekday tour at Zeitz MOCAA, then eat at the Watershed or Time Out Market food halls.",
+      "verification": "verified",
+      "source": "https://zeitzmocaa.museum/visit/"
+    },
+    {
+      "name": "Muizenberg and the False Bay beaches",
+      "category": "outdoors",
+      "why": "Warm(er) water, painted beach huts and cheap surf lessons; Kalk Bay next door has tidal pools, harbour fish and chips and junk shops.",
+      "price_note": "Free; surfboard and wetsuit hire from surf schools on the beachfront.",
+      "booking": "none",
+      "student_tip": "Atlantic beaches like Clifton and Camps Bay are prettier but icy; swim at Muizenberg and watch for shark-spotter flags."
+    }
+  ],
+  "free_and_cheap": [
+    "Hike Lion's Head, Platteklip Gorge or Signal Hill (free)",
+    "Sea Point promenade walk or run at sunset",
+    "Sunset at Signal Hill or Camps Bay",
+    "St James and Dalebrook tidal pools near Kalk Bay",
+    "Company's Garden and the Slave Lodge area in the city centre",
+    "Free weekday tour at Zeitz MOCAA"
+  ],
+  "student_discounts": [
+    "Table Mountain Cableway: R320 return with a valid international or local student card (ticket office only)",
+    "Bring an ISIC card and ask at museums and theatres; some student rates are for South African students only (Kirstenbosch's R60 rate)",
+    "UCT and other campus IDs unlock the Jammie Shuttle and campus events"
+  ],
+  "hidden_gems": [
+    "Kalk Bay harbour and its secondhand bookshops",
+    "Silvermine Nature Reserve reservoir swim and walk",
+    "Woodstock street-art walk with a local guide",
+    "The Old Biscuit Mill area on a Saturday",
+    "Pipe Track walk below the Twelve Apostles",
+    "Chapman's Peak Drive at sunset"
+  ],
+  "day_trips": [
+    {
+      "name": "Cape Point and Boulders Beach",
+      "minutes": 90,
+      "mode": "car or app ride via Chapman's Peak or the False Bay coast",
+      "why": "Cliffs, penguins and the Cape of Good Hope in one loop"
+    },
+    {
+      "name": "Stellenbosch",
+      "minutes": 50,
+      "mode": "car or app ride (Metrorail runs there but is not recommended)",
+      "why": "Oak-lined university town and wine estates"
+    },
+    {
+      "name": "Franschhoek",
+      "minutes": 75,
+      "mode": "car or tour",
+      "why": "Wine Tram hop-on hop-off tasting route and Huguenot history"
+    },
+    {
+      "name": "Hermanus",
+      "minutes": 105,
+      "mode": "car or tour",
+      "why": "Southern right whales from the cliffs, roughly June to November"
+    },
+    {
+      "name": "West Coast National Park and Langebaan",
+      "minutes": 90,
+      "mode": "car",
+      "why": "Lagoon, kite-surfing and spring wildflowers (August-September)"
+    },
+    {
+      "name": "Hout Bay and the Twelve Apostles coast",
+      "minutes": 30,
+      "mode": "MyCiTi bus or app ride",
+      "why": "Harbour market, seals and the Atlantic coast road"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "stellenbosch",
+    "johannesburg",
+    "nairobi"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Gatsby (a huge sub roll of chips, meat and sauce, made for sharing)",
+      "Cape Malay curry, bobotie and samoosas in the Bo-Kaap",
+      "Braai (barbecue) with boerewors",
+      "Snoek or hake and chips at Kalk Bay or Hout Bay harbour",
+      "Bunny chow",
+      "Malva pudding and koeksisters",
+      "Chenin blanc and pinotage from the Winelands"
+    ],
+    "cheap_eats": [
+      "Gatsby shops in Athlone and the city (one feeds two to four people)",
+      "Food halls at the Old Biscuit Mill (Saturdays), V&A Watershed and Time Out Market",
+      "Bo-Kaap takeaways for curry and rotis",
+      "Lunch specials on Kloof and Bree streets",
+      "Woolworths and Checkers ready meals for self-catering"
+    ],
+    "coffee": [
+      "Truth Coffee Roasting (steampunk roastery, Buitenkant St)",
+      "Origin Coffee Roasting (De Waterkant)",
+      "Rosetta Roastery (Woodstock)"
+    ],
+    "markets": [
+      "Neighbourgoods Market at the Old Biscuit Mill, Woodstock (Saturdays)",
+      "Oranjezicht City Farm Market (weekends, V&A area)",
+      "Bay Harbour Market, Hout Bay (weekends)",
+      "Greenmarket Square (crafts, weekdays)"
+    ],
+    "typical_prices": {
+      "coffee": 35,
+      "beer": 45,
+      "cheap_meal": 120,
+      "sit_down_meal": 300,
+      "currency": "ZAR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Long Street",
+        "vibe": "The old backpacker party strip: bars with balconies, clubs and live music into the early hours; busy and rowdy"
+      },
+      {
+        "name": "Bree Street and Kloof Street",
+        "vibe": "Cocktail bars, wine bars and restaurants that turn into bars; a bit pricier and calmer"
+      },
+      {
+        "name": "Camps Bay strip",
+        "vibe": "Sundowners facing the Atlantic in summer"
+      },
+      {
+        "name": "De Waterkant",
+        "vibe": "Small LGBTQ+ friendly bar and club cluster near Green Point"
+      },
+      {
+        "name": "Observatory (Lower Main Road)",
+        "vibe": "Cheap student bars near UCT"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Café Caprice",
+        "type": "beach bar",
+        "note": "Camps Bay sundowner institution on Victoria Road since the early 2000s, open daily from noon (from 9am Tuesday-Sunday) to midnight or 1am"
+      },
+      {
+        "name": "Mødular",
+        "type": "club",
+        "note": "Techno and house club on Riebeek Street in the city centre since 2017, with local and international DJs most Friday and Saturday nights (listings through November 2026)"
+      }
+    ],
+    "venues_note": "Venues change often; verify each is open before display. Café Caprice was confirmed by its own website (opening hours listed in November 2026); Mødular by club-night listings for 20 and 21 November 2026.",
+    "typical_hours": "Bars fill from about 9pm; clubs run to 2-4am on Thursday to Saturday. Sundowners on the Atlantic seaboard start around 6-7pm in summer.",
+    "dress_code_note": "Smart-casual in Bree, Kloof and Camps Bay bars; some clubs refuse sportswear and flip-flops. Carry a copy of your passport as ID; clubs often set their own minimum age above 18.",
+    "student_nights": "Observatory bars and Long Street spots run cheap drink specials midweek; UCT student societies hold their own parties. Arrive and leave by Uber or Bolt, stay with your group and watch your drink."
+  },
+  "cannabis": {
+    "status": "private adult use and cultivation not a crime; public use and any buying or selling illegal",
+    "summary": "See country rules. Smoking on beaches, hiking trails, in parks or on the street is public use and an offence. Shops and 'clubs' that sell cannabis have no legal licence to do so.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in public places, including streets and most beaches, is banned under City of Cape Town by-laws and can bring a fine; alcohol is also banned on Table Mountain National Park beaches and picnic sites unless signs say otherwise. Liquor stores close in the evening and do not sell on Sundays in the Western Cape.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Cape Town Street Parade / Kaapse Klopse minstrel carnival (around 2 January, 'Tweede Nuwe Jaar')",
+      "Kirstenbosch Summer Sunset Concerts (Sundays, November to April)"
+    ],
+    "Feb": [
+      "Cape Town Pride (late February or early March)"
+    ],
+    "Mar": [
+      "Cape Town Cycle Tour round the peninsula",
+      "Cape Town International Jazz Festival (late March or April)",
+      "Human Rights Day (21 March)"
+    ],
+    "Apr": [
+      "Two Oceans Marathon (Easter weekend)",
+      "Freedom Day (27 April)"
+    ],
+    "Jun": [
+      "Youth Day (16 June)",
+      "Whale season starts along the coast"
+    ],
+    "Aug": [
+      "West Coast wildflower season (August to September)",
+      "Women's Day (9 August)"
+    ],
+    "Sep": [
+      "Heritage Day braais (24 September)"
+    ],
+    "Oct": [
+      "Rocking the Daisies music festival near Darling"
+    ],
+    "Dec": [
+      "Adderley Street festive lights",
+      "Summer holiday season and New Year's Eve at the V&A Waterfront"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Feb",
+      "Mar",
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Sep",
+      "May",
+      "Dec",
+      "Jan"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec-Jan",
+        "why": "South African summer holidays: peak prices, booked-out hostels, traffic and long cableway queues"
+      },
+      {
+        "month": "Jun-Aug",
+        "why": "Winter storms and rain, short days and cold houses without heating; cheapest time and best for whale watching"
+      },
+      {
+        "month": "Nov-Feb",
+        "why": "The south-easterly 'Cape Doctor' wind often closes the cableway and makes beaches unpleasant"
+      }
+    ],
+    "weather_summary": "Mediterranean: dry, sunny and windy summers (December to March, often 25-30°C) and cool, wet winters (June to August) with Atlantic storms. The Atlantic is cold all year; False Bay is a few degrees warmer. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      250,
+      550
+    ],
+    "budget_hotel": [
+      900,
+      1700
+    ],
+    "mid_hotel": [
+      1700,
+      3500
+    ],
+    "daily_budget": 950,
+    "currency": "ZAR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "1% of the room price, charged only by establishments that collect the voluntary TOMSA tourism levy (many hotels, guesthouses and some hostels do; the levy appears as a separate line on the bill). Cape Town has no separate municipal bed tax.",
+      "verification": "verified",
+      "sources": [
+        "https://nightsbridge.screenstepslive.com/a/2095449-deciding-if-the-tourism-levy-tomsa-is-right-for-your-property",
+        "https://tomsa.co.za/how-the-contributions-work/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "South Africa is Level 2 in the US advisory. Most student visits are trouble-free if you follow local habits: ride-hail after dark instead of walking, keep phones out of sight, never leave anything in a parked car, and hike popular routes in groups. Opportunistic theft is the most common problem; armed robbery happens, so hand over valuables if threatened.",
+    "pickpocket_hotspots": [
+      "Long Street and the city centre late at night",
+      "Greenmarket Square and the station area",
+      "Crowded beaches and the V&A Waterfront at peak times",
+      "MyCiTi stations and Metrorail trains"
+    ],
+    "scams": [
+      "People in the airport arrivals hall posing as Uber drivers and charging many times the normal fare",
+      "'Helpers' at ATMs who swap or skim your card; use machines inside malls or banks",
+      "Phone snatching from café tables and car windows",
+      "Unofficial car guards in tourist spots demanding large tips; a few rand is normal"
+    ],
+    "areas_caution_night": [
+      "The city centre (CBD) once offices close, including the walk between bars on Long Street; take an app ride even for a few blocks",
+      "Hiking trails and mountain paths after dark or alone; the Kirstenbosch garden warns that muggings on the mountain have increased and advises groups of five or more",
+      "Informal settlements (townships): visit by day with a licensed guide or a known organisation, not on your own"
+    ],
+    "emergency": "10111 (police), 112 from mobiles, Table Mountain National Park emergency 086 110 6417",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://www.sanbi.org/gardens/kirstenboch/visitor-information/safety-on-the-mountain/"
+    ]
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and phone payments work almost everywhere, including Kirstenbosch (which no longer takes cash) and most market stalls. Keep small notes for car guards, tips and the occasional cash-only takeaway.",
+    "tap_water": "Safe to drink. Cape Town nearly ran out of water in the 2018 drought, so locals still save water: keep showers short.",
+    "plug": "Type M (three large round pins) and Type C/N, 230V",
+    "sim_esim": "See country rules.",
+    "closures": "Shops open on Sundays in malls and at the Waterfront; liquor stores close Sundays. Public holidays (21 March, 27 April, 16 June, 9 August, 24 September, 16 December) close offices and banks.",
+    "lgbtq": "South Africa's constitution bans discrimination on sexual orientation and same-sex marriage is legal; Cape Town is the most openly LGBTQ+ friendly city in Africa, with De Waterkant as its hub and Pride in late summer.",
+    "accessibility": "MyCiTi buses have level boarding and ramps; the cableway is wheelchair accessible, and most of Kirstenbosch is too. Elsewhere, kerbs, hills and patchy pavements make it hard going; adapted vehicles can be booked through some taxi firms."
+  },
+  "etiquette": [
+    "Greet people ('Hi, how are you?') before asking for anything",
+    "'Now now' means soon, 'just now' means some time later",
+    "Tip car guards and petrol attendants a few rand",
+    "Ask before photographing people, especially in the Bo-Kaap and townships",
+    "Save water and electricity: they are scarce resources here"
+  ],
+  "rules_and_fines_2026": [
+    "MyCiTi fare evasion penalty is R700, and failing to tap out costs a R15 penalty (R41 after the second time)",
+    "Drinking in public, including on most beaches, is banned and can be fined",
+    "Smoking cannabis in public is an offence (see country rules)",
+    "Feeding baboons is illegal and fined in Table Mountain National Park",
+    "A SIM card must be registered with your passport (RICA) before it works"
+  ],
+  "whats_new_2026": [
+    "MyCiTi launched a new non-expiring my connect card for R40 on 14 February 2026 and withdrew its card vending machines; fares rose on 1 July 2026",
+    "The MyCiTi airport bus remains suspended in November 2026; ride-hailing is the main budget transfer",
+    "Table Mountain Cableway 2026/27 prices from 1 July 2026: R475 online return, R320 for students at the ticket office",
+    "SANParks fees for foreign adults from 1 November 2026: R592 for Cape Point, R282 for Boulders",
+    "Load shedding has been suspended since May 2025; Eskom said in April 2026 the Western Cape had been taken off load-reduction schedules"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 6,
+    "trip_tags": [
+      "hiking",
+      "beaches",
+      "nature",
+      "food",
+      "wine",
+      "history",
+      "nightlife"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan",
+      "Mar"
+    ],
+    "notes": "Food, drink and wine are cheap for dollar earners; lodging in the City Bowl and Sea Point and daily app rides push costs toward Lisbon level. No public transport from the airport, and you will want a car or a tour for Cape Point and the Winelands. Boost February-April and October-November; penalize late December-mid January crowds and June-August rain."
+  },
+  "entry_us_citizens": {
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "sources": [
+    {
+      "label": "Uber: average UberX fare and time from CPT",
+      "url": "https://www.uber.com/global/en/r/airports/cpt/taxi",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "EWN: fake Uber drivers at Cape Town airport (June 2026)",
+      "url": "https://www.ewn.co.za/2026/06/18/cape-town-airport-passengers-warned-about-fake-uber-drivers",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MyCiTi: Airport services (temporarily suspended)",
+      "url": "https://www.myciti.org.za/en/routes/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MyCiTi: Airport service suspended from 1 December 2022",
+      "url": "https://www.myciti.org.za/en/contact/media-releases/myciti-airport-service-suspended-as-of-1-december-2022/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MyCiTi: fare adjustments 1 July 2026",
+      "url": "https://www.myciti.org.za/en/contact/media-releases/fare-adjustments-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MyCiTi: Pay As You Go (Mover fares)",
+      "url": "https://www.myciti.org.za/en/myconnect-fares/pay-as-you-go/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MyCiTi: Get your my connect card",
+      "url": "https://www.myciti.org.za/en/myconnect-fares/get-your-myconnect-card/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MyCiTi: payment system changes from 14 February 2026",
+      "url": "https://www.myciti.org.za/en/campaigns/payment-system-changes-and-improvements/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "MyCiTi: multi-day packages",
+      "url": "https://www.myciti.org.za/en/myconnect-fares/multi-day-packages/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Table Mountain Aerial Cableway: ticket prices 2026/27",
+      "url": "https://www.tablemountain.net/plan-your-visit/ticket-prices",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bizcommunity: cableway 2026/27 rates and access (September 2026)",
+      "url": "https://www.bizcommunity.com/article/tmacc-broadens-access-to-table-mountain-as-tourism-grows-308178a",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Rio Times: SANParks fees from 1 November 2026",
+      "url": "https://www.riotimesonline.com/kruger-cape-point-park-fees-1-november-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "SANBI: Kirstenbosch admission fees 2026-2027",
+      "url": "https://www.sanbi.org/gardens/kirstenboch/visitor-information/information/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "SANBI: safety on the mountain (Kirstenbosch)",
+      "url": "https://www.sanbi.org/gardens/kirstenboch/visitor-information/safety-on-the-mountain/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Zeitz MOCAA: visit",
+      "url": "https://zeitzmocaa.museum/visit/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NightsBridge: the TOMSA tourism levy (1%, voluntary)",
+      "url": "https://nightsbridge.screenstepslive.com/a/2095449-deciding-if-the-tourism-levy-tomsa-is-right-for-your-property",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "TOMSA: how the contributions work",
+      "url": "https://tomsa.co.za/how-the-contributions-work/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Café Caprice: hours and address",
+      "url": "https://cafecaprice.co.za/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Techno Airlines: Mødular club night listing (21 November 2026)",
+      "url": "https://www.technoairlines.com/event/vault-with-paal-de-modular-2026-11-21",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information (data feed)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Robben Island 2026 ticket prices for non-South Africans (robben-island.org.za blocks automated fetches; third-party figures conflict)",
+      "Whether the MyCiTi A01 airport service has resumed",
+      "Airport taxi rank fares and the current e-hailing pickup point at CPT",
+      "Zeitz MOCAA and District Six Museum admission prices",
+      "TOMSA levy: the 1% rate is from a booking-software guide; confirm on the TOMSA levy agreement whether it is charged on the room rate excluding VAT",
+      "City of Cape Town public drinking by-law fine amounts and Western Cape liquor trading hours",
+      "MyCiTi evening last-bus times by route",
+      "Venue list (Café Caprice, Mødular)",
+      "Event dates for 2027"
+    ]
+  }
+}

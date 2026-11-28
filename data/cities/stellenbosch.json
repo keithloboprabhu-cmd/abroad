@@ -1,0 +1,555 @@
+{
+  "id": "stellenbosch",
+  "name": "Stellenbosch",
+  "country_code": "ZA",
+  "region": "Africa",
+  "lat": -33.9321,
+  "lng": 18.8602,
+  "timezone": "Africa/Johannesburg",
+  "currency": "ZAR",
+  "languages": [
+    "Afrikaans",
+    "English",
+    "isiXhosa"
+  ],
+  "tagline": "South Africa's oak-lined university town, ringed by mountains and wine estates where a tasting costs less than a cocktail at home.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Stellenbosch University (SU)",
+      "US program providers and exchange partners placing students at SU"
+    ],
+    "note": "Stellenbosch University dominates the town: about 35,000 of its roughly 196,000 residents are students. Teaching is in English and Afrikaans; international programs are in English. Cape Town is 50 km away for weekends. The US advisory for South Africa is Level 2 (see country rules)."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "CPT",
+        "name": "Cape Town International",
+        "km_to_center": 35
+      }
+    ],
+    "main_rail_stations": [
+      "Stellenbosch station (Metrorail Northern Line to Cape Town; slow, unreliable and not recommended for visitors)"
+    ],
+    "intercity_bus": "Intercape, Greyhound and Translux coaches serve the region (some stop in Stellenbosch or nearby Somerset West); most long-distance travellers connect through Cape Town."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "CPT",
+      "mode": "rideshare (Uber or Bolt)",
+      "route": "N2 and R300 or R310 via the Winelands; request in the app and use the airport's e-hailing pickup area",
+      "to": "Central Stellenbosch",
+      "minutes": 40,
+      "price": null,
+      "currency": "ZAR",
+      "notes": "Uber serves Stellenbosch, and the airport is about 35 km away, so expect roughly 35-50 minutes outside rush hour. Uber publishes no fare for this route (only a R197 average for all trips from CPT, which are mostly shorter); check the fare in the app before booking. Ignore people in arrivals who offer rides.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "CPT",
+      "mode": "pre-booked shuttle",
+      "route": "Shared or private airport shuttle, bookable through the Stellenbosch Visitor Information Centre or local operators",
+      "to": "Your accommodation",
+      "minutes": 45,
+      "price": null,
+      "currency": "ZAR",
+      "notes": "Visit Stellenbosch lists airport shuttle bookings at its visitor centre (021 886 4310) and a dozen local transfer operators. Prices vary by operator and group size; your university or program may run an arrival pickup.",
+      "verification": "verified",
+      "sources": [
+        "https://www.visitstellenbosch.org/plan-your-trip/visitor-information/",
+        "https://www.visitstellenbosch.org/plan-your-trip/getting-around/"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The town centre and university are compact and walkable, and many students cycle. There is no useful municipal bus; Uber covers short hops cheaply, and wine estates outside town are reached by car, bike, a hop-on hop-off wine bus or a tour.",
+    "tickets": [
+      {
+        "name": "UberX short trip in town (average)",
+        "price": 56,
+        "currency": "ZAR",
+        "notes": "Uber lists average UberX prices of about R49-R68 for popular in-town trips such as to residences, the Coetzenburg stadium and supermarkets.",
+        "verification": "verified",
+        "source": "https://www.uber.com/global/en/r/cities/stellenbosch-wc-za/"
+      },
+      {
+        "name": "Vine Hopper hop-on hop-off wine bus (Southern Route, one day)",
+        "price": 450,
+        "currency": "ZAR",
+        "notes": "Transport only; tasting fees of about R55-R120 per farm are extra. Three routes of 5-6 estates each on set days; pickup at central guesthouses or the Tourism Information office at 141 Dorp Street. A two-day pass covers two routes.",
+        "verification": "verified",
+        "source": "https://vinehopper.co.za/southern-route/"
+      }
+    ],
+    "passes": [
+      "Vine Hopper two-day pass for two different wine routes",
+      "Split a rental car or a private driver among friends for estates the wine buses do not reach"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Uber",
+      "Bolt",
+      "Google Maps",
+      "EskomSePush (power-cut alerts)"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt"
+    ],
+    "bikes_scooters": "Cycling is popular for getting around town and to nearby estates; bike hire and guided e-bike and fatbike tours operate from town, including in Jonkershoek. Do not cycle after drinking.",
+    "night_transport": "None; use Uber or Bolt after dark, even for short distances, and arrange a ride back from estates before you start tasting."
+  },
+  "neighborhoods": [
+    {
+      "name": "Historic centre (Dorp, Church and Andringa streets)",
+      "vibe": "Cape Dutch buildings under old oaks, wine bars, galleries and restaurants",
+      "stay_here_if": "You want to walk everywhere, including to campus"
+    },
+    {
+      "name": "University area (Victoria Street, around the Rooiplein)",
+      "vibe": "Residences, student bars and cheap eats",
+      "stay_here_if": "You are studying at SU and want the student scene"
+    },
+    {
+      "name": "Mostertsdrift and Die Boord",
+      "vibe": "Quiet leafy suburbs with digs and student flats",
+      "stay_here_if": "You want calm and a short bike ride to class"
+    },
+    {
+      "name": "Jonkershoek Valley road",
+      "vibe": "Green, mountain views, close to trails",
+      "stay_here_if": "You hike or run and have a bike or car"
+    },
+    {
+      "name": "Wine-farm stays (Helshoogte, Polkadraai, Helderberg)",
+      "vibe": "Cottages and guesthouses among the vineyards",
+      "stay_here_if": "You are visiting for a weekend and have transport"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Stellenbosch wine routes",
+      "category": "experience",
+      "why": "Hundreds of estates within half an hour, many with historic Cape Dutch manor houses and mountain views; pinotage and chenin blanc are the local stars.",
+      "price_note": "Tastings typically R55-R120 per person per farm; Vine Hopper transport R450 a day.",
+      "booking": "recommended",
+      "student_tip": "Take the Vine Hopper or a bike tour rather than driving, eat a proper lunch, and book tastings at weekends in summer.",
+      "verification": "verified",
+      "source": "https://vinehopper.co.za/southern-route/"
+    },
+    {
+      "name": "Dorp Street and the historic centre",
+      "category": "neighborhood",
+      "why": "One of the longest rows of historic Cape Dutch and Victorian houses in the country, with the Moederkerk, Die Braak square and oak-shaded lanes.",
+      "price_note": "Free to walk",
+      "booking": "none",
+      "student_tip": "Start at the visitor centre on Church Street, which has free Wi-Fi and maps."
+    },
+    {
+      "name": "Stellenbosch Village Museum",
+      "category": "museum",
+      "why": "Four restored houses from different centuries furnished in period style, showing how the town grew from 1679.",
+      "price_note": "Small entry fee",
+      "booking": "none"
+    },
+    {
+      "name": "Jonkershoek Nature Reserve",
+      "category": "outdoors",
+      "why": "Mountain valley just outside town with waterfalls, fynbos and trails from short walks to full-day ridge hikes; popular with runners and mountain bikers.",
+      "price_note": "CapeNature day permit required; check current tariffs on capenature.co.za.",
+      "booking": "recommended",
+      "student_tip": "Go early in summer, carry plenty of water and hike with others; the gate closes in the evening."
+    },
+    {
+      "name": "Stellenbosch University Botanical Garden",
+      "category": "outdoors",
+      "why": "A small university garden in the town centre with succulents, cycads and a tea garden.",
+      "price_note": "Free or a small donation",
+      "booking": "none"
+    },
+    {
+      "name": "Spier",
+      "category": "experience",
+      "why": "One of the region's oldest farms, with wine tasting, picnics on the lawns, a craft market and art, and festive events in December.",
+      "price_note": "Free entry; tastings and food paid",
+      "booking": "none",
+      "student_tip": "A picnic on the lawns is a cheap way to spend an afternoon at an estate."
+    },
+    {
+      "name": "Blaauwklippen Friday Night Market",
+      "category": "food",
+      "why": "Food stalls, live music and the estate's wine, beer and gin under old oaks on the last Friday of each summer month.",
+      "price_note": "Free entry and parking; 4pm-9pm.",
+      "booking": "none",
+      "student_tip": "Go with a group and book an Uber back; no outside food or drink allowed.",
+      "verification": "verified",
+      "source": "https://www.visitstellenbosch.org/event/blaauwklippen-friday-night-market/"
+    },
+    {
+      "name": "Helshoogte Pass viewpoints",
+      "category": "viewpoint",
+      "why": "The road to Franschhoek climbs past hillside estates with sweeping views back over the valley to Table Mountain on clear days.",
+      "price_note": "Free to drive; estates charge for tastings",
+      "booking": "none"
+    },
+    {
+      "name": "Toyota Stellenbosch Woordfees",
+      "category": "culture",
+      "why": "A big Afrikaans arts festival that takes over town with theatre, music and literature (with some English programming).",
+      "price_note": "Ticketed per event; many free street events. The 2027 festival runs 2-10 October 2027.",
+      "booking": "recommended",
+      "verification": "verified",
+      "source": "https://woordfees.co.za/"
+    }
+  ],
+  "free_and_cheap": [
+    "Walk Dorp and Church streets and the Die Braak square",
+    "Hike the lower Jonkershoek trails or up Papegaaiberg for sunset",
+    "Free-entry Friday night market at Blaauwklippen in summer",
+    "Picnic on the lawns at Spier",
+    "The Stellenbosch Kersmark Christmas market in late November",
+    "Free Wi-Fi and maps at the visitor centre on Church Street"
+  ],
+  "student_discounts": [
+    "SU students get campus sport, gym and society rates; ask about discounts at local cafes with a student card",
+    "Some wine estates offer cheaper or free tastings when you buy a bottle; ask",
+    "Bring an ISIC card for museum and theatre discounts"
+  ],
+  "hidden_gems": [
+    "Coetzenburg and the trail up behind the university sports grounds",
+    "The Moederkerk interior on Drostdy Street",
+    "Lanzerac's oak avenue at the foot of Jonkershoek",
+    "Muratie's old cellar and blues afternoons",
+    "Root44 market on the R44 at weekends",
+    "Sunset from Papegaaiberg"
+  ],
+  "day_trips": [
+    {
+      "name": "Franschhoek",
+      "minutes": 35,
+      "mode": "car or tour over the Helshoogte Pass",
+      "why": "Wine Tram hop-on hop-off route and a pretty village"
+    },
+    {
+      "name": "Cape Town",
+      "minutes": 50,
+      "mode": "car or Uber",
+      "why": "Table Mountain, beaches and city nightlife"
+    },
+    {
+      "name": "Paarl",
+      "minutes": 35,
+      "mode": "car",
+      "why": "Paarl Rock granite domes, the Afrikaans Language Monument and more estates"
+    },
+    {
+      "name": "Hermanus",
+      "minutes": 90,
+      "mode": "car or tour",
+      "why": "Whale watching from the cliffs, roughly June to November"
+    },
+    {
+      "name": "Cape Point and Boulders Beach",
+      "minutes": 100,
+      "mode": "car",
+      "why": "Penguins and the tip of the peninsula"
+    },
+    {
+      "name": "Somerset West and the Helderberg",
+      "minutes": 20,
+      "mode": "car or Uber",
+      "why": "Helderberg Nature Reserve hikes and Strand beach"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "cape-town",
+    "johannesburg",
+    "nairobi"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Wine tasting with a cheese or charcuterie platter",
+      "Braai with boerewors and pap",
+      "Bobotie",
+      "Melktert and koeksisters",
+      "Biltong and droëwors",
+      "Cap Classique (South African sparkling wine)"
+    ],
+    "cheap_eats": [
+      "Student spots and takeaways around Victoria and Andringa streets",
+      "Weekend markets with food stalls (Root44, Blaauwklippen in summer)",
+      "Bistro lunch specials in the town centre",
+      "Supermarket braai packs for self-catering"
+    ],
+    "coffee": [
+      "Basic Bistro (owner-run for over 15 years, from 7:30am on weekdays)",
+      "Independent cafes along Church and Andringa streets"
+    ],
+    "markets": [
+      "Root44 Market (R44, weekends)",
+      "Blaauwklippen Friday Night Market (last Friday of summer months)",
+      "Stellenbosch Kersmark (Christmas market, November)"
+    ],
+    "typical_prices": {
+      "coffee": 32,
+      "beer": 40,
+      "cheap_meal": 110,
+      "sit_down_meal": 280,
+      "currency": "ZAR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Church, Bird and Andringa streets",
+        "vibe": "Wine bars and restaurants in the historic centre, walkable from one to the next until about 10-11pm"
+      },
+      {
+        "name": "Victoria Street and the university area",
+        "vibe": "Student bars and clubs that get packed during term, especially Thursday to Saturday"
+      },
+      {
+        "name": "Wine estates",
+        "vibe": "Sundowners, markets and live music in summer; plan your ride home"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Wijnhuis",
+        "type": "wine bar and restaurant",
+        "note": "Long-running wine bar and restaurant in the historic centre (11 Andringa Street), popular with students and locals; open Tuesday-Saturday from 11am until late, Sunday to 4pm, closed Mondays"
+      },
+      {
+        "name": "Blaauwklippen Vineyards",
+        "type": "wine estate (night market)",
+        "note": "Historic estate on the R44 that hosts a free-entry Friday Night Market with live music on the last Friday of each summer month, 4pm-9pm"
+      }
+    ],
+    "venues_note": "Venues change often; verify each is open before display. Wijnhuis was confirmed by its own website (trading hours listed in 2026); the Blaauwklippen market by Visit Stellenbosch's event listing for 27 November 2026. Student bars around Victoria Street were not individually confirmed.",
+    "typical_hours": "Wine bars mostly close by 10-11pm; student bars and clubs run to about 2am on busy nights during term.",
+    "dress_code_note": "Casual. Bring ID: bars check ages, and some student venues set their own minimum age.",
+    "student_nights": "Term-time weeknights are busy in the student bars; quiet during university holidays (December-January, late June-July). Walk in groups or take an Uber home."
+  },
+  "cannabis": {
+    "status": "private adult use and cultivation not a crime; public use and any buying or selling illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in public streets and open spaces is banned under municipal by-laws. Drunk-driving checks are common on Winelands roads; South Africa's legal limit is low, so do not drive after tasting.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Harvest festivals and grape-stomping days at estates (late January-March)"
+    ],
+    "Feb": [
+      "Harvest season; university term starts"
+    ],
+    "Oct": [
+      "Toyota Stellenbosch Woordfees arts festival (2-10 October 2027)"
+    ],
+    "Nov": [
+      "Stellenbosch Kersmark Christmas market (18-28 November 2026)",
+      "Blaauwklippen Friday Night Market (last Friday of each summer month)"
+    ],
+    "Dec": [
+      "Carols by Candlelight at Blaauwklippen (6 December 2026)",
+      "A Summer Dream at Spier (11-13 December 2026)"
+    ]
+  },
+  "events_verification": "Woordfees 2027 dates, Kersmark, Blaauwklippen market and carols, and the Spier event verified on official listings in November 2026; harvest timing is knowledge.",
+  "events_sources": [
+    "https://woordfees.co.za/",
+    "https://www.visitstellenbosch.org/event/blaauwklippen-friday-night-market/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "Feb",
+      "Mar",
+      "Apr",
+      "Oct",
+      "Nov"
+    ],
+    "shoulder": [
+      "Sep",
+      "May",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jan",
+        "why": "Hottest stretch, often well over 30°C, with fire risk in the mountains; estates crowded in the holidays"
+      },
+      {
+        "month": "Jun-Aug",
+        "why": "Cool and rainy winter with cold nights; some estates cut hours, but tastings by the fire are cosy and quiet"
+      }
+    ],
+    "weather_summary": "Mediterranean, but hotter in summer than Cape Town: Visit Stellenbosch gives summer days of 26-36°C (December-February), autumn 20-26°C, winter 15-20°C with rain and nights of 3-8°C, and spring 19-28°C. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      250,
+      450
+    ],
+    "budget_hotel": [
+      800,
+      1500
+    ],
+    "mid_hotel": [
+      1500,
+      3000
+    ],
+    "daily_budget": 850,
+    "currency": "ZAR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "1% of the room price, charged only by establishments that collect the voluntary TOMSA tourism levy (it appears as a separate line on the bill where it applies). Stellenbosch has no municipal bed tax.",
+      "verification": "verified",
+      "sources": [
+        "https://nightsbridge.screenstepslive.com/a/2095449-deciding-if-the-tourism-levy-tomsa-is-right-for-your-property",
+        "https://tomsa.co.za/how-the-contributions-work/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Safer-feeling than the big cities, but theft is common: Visit Stellenbosch advises against walking in deserted or poorly lit areas at night, moving in groups after dark and keeping phones and cameras out of sight. Bike theft is frequent, so use a strong lock.",
+    "pickpocket_hotspots": [
+      "Bars and streets around the university on busy nights",
+      "ATMs in the town centre",
+      "Parked cars at estates and trailheads"
+    ],
+    "scams": [
+      "Strangers offering help at ATMs: never accept it",
+      "Anyone asking you to pay for parking at an ATM: official parking is paid by card to uniformed attendants, never at an ATM",
+      "Informal car guards asking for large tips; a few rand is normal and tipping is voluntary"
+    ],
+    "areas_caution_night": [
+      "Deserted or poorly lit streets once bars close; Visit Stellenbosch recommends travelling in groups at night",
+      "Mountain trails at dusk or alone"
+    ],
+    "emergency": "10111 (police), 10177 (ambulance), 112 from mobiles; SITI Stellenbosch CBD safety line +27 64 543 0644",
+    "verification": "verified",
+    "source": "https://www.visitstellenbosch.org/plan-your-trip/visitor-information/"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards (Visa, Mastercard, Amex, Diners) are widely accepted, and street parking is paid by card or Apple Pay to uniformed attendants. Keep small cash for car guards and tips.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type M (three large round pins) and Type C/N, 230V",
+    "sim_esim": "See country rules.",
+    "closures": "Street parking is free after 5pm on weekdays, after 2pm on Saturdays and all day Sundays and holidays. Many restaurants close on Mondays; wine estates often close by 5pm and shorten hours in winter.",
+    "lgbtq": "Legal protections are strong nationally; the town is more conservative than Cape Town, but the university has active LGBTQ+ student groups.",
+    "accessibility": "The historic centre is flat but pavements are uneven and narrow under the oaks; many estates have step-free tasting rooms. No accessible public transport; use Uber or a booked adapted vehicle."
+  },
+  "etiquette": [
+    "Spit or pour out at tastings if you plan to visit several farms; nobody minds",
+    "Book tastings and lunches ahead at weekends",
+    "Greet in English or try 'Goeie môre' (good morning) in Afrikaans",
+    "Give responsibly: Visit Stellenbosch suggests 'Give Responsibly' coupons instead of cash to people begging"
+  ],
+  "rules_and_fines_2026": [
+    "Street parking in the centre is payable Monday-Friday 8am-5pm and Saturday 8am-2pm, by card to official attendants",
+    "Drunk driving is strictly policed on Winelands roads",
+    "Drinking in public streets is banned",
+    "Smoking cannabis in public is an offence (see country rules)"
+  ],
+  "whats_new_2026": [
+    "Load shedding has been suspended since May 2025, though Visit Stellenbosch still recommends the EskomSePush app in case it returns",
+    "The 2027 Woordfees is set for 2-10 October 2027"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 3,
+    "trip_tags": [
+      "wine",
+      "university-town",
+      "hiking",
+      "food",
+      "history"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan",
+      "Mar"
+    ],
+    "notes": "Easy day trip from Cape Town, but worth a night or two so you can taste without rushing back. Tastings and food are cheap; the real cost is transport to estates (wine bus, tours or a shared car). Boost February-April harvest and October-November spring; quiet during university holidays."
+  },
+  "entry_us_citizens": {
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "sources": [
+    {
+      "label": "Visit Stellenbosch: visitor information (safety, emergency numbers, parking, climate)",
+      "url": "https://www.visitstellenbosch.org/plan-your-trip/visitor-information/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Stellenbosch: getting around",
+      "url": "https://www.visitstellenbosch.org/plan-your-trip/getting-around/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Uber in Stellenbosch: average UberX prices",
+      "url": "https://www.uber.com/global/en/r/cities/stellenbosch-wc-za/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Vine Hopper: Southern Route price and timetable",
+      "url": "https://vinehopper.co.za/southern-route/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Stellenbosch: Blaauwklippen Friday Night Market",
+      "url": "https://www.visitstellenbosch.org/event/blaauwklippen-friday-night-market/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Toyota Stellenbosch Woordfees",
+      "url": "https://woordfees.co.za/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Wijnhuis Stellenbosch: trading hours",
+      "url": "https://www.wijnhuis.co.za/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Visit Stellenbosch: Basic Bistro listing",
+      "url": "https://www.visitstellenbosch.org/listing/basic-bistro/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "NightsBridge: the TOMSA tourism levy (1%, voluntary)",
+      "url": "https://nightsbridge.screenstepslive.com/a/2095449-deciding-if-the-tourism-levy-tomsa-is-right-for-your-property",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "TOMSA: how the contributions work",
+      "url": "https://tomsa.co.za/how-the-contributions-work/",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Typical Uber or shuttle fare from Cape Town airport to Stellenbosch",
+      "Jonkershoek Nature Reserve day-permit price and hours (CapeNature)",
+      "Stellenbosch Village Museum and University Botanical Garden prices",
+      "Franschhoek Wine Tram 2026 prices",
+      "Stellenbosch municipal public-drinking by-law and fine",
+      "Student bar names on Victoria Street (none confirmed open)",
+      "TOMSA levy: the 1% rate is from a booking-software guide; confirm on the TOMSA levy agreement",
+      "Harvest festival and Stellenbosch Wine Festival dates for 2027",
+      "Venue list (Wijnhuis, Blaauwklippen market)"
+    ]
+  }
+}

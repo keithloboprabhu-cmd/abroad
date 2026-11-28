@@ -1,0 +1,642 @@
+{
+  "id": "johannesburg",
+  "name": "Johannesburg",
+  "country_code": "ZA",
+  "region": "Africa",
+  "lat": -26.2041,
+  "lng": 28.0473,
+  "timezone": "Africa/Johannesburg",
+  "currency": "ZAR",
+  "languages": [
+    "English",
+    "isiZulu",
+    "Sesotho",
+    "Afrikaans"
+  ],
+  "tagline": "South Africa's high-altitude economic engine: the country's best apartheid and freedom-struggle history, Soweto, a buzzing art and food scene and the cheapest flights into the rest of Africa.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of the Witwatersrand (Wits)",
+      "University of Johannesburg (UJ)",
+      "US program providers running urban-studies and public-health programs in Johannesburg and Soweto"
+    ],
+    "note": "Wits sits in Braamfontein next to the inner city; UJ has campuses in Auckland Park and Soweto. Students mostly live in Braamfontein, Auckland Park, Melville or the northern suburbs and get around by Uber and Gautrain. The US advisory for South Africa is Level 2 (see country rules)."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "JNB",
+        "name": "O.R. Tambo International (Africa's busiest hub; most flights from the US land here)",
+        "km_to_center": 24
+      },
+      {
+        "iata": "HLA",
+        "name": "Lanseria International (northwest; some low-cost domestic flights)",
+        "km_to_center": 40
+      }
+    ],
+    "main_rail_stations": [
+      "Park Station (Gautrain, Shosholoza Meyl long-distance trains to Cape Town and Durban, intercity coaches)",
+      "Gautrain stations at Sandton, Rosebank, Marlboro, Midrand and on to Pretoria and Hatfield"
+    ],
+    "intercity_bus": "Intercape, Greyhound-style coach lines and others leave from Park Station for Durban, Cape Town, Bulawayo, Gaborone and Maputo; flying is often faster and not much dearer."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "JNB",
+      "mode": "train (Gautrain)",
+      "route": "Gautrain airport line from O.R. Tambo station (linked to the terminals), changing at Marlboro for Rosebank and Park or for Pretoria",
+      "to": "Sandton (R228), Rosebank or Park Station (R240), Pretoria (R258)",
+      "minutes": 15,
+      "price": 228,
+      "currency": "ZAR",
+      "notes": "Fares from 1 September 2026; the airport fare is the same at peak and off-peak. Pay by tapping a contactless bank card at the gates, or buy a Gautrain Card (R21, minimum R38 balance). Sandton is about 15 minutes from the airport, Rosebank and Park a little longer with the change at Marlboro (journey times and the roughly 05:30-20:30 operating day are background knowledge; check the Gautrain app). The State Department reports crime victims being followed from O.R. Tambo to their hotel, so do not linger with luggage and take an app ride straight from your Gautrain station to the door.",
+      "verification": "verified",
+      "sources": [
+        "https://bombelacontent.s3.eu-west-1.amazonaws.com/Fares+Effective+01+September+2026.pdf",
+        "https://www.gautrain.co.za/commuter/farecalc"
+      ]
+    },
+    {
+      "from_iata": "JNB",
+      "mode": "rideshare (Uber or Bolt)",
+      "route": "Request in the app and follow the airport's signs to the e-hailing pickup area",
+      "to": "Rosebank, Sandton, Braamfontein or Melville",
+      "minutes": 36,
+      "price": 210,
+      "currency": "ZAR",
+      "notes": "Uber says an average UberX ride from JNB over the past six months took 36 minutes and cost R210; there is no flat rate, and rush hour adds time and surge pricing. Often cheaper than the Gautrain for two or more people and door to door. Check the plate and driver in the app; ignore people in arrivals offering rides.",
+      "verification": "verified",
+      "source": "https://www.uber.com/global/en/r/airports/jnb/taxi"
+    },
+    {
+      "from_iata": "HLA",
+      "mode": "rideshare (Uber or Bolt)",
+      "route": "App pickup outside the terminal",
+      "to": "Sandton, Rosebank or Melville",
+      "minutes": 40,
+      "price": null,
+      "currency": "ZAR",
+      "notes": "No train or useful bus; use ride-hailing or a pre-booked shuttle.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 2,
+    "transit_summary": "A sprawling, car-built city. The Gautrain (safe, clean, fast) links O.R. Tambo, Sandton, Rosebank, Park Station and Pretoria, with feeder buses; Rea Vaya rapid buses run from the inner city to Soweto. For most other trips, and always after dark, students use Uber or Bolt, which are cheap.",
+    "tickets": [
+      {
+        "name": "Gautrain Sandton-Rosebank (pay as you go, peak)",
+        "price": 38,
+        "currency": "ZAR",
+        "notes": "Sandton-Park R42 peak; Sandton-Pretoria R91 peak, about 20% less off-peak (weekdays before 06:00, 08:30-15:00 and after 18:30). Peak fares apply all day at weekends. Gautrain bus with a train trip R13 peak, R6 off-peak. Contactless bank cards accepted on trains, buses and parking.",
+        "verification": "verified",
+        "sources": [
+          "https://bombelacontent.s3.eu-west-1.amazonaws.com/Fares+Effective+01+September+2026.pdf",
+          "https://www.gautrain.co.za/commuter/farecalc"
+        ]
+      },
+      {
+        "name": "Gautrain Card",
+        "price": 21,
+        "currency": "ZAR",
+        "notes": "Optional if you use a contactless bank card; needed for weekly or monthly train products. Minimum balance R38.",
+        "verification": "verified",
+        "source": "https://bombelacontent.s3.eu-west-1.amazonaws.com/Fares+Effective+01+September+2026.pdf"
+      },
+      {
+        "name": "Rea Vaya bus fare, 0-5 km",
+        "price": 11.5,
+        "currency": "ZAR",
+        "notes": "2026/27 fares from 1 July 2026: 5-10 km R14.50, 10-15 km R17, 15-25 km R19.50; 10% off-peak discount. Needs a Rea Vaya ABT card (R30) or a single-use QR ticket (R30); tap in and out.",
+        "verification": "verified",
+        "source": "https://reavaya.org.za/fares/"
+      }
+    ],
+    "passes": [
+      "Gautrain weekly product (10 trips in 10 days) and monthly product (44 trips in 44 days) between two fixed stations save 7.5-15%; they must go on a Gautrain Card, not a bank card",
+      "Rail users pay much less for Gautrain buses and station parking"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Gautrain (timetables, trip planner, card top-up)",
+      "Uber",
+      "Bolt",
+      "Google Maps",
+      "EskomSePush (power-cut alerts)"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "inDrive"
+    ],
+    "bikes_scooters": "Little cycling infrastructure and heavy traffic; ride only in parks or on organised group rides.",
+    "night_transport": "Gautrain stops running in the evening and Rea Vaya runs reduced hours; at night use Uber or Bolt door to door. Do not walk between venues after dark, even short distances."
+  },
+  "neighborhoods": [
+    {
+      "name": "Braamfontein",
+      "vibe": "Wits students, rooftop bars, galleries and the Saturday Neighbourgoods market",
+      "stay_here_if": "You study at Wits and want the student scene; take app rides at night"
+    },
+    {
+      "name": "Rosebank",
+      "vibe": "Walkable around the Gautrain station, malls, rooftop bars and the Sunday art market",
+      "stay_here_if": "You want safe-feeling, central and on the Gautrain"
+    },
+    {
+      "name": "Melville",
+      "vibe": "Bohemian main street of cafes, bars and bookshops near UJ and Melville Koppies",
+      "stay_here_if": "You want a relaxed, student-friendly base with nightlife"
+    },
+    {
+      "name": "Sandton",
+      "vibe": "Business district, Nelson Mandela Square, big hotels and malls",
+      "stay_here_if": "You want the easiest airport link and polished, secure hotels"
+    },
+    {
+      "name": "Parkhurst and Greenside",
+      "vibe": "Leafy suburbs with restaurant strips (4th Avenue, Gleneagles Road)",
+      "stay_here_if": "You want quiet guesthouses and good food"
+    },
+    {
+      "name": "Maboneng",
+      "vibe": "Regenerated inner-city warehouse district with art spaces and weekend markets",
+      "stay_here_if": "You want urban art and murals; visit by day or go with a local guide"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Apartheid Museum",
+      "category": "museum",
+      "why": "The definitive museum of apartheid, opened in 2001: you enter through a 'whites' or 'non-whites' gate and move through racial classification, resistance and the 1994 election.",
+      "price_note": "R240 for a self-guided visit booked on Webtickets. Open Tuesday to Sunday 09:00-17:00 and most public holidays.",
+      "booking": "recommended",
+      "student_tip": "Allow at least three hours; pair with Gold Reef City next door only if you have energy left.",
+      "verification": "verified",
+      "sources": [
+        "https://www.apartheidmuseum.org/about-the-museum/visitor-information",
+        "https://www.webtickets.co.za/v2/EventCategories.aspx?itemid=1517190624"
+      ]
+    },
+    {
+      "name": "Constitution Hill",
+      "category": "history",
+      "why": "A former prison complex where Gandhi and Mandela were held, now home to the Constitutional Court; guides walk you through the Old Fort, the Women's Jail and Number Four.",
+      "price_note": "1-hour Highlights tour R150 (students with a card R90), on the hour 9am-4pm; 2-hour Full tour R200 (students R110) at 10am and 1pm. 5% off online via Webtickets; cashless. Free on Human Rights Day (21 March), Freedom Day (27 April), Youth Day (16 June), Women's Day (9 August), Heritage Day (24 September) and 16 December.",
+      "booking": "none",
+      "student_tip": "Show your student card for the reduced rate and take the full tour; the Constitutional Court's art collection is free to look at.",
+      "verification": "verified",
+      "source": "https://www.constitutionhill.org.za/pages/opening-hours-and-admission"
+    },
+    {
+      "name": "Soweto: Vilakazi Street and Mandela House",
+      "category": "history",
+      "why": "The only street in the world where two Nobel Peace Prize winners (Mandela and Tutu) lived; Mandela's small brick house is a museum.",
+      "price_note": "Mandela House: international adults R185, international students under 23 with a student card R75; cashless since December 2025.",
+      "booking": "none",
+      "student_tip": "Visit Soweto with a registered local guide (walking, cycling or tuk-tuk tours start from Vilakazi Street) so you see more than one street and your money stays in the township.",
+      "verification": "verified",
+      "source": "https://www.mandelahouse.com/"
+    },
+    {
+      "name": "Hector Pieterson Memorial and Museum",
+      "category": "museum",
+      "why": "Tells the story of the 16 June 1976 Soweto student uprising, a few blocks from Vilakazi Street.",
+      "price_note": "Small entry fee",
+      "booking": "none",
+      "student_tip": "Go before or after Mandela House; it hits hardest for students the age of the 1976 protesters."
+    },
+    {
+      "name": "Cradle of Humankind (Maropeng and Sterkfontein Caves)",
+      "category": "outdoors",
+      "why": "UNESCO World Heritage fossil sites where some of the oldest human ancestors were found; Maropeng's visitor centre and the Sterkfontein cave tour.",
+      "price_note": "Maropeng tickets R125-R150 on Webtickets; about an hour's drive northwest.",
+      "booking": "recommended",
+      "student_tip": "Split a car or join a tour; combine with the Magaliesberg hills.",
+      "verification": "verified",
+      "source": "https://www.webtickets.co.za/v2/EventCategories.aspx?itemid=1517190624"
+    },
+    {
+      "name": "Origins Centre (Wits University)",
+      "category": "museum",
+      "why": "Museum of human origins and southern African rock art on the Wits campus.",
+      "price_note": "R50-R95 on Webtickets",
+      "booking": "none",
+      "verification": "verified",
+      "source": "https://www.webtickets.co.za/v2/EventCategories.aspx?itemid=1517190624"
+    },
+    {
+      "name": "Braamfontein and the Neighbourgoods Market",
+      "category": "neighborhood",
+      "why": "Student district of street art, rooftop bars and the Saturday food and design market.",
+      "price_note": "Free to walk; market food from about R60-R120",
+      "booking": "none",
+      "student_tip": "Go Saturday late morning, then walk to Constitution Hill (10 minutes) in daylight."
+    },
+    {
+      "name": "Maboneng Precinct",
+      "category": "neighborhood",
+      "why": "Warehouses turned into galleries, cafes and studios on the inner city's east side, with Sunday markets and murals.",
+      "price_note": "Free to walk",
+      "booking": "none",
+      "student_tip": "Go on a weekend daytime with a guided walking tour; take an app ride in and out."
+    },
+    {
+      "name": "Market Theatre, Newtown",
+      "category": "culture",
+      "why": "The theatre that staged anti-apartheid plays from 1976 and is marking its 50th year in 2026; still the home of new South African drama.",
+      "price_note": "Ticketed per show; student prices are common",
+      "booking": "recommended"
+    },
+    {
+      "name": "Melville Koppies and Emmarentia Dam",
+      "category": "outdoors",
+      "why": "Rocky ridge with city views and the city's botanical garden and dam next door, popular for picnics and sunset runs.",
+      "price_note": "Free (Melville Koppies runs guided Sunday walks for a small fee)",
+      "booking": "none",
+      "student_tip": "Go in a group in daylight."
+    }
+  ],
+  "free_and_cheap": [
+    "Constitution Hill free days on national holidays",
+    "Walk Vilakazi Street in Soweto (with a guide)",
+    "Neighbourgoods Market in Braamfontein (Saturdays)",
+    "Rosebank Sunday art and craft market",
+    "Sunset at Emmarentia Dam and the Johannesburg Botanical Garden",
+    "Street art in Braamfontein and Maboneng"
+  ],
+  "student_discounts": [
+    "Constitution Hill: R90 Highlights and R110 Full tours with a student card",
+    "Mandela House: R75 for students under 23 with a student card",
+    "Market Theatre and Joburg Theatre student tickets for many shows",
+    "Wits and UJ campus IDs for campus galleries and events"
+  ],
+  "hidden_gems": [
+    "Wits Art Museum's African art collection",
+    "Satyagraha House, Gandhi's former home in Orchards",
+    "The Orlando Towers in Soweto (bungee and swing)",
+    "Freedom Park and the Union Buildings gardens in Pretoria",
+    "Johannesburg Art Gallery in Joubert Park (go with a guide)",
+    "Jacaranda season in Pretoria in October and November"
+  ],
+  "day_trips": [
+    {
+      "name": "Pretoria",
+      "minutes": 45,
+      "mode": "Gautrain from Sandton or Rosebank",
+      "why": "Union Buildings, Freedom Park, Voortrekker Monument and jacaranda streets in spring"
+    },
+    {
+      "name": "Cradle of Humankind",
+      "minutes": 60,
+      "mode": "car or tour",
+      "why": "Fossil caves and the Maropeng visitor centre"
+    },
+    {
+      "name": "Soweto",
+      "minutes": 30,
+      "mode": "app ride, Rea Vaya or a guided tour",
+      "why": "Vilakazi Street, Hector Pieterson Museum, Orlando Towers and shisa nyama lunch"
+    },
+    {
+      "name": "Pilanesberg National Park",
+      "minutes": 150,
+      "mode": "car or safari tour",
+      "why": "Malaria-free big-game safari in an old volcanic crater"
+    },
+    {
+      "name": "Magaliesberg",
+      "minutes": 75,
+      "mode": "car",
+      "why": "Hiking, hot-air balloon flights and country weekends"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "cape-town",
+    "stellenbosch",
+    "nairobi",
+    "arusha"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Shisa nyama (braai meat bought and grilled on the spot), with pap and chakalaka",
+      "Kota (a hollowed quarter-loaf stuffed with chips, polony, cheese and atchar)",
+      "Vetkoek and amagwinya",
+      "Bunny chow",
+      "Ethiopian and West African food in the inner city",
+      "Biltong"
+    ],
+    "cheap_eats": [
+      "Kota and shisa nyama spots in Soweto and the inner city",
+      "Neighbourgoods Market stalls (Saturdays)",
+      "Melville's student cafes and pizza joints",
+      "Food courts in Rosebank and Sandton malls"
+    ],
+    "coffee": [
+      "Independent roasters in Braamfontein and Maboneng",
+      "Cafes along 7th Street, Melville"
+    ],
+    "markets": [
+      "Neighbourgoods Market, Braamfontein (Saturdays)",
+      "Rosebank Sunday Market",
+      "Market on Main, Maboneng (Sundays)",
+      "Fourways Farmers Market (weekends)"
+    ],
+    "typical_prices": {
+      "coffee": 32,
+      "beer": 40,
+      "cheap_meal": 100,
+      "sit_down_meal": 260,
+      "currency": "ZAR",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Braamfontein",
+        "vibe": "Student bars, rooftops, jazz rooms and DJ nights around Juta and De Korte streets"
+      },
+      {
+        "name": "Melville (7th Street)",
+        "vibe": "Long-running student and alternative bar strip"
+      },
+      {
+        "name": "Rosebank and Parkhurst",
+        "vibe": "Rooftop bars, wine bars and lounges"
+      },
+      {
+        "name": "Sandton and Wierda Valley",
+        "vibe": "Upmarket clubs and big amapiano day parties"
+      },
+      {
+        "name": "Soweto (Vilakazi Street and Orlando)",
+        "vibe": "Shisa nyama lunches that turn into all-afternoon parties on weekends"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Market Theatre",
+        "type": "theatre",
+        "note": "Newtown theatre founded in 1976 that staged anti-apartheid drama and celebrates its 50th year in 2026, with monthly programmes through October 2026"
+      },
+      {
+        "name": "Joburg Theatre",
+        "type": "theatre",
+        "note": "The city's big Braamfontein theatre for musicals, comedy and the annual panto; the 2026 panto runs 24 November-24 December 2026"
+      }
+    ],
+    "venues_note": "Venues change often; verify each is open before display. Both theatres were confirmed by their own websites in November 2026. Long-running bars (for example in Braamfontein, Melville and Orange Grove) were not confirmed open for 2026 and are left out.",
+    "typical_hours": "Bars fill from 8-9pm; clubs and lounges run to 2-4am on Friday and Saturday. Weekend day parties start around 2pm.",
+    "dress_code_note": "Smart-casual for Rosebank, Sandton and Wierda Valley lounges (no sportswear or flip-flops); casual in Melville and Braamfontein student bars. Carry a copy of your passport as ID.",
+    "student_nights": "Braamfontein and Melville bars fill with Wits and UJ students midweek during term, with drink specials. Always go and leave by Uber or Bolt, stay with your group and watch your drink."
+  },
+  "cannabis": {
+    "status": "private adult use and cultivation not a crime; public use and any buying or selling illegal",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in public places is banned under City of Johannesburg by-laws and can be fined. Liquor stores close in the evening and have restricted Sunday hours in Gauteng.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Human Rights Day (21 March): free entry at Constitution Hill"
+    ],
+    "Jun": [
+      "Youth Day (16 June) commemorations in Soweto"
+    ],
+    "Sep": [
+      "Joy of Jazz festival (usually September)",
+      "Heritage Day (24 September)"
+    ],
+    "Oct": [
+      "Johannesburg Pride (usually late October)",
+      "Jacarandas bloom in Pretoria and Johannesburg (October-November)"
+    ],
+    "Nov": [
+      "Ride Joburg cycle race",
+      "Joburg Theatre panto season opens"
+    ],
+    "Dec": [
+      "Day of Reconciliation (16 December): free entry at Constitution Hill",
+      "City empties over the Christmas holidays"
+    ]
+  },
+  "events_verification": "Constitution Hill free days verified on its admission page (November 2026); other events are knowledge (recurring; confirm yearly dates).",
+  "events_sources": [
+    "https://www.constitutionhill.org.za/pages/opening-hours-and-admission"
+  ],
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Aug",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec-Feb",
+        "why": "Hot, with near-daily afternoon thunderstorms and hail; flash flooding on roads"
+      },
+      {
+        "month": "Jun-Jul",
+        "why": "Dry, sunny days but freezing nights at altitude and houses without heating; smoggy"
+      }
+    ],
+    "weather_summary": "Highveld climate at about 1,750 m: warm summers (October to March) with short, violent afternoon thunderstorms, and dry, sunny winters (May to August) with cold nights near freezing. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      220,
+      450
+    ],
+    "budget_hotel": [
+      700,
+      1300
+    ],
+    "mid_hotel": [
+      1300,
+      2600
+    ],
+    "daily_budget": 800,
+    "currency": "ZAR",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "1% of the room price, charged only by establishments that collect the voluntary TOMSA tourism levy (it appears as a separate line on the bill where it applies). Johannesburg has no municipal bed tax.",
+      "verification": "verified",
+      "sources": [
+        "https://nightsbridge.screenstepslive.com/a/2095449-deciding-if-the-tourism-levy-tomsa-is-right-for-your-property",
+        "https://tomsa.co.za/how-the-contributions-work/"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "South Africa is Level 2 in the US advisory, and the State Department says violent crime is more common in the downtown areas of big cities, especially after dark. Students who follow local habits have few problems: use Uber or Bolt instead of walking at night, keep phones out of sight, carry one card and little cash, and visit the inner city and townships by day with a guide or someone who knows the area.",
+    "pickpocket_hotspots": [
+      "Park Station and the inner-city streets around it",
+      "Busy taxi ranks",
+      "Mall entrances and ATMs",
+      "Car windows at traffic lights (smash-and-grab)"
+    ],
+    "scams": [
+      "Being followed from O.R. Tambo airport and robbed on arrival at a home or hotel; stay alert leaving the airport and go straight inside",
+      "'Helpers' at ATMs and skimmers on machines; use ATMs inside malls or banks",
+      "People offering rides in the arrivals hall",
+      "Phones snatched from hands or café tables"
+    ],
+    "areas_caution_night": [
+      "The CBD and inner-city streets (including around Park Station and Joubert Park) after offices close; visit by day with a guide",
+      "Intersections and highway on-ramps at night, where cars stop and smash-and-grab thefts happen; keep windows up and bags out of sight",
+      "Informal settlements: go with a registered guide or a known organisation, by day"
+    ],
+    "emergency": "10111 (police), 10177 (ambulance), 112 from mobiles",
+    "verification": "verified",
+    "source": "https://cadataapi.state.gov/api/CountryTravelInformation"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and phones work almost everywhere, including the Gautrain gates, and Constitution Hill and Mandela House are cashless. Keep small notes for car guards, tips and street food.",
+    "tap_water": "Safe to drink.",
+    "plug": "Type M (three large round pins) and Type C/N, 230V",
+    "sim_esim": "See country rules.",
+    "closures": "The Apartheid Museum is closed on Mondays. Mandela House closes on Good Friday, Family Day, 25-26 December and 1 January; Constitution Hill closes 25-26 December and 1 January and shuts early on 24 and 31 December.",
+    "lgbtq": "Same-sex marriage is legal and discrimination is banned by the constitution; Johannesburg has Africa's oldest Pride march and an open scene in Melville, Braamfontein and Rosebank. Attitudes in some townships are more conservative.",
+    "accessibility": "Gautrain stations and trains are step-free; museums such as the Apartheid Museum and Constitution Hill are largely accessible. Pavements are broken or missing in many areas and there is little accessible public transport beyond the Gautrain."
+  },
+  "etiquette": [
+    "Greet people properly ('Sawubona' in isiZulu, 'Dumela' in Sesotho) before getting to business",
+    "Use the right hand, or both hands, to give and receive things",
+    "Ask before photographing people, especially in Soweto",
+    "Tip car guards and petrol attendants a few rand",
+    "A 'robot' is a traffic light"
+  ],
+  "rules_and_fines_2026": [
+    "Gautrain penalty fees for not tagging in or out start at R520 (R260 if paid within 30 days)",
+    "Rea Vaya fare-evasion penalty R30, or R60 when caught on inspection",
+    "Drinking in public is banned under city by-laws",
+    "Smoking cannabis in public is an offence (see country rules)",
+    "SIM cards must be registered with your passport (RICA)"
+  ],
+  "whats_new_2026": [
+    "New Gautrain fares from 1 September 2026: O.R. Tambo to Sandton R228, to Rosebank or Park R240; high-peak surcharges suspended for a trial",
+    "Rea Vaya fares up R0.50 from 1 July 2026 and the ABT card cut from R40 to R30",
+    "Mandela House went cashless in December 2025",
+    "The Market Theatre marks its 50th year in 2026",
+    "Load shedding has been suspended since May 2025 (see country rules)"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "history",
+      "museums",
+      "food",
+      "nightlife",
+      "art",
+      "safari-gateway"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Sep",
+      "Oct"
+    ],
+    "notes": "The cheapest of the three South African cities for lodging and food, and the main air hub for the rest of southern and East Africa and for Kruger and Pilanesberg safaris. Daily Uber rides are the main transport cost. Boost April-May and September-October; penalize December-February thunderstorm season. Plan sightseeing by day."
+  },
+  "entry_us_citizens": {
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "health_notes": "Johannesburg is at about 1,750 m (5,751 ft); some visitors feel breathless or tired for a day or two and alcohol hits harder. The city has no malaria, but Kruger and the north-east lowveld do. See country rules for the rest.",
+  "sources": [
+    {
+      "label": "Gautrain: fares effective 1 September 2026 (PDF)",
+      "url": "https://bombelacontent.s3.eu-west-1.amazonaws.com/Fares+Effective+01+September+2026.pdf",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Gautrain: fare calculator and contactless bank cards",
+      "url": "https://www.gautrain.co.za/commuter/farecalc",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Uber: average UberX fare and time from JNB",
+      "url": "https://www.uber.com/global/en/r/airports/jnb/taxi",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Rea Vaya: fares 2026/27",
+      "url": "https://reavaya.org.za/fares/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Apartheid Museum: visitor information",
+      "url": "https://www.apartheidmuseum.org/about-the-museum/visitor-information",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Webtickets: Apartheid Museum (and Maropeng, Origins Centre prices)",
+      "url": "https://www.webtickets.co.za/v2/EventCategories.aspx?itemid=1517190624",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Constitution Hill: opening hours and admission",
+      "url": "https://www.constitutionhill.org.za/pages/opening-hours-and-admission",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Mandela House: entrance fees",
+      "url": "https://www.mandelahouse.com/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Market Theatre",
+      "url": "https://markettheatre.co.za/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Joburg Theatre",
+      "url": "https://www.joburgtheatre.com/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "NightsBridge: the TOMSA tourism levy (1%, voluntary)",
+      "url": "https://nightsbridge.screenstepslive.com/a/2095449-deciding-if-the-tourism-levy-tomsa-is-right-for-your-property",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "TOMSA: how the contributions work",
+      "url": "https://tomsa.co.za/how-the-contributions-work/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information (data feed)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-27",
+    "verify_before_launch": [
+      "Gautrain journey times and first and last trains from O.R. Tambo (fares verified; times are background knowledge)",
+      "Lanseria transfer options and typical fare",
+      "Hector Pieterson Museum price",
+      "Whether long-running bars such as the Radium Beerhall (Orange Grove) and Kitchener's (Braamfontein, reopened January 2025) are trading, to add as nightlife venues",
+      "City of Johannesburg public-drinking by-law fine and Gauteng liquor trading hours",
+      "Registration rules for Soweto and township tour guides",
+      "TOMSA levy: the 1% rate is from a booking-software guide; confirm on the TOMSA levy agreement",
+      "Joy of Jazz and Johannesburg Pride 2027 dates",
+      "Venue list (Market Theatre, Joburg Theatre)"
+    ]
+  }
+}
