@@ -1,0 +1,143 @@
+{
+ "city_id": "mendoza",
+ "fetched": "2026-11-28",
+ "source": {
+  "title": "OpenStreetMap via Nominatim",
+  "license": "ODbL 1.0",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "places": [
+  {
+   "id": "valle-de-uco",
+   "name": "Valle de Uco",
+   "raw": "Uco Valley (Valle de Uco)",
+   "from": "top_attractions",
+   "category": "sight",
+   "lat": -32.9381,
+   "lng": -68.87163,
+   "km_from_center": 5.9,
+   "osm": "way/124420505",
+   "why": "High-altitude vineyards against the Andes, about 90 minutes south",
+   "price_note": "Full-day tours or a hired car; tastings and long lunches are the priciest wine experience in the region",
+   "booking": "required"
+  },
+  {
+   "id": "parque-general-san-martin-cerro-de-la-gloria",
+   "name": "Parque General San Martín & Cerro de la Gloria",
+   "from": "top_attractions",
+   "category": "view",
+   "lat": -32.88893,
+   "lng": -68.89122,
+   "km_from_center": 4.2,
+   "osm": "node/2541859855",
+   "wikidata": "Q5065012",
+   "why": "A huge park with a rowing lake, rose garden and a hill topped by the Army of the Andes monument",
+   "price_note": "Free",
+   "booking": "none"
+  },
+  {
+   "id": "museo-del-area-fundacional",
+   "name": "Museo del Área Fundacional",
+   "from": "top_attractions",
+   "category": "museum",
+   "lat": -32.87977,
+   "lng": -68.82797,
+   "km_from_center": 2,
+   "osm": "way/95893921",
+   "opening_hours": "Tu-Sa 08:00-20:00; Su 14:00-20:00",
+   "wikidata": "Q6034545",
+   "why": "Ruins of the colonial city destroyed by the 1861 earthquake",
+   "price_note": "Small fee",
+   "booking": "none"
+  },
+  {
+   "id": "mercado-central",
+   "name": "Mercado Central",
+   "from": "top_attractions",
+   "category": "market",
+   "lat": -32.88513,
+   "lng": -68.84164,
+   "km_from_center": 0.6,
+   "osm": "way/173940248",
+   "why": "The city's covered market for empanadas, cheese, cured meat and pizza",
+   "price_note": "Free to browse; cheap lunch stalls",
+   "booking": "none"
+  },
+  {
+   "id": "el-mercadito",
+   "name": "El Mercadito",
+   "from": "venues",
+   "category": "food",
+   "lat": -32.89157,
+   "lng": -68.85824,
+   "km_from_center": 1.2,
+   "osm": "node/3937978493",
+   "why": "Corner bar-restaurant at Arístides Villanueva and Granaderos, open for more than a decade"
+  },
+  {
+   "id": "plaza-independencia",
+   "name": "Plaza Independencia",
+   "raw": "Downtown (Plaza Independencia and Plaza España)",
+   "from": "neighborhoods",
+   "category": "area",
+   "lat": -32.88972,
+   "lng": -68.8445,
+   "km_from_center": 0.1,
+   "osm": "way/556096060",
+   "wikidata": "Q21059887",
+   "why": "Central plazas, pedestrian Sarmiento street, hostels and cafes"
+  },
+  {
+   "id": "godoy-cruz",
+   "name": "Godoy Cruz",
+   "from": "neighborhoods",
+   "category": "area",
+   "lat": -32.9253,
+   "lng": -68.84437,
+   "km_from_center": 4,
+   "osm": "relation/2966988",
+   "wikidata": "Q1189982",
+   "why": "Residential and local, on the Metrotranvía line"
+  },
+  {
+   "id": "aristides-villanueva",
+   "name": "Arístides Villanueva",
+   "from": "nightlife_areas",
+   "category": "area",
+   "lat": -32.89305,
+   "lng": -68.85093,
+   "km_from_center": 0.6,
+   "osm": "way/252945265",
+   "why": "The bar street: craft beer, cocktails, pool bars and late openings"
+  }
+ ],
+ "missed": [
+  "Parque General San Martín and the Cerro de la Gloria climb",
+  "The five plazas and the weekend craft fair on Plaza Independencia",
+  "Sunset from the Cerro de la Gloria or the Frank Romero Day amphitheater area"
+ ],
+ "wikidata_skipped": [
+  "Maipú wineries by bike",
+  "Luján de Cuyo wineries",
+  "Aconcagua Provincial Park",
+  "Plaza Independencia and the four surrounding squares",
+  "Cacheuta hot springs",
+  "Potrerillos rafting",
+  "Chacras de Coria's plaza and Sunday market",
+  "Olive-oil tastings in Maipú",
+  "Villavicencio nature reserve and its switchback road ('the year's curves')",
+  "Casa de Fader museum in a painted villa",
+  "Uspallata valley, where 'Seven Years in Tibet' was filmed",
+  "The Mendoza wine-region acequias, a pre-Hispanic irrigation system still in use",
+  "Plaza Independencia weekend craft fair",
+  "Chacras de Coria Sunday market",
+  "Cafes along the pedestrian Sarmiento street",
+  "Specialty cafes on Arístides Villanueva",
+  "Antares Mendoza",
+  "Arístides Villanueva / Quinta Sección",
+  "Chacras de Coria (Luján de Cuyo)",
+  "Maipú",
+  "Chacras de Coria",
+  "El Challao and Godoy Cruz"
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "city_id": "stellenbosch",
+ "fetched": "2026-11-28",
+ "source": {
+  "title": "OpenStreetMap via Nominatim",
+  "license": "ODbL 1.0",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "places": [
+  {
+   "id": "jonkershoek-nature-reserve",
+   "name": "Jonkershoek Nature Reserve",
+   "from": "top_attractions",
+   "category": "park",
+   "lat": -33.9702,
+   "lng": 18.94712,
+   "km_from_center": 9.1,
+   "osm": "way/573626188",
+   "why": "Mountain valley just outside town with waterfalls, fynbos and trails from short walks to full-day ridge hikes; popular with runners and mountain bikers.",
+   "price_note": "CapeNature day permit required; check current tariffs on capenature.co.za.",
+   "booking": "recommended"
+  },
+  {
+   "id": "spier",
+   "name": "Spier",
+   "from": "top_attractions",
+   "category": "sight",
+   "lat": -33.97287,
+   "lng": 18.78203,
+   "km_from_center": 8.5,
+   "osm": "node/33184096",
+   "why": "One of the region's oldest farms, with wine tasting, picnics on the lawns, a craft market and art, and festive events in December.",
+   "price_note": "Free entry; tastings and food paid",
+   "booking": "none"
+  },
+  {
+   "id": "papegaaiberg",
+   "name": "Papegaaiberg",
+   "raw": "Sunset from Papegaaiberg",
+   "from": "hidden_gems",
+   "category": "view",
+   "lat": -33.93339,
+   "lng": 18.84428,
+   "km_from_center": 1.5,
+   "osm": "node/6192113468"
+  },
+  {
+   "id": "hike",
+   "name": "Hike",
+   "raw": "Hike the lower Jonkershoek trails or up Papegaaiberg for sunset",
+   "from": "free_and_cheap",
+   "category": "sight",
+   "lat": -33.73599,
+   "lng": 19.07937,
+   "km_from_center": 29.8,
+   "osm": "way/222662614"
+  },
+  {
+   "id": "r44",
+   "name": "R44",
+   "raw": "Root44 Market (R44, weekends)",
+   "from": "markets",
+   "category": "market",
+   "lat": -33.91384,
+   "lng": 18.85903,
+   "km_from_center": 2,
+   "osm": "way/647016561"
+  },
+  {
+   "id": "basic-bistro",
+   "name": "Basic Bistro",
+   "raw": "Basic Bistro (owner-run for over 15 years, from 7:30am on weekdays)",
+   "from": "coffee",
+   "category": "food",
+   "lat": -33.93803,
+   "lng": 18.86182,
+   "km_from_center": 0.7,
+   "osm": "node/769054410"
+  },
+  {
+   "id": "wijnhuis",
+   "name": "Wijnhuis",
+   "from": "venues",
+   "category": "food",
+   "lat": -33.93781,
+   "lng": 18.86104,
+   "km_from_center": 0.6,
+   "osm": "node/625828554",
+   "why": "Long-running wine bar and restaurant in the historic centre (11 Andringa Street), popular with students and locals; open Tuesday-Saturday from 11am until late, Sunday to 4pm, closed Mondays"
+  },
+  {
+   "id": "victoria-street",
+   "name": "Victoria Street",
+   "raw": "University area (Victoria Street, around the Rooiplein)",
+   "from": "neighborhoods",
+   "category": "area",
+   "lat": -33.93439,
+   "lng": 18.86133,
+   "km_from_center": 0.3,
+   "osm": "way/747865380",
+   "why": "Residences, student bars and cheap eats"
+  },
+  {
+   "id": "mostertsdrift",
+   "name": "Mostertsdrift",
+   "raw": "Mostertsdrift and Die Boord",
+   "from": "neighborhoods",
+   "category": "area",
+   "lat": -33.93611,
+   "lng": 18.88,
+   "km_from_center": 1.9,
+   "osm": "node/262712604",
+   "why": "Quiet leafy suburbs with digs and student flats"
+  },
+  {
+   "id": "helshoogte",
+   "name": "Helshoogte",
+   "raw": "Wine-farm stays (Helshoogte, Polkadraai, Helderberg)",
+   "from": "neighborhoods",
+   "category": "area",
+   "lat": -33.93145,
+   "lng": 18.87112,
+   "km_from_center": 1,
+   "osm": "way/250306354",
+   "why": "Cottages and guesthouses among the vineyards"
+  }
+ ],
+ "missed": [
+  "Walk Dorp and Church streets and the Die Braak square",
+  "Free-entry Friday night market at Blaauwklippen in summer",
+  "Picnic on the lawns at Spier",
+  "The Stellenbosch Kersmark Christmas market in late November",
+  "Free Wi-Fi and maps at the visitor centre on Church Street",
+  "Student spots and takeaways around Victoria and Andringa streets"
+ ],
+ "wikidata_skipped": [
+  "Stellenbosch wine routes",
+  "Dorp Street and the historic centre",
+  "Stellenbosch Village Museum",
+  "Stellenbosch University Botanical Garden",
+  "Blaauwklippen Friday Night Market",
+  "Helshoogte Pass viewpoints",
+  "Toyota Stellenbosch Woordfees",
+  "Coetzenburg and the trail up behind the university sports grounds",
+  "The Moederkerk interior on Drostdy Street",
+  "Lanzerac's oak avenue at the foot of Jonkershoek",
+  "Muratie's old cellar and blues afternoons",
+  "Root44 market on the R44 at weekends",
+  "Blaauwklippen Friday Night Market (last Friday of summer months)",
+  "Stellenbosch Kersmark (Christmas market, November)",
+  "Independent cafes along Church and Andringa streets",
+  "Blaauwklippen Vineyards",
+  "Historic centre (Dorp, Church and Andringa streets)",
+  "Jonkershoek Valley road",
+  "Church, Bird and Andringa streets",
+  "Victoria Street and the university area",
+  "Wine estates"
+ ]
+}

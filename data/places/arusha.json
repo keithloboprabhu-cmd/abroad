@@ -1,0 +1,112 @@
+{
+ "city_id": "arusha",
+ "fetched": "2026-11-28",
+ "source": {
+  "title": "OpenStreetMap via Nominatim",
+  "license": "ODbL 1.0",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ "places": [
+  {
+   "id": "arusha-national-park",
+   "name": "Arusha National Park",
+   "from": "top_attractions",
+   "category": "park",
+   "lat": -3.26276,
+   "lng": 36.88392,
+   "km_from_center": 26.2,
+   "osm": "relation/8736952",
+   "wikidata": "Q716801",
+   "why": "Giraffes, colobus monkeys and flamingos at Momella Lakes, canoe trips and walking safaris under Mount Meru, 40 minutes from town",
+   "price_note": "Non-resident adults about USD 59 per 24 hours including VAT, per a 2026 operator rate sheet; parks are paid by card or online, not cash",
+   "booking": "recommended"
+  },
+  {
+   "id": "mount-kilimanjaro",
+   "name": "Mount Kilimanjaro",
+   "from": "top_attractions",
+   "category": "sight",
+   "lat": -3.38806,
+   "lng": 36.70472,
+   "km_from_center": 2.4,
+   "osm": "wikidata/Q17109615",
+   "wikidata": "Q17109615",
+   "why": "Africa's highest peak (5,895 m), a non-technical trek from Moshi, about 1.5 hours east",
+   "price_note": "Climbs must be with a licensed operator and registered guides; park fees make up a large share of the cost, which runs to thousands of US dollars",
+   "booking": "required"
+  },
+  {
+   "id": "arusha-declaration-museum",
+   "name": "Arusha Declaration Museum",
+   "raw": "Arusha Declaration Museum and Natural History Museum",
+   "from": "top_attractions",
+   "category": "museum",
+   "lat": -3.3692,
+   "lng": 36.68765,
+   "km_from_center": 2,
+   "osm": "way/303983901",
+   "why": "Tanzania's post-independence history and human-origins displays in the old German boma",
+   "price_note": "Small entrance fees",
+   "booking": "none"
+  },
+  {
+   "id": "cultural-heritage-centre",
+   "name": "Cultural Heritage Centre",
+   "from": "top_attractions",
+   "category": "sight",
+   "lat": -3.37719,
+   "lng": 36.65825,
+   "km_from_center": 3,
+   "osm": "way/784517781",
+   "why": "Large gallery of East African art and crafts on the Dodoma road",
+   "price_note": "Free to browse; high prices in the shop",
+   "booking": "none"
+  },
+  {
+   "id": "kilombero-market",
+   "name": "Kilombero Market",
+   "from": "markets",
+   "category": "market",
+   "lat": -3.37398,
+   "lng": 36.67966,
+   "km_from_center": 1.5,
+   "osm": "way/1002206346"
+  },
+  {
+   "id": "njiro",
+   "name": "Njiro",
+   "from": "neighborhoods",
+   "category": "area",
+   "lat": -3.37768,
+   "lng": 36.70287,
+   "km_from_center": 2.4,
+   "osm": "way/33437235",
+   "why": "Residential suburb with guesthouses, budget lodges and some bars"
+  }
+ ],
+ "missed": [
+  "Ngorongoro Crater",
+  "Serengeti National Park",
+  "Tarangire National Park",
+  "Central Market and Maasai Market",
+  "Materuni waterfalls and coffee farm (near Moshi)",
+  "Kikuletwa (Chemka) hot springs",
+  "Lake Duluti canoeing and forest walk",
+  "Mount Meru (4,566 m) three- or four-day climb, quieter and cheaper than Kilimanjaro, good acclimatisation",
+  "Mto wa Mbu village tours and red bananas on the way to Manyara",
+  "Lake Natron's flamingos and Ol Doinyo Lengai volcano (long, rough drive)",
+  "Ng'iresi or Mulala cultural tourism villages on Meru's slopes",
+  "Walking the town centre, clock tower and Boma Road by day",
+  "Sunday afternoon at Lake Duluti (small walking fee)",
+  "Swahili lessons and cultural exchanges offered by local NGOs",
+  "Central Market",
+  "Maasai Market (curios)",
+  "Local roasters and cafes around the clock tower and Njiro",
+  "Coffee farm tours near Moshi and Usa River",
+  "Town centre (Clock Tower / Boma Road)",
+  "Kijenge / Sekei",
+  "Usa River / Tengeru",
+  "Ngaramtoni / Mount Meru foothills",
+  "Town centre and Boma Road"
+ ]
+}
