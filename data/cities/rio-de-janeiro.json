@@ -285,13 +285,7 @@
       "why": "Beach resort town with dozens of coves; better overnight"
     }
   ],
-  "weekend_trips_from_here": [
-    "sao-paulo",
-    "buenos-aires",
-    "santiago",
-    "lima",
-    "valparaiso"
-  ],
+  "weekend_trips_from_here": ["ilha-grande", "paraty", "iguazu-falls", "sao-paulo", "buenos-aires", "santiago", "lima", "valparaiso"],
   "food_drink": {
     "must_try": [
       "Feijoada on Saturday (black-bean and pork stew)",

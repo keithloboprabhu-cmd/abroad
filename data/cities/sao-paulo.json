@@ -288,13 +288,7 @@
       "why": "Island of waterfalls and beaches; better overnight"
     }
   ],
-  "weekend_trips_from_here": [
-    "rio-de-janeiro",
-    "buenos-aires",
-    "santiago",
-    "mendoza",
-    "lima"
-  ],
+  "weekend_trips_from_here": ["paraty", "florianopolis", "iguazu-falls", "rio-de-janeiro", "buenos-aires", "santiago", "mendoza", "lima"],
   "food_drink": {
     "must_try": [
       "Pizza paulistana (São Paulo claims more pizzerias than almost any city)",

@@ -272,13 +272,7 @@
       "why": "Colombia's Carnival city; worth it in Carnival week"
     }
   ],
-  "weekend_trips_from_here": [
-    "medellin",
-    "bogota",
-    "lima",
-    "quito",
-    "mexico-city"
-  ],
+  "weekend_trips_from_here": ["santa-marta-tayrona", "medellin", "bogota", "lima", "quito", "mexico-city"],
   "food_drink": {
     "must_try": [
       "Arepa de huevo (fried corn arepa with an egg inside)",

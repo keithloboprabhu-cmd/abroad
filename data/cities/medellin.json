@@ -267,13 +267,7 @@
       "why": "A beautiful coffee town in the mountains; better as an overnight"
     }
   ],
-  "weekend_trips_from_here": [
-    "cartagena",
-    "bogota",
-    "quito",
-    "lima",
-    "mexico-city"
-  ],
+  "weekend_trips_from_here": ["guatape", "salento-cocora", "cartagena", "bogota", "quito", "lima", "mexico-city"],
   "food_drink": {
     "must_try": [
       "Bandeja paisa (beans, rice, chicharrón, ground beef, egg, plantain, arepa and avocado)",

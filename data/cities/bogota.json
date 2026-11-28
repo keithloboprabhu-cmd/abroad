@@ -277,13 +277,7 @@
       "why": "High-altitude páramo with frailejón plants that supply the city's water"
     }
   ],
-  "weekend_trips_from_here": [
-    "cartagena",
-    "medellin",
-    "quito",
-    "lima",
-    "mexico-city"
-  ],
+  "weekend_trips_from_here": ["villa-de-leyva", "salento-cocora", "cartagena", "medellin", "quito", "lima", "mexico-city"],
   "food_drink": {
     "must_try": [
       "Ajiaco santafereño (chicken and three-potato soup with capers and cream)",
