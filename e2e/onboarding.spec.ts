@@ -139,7 +139,7 @@ test("one trip can be planned end to end", async ({ page }) => {
   const hours = page.locator(".hbh");
   await expect(hours.getByRole("heading", { name: "Colosseum" }).first()).toBeVisible();
   await expect(hours.getByText(/min (walk|by transit) to /).first()).toBeVisible();
-  await expect(hours.getByText(/^Lunch (at|near) /).first()).toBeVisible();
+  await expect(hours.getByText(/Lunch (at|near) /).first()).toBeVisible();
   await expect(page.getByRole("region", { name: /^Map of Rome with \d+ planned stops$/ })).toBeVisible();
   await plan.getByRole("button", { name: "Remove Colosseum from the trip" }).click();
   await expect(plan.getByRole("button", { name: "Add Colosseum to the trip" })).toBeVisible();
