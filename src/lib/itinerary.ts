@@ -4,6 +4,7 @@
  */
 import { distanceKm } from "./draftPlan";
 import type { Place, TripStop } from "./model";
+import { planDays, type PlanOptions } from "./route";
 
 export interface Leg {
   mode: "walk" | "transit";
@@ -33,48 +34,11 @@ export function dayCapacity(day: number, days: number): number {
 }
 
 /**
- * Spreads places over the trip's days.
- * Orders them as a nearest-neighbour walk starting from the westernmost place
- * (so each day stays in one part of town), then fills each day up to its
- * capacity, counting time on site plus travel between stops. Anything that
- * does not fit is left off rather than crammed in.
+ * Spreads places over the trip's days: a short loop through them, split into
+ * balanced runs so each day stays in one part of town. See route.ts.
  */
-export function autoItinerary(places: Place[], days: number): TripStop[] {
-  if (places.length === 0 || days < 1) return [];
-  const remaining = [...places].sort((a, b) => a.lon - b.lon);
-  const route: Place[] = [remaining.shift()!];
-  while (remaining.length) {
-    const last = route[route.length - 1];
-    let best = 0;
-    for (let i = 1; i < remaining.length; i++) {
-      if (distanceKm(last, remaining[i]) < distanceKm(last, remaining[best])) best = i;
-    }
-    route.push(remaining.splice(best, 1)[0]);
-  }
-
-  const stops: TripStop[] = [];
-  let day = 1;
-  let used = 0;
-  let order = 0;
-  let prev: Place | null = null;
-  for (const place of route) {
-    for (;;) {
-      const travel = prev && order > 0 ? legBetween(prev, place).minutes : 0;
-      const need = travel + place.minutes;
-      if (used + need <= dayCapacity(day, days) || order === 0) {
-        stops.push({ day, order, placeId: place.id });
-        used += need;
-        order++;
-        prev = place;
-        break;
-      }
-      day++;
-      used = 0;
-      order = 0;
-      if (day > days) return stops;
-    }
-  }
-  return stops;
+export function autoItinerary(places: Place[], days: number, options: PlanOptions = {}): TripStop[] {
+  return planDays(places, days, { fitOnly: true, ...options });
 }
 
 export interface DayPlan {

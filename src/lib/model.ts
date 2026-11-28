@@ -131,7 +131,14 @@ export interface TripStop {
   day: number;
   order: number;
   placeId: string;
+  /** A fixed start, "HH:MM", for a booked slot. The schedule plans around it. */
+  at?: string;
+  /** Your own time on site, in minutes, instead of the typical one. */
+  minutes?: number;
 }
+
+/** How full the days are: start time, time on site and when sightseeing stops. */
+export type Pace = "relaxed" | "balanced" | "packed";
 
 export interface Trip {
   id: string;
@@ -145,6 +152,16 @@ export interface Trip {
   /** Neighborhood chosen to stay in. */
   lodgingId?: string;
   stops?: TripStop[];
+  /** The neighborhood you sleep in, as a place id; days start and end there. */
+  baseId?: string;
+  /** Places you dropped on the map yourself. */
+  customPlaces?: Place[];
+  /** When you land or arrive on day 1 and when you leave on the last day, "HH:MM". */
+  arrive?: string;
+  leave?: string;
+  pace?: Pace;
+  /** Plan an evening out after dinner. */
+  evenings?: boolean;
 }
 
 /** A cached fare: the cheapest round trip seen for these dates. */
@@ -160,7 +177,7 @@ export interface FareQuote {
   fetchedAt: string;
 }
 
-export type PlaceCategory = "sight" | "museum" | "food" | "park" | "view" | "market";
+export type PlaceCategory = "sight" | "museum" | "food" | "park" | "view" | "market" | "cafe" | "night" | "area";
 
 export interface Place {
   id: string;
@@ -174,6 +191,19 @@ export interface Place {
   /** Where the entry came from, and a link to read more. */
   source: string;
   link: string;
+  /** Why go, from the guide. */
+  why?: string;
+  priceNote?: string;
+  booking?: "required" | "recommended" | "no" | string;
+  /** OpenStreetMap opening_hours, when known. */
+  hours?: string;
+  website?: string;
+  /** Which part of the guide it came from: "top_attractions", "hidden_gems"... */
+  from?: string;
+  /** The name as the guide writes it, to match a guide entry to its pin. */
+  guideName?: string;
+  /** Dropped on the map by you, not from the guide. */
+  custom?: boolean;
 }
 
 /** A neighborhood to stay in, with typical nightly prices in EUR. */

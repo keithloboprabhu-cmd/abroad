@@ -112,7 +112,10 @@ interface Actions {
   /** Puts a city you picked into a window, locked. */
   setDestination: (windowId: string, cityId: string) => void;
   setTripStatus: (windowId: string, status: TripStatus) => void;
-  updateTrip: (windowId: string, patch: Partial<Pick<Trip, "estimatedCost" | "lodgingId" | "stops">>) => void;
+  updateTrip: (
+    windowId: string,
+    patch: Partial<Pick<Trip, "estimatedCost" | "lodgingId" | "stops" | "customPlaces" | "arrive" | "leave" | "pace" | "evenings" | "baseId">>,
+  ) => void;
 
   setBudgetTotal: (total: number) => void;
   addFixedCost: (f: Omit<FixedCost, "id">) => void;
