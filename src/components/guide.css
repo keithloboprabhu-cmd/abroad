@@ -386,6 +386,12 @@
   color: var(--ink-soft);
   font-size: var(--fs-xs);
   line-height: 1.35;
+  /* Two lines to choose by; the guide has the rest. */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
 }
 
 .guide-city:hover {

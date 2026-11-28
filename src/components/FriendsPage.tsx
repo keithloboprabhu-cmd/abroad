@@ -87,6 +87,7 @@ function FriendCard({ friend, semester }: { friend: Friend; semester: Semester }
   const removeFriend = useSemester((s) => s.removeFriend);
   const trips = presences.filter((p) => p.friendId === friend.id);
   const [adding, setAdding] = useState(false);
+  const [editing, setEditing] = useState(false);
   const [cityId, setCityId] = useState("");
   const [start, setStart] = useState("");
   const [end, setEnd] = useState("");
@@ -107,8 +108,13 @@ function FriendCard({ friend, semester }: { friend: Friend; semester: Semester }
             {friend.canHost ? ", can host" : ""}
           </div>
         </div>
-        <button type="button" className="icon-btn" onClick={() => removeFriend(friend.id)} aria-label={`Remove ${friend.name}`}>
-          <RemoveIcon />
+        {editing && (
+          <button type="button" className="icon-btn" onClick={() => removeFriend(friend.id)} aria-label={`Remove ${friend.name}`}>
+            <RemoveIcon />
+          </button>
+        )}
+        <button type="button" className="btn btn-quiet btn-small" aria-label={editing ? `Done editing ${friend.name}` : `Edit ${friend.name}`} onClick={() => setEditing((e) => !e)}>
+          {editing ? "Done" : "Edit"}
         </button>
       </div>
 
@@ -123,14 +129,16 @@ function FriendCard({ friend, semester }: { friend: Friend; semester: Semester }
                   {p.canHost ? ", can host" : ""}
                 </div>
               </div>
-              <button
-                type="button"
-                className="icon-btn"
-                onClick={() => removePresence(p.id)}
-                aria-label={`Remove ${friend.name}'s trip to ${CITIES[p.cityId]?.name ?? p.cityId}`}
-              >
-                <RemoveIcon />
-              </button>
+              {editing && (
+                <button
+                  type="button"
+                  className="icon-btn"
+                  onClick={() => removePresence(p.id)}
+                  aria-label={`Remove ${friend.name}'s trip to ${CITIES[p.cityId]?.name ?? p.cityId}`}
+                >
+                  <RemoveIcon />
+                </button>
+              )}
             </li>
           ))}
         </ul>
@@ -207,10 +215,9 @@ function Friends({ ctx, semester }: { ctx: PlanContext; semester: Semester }) {
   const trips = useSemester((s) => s.trips);
   const clock = useSemester((s) => s.clock);
 
-  const rows = useMemo(
-    () => whosWhere(semester, ctx.home.id, windows, trips, friends, presences),
-    [semester, ctx.home.id, windows, trips, friends, presences],
-  );
+  const rows = useMemo(() => whosWhere(semester, ctx.home.id, windows, trips, friends, presences), [semester, ctx.home.id, windows, trips, friends, presences]);
+  const [showPast, setShowPast] = useState(false);
+  const past = rows.filter((r) => r.end < ctx.today).length;
   const together = rows.filter((r) => r.end >= ctx.today && r.friends.some((f) => f.withMe && r.myCityId !== ctx.home.id)).length;
 
   return (
@@ -219,30 +226,10 @@ function Friends({ ctx, semester }: { ctx: PlanContext; semester: Semester }) {
       <div className="page-body">
         <header className="page-head">
           <h1 className="sheet-title">Friends</h1>
-          <p className="sheet-lede">
-            Add friends at other programs and see who is where each weekend. Abroad! only ever knows the city, never a live location.
-          </p>
+          <p className="sheet-lede">Add friends at other programs and see who is where each weekend. Abroad! only ever knows the city, never a live location.</p>
         </header>
 
         <div className="schedule-grid friends-grid">
-          <div className="schedule-col">
-            <section className="sheet panel" aria-labelledby="friends-title">
-              <h2 id="friends-title" className="panel-title">
-                Your friends
-              </h2>
-              {friends.length === 0 ? (
-                <p className="empty">No friends yet. Add someone below, with the city they are studying in.</p>
-              ) : (
-                <ul className="friends">
-                  {friends.map((f) => (
-                    <FriendCard key={f.id} friend={f} semester={semester} />
-                  ))}
-                </ul>
-              )}
-              <AddFriend />
-            </section>
-          </div>
-
           <div className="schedule-col">
             <section className="sheet panel" aria-labelledby="where-title">
               <div className="panel-head">
@@ -273,36 +260,60 @@ function Friends({ ctx, semester }: { ctx: PlanContext; semester: Semester }) {
                         </tr>
                       </thead>
                       <tbody>
-                        {rows.map((r) => (
-                          <tr key={r.start} data-past={r.end < ctx.today || undefined}>
-                            <th scope="row" className="mono">
-                              {formatRange(r.start, r.end)}
-                            </th>
-                            <td data-me>
-                              {CITIES[r.myCityId]?.name ?? r.myCityId}
-                              <span className="where-sub">{r.myTrip ? STATUS_LABEL[r.myTrip.status] : r.window ? "Free" : "Home"}</span>
-                            </td>
-                            {r.friends.map((f) => (
-                              <td key={f.friend.id} data-together={f.withMe || undefined}>
-                                {f.withMe && <i className="where-dot" aria-hidden="true" />}
-                                {CITIES[f.cityId]?.name ?? f.cityId}
-                                {f.withMe && <span className="sr-only"> (same city as you)</span>}
-                                {(f.presence || f.canHost) && (
-                                  <span className="where-sub">{[f.presence ? "Visiting" : "", f.canHost ? "Can host" : ""].filter(Boolean).join(", ")}</span>
-                                )}
+                        {rows
+                          .filter((r) => showPast || r.end >= ctx.today)
+                          .map((r) => (
+                            <tr key={r.start} data-past={r.end < ctx.today || undefined}>
+                              <th scope="row" className="mono">
+                                {formatRange(r.start, r.end)}
+                              </th>
+                              <td data-me>
+                                {CITIES[r.myCityId]?.name ?? r.myCityId}
+                                <span className="where-sub">{r.myTrip ? STATUS_LABEL[r.myTrip.status] : r.window ? "Free" : "Home"}</span>
                               </td>
-                            ))}
-                          </tr>
-                        ))}
+                              {r.friends.map((f) => (
+                                <td key={f.friend.id} data-together={f.withMe || undefined}>
+                                  {f.withMe && <i className="where-dot" aria-hidden="true" />}
+                                  {CITIES[f.cityId]?.name ?? f.cityId}
+                                  {f.withMe && <span className="sr-only"> (same city as you)</span>}
+                                  {(f.presence || f.canHost) && (
+                                    <span className="where-sub">{[f.presence ? "Visiting" : "", f.canHost ? "Can host" : ""].filter(Boolean).join(", ")}</span>
+                                  )}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
                       </tbody>
                     </table>
                   </div>
                   <p className="panel-note where-key">
                     <i className="where-dot" aria-hidden="true" /> In the same city as you that weekend.
-                    {clock && " The demo treats February 1 as today, so earlier weekends are greyed out."}
+                    {clock && " The demo treats February 1 as today."}
                   </p>
+                  {past > 0 && (
+                    <button type="button" className="btn btn-quiet btn-small" aria-expanded={showPast} onClick={() => setShowPast((v) => !v)}>
+                      {showPast ? "Hide past weekends" : `Show ${past} past ${past === 1 ? "weekend" : "weekends"}`}
+                    </button>
+                  )}
                 </>
               )}
+            </section>
+          </div>
+          <div className="schedule-col">
+            <section className="sheet panel" aria-labelledby="friends-title">
+              <h2 id="friends-title" className="panel-title">
+                Your friends
+              </h2>
+              {friends.length === 0 ? (
+                <p className="empty">No friends yet. Add someone below, with the city they are studying in.</p>
+              ) : (
+                <ul className="friends">
+                  {friends.map((f) => (
+                    <FriendCard key={f.id} friend={f} semester={semester} />
+                  ))}
+                </ul>
+              )}
+              <AddFriend />
             </section>
           </div>
         </div>

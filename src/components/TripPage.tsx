@@ -1,5 +1,6 @@
 "use client";
 
+import { Tabs } from "./Tabs";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -397,6 +398,7 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
   const setTripStatus = useSemester((s) => s.setTripStatus);
   const city = trip ? (CITIES[trip.cityId] ?? null) : null;
   const [picking, setPicking] = useState(!city);
+  const [tab, setTab] = useState<"days" | "book">("days");
   const quote = city ? ctx.quoteFor(city, w) : null;
   const friends = useSemester((s) => s.friends);
   const presences = useSemester((s) => s.presences);
@@ -409,7 +411,7 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
         <header className="page-head">
           <h1 className="sheet-title">{city ? `${city.name}, ${formatRange(w.start, w.end)}` : `Where to, ${formatRange(w.start, w.end)}?`}</h1>
           <p className="sheet-lede">
-            {city ? "Pick what to see on the map and get the trip hour by hour. Book flights and beds on the sites you know; Abroad! keeps the plan." : `You have ${windowDays(w)} days. Pick a city to plan the trip.`}
+            {city ? "Plan the days on the map, then book flights and a bed on the sites you know." : `You have ${windowDays(w)} days. Pick a city to plan the trip.`}
           </p>
         </header>
 
@@ -460,16 +462,29 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
 
         {city && trip && !picking && (
           <>
-            <TripPlanner key={trip.id} city={city} w={w} trip={trip} />
-            <div className="schedule-grid logistics">
-              <div className="schedule-col">
-                <Flights ctx={ctx} city={city} w={w} />
-                <Cost ctx={ctx} city={city} w={w} trip={trip} />
-              </div>
-              <div className="schedule-col">
-                <Stay city={city} w={w} trip={trip} />
-              </div>
-            </div>
+            <Tabs
+              label="Trip"
+              value={tab}
+              onChange={setTab}
+              tabs={[
+                { id: "days", label: "Plan the days" },
+                { id: "book", label: "Flights, bed and cost", meta: trip.status === "booked" || trip.status === "done" ? "booked" : undefined },
+              ]}
+            >
+              {tab === "days" ? (
+                <TripPlanner key={trip.id} city={city} w={w} trip={trip} />
+              ) : (
+                <div className="schedule-grid logistics">
+                  <div className="schedule-col">
+                    <Flights ctx={ctx} city={city} w={w} />
+                    <Cost ctx={ctx} city={city} w={w} trip={trip} />
+                  </div>
+                  <div className="schedule-col">
+                    <Stay city={city} w={w} trip={trip} />
+                  </div>
+                </div>
+              )}
+            </Tabs>
           </>
         )}
       </div>

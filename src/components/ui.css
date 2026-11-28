@@ -352,3 +352,125 @@
     transition: none;
   }
 }
+
+/* Tabs split a long page into a few jobs. Underlined, so they read as places
+   to go rather than as choices like chips. */
+.tabs-list {
+  display: flex;
+  gap: 4px 22px;
+  flex-wrap: wrap;
+  margin: 4px 0 16px;
+  border-bottom: 2px solid var(--line);
+}
+.tabs-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-bottom: -2px;
+  padding: 0 2px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-strong);
+  cursor: pointer;
+  transition: color var(--dur-quick) var(--ease-out), border-color var(--dur-quick) var(--ease-out);
+}
+.tabs-tab:hover {
+  color: var(--ink);
+}
+.tabs-tab[aria-selected="true"] {
+  border-bottom-color: var(--ink);
+  color: var(--ink);
+}
+.tabs-tab:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+  border-radius: var(--r-sm);
+}
+.tabs-meta {
+  padding: 1px 8px;
+  border-radius: var(--r-pill);
+  background: var(--raised);
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+.tabs-panel:focus-visible {
+  outline: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tabs-tab {
+    transition: none;
+  }
+}
+@media print {
+  .tabs-list {
+    display: none;
+  }
+}
+
+/* Secondary details stay folded until wanted; the summary says what is inside. */
+.fold {
+  margin-top: 14px;
+}
+.fold > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-weight: var(--fw-strong);
+  cursor: pointer;
+  list-style: none;
+}
+.fold > summary::-webkit-details-marker {
+  display: none;
+}
+.fold > summary::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+.fold[open] > summary::before {
+  transform: rotate(45deg);
+}
+.fold-meta {
+  font-weight: normal;
+  color: var(--ink-soft);
+}
+.fold > summary:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fold > summary::before {
+    transition: none;
+  }
+}
+
+/* Guide lists: the first few items, then Show all. */
+.gx-short[data-open="false"][data-limit="3"] > :is(ol, ul) > li:nth-child(n + 4),
+.gx-short[data-open="false"][data-limit="4"] > :is(ol, ul) > li:nth-child(n + 5) {
+  display: none;
+}
+.gx-short-btn {
+  margin-top: 12px;
+}
+.gx-short[data-open="false"][data-limit="6"] > :is(ol, ul) > li:nth-child(n + 7) {
+  display: none;
+}
+.wish-fold {
+  margin-top: 0;
+}
+.wish-fold > summary {
+  flex-wrap: wrap;
+}
+.wish-fold > summary .panel-title {
+  margin: 0;
+}

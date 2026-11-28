@@ -897,3 +897,48 @@
     display: none;
   }
 }
+
+/* Whole trip: each day folded to an outline. */
+.hbh-glances {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+.hbh-glance {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  padding: 14px;
+  border: 2px solid var(--line);
+  border-top: 5px solid var(--day, var(--line));
+  border-radius: var(--r-md);
+  background: var(--paper);
+}
+.hbh-glance .hbh-day-title {
+  margin: 0;
+}
+.hbh-glance > .btn {
+  justify-self: start;
+}
+.hbh-glance-list {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-sm);
+}
+.hbh-glance-list li {
+  display: grid;
+  grid-template-columns: 3.4em 1fr;
+  gap: 8px;
+}
+.hbh-glance-list .mono {
+  color: var(--ink-soft);
+}
+.hbh-glance-flag {
+  margin: 0;
+  color: var(--airmail-red);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+}

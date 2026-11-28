@@ -7,12 +7,13 @@
  * for sunset, outdoor stops carry a rain swap, and a day can become a day
  * trip. All days at once doubles as the printable itinerary.
  */
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { flushSync } from "react-dom";
 import { addDays, formatWithWeekday } from "@/lib/dates";
 import { formatMinutes } from "@/lib/itinerary";
 import type { City, DayTrip, Pace, Place, Trip, TripStop } from "@/lib/model";
 import { hhmm } from "@/lib/openingHours";
-import { PACES, type Block, type DaySchedule, type Suggestion } from "@/lib/schedule";
+import { PACES, problemsOf, type Block, type DaySchedule, type Suggestion } from "@/lib/schedule";
 import { Glyph, dayAccent } from "./map/glyphs";
 
 interface Props {
@@ -309,11 +310,77 @@ function Day({ day, props }: { day: DaySchedule; props: Props }) {
   );
 }
 
+/** One line per thing you do that day; walks, waits and free time stay in the full view. */
+function glanceLine(b: Block): string | null {
+  switch (b.kind) {
+    case "arrive":
+      return "Arrive";
+    case "visit":
+      return b.place.name;
+    case "meal":
+      return `${b.meal === "lunch" ? "Lunch" : "Dinner"} ${b.place ? `at ${b.place.name}` : `near ${b.near}`}`;
+    case "sunset":
+      return `Sunset from ${b.place.name}`;
+    case "daytrip":
+      return `Day trip to ${b.trip.name}`;
+    case "evening":
+      return `Evening around ${b.place.name}`;
+    case "depart":
+      return b.label;
+    default:
+      return null;
+  }
+}
+
+/** A day folded to its outline, so the whole trip fits on a screen. */
+function DayGlance({ day, onOpen }: { day: DaySchedule; onOpen: () => void }) {
+  const lines = day.blocks.flatMap((b) => {
+    const text = glanceLine(b);
+    return text ? [{ at: hhmm(b.start), text, key: `${b.kind}-${b.start}` }] : [];
+  });
+  const issues = problemsOf([day]).length;
+  return (
+    <section className="hbh-glance" data-accent={dayAccent(day.day)} aria-labelledby={`hbh-g${day.day}`}>
+      <h4 id={`hbh-g${day.day}`} className="hbh-day-title">
+        <i aria-hidden="true" />
+        Day {day.day} <span>{formatWithWeekday(day.date)}</span>
+      </h4>
+      {lines.length > 0 ? (
+        <ol className="hbh-glance-list">
+          {lines.map((l) => (
+            <li key={l.key}>
+              <span className="mono">{l.at}</span> {l.text}
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <p className="panel-note">Nothing planned yet.</p>
+      )}
+      {issues > 0 && <p className="hbh-glance-flag">{issues === 1 ? "1 thing to fix" : `${issues} things to fix`}</p>}
+      <button type="button" className="btn btn-quiet btn-small" onClick={onOpen} aria-label={`See the hours for day ${day.day}`}>
+        See the hours
+      </button>
+    </section>
+  );
+}
+
 export function HourByHour(props: Props) {
   const { schedule, problems, trip, focusDay, onFocusDay, onSettings, city } = props;
   const pace: Pace = trip.pace ?? "balanced";
   const shown = focusDay == null ? schedule : schedule.filter((d) => d.day === focusDay);
   const [editing, setEditing] = useState(false);
+  // The whole trip shows each day as an outline; printing always shows every hour.
+  const [printing, setPrinting] = useState(false);
+  useEffect(() => {
+    const before = () => flushSync(() => setPrinting(true));
+    const after = () => setPrinting(false);
+    window.addEventListener("beforeprint", before);
+    window.addEventListener("afterprint", after);
+    return () => {
+      window.removeEventListener("beforeprint", before);
+      window.removeEventListener("afterprint", after);
+    };
+  }, []);
   const month = MONTHS[Number(schedule[0]?.date.slice(5, 7)) - 1];
 
   return (
@@ -329,7 +396,10 @@ export function HourByHour(props: Props) {
           <button type="button" className="btn btn-quiet btn-small" onClick={props.onCalendar}>
             Add to calendar
           </button>
-          <button type="button" className="btn btn-quiet btn-small hbh-print" onClick={() => (onFocusDay(null), setTimeout(() => window.print(), 50))}>
+          <button type="button" className="btn btn-quiet btn-small hbh-print" onClick={() => {
+              onFocusDay(null);
+              setTimeout(() => window.print(), 50);
+            }}>
             Print or save as PDF
           </button>
         </div>
@@ -425,9 +495,15 @@ export function HourByHour(props: Props) {
         </div>
       )}
 
-      {shown.map((d) => (
-        <Day key={d.day} day={d} props={props} />
-      ))}
+      {focusDay == null && !printing ? (
+        <div className="hbh-glances">
+          {schedule.map((d) => (
+            <DayGlance key={d.day} day={d} onOpen={() => onFocusDay(d.day)} />
+          ))}
+        </div>
+      ) : (
+        shown.map((d) => <Day key={d.day} day={d} props={props} />)
+      )}
     </div>
   );
 }

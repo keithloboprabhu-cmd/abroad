@@ -10,7 +10,7 @@ import { monthNumbers, spanMonths } from "@/kb/record";
 import { searchCities } from "@/kb/search";
 import { useGuide, type GuideData } from "@/kb/useGuide";
 import { useCityPlaces } from "@/kb/usePlaces";
-import { WISH_TIERS, tierOf, type City, type Place, type PlaceCategory, type WishTier } from "@/lib/model";
+import { WISH_TIERS, tierOf, type City, type Place, type PlaceCategory, type WishTier, type WishlistItem } from "@/lib/model";
 import { describeDay, parseHours } from "@/lib/openingHours";
 import { useSemester } from "@/lib/store";
 import { CityMap, type MapPin } from "./map/CityMap";
@@ -282,7 +282,9 @@ function GettingIn({ data }: { data: GuideData }) {
                 <span className="mono">{t.from_iata}</span> by {t.mode}: {t.route}
               </strong>
               <span>
-                {[t.to && `To ${t.to}`, t.minutes !== null && `${t.minutes} min`, t.price !== null ? price(t.price, t.currency) : "price not confirmed"].filter(Boolean).join(" · ")}
+                {[t.to && `To ${t.to}`, t.minutes !== null && `${t.minutes} min`, t.price !== null ? price(t.price, t.currency) : "price not confirmed"]
+                  .filter(Boolean)
+                  .join(" · ")}
               </span>
               {t.notes && <span>{t.notes}</span>}
               <Verify of={t} date={r.meta.last_researched} />
@@ -476,8 +478,7 @@ function Laws({ data }: { data: GuideData }) {
       />
       <Verify of={r.alcohol_rules} date={r.meta.last_researched} />
       <p>
-        Watch your drink being poured and keep it with you. If you or a friend feel suddenly unwell, tell the staff and call{" "}
-        <strong className="mono">{r.safety.emergency}</strong>.
+        Watch your drink being poured and keep it with you. If you or a friend feel suddenly unwell, tell the staff and call <strong className="mono">{r.safety.emergency}</strong>.
       </p>
       <div className="guide-toggle">
         <h3 className="guide-sub">Cannabis law</h3>
@@ -489,7 +490,10 @@ function Laws({ data }: { data: GuideData }) {
         <>
           <Facts rows={[["Status", r.cannabis.status]]} />
           <p>{cannabis}</p>
-          <Verify of={r.cannabis.verification === "verified" && !r.cannabis.source && !r.cannabis.sources && country ? country.cannabis : r.cannabis} date={r.meta.last_researched} />
+          <Verify
+            of={r.cannabis.verification === "verified" && !r.cannabis.source && !r.cannabis.sources && country ? country.cannabis : r.cannabis}
+            date={r.meta.last_researched}
+          />
         </>
       )}
     </Panel>
@@ -568,7 +572,12 @@ function Practical({ data }: { data: GuideData }) {
         <p>{r.safety.overall}</p>
         <Facts
           rows={[
-            ["Emergency", <span className="mono" key="e">{r.safety.emergency}</span>],
+            [
+              "Emergency",
+              <span className="mono" key="e">
+                {r.safety.emergency}
+              </span>,
+            ],
             ["Other numbers", emergency.filter((e) => !e.startsWith("general")).join("; ")],
             ["Pickpockets work", r.safety.pickpocket_hotspots.join("; ")],
             ["After dark, take care", r.safety.areas_caution_night.join("; ")],
@@ -610,7 +619,9 @@ function Sources({ data }: { data: GuideData }) {
   const listed = new Set(r.sources.map((s) => s.url));
   const fromFields = new Set<string>();
   const collect = (f: Sourced) => [...(f.source ? [f.source] : []), ...(f.sources ?? [])].forEach((u) => !listed.has(u) && fromFields.add(u));
-  [...r.airport_to_center, ...r.getting_around.tickets, ...r.top_attractions, r.food_drink.typical_prices, r.cannabis, r.alcohol_rules, r.costs, r.costs.tourist_tax].forEach(collect);
+  [...r.airport_to_center, ...r.getting_around.tickets, ...r.top_attractions, r.food_drink.typical_prices, r.cannabis, r.alcohol_rules, r.costs, r.costs.tourist_tax].forEach(
+    collect,
+  );
   (r.events_sources ?? []).forEach((u) => !listed.has(u) && fromFields.add(u));
   if (country) [country.cannabis, country.entry_us_citizens].forEach(collect);
   const wiki = [...listed, ...fromFields].some((u) => /wikivoyage|wikipedia/.test(u));
@@ -705,7 +716,8 @@ function KeyFacts({ city, data }: { city: City; data: GuideData }) {
       ? [
           [
             `From ${transfer.from_iata}`,
-            [transfer.minutes !== null ? `${transfer.minutes} min` : null, transfer.price !== null ? price(transfer.price, transfer.currency) : null].filter(Boolean).join(", ") || transfer.mode,
+            [transfer.minutes !== null ? `${transfer.minutes} min` : null, transfer.price !== null ? price(transfer.price, transfer.currency) : null].filter(Boolean).join(", ") ||
+              transfer.mode,
             `By ${transfer.mode}`,
           ] as [string, ReactNode, string?],
         ]
@@ -815,6 +827,25 @@ function ExploreMap({ city, selected, onSelect }: { city: City; selected: string
 }
 
 /** One section of the guide: a short lead the eye can take in, the full sourced detail one tap away. */
+/**
+ * A long list shows its first few items and a Show all button. Hidden items
+ * leave the page (and the screen-reader tree) until asked for.
+ */
+function Short({ total, limit, noun, children }: { total: number; limit: 3 | 4 | 6; noun: string; children: ReactNode }) {
+  const [open, setOpen] = useState(false);
+  const folds = total > limit;
+  return (
+    <div className="gx-short" data-limit={limit} data-open={!folds || open}>
+      {children}
+      {folds && (
+        <button type="button" className="btn btn-quiet btn-small gx-short-btn" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+          {open ? `Show fewer ${noun}` : `Show all ${total} ${noun}`}
+        </button>
+      )}
+    </div>
+  );
+}
+
 function Section({ id, title, lede, children, details }: { id: string; title: string; lede?: ReactNode; children: ReactNode; details?: ReactNode }) {
   return (
     <section id={id} className="gx-section" aria-labelledby={`gx-${id}-title`}>
@@ -848,31 +879,33 @@ function SeeSection({ data, places, onShow }: { data: GuideData; places: Place[]
         </>
       }
     >
-      <ol className="gx-sights">
-        {r.top_attractions.map((a, i) => {
-          const pin = pinFor(a.name);
-          return (
-            <li key={a.name}>
-              <span className="gx-rank mono" aria-hidden="true">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <div>
-                <h3>{a.name}</h3>
-                <p>{a.why}</p>
-                <p className="gx-meta">
-                  <span data-booking={a.booking}>{BOOKING[a.booking]}</span>
-                  {a.price_note && <span>{a.price_note}</span>}
-                </p>
-                {pin && (
-                  <button type="button" className="gx-show" onClick={() => onShow(pin.id)}>
-                    Show on the map
-                  </button>
-                )}
-              </div>
-            </li>
-          );
-        })}
-      </ol>
+      <Short total={r.top_attractions.length} limit={4} noun="sights">
+        <ol className="gx-sights">
+          {r.top_attractions.map((a, i) => {
+            const pin = pinFor(a.name);
+            return (
+              <li key={a.name}>
+                <span className="gx-rank mono" aria-hidden="true">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <div>
+                  <h3>{a.name}</h3>
+                  <p>{a.why}</p>
+                  <p className="gx-meta">
+                    <span data-booking={a.booking}>{BOOKING[a.booking]}</span>
+                    {a.price_note && <span>{a.price_note}</span>}
+                  </p>
+                  {pin && (
+                    <button type="button" className="gx-show" onClick={() => onShow(pin.id)}>
+                      Show on the map
+                    </button>
+                  )}
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+      </Short>
       <div className="gx-pair">
         <div>
           <h3 className="guide-sub">Hidden gems</h3>
@@ -893,15 +926,17 @@ function StaySection({ data }: { data: GuideData }) {
   const range = ([lo, hi]: [number, number]) => `${price(lo, c.currency)}–${price(hi, c.currency).replace(/^[^\d]*/, "")}`;
   return (
     <Section id="stay" title="Where to stay" lede={`Hostel beds run ${range(c.hostel_bed)} a night; a budget hotel ${range(c.budget_hotel)}.`}>
-      <ul className="gx-hoods">
-        {r.neighborhoods.map((n) => (
-          <li key={n.name}>
-            <h3>{n.name}</h3>
-            <p>{n.vibe}</p>
-            <p className="gx-if">Stay here if {n.stay_here_if.replace(/^you /i, "you ")}</p>
-          </li>
-        ))}
-      </ul>
+      <Short total={r.neighborhoods.length} limit={3} noun="neighborhoods">
+        <ul className="gx-hoods">
+          {r.neighborhoods.map((n) => (
+            <li key={n.name}>
+              <h3>{n.name}</h3>
+              <p>{n.vibe}</p>
+              <p className="gx-if">Stay here if {n.stay_here_if.replace(/^you /i, "you ")}</p>
+            </li>
+          ))}
+        </ul>
+      </Short>
       <p className="gx-tax">
         <strong>Tourist tax.</strong> {c.tourist_tax.summary} <Verify of={c.tourist_tax} date={r.meta.last_researched} />
       </p>
@@ -973,7 +1008,11 @@ function AroundSection({ data }: { data: GuideData }) {
               <h3>
                 {t.mode[0].toUpperCase() + t.mode.slice(1)}: {t.route}
               </h3>
-              <p>{[t.to && `To ${t.to}`, t.minutes !== null && `${t.minutes} min`, t.price !== null ? price(t.price, t.currency) : "price not confirmed"].filter(Boolean).join(" · ")}</p>
+              <p>
+                {[t.to && `To ${t.to}`, t.minutes !== null && `${t.minutes} min`, t.price !== null ? price(t.price, t.currency) : "price not confirmed"]
+                  .filter(Boolean)
+                  .join(" · ")}
+              </p>
             </div>
           </li>
         ))}
@@ -994,14 +1033,16 @@ function NightSection({ data }: { data: GuideData }) {
   const n = data.record.nightlife;
   return (
     <Section id="night" title="Nights out" lede={n.typical_hours} details={<Nightlife data={data} />}>
-      <ul className="gx-hoods">
-        {n.areas.map((a) => (
-          <li key={a.name}>
-            <h3>{a.name}</h3>
-            <p>{a.vibe}</p>
-          </li>
-        ))}
-      </ul>
+      <Short total={n.areas.length} limit={3} noun="areas">
+        <ul className="gx-hoods">
+          {n.areas.map((a) => (
+            <li key={a.name}>
+              <h3>{a.name}</h3>
+              <p>{a.vibe}</p>
+            </li>
+          ))}
+        </ul>
+      </Short>
       {n.student_nights && <p className="gx-tax">{n.student_nights}</p>}
     </Section>
   );
@@ -1046,12 +1087,19 @@ function KnowSection({ data }: { data: GuideData }) {
           <strong>Entry for US citizens.</strong> {entry.summary}
         </p>
       )}
-      <Laws data={data} />
+      <details className="fold">
+        <summary>
+          Laws and fines <span className="fold-meta">drinking age {r.alcohol_rules.drinking_age}, drinking in public, cannabis</span>
+        </summary>
+        <Laws data={data} />
+      </details>
       {r.safety.scams.length > 0 && (
-        <div>
-          <h3 className="guide-sub">Scams to know</h3>
+        <details className="fold">
+          <summary>
+            Scams to know <span className="fold-meta">{r.safety.scams.length === 1 ? "1 to watch for" : `${r.safety.scams.length} to watch for`}</span>
+          </summary>
           <Bullets items={r.safety.scams} />
-        </div>
+        </details>
       )}
     </Section>
   );
@@ -1075,7 +1123,11 @@ function WhenSection({ city, data }: { city: City; data: GuideData }) {
             const m = i + 1;
             const st = state(m);
             return (
-              <li key={m} data-state={st} aria-label={`${MONTHS[i]}: ${Math.round(h)}°C, ${LABEL[st].toLowerCase()}${city.rainDays ? `, ${Math.round(city.rainDays[i])} rainy days` : ""}`}>
+              <li
+                key={m}
+                data-state={st}
+                aria-label={`${MONTHS[i]}: ${Math.round(h)}°C, ${LABEL[st].toLowerCase()}${city.rainDays ? `, ${Math.round(city.rainDays[i])} rainy days` : ""}`}
+              >
                 <span className="gx-temp mono">{Math.round(h)}°</span>
                 <span className="gx-bar" style={{ height: `${18 + ((h - lo) / Math.max(1, hi - lo)) * 62}%` }} />
                 <span className="gx-month">{MONTHS[i][0]}</span>
@@ -1103,17 +1155,19 @@ function TripsSection({ data }: { data: GuideData }) {
   const r = data.record;
   return (
     <Section id="trips" title="Day trips and weekends" details={<Trips data={data} />}>
-      <ul className="gx-hoods">
-        {r.day_trips.map((d) => (
-          <li key={d.name}>
-            <h3>{d.name}</h3>
-            <p>{d.why}</p>
-            <p className="gx-if mono">
-              {d.minutes >= 90 ? `${Math.round((d.minutes / 60) * 10) / 10} h` : `${d.minutes} min`} by {d.mode}
-            </p>
-          </li>
-        ))}
-      </ul>
+      <Short total={r.day_trips.length} limit={3} noun="day trips">
+        <ul className="gx-hoods">
+          {r.day_trips.map((d) => (
+            <li key={d.name}>
+              <h3>{d.name}</h3>
+              <p>{d.why}</p>
+              <p className="gx-if mono">
+                {d.minutes >= 90 ? `${Math.round((d.minutes / 60) * 10) / 10} h` : `${d.minutes} min`} by {d.mode}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </Short>
     </Section>
   );
 }
@@ -1155,7 +1209,8 @@ function Guide({ city }: { city: City }) {
           <p>You can still add {city.name} to your wishlist and rank it. Until the guide is written, the planner assumes a 2-day minimum stay and a mid-range budget.</p>
           {city.rainDays && (
             <p>
-              {weatherSummary({ high: city.highs, low: city.highs, rain_days: city.rainDays, sun_hours: [] })} <span className="panel-note">Averages for 2021 to 2025, from Open-Meteo.</span>
+              {weatherSummary({ high: city.highs, low: city.highs, rain_days: city.rainDays, sun_hours: [] })}{" "}
+              <span className="panel-note">Averages for 2021 to 2025, from Open-Meteo.</span>
             </p>
           )}
         </section>
@@ -1206,6 +1261,14 @@ function Guide({ city }: { city: City }) {
 }
 
 /** Your wishlist first, then every city by region, each with a one-tap add. */
+/** "9 cities: 3 Must, 4 Want, 2 Maybe", or how to start. */
+function wishSummary(wishlist: WishlistItem[]): string {
+  if (wishlist.length === 0) return "empty. Tap + on any city below.";
+  const n = (t: WishTier) => wishlist.filter((w) => tierOf(w) === t).length;
+  const parts = WISH_TIERS.filter((t) => n(t) > 0).map((t) => `${n(t)} ${TIER_LABEL[t]}`);
+  return `${wishlist.length} ${wishlist.length === 1 ? "city" : "cities"}: ${parts.join(", ")}`;
+}
+
 function Browse() {
   const [query, setQuery] = useState("");
   const hits = useMemo(() => searchCities(query, KB_INDEX, { limit: 12 }).map((h) => CITIES[h.city.id]), [query]);
@@ -1245,17 +1308,24 @@ function Browse() {
       <header className="page-head">
         <h1 className="sheet-title">Cities</h1>
         <p className="sheet-lede">
-          {written === CITY_LIST.length ? `${CITY_LIST.length} study-abroad cities, each with a full guide.` : `${CITY_LIST.length} study-abroad cities. ${written} have a full guide so far; the rest are coming.`}{" "}
+          {written === CITY_LIST.length
+            ? `${CITY_LIST.length} study-abroad cities, each with a full guide.`
+            : `${CITY_LIST.length} study-abroad cities. ${written} have a full guide so far; the rest are coming.`}{" "}
           {semester ? "Tap + to add a city to your wishlist, or open one to read its guide." : "Open one to read its guide."}
         </p>
       </header>
       {semester && (
         <section className="sheet panel" aria-labelledby="wish-title">
-          <h2 id="wish-title" className="panel-title">
-            Your wishlist <span className="mono wl-count">{wishlist.length}</span>
-          </h2>
-          <p className="panel-note">Must cities get the first weekends, then Want, then Maybe. Drag to change the order.</p>
-          <WishlistEditor home={home} finder={false} />
+          <details className="fold wish-fold">
+            <summary>
+              <h2 id="wish-title" className="panel-title">
+                Your wishlist
+              </h2>
+              <span className="fold-meta">{wishSummary(wishlist)}</span>
+            </summary>
+            <p className="panel-note">Must cities get the first weekends, then Want, then Maybe. Drag to change the order.</p>
+            <WishlistEditor home={home} finder={false} />
+          </details>
         </section>
       )}
       <label className="field guide-search">
@@ -1272,7 +1342,9 @@ function Browse() {
             <h2 id={`r-${region}`} className="panel-title">
               {region}
             </h2>
-            <ul className="guide-cities">{CITY_LIST.filter((c) => c.region === region).map(row)}</ul>
+            <Short total={CITY_LIST.filter((c) => c.region === region).length} limit={6} noun={`cities in ${region}`}>
+              <ul className="guide-cities">{CITY_LIST.filter((c) => c.region === region).map(row)}</ul>
+            </Short>
           </section>
         ))
       )}

@@ -177,6 +177,7 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
 
   const [filter, setFilter] = useState("all");
   const [query, setQuery] = useState("");
+  const [allPlaces, setAllPlaces] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
   const [dropping, setDropping] = useState(false);
   const [dropAt, setDropAt] = useState<{ lat: number; lon: number } | null>(null);
@@ -352,6 +353,11 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
     .filter((p) => !q || p.name.toLowerCase().includes(q) || p.why?.toLowerCase().includes(q))
     .sort((a, b) => Number(Boolean(stopOf.get(b.id))) - Number(Boolean(stopOf.get(a.id))) || byPriority(a, b));
 
+  // A short list first; searching, filtering or Show all opens the rest.
+  const LIST_SHORT = 8;
+  const narrowed = Boolean(q) || filter !== FILTERS[0].id;
+  const shownPlaces = allPlaces || narrowed ? listed : listed.slice(0, LIST_SHORT);
+
   const pins: MapPin[] = places
     .filter((p) => isVisit(p) || p.id === trip.baseId)
     .filter((p) => stopOf.has(p.id) || cats.length === 0 || cats.includes(p.category))
@@ -465,7 +471,7 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
             </p>
           ) : (
             <ul className="plan-places">
-              {listed.map((p) => {
+              {shownPlaces.map((p) => {
                 const s = stopOf.get(p.id);
                 return (
                   <li key={p.id} data-selected={p.id === selected || undefined}>
@@ -495,6 +501,13 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
                 );
               })}
               {listed.length === 0 && <li className="panel-note">Nothing matches.</li>}
+              {shownPlaces.length < listed.length && (
+                <li className="plan-more">
+                  <button type="button" className="btn btn-quiet btn-small" onClick={() => setAllPlaces(true)}>
+                    Show all {listed.length} places
+                  </button>
+                </li>
+              )}
             </ul>
           )}
           {placesState.source === "osm" && <p className="panel-note plan-credit">Places located with OpenStreetMap and Wikidata. Times on site are typical, not fixed.</p>}

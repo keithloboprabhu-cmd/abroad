@@ -5,6 +5,21 @@ picking this up would otherwise have to rediscover. Newest first.
 
 ## Ease of use
 
+**2026-11-28 · Long pages show a summary first; the detail is one labelled tap away.**
+Nothing was cut. Each fold says what is inside or how many there are, so
+students know what they are opening:
+- Trip: two tabs, Plan the days and Flights, bed and cost. Whole trip shows
+  each day as an outline (times and stops) with See the hours; printing
+  always prints every hour. The places list shows 8, then Show all.
+- City guide: sights show 4, neighborhoods, nightlife areas and day trips
+  show 3, each with Show all. Laws and scams fold under Need to know, with
+  the drinking age in the summary line; the everyday facts and the emergency
+  number stay out.
+- Cities: the wishlist folds to one line ("7 cities: 3 Must, 3 Want, 1
+  Maybe"), each region shows 6 cities, and blurbs are clamped to two lines.
+- Friends: Who's where comes first; remove buttons hide behind each
+  friend's Edit; past weekends fold.
+
 **2026-11-28 · Onboarding asks for three things: home city, dates, cities.**
 University, housing address and home airports left the setup screen; nothing
 used them yet. They stay in the model, and setup keeps any values already
