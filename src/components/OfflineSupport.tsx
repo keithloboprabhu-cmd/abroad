@@ -38,7 +38,9 @@ export function OfflineSupport() {
     void navigator.serviceWorker.ready.then(() => {
       if (!live) return;
       // The worker stores each response as it passes through.
-      for (const url of ["/kb/countries.json", "/kb/stubs.json", ...urls]) void fetch(url).catch(() => {});
+      // Each trip's places too, so its trip pass shows the days with no signal.
+      const places = [...new Set(trips.map((t) => t.cityId))].map((id) => `/kb/places/${id}.json`);
+      for (const url of ["/kb/countries.json", "/kb/stubs.json", ...urls, ...places]) void fetch(url).catch(() => {});
     });
     return () => {
       live = false;

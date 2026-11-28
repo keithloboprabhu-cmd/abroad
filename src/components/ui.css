@@ -166,8 +166,7 @@
 }
 
 .field select {
-  background-image:
-    linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%);
+  background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%);
   background-position:
     calc(100% - 22px) 21px,
     calc(100% - 16px) 21px;
@@ -380,7 +379,9 @@
   font-size: var(--fs-md);
   font-weight: var(--fw-strong);
   cursor: pointer;
-  transition: color var(--dur-quick) var(--ease-out), border-color var(--dur-quick) var(--ease-out);
+  transition:
+    color var(--dur-quick) var(--ease-out),
+    border-color var(--dur-quick) var(--ease-out);
 }
 .tabs-tab:hover {
   color: var(--ink);
@@ -508,14 +509,29 @@
   text-align: left;
   cursor: pointer;
   box-shadow: var(--shadow-card);
-  transition: transform var(--dur-quick) var(--ease-out), box-shadow var(--dur-quick) var(--ease-out), border-color var(--dur-quick) var(--ease-out);
+  transition:
+    transform var(--dur-quick) var(--ease-out),
+    box-shadow var(--dur-quick) var(--ease-out),
+    border-color var(--dur-quick) var(--ease-out);
 }
-.lt[data-accent="sky"] { --tag: var(--sky); }
-.lt[data-accent="coral"] { --tag: var(--coral); }
-.lt[data-accent="mint"] { --tag: var(--mint); }
-.lt[data-accent="lilac"] { --tag: var(--lilac); }
-.lt[data-accent="sunflower"] { --tag: var(--sunflower); }
-.lt[data-accent="blue"] { --tag: var(--airmail-blue); }
+.lt[data-accent="sky"] {
+  --tag: var(--sky);
+}
+.lt[data-accent="coral"] {
+  --tag: var(--coral);
+}
+.lt[data-accent="mint"] {
+  --tag: var(--mint);
+}
+.lt[data-accent="lilac"] {
+  --tag: var(--lilac);
+}
+.lt[data-accent="sunflower"] {
+  --tag: var(--sunflower);
+}
+.lt[data-accent="blue"] {
+  --tag: var(--airmail-blue);
+}
 .lt:hover {
   transform: translateY(-2px);
   border-color: var(--ink);
@@ -607,11 +623,17 @@
   color: var(--ink);
   box-shadow: var(--shadow-lift);
   transform: translateX(0);
-  transition: transform var(--dur-base) var(--ease-out), overlay var(--dur-base) allow-discrete, display var(--dur-base) allow-discrete;
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    overlay var(--dur-base) allow-discrete,
+    display var(--dur-base) allow-discrete;
 }
 .sheet-drawer::backdrop {
   background: rgba(13, 22, 48, 0.45);
-  transition: opacity var(--dur-base) var(--ease-out), overlay var(--dur-base) allow-discrete, display var(--dur-base) allow-discrete;
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    overlay var(--dur-base) allow-discrete,
+    display var(--dur-base) allow-discrete;
 }
 @starting-style {
   .sheet-drawer[open] {
@@ -776,4 +798,96 @@
 .menu-item:disabled {
   opacity: 0.5;
   cursor: default;
+}
+
+/* ---- Day strip: pick a day of a trip (planner and trip pass) ---- */
+.day-strip {
+  display: flex;
+  min-width: 0;
+  gap: 8px;
+  margin: 4px 0 2px;
+  padding-bottom: 4px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.day-strip-day {
+  --day: var(--ink);
+  position: relative;
+  display: grid;
+  flex: 1 0 auto;
+  justify-items: start;
+  gap: 2px;
+  min-width: 108px;
+  min-height: 56px;
+  padding: 8px 14px 8px 16px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--raised);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color var(--dur-quick) var(--ease-out),
+    background var(--dur-quick) var(--ease-out);
+}
+.day-strip-day::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 10px;
+  bottom: 10px;
+  width: 4px;
+  border-radius: 2px;
+  background: var(--day);
+}
+.day-strip-day strong {
+  font-size: var(--fs-sm);
+}
+.day-strip-day span {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  white-space: nowrap;
+}
+.day-strip-day:hover {
+  border-color: var(--ink);
+}
+.day-strip-day[aria-checked="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+.day-strip-day[aria-checked="true"] span {
+  color: inherit;
+  opacity: 0.8;
+}
+.day-strip-day:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}
+.day-strip-flag {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--airmail-red);
+}
+
+/* Day colours, shared by the day strip, the board and map glyphs. */
+[data-accent="sky"] {
+  --day: var(--sky);
+}
+[data-accent="coral"] {
+  --day: var(--coral);
+}
+[data-accent="mint"] {
+  --day: var(--mint);
+}
+[data-accent="lilac"] {
+  --day: var(--lilac);
+}
+[data-accent="sunflower"] {
+  --day: var(--sunflower);
 }

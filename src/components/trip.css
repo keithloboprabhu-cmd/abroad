@@ -2,6 +2,7 @@
 
 .trip {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
 }
 
@@ -29,9 +30,11 @@
   padding: 20px 22px 18px;
   border-radius: var(--r-lg) 0 0 var(--r-lg);
   /* Half-circle notches where the perforation meets the edges. */
-  -webkit-mask: radial-gradient(circle var(--notch) at 100% 0, transparent 98%, #000) top / 100% 51% no-repeat,
+  -webkit-mask:
+    radial-gradient(circle var(--notch) at 100% 0, transparent 98%, #000) top / 100% 51% no-repeat,
     radial-gradient(circle var(--notch) at 100% 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
-  mask: radial-gradient(circle var(--notch) at 100% 0, transparent 98%, #000) top / 100% 51% no-repeat,
+  mask:
+    radial-gradient(circle var(--notch) at 100% 0, transparent 98%, #000) top / 100% 51% no-repeat,
     radial-gradient(circle var(--notch) at 100% 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
 }
 
@@ -45,9 +48,11 @@
   border-left: 2px dashed var(--line);
   border-radius: 0 var(--r-lg) var(--r-lg) 0;
   text-align: center;
-  -webkit-mask: radial-gradient(circle var(--notch) at 0 0, transparent 98%, #000) top / 100% 51% no-repeat,
+  -webkit-mask:
+    radial-gradient(circle var(--notch) at 0 0, transparent 98%, #000) top / 100% 51% no-repeat,
     radial-gradient(circle var(--notch) at 0 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
-  mask: radial-gradient(circle var(--notch) at 0 0, transparent 98%, #000) top / 100% 51% no-repeat,
+  mask:
+    radial-gradient(circle var(--notch) at 0 0, transparent 98%, #000) top / 100% 51% no-repeat,
     radial-gradient(circle var(--notch) at 0 100%, transparent 98%, #000) bottom / 100% 51% no-repeat;
   transition:
     rotate var(--dur-slow) var(--ease-bounce),
@@ -551,4 +556,208 @@
 .picker-more {
   margin-top: 8px;
   justify-self: start;
+}
+
+/* ---------- The three steps of a trip ---------- */
+.status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.steps ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 60px;
+  padding: 8px 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--raised);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color var(--dur-quick) var(--ease-out);
+}
+.step:hover {
+  border-color: var(--ink);
+}
+.step:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}
+.step[aria-current="step"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+.step-num {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  font-weight: var(--fw-heavy);
+  font-size: var(--fs-sm);
+}
+.step[data-done] .step-num {
+  border-color: var(--mint);
+  background: var(--mint);
+  color: #172033;
+}
+.step-text {
+  display: grid;
+  min-width: 0;
+}
+.step-text strong {
+  font-size: var(--fs-sm);
+  line-height: 1.2;
+}
+.step-text span {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+.step[aria-current="step"] .step-text span {
+  color: inherit;
+  opacity: 0.8;
+}
+@media (max-width: 600px) {
+  .step {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 8px;
+  }
+  .step-text span {
+    display: none;
+  }
+}
+.step-next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+.step-next p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+}
+
+/* What you booked: a stub with the facts you need on the day. */
+.booked {
+  position: relative;
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-md);
+  background: var(--paper);
+}
+.booked-tag {
+  justify-self: start;
+  padding: 2px 10px;
+  border-radius: var(--r-pill);
+  background: var(--mint);
+  color: #172033;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-heavy);
+}
+.booked-leg {
+  display: grid;
+  grid-template-columns: 3.2em minmax(0, 1fr);
+  column-gap: 8px;
+}
+.booked-leg > :not(.booked-leg-label) {
+  grid-column: 2;
+}
+.booked-leg-label {
+  grid-row: span 3;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  padding-top: 3px;
+}
+.booked-route {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-heavy);
+}
+.booked-name {
+  font-size: var(--fs-md);
+}
+.booked-sub {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+.booked .text-link {
+  justify-self: start;
+  font-size: var(--fs-xs);
+}
+.booked-empty {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 2px dashed var(--line);
+  border-radius: var(--r-md);
+}
+.booked-empty p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+}
+.host-option {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Forms in the booking drawers. */
+.booking-form {
+  display: grid;
+  gap: 14px;
+}
+.form-group {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.form-group legend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-weight: var(--fw-heavy);
+}
+.booking-form .field-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 10px;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-size: var(--fs-sm);
+}
+.check input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--ink);
 }

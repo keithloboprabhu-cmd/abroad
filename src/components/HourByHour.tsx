@@ -7,7 +7,7 @@
  * for sunset, outdoor stops carry a rain swap, and a day can become a day
  * trip. All days at once doubles as the printable itinerary.
  */
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { flushSync } from "react-dom";
 import { formatWithWeekday } from "@/lib/dates";
 import { formatMinutes } from "@/lib/itinerary";
@@ -39,6 +39,8 @@ interface Props {
   onCalendar: () => void;
   /** Average rainy days in the trip's month. */
   rainDays?: number;
+  /** Shown for the whole trip in place of the day outlines: the drag-and-drop board. */
+  board?: ReactNode;
 }
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -463,7 +465,9 @@ export function HourByHour(props: Props) {
         </div>
       )}
 
-      {focusDay == null && !printing ? (
+      {focusDay == null && !printing && props.board ? (
+        props.board
+      ) : focusDay == null && !printing ? (
         <div className="hbh-glances">
           {schedule.map((d) => (
             <DayGlance key={d.day} day={d} onOpen={() => onFocusDay(d.day)} />

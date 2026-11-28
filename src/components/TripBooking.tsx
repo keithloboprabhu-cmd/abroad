@@ -1,0 +1,637 @@
+"use client";
+
+/**
+ * Step 1 of a trip: getting there and a bed. Research the options (fares seen
+ * recently, friends who can host, typical prices by area, and links to the
+ * sites that book), then save what you booked so the days plan around it and
+ * the trip pass has it when you land.
+ */
+import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import { useCityPlaces } from "@/kb/usePlaces";
+import { CURRENCIES, RATES, money, ratesDate } from "@/data/rates";
+import { STAY_SOURCES, STAY_KIND_LABEL, flightSources, legLine, searchAll, type FlightOption, type StayOption } from "@/lib/booking";
+import { convert, overSafeSpend } from "@/lib/budget";
+import { addDays, formatShort, formatWithWeekday, WEEKDAYS_SHORT, weekday } from "@/lib/dates";
+import { flightLinks, stayLinks } from "@/lib/deeplinks";
+import { friendsIn } from "@/lib/friends";
+import type { City, FlightBooking, FlightLeg, StayBooking, StayKind, TravelWindow, Trip } from "@/lib/model";
+import type { PlanContext } from "@/lib/plan";
+import { useSemester } from "@/lib/store";
+import { Sheet } from "./Sheet";
+
+const fetchedLabel = (iso: string) => new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(iso));
+
+/** Asks the sources once per query; one slow or failing source does not block the others. */
+function useOptions<Q, O>(sources: { search(q: Q): Promise<O[]> }[], query: Q, key: string) {
+  const [state, setState] = useState<{ key: string; options: O[] }>({ key: "", options: [] });
+  useEffect(() => {
+    let live = true;
+    searchAll(sources, query).then((options) => live && setState({ key, options }));
+    return () => {
+      live = false;
+    };
+    // The key stands for the query.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  return state.key === key ? { status: "ready" as const, options: state.options } : { status: "loading" as const, options: [] as O[] };
+}
+
+const Pencil = () => (
+  <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+    <path d="M10.5 2.5 13.5 5.5 5.5 13.5H2.5V10.5Z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+  </svg>
+);
+
+function LegView({ leg, label }: { leg: FlightLeg; label: string }) {
+  return (
+    <div className="booked-leg">
+      <span className="booked-leg-label">{label}</span>
+      <span className="booked-route mono">
+        {leg.from} → {leg.to}
+      </span>
+      <span>{legLine(leg)}</span>
+      {(leg.carrier || leg.number) && <span className="booked-sub">{[leg.carrier, leg.number].filter(Boolean).join(" ")}</span>}
+    </div>
+  );
+}
+
+function FlightForm({ home, city, w, trip, onDone }: { home: City; city: City; w: TravelWindow; trip: Trip; onDone: () => void }) {
+  const updateTrip = useSemester((s) => s.updateTrip);
+  const start: FlightBooking = trip.flight ?? { out: { from: home.code, to: city.code, date: w.start }, back: { from: city.code, to: home.code, date: w.end }, source: "you" };
+  const [f, setF] = useState<FlightBooking>(start);
+  const [oneWay, setOneWay] = useState(Boolean(trip.flight && !trip.flight.back));
+  const [error, setError] = useState("");
+  const leg = (which: "out" | "back", patch: Partial<FlightLeg>) =>
+    setF((x) => ({ ...x, [which]: { ...(x[which] ?? { from: city.code, to: home.code, date: w.end }), ...patch } }));
+
+  const legFields = (which: "out" | "back", title: string) => {
+    const l = (which === "out" ? f.out : f.back) ?? { from: city.code, to: home.code, date: w.end };
+    return (
+      <fieldset className="form-group">
+        <legend>{title}</legend>
+        <div className="field-row">
+          <label className="field">
+            <span>From</span>
+            <input value={l.from} onChange={(e) => leg(which, { from: e.target.value.toUpperCase() })} maxLength={4} autoCapitalize="characters" />
+          </label>
+          <label className="field">
+            <span>To</span>
+            <input value={l.to} onChange={(e) => leg(which, { to: e.target.value.toUpperCase() })} maxLength={4} autoCapitalize="characters" />
+          </label>
+          <label className="field">
+            <span>Date</span>
+            <input type="date" value={l.date} onChange={(e) => leg(which, { date: e.target.value })} />
+          </label>
+        </div>
+        <div className="field-row">
+          <label className="field">
+            <span>Departs</span>
+            <input type="time" value={l.departs ?? ""} onChange={(e) => leg(which, { departs: e.target.value || undefined })} />
+          </label>
+          <label className="field">
+            <span>Lands</span>
+            <input type="time" value={l.arrives ?? ""} onChange={(e) => leg(which, { arrives: e.target.value || undefined })} />
+          </label>
+        </div>
+        <div className="field-row">
+          <label className="field">
+            <span>Airline (optional)</span>
+            <input value={l.carrier ?? ""} onChange={(e) => leg(which, { carrier: e.target.value || undefined })} placeholder="easyJet" />
+          </label>
+          <label className="field">
+            <span>Flight number (optional)</span>
+            <input value={l.number ?? ""} onChange={(e) => leg(which, { number: e.target.value.toUpperCase() || undefined })} placeholder="U2 8211" />
+          </label>
+        </div>
+      </fieldset>
+    );
+  };
+
+  return (
+    <form
+      className="booking-form"
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (!f.out.date) return setError("Add the date you fly out.");
+        const flight: FlightBooking = { ...f, back: oneWay ? undefined : f.back, source: "you" };
+        // Your landing and take-off times plan day 1 and the last day.
+        updateTrip(w.id, { flight, arrive: flight.out.arrives ?? trip.arrive, leave: flight.back?.departs ?? trip.leave });
+        onDone();
+      }}
+    >
+      {legFields("out", "Flight out")}
+      <label className="check">
+        <input type="checkbox" checked={oneWay} onChange={(e) => setOneWay(e.target.checked)} />
+        <span>No flight back (coming home another way)</span>
+      </label>
+      {!oneWay && legFields("back", "Flight back")}
+      <fieldset className="form-group">
+        <legend>Booking</legend>
+        <label className="field">
+          <span>Confirmation code (optional)</span>
+          <input value={f.confirmation ?? ""} onChange={(e) => setF({ ...f, confirmation: e.target.value.toUpperCase() || undefined })} autoComplete="off" />
+        </label>
+        <div className="field-row">
+          <label className="field">
+            <span>Paid, all in (optional)</span>
+            <input
+              type="number"
+              inputMode="decimal"
+              min={0}
+              value={f.price ?? ""}
+              onChange={(e) => setF({ ...f, price: e.target.value === "" ? undefined : Math.max(0, Number(e.target.value)) })}
+            />
+          </label>
+          <label className="field">
+            <span>Currency</span>
+            <select value={f.currency ?? "EUR"} onChange={(e) => setF({ ...f, currency: e.target.value })}>
+              {CURRENCIES.map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </select>
+          </label>
+        </div>
+      </fieldset>
+      {error && <p className="field-error">{error}</p>}
+      <button type="submit" className="btn btn-primary">
+        Save flight
+      </button>
+    </form>
+  );
+}
+
+function StayForm({ city, w, trip, prefill, onDone }: { city: City; w: TravelWindow; trip: Trip; prefill: Partial<StayBooking> | null; onDone: () => void }) {
+  const updateTrip = useSemester((s) => s.updateTrip);
+  const friends = useSemester((s) => s.friends);
+  const presences = useSemester((s) => s.presences);
+  const there = friendsIn(city.id, w, friends, presences);
+  const areas = useCityPlaces(city).places.filter((p) => p.category === "area");
+  const [st, setSt] = useState<StayBooking>({ kind: "hostel", name: "", source: "you", ...trip.stay, ...prefill });
+  const [area, setArea] = useState(trip.baseId ?? "");
+  const [error, setError] = useState("");
+  const kinds = Object.keys(STAY_KIND_LABEL) as StayKind[];
+
+  return (
+    <form
+      className="booking-form"
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (!st.name.trim()) return setError(st.kind === "friend" ? "Add whose place it is." : "Add the name of the place.");
+        updateTrip(w.id, { stay: { ...st, name: st.name.trim(), source: "you" }, baseId: area || undefined });
+        onDone();
+      }}
+    >
+      <div className="field">
+        <span id="stay-kind">What kind of place</span>
+        <div className="chips" role="radiogroup" aria-labelledby="stay-kind">
+          {kinds.map((k) => (
+            <button key={k} type="button" role="radio" className="chip" aria-checked={st.kind === k} onClick={() => setSt({ ...st, kind: k })}>
+              {STAY_KIND_LABEL[k]}
+            </button>
+          ))}
+        </div>
+      </div>
+      {st.kind === "friend" && there.length > 0 && (
+        <label className="field">
+          <span>Friend</span>
+          <select
+            value={st.friendId ?? ""}
+            onChange={(e) => {
+              const f = there.find((x) => x.friend.id === e.target.value);
+              setSt({ ...st, friendId: e.target.value || undefined, name: f ? `${f.friend.name}'s place` : st.name });
+            }}
+          >
+            <option value="">Someone else</option>
+            {there.map((x) => (
+              <option key={x.friend.id} value={x.friend.id}>
+                {x.friend.name}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
+      <label className="field">
+        <span>{st.kind === "friend" ? "Whose place" : "Name"}</span>
+        <input value={st.name} onChange={(e) => setSt({ ...st, name: e.target.value })} placeholder={st.kind === "friend" ? "Sam's flat" : "The Yellow"} maxLength={80} />
+      </label>
+      <label className="field">
+        <span>Address (optional)</span>
+        <input value={st.address ?? ""} onChange={(e) => setSt({ ...st, address: e.target.value || undefined })} placeholder="Via Palestro 44" autoComplete="off" />
+      </label>
+      {areas.length > 0 && (
+        <label className="field">
+          <span>Neighborhood (each day starts and ends here)</span>
+          <select value={area} onChange={(e) => setArea(e.target.value)}>
+            <option value="">Central {city.name}</option>
+            {areas.map((a) => (
+              <option key={a.id} value={a.id}>
+                {a.name}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
+      <div className="field-row">
+        <label className="field">
+          <span>Check-in from</span>
+          <input type="time" value={st.checkIn ?? ""} onChange={(e) => setSt({ ...st, checkIn: e.target.value || undefined })} />
+        </label>
+        <label className="field">
+          <span>Check-out by</span>
+          <input type="time" value={st.checkOut ?? ""} onChange={(e) => setSt({ ...st, checkOut: e.target.value || undefined })} />
+        </label>
+      </div>
+      <details className="fold">
+        <summary>
+          Booking details <span className="fold-meta">{st.confirmation || st.price || st.phone ? "added" : "optional"}</span>
+        </summary>
+        <label className="field">
+          <span>Confirmation code</span>
+          <input value={st.confirmation ?? ""} onChange={(e) => setSt({ ...st, confirmation: e.target.value || undefined })} autoComplete="off" />
+        </label>
+        <div className="field-row">
+          <label className="field">
+            <span>Paid for the stay</span>
+            <input
+              type="number"
+              inputMode="decimal"
+              min={0}
+              value={st.price ?? ""}
+              onChange={(e) => setSt({ ...st, price: e.target.value === "" ? undefined : Math.max(0, Number(e.target.value)) })}
+            />
+          </label>
+          <label className="field">
+            <span>Currency</span>
+            <select value={st.currency ?? "EUR"} onChange={(e) => setSt({ ...st, currency: e.target.value })}>
+              {CURRENCIES.map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </select>
+          </label>
+        </div>
+        <label className="field">
+          <span>Phone</span>
+          <input type="tel" value={st.phone ?? ""} onChange={(e) => setSt({ ...st, phone: e.target.value || undefined })} />
+        </label>
+        <label className="field">
+          <span>Note</span>
+          <input value={st.note ?? ""} onChange={(e) => setSt({ ...st, note: e.target.value || undefined })} placeholder="Door code is on the booking email" maxLength={140} />
+        </label>
+      </details>
+      {error && <p className="field-error">{error}</p>}
+      <button type="submit" className="btn btn-primary">
+        Save stay
+      </button>
+    </form>
+  );
+}
+
+function Flights({ ctx, city, w, trip, onAdd }: { ctx: PlanContext; city: City; w: TravelWindow; trip: Trip; onAdd: () => void }) {
+  const updateTrip = useSemester((s) => s.updateTrip);
+  const sources = useMemo(() => flightSources(ctx.fares), [ctx.fares]);
+  const { options } = useOptions<Parameters<(typeof sources)[number]["search"]>[0], FlightOption>(
+    sources,
+    { home: ctx.home, city, depart: w.start, back: w.end },
+    `${city.id}:${w.start}:${w.end}`,
+  );
+  const cal = options.filter((o) => o.source === "fare-cache");
+  const priced = cal.filter((o) => o.price !== null);
+  const max = Math.max(1, ...priced.map((o) => o.price!));
+  const lowest = priced.length ? priced.reduce((a, b) => (b.price! < a.price! ? b : a)) : null;
+  const mine = cal.find((o) => o.depart === w.start)?.price ?? null;
+  // Only a day either side of your window is a realistic swap; further out you would miss class.
+  const near = priced.filter((o) => o.depart === addDays(w.start, -1) || o.depart === addDays(w.start, 1));
+  const better = mine !== null && near.length ? near.reduce((a, b) => (b.price! < a.price! ? b : a)) : null;
+  const saving = better && mine !== null ? mine - better.price! : 0;
+  const fetched = priced[0]?.fetchedAt ? fetchedLabel(priced[0].fetchedAt) : null;
+  const f = trip.flight;
+
+  return (
+    <section className="sheet panel" aria-labelledby="flights-title">
+      <div className="panel-head">
+        <h2 id="flights-title" className="panel-title">
+          Flights
+        </h2>
+        {f && (
+          <button type="button" className="btn btn-quiet btn-small" onClick={onAdd} aria-haspopup="dialog">
+            <Pencil /> Edit
+          </button>
+        )}
+      </div>
+
+      {f ? (
+        <div className="booked" aria-label="Your flights">
+          <span className="booked-tag">Booked</span>
+          <LegView leg={f.out} label="Out" />
+          {f.back && <LegView leg={f.back} label="Back" />}
+          {(f.confirmation || f.price != null) && (
+            <p className="booked-sub">
+              {f.confirmation && (
+                <>
+                  Confirmation <span className="mono">{f.confirmation}</span>
+                </>
+              )}
+              {f.confirmation && f.price != null ? ". " : ""}
+              {f.price != null && `Paid ${money(f.price, f.currency ?? "EUR")}`}
+            </p>
+          )}
+          <button type="button" className="text-link" onClick={() => updateTrip(w.id, { flight: undefined })}>
+            Remove flight
+          </button>
+        </div>
+      ) : (
+        <div className="booked-empty">
+          <p>Found a flight? Save it here and the first and last days plan around it.</p>
+          <button type="button" className="btn btn-primary btn-small" onClick={onAdd} aria-haspopup="dialog">
+            Add your flight
+          </button>
+        </div>
+      )}
+
+      <h3 className="guide-sub">{f ? "Other days" : "Find a flight"}</h3>
+      {priced.length === 0 ? (
+        <p className="empty">No fares cached for this route yet. The links below search live.</p>
+      ) : (
+        <>
+          <ol className="fare-cal" aria-label="Cheapest fare by departure day">
+            {cal.map((o) => {
+              const isMine = o.depart === w.start;
+              const isLowest = lowest?.depart === o.depart;
+              return (
+                <li key={o.depart} data-mine={isMine || undefined} data-lowest={isLowest || undefined}>
+                  <span className="fare-flag">{isLowest ? "Lowest" : isMine ? "Yours" : ""}</span>
+                  <span className="fare-bar" style={{ height: o.price !== null ? `${Math.max(12, (o.price / max) * 100)}%` : "0%" }} />
+                  <span className="fare-price mono">{o.price !== null ? `€${o.price}` : "–"}</span>
+                  <span className="fare-day">
+                    {WEEKDAYS_SHORT[weekday(o.depart)]}
+                    <span className="mono">{formatShort(o.depart).split(" ")[1]}</span>
+                  </span>
+                </li>
+              );
+            })}
+          </ol>
+          <p className="panel-note">
+            {saving > 0 && better
+              ? `Leaving ${formatWithWeekday(better.depart)} instead would save €${saving}. `
+              : mine !== null
+                ? "A day earlier or later would not be cheaper. "
+                : ""}
+            Round-trip fares seen recently, fetched {fetched}. Sample data.
+          </p>
+        </>
+      )}
+      <div className="link-row">
+        {flightLinks(ctx.home, city, w.start, w.end).map((l) => (
+          <a key={l.site} className="btn btn-quiet btn-small" href={l.url} target="_blank" rel="noopener noreferrer">
+            {l.site}
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function Stay({ city, w, trip, onAdd }: { city: City; w: TravelWindow; trip: Trip; onAdd: (prefill: Partial<StayBooking> | null) => void }) {
+  const updateTrip = useSemester((s) => s.updateTrip);
+  const friends = useSemester((s) => s.friends);
+  const presences = useSemester((s) => s.presences);
+  const there = useMemo(() => friendsIn(city.id, w, friends, presences), [city.id, w, friends, presences]);
+  const { options } = useOptions<Parameters<(typeof STAY_SOURCES)[number]["search"]>[0], StayOption>(
+    STAY_SOURCES,
+    { city, checkIn: w.start, checkOut: w.end, friends: there },
+    `${city.id}:${w.start}:${w.end}:${there.map((t) => `${t.friend.id}${t.canHost}`).join()}`,
+  );
+  const hosts = options.filter((o) => o.kind === "friend");
+  const bands = options.filter((o) => o.bandId);
+  const nights = Math.max(1, Math.round((Date.parse(w.end) - Date.parse(w.start)) / 86_400_000));
+  const chosen = bands.find((b) => b.bandId === trip.lodgingId)?.bandId ?? null;
+  const st = trip.stay;
+  const area = useCityPlaces(city).places.find((p) => p.id === trip.baseId);
+
+  return (
+    <section className="sheet panel" aria-labelledby="stay-title">
+      <div className="panel-head">
+        <h2 id="stay-title" className="panel-title">
+          Where to stay
+        </h2>
+        {st && (
+          <button type="button" className="btn btn-quiet btn-small" onClick={() => onAdd(null)} aria-haspopup="dialog">
+            <Pencil /> Edit
+          </button>
+        )}
+      </div>
+
+      {st ? (
+        <div className="booked" aria-label="Your stay">
+          <span className="booked-tag">{STAY_KIND_LABEL[st.kind]}</span>
+          <strong className="booked-name">{st.name}</strong>
+          {st.address && <span>{st.address}</span>}
+          {area && <span className="booked-sub">{area.name}</span>}
+          {(st.checkIn || st.checkOut) && (
+            <span className="booked-sub">
+              {st.checkIn && `Check in from ${st.checkIn}`}
+              {st.checkIn && st.checkOut ? ", " : ""}
+              {st.checkOut && `out by ${st.checkOut}`}
+            </span>
+          )}
+          {st.confirmation && (
+            <span className="booked-sub">
+              Confirmation <span className="mono">{st.confirmation}</span>
+            </span>
+          )}
+          <button type="button" className="text-link" onClick={() => updateTrip(w.id, { stay: undefined })}>
+            Remove stay
+          </button>
+        </div>
+      ) : (
+        <div className="booked-empty">
+          <p>Booked a bed, or staying with someone? Save it here; your days start and end there.</p>
+          <button type="button" className="btn btn-primary btn-small" onClick={() => onAdd(null)} aria-haspopup="dialog">
+            Add where you&rsquo;re staying
+          </button>
+        </div>
+      )}
+
+      {hosts.length > 0 && !st && (
+        <ul className="there" aria-label="Friends who can host">
+          {hosts.map((h) => (
+            <li key={h.id} className="ok host-option">
+              <span>
+                {h.name}. {h.note}.
+              </span>
+              <button type="button" className="btn btn-quiet btn-small" onClick={() => onAdd(h.prefill)} aria-haspopup="dialog">
+                Stay there
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      <h3 className="guide-sub">{st ? "Prices by area" : "Find a place"}</h3>
+      <div className="rows" role="radiogroup" aria-labelledby="stay-title">
+        {bands.map((b) => (
+          <button
+            key={b.id}
+            type="button"
+            role="radio"
+            className="row row-button"
+            aria-checked={chosen === b.bandId}
+            onClick={() => updateTrip(w.id, { lodgingId: chosen === b.bandId ? undefined : b.bandId })}
+          >
+            <span className="radio-dot" aria-hidden="true" />
+            <div className="row-main">
+              <div className="row-title">{b.name}</div>
+              <div className="row-sub">{b.note}</div>
+            </div>
+            <div className="band-prices mono">
+              <span>€{b.perNight?.bed} bed</span>
+              <span>€{b.perNight?.room} room</span>
+            </div>
+          </button>
+        ))}
+      </div>
+      <p className="panel-note">
+        Typical prices per night, not live quotes. Pick an area to price the trip. {nights} {nights === 1 ? "night" : "nights"} for this trip.
+      </p>
+      <div className="link-row">
+        {stayLinks(city, w.start, w.end).map((l) => (
+          <a key={l.site} className="btn btn-quiet btn-small" href={l.url} target="_blank" rel="noopener noreferrer">
+            {l.site}
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function Cost({ ctx, city, w, trip }: { ctx: PlanContext; city: City; w: TravelWindow; trip: Trip }) {
+  const updateTrip = useSemester((s) => s.updateTrip);
+  const currency = useSemester((s) => s.budget.currency);
+  const cost = ctx.costFor(city, w, trip.lodgingId);
+  const toBudget = (eur: number) => convert(eur, "EUR", currency, RATES);
+  const appEstimate = toBudget(cost.total);
+  const estimate = trip.estimatedCost ?? appEstimate;
+  const spent = ctx.summary.spentByWindow[w.id] ?? 0;
+  const safe = ctx.hasBudget ? ctx.summary.safeSpend : null;
+  const over = overSafeSpend(estimate, safe);
+
+  return (
+    <section className="sheet panel" aria-labelledby="cost-title">
+      <h2 id="cost-title" className="panel-title">
+        What it costs
+      </h2>
+      <dl className="cost">
+        <div>
+          <dt>Flights</dt>
+          <dd className="mono">€{cost.flights}</dd>
+        </div>
+        <div>
+          <dt>
+            Stay, {cost.nights} {cost.nights === 1 ? "night" : "nights"}
+          </dt>
+          <dd className="mono">€{cost.stay}</dd>
+        </div>
+        <div>
+          <dt>Food, transit and tickets</dt>
+          <dd className="mono">€{cost.daily}</dd>
+        </div>
+        {cost.transfers > 0 && (
+          <div>
+            <dt>Airport transfers, both ways</dt>
+            <dd className="mono">€{cost.transfers}</dd>
+          </div>
+        )}
+        {cost.tax > 0 && (
+          <div>
+            <dt>Tourist tax</dt>
+            <dd className="mono">€{cost.tax}</dd>
+          </div>
+        )}
+        <div className="cost-total">
+          <dt>Estimate</dt>
+          <dd className="mono">
+            €{cost.total} <span>about {money(appEstimate, currency)}</span>
+          </dd>
+        </div>
+      </dl>
+
+      <label className="field">
+        <span>Your own estimate in {currency} (optional)</span>
+        <input
+          type="number"
+          inputMode="decimal"
+          min={0}
+          value={trip.estimatedCost ?? ""}
+          placeholder={String(Math.round(appEstimate))}
+          onChange={(e) => updateTrip(w.id, { estimatedCost: e.target.value === "" ? undefined : Math.max(0, Number(e.target.value)) })}
+        />
+      </label>
+
+      {!ctx.hasBudget ? (
+        <p className="panel-note">
+          <Link className="text-link" href="/budget">
+            Set a budget
+          </Link>{" "}
+          to see whether this fits your safe spend per weekend.
+        </p>
+      ) : safe === null ? null : over > 0 ? (
+        <p className="flag">
+          This trip puts you {over}% over your safe spend of {money(safe, currency)} per weekend.
+        </p>
+      ) : (
+        <p className="ok">Fits your safe spend of {money(safe, currency)} per weekend.</p>
+      )}
+      {spent > 0 && (
+        <p className="panel-note">
+          {money(spent, currency)} logged so far.{" "}
+          <Link className="text-link" href="/budget">
+            Open the budget
+          </Link>
+        </p>
+      )}
+      <p className="panel-note">Converted at sample rates from {fetchedLabel(ratesDate)}.</p>
+    </section>
+  );
+}
+
+export function TripBooking({ ctx, city, w, trip, onNext }: { ctx: PlanContext; city: City; w: TravelWindow; trip: Trip; onNext: () => void }) {
+  const [form, setForm] = useState<null | { kind: "flight" } | { kind: "stay"; prefill: Partial<StayBooking> | null }>(null);
+  const ready = Boolean(trip.flight && trip.stay);
+
+  return (
+    <>
+      <div className="schedule-grid logistics">
+        <div className="schedule-col">
+          <Flights ctx={ctx} city={city} w={w} trip={trip} onAdd={() => setForm({ kind: "flight" })} />
+          <Cost ctx={ctx} city={city} w={w} trip={trip} />
+        </div>
+        <div className="schedule-col">
+          <Stay city={city} w={w} trip={trip} onAdd={(prefill) => setForm({ kind: "stay", prefill })} />
+        </div>
+      </div>
+      <div className="step-next">
+        <p>{ready ? "Flight and stay saved." : "You can come back to these any time."}</p>
+        <button type="button" className="btn btn-primary" onClick={onNext}>
+          Next: pick places
+        </button>
+      </div>
+
+      <Sheet open={form?.kind === "flight"} onClose={() => setForm(null)} label="Your flight" head={<h2 className="sheet-drawer-h">Your flight</h2>}>
+        <FlightForm home={ctx.home} city={city} w={w} trip={trip} onDone={() => setForm(null)} />
+      </Sheet>
+      <Sheet open={form?.kind === "stay"} onClose={() => setForm(null)} label="Where you're staying" head={<h2 className="sheet-drawer-h">Where you&rsquo;re staying</h2>}>
+        <StayForm
+          key={JSON.stringify(form?.kind === "stay" ? form.prefill : null)}
+          city={city}
+          w={w}
+          trip={trip}
+          prefill={form?.kind === "stay" ? form.prefill : null}
+          onDone={() => setForm(null)}
+        />
+      </Sheet>
+    </>
+  );
+}

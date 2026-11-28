@@ -30,16 +30,7 @@ import type {
 } from "./model";
 import { fitScore, DEFAULT_WEIGHTS, type Weights } from "./optimizer/score";
 import { replan } from "./plan";
-import {
-  WEEKEND_SHAPES,
-  classifyWindow,
-  isValidWindow,
-  resizeWindow,
-  sortWindows,
-  weekendWindow,
-  windowDays,
-  type Suggestion,
-} from "./windows";
+import { WEEKEND_SHAPES, classifyWindow, isValidWindow, resizeWindow, sortWindows, weekendWindow, windowDays, type Suggestion } from "./windows";
 
 export type WeekendLength = 2 | 3 | 4 | 5;
 
@@ -114,7 +105,9 @@ interface Actions {
   setTripStatus: (windowId: string, status: TripStatus) => void;
   updateTrip: (
     windowId: string,
-    patch: Partial<Pick<Trip, "estimatedCost" | "lodgingId" | "stops" | "customPlaces" | "arrive" | "leave" | "pace" | "evenings" | "baseId" | "dayTrips">>,
+    patch: Partial<
+      Pick<Trip, "estimatedCost" | "lodgingId" | "stops" | "customPlaces" | "arrive" | "leave" | "pace" | "evenings" | "baseId" | "dayTrips" | "picks" | "flight" | "stay">
+    >,
   ) => void;
 
   setBudgetTotal: (total: number) => void;
@@ -152,13 +145,9 @@ const EMPTY: Omit<State, "hydrated"> = {
   showCannabisLaws: true,
 };
 
-const newId = () =>
-  typeof crypto !== "undefined" && "randomUUID" in crypto
-    ? crypto.randomUUID()
-    : `id-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+const newId = () => (typeof crypto !== "undefined" && "randomUUID" in crypto ? crypto.randomUUID() : `id-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`);
 
-const retype = (windows: TravelWindow[], events: DatedEvent[]) =>
-  sortWindows(windows).map((w) => ({ ...w, type: classifyWindow(w, events) }));
+const retype = (windows: TravelWindow[], events: DatedEvent[]) => sortWindows(windows).map((w) => ({ ...w, type: classifyWindow(w, events) }));
 
 const dropOrphans = (trips: Trip[], windows: TravelWindow[]) => {
   const ids = new Set(windows.map((w) => w.id));
@@ -251,9 +240,18 @@ export const useSemester = create<State & Actions>()(
         const s = get();
         const w = s.windows.find((x) => x.id === id);
         if (!w || !s.semester) return false;
-        const next = resizeWindow(w, edge, delta, s.semester, s.windows.filter((x) => x.id !== id));
+        const next = resizeWindow(
+          w,
+          edge,
+          delta,
+          s.semester,
+          s.windows.filter((x) => x.id !== id),
+        );
         if (!next) return false;
-        const windows = retype(s.windows.map((x) => (x.id === id ? { ...x, ...next } : x)), s.events);
+        const windows = retype(
+          s.windows.map((x) => (x.id === id ? { ...x, ...next } : x)),
+          s.events,
+        );
         // A trip that no longer fits its shortened window goes back to the wishlist.
         const home = CITIES[s.semester.cityId];
         const trips = s.trips.filter((t) => {
@@ -284,8 +282,7 @@ export const useSemester = create<State & Actions>()(
 
       toggleWish: (cityId) => (get().wishlist.some((w) => w.cityId === cityId) ? get().removeWish(cityId) : get().addWish(cityId)),
 
-      addWish: (cityId, tier = "want") =>
-        set((s) => (!CITIES[cityId] || cityId === s.semester?.cityId ? s : { wishlist: addWish(s.wishlist, cityId, tier) })),
+      addWish: (cityId, tier = "want") => set((s) => (!CITIES[cityId] || cityId === s.semester?.cityId ? s : { wishlist: addWish(s.wishlist, cityId, tier) })),
 
       removeWish: (cityId) =>
         set((s) => ({
@@ -305,8 +302,7 @@ export const useSemester = create<State & Actions>()(
 
       setWeights: (weights) => set({ weights }),
 
-      toggleLock: (windowId) =>
-        set((s) => ({ trips: s.trips.map((t) => (t.windowId === windowId ? { ...t, locked: !t.locked } : t)) })),
+      toggleLock: (windowId) => set((s) => ({ trips: s.trips.map((t) => (t.windowId === windowId ? { ...t, locked: !t.locked } : t)) })),
 
       moveTrip: (fromId, toId) => {
         const s = get();
@@ -319,8 +315,17 @@ export const useSemester = create<State & Actions>()(
         const fits = (cityId: string, w: TravelWindow) => fitScore(windowDays(w), isFar(home, CITIES[cityId])) !== null;
         if (!fits(from.cityId, toWindow)) return false;
         if (other && !fits(other.cityId, fromWindow)) return false;
-        // Stops are planned per day, so they do not survive a move to a different window.
-        const moved = (t: Trip, windowId: string): Trip => ({ ...t, id: `${windowId}:${t.cityId}`, windowId, locked: true, stops: undefined });
+        // Days change with the window, so planned stops go back to your picks. Bookings were for the old dates.
+        const moved = (t: Trip, windowId: string): Trip => ({
+          ...t,
+          id: `${windowId}:${t.cityId}`,
+          windowId,
+          locked: true,
+          stops: undefined,
+          picks: [...new Set([...(t.picks ?? []), ...(t.stops ?? []).map((x) => x.placeId)])],
+          flight: undefined,
+          stay: undefined,
+        });
         set({
           trips: s.trips.map((t) => (t === from ? moved(t, toId) : t === other ? moved(t, fromId) : t)),
           skipped: s.skipped.filter((id) => id !== toId),
@@ -350,24 +355,19 @@ export const useSemester = create<State & Actions>()(
           return { trips, wishlist, skipped: s.skipped.filter((id) => id !== windowId) };
         }),
 
-      setTripStatus: (windowId, status) =>
-        set((s) => ({ trips: s.trips.map((t) => (t.windowId === windowId ? { ...t, status } : t)) })),
+      setTripStatus: (windowId, status) => set((s) => ({ trips: s.trips.map((t) => (t.windowId === windowId ? { ...t, status } : t)) })),
 
-      updateTrip: (windowId, patch) =>
-        set((s) => ({ trips: s.trips.map((t) => (t.windowId === windowId ? { ...t, ...patch } : t)) })),
+      updateTrip: (windowId, patch) => set((s) => ({ trips: s.trips.map((t) => (t.windowId === windowId ? { ...t, ...patch } : t)) })),
 
       setBudgetTotal: (total) => set((s) => ({ budget: { ...s.budget, total: Math.max(0, total) } })),
       addFixedCost: (f) => set((s) => ({ budget: { ...s.budget, fixed: [...s.budget.fixed, { ...f, id: newId() }] } })),
       removeFixedCost: (id) => set((s) => ({ budget: { ...s.budget, fixed: s.budget.fixed.filter((f) => f.id !== id) } })),
-      addExpense: (e) =>
-        set((s) => ({ expenses: [...s.expenses, { ...e, id: newId() }].sort((a, b) => (a.date < b.date ? 1 : -1)) })),
+      addExpense: (e) => set((s) => ({ expenses: [...s.expenses, { ...e, id: newId() }].sort((a, b) => (a.date < b.date ? 1 : -1)) })),
       removeExpense: (id) => set((s) => ({ expenses: s.expenses.filter((e) => e.id !== id) })),
 
       addFriend: (f) => set((s) => ({ friends: [...s.friends, { ...f, id: newId() }] })),
-      removeFriend: (id) =>
-        set((s) => ({ friends: s.friends.filter((f) => f.id !== id), presences: s.presences.filter((p) => p.friendId !== id) })),
-      addPresence: (p) =>
-        set((s) => ({ presences: [...s.presences, { ...p, id: newId() }].sort((a, b) => (a.start < b.start ? -1 : 1)) })),
+      removeFriend: (id) => set((s) => ({ friends: s.friends.filter((f) => f.id !== id), presences: s.presences.filter((p) => p.friendId !== id) })),
+      addPresence: (p) => set((s) => ({ presences: [...s.presences, { ...p, id: newId() }].sort((a, b) => (a.start < b.start ? -1 : 1)) })),
       removePresence: (id) => set((s) => ({ presences: s.presences.filter((p) => p.id !== id) })),
       setShowCannabisLaws: (show) => set({ showCannabisLaws: show }),
       dismissNudge: (id) => set((s) => ({ dismissed: s.dismissed.includes(id) ? s.dismissed : [...s.dismissed, id] })),
@@ -381,7 +381,24 @@ export const useSemester = create<State & Actions>()(
       // Older saves lack newer fields (budget and weights in v2, friends in v3); fill those in.
       migrate: (saved) => ({ ...EMPTY, ...(saved as Partial<State>) }),
       skipHydration: true,
-      partialize: ({ semester, classes, events, windows, wishlist, trips, weekendLength, skipped, weights, budget, expenses, clock, friends, presences, dismissed, showCannabisLaws }) => ({
+      partialize: ({
+        semester,
+        classes,
+        events,
+        windows,
+        wishlist,
+        trips,
+        weekendLength,
+        skipped,
+        weights,
+        budget,
+        expenses,
+        clock,
+        friends,
+        presences,
+        dismissed,
+        showCannabisLaws,
+      }) => ({
         semester,
         classes,
         events,

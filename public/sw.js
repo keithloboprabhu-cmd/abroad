@@ -10,12 +10,11 @@
 //     when the network is down.
 // Nothing from other origins is ever cached or intercepted.
 
-const CACHE = "abroad-v1";
-const PAGES = ["/", "/onboarding", "/schedule", "/budget", "/friends", "/stickers", "/wrapped", "/trip", "/city"];
+const CACHE = "abroad-v2";
+const PAGES = ["/", "/onboarding", "/schedule", "/budget", "/friends", "/stickers", "/wrapped", "/trip", "/trip/pass", "/city"];
 const STATIC = ["/globe/earth.png", "/icons/icon-192.png", "/icons/icon-512.png", "/manifest.webmanifest"];
 
-const isAsset = (url) =>
-  url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/globe/") || url.pathname.startsWith("/icons/");
+const isAsset = (url) => url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/globe/") || url.pathname.startsWith("/icons/");
 
 async function precache() {
   const cache = await caches.open(CACHE);

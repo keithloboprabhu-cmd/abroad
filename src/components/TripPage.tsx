@@ -1,16 +1,11 @@
 "use client";
 
-import { Tabs } from "./Tabs";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useReducedMotion } from "motion/react";
 import { CITIES, CITY_LIST } from "@/data/cities";
-import { hasSeededLodging, lodgingFor } from "@/data/places";
-import { RATES, money, ratesDate } from "@/data/rates";
-import { convert, overSafeSpend } from "@/lib/budget";
-import { addDays, formatRange, formatShort, formatWithWeekday, WEEKDAYS_SHORT, weekday } from "@/lib/dates";
-import { flightLinks, stayLinks } from "@/lib/deeplinks";
+import { formatRange } from "@/lib/dates";
 import { isFar } from "@/lib/draftPlan";
 import { friendsIn } from "@/lib/friends";
 import type { City, TravelWindow, Trip, TripStatus } from "@/lib/model";
@@ -21,7 +16,8 @@ import { useTheme } from "@/lib/theme";
 import { windowDays } from "@/lib/windows";
 import { CitySticker } from "./CitySticker";
 import { Globe } from "./Globe";
-import { TripPlanner } from "./TripPlanner";
+import { TripBooking } from "./TripBooking";
+import { TripPlanner, type PlanStep } from "./TripPlanner";
 import { buildGlobe } from "./globeData";
 import { STATUS_LABEL } from "./StatusGlyph";
 import { navFrom } from "./nav";
@@ -38,8 +34,7 @@ const LINKS = navFrom("/trip");
 const STATUSES: TripStatus[] = ["idea", "planned", "booked", "done"];
 const NO_INSETS = { top: 0, right: 0, bottom: 0, left: 0 };
 
-const fetchedLabel = (iso: string) =>
-  new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(iso));
+const fetchedLabel = (iso: string) => new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(iso));
 
 /** The trip as a boarding pass. When the trip is done the stub tears off and shows the city's sticker. */
 function Ticket({ home, city, w, trip, fare, fetched }: { home: City; city: City; w: TravelWindow; trip: Trip; fare: number | null; fetched: string | null }) {
@@ -100,10 +95,7 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
   const trips = useSemester((s) => s.trips);
   const days = windowDays(w);
   // Cities already planned, booked or done in another window keep that window.
-  const taken = useMemo(
-    () => new Set(trips.filter((t) => t.status !== "idea" && t.windowId !== w.id).map((t) => t.cityId)),
-    [trips, w.id],
-  );
+  const taken = useMemo(() => new Set(trips.filter((t) => t.status !== "idea" && t.windowId !== w.id).map((t) => t.cityId)), [trips, w.id]);
 
   const options = useMemo(() => {
     const rank = new Map(wishlist.map((x) => [x.cityId, x.rank]));
@@ -121,7 +113,12 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
   // The catalog is long: lead with your wishlist and the cheapest fits, the rest on request.
   const [showAll, setShowAll] = useState(false);
   const shortlist = useMemo(() => {
-    const cheapest = new Set(options.filter((o) => o.fits && !o.taken).slice(0, 16).map((o) => o.city.id));
+    const cheapest = new Set(
+      options
+        .filter((o) => o.fits && !o.taken)
+        .slice(0, 16)
+        .map((o) => o.city.id),
+    );
     return options.filter((o) => o.rank !== null || cheapest.has(o.city.id) || o.city.id === currentId);
   }, [options, currentId]);
   const listed = showAll ? options : shortlist;
@@ -164,21 +161,13 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
       <ul className="rows picker-list">
         {listed.map((o) => (
           <li key={o.city.id}>
-            <button
-              type="button"
-              className="row row-button"
-              disabled={!o.fits || o.taken}
-              aria-pressed={o.city.id === currentId}
-              onClick={() => onPick(o.city.id)}
-            >
+            <button type="button" className="row row-button" disabled={!o.fits || o.taken} aria-pressed={o.city.id === currentId} onClick={() => onPick(o.city.id)}>
               <div className="row-main">
                 <div className="row-title">
                   {o.city.name}
                   {o.rank !== null && <span className="tag">Wishlist {o.rank}</span>}
                 </div>
-                <div className="row-sub">
-                  {o.taken ? "Already on your plan" : o.fits ? `${o.city.country}, high of ${o.high}°C` : `Too far for ${days} days`}
-                </div>
+                <div className="row-sub">{o.taken ? "Already on your plan" : o.fits ? `${o.city.country}, high of ${o.high}°C` : `Too far for ${days} days`}</div>
               </div>
               <span className="mono row-price">{o.fare !== null ? `€${o.fare}` : "No fare"}</span>
             </button>
@@ -194,201 +183,54 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
   );
 }
 
-function Flights({ ctx, city, w }: { ctx: PlanContext; city: City; w: TravelWindow }) {
-  const days = ctx.fares.calendar(ctx.home.code, city.code, addDays(w.start, -3), addDays(w.start, 3));
-  const priced = days.filter((d) => d.quote);
-  const max = Math.max(1, ...priced.map((d) => d.quote!.price));
-  const lowest = priced.length ? priced.reduce((a, b) => (b.quote!.price < a.quote!.price ? b : a)) : null;
-  const mine = days.find((d) => d.date === w.start)?.quote ?? null;
-  // Only a day either side of your window is a realistic swap; further out you would miss class.
-  const near = priced.filter((d) => d.date === addDays(w.start, -1) || d.date === addDays(w.start, 1));
-  const better = mine && near.length ? near.reduce((a, b) => (b.quote!.price < a.quote!.price ? b : a)) : null;
-  const saving = better && mine ? mine.price - better.quote!.price : 0;
-  const fetched = priced[0] ? fetchedLabel(priced[0].quote!.fetchedAt) : null;
+type Step = "book" | PlanStep;
+const STEPS: { id: Step; label: string }[] = [
+  { id: "book", label: "Flights and stay" },
+  { id: "pick", label: "Pick places" },
+  { id: "days", label: "Build the days" },
+];
+const isStep = (v: string | null): v is Step => STEPS.some((s) => s.id === v);
 
-  return (
-    <section className="sheet panel" aria-labelledby="flights-title">
-      <h2 id="flights-title" className="panel-title">
-        Flights
-      </h2>
-      {priced.length === 0 ? (
-        <p className="empty">No fares cached for this route yet. The links below search live.</p>
-      ) : (
-        <>
-          <ol className="fare-cal" aria-label="Cheapest fare by departure day">
-            {days.map((d) => {
-              const isMine = d.date === w.start;
-              const isLowest = lowest?.date === d.date;
-              return (
-                <li key={d.date} data-mine={isMine || undefined} data-lowest={isLowest || undefined}>
-                  <span className="fare-flag">{isLowest ? "Lowest" : isMine ? "Yours" : ""}</span>
-                  <span className="fare-bar" style={{ height: d.quote ? `${Math.max(12, (d.quote.price / max) * 100)}%` : "0%" }} />
-                  <span className="fare-price mono">{d.quote ? `€${d.quote.price}` : "–"}</span>
-                  <span className="fare-day">
-                    {WEEKDAYS_SHORT[weekday(d.date)]}
-                    <span className="mono">{formatShort(d.date).split(" ")[1]}</span>
-                  </span>
-                </li>
-              );
-            })}
-          </ol>
-          <p className="panel-note">
-            {saving > 0 && better
-              ? `Leaving ${formatWithWeekday(better.date)} instead would save €${saving}. `
-              : mine
-                ? "A day earlier or later would not be cheaper. "
-                : ""}
-            Round-trip fares seen recently, fetched {fetched}. Sample data.
-          </p>
-        </>
-      )}
-      <div className="link-row">
-        {flightLinks(ctx.home, city, w.start, w.end).map((l) => (
-          <a key={l.site} className="btn btn-quiet btn-small" href={l.url} target="_blank" rel="noopener noreferrer">
-            {l.site}
-            <span className="sr-only"> (opens in a new tab)</span>
-          </a>
-        ))}
-      </div>
-    </section>
-  );
+/** Where a trip starts when you open it: the first step that still needs you. */
+function firstStep(trip: Trip): Step {
+  if ((trip.stops?.length ?? 0) > 0) return "days";
+  if ((trip.picks?.length ?? 0) > 0) return "pick";
+  return trip.flight || trip.stay ? "pick" : "book";
 }
 
-function Stay({ city, w, trip }: { city: City; w: TravelWindow; trip: Trip }) {
-  const updateTrip = useSemester((s) => s.updateTrip);
-  const bands = lodgingFor(city);
-  const nights = Math.max(1, windowDays(w) - 1);
-  const chosen = bands.find((b) => b.id === trip.lodgingId)?.id ?? null;
-
+function Steps({ step, trip, days, onStep }: { step: Step; trip: Trip; days: number; onStep: (s: Step) => void }) {
+  const picked = new Set([...(trip.picks ?? []), ...(trip.stops ?? []).map((s) => s.placeId)]).size;
+  const placed = trip.stops?.length ?? 0;
+  const status: Record<Step, string> = {
+    book: trip.flight && trip.stay ? "Both saved" : trip.flight ? "Flight saved" : trip.stay ? "Stay saved" : "Not saved yet",
+    pick: picked ? `${picked} picked` : "Nothing yet",
+    days: placed ? `${placed} on ${days} days` : "Not started",
+  };
+  const done: Record<Step, boolean> = { book: Boolean(trip.flight && trip.stay), pick: picked > 0, days: placed > 0 };
   return (
-    <section className="sheet panel" aria-labelledby="stay-title">
-      <h2 id="stay-title" className="panel-title">
-        Where to stay
-      </h2>
-      <div className="rows" role="radiogroup" aria-labelledby="stay-title">
-        {bands.map((b) => (
-          <button
-            key={b.id}
-            type="button"
-            role="radio"
-            className="row row-button"
-            aria-checked={chosen === b.id}
-            onClick={() => updateTrip(w.id, { lodgingId: chosen === b.id ? undefined : b.id })}
-          >
-            <span className="radio-dot" aria-hidden="true" />
-            <div className="row-main">
-              <div className="row-title">{b.name}</div>
-              <div className="row-sub">{b.note}</div>
-            </div>
-            <div className="band-prices mono">
-              <span>€{b.hostel} bed</span>
-              <span>€{b.privateRoom} room</span>
-            </div>
-          </button>
+    <nav className="steps" aria-label="Plan this trip">
+      <ol>
+        {STEPS.map((s, i) => (
+          <li key={s.id}>
+            <button type="button" className="step" aria-current={step === s.id ? "step" : undefined} data-done={done[s.id] || undefined} onClick={() => onStep(s.id)}>
+              <span className="step-num" aria-hidden="true">
+                {done[s.id] ? (
+                  <svg viewBox="0 0 16 16" width="14" height="14">
+                    <path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                ) : (
+                  i + 1
+                )}
+              </span>
+              <span className="step-text">
+                <strong>{s.label}</strong>
+                <span>{status[s.id]}</span>
+              </span>
+            </button>
+          </li>
         ))}
-      </div>
-      <p className="panel-note">
-        Typical prices per night{hasSeededLodging(city) ? "" : " for a city at this price level"}, not live quotes. {nights} {nights === 1 ? "night" : "nights"} for this trip.
-      </p>
-      <div className="link-row">
-        {stayLinks(city, w.start, w.end).map((l) => (
-          <a key={l.site} className="btn btn-quiet btn-small" href={l.url} target="_blank" rel="noopener noreferrer">
-            {l.site}
-            <span className="sr-only"> (opens in a new tab)</span>
-          </a>
-        ))}
-      </div>
-    </section>
-  );
-}
-
-function Cost({ ctx, city, w, trip }: { ctx: PlanContext; city: City; w: TravelWindow; trip: Trip }) {
-  const updateTrip = useSemester((s) => s.updateTrip);
-  const currency = useSemester((s) => s.budget.currency);
-  const cost = ctx.costFor(city, w, trip.lodgingId);
-  const toBudget = (eur: number) => convert(eur, "EUR", currency, RATES);
-  const appEstimate = toBudget(cost.total);
-  const estimate = trip.estimatedCost ?? appEstimate;
-  const spent = ctx.summary.spentByWindow[w.id] ?? 0;
-  const safe = ctx.hasBudget ? ctx.summary.safeSpend : null;
-  const over = overSafeSpend(estimate, safe);
-
-  return (
-    <section className="sheet panel" aria-labelledby="cost-title">
-      <h2 id="cost-title" className="panel-title">
-        What it costs
-      </h2>
-      <dl className="cost">
-        <div>
-          <dt>Flights</dt>
-          <dd className="mono">€{cost.flights}</dd>
-        </div>
-        <div>
-          <dt>
-            Stay, {cost.nights} {cost.nights === 1 ? "night" : "nights"}
-          </dt>
-          <dd className="mono">€{cost.stay}</dd>
-        </div>
-        <div>
-          <dt>Food, transit and tickets</dt>
-          <dd className="mono">€{cost.daily}</dd>
-        </div>
-        {cost.transfers > 0 && (
-          <div>
-            <dt>Airport transfers, both ways</dt>
-            <dd className="mono">€{cost.transfers}</dd>
-          </div>
-        )}
-        {cost.tax > 0 && (
-          <div>
-            <dt>Tourist tax</dt>
-            <dd className="mono">€{cost.tax}</dd>
-          </div>
-        )}
-        <div className="cost-total">
-          <dt>Estimate</dt>
-          <dd className="mono">
-            €{cost.total} <span>about {money(appEstimate, currency)}</span>
-          </dd>
-        </div>
-      </dl>
-
-      <label className="field">
-        <span>Your own estimate in {currency} (optional)</span>
-        <input
-          type="number"
-          inputMode="decimal"
-          min={0}
-          value={trip.estimatedCost ?? ""}
-          placeholder={String(Math.round(appEstimate))}
-          onChange={(e) => updateTrip(w.id, { estimatedCost: e.target.value === "" ? undefined : Math.max(0, Number(e.target.value)) })}
-        />
-      </label>
-
-      {!ctx.hasBudget ? (
-        <p className="panel-note">
-          <Link className="text-link" href="/budget">
-            Set a budget
-          </Link>{" "}
-          to see whether this fits your safe spend per weekend.
-        </p>
-      ) : safe === null ? null : over > 0 ? (
-        <p className="flag">
-          This trip puts you {over}% over your safe spend of {money(safe, currency)} per weekend.
-        </p>
-      ) : (
-        <p className="ok">Fits your safe spend of {money(safe, currency)} per weekend.</p>
-      )}
-      {spent > 0 && (
-        <p className="panel-note">
-          {money(spent, currency)} logged so far.{" "}
-          <Link className="text-link" href="/budget">
-            Open the budget
-          </Link>
-        </p>
-      )}
-      <p className="panel-note">Converted at sample rates from {fetchedLabel(ratesDate)}.</p>
-    </section>
+      </ol>
+    </nav>
   );
 }
 
@@ -398,7 +240,13 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
   const setTripStatus = useSemester((s) => s.setTripStatus);
   const city = trip ? (CITIES[trip.cityId] ?? null) : null;
   const [picking, setPicking] = useState(!city);
-  const [tab, setTab] = useState<"days" | "book">("days");
+  const router = useRouter();
+  const asked = useSearchParams().get("step");
+  const step: Step = isStep(asked) ? asked : trip ? firstStep(trip) : "book";
+  const goTo = (s: Step) => {
+    router.replace(`/trip?w=${w.id}&step=${s}`, { scroll: false });
+    document.querySelector(".steps")?.scrollIntoView({ block: "start", behavior: "smooth" });
+  };
   const quote = city ? ctx.quoteFor(city, w) : null;
   const friends = useSemester((s) => s.friends);
   const presences = useSemester((s) => s.presences);
@@ -411,7 +259,9 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
         <header className="page-head">
           <h1 className="sheet-title">{city ? `${city.name}, ${formatRange(w.start, w.end)}` : `Where to, ${formatRange(w.start, w.end)}?`}</h1>
           <p className="sheet-lede">
-            {city ? "Plan the days on the map, then book flights and a bed on the sites you know." : `You have ${windowDays(w)} days. Pick a city to plan the trip.`}
+            {city
+              ? "Sort flights and a bed, pick what you want to do, then build the days. Everything ends up on your trip pass."
+              : `You have ${windowDays(w)} days. Pick a city to plan the trip.`}
           </p>
         </header>
 
@@ -436,9 +286,17 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
                   </button>
                 ))}
               </div>
-              <button type="button" className="btn btn-quiet btn-small" aria-expanded={picking} onClick={() => setPicking((p) => !p)}>
-                {picking ? "Keep this city" : "Change city"}
-              </button>
+              <div className="status-actions">
+                <button type="button" className="btn btn-quiet btn-small" aria-expanded={picking} onClick={() => setPicking((p) => !p)}>
+                  {picking ? "Keep this city" : "Change city"}
+                </button>
+                <Link className="btn btn-primary btn-small pass-link" href={`/trip/pass?w=${w.id}`}>
+                  <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                    <path d="M2 4.5h12v2a1.5 1.5 0 0 0 0 3v2H2v-2a1.5 1.5 0 0 0 0-3Z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+                  </svg>
+                  Trip pass
+                </Link>
+              </div>
             </div>
           </>
         )}
@@ -462,29 +320,12 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
 
         {city && trip && !picking && (
           <>
-            <Tabs
-              label="Trip"
-              value={tab}
-              onChange={setTab}
-              tabs={[
-                { id: "days", label: "Plan the days" },
-                { id: "book", label: "Flights, bed and cost", meta: trip.status === "booked" || trip.status === "done" ? "booked" : undefined },
-              ]}
-            >
-              {tab === "days" ? (
-                <TripPlanner key={trip.id} city={city} w={w} trip={trip} />
-              ) : (
-                <div className="schedule-grid logistics">
-                  <div className="schedule-col">
-                    <Flights ctx={ctx} city={city} w={w} />
-                    <Cost ctx={ctx} city={city} w={w} trip={trip} />
-                  </div>
-                  <div className="schedule-col">
-                    <Stay city={city} w={w} trip={trip} />
-                  </div>
-                </div>
-              )}
-            </Tabs>
+            <Steps step={step} trip={trip} days={windowDays(w)} onStep={goTo} />
+            {step === "book" ? (
+              <TripBooking ctx={ctx} city={city} w={w} trip={trip} onNext={() => goTo("pick")} />
+            ) : (
+              <TripPlanner key={trip.id} city={city} w={w} trip={trip} step={step} onStep={goTo} />
+            )}
           </>
         )}
       </div>

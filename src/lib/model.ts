@@ -147,6 +147,54 @@ export interface DayTrip {
   why?: string;
 }
 
+/** One flight as you booked it. Times are local to each airport, "HH:MM". */
+export interface FlightLeg {
+  /** Airport or city codes, e.g. "LGW" and "FCO". */
+  from: string;
+  to: string;
+  date: ISODate;
+  departs?: string;
+  arrives?: string;
+  /** "Ryanair", "easyJet"… */
+  carrier?: string;
+  /** "FR 1234" */
+  number?: string;
+}
+
+/** The flights for a trip. Typed in by you for now; a booking source can fill it later. */
+export interface FlightBooking {
+  out: FlightLeg;
+  back?: FlightLeg;
+  confirmation?: string;
+  /** What you paid, all in. */
+  price?: number;
+  currency?: string;
+  /** "you" when typed in, or the id of the booking source it came from. */
+  source: string;
+}
+
+export type StayKind = "hostel" | "hotel" | "rental" | "friend" | "other";
+
+/** Where you sleep on a trip. */
+export interface StayBooking {
+  kind: StayKind;
+  name: string;
+  address?: string;
+  /** Check-in and check-out times, "HH:MM". */
+  checkIn?: string;
+  checkOut?: string;
+  confirmation?: string;
+  /** What it costs for the whole stay. */
+  price?: number;
+  currency?: string;
+  /** The friend you stay with, when kind is "friend". */
+  friendId?: string;
+  phone?: string;
+  note?: string;
+  /** "you" when typed in, or the id of the booking source it came from. */
+  source: string;
+}
+
 /** How full the days are: start time, time on site and when sightseeing stops. */
 export type Pace = "relaxed" | "balanced" | "packed";
 
@@ -174,6 +222,10 @@ export interface Trip {
   evenings?: boolean;
   /** Days spent on a day trip out of the city. */
   dayTrips?: DayTrip[];
+  /** Places you want to do that are not on a day yet. */
+  picks?: string[];
+  flight?: FlightBooking;
+  stay?: StayBooking;
 }
 
 /** A cached fare: the cheapest round trip seen for these dates. */

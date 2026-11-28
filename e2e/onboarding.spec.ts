@@ -95,7 +95,10 @@ test("the demo board can be explored, locked and re-planned", async ({ page }) =
 
   // Removing an idea leaves the window open.
   await page.getByRole("button", { name: /^April 9 to 12, / }).click();
-  await page.getByRole("button", { name: /^Remove .* from this weekend$/ }).click();
+  // Earlier cards fade out first; wait for the one left.
+  const remove = page.getByRole("button", { name: /^Remove .* from this weekend$/ });
+  await expect(remove).toHaveCount(1);
+  await remove.click();
   await expect(page.getByRole("button", { name: "April 9 to 12, free" })).toBeVisible();
 
   // The timeline hops between windows from the keyboard.
@@ -122,34 +125,85 @@ test("one trip can be planned end to end", async ({ page }) => {
   await expect(ticket).toContainText("ROM");
   await expect(ticket).toContainText(/€\d+/);
 
-  // The trip opens on its days, already planned: a map, then each day as an outline.
-  const plan = page.getByRole("region", { name: "Plan your days" });
-  await expect(page.getByRole("tab", { name: "Plan the days" })).toHaveAttribute("aria-selected", "true");
-  await plan.getByRole("button", { name: "More" }).click();
-  await expect(plan.getByRole("button", { name: /^Re-plan my route/ })).toBeVisible();
-  await page.keyboard.press("Escape");
-  await expect(plan.getByRole("button", { name: /^Re-plan my route/ })).toHaveCount(0);
-  const hours = page.locator(".hbh");
-  await expect(hours.locator(".hbh-glance")).toHaveCount(4);
-  await expect(hours.locator(".hbh-glance").filter({ hasText: "Colosseum" })).toBeVisible();
-  await expect(page.getByRole("region", { name: /^Map of Rome with \d+ planned stops$/ })).toBeVisible();
+  // Planning goes in three steps: flights and a bed, places to see, then the days.
+  const steps = page.getByRole("navigation", { name: "Plan this trip" });
+  await steps.getByRole("button", { name: /^Flights and stay/ }).click();
+  await expect(page).toHaveURL(/step=book/);
+  await expect(steps.getByRole("button", { name: /^Flights and stay/ })).toHaveAttribute("aria-current", "step");
 
-  // The places list starts short.
-  await plan.getByRole("button", { name: "Add places" }).click();
-  const places = page.getByRole("dialog", { name: "Places in Rome" });
-  await places.getByRole("button", { name: "Remove Colosseum from the trip" }).click();
-  await places.getByRole("button", { name: "Add Colosseum to the trip" }).click();
-  await expect(places.getByRole("button", { name: "Remove Colosseum from the trip" })).toBeVisible();
-  await places.getByRole("button", { name: "Close" }).click();
-  await expect(places).toBeHidden();
+  // Flights: dated fares and deep links carrying the route and dates.
+  const flights = page.getByRole("region", { name: "Flights" });
+  await expect(flights.getByRole("list", { name: "Cheapest fare by departure day" }).getByRole("listitem")).toHaveCount(7);
+  await expect(flights.getByText(/fetched Nov 22/)).toBeVisible();
+  await expect(flights.getByRole("link", { name: /Google Flights/ })).toHaveAttribute("href", /London.*Rome.*2027-03-12.*2027-03-15/);
+  await expect(flights.getByRole("link", { name: /Aviasales/ })).toHaveAttribute("href", /LON1203ROM1503/);
+
+  // Record the flight once it is booked; its times shape the first and last day.
+  await flights.getByRole("button", { name: "Add your flight" }).click();
+  const flightForm = page.getByRole("dialog", { name: "Your flight" });
+  const out = flightForm.getByRole("group", { name: "Flight out" });
+  await out.getByLabel("Departs").fill("07:10");
+  await out.getByLabel("Lands").fill("10:45");
+  await out.getByLabel("Flight number (optional)").fill("U2 8211");
+  await flightForm.getByRole("group", { name: "Flight back" }).getByLabel("Departs").fill("18:20");
+  await flightForm.getByLabel("Confirmation code (optional)").fill("TEST01");
+  await flightForm.getByRole("button", { name: "Save flight" }).click();
+  await expect(flightForm).toBeHidden();
+  await expect(flights.getByLabel("Your flights")).toContainText("07:10 → 10:45");
+
+  // Stay: pick a neighborhood; the cost follows it.
+  const stay = page.getByRole("region", { name: "Where to stay" });
+  const cost = page.getByRole("region", { name: "What it costs" });
+  await stay.getByRole("radio", { name: /Termini/ }).click();
+  await expect(cost.getByText("€78")).toBeVisible(); // 3 nights at €26
+  await stay.getByRole("radio", { name: /Monti/ }).click();
+  await expect(cost.getByText("€102")).toBeVisible(); // 3 nights at €34
+  await expect(stay.getByRole("link", { name: /Booking/ })).toHaveAttribute("href", /checkin=2027-03-12&checkout=2027-03-15/);
+  await expect(cost.getByText(/safe spend of \$[\d,]+ per weekend/)).toBeVisible();
+
+  // Step 2: pick what to do off the map or the list. Nothing lands on a day yet.
+  await page.getByRole("button", { name: "Next: pick places" }).click();
+  await expect(page).toHaveURL(/step=pick/);
+  const list = page.getByRole("complementary", { name: "Places in Rome" });
+  for (const name of ["Colosseum", "Pantheon", "Vatican Museums", "Borghese Gallery", "Trevi Fountain", "Spanish Steps", "Capuchin Crypt", "Centrale Montemartini"]) {
+    await list.getByRole("button", { name: `Pick ${name}` }).click();
+  }
+  await expect(list.getByRole("button", { name: "Remove Colosseum from your picks" })).toBeVisible();
+  const tray = page.getByLabel("Your picks", { exact: true });
+  await expect(tray).toContainText("Colosseum");
+  await expect(tray).toContainText("Pantheon");
+  await expect(page.getByRole("region", { name: /^Map of Rome with 8 picked places$/ })).toBeVisible();
+
+  // Step 3: the picks wait in their own column until they go on a day.
+  await page.getByRole("button", { name: "Build the days with 8" }).click();
+  await expect(page).toHaveURL(/step=days/);
+  const plan = page.getByRole("region", { name: "Build your days" });
+  const board = plan.getByRole("list", { name: "Your 4 days in Rome" });
+  await expect(board.getByRole("listitem", { name: "To place" })).toContainText("Colosseum");
+  await expect(plan.getByText(/Arriving 10:45, flying home 18:20/)).toBeVisible();
+
+  // Any card moves from its menu as well as by dragging.
+  await board.getByRole("button", { name: "Move Pantheon" }).click();
+  await board.getByRole("button", { name: /^To day 2/ }).click();
+  await expect(board.getByRole("listitem", { name: "Day 2" })).toContainText("Pantheon");
+
+  // Plan it for me places the rest around what is already on a day.
+  await plan.getByRole("button", { name: "Plan it for me" }).click();
+  await expect(board.getByRole("listitem", { name: "To place" })).not.toContainText("Colosseum");
+  await expect(board.getByRole("listitem", { name: "Day 2" })).toContainText("Pantheon");
+  await expect(board.getByRole("button", { name: /^Colosseum at \d\d:\d\d: show on the map$/ })).toBeVisible();
+  await plan.getByRole("button", { name: "More" }).click();
+  await expect(plan.getByRole("button", { name: /^Clear the days/ })).toBeVisible();
+  await page.keyboard.press("Escape");
 
   // One day, hour by hour.
-  await hours.getByRole("button", { name: "See the hours for day 2" }).click();
+  const hours = page.locator(".hbh");
+  await board.getByRole("button", { name: "Day 2: see the hours" }).click();
+  await expect(plan.getByRole("radio", { name: /^Day 2/ })).toHaveAttribute("aria-checked", "true");
   await expect(hours.getByText(/min (walk|by transit) to /).first()).toBeVisible();
   await expect(hours.getByText(/Lunch (at|near) /).first()).toBeVisible();
   await expect(hours.getByText(/^Sunset \d\d:\d\d$/).first()).toBeVisible();
-  await expect(plan.getByRole("radio", { name: /^Day 2/ })).toHaveAttribute("aria-checked", "true");
-  await expect(plan.getByRole("button", { name: "Fill free time" })).toBeVisible();
+  await expect(page.getByRole("region", { name: /^Map of Rome with \d+ planned stops$/ })).toBeVisible();
   // A middle day can go to one of the guide's day trips.
   await hours.getByLabel("Spend the day").selectOption({ label: "Day trip to Pompeii, 2 h 30 min each way" });
   await expect(hours.getByRole("heading", { name: "Day in Pompeii" })).toBeVisible();
@@ -163,33 +217,24 @@ test("one trip can be planned end to end", async ({ page }) => {
   await hours.getByRole("button", { name: "Done" }).click();
   await expect(hours.getByText(/Arriving 09:30/)).toBeVisible();
 
-  // Booking has its own tab: flights with dated fares and deep links carrying the route and dates.
-  await page.getByRole("tab", { name: "Flights, bed and cost" }).click();
-  const flights = page.getByRole("region", { name: "Flights" });
-  await expect(flights.getByRole("list", { name: "Cheapest fare by departure day" }).getByRole("listitem")).toHaveCount(7);
-  await expect(flights.getByText(/fetched Nov 22/)).toBeVisible();
-  await expect(flights.getByRole("link", { name: /Google Flights/ })).toHaveAttribute("href", /London.*Rome.*2027-03-12.*2027-03-15/);
-  await expect(flights.getByRole("link", { name: /Aviasales/ })).toHaveAttribute("href", /LON1203ROM1503/);
-
-  // Stay: pick a neighborhood; the cost follows it.
-  const stay = page.getByRole("region", { name: "Where to stay" });
-  const cost = page.getByRole("region", { name: "What it costs" });
-  await stay.getByRole("radio", { name: /Termini/ }).click();
-  await expect(cost.getByText("€78")).toBeVisible(); // 3 nights at €26
-  await stay.getByRole("radio", { name: /Monti/ }).click();
-  await expect(cost.getByText("€102")).toBeVisible(); // 3 nights at €34
-  await expect(stay.getByRole("link", { name: /Booking/ })).toHaveAttribute("href", /checkin=2027-03-12&checkout=2027-03-15/);
-
-  // The budget check, then book it.
-  await expect(cost.getByText(/safe spend of \$[\d,]+ per weekend/)).toBeVisible();
+  // Book it.
   await page.getByRole("radio", { name: "Booked" }).click();
   await expect(ticket).toContainText("Booked");
+
+  // The trip pass: the flight, the bed and today's plan on one screen.
+  await page.getByRole("link", { name: "Trip pass" }).click();
+  await expect(page).toHaveURL(/\/trip\/pass\?w=w4$/);
+  const passFlights = page.getByRole("region", { name: "Flights" });
+  await expect(passFlights).toContainText("10:45");
+  await expect(passFlights).toContainText("TEST01");
+  await expect(page.getByRole("region", { name: "Your days" }).getByRole("link", { name: /^Colosseum/ })).toBeVisible();
 
   // Back on the map the board shows Rome booked, and the plan survives a reload.
   await page.getByRole("navigation", { name: "Screens" }).getByRole("link", { name: "Map" }).click();
   await expect(page.getByRole("button", { name: /^March 12 to 15, Rome, .*Booked/ })).toBeVisible();
   await page.goto("/trip?w=w4");
-  await expect(page.locator(".hbh-glance").filter({ hasText: "Colosseum" })).toBeVisible();
+  await expect(page).toHaveURL(/\/trip\?w=w4$/);
+  await expect(page.getByRole("list", { name: "Your 4 days in Rome" }).getByRole("button", { name: /^Colosseum at / })).toBeVisible();
 });
 
 test("the budget turns spending into a safe spend per weekend", async ({ page }) => {
@@ -309,7 +354,12 @@ test("friends appear by weekend, and nudges can be dismissed or acted on", async
   await friends.getByRole("button", { name: "Save trip" }).click();
   await expect(friends.getByRole("list", { name: "Ava's trips" })).toContainText("Rome");
   // You have Rome that weekend too, so Ava is marked as with you.
-  await expect(table.getByRole("row", { name: /Mar 12–15/ }).getByRole("cell").last()).toContainText("same city as you");
+  await expect(
+    table
+      .getByRole("row", { name: /Mar 12–15/ })
+      .getByRole("cell")
+      .last(),
+  ).toContainText("same city as you");
 
   // On a phone the screens fold into a menu.
   await page.setViewportSize({ width: 390, height: 844 });

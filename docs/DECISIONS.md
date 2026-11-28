@@ -5,6 +5,40 @@ picking this up would otherwise have to rediscover. Newest first.
 
 ## Ease of use
 
+**2026-11-28 · A trip is planned in three steps and carried on a trip pass.**
+The trip page follows how a student actually plans: Flights and stay, then Pick
+places, then Build the days. The step is in the URL (`/trip?w=w4&step=pick`),
+so back and reload behave. It opens on the first step that still needs work.
+- Booking is infrastructure, not booking. `src/lib/booking.ts` defines
+  `FlightSource` and `StaySource`, each with an async `search()`. Today's
+  sources read only what the app has: the shared fare cache, friends who can
+  host, and typical prices by neighborhood. A live flights or stays API will run
+  server-side (a Supabase function on a schedule) and write to `fare_cache` and
+  the new `stay_offers` table, because the client never calls an outside API.
+  Abroad! never books anything. Options carry links out and a prefill for the
+  "what I booked" form.
+- Saved flight and stay live on the trip (`flight`, `stay`; migration
+  `20261128000000_trip_bookings.sql`). A saved flight's landing and departure
+  times become the first and last day's limits. A stay's neighborhood becomes
+  the base each day starts from.
+- Picks and days are separate. `trip.picks` holds places you want to do that
+  are not on a day yet. Changing city turns the old days back into picks.
+- The trip no longer plans itself the first time it opens. "Suggest a plan"
+  (nothing picked), "Plan it for me" (picks left) and "Re-plan for me" (all
+  placed) do it when asked. "Plan it for me" leaves cards you already put on a
+  day where they are.
+- "Plan it for me" is the built-in route planner, not an LLM. An AI planner
+  needs a provider and an API key, which is a cost decision for the owner.
+- Moving is a drag board with no new dependency: pointer events, a grip for
+  touch, auto-scroll, Esc to cancel, and a spoken announcement. Every card also
+  has a Move menu for keyboards, screen readers, or anyone who prefers it.
+- The trip pass (`/trip/pass?w=`) shows flights, confirmation codes, the stay
+  address with Copy and Directions, the airport transfer, the emergency number,
+  and each day hour by hour, opening on today. It reads, never edits, and the
+  service worker caches it with the city's places so it opens with no signal.
+- Directions open a Google Maps search URL in the phone's maps app. That is a
+  link, not an API call.
+
 **2026-11-28 · Screens are a board of answers; the detail opens in a drawer.**
 One pattern across the app, so a student learns it once:
 - Tags. Each topic is a luggage-tag button with its answer in big type

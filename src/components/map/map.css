@@ -26,10 +26,7 @@
 .citymap-wait {
   position: absolute;
   inset: 0;
-  background:
-    repeating-linear-gradient(90deg, transparent 0 47px, var(--line) 47px 48px),
-    repeating-linear-gradient(0deg, transparent 0 47px, var(--line) 47px 48px),
-    var(--paper);
+  background: repeating-linear-gradient(90deg, transparent 0 47px, var(--line) 47px 48px), repeating-linear-gradient(0deg, transparent 0 47px, var(--line) 47px 48px), var(--paper);
   opacity: 0.6;
 }
 
@@ -96,7 +93,9 @@
   transform: rotate(-45deg);
   background: var(--pin);
   color: var(--pin-ink);
-  box-shadow: 0 0 0 2px var(--paper), var(--shadow-pill);
+  box-shadow:
+    0 0 0 2px var(--paper),
+    var(--shadow-pill);
   transition: transform var(--dur-quick) var(--ease-out);
 }
 
@@ -121,18 +120,31 @@
 
 .pin:focus-visible .pin-head,
 .pin[aria-pressed="true"] .pin-head {
-  box-shadow: 0 0 0 2px var(--paper), 0 0 0 5px var(--airmail-blue), var(--shadow-pill);
+  box-shadow:
+    0 0 0 2px var(--paper),
+    0 0 0 5px var(--airmail-blue),
+    var(--shadow-pill);
 }
 
 .pin[data-state="planned"] {
   --pin-ink: #172033;
 }
 
-.pin[data-accent="sky"] { --pin: var(--sky); }
-.pin[data-accent="coral"] { --pin: var(--coral); }
-.pin[data-accent="mint"] { --pin: var(--mint); }
-.pin[data-accent="lilac"] { --pin: var(--lilac); }
-.pin[data-accent="sunflower"] { --pin: var(--sunflower); }
+.pin[data-accent="sky"] {
+  --pin: var(--sky);
+}
+.pin[data-accent="coral"] {
+  --pin: var(--coral);
+}
+.pin[data-accent="mint"] {
+  --pin: var(--mint);
+}
+.pin[data-accent="lilac"] {
+  --pin: var(--lilac);
+}
+.pin[data-accent="sunflower"] {
+  --pin: var(--sunflower);
+}
 
 .pin[data-state="idle"][data-cat="area"] .pin-head {
   border-radius: 50%;
@@ -142,6 +154,12 @@
 .pin[data-custom="true"][data-state="idle"] {
   --pin: var(--ink);
   --pin-ink: var(--paper);
+}
+
+/* Picked, not on a day yet: the ink pin with a tick. */
+.pin[data-state="picked"] {
+  --pin: var(--airmail-blue);
+  --pin-ink: #fff;
 }
 
 .pin[data-dim="true"] {
@@ -161,7 +179,9 @@
   border-radius: 9px;
   background: var(--airmail-blue);
   color: var(--airmail-white);
-  box-shadow: 0 0 0 3px var(--paper), var(--shadow-pill);
+  box-shadow:
+    0 0 0 3px var(--paper),
+    var(--shadow-pill);
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -18,6 +18,8 @@ import { CATEGORY_LABEL, dayAccent, glyphSvg } from "./glyphs";
 import { mapStyle } from "./style";
 import "./map.css";
 
+const CHECK_SVG = `<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
 export interface MapPin {
   id: string;
   lat: number;
@@ -30,6 +32,8 @@ export interface MapPin {
   /** Pins for days other than the one in focus fade back. */
   dim?: boolean;
   custom?: boolean;
+  /** Picked to do, but not on a day yet. */
+  picked?: boolean;
 }
 
 export interface MapLeg {
@@ -154,7 +158,13 @@ export function CityMap({ center, pins, legs = [], base, selectedId, onSelect, d
     }
     m.addSource("legs", { type: "geojson", data: legs.length ? data : EMPTY });
     const opacity = ["case", ["==", ["get", "faded"], 1], 0.25, 1] as never;
-    m.addLayer({ id: "legs-case", type: "line", source: "legs", layout: { "line-cap": "round" }, paint: { "line-color": theme === "night" ? "#0D1630" : "#FFFFFF", "line-width": 7, "line-opacity": opacity } });
+    m.addLayer({
+      id: "legs-case",
+      type: "line",
+      source: "legs",
+      layout: { "line-cap": "round" },
+      paint: { "line-color": theme === "night" ? "#0D1630" : "#FFFFFF", "line-width": 7, "line-opacity": opacity },
+    });
     m.addLayer({
       id: "legs-walk",
       type: "line",
@@ -197,14 +207,17 @@ export function CityMap({ center, pins, legs = [], base, selectedId, onSelect, d
       const planned = pin.day != null && pin.order != null;
       el.dataset.id = pin.id;
       el.dataset.cat = pin.category;
-      el.dataset.state = planned ? "planned" : "idle";
+      el.dataset.state = planned ? "planned" : pin.picked ? "picked" : "idle";
       el.dataset.accent = planned ? dayAccent(pin.day!) : "";
       el.dataset.dim = pin.dim ? "true" : "false";
       el.dataset.custom = pin.custom ? "true" : "false";
       el.setAttribute("aria-pressed", String(pin.id === selectedId));
-      el.setAttribute("aria-label", `${pin.name}, ${CATEGORY_LABEL[pin.category].toLowerCase()}${planned ? `, day ${pin.day}, stop ${pin.order! + 1}` : ""}`);
-      el.innerHTML = `<span class="pin-head">${planned ? `<b>${pin.order! + 1}</b>` : glyphSvg(pin.category)}</span>`;
-      el.style.zIndex = pin.id === selectedId ? "30" : planned ? "20" : "10";
+      el.setAttribute(
+        "aria-label",
+        `${pin.name}, ${CATEGORY_LABEL[pin.category].toLowerCase()}${planned ? `, day ${pin.day}, stop ${pin.order! + 1}` : pin.picked ? ", picked" : ""}`,
+      );
+      el.innerHTML = `<span class="pin-head">${planned ? `<b>${pin.order! + 1}</b>` : pin.picked ? CHECK_SVG : glyphSvg(pin.category)}</span>`;
+      el.style.zIndex = pin.id === selectedId ? "30" : planned || pin.picked ? "20" : "10";
       mk.setLngLat([pin.lon, pin.lat]);
     }
     for (const [id, mk] of markers.current) {
