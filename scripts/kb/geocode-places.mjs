@@ -12,6 +12,12 @@
  *   node scripts/kb/geocode-places.mjs              every city without a file
  *   node scripts/kb/geocode-places.mjs florence     one or more cities
  *   node scripts/kb/geocode-places.mjs --force rome
+ *   node scripts/kb/geocode-places.mjs --partial    redo cities Wikidata refused
+ *
+ * Wikimedia rate-limits anonymous scripts hard. Set KB_CONTACT in .env (a
+ * project URL or an address) and it goes in the User-Agent, as their policy
+ * asks. If Wikidata refuses anyway, the run carries on with OpenStreetMap
+ * alone and lists the places it could not ask about in `wikidata_skipped`.
  *
  * Nominatim does not search English names it has only as name:en ("Uffizi
  * Gallery"), so anything it misses is looked up by English label in
@@ -23,13 +29,19 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 
 const ROOT = new URL("../../", import.meta.url);
 const OUT = new URL("data/places/", ROOT);
-const UA = "abroad-kb-research/1.0 (build-time place lookup for a study-abroad planner)";
+try {
+  process.loadEnvFile(new URL(".env", ROOT));
+} catch {}
+const UA = process.env.KB_CONTACT
+  ? `abroad-kb-research/1.0 (${process.env.KB_CONTACT})`
+  : "abroad-kb-research/1.0 (build-time place lookup for a study-abroad planner)";
 const GAP_MS = 1100;
 // Wikidata rate-limits anonymous clients well below Nominatim's one a second.
 const WD_GAP_MS = 3000;
 
 const args = process.argv.slice(2);
 const force = args.includes("--force");
+const partial = args.includes("--partial");
 const only = args.filter((a) => !a.startsWith("--"));
 const countries = Object.fromEntries(JSON.parse(readFileSync(new URL("data/countries.json", ROOT))).countries.map((c) => [c.code, c.name]));
 const ids = only.length ? only : readdirSync(new URL("data/cities/", ROOT)).map((f) => f.replace(/\.json$/, "")).sort();
@@ -78,8 +90,15 @@ async function wikidata(params) {
     }
     throw new Error(`${res.status} from Wikidata`);
   }
-  throw new Error("Wikidata kept refusing");
+  throw new WikidataRefused();
 }
+class WikidataRefused extends Error {
+  constructor() {
+    super("Wikidata kept refusing");
+  }
+}
+/** Set once Wikidata refuses: the rest of the run uses OpenStreetMap only. */
+let wikidataOff = false;
 
 /** Wikidata items matching an English label, with their coordinates. */
 async function wikidataPoints(q) {
@@ -210,8 +229,17 @@ async function lookup(c, city, country, radiusDeg, capKm) {
   }
   // Advice-like lines (cheap eats) stop here; a Wikidata label match would be a guess.
   if (c.from === "cheap_eats" || c.from === "free_and_cheap") return null;
+  if (wikidataOff) return { skipped: true };
   for (const q of names.slice(0, 2)) {
-    const points = await wikidataPoints(q);
+    let points;
+    try {
+      points = await wikidataPoints(q);
+    } catch (e) {
+      if (!(e instanceof WikidataRefused)) throw e;
+      console.error("Wikidata is refusing: carrying on with OpenStreetMap only.");
+      wikidataOff = true;
+      return { skipped: true };
+    }
     const hit = nearest(
       points.map((p) => ({ name: p.label, namedetails: Object.fromEntries(p.aliases.map((a, i) => [`alias${i}`, a])), lat: p.lat, lon: p.lng, wikidata: p.id })),
       q,
@@ -226,7 +254,7 @@ async function lookup(c, city, country, radiusDeg, capKm) {
 let blockedRun = 0;
 for (const id of ids) {
   const file = new URL(`${id}.json`, OUT);
-  if (existsSync(file) && !force) continue;
+  if (existsSync(file) && !force && !(partial && JSON.parse(readFileSync(file)).wikidata_skipped)) continue;
   const r = JSON.parse(readFileSync(new URL(`data/cities/${id}.json`, ROOT)));
   const city = { name: r.name, lat: r.lat, lng: r.lng };
   const country = countries[r.country_code] ?? r.country_code;
@@ -234,6 +262,7 @@ for (const id of ids) {
   const missed = [];
   const seen = new Set();
   let failed = 0;
+  const skipped = [];
   // How spread out the city is: the farthest airport-free attraction we expect, by walkability.
   const areaCap = r.getting_around.walkability >= 4 ? 5 : 12;
   for (const c of candidates(r)) {
@@ -244,6 +273,10 @@ for (const id of ids) {
     } catch (e) {
       console.error(`${id}: ${c.raw}: ${e.message}`);
       failed++;
+      continue;
+    }
+    if (found?.skipped) {
+      skipped.push(c.raw);
       continue;
     }
     if (!found) {
@@ -296,7 +329,8 @@ for (const id of ids) {
     source: { title: "OpenStreetMap via Nominatim", license: "ODbL 1.0", url: "https://www.openstreetmap.org/copyright" },
     places,
     missed,
+    ...(skipped.length ? { wikidata_skipped: skipped } : {}),
   };
   writeFileSync(file, JSON.stringify(payload, null, 1) + "\n");
-  console.log(`${id}: ${places.length} placed, ${missed.length} not found`);
+  console.log(`${id}: ${places.length} placed, ${missed.length} not found${skipped.length ? `, ${skipped.length} left for Wikidata` : ""}`);
 }

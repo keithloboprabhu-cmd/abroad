@@ -24,7 +24,12 @@ miss falls back to an English-label search on Wikidata. A hit only counts if
 its name shares a distinctive word with the query and it sits within 30 km of
 the center (neighborhoods: 5 km in walkable cities, 12 km otherwise). Lines
 that read as advice ("Konbini meals after 7pm") are not looked up. Misses are
-listed in each file; nothing is invented. Time on site is a per-kind estimate
+listed in each file; nothing is invented. Wikidata refused this machine's
+anonymous requests even at one every three seconds, so a run that is refused
+carries on with OpenStreetMap alone and lists those places in
+`wikidata_skipped`. Set `KB_CONTACT` in `.env` and run `npm run kb:places --
+--partial` to fill them in. The public Overpass server was ruled out: it asks
+scripts to run their own instance. Time on site is a per-kind estimate
 (museum 2 h, viewpoint 40 min).
 
 **2026-11-27 · Routes are planned without a routing service.**
