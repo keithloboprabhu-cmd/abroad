@@ -41,7 +41,7 @@ interface Props {
 const STATUSES: TripStatus[] = ["idea", "planned", "booked", "done"];
 
 function rowLabel(r: BoardRow): string {
-  if (!r.city) return `${r.dateSpoken}, open window`;
+  if (!r.city) return `${r.dateSpoken}, free`;
   const fare = r.fare === null ? "no fare cached" : `${r.fare} euros`;
   return `${r.dateSpoken}, ${r.city}, ${fare}, high of ${r.high} degrees, ${STATUS_LABEL[r.status as TripStatus]}${r.locked ? ", locked" : ""}`;
 }
@@ -114,7 +114,7 @@ export function DepartureBoard({ rows, from, selectedId, live, fetchedLabel, wei
               />
               <output className="mono">{weights.weather}</output>
             </label>
-            <p>Slide, then re-plan. Locked, planned and booked trips stay put. Events join these later.</p>
+            <p>Slide, then press Re-plan. Planned, booked and locked trips stay where they are.</p>
           </div>
         )}
 
@@ -164,7 +164,7 @@ export function DepartureBoard({ rows, from, selectedId, live, fetchedLabel, wei
           })}
         </ul>
 
-        {rows.length === 0 && <p className="board-empty">No free windows yet. Add some and your plan shows up here.</p>}
+        {rows.length === 0 && <p className="board-empty">No free weekends yet. Mark some and your plan shows up here.</p>}
 
         <footer className="board-foot">
           <p className="board-note">Fares seen recently, fetched {fetchedLabel}. Sample data.</p>

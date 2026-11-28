@@ -46,7 +46,7 @@ export function Scrubber({ start, end, stops, home, value, onChange, company }: 
 
   const current = stops.find((s) => s.window.start <= value && value <= s.window.end) ?? null;
   const readout = current
-    ? `${formatRange(current.window.start, current.window.end)}  ${current.city ?? "Open window"}`
+    ? `${formatRange(current.window.start, current.window.end)}  ${current.city ?? "Free"}`
     : `${formatShort(value)}  In ${home}`;
 
   const dayAt = (clientX: number): ISODate => {

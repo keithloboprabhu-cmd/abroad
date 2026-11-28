@@ -179,7 +179,22 @@ export const useSemester = create<State & Actions>()(
           const wishlist = rerank(s.wishlist.filter((w) => w.cityId !== semester.cityId));
           return { semester, windows, wishlist, trips: dropOrphans(s.trips, windows).filter((t) => t.cityId !== semester.cityId) };
         }),
-      setWeekendLength: (weekendLength) => set({ weekendLength }),
+      // Changing your usual weekend reshapes the weekends you marked that still have the old shape.
+      setWeekendLength: (weekendLength) =>
+        set((s) => {
+          if (!s.semester || weekendLength === s.weekendLength) return { weekendLength };
+          const semester = s.semester;
+          const was = WEEKEND_SHAPES[s.weekendLength];
+          const now = WEEKEND_SHAPES[weekendLength];
+          const out: TravelWindow[] = [];
+          for (const w of sortWindows(s.windows)) {
+            const old = weekendWindow(w.start, was, semester);
+            const fresh = old && old.start === w.start && old.end === w.end ? weekendWindow(w.start, now, semester) : null;
+            const others = [...out, ...s.windows.filter((x) => x.id !== w.id && !out.some((o) => o.id === x.id))];
+            out.push(fresh && isValidWindow(fresh, semester, others) ? { ...w, ...fresh } : w);
+          }
+          return { weekendLength, windows: retype(out, s.events) };
+        }),
 
       addClass: (c) => set((s) => ({ classes: [...s.classes, { ...c, id: newId() }] })),
       removeClass: (id) => set((s) => ({ classes: s.classes.filter((c) => c.id !== id) })),

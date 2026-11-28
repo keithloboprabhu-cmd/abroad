@@ -58,8 +58,9 @@
 }
 
 .wl-tier {
-  min-height: 32px;
+  min-height: 36px;
   padding: 0 11px;
+  white-space: nowrap;
   border: 0;
   border-radius: var(--r-pill);
   background: transparent;

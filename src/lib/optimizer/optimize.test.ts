@@ -239,7 +239,7 @@ describe("optimize with a ranked, tiered wishlist", () => {
     const reason = Object.fromEntries(result.bench.map((b) => [b.cityId, b]));
     expect(reason.rome).toEqual({ cityId: "rome", reason: "too-short", needs: 4 });
     expect(reason.lisbon.reason).toBe("too-short");
-    expect(benchText(reason.rome)).toBe("Needs 4 days, and no free window is that long.");
+    expect(benchText(reason.rome)).toBe("Needs 4 days, and no free weekend is that long.");
     expect(optimize(base({ windows: [] })).bench.every((b) => b.reason === "no-windows")).toBe(true);
   });
 

@@ -220,7 +220,7 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
   let text: string;
   let detail: string | null = null;
   if (movingFrom) {
-    text = `Tap the window to move ${CITIES[tripByWindow.get(movingFrom)?.cityId ?? ""]?.name ?? "this trip"} to.`;
+    text = `Tap the weekend on the board to move ${CITIES[tripByWindow.get(movingFrom)?.cityId ?? ""]?.name ?? "this trip"} to.`;
   } else if (notice) {
     text = notice;
   } else if (selected && selectedCity && selectedWindow) {
@@ -228,16 +228,16 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
     text = `${selectedCity.name}, ${formatRange(selectedWindow.start, selectedWindow.end)}${fare !== null ? `, €${fare}` : ""}`;
     detail = parts[selectedWindow.id] ? `${explain(parts[selectedWindow.id])}.` : null;
   } else if (selectedWindow) {
-    text = `${formatRange(selectedWindow.start, selectedWindow.end)} is open.`;
+    text = `${formatRange(selectedWindow.start, selectedWindow.end)} is free.`;
     detail = skipped.includes(selectedWindow.id)
-      ? "Kept free. Tap a city to fill it."
-      : "Tap a glowing city to go there. Brighter is cheaper.";
+      ? "You kept it free. Tap a city on the map to go there."
+      : "Tap a glowing city on the map to go there. Brighter is cheaper.";
   } else if (windows.length === 0) {
-    text = "No free windows yet.";
+    text = "No free weekends yet. Mark the ones you have free.";
   } else if (trips.length === 0) {
-    text = wishlist.length === 0 ? "No wishlist yet." : "Nothing planned yet. Press Re-plan.";
+    text = wishlist.length === 0 ? "Add cities you want to see, and Abroad! fits them into your weekends." : "Nothing planned yet. Press Re-plan to fill your free weekends.";
   } else {
-    text = "Tap a departure, or drag the timeline.";
+    text = "Tap a trip on the board to see it, then Open trip to plan the days.";
   }
   const tripStarted = selected?.status === "idea";
   const showNudge = Boolean(nudge && !selectedWindow && !movingFrom && !notice);
@@ -288,14 +288,16 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
           </li>
           <li>
             <Link className="home-stat" href="/schedule">
-              <strong>{stats.windowsLeft}</strong> free {stats.windowsLeft === 1 ? "window" : "windows"} left
+              <strong>{stats.windowsLeft}</strong> free {stats.windowsLeft === 1 ? "weekend" : "weekends"} left
             </Link>
           </li>
-          <li>
-            <Link className="home-stat" href="/stickers">
-              <strong>{stats.countries.length}</strong> {stats.countries.length === 1 ? "country" : "countries"} visited
-            </Link>
-          </li>
+          {stats.countries.length > 0 && (
+            <li>
+              <Link className="home-stat" href="/stickers">
+                <strong>{stats.countries.length}</strong> {stats.countries.length === 1 ? "country" : "countries"} visited
+              </Link>
+            </li>
+          )}
         </ul>
       </TopBar>
 
@@ -383,7 +385,7 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
                           </svg>
                         </button>
                       )}
-                      <button type="button" className="icon-btn" aria-label="Move to another window" title="Move to another window" onClick={() => setMovingFrom(selectedWindow.id)}>
+                      <button type="button" className="icon-btn" aria-label="Move to another weekend" title="Move to another weekend" onClick={() => setMovingFrom(selectedWindow.id)}>
                         <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
                           <path d="M8 2v12M4.5 5.5 8 2l3.5 3.5M4.5 10.5 8 14l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                         </svg>
@@ -392,8 +394,8 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
                         <button
                           type="button"
                           className="icon-btn"
-                          aria-label={`Remove ${selectedCity?.name} from this window`}
-                          title="Remove and keep the window open"
+                          aria-label={`Remove ${selectedCity?.name} from this weekend`}
+                          title="Remove it and keep the weekend free"
                           onClick={() => store.removeTrip(selectedWindow.id)}
                         >
                           <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
@@ -416,12 +418,12 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
 
               {!selectedWindow && !movingFrom && windows.length === 0 && (
                 <Link href="/schedule" className="nudge-action">
-                  Add windows
+                  Mark free weekends
                 </Link>
               )}
               {!selectedWindow && !movingFrom && windows.length > 0 && wishlist.length === 0 && (
-                <Link href="/onboarding" className="nudge-action">
-                  Set up
+                <Link href="/city" className="nudge-action">
+                  Add cities
                 </Link>
               )}
             </motion.div>

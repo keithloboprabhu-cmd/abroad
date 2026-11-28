@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { CITIES } from "@/data/cities";
 import { WEEKDAYS_SHORT, formatRange, formatWithWeekday, isISODate } from "@/lib/dates";
@@ -14,7 +15,6 @@ import { navFrom } from "./nav";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { WindowEditor } from "./WindowEditor";
-import { WishlistEditor } from "./WishlistEditor";
 import "./app.css";
 import "./ui.css";
 import "./onboarding.css";
@@ -176,8 +176,8 @@ function Schedule({ semester }: { semester: Semester }) {
 
       <div className="page-body">
         <header className="page-head">
-          <h1 className="sheet-title">Class schedule</h1>
-          <p className="sheet-lede">Add your classes and fixed dates. We&rsquo;ll find the long weekends hiding in your timetable.</p>
+          <h1 className="sheet-title">Your schedule</h1>
+          <p className="sheet-lede">Your free weekends, on the right. Add your classes and we&rsquo;ll spot long weekends you could take; add exams so trips never land on them.</p>
         </header>
 
         <div className="schedule-grid">
@@ -236,52 +236,16 @@ function Schedule({ semester }: { semester: Semester }) {
           </div>
 
           <div className="schedule-col">
-            <section className="sheet panel" aria-labelledby="suggest-title">
-              <div className="panel-head">
-                <h2 id="suggest-title" className="panel-title">
-                  Windows you could add
-                </h2>
-                {suggestions.length > 1 && (
-                  <button type="button" className="btn btn-quiet btn-small" onClick={() => suggestions.forEach(store.acceptSuggestion)}>
-                    Add all {suggestions.length}
-                  </button>
-                )}
-              </div>
-              {classes.length === 0 ? (
-                <p className="empty">Add your classes and suggestions show up here.</p>
-              ) : suggestions.length === 0 ? (
-                <p className="empty">You&rsquo;ve got every window your timetable allows.</p>
-              ) : (
-                <ul className="rows suggestions">
-                  {suggestions.map((s) => (
-                    <li className="row" key={s.start}>
-                      <div className="row-main">
-                        <div className="row-title mono">
-                          {formatWithWeekday(s.start)} – {formatWithWeekday(s.end)}
-                        </div>
-                        <div className="row-sub">
-                          {windowDays(s)} days. {s.reason}
-                        </div>
-                      </div>
-                      <button type="button" className="btn btn-quiet btn-small" onClick={() => store.acceptSuggestion(s)}>
-                        {s.stretches ? "Stretch" : "Add"}
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </section>
-
             <section className="sheet panel" aria-labelledby="windows-title">
               <div className="panel-head">
                 <h2 id="windows-title" className="panel-title">
-                  Your free windows
+                  Your free weekends
                 </h2>
                 <span className="mono tools-count">{windows.length} free</span>
               </div>
               {conflictIds.size > 0 && (
                 <p className="flag">
-                  {conflictIds.size === 1 ? "One window clashes" : `${conflictIds.size} windows clash`} with an exam or excursion. Tap a striped window to fix it.
+                  {conflictIds.size === 1 ? "One weekend clashes" : `${conflictIds.size} weekends clash`} with an exam or excursion. Tap a striped weekend to fix it.
                 </p>
               )}
               {selected && (
@@ -314,32 +278,66 @@ function Schedule({ semester }: { semester: Semester }) {
               />
               {windows.length > 0 && (
                 <button type="button" className="btn btn-quiet btn-small redraft" onClick={store.replan}>
-                  Fill open windows from my wishlist
+                  Fill free weekends from my wishlist
                 </button>
               )}
             </section>
 
-            <section className="sheet panel" aria-labelledby="wishlist-title">
-              <h2 id="wishlist-title" className="panel-title">
-                Wishlist
-              </h2>
-              <p className="panel-note">Rank as many cities as you like. Must comes first, then Want, then Maybe.</p>
-              <WishlistEditor home={CITIES[semester.cityId] ?? null} />
-              {bench.length > 0 && (
-                <section className="bench" aria-labelledby="bench-title">
-                  <h3 id="bench-title" className="bench-title">
-                    On the bench <span className="mono">{bench.length}</span>
-                  </h3>
-                  <ul className="bench-rows">
-                    {bench.map((b) => (
-                      <li key={b.cityId}>
-                        <strong>{CITIES[b.cityId].name}</strong> <span>{benchText(b)}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
+            {classes.length > 0 && (
+            <section className="sheet panel" aria-labelledby="suggest-title">
+              <div className="panel-head">
+                <h2 id="suggest-title" className="panel-title">
+                  Long weekends you could add
+                </h2>
+                {classes.length > 0 && suggestions.length > 1 && (
+                  <button type="button" className="btn btn-quiet btn-small" onClick={() => suggestions.forEach(store.acceptSuggestion)}>
+                    Add all {suggestions.length}
+                  </button>
+                )}
+              </div>
+              {suggestions.length === 0 ? (
+                <p className="empty">You&rsquo;ve got every long weekend your timetable allows.</p>
+              ) : (
+                <ul className="rows suggestions">
+                  {suggestions.map((s) => (
+                    <li className="row" key={s.start}>
+                      <div className="row-main">
+                        <div className="row-title mono">
+                          {formatWithWeekday(s.start)} – {formatWithWeekday(s.end)}
+                        </div>
+                        <div className="row-sub">
+                          {windowDays(s)} days. {s.reason}
+                        </div>
+                      </div>
+                      <button type="button" className="btn btn-quiet btn-small" onClick={() => store.acceptSuggestion(s)}>
+                        {s.stretches ? "Stretch" : "Add"}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
               )}
             </section>
+            )}
+            {bench.length > 0 && (
+              <section className="sheet panel bench" aria-labelledby="bench-title">
+                <h2 id="bench-title" className="panel-title">
+                  Cities still waiting for a weekend <span className="mono">{bench.length}</span>
+                </h2>
+                <ul className="bench-rows">
+                  {bench.map((b) => (
+                    <li key={b.cityId}>
+                      <strong>{CITIES[b.cityId].name}</strong> <span>{benchText(b)}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="panel-note">
+                  <Link className="text-link" href="/city">
+                    Change your wishlist
+                  </Link>{" "}
+                  to reorder or remove cities.
+                </p>
+              </section>
+            )}
           </div>
         </div>
       </div>

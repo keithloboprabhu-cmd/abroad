@@ -322,6 +322,40 @@
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
 }
 
+.guide-city-item {
+  position: relative;
+}
+
+.guide-city-add {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.guide-city-add[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.guide-city-add:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}
+
+.guide-city-item:has(.guide-city-add) .guide-city {
+  padding-right: 52px;
+}
+
 .guide-city {
   display: grid;
   grid-template-columns: auto 1fr;

@@ -875,3 +875,25 @@
     background: #fff;
   }
 }
+
+/* Itinerary settings fold into one sentence until the student wants to change them. */
+.hbh-summary {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3, 12px);
+  flex-wrap: wrap;
+}
+.hbh-summary p {
+  flex: 1 1 260px;
+  margin: 0;
+  color: var(--ink-soft, inherit);
+}
+#hbh-settings {
+  display: grid;
+  gap: var(--s-2, 8px);
+}
+@media print {
+  .hbh-summary button {
+    display: none;
+  }
+}

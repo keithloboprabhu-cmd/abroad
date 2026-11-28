@@ -33,13 +33,11 @@ const WEEKEND_OPTIONS: { n: WeekendLength; label: string }[] = [
   { n: 5, label: "Thu to Mon" },
 ];
 
+/** Only what the planner uses: where you live and when the semester runs. */
 interface Form {
   cityId: string;
-  university: string;
-  housingAddress: string;
   start: string;
   end: string;
-  airports: string;
 }
 
 /** A sensible first guess at term dates: the next spring or fall term. */
@@ -52,23 +50,13 @@ function guessDates(now: Date): { start: string; end: string } {
 }
 
 function initialForm(semester: Semester | null): Form {
-  if (semester) {
-    return {
-      cityId: semester.cityId,
-      university: semester.university,
-      housingAddress: semester.housingAddress,
-      start: semester.start,
-      end: semester.end,
-      airports: semester.homeAirports.join(", "),
-    };
-  }
-  return { cityId: "", university: "", housingAddress: "", airports: "", ...guessDates(new Date()) };
+  if (semester) return { cityId: semester.cityId, start: semester.start, end: semester.end };
+  return { cityId: "", ...guessDates(new Date()) };
 }
 
 function validate(f: Form): Partial<Record<keyof Form, string>> {
   const e: Partial<Record<keyof Form, string>> = {};
   if (!CITIES[f.cityId]) e.cityId = "Pick the city you'll live in. You can tap it on the globe.";
-  if (!f.university.trim()) e.university = "Add your university or program.";
   if (!isISODate(f.start)) e.start = "Add the day your semester starts.";
   if (!isISODate(f.end)) e.end = "Add the day your semester ends.";
   if (!e.start && !e.end) {
@@ -132,18 +120,19 @@ function Flow() {
       const e = validate(form);
       setErrors(e);
       if (Object.keys(e).length > 0) return;
+      const before = useSemester.getState().semester;
       store.setSemester({
         cityId: form.cityId,
-        university: form.university.trim(),
-        housingAddress: form.housingAddress.trim(),
+        // Kept for a later sign-in; nothing asks for them up front.
+        university: before?.university ?? "",
+        housingAddress: before?.housingAddress ?? "",
         start: form.start,
         end: form.end,
-        homeAirports: form.airports
-          .toUpperCase()
-          .split(/[^A-Z]+/)
-          .filter((c) => c.length === 3),
+        homeAirports: before?.homeAirports ?? [],
       });
     }
+    // Most students are free most weekends: start with all of them marked, and take off the busy ones.
+    if (step === 1 && useSemester.getState().windows.length === 0) store.markAllWeekends();
     if (step === 2) store.replan();
     if (step === 3) {
       router.push("/");
@@ -193,7 +182,7 @@ function Flow() {
                 <h1 id="step-title" className="sheet-title">
                   Where&rsquo;s home this semester?
                 </h1>
-                <p className="sheet-lede">Everything else gets planned around it.</p>
+                <p className="sheet-lede">Abroad! fits your weekend trips around your semester. Three quick questions: where you live, where you want to go, and when you&rsquo;re free.</p>
               </>
             )}
             {step === 1 && (
@@ -201,9 +190,7 @@ function Flow() {
                 <h1 id="step-title" className="sheet-title">
                   Where do you want to go?
                 </h1>
-                <p className="sheet-lede">
-                  Add as many cities as you like and rank them. The higher a city sits, the harder the planner works to fit it in.
-                </p>
+                <p className="sheet-lede">Add every city you&rsquo;d like to see. Mark the ones you can&rsquo;t miss as Must; you can change this any time.</p>
               </>
             )}
             {step === 2 && (
@@ -211,7 +198,7 @@ function Flow() {
                 <h1 id="step-title" className="sheet-title">
                   When are you free?
                 </h1>
-                <p className="sheet-lede">Tap a week to mark its weekend free. Mark what you know now and change it any time.</p>
+                <p className="sheet-lede">Every weekend starts out free. Tap any weekend you&rsquo;re busy to take it off. You can change this any time.</p>
               </>
             )}
             {step === 3 && (
@@ -220,7 +207,8 @@ function Flow() {
                   Your first draft
                 </h1>
                 <p className="sheet-lede">
-                  {trips.length} of your {windows.length} free windows have a city. Nothing is booked; these are ideas.
+                  {trips.length} of your {windows.length} free weekends have a city. Nothing is booked; these are ideas you can change on the map.
+                  {trips.length < windows.length ? " Open weekends stay free until you add more cities." : ""}
                 </p>
               </>
             )}
@@ -253,29 +241,6 @@ function Flow() {
                 </label>
                 {errors.cityId && <p className="field-error">{errors.cityId}</p>}
 
-                <label className="field">
-                  <span>University or program</span>
-                  <input
-                    type="text"
-                    value={form.university}
-                    onChange={(e) => set("university", e.target.value)}
-                    autoComplete="organization"
-                    aria-invalid={Boolean(errors.university)}
-                  />
-                </label>
-                {errors.university && <p className="field-error">{errors.university}</p>}
-
-                <label className="field">
-                  <span>Where you&rsquo;ll live (optional)</span>
-                  <input
-                    type="text"
-                    value={form.housingAddress}
-                    onChange={(e) => set("housingAddress", e.target.value)}
-                    placeholder="Street or neighborhood"
-                    autoComplete="street-address"
-                  />
-                </label>
-
                 <div className="field-row">
                   <label className="field">
                     <span>Semester starts</span>
@@ -289,21 +254,10 @@ function Flow() {
                 {errors.start && <p className="field-error">{errors.start}</p>}
                 {errors.end && <p className="field-error">{errors.end}</p>}
 
-                <label className="field">
-                  <span>Airports back home (optional)</span>
-                  <input
-                    type="text"
-                    value={form.airports}
-                    onChange={(e) => set("airports", e.target.value)}
-                    placeholder="JFK, EWR"
-                    autoCapitalize="characters"
-                    className="mono"
-                  />
-                </label>
               </form>
             )}
 
-            {step === 1 && <WishlistEditor home={home} />}
+            {step === 1 && <WishlistEditor home={home} guideLinks={false} />}
 
             {step === 2 && semester && (
               <>
@@ -372,7 +326,7 @@ function Flow() {
 
             {step === 3 && semester && (
               <>
-                <ol className="rows" aria-label="Draft plan by window">
+                <ol className="rows" aria-label="Draft plan by weekend">
                   {sorted.map((w) => {
                     const t = tripByWindow.get(w.id);
                     const c = t ? CITIES[t.cityId] : null;
@@ -392,7 +346,7 @@ function Flow() {
                     <h2 id="bench-title" className="bench-title">
                       On the bench <span className="mono">{bench.length}</span>
                     </h2>
-                    <p className="row-sub">These have no window yet. Free up a weekend or move them up your list.</p>
+                    <p className="row-sub">These have no weekend yet. Free up a weekend or move them up your list.</p>
                     <ul className="bench-rows">
                       {bench.slice(0, 6).map((b) => (
                         <li key={b.cityId}>
@@ -427,6 +381,7 @@ function Flow() {
                 Back
               </button>
             )}
+            {!canNext && <p className="sheet-hint">{step === 1 ? "Add a city to go on." : "Mark a free weekend to go on."}</p>}
             <button type="button" className="btn btn-primary" onClick={next} disabled={!canNext}>
               {step === 3 ? "Open my map" : step === 2 ? "Draft my semester" : "Next"}
             </button>

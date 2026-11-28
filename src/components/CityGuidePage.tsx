@@ -16,6 +16,7 @@ import { useSemester } from "@/lib/store";
 import { CityMap, type MapPin } from "./map/CityMap";
 import { CATEGORY_LABEL, Glyph } from "./map/glyphs";
 import { navFrom } from "./nav";
+import { WishlistEditor } from "./WishlistEditor";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import "./app.css";
@@ -1204,27 +1205,59 @@ function Guide({ city }: { city: City }) {
   );
 }
 
-/** Every KB city, by region, with a search box. */
+/** Your wishlist first, then every city by region, each with a one-tap add. */
 function Browse() {
   const [query, setQuery] = useState("");
   const hits = useMemo(() => searchCities(query, KB_INDEX, { limit: 12 }).map((h) => CITIES[h.city.id]), [query]);
   const written = CITY_LIST.filter((c) => c.kbStatus !== "stub").length;
-  const row = (c: City) => (
-    <li key={c.id}>
-      <Link href={`/city?id=${c.id}`} className="guide-city" data-status={c.kbStatus}>
-        <strong>{c.name}</strong>
-        <span>{c.kbStatus === "stub" ? "Researching…" : c.kb?.tagline}</span>
-      </Link>
-    </li>
-  );
+  const semester = useSemester((s) => s.semester);
+  const wishlist = useSemester((s) => s.wishlist);
+  const toggleWish = useSemester((s) => s.toggleWish);
+  const listed = useMemo(() => new Set(wishlist.map((w) => w.cityId)), [wishlist]);
+  const home = semester ? CITIES[semester.cityId] : null;
+  const row = (c: City) => {
+    const on = listed.has(c.id);
+    return (
+      <li key={c.id} className="guide-city-item">
+        <Link href={`/city?id=${c.id}`} className="guide-city" data-status={c.kbStatus}>
+          <strong>{c.name}</strong>
+          <span>{c.kbStatus === "stub" ? "Guide coming soon" : c.kb?.tagline}</span>
+        </Link>
+        {semester && c.id !== home?.id && (
+          <button
+            type="button"
+            className="guide-city-add"
+            aria-pressed={on}
+            aria-label={on ? `Remove ${c.name} from your wishlist` : `Add ${c.name} to your wishlist`}
+            title={on ? "On your wishlist" : "Add to your wishlist"}
+            onClick={() => toggleWish(c.id)}
+          >
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path d={on ? "m3.5 8.5 3 3 6-7" : "M8 3v10M3 8h10"} fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </button>
+        )}
+      </li>
+    );
+  };
   return (
     <div className="page-body guide">
       <header className="page-head">
         <h1 className="sheet-title">Cities</h1>
         <p className="sheet-lede">
-          {CITY_LIST.length} study-abroad cities. {written} have a full guide so far; the rest are being researched.
+          {written === CITY_LIST.length ? `${CITY_LIST.length} study-abroad cities, each with a full guide.` : `${CITY_LIST.length} study-abroad cities. ${written} have a full guide so far; the rest are coming.`}{" "}
+          {semester ? "Tap + to add a city to your wishlist, or open one to read its guide." : "Open one to read its guide."}
         </p>
       </header>
+      {semester && (
+        <section className="sheet panel" aria-labelledby="wish-title">
+          <h2 id="wish-title" className="panel-title">
+            Your wishlist <span className="mono wl-count">{wishlist.length}</span>
+          </h2>
+          <p className="panel-note">Must cities get the first weekends, then Want, then Maybe. Drag to change the order.</p>
+          <WishlistEditor home={home} finder={false} />
+        </section>
+      )}
       <label className="field guide-search">
         <span>Find a city</span>
         <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Lisbon, Praha, Amalfi…" autoComplete="off" spellCheck={false} />

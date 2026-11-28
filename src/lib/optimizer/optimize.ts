@@ -74,12 +74,12 @@ export function daysNeeded(home: City, city: City): number {
   return Math.max(isFar(home, city) ? 4 : 2, city.minStay ?? 1);
 }
 
-/** "Needs 4 days, and no free window is that long." */
+/** "Needs 4 days, and no free weekend is that long." */
 export function benchText(entry: BenchEntry): string {
-  if (entry.reason === "no-windows") return "No free window is left.";
-  if (entry.reason === "too-short") return `Needs ${entry.needs} days, and no free window is that long.`;
-  if (entry.reason === "can-fit") return "A free window fits it. Fill your open windows to place it.";
-  return "Cities higher on your list took every window it fits.";
+  if (entry.reason === "no-windows") return "No free weekend is left.";
+  if (entry.reason === "too-short") return `Needs ${entry.needs} days, and no free weekend is that long.`;
+  if (entry.reason === "can-fit") return "A free weekend fits it. Press Re-plan to place it.";
+  return "Cities higher on your list took every weekend it fits.";
 }
 
 /** Is this trip fixed in place as far as the optimizer is concerned? */

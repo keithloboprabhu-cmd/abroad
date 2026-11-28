@@ -16,7 +16,7 @@ export const TIER_LABEL: Record<WishTier, string> = { must: "Must", want: "Want"
 const TIER_HINT: Record<WishTier, string> = {
   must: "First pick of your weekends.",
   want: "Fitted in where they suit.",
-  maybe: "Only if a window is going spare.",
+  maybe: "Only if a weekend is going spare.",
 };
 
 function Grip() {
@@ -54,6 +54,7 @@ function Row({
   position,
   count,
   onSay,
+  guideLink,
 }: {
   item: WishlistItem;
   city: City;
@@ -61,6 +62,7 @@ function Row({
   position: number;
   count: number;
   onSay: (text: string) => void;
+  guideLink: boolean;
 }) {
   const controls = useDragControls();
   const moveWish = useSemester((s) => s.moveWish);
@@ -97,9 +99,13 @@ function Row({
       </span>
       <div className="row-main">
         <div className="row-title">
-          <Link href={`/city?id=${city.id}`} className="wl-guide" aria-label={`${city.name} guide`}>
-            {city.name}
-          </Link>
+          {guideLink ? (
+            <Link href={`/city?id=${city.id}`} className="wl-guide" aria-label={`${city.name} guide`}>
+              {city.name}
+            </Link>
+          ) : (
+            city.name
+          )}
         </div>
         <div className="row-sub">
           {city.country}
@@ -131,10 +137,16 @@ function Row({
 }
 
 /**
- * The ranked wishlist: search the knowledge base, add as many cities as you
- * like as Must, Want or Maybe, and drag to rank within each tier.
+ * The ranked wishlist: search the knowledge base and add as many cities as
+ * you like (each starts as a Want), then mark Must or Maybe and drag to rank
+ * within each tier.
  */
-export function WishlistEditor({ home }: { home: City | null }) {
+/**
+ * `finder` shows the search and nearby suggestions. Pages that already list
+ * every city with its own + button (Cities) turn it off so there is one way
+ * to find a city, not two.
+ */
+export function WishlistEditor({ home, guideLinks = true, finder = true }: { home: City | null; guideLinks?: boolean; finder?: boolean }) {
   const wishlist = useSemester((s) => s.wishlist);
   const addWish = useSemester((s) => s.addWish);
   const reorderWishTier = useSemester((s) => s.reorderWishTier);
@@ -145,10 +157,7 @@ export function WishlistEditor({ home }: { home: City | null }) {
   const listed = useMemo(() => new Set(ordered.map((w) => w.cityId)), [ordered]);
   const near = useMemo(() => (home ? { lat: home.lat, lng: home.lon } : null), [home]);
 
-  const results = useMemo(
-    () => searchCities(query, KB_INDEX, { near, limit: 6 }).filter((h) => h.city.id !== home?.id),
-    [query, near, home],
-  );
+  const results = useMemo(() => searchCities(query, KB_INDEX, { near, limit: 6 }).filter((h) => h.city.id !== home?.id), [query, near, home]);
 
   // With nothing typed, offer the nearest cities not yet listed.
   const nearby = useMemo(() => {
@@ -171,21 +180,23 @@ export function WishlistEditor({ home }: { home: City | null }) {
 
   return (
     <div className="wl">
-      <label className="field wl-search">
-        <span>Find a city</span>
-        <input
-          type="search"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder="Lisbon, Praha, Amalfi…"
-          autoComplete="off"
-          autoCorrect="off"
-          spellCheck={false}
-          enterKeyHint="search"
-        />
-      </label>
+      {finder && (
+        <label className="field wl-search">
+          <span>Find a city</span>
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Lisbon, Praha, Amalfi…"
+            autoComplete="off"
+            autoCorrect="off"
+            spellCheck={false}
+            enterKeyHint="search"
+          />
+        </label>
+      )}
 
-      {trimmed && (
+      {finder && trimmed && (
         <ul className="wl-results" aria-label={`Cities matching ${trimmed}`}>
           {results.map(({ city }) => (
             <li key={city.id} className="wl-result">
@@ -199,7 +210,9 @@ export function WishlistEditor({ home }: { home: City | null }) {
               {listed.has(city.id) ? (
                 <span className="wl-listed">On your list</span>
               ) : (
-                <TierButtons name={city.name} value={null} onPick={(tier) => add(city.id, tier)} />
+                <button type="button" className="btn btn-quiet btn-small" onClick={() => add(city.id, "want")} aria-label={`Add ${city.name}`}>
+                  Add
+                </button>
               )}
             </li>
           ))}
@@ -211,7 +224,7 @@ export function WishlistEditor({ home }: { home: City | null }) {
         </ul>
       )}
 
-      {!trimmed && nearby.length > 0 && (
+      {finder && !trimmed && nearby.length > 0 && (
         <div className="wl-near">
           <p className="field-label">Closest to {home?.name}</p>
           <div className="wl-chips">
@@ -225,7 +238,7 @@ export function WishlistEditor({ home }: { home: City | null }) {
       )}
 
       {ordered.length === 0 ? (
-        <p className="empty">No cities yet. Search above or tap a dot on the globe. Add as many as you like.</p>
+        <p className="empty">{finder ? "No cities yet. Search above, tap a suggestion, or tap a dot on the map." : "No cities yet. Tap + on any city below to add it."}</p>
       ) : (
         WISH_TIERS.map((tier) => {
           const items = ordered.filter((w) => w.tier === tier);
@@ -238,15 +251,9 @@ export function WishlistEditor({ home }: { home: City | null }) {
                 <span className="mono wl-count">{items.length}</span>
                 <span className="wl-hint">{TIER_HINT[tier]}</span>
               </h2>
-              <Reorder.Group
-                as="ol"
-                axis="y"
-                className="wl-rows"
-                values={items.map((w) => w.cityId)}
-                onReorder={(ids: string[]) => reorderWishTier(tier, ids)}
-              >
+              <Reorder.Group as="ol" axis="y" className="wl-rows" values={items.map((w) => w.cityId)} onReorder={(ids: string[]) => reorderWishTier(tier, ids)}>
                 {items.map((w, i) => (
-                  <Row key={w.cityId} item={w} city={CITIES[w.cityId]} home={home} position={i + 1} count={items.length} onSay={setSaid} />
+                  <Row key={w.cityId} item={w} city={CITIES[w.cityId]} home={home} position={i + 1} count={items.length} onSay={setSaid} guideLink={guideLinks} />
                 ))}
               </Reorder.Group>
             </section>

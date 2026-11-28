@@ -6,7 +6,7 @@
  * day it fits best, each day is ordered into a short loop from where you
  * sleep, and the hour-by-hour schedule below follows from it.
  */
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useGuide } from "@/kb/useGuide";
 import { byPriority, isVisit, useCityPlaces } from "@/kb/usePlaces";
@@ -184,7 +184,9 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
 
   const record = guide.status === "ready" ? guide.data.record : null;
   const transferRow = record?.airport_to_center.find((t) => t.minutes !== null) ?? null;
-  const transfer = transferRow ? { minutes: transferRow.minutes!, label: `${transferRow.mode[0].toUpperCase()}${transferRow.mode.slice(1)} from ${transferRow.from_iata}: ${transferRow.route}` } : null;
+  const transfer = transferRow
+    ? { minutes: transferRow.minutes!, label: `${transferRow.mode[0].toUpperCase()}${transferRow.mode.slice(1)} from ${transferRow.from_iata}: ${transferRow.route}` }
+    : null;
   const nightArea = places.find((p) => p.from === "nightlife_areas") ?? places.find((p) => p.category === "night") ?? null;
 
   const dayTrips = useMemo(() => (trip.dayTrips ?? []).filter((t) => t.day > 1 && t.day < days), [trip.dayTrips, days]);
@@ -207,7 +209,24 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
     }),
     // base and transfer are rebuilt each render from stable inputs.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [w.start, days, stops, places, base.lat, base.lon, base.name, trip.arrive, trip.leave, transfer?.minutes, transfer?.label, trip.pace, trip.evenings, nightArea, city.tz, dayTrips],
+    [
+      w.start,
+      days,
+      stops,
+      places,
+      base.lat,
+      base.lon,
+      base.name,
+      trip.arrive,
+      trip.leave,
+      transfer?.minutes,
+      transfer?.label,
+      trip.pace,
+      trip.evenings,
+      nightArea,
+      city.tz,
+      dayTrips,
+    ],
   );
   const schedule = useMemo(() => buildSchedule(input), [input]);
   const problems = problemsOf(schedule);
@@ -282,6 +301,25 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
     setFocusDay(null);
   };
 
+  // A trip you open for the first time comes with a first plan, so there is something to change
+  // rather than a blank page. Once you have planned or cleared it (stops set), it is yours.
+  const noPlaces = placesState.status !== "loading" && places.length === 0;
+  const drafted = useRef(false);
+  const autoPlan = trip.stops === undefined && placesState.status === "ready" && places.some((p) => AUTO_CATEGORIES.includes(p.category));
+  useEffect(() => {
+    if (!autoPlan || drafted.current) return;
+    drafted.current = true;
+    const pool = places.filter((p) => AUTO_CATEGORIES.includes(p.category)).sort(byPriority);
+    updateTrip(w.id, { stops: normalizeStops(planDays(pool, days, { base: basePoint, start: w.start, fitOnly: true, skipDays })) });
+    // Runs once, when the places arrive.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoPlan]);
+
+  const clearPlan = () => {
+    saveStops([]);
+    setFocusDay(null);
+  };
+
   const dropPin = (name: string, minutes: number) => {
     if (!dropAt) return;
     const lat = Number(dropAt.lat.toFixed(5));
@@ -320,7 +358,17 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
     .filter((p) => p.id !== trip.baseId)
     .map((p) => {
       const s = stopOf.get(p.id);
-      return { id: p.id, lat: p.lat, lon: p.lon, name: p.name, category: p.category, day: s?.day, order: s?.order, custom: p.custom, dim: focusDay != null && s ? s.day !== focusDay : false };
+      return {
+        id: p.id,
+        lat: p.lat,
+        lon: p.lon,
+        name: p.name,
+        category: p.category,
+        day: s?.day,
+        order: s?.order,
+        custom: p.custom,
+        dim: focusDay != null && s ? s.day !== focusDay : false,
+      };
     });
 
   const legs: MapLeg[] = [];
@@ -347,15 +395,24 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
             Plan your days
           </h2>
           <p className="panel-note">
-            {stops.length === 0
-              ? `Add places from the list or the map, or let Abroad! pick the best of ${city.name} for ${days} days.`
-              : `${stops.length} ${stops.length === 1 ? "stop" : "stops"} over ${days} days, about ${walk.toFixed(1)} km on foot. Add a place and it slots into the day that passes closest.`}
+            {noPlaces && stops.length === 0
+              ? `${city.name}'s places are not on the map yet. Drop a pin anywhere you want to go and Abroad! plans the days around it.`
+              : stops.length === 0
+                ? `Tap + on any place to add it, or let Abroad! pick the best of ${city.name} for your ${days} days.`
+                : `${stops.length} ${stops.length === 1 ? "stop" : "stops"} over ${days} days, about ${walk.toFixed(1)} km on foot. Tap + on a place to add it; it goes on the day that passes closest.`}
           </p>
         </div>
         <div className="plan-actions">
-          <button type="button" className="btn btn-primary btn-small" onClick={planRoute} disabled={placesState.status === "loading" || places.length === 0}>
-            {stops.length ? "Re-plan my route" : "Plan my days"}
-          </button>
+          {!noPlaces && (
+            <button type="button" className="btn btn-primary btn-small" onClick={planRoute} disabled={placesState.status === "loading"}>
+              {stops.length ? "Re-plan my route" : "Plan my days"}
+            </button>
+          )}
+          {stops.length > 0 && (
+            <button type="button" className="btn btn-quiet btn-small" onClick={clearPlan}>
+              Start over
+            </button>
+          )}
           <button
             type="button"
             className="btn btn-quiet btn-small"
@@ -478,7 +535,15 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
                 All days
               </button>
               {schedule.map((d) => (
-                <button key={d.day} type="button" role="radio" className="chip plan-daychip" data-accent={dayAccent(d.day)} aria-checked={focusDay === d.day} onClick={() => setFocusDay(d.day)}>
+                <button
+                  key={d.day}
+                  type="button"
+                  role="radio"
+                  className="chip plan-daychip"
+                  data-accent={dayAccent(d.day)}
+                  aria-checked={focusDay === d.day}
+                  onClick={() => setFocusDay(d.day)}
+                >
                   <i aria-hidden="true" />
                   Day {d.day}
                 </button>

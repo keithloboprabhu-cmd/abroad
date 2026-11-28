@@ -460,7 +460,7 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
 
         {city && trip && !picking && (
           <>
-            <TripPlanner city={city} w={w} trip={trip} />
+            <TripPlanner key={trip.id} city={city} w={w} trip={trip} />
             <div className="schedule-grid logistics">
               <div className="schedule-col">
                 <Flights ctx={ctx} city={city} w={w} />

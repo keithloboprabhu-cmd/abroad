@@ -3,6 +3,46 @@
 Short notes on choices that differ from the build prompts, or that someone
 picking this up would otherwise have to rediscover. Newest first.
 
+## Ease of use
+
+**2026-11-28 · Onboarding asks for three things: home city, dates, cities.**
+University, housing address and home airports left the setup screen; nothing
+used them yet. They stay in the model, and setup keeps any values already
+saved, so a later screen can ask for them when they matter.
+
+**2026-11-28 · Every weekend starts out free.**
+New students used to land on the weekends step with none marked, and Next was
+disabled with no reason given. Now every weekend is marked free when they
+reach it, and they tap the busy ones off. A greyed-out Next always says why
+("Add a city to go on.").
+
+**2026-11-28 · "Weekend" replaces "window" in everything students read.**
+`TravelWindow` keeps its name in code. Long weekends are still weekends.
+Changing the weekend length (Fri–Sun, Fri–Mon…) now reshapes the weekends
+that still match the old shape instead of leaving them as they were.
+
+**2026-11-28 · The wishlist lives on Cities, not Schedule.**
+Cities is where students read about places, so that is where they add them:
+a + on every city card, and the ranked list at the top of the page.
+Searching adds a city as Want; the Must/Want/Maybe choice is one tap on the
+row afterwards. Schedule keeps a short list of cities still waiting for a
+weekend, with a link back to Cities. On Cities the wishlist has no search of
+its own, so the page has one "Find a city" box. Long-weekend suggestions only appear
+once classes are added, because without classes every weekday counts as
+free.
+
+**2026-11-28 · A trip's first visit drafts the days.**
+Opening a trip with no stops plans the top sights automatically (the same
+call as Plan my days), once per trip. Start over clears it to an empty plan,
+which is saved as `[]` so it is not drafted again. Itinerary settings fold
+into one sentence with a Change button. Cities whose places are not geocoded yet
+skip the draft and hide Plan my days; the note asks for a dropped pin instead.
+
+**2026-11-28 · Budget starts with one question.**
+With no budget set, the page asks only for the semester total. Fixed costs,
+and the date and trip on an expense, fold away with a summary of what is
+inside (today, not a trip), since most entries keep the defaults.
+
 ## City maps and hour-by-hour itineraries
 
 **2026-11-28 · Filling the itinerary: what is suggested, and when.**

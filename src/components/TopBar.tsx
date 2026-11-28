@@ -4,6 +4,7 @@ import { forwardRef, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useTheme } from "@/lib/theme";
 import { Logo } from "./Logo";
+import type { NavLink } from "./nav";
 
 function HomeClock({ city, timeZone }: { city: string; timeZone: string }) {
   const [time, setTime] = useState<string | null>(null);
@@ -60,8 +61,8 @@ function ThemeToggle() {
 interface Props {
   /** Home city for the clock. Leave out before a home base is chosen. */
   clock?: { city: string; timeZone: string };
-  /** Links to the other screens. */
-  links?: { href: string; label: string }[];
+  /** Links to the app's screens; the current one is marked. */
+  links?: NavLink[];
   /** An optional second row under the bar. */
   children?: React.ReactNode;
 }
@@ -94,11 +95,15 @@ export const TopBar = forwardRef<HTMLElement, Props>(function TopBar({ clock, li
         {links.length > 0 && (
           <div ref={menu} className="topbar-menu" data-open={open}>
             <button type="button" className="topbar-link topbar-menu-btn" aria-expanded={open} aria-controls="screens" onClick={() => setOpen((o) => !o)}>
-              Menu
+              <span className="sr-only">Menu, </span>
+              {links.find((l) => l.current)?.label ?? "Screens"}
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                <path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </button>
             <nav id="screens" className="topbar-nav" aria-label="Screens">
               {links.map((l) => (
-                <Link key={l.href} href={l.href} className="topbar-link" onClick={() => setOpen(false)}>
+                <Link key={l.href} href={l.href} className="topbar-link" aria-current={l.current ? "page" : undefined} onClick={() => setOpen(false)}>
                   {l.label}
                 </Link>
               ))}

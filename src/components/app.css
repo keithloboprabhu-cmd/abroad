@@ -125,6 +125,15 @@
   transition: background-color var(--dur-slow) var(--ease-out);
 }
 
+.topbar-link[aria-current="page"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.topbar-menu-btn svg {
+  margin-left: 6px;
+}
+
 .logo {
   display: inline-flex;
   align-items: baseline;

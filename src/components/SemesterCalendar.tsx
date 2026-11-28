@@ -66,7 +66,7 @@ export function SemesterCalendar({ start, end, windows, events = [], selectedId,
               const conflict = Boolean(w && conflictIds?.has(w.id));
 
               const parts = [`${WEEKDAYS_LONG[weekday(day)]}, ${formatLong(day)}`];
-              if (w) parts.push(tripNames?.[w.id] ? `free window, ${tripNames[w.id]}` : "free window");
+              if (w) parts.push(tripNames?.[w.id] ? `free weekend, ${tripNames[w.id]}` : "free weekend");
               if (conflict) parts.push("clashes with your schedule");
               for (const e of evs) parts.push(e.name || e.kind);
 
@@ -113,7 +113,7 @@ export function SemesterCalendar({ start, end, windows, events = [], selectedId,
 
       <ul className="cal-key" aria-label="What the marks mean">
         <li>
-          <i className="cal-key-window" /> Free window
+          <i className="cal-key-window" /> Free weekend
         </li>
         {events.some((e) => e.kind === "exam") && (
           <li>

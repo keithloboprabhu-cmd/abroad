@@ -12,27 +12,28 @@ test("onboarding takes a new student from home base to a drafted map", async ({ 
   // Step 1: home base. Errors say what to do.
   await page.getByRole("button", { name: "Next" }).click();
   await expect(page.getByText("Pick the city you'll live in.")).toBeVisible();
-  await expect(page.getByText("Add your university or program.")).toBeVisible();
 
+  // Only the city and the dates are asked for.
   await page.locator("#home-form select").selectOption("london");
-  await page.getByLabel("University or program").fill("University College London");
   await page.getByLabel("Semester starts").fill("2027-01-11");
   await page.getByLabel("Semester ends").fill("2027-04-23");
-  await page.getByLabel("Airports back home (optional)").fill("jfk, ewr");
   await page.getByRole("button", { name: "Next" }).click();
 
   // Step 2: wishlist, ranked.
   await expect(page.getByRole("heading", { name: "Where do you want to go?" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Next" })).toBeDisabled();
+  await expect(page.getByText("Add a city to go on.")).toBeVisible();
   for (const city of ["Paris", "Rome", "Dublin"]) await tapCity(page, city);
   const wishlist = page.locator(".wl-rows > li");
   await expect(wishlist).toHaveText([/Paris/, /Rome/, /Dublin/]);
   await page.getByRole("button", { name: /^Reorder Rome/ }).press("ArrowUp");
   await expect(wishlist).toHaveText([/Rome/, /Paris/, /Dublin/]);
   await expect(wishlist.first()).toContainText("needs 4 days or more");
-  // Search by a local name and add it as a Must: it goes ahead of every Want.
+  // Search by a local name and add it, then make it a Must: it goes ahead of every Want.
   await page.getByLabel("Find a city").fill("Praha");
-  await page.getByRole("group", { name: "Add Prague as" }).getByRole("button", { name: "Must" }).click();
+  await page.getByRole("button", { name: "Add Prague" }).click();
+  await expect(wishlist).toHaveText([/Rome/, /Paris/, /Dublin/, /Prague/]);
+  await page.getByRole("group", { name: "How much you want to go to Prague" }).getByRole("button", { name: "Must" }).click();
   await expect(wishlist).toHaveText([/Prague/, /Rome/, /Paris/, /Dublin/]);
   await page.getByRole("group", { name: "How much you want to go to Prague" }).getByRole("button", { name: "Maybe" }).click();
   await expect(wishlist).toHaveText([/Rome/, /Paris/, /Dublin/, /Prague/]);
@@ -40,10 +41,14 @@ test("onboarding takes a new student from home base to a drafted map", async ({ 
   await expect(wishlist).toHaveText([/Rome/, /Paris/, /Dublin/]);
   await page.getByRole("button", { name: "Next" }).click();
 
-  // Step 3: free windows. Mark every weekend, then stretch one so Rome fits.
+  // Step 3: every weekend starts out free. A longer usual weekend reshapes them all; then stretch one so Rome fits.
   await expect(page.getByRole("heading", { name: "When are you free?" })).toBeVisible();
-  await page.getByRole("button", { name: "Mark every weekend" }).click();
   await expect(page.getByText("14 free")).toBeVisible();
+  await page.getByRole("radio", { name: "Fri to Mon" }).click();
+  await page.getByRole("button", { name: /^Saturday, January 16/ }).click();
+  await expect(page.getByText("Jan 15–18, 4 days")).toBeVisible();
+  await page.getByRole("radio", { name: "Fri to Sun" }).click();
+  await expect(page.getByText("Jan 15–17, 3 days")).toBeVisible();
   await page.getByRole("button", { name: /^Saturday, March 13/ }).click();
   await expect(page.getByText("Mar 12–14, 3 days")).toBeVisible();
   await page.getByRole("button", { name: "Ends one day later" }).click();
@@ -52,7 +57,7 @@ test("onboarding takes a new student from home base to a drafted map", async ({ 
 
   // Step 4: the first draft puts Rome in the only 4-day window.
   await expect(page.getByRole("heading", { name: "Your first draft" })).toBeVisible();
-  const draft = page.getByRole("list", { name: "Draft plan by window" }).getByRole("listitem");
+  const draft = page.getByRole("list", { name: "Draft plan by weekend" }).getByRole("listitem");
   await expect(draft.filter({ hasText: "Mar 12–15" })).toContainText("Rome");
   await expect(draft.filter({ hasText: "Paris" })).toHaveCount(1);
   await expect(draft.filter({ hasText: "Dublin" })).toHaveCount(1);
@@ -90,8 +95,8 @@ test("the demo board can be explored, locked and re-planned", async ({ page }) =
 
   // Removing an idea leaves the window open.
   await page.getByRole("button", { name: /^April 9 to 12, / }).click();
-  await page.getByRole("button", { name: /^Remove .* from this window$/ }).click();
-  await expect(page.getByRole("button", { name: "April 9 to 12, open window" })).toBeVisible();
+  await page.getByRole("button", { name: /^Remove .* from this weekend$/ }).click();
+  await expect(page.getByRole("button", { name: "April 9 to 12, free" })).toBeVisible();
 
   // The timeline hops between windows from the keyboard.
   const timeline = page.getByRole("slider", { name: "Semester timeline" });
@@ -133,9 +138,9 @@ test("one trip can be planned end to end", async ({ page }) => {
   await expect(cost.getByText("€102")).toBeVisible(); // 3 nights at €34
   await expect(stay.getByRole("link", { name: /Booking/ })).toHaveAttribute("href", /checkin=2027-03-12&checkout=2027-03-15/);
 
-  // Plan the days on the map: a first pass, then the trip hour by hour.
+  // The days arrive already planned: a first pass on the map, then the trip hour by hour.
   const plan = page.getByRole("region", { name: "Plan your days" });
-  await plan.getByRole("button", { name: "Plan my days" }).click();
+  await expect(plan.getByRole("button", { name: "Re-plan my route" })).toBeVisible();
   const hours = page.locator(".hbh");
   await expect(hours.getByRole("heading", { name: "Colosseum" }).first()).toBeVisible();
   await expect(hours.getByText(/min (walk|by transit) to /).first()).toBeVisible();
@@ -146,6 +151,12 @@ test("one trip can be planned end to end", async ({ page }) => {
   await plan.getByRole("button", { name: "Add Colosseum to the trip" }).click();
   await expect(hours.getByText(/^Sunset \d\d:\d\d$/).first()).toBeVisible();
   await expect(hours.getByRole("button", { name: "Fill free time" })).toBeVisible();
+  // Arrival, flight home and pace sit in one sentence until the student asks to change them.
+  await expect(hours.getByLabel("Arrive, day 1")).toHaveCount(0);
+  await hours.getByRole("button", { name: "Change" }).click();
+  await hours.getByLabel("Arrive, day 1").fill("09:30");
+  await hours.getByRole("button", { name: "Done" }).click();
+  await expect(hours.getByText(/Arriving 09:30/)).toBeVisible();
   // A middle day can go to one of the guide's day trips.
   await hours.getByLabel("Spend the day").first().selectOption({ label: "Day trip to Pompeii, 2 h 30 min each way" });
   await expect(hours.getByRole("heading", { name: "Day in Pompeii" })).toBeVisible();
@@ -197,12 +208,12 @@ test("the schedule suggests long weekends and flags exam clashes", async ({ page
   await page.goto("/onboarding");
   await page.getByRole("button", { name: "Try the demo" }).click();
   await page.getByRole("link", { name: "Schedule" }).click();
-  await expect(page.getByRole("heading", { name: "Class schedule" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Your schedule" })).toBeVisible();
 
   // Demo classes run Monday to Thursday, so free Fridays show up as suggestions.
-  const windows = page.getByRole("region", { name: "Your free windows" });
+  const windows = page.getByRole("region", { name: "Your free weekends" });
   await expect(windows.getByText("7 free")).toBeVisible();
-  const suggestions = page.getByRole("region", { name: "Windows you could add" });
+  const suggestions = page.getByRole("region", { name: "Long weekends you could add" });
   await expect(suggestions.getByText("No Friday class").first()).toBeVisible();
   await suggestions.getByRole("button", { name: "Add", exact: true }).first().click();
   await expect(windows.getByText("8 free")).toBeVisible();
@@ -212,7 +223,7 @@ test("the schedule suggests long weekends and flags exam clashes", async ({ page
   await dates.getByLabel("Name (optional)").fill("Mock exam");
   await dates.getByLabel("From").fill("2027-03-13");
   await dates.getByRole("button", { name: "Add date" }).click();
-  await expect(windows.getByText(/One window clashes/)).toBeVisible();
+  await expect(windows.getByText(/One weekend clashes/)).toBeVisible();
 });
 
 test("friends appear by weekend, and nudges can be dismissed or acted on", async ({ page }) => {
@@ -276,7 +287,7 @@ test("friends appear by weekend, and nudges can be dismissed or acted on", async
   // On a phone the screens fold into a menu.
   await page.setViewportSize({ width: 390, height: 844 });
   await expect(page.getByRole("link", { name: "Budget" })).toBeHidden();
-  await page.getByRole("button", { name: "Menu" }).click();
+  await page.getByRole("button", { name: /^Menu/ }).click();
   await page.getByRole("link", { name: "Budget" }).click();
   await expect(page).toHaveURL(/\/budget$/);
 });
@@ -321,8 +332,10 @@ test("stickers, Wrapped and the home summary reflect the semester", async ({ pag
   const summary = page.getByRole("list", { name: "Your semester at a glance" });
   await expect(summary.getByRole("link", { name: /^Dublin in 4 days$/ })).toBeVisible();
   await expect(summary.getByRole("link", { name: /^\$[\d,]+ left$/ })).toBeVisible();
-  await expect(summary.getByRole("link", { name: "4 free windows left" })).toBeVisible();
-  await summary.getByRole("link", { name: "0 countries visited" }).click();
+  await expect(summary.getByRole("link", { name: "4 free weekends left" })).toBeVisible();
+  // No countries yet, so the summary leaves that line out; stickers are a page of their own.
+  await expect(summary.getByRole("link", { name: /countries visited/ })).toHaveCount(0);
+  await page.getByRole("navigation", { name: "Screens" }).getByRole("link", { name: "Stickers" }).click();
 
   // Sticker book: Edinburgh is earned, the rest are waiting.
   await expect(page.getByRole("heading", { name: "Sticker book", level: 1 })).toBeVisible();
@@ -348,7 +361,7 @@ test("city guides: browse, read a researched guide, and add it to the wishlist",
 
   // Every city is listed; search finds one by its local name.
   await expect(page.getByRole("heading", { name: "Cities", level: 1 })).toBeVisible();
-  await expect(page.getByText(/^150 study-abroad cities\./)).toBeVisible();
+  await expect(page.getByText(/^150 study-abroad cities, each with a full guide\./)).toBeVisible();
   await page.getByLabel("Find a city").fill("Firenze");
   await page.getByRole("link", { name: /^Florence/ }).click();
 
