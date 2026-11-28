@@ -270,13 +270,7 @@
       "why": "Turquoise glacier lake below Salkantay, a steep morning hike"
     }
   ],
-  "weekend_trips_from_here": [
-    "lima",
-    "bogota",
-    "santiago",
-    "quito",
-    "medellin"
-  ],
+  "weekend_trips_from_here": ["lake-titicaca-puno", "arequipa", "puerto-maldonado", "lima", "bogota", "santiago", "quito", "medellin"],
   "food_drink": {
     "must_try": [
       "Cuy al horno (roast guinea pig), a festive Andean dish",

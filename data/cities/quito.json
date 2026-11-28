@@ -285,13 +285,7 @@
       "why": "Turquoise crater lake; better as an overnight hiking loop"
     }
   ],
-  "weekend_trips_from_here": [
-    "lima",
-    "cusco",
-    "bogota",
-    "medellin",
-    "cartagena"
-  ],
+  "weekend_trips_from_here": ["galapagos-islands", "banos-ec", "otavalo", "cuenca-ec", "lima", "cusco", "bogota", "medellin", "cartagena"],
   "food_drink": {
     "must_try": [
       "Locro de papa (potato and cheese soup with avocado)",

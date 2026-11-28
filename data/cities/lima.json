@@ -290,13 +290,7 @@
       "why": "River valley for whitewater rafting, pisco bodegas and sunshine during Lima's grey winter"
     }
   ],
-  "weekend_trips_from_here": [
-    "cusco",
-    "quito",
-    "bogota",
-    "medellin",
-    "santiago"
-  ],
+  "weekend_trips_from_here": ["paracas-huacachina", "arequipa", "cusco", "quito", "bogota", "medellin", "santiago"],
   "food_drink": {
     "must_try": [
       "Ceviche (lunch only: locals never eat it at night)",
