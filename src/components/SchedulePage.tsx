@@ -17,6 +17,7 @@ import { TagBoard, type TagDef } from "./Tags";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { WindowEditor } from "./WindowEditor";
+import { clockOf } from "@/lib/openingHours";
 import "./app.css";
 import "./ui.css";
 import "./onboarding.css";
@@ -309,7 +310,7 @@ function Schedule({ semester }: { semester: Semester }) {
                       <div className="row-main">
                         <div className="row-title">{c.name}</div>
                         <div className="row-sub mono">
-                          {c.weekdays.map((d) => WEEKDAYS_SHORT[d]).join(" ")} {c.startTime}–{c.endTime}
+                          {c.weekdays.map((d) => WEEKDAYS_SHORT[d]).join(" ")} {clockOf(c.startTime)}–{clockOf(c.endTime)}
                         </div>
                       </div>
                       <button type="button" className="icon-btn" onClick={() => store.removeClass(c.id)} aria-label={`Remove ${c.name}`}>

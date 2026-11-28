@@ -149,7 +149,7 @@ test("one trip can be planned end to end", async ({ page }) => {
   await flightForm.getByLabel("Confirmation code (optional)").fill("TEST01");
   await flightForm.getByRole("button", { name: "Save flight" }).click();
   await expect(flightForm).toBeHidden();
-  await expect(flights.getByLabel("Your flights")).toContainText("07:10 → 10:45");
+  await expect(flights.getByLabel("Your flights")).toContainText("7:10 am → 10:45 am");
 
   // Stay: pick a neighborhood; the cost follows it.
   const stay = page.getByRole("region", { name: "Where to stay" });
@@ -180,7 +180,7 @@ test("one trip can be planned end to end", async ({ page }) => {
   const plan = page.getByRole("region", { name: "Build your days" });
   const board = plan.getByRole("list", { name: "Your 4 days in Rome" });
   await expect(board.getByRole("listitem", { name: "To place" })).toContainText("Colosseum");
-  await expect(plan.getByText(/Arriving 10:45, flying home 18:20/)).toBeVisible();
+  await expect(plan.getByText(/Arriving 10:45 am, flying home 6:20 pm/)).toBeVisible();
 
   // Any card moves from its menu as well as by dragging.
   await board.getByRole("button", { name: "Move Pantheon" }).click();
@@ -191,7 +191,7 @@ test("one trip can be planned end to end", async ({ page }) => {
   await plan.getByRole("button", { name: "Plan it for me" }).click();
   await expect(board.getByRole("listitem", { name: "To place" })).not.toContainText("Colosseum");
   await expect(board.getByRole("listitem", { name: "Day 2" })).toContainText("Pantheon");
-  await expect(board.getByRole("button", { name: /^Colosseum at \d\d:\d\d: show on the map$/ })).toBeVisible();
+  await expect(board.getByRole("button", { name: /^Colosseum at \d{1,2}:\d\d [ap]m: show on the map$/ })).toBeVisible();
   await plan.getByRole("button", { name: "More" }).click();
   await expect(plan.getByRole("button", { name: /^Clear the days/ })).toBeVisible();
   await page.keyboard.press("Escape");
@@ -202,7 +202,7 @@ test("one trip can be planned end to end", async ({ page }) => {
   await expect(plan.getByRole("radio", { name: /^Day 2/ })).toHaveAttribute("aria-checked", "true");
   await expect(hours.getByText(/min (walk|by transit) to /).first()).toBeVisible();
   await expect(hours.getByText(/Lunch (at|near) /).first()).toBeVisible();
-  await expect(hours.getByText(/^Sunset \d\d:\d\d$/).first()).toBeVisible();
+  await expect(hours.getByText(/^Sunset \d{1,2}:\d\d pm$/).first()).toBeVisible();
   await expect(page.getByRole("region", { name: /^Map of Rome with \d+ planned stops$/ })).toBeVisible();
   // A middle day can go to one of the guide's day trips.
   await hours.getByLabel("Spend the day").selectOption({ label: "Day trip to Pompeii, 2 h 30 min each way" });
@@ -215,7 +215,7 @@ test("one trip can be planned end to end", async ({ page }) => {
   await hours.getByRole("button", { name: "Change" }).click();
   await hours.getByLabel("Arrive, day 1").fill("09:30");
   await hours.getByRole("button", { name: "Done" }).click();
-  await expect(hours.getByText(/Arriving 09:30/)).toBeVisible();
+  await expect(hours.getByText(/Arriving 9:30 am/)).toBeVisible();
 
   // Book it.
   await page.getByRole("radio", { name: "Booked" }).click();
@@ -225,7 +225,7 @@ test("one trip can be planned end to end", async ({ page }) => {
   await page.getByRole("link", { name: "Trip pass" }).click();
   await expect(page).toHaveURL(/\/trip\/pass\?w=w4$/);
   const passFlights = page.getByRole("region", { name: "Flights" });
-  await expect(passFlights).toContainText("10:45");
+  await expect(passFlights).toContainText("10:45 am");
   await expect(passFlights).toContainText("TEST01");
   await expect(page.getByRole("region", { name: "Your days" }).getByRole("link", { name: /^Colosseum/ })).toBeVisible();
 

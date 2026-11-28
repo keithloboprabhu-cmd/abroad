@@ -40,7 +40,7 @@ const range = (from: number, to: number, size: number): number[] => {
   return out;
 };
 
-const clock = (s: string): number | null => {
+const parseClock = (s: string): number | null => {
   const m = /^(\d{1,2}):(\d{2})$/.exec(s);
   if (!m) return null;
   const h = Number(m[1]);
@@ -54,8 +54,8 @@ function parseSpans(text: string): Span[] | null {
   for (const part of text.split(",")) {
     const m = /^(\d{1,2}:\d{2})\s*-\s*(\d{1,2}:\d{2})\+?$/.exec(part.trim());
     if (!m) return null;
-    const start = clock(m[1]);
-    let end = clock(m[2]);
+    const start = parseClock(m[1]);
+    let end = parseClock(m[2]);
     if (start === null || end === null) return null;
     if (end <= start) end += 24 * 60;
     spans.push([start, end]);
@@ -192,12 +192,12 @@ export function nextFit(hours: Hours, date: ISODate, from: number, minutes: numb
 /** Closed all day on that date? */
 export const closedOn = (hours: Hours, date: ISODate) => spansOn(hours, date).every(([s, e]) => e <= s);
 
-/** "08:15 to 18:50", "closed", for a date. */
+/** "8:15 am to 6:50 pm", "closed", for a date. */
 export function describeDay(hours: Hours, date: ISODate): string {
   const spans = spansOn(hours, date).filter(([s, e]) => e > s);
   if (spans.length === 0) return "Closed";
   if (spans.some(([s, e]) => s <= 0 && e >= 1440)) return "Open 24 hours";
-  return spans.map(([s, e]) => `${hhmm(s)} to ${hhmm(e)}`).join(", ");
+  return spans.map(([s, e]) => `${clock(s)} to ${clock(e)}`).join(", ");
 }
 
 /** 510 → "08:30"; values past midnight wrap. */
@@ -205,6 +205,19 @@ export const hhmm = (minutes: number) => {
   const m = ((Math.round(minutes) % 1440) + 1440) % 1440;
   return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
 };
+
+/** 570 → "9:30 am", 750 → "12:30 pm", 0 → "12:00 am". How every time reads on screen; `hhmm` stays for stored values. */
+export const clock = (minutes: number) => {
+  const m = ((Math.round(minutes) % 1440) + 1440) % 1440;
+  const h = Math.floor(m / 60);
+  return `${h % 12 || 12}:${String(m % 60).padStart(2, "0")} ${h < 12 ? "am" : "pm"}`;
+};
+
+/** A stored "HH:MM" as it reads on screen: "18:20" → "6:20 pm". Anything else comes back as it was. */
+export const clockOf = (time: string) => (/^\d{1,2}:\d{2}$/.test(time) ? clock(toMinutes(time)) : time);
+
+/** Rewrites every 24-hour time in a piece of text: "Mo-Sa 08:30-19:15" → "Mo-Sa 8:30 am-7:15 pm". */
+export const clockText = (text: string) => text.replace(/\b([01]?\d|2[0-4]):([0-5]\d)\b/g, (_, h: string, m: string) => clock(Number(h) * 60 + Number(m)));
 
 /** "08:30" → 510. */
 export const toMinutes = (time: string) => {

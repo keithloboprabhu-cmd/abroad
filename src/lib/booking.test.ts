@@ -53,8 +53,8 @@ describe("booking sources", () => {
   });
 
   it("writes a saved leg as one line, leaving out what is not known", () => {
-    expect(legLine({ date: "2027-03-12", departs: "07:10", arrives: "10:45" })).toBe("Fri Mar 12, 07:10 → 10:45");
-    expect(legLine({ date: "2027-03-12", arrives: "10:45" })).toBe("Fri Mar 12, lands 10:45");
+    expect(legLine({ date: "2027-03-12", departs: "07:10", arrives: "10:45" })).toBe("Fri Mar 12, 7:10 am → 10:45 am");
+    expect(legLine({ date: "2027-03-12", arrives: "10:45" })).toBe("Fri Mar 12, lands 10:45 am");
     expect(legLine({ date: "2027-03-12" })).toBe("Fri Mar 12");
   });
 

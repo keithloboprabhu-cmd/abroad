@@ -6,6 +6,7 @@
 import type { DaySchedule } from "./schedule";
 import { localToUtc } from "./sun";
 import type { City } from "./model";
+import { clockOf } from "./openingHours";
 
 const stamp = (d: Date) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
 
@@ -53,7 +54,7 @@ function eventsOf(day: DaySchedule): Event[] {
           start: b.start,
           end: b.end,
           summary: b.place.name,
-          description: [lastLeg, b.stop.at ? `Booked for ${b.stop.at}.` : null, b.note, b.place.why].filter(Boolean).join("\n"),
+          description: [lastLeg, b.stop.at ? `Booked for ${clockOf(b.stop.at)}.` : null, b.note, b.place.why].filter(Boolean).join("\n"),
           geo: b.place,
         });
         break;

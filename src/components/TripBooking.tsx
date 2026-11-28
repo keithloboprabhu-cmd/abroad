@@ -18,6 +18,7 @@ import { friendsIn } from "@/lib/friends";
 import type { City, FlightBooking, FlightLeg, StayBooking, StayKind, TravelWindow, Trip } from "@/lib/model";
 import type { PlanContext } from "@/lib/plan";
 import { useSemester } from "@/lib/store";
+import { clockOf } from "@/lib/openingHours";
 import { Sheet } from "./Sheet";
 
 const fetchedLabel = (iso: string) => new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(iso));
@@ -431,9 +432,9 @@ function Stay({ city, w, trip, onAdd }: { city: City; w: TravelWindow; trip: Tri
           {area && <span className="booked-sub">{area.name}</span>}
           {(st.checkIn || st.checkOut) && (
             <span className="booked-sub">
-              {st.checkIn && `Check in from ${st.checkIn}`}
+              {st.checkIn && `Check in from ${clockOf(st.checkIn)}`}
               {st.checkIn && st.checkOut ? ", " : ""}
-              {st.checkOut && `out by ${st.checkOut}`}
+              {st.checkOut && `out by ${clockOf(st.checkOut)}`}
             </span>
           )}
           {st.confirmation && (

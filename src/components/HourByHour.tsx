@@ -12,7 +12,7 @@ import { flushSync } from "react-dom";
 import { formatWithWeekday } from "@/lib/dates";
 import { formatMinutes } from "@/lib/itinerary";
 import type { City, DayTrip, Pace, Place, Trip, TripStop } from "@/lib/model";
-import { hhmm } from "@/lib/openingHours";
+import { clock, clockOf } from "@/lib/openingHours";
 import { PACES, problemsOf, type Block, type DaySchedule, type Suggestion } from "@/lib/schedule";
 import { Glyph, dayAccent } from "./map/glyphs";
 
@@ -65,13 +65,13 @@ function VisitRow({ block, props, count }: { block: Extract<Block, { kind: "visi
         <h4>
           {place.name}
           <span className="hbh-range mono">
-            {hhmm(block.start)}–{hhmm(block.end)}
+            {clock(block.start)}–{clock(block.end)}
           </span>
         </h4>
         <p className="hbh-meta">
           <Glyph category={place.category} size={13} /> {formatMinutes(block.end - block.start)}
           {block.hoursToday && <> · Open {block.hoursToday}</>}
-          {stop.at && <> · Booked for {stop.at}</>}
+          {stop.at && <> · Booked for {clockOf(stop.at)}</>}
           {place.booking === "required" && !stop.at && <> · Book a slot</>}
         </p>
         {block.note && (
@@ -146,7 +146,7 @@ function VisitRow({ block, props, count }: { block: Extract<Block, { kind: "visi
 }
 
 function Row({ block, props, count, day }: { block: Block; props: Props; count: number; day: number }) {
-  const time = <time className="hbh-time mono">{hhmm(block.start)}</time>;
+  const time = <time className="hbh-time mono">{clock(block.start)}</time>;
   switch (block.kind) {
     case "visit":
       return (
@@ -222,7 +222,7 @@ function Row({ block, props, count, day }: { block: Block; props: Props; count: 
         <li className="hbh-row" data-kind="sunset">
           {time}
           <p>
-            <Glyph category="view" size={14} /> Sunset at {hhmm(block.at)} from{" "}
+            <Glyph category="view" size={14} /> Sunset at {clock(block.at)} from{" "}
             <button type="button" className="text-link" onClick={() => props.onSelect(block.place.id)}>
               {block.place.name}
             </button>
@@ -236,7 +236,7 @@ function Row({ block, props, count, day }: { block: Block; props: Props; count: 
           <div className="hbh-daytrip">
             <h4>Day in {block.trip.name}</h4>
             <p>
-              {block.trip.why ? `${block.trip.why}. ` : ""}About {formatMinutes(block.end - block.start)} there with lunch; head back at {hhmm(block.end)}.
+              {block.trip.why ? `${block.trip.why}. ` : ""}About {formatMinutes(block.end - block.start)} there with lunch; head back at {clock(block.end)}.
             </p>
           </div>
         </li>
@@ -280,7 +280,7 @@ function Day({ day, props }: { day: DaySchedule; props: Props }) {
         <i aria-hidden="true" />
         Day {day.day} <span>{formatWithWeekday(day.date)}</span>
         {day.walkKm > 0 && <span className="hbh-walk mono">{day.walkKm.toFixed(1)} km on foot</span>}
-        {day.sunset !== null && <span className="hbh-walk mono">Sunset {hhmm(day.sunset)}</span>}
+        {day.sunset !== null && <span className="hbh-walk mono">Sunset {clock(day.sunset)}</span>}
       </h4>
       {props.dayTripOptions.length > 0 && day.day !== 1 && day.day !== props.days && (
         <label className="hbh-daytrip-pick">
@@ -338,7 +338,7 @@ function glanceLine(b: Block): string | null {
 function DayGlance({ day, onOpen }: { day: DaySchedule; onOpen: () => void }) {
   const lines = day.blocks.flatMap((b) => {
     const text = glanceLine(b);
-    return text ? [{ at: hhmm(b.start), text, key: `${b.kind}-${b.start}` }] : [];
+    return text ? [{ at: clock(b.start), text, key: `${b.kind}-${b.start}` }] : [];
   });
   const issues = problemsOf([day]).length;
   return (
@@ -398,8 +398,9 @@ export function HourByHour(props: Props) {
       {(focusDay == null || printing) && (
         <div className="hbh-summary">
           <p>
-            {trip.arrive ? `Arriving ${trip.arrive}` : "Arriving 11:00 (a guess)"}, {trip.leave ? `flying home ${trip.leave}` : "flying home 17:00 (a guess)"},{" "}
-            {PACES[pace].label.toLowerCase()} pace, {trip.evenings ? "going out at night" : "staying in at night"}.
+            {trip.arrive ? `Arriving ${clockOf(trip.arrive)}` : "Arriving 11:00 am (a guess)"},{" "}
+            {trip.leave ? `flying home ${clockOf(trip.leave)}` : "flying home 5:00 pm (a guess)"}, {PACES[pace].label.toLowerCase()} pace,{" "}
+            {trip.evenings ? "going out at night" : "staying in at night"}.
           </p>
           <button type="button" className="btn btn-quiet btn-small" aria-expanded={editing} aria-controls="hbh-settings" onClick={() => setEditing((e) => !e)}>
             {editing ? "Done" : "Change"}

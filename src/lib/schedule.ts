@@ -15,7 +15,7 @@ import { addDays } from "./dates";
 import { distanceKm } from "./draftPlan";
 import { formatMinutes, legBetween, normalizeStops, type Leg } from "./itinerary";
 import type { DayTrip, ISODate, Pace, Place, TripStop } from "./model";
-import { closedOn, hhmm, nextFit, parseHours, spansOn, toMinutes } from "./openingHours";
+import { clock, clockOf, closedOn, nextFit, parseHours, spansOn, toMinutes } from "./openingHours";
 import { sunsetLocal } from "./sun";
 
 type Point = { lat: number; lon: number; name: string };
@@ -328,7 +328,7 @@ export function buildSchedule(input: ScheduleInput): DaySchedule[] {
           cursor = target;
         } else if (target < cursor) {
           problem = "late";
-          note = `You would get here at ${hhmm(cursor)}, after your ${stop.at} slot. Move something earlier.`;
+          note = `You would get here at ${clock(cursor)}, after your ${clockOf(stop.at)} slot. Move something earlier.`;
         }
       } else if (hours) {
         if (closedOn(hours, date)) {
@@ -339,9 +339,9 @@ export function buildSchedule(input: ScheduleInput): DaySchedule[] {
           if (fit === null) {
             problem = "closes";
             const closes = Math.max(...spansOn(hours, date).map(([, e]) => e));
-            note = `Closes at ${hhmm(closes)}, too soon after you would arrive. Go earlier in the day.`;
+            note = `Closes at ${clock(closes)}, too soon after you would arrive. Go earlier in the day.`;
           } else if (fit > cursor) {
-            blocks.push({ kind: "wait", start: cursor, end: fit, label: `${place.name} opens at ${hhmm(fit)}` });
+            blocks.push({ kind: "wait", start: cursor, end: fit, label: `${place.name} opens at ${clock(fit)}` });
             if (fit - cursor > 60) {
               problem = "wait";
               note = `A long wait for it to open. Put it later in the day.`;
@@ -351,7 +351,7 @@ export function buildSchedule(input: ScheduleInput): DaySchedule[] {
         }
       }
 
-      const hoursToday = hours ? spansOn(hours, date).filter(([s, e]) => e > s).map(([s, e]) => `${hhmm(s)}–${hhmm(e)}`).join(", ") || "Closed" : undefined;
+      const hoursToday = hours ? spansOn(hours, date).filter(([s, e]) => e > s).map(([s, e]) => `${clock(s)}–${clock(e)}`).join(", ") || "Closed" : undefined;
       // A market or food stop around midday is lunch.
       if (!lunched && eats && cursor + minutes >= LUNCH_EARLIEST && cursor + minutes <= 14 * 60 + 30) {
         lunched = true;
@@ -362,7 +362,7 @@ export function buildSchedule(input: ScheduleInput): DaySchedule[] {
       cursor += minutes;
       lastOrder = stop.order;
       if (leaveBy !== null && cursor > leaveBy && !problem) {
-        blocks[blocks.length - 1] = { ...(blocks[blocks.length - 1] as Extract<Block, { kind: "visit" }>), problem: "late", note: `Ends after ${hhmm(leaveBy)}, when you need to leave for the airport.` };
+        blocks[blocks.length - 1] = { ...(blocks[blocks.length - 1] as Extract<Block, { kind: "visit" }>), problem: "late", note: `Ends after ${clock(leaveBy)}, when you need to leave for the airport.` };
       }
       if (!lunched && cursor >= LUNCH_FROM) lunch(place);
     }
@@ -377,7 +377,7 @@ export function buildSchedule(input: ScheduleInput): DaySchedule[] {
         cursor = headHome;
       }
       if (pos !== input.base) travel(input.base);
-      if (cursor > leaveBy) warnings.push(`This day ends after ${hhmm(leaveBy)}, when you should leave for the airport. Drop a stop or move it to another day.`);
+      if (cursor > leaveBy) warnings.push(`This day ends after ${clock(leaveBy)}, when you should leave for the airport. Drop a stop or move it to another day.`);
       const go = Math.max(cursor, leaveBy);
       blocks.push({ kind: "travel", start: go, end: go + transferMinutes, mode: "transfer", km: 0, to: "the airport", label: transfer?.label ?? "To the airport" });
       blocks.push({ kind: "depart", start: leaveAt, end: leaveAt, label: "Flight leaves", assumed: !input.leave });
@@ -422,7 +422,7 @@ export function buildSchedule(input: ScheduleInput): DaySchedule[] {
       travel(input.base);
       blocks.push({ kind: "home", start: cursor, end: cursor, label: `Back at ${input.base.name}` });
       const sightseeingEnd = Math.max(0, ...blocks.filter((b) => b.kind === "visit").map((b) => b.end));
-      if (sightseeingEnd > pace.stop + 60) warnings.push(`Sightseeing runs to ${hhmm(sightseeingEnd)}. Move a stop to a lighter day, or pick a faster pace.`);
+      if (sightseeingEnd > pace.stop + 60) warnings.push(`Sightseeing runs to ${clock(sightseeingEnd)}. Move a stop to a lighter day, or pick a faster pace.`);
     }
 
     out.push({ day, date, blocks, warnings, walkKm: Math.round(walkKm * 10) / 10, sunset, ...(dayTrip ? { dayTrip } : {}) });

@@ -18,6 +18,7 @@ import { flightLinks, stayLinks, type DeepLink } from "./deeplinks";
 import type { FareIndex } from "./fares";
 import type { FriendSpot } from "./friends";
 import type { City, FlightBooking, ISODate, StayBooking, StayKind } from "./model";
+import { clockOf } from "./openingHours";
 
 export interface FlightQuery {
   home: City;
@@ -162,9 +163,11 @@ export async function searchAll<Q, O>(sources: { search(q: Q): Promise<O[]> }[],
   return results.flatMap((r) => (r.status === "fulfilled" ? r.value : []));
 }
 
-/** "Fri Mar 12, 07:10 → 10:45" style line for a saved leg, leaving out what is not known. */
+/** "Fri Mar 12, 7:10 am → 10:45 am" style line for a saved leg, leaving out what is not known. */
 export function legLine(leg: { date: ISODate; departs?: string; arrives?: string }): string {
-  const times = leg.departs && leg.arrives ? `${leg.departs} → ${leg.arrives}` : (leg.departs ?? (leg.arrives ? `lands ${leg.arrives}` : ""));
+  const dep = leg.departs && clockOf(leg.departs);
+  const arr = leg.arrives && clockOf(leg.arrives);
+  const times = dep && arr ? `${dep} → ${arr}` : dep || (arr ? `lands ${arr}` : "");
   return times ? `${formatWithWeekday(leg.date)}, ${times}` : formatWithWeekday(leg.date);
 }
 

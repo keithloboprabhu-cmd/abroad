@@ -12,7 +12,7 @@ import { byPriority, isVisit } from "@/kb/usePlaces";
 import { formatWithWeekday } from "@/lib/dates";
 import { formatMinutes, legBetween } from "@/lib/itinerary";
 import type { City, Place, PlaceCategory, TravelWindow, Trip, TripStop } from "@/lib/model";
-import { describeDay, hhmm, parseHours } from "@/lib/openingHours";
+import { clock, clockText, describeDay, parseHours } from "@/lib/openingHours";
 import type { Point } from "@/lib/route";
 import { DayBoard, type BoardColumn } from "./DayBoard";
 import { HourByHour, fillable } from "./HourByHour";
@@ -92,7 +92,7 @@ function PlaceCard({
       )}
       {hours && (
         <p className="plan-card-meta">
-          Open {describeDay(hours, start).toLowerCase()} on day 1. <span className="plan-raw">{place.hours}</span>
+          Open {describeDay(hours, start).toLowerCase()} on day 1. <span className="plan-raw">{clockText(place.hours ?? "")}</span>
         </p>
       )}
       {place.category !== "area" && (
@@ -380,7 +380,7 @@ function BuildDays({ plan, city, w, trip, onPickMore }: { plan: TripPlan; city: 
 
   // Times and problems for each card, from the schedule.
   const timeOf = new Map<string, { time: string; problem?: string }>();
-  for (const d of schedule) for (const b of d.blocks) if (b.kind === "visit") timeOf.set(b.place.id, { time: hhmm(b.start), problem: b.problem ? "true" : undefined });
+  for (const d of schedule) for (const b of d.blocks) if (b.kind === "visit") timeOf.set(b.place.id, { time: clock(b.start), problem: b.problem ? "true" : undefined });
 
   const columns: BoardColumn[] = [
     {
@@ -392,7 +392,7 @@ function BuildDays({ plan, city, w, trip, onPickMore }: { plan: TripPlan; city: 
     ...schedule.map((d): BoardColumn => {
       const run = stops.filter((s) => s.day === d.day).sort((a, b) => a.order - b.order);
       const visits = d.blocks.filter((b) => b.kind === "visit");
-      const span = visits.length ? `${hhmm(visits[0].start)}–${hhmm(visits[visits.length - 1].end)}` : "Free";
+      const span = visits.length ? `${clock(visits[0].start)}–${clock(visits[visits.length - 1].end)}` : "Free";
       return {
         slot: d.day,
         title: `Day ${d.day}`,

@@ -15,7 +15,7 @@ import { STAY_KIND_LABEL, mapsLink } from "@/lib/booking";
 import { diffDays, formatRange, formatWithWeekday } from "@/lib/dates";
 import { formatMinutes } from "@/lib/itinerary";
 import type { City, FlightLeg, TravelWindow, Trip } from "@/lib/model";
-import { hhmm } from "@/lib/openingHours";
+import { clock, clockOf } from "@/lib/openingHours";
 import type { Block } from "@/lib/schedule";
 import { useSemester } from "@/lib/store";
 import { navFrom } from "./nav";
@@ -60,14 +60,14 @@ function Leg({ leg, label }: { leg: FlightLeg; label: string }) {
       <div className="pass-route">
         <div>
           <strong className="mono">{leg.from}</strong>
-          <span className="mono">{leg.departs ?? "–"}</span>
+          <span className="mono">{leg.departs ? clockOf(leg.departs) : "–"}</span>
         </div>
         <svg viewBox="0 0 48 16" aria-hidden="true">
           <path d="M2 8h40m-6-5 6 5-6 5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
         <div>
           <strong className="mono">{leg.to}</strong>
-          <span className="mono">{leg.arrives ?? "–"}</span>
+          <span className="mono">{leg.arrives ? clockOf(leg.arrives) : "–"}</span>
         </div>
       </div>
       {(leg.carrier || leg.number) && <span className="pass-sub">{[leg.carrier, leg.number].filter(Boolean).join(" ")}</span>}
@@ -187,9 +187,9 @@ function Pass({ city, w, trip, today }: { city: City; w: TravelWindow; trip: Tri
             )}
             {(st.checkIn || st.checkOut) && (
               <p className="pass-sub">
-                {st.checkIn && `Check in from ${st.checkIn}`}
+                {st.checkIn && `Check in from ${clockOf(st.checkIn)}`}
                 {st.checkIn && st.checkOut ? ". " : ""}
-                {st.checkOut && `Check out by ${st.checkOut}`}
+                {st.checkOut && `Check out by ${clockOf(st.checkOut)}`}
               </p>
             )}
             {st.phone && (
@@ -261,7 +261,7 @@ function Pass({ city, w, trip, today }: { city: City; w: TravelWindow; trip: Tri
               const visit = b.kind === "visit";
               return (
                 <li key={i} data-kind={b.kind}>
-                  <span className="mono pass-time">{hhmm(b.start)}</span>
+                  <span className="mono pass-time">{clock(b.start)}</span>
                   <span className="pass-what">
                     {visit ? (
                       <a className="pass-place" href={mapsLink(b.place.name, city)} target="_blank" rel="noopener noreferrer">

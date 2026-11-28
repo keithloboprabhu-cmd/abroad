@@ -332,6 +332,8 @@
   gap: 14px;
   padding-top: 18px;
   border-top: 2px solid var(--line);
+  /* The hours sit beside the map on wide screens, so their layout follows their own width. */
+  container-type: inline-size;
 }
 
 .hbh-head {
@@ -447,7 +449,7 @@
   position: absolute;
   top: 10px;
   bottom: 10px;
-  left: 61px;
+  left: 75px;
   width: 3px;
   border-radius: 2px;
   background: color-mix(in srgb, var(--day) 55%, transparent);
@@ -456,7 +458,7 @@
 .hbh-row {
   position: relative;
   display: grid;
-  grid-template-columns: 50px minmax(0, 1fr);
+  grid-template-columns: 64px minmax(0, 1fr);
   gap: 26px;
   align-items: start;
   padding: 5px 0;
@@ -466,7 +468,7 @@
   content: "";
   position: absolute;
   top: 13px;
-  left: 57px;
+  left: 71px;
   width: 11px;
   height: 11px;
   border-radius: 50%;
@@ -512,7 +514,7 @@
   width: 7px;
   height: 7px;
   top: 14px;
-  left: 59px;
+  left: 73px;
   box-shadow: none;
   background: color-mix(in srgb, var(--day) 55%, var(--paper));
 }
@@ -586,6 +588,7 @@
 }
 
 .hbh-range {
+  white-space: nowrap;
   color: var(--ink-soft);
   font-size: var(--fs-xs);
   font-weight: var(--fw-strong);
@@ -630,7 +633,7 @@
   height: 36px;
 }
 
-@media (min-width: 720px) {
+@container (min-width: 620px) {
   .hbh-visit-main {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
@@ -929,7 +932,7 @@
 }
 .hbh-glance-list li {
   display: grid;
-  grid-template-columns: 3.4em 1fr;
+  grid-template-columns: 4.6em 1fr;
   gap: 8px;
 }
 .hbh-glance-list .mono {
