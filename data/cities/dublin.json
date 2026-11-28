@@ -444,8 +444,9 @@
   },
   "alcohol_rules": {
     "drinking_age": "18",
-    "public_drinking": "Drinking in streets and parks is banned under city by-laws; gardaí can take the alcohol and issue a fine. Shops sell alcohol only from 10:30am (12:30pm Sundays) to 10pm.",
-    "verification": "knowledge"
+    "public_drinking": "Drinking, or carrying alcohol to drink, on any street, beach or other public place in Dublin city is an offence under the council's 2008 bye-laws, which are in force. Tables outside pubs, hotels and restaurants are exempt. Gardaí can tell you to stop and leave, take your name and address for a fine, and arrest you if you refuse.",
+    "verification": "verified",
+    "source": "https://www.dublincity.ie/sites/default/files/2022-09/Intoxicating%20Liqour%20Bye-Laws%202008.pdf"
   },
   "events_by_month": {
     "Jan": [
@@ -692,6 +693,16 @@
       "label": "Time Out: Dublin clubs",
       "url": "https://www.timeout.com/dublin/things-to-do/best-clubs-in-dublin",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "Dublin City Council intoxicating liquor bye-laws 2008 (in force)",
+      "url": "https://www.dublincity.ie/council/governance/bye-laws/dublin-city-council-prohibition-consumption-intoxicating-liqour-roads-and-public-places-bye-laws",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "Dublin City Council intoxicating liquor bye-laws 2008, full text",
+      "url": "https://www.dublincity.ie/sites/default/files/2022-09/Intoxicating%20Liqour%20Bye-Laws%202008.pdf",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

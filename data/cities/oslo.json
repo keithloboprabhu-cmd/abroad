@@ -397,9 +397,10 @@
     "verification": "verified"
   },
   "alcohol_rules": {
-    "drinking_age": "18 (20 for spirits)",
-    "public_drinking": "Drinking in public streets and squares is banned under the city's police regulations and can bring a fine, though a quiet beer in a park is often tolerated in summer. Supermarket beer sales stop at 20:00 on weekdays and 18:00 on Saturdays, none on Sundays; wine and spirits only from Vinmonopolet.",
-    "verification": "knowledge"
+    "drinking_age": "18 (20 for spirits over 22%)",
+    "public_drinking": "Drinking in streets, squares and parks is banned under the national Alcohol Act unless a place is licensed. Shops sell beer (up to 4.7%) until 20:00 at the latest on weekdays and 18:00 on Saturdays, never on Sundays or public holidays; anything stronger is sold only at Vinmonopolet.",
+    "verification": "verified",
+    "source": "https://lovdata.no/dokument/NL/lov/1989-06-02-27"
   },
   "events_by_month": {
     "Feb": [
@@ -624,6 +625,11 @@
       "label": "Kulturhuset i Oslo",
       "url": "https://www.kulturhusetioslo.no/",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Norwegian Alcohol Act (Lovdata)",
+      "url": "https://lovdata.no/dokument/NL/lov/1989-06-02-27",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

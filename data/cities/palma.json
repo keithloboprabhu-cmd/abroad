@@ -329,8 +329,12 @@
   },
   "alcohol_rules": {
     "drinking_age": "18",
-    "public_drinking": "Street drinking is banned in designated tourist zones such as Playa de Palma, with large fines and night limits on takeaway alcohol sales there; elsewhere it can be fined under city bylaws.",
-    "verification": "knowledge"
+    "public_drinking": "Drinking in the street is banned inside Palma's designated tourist zone around Playa de Palma, with fines of EUR 500-1,500; bar terraces and local fiestas are exempt. Party boats may not pick up or drop off passengers there. The rules run until 31 December 2027.",
+    "verification": "verified",
+    "sources": [
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-13580",
+      "https://www.hosteltur.com/133924_baleares-aprueba-una-ley-para-poner-fin-al-turismo-de-borrachera.html"
+    ]
   },
   "events_by_month": {
     "Jan": [
@@ -493,6 +497,16 @@
       "label": "Es Gremi",
       "url": "https://www.esgremi.com/",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Balearic decree-law 2/2024 on responsible tourism (BOE)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-13580",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "Hosteltur: the Balearic decree's zones (Playa de Palma, Magaluf, Sant Antoni)",
+      "url": "https://www.hosteltur.com/133924_baleares-aprueba-una-ley-para-poner-fin-al-turismo-de-borrachera.html",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

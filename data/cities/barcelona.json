@@ -380,8 +380,9 @@
   },
   "alcohol_rules": {
     "drinking_age": "18",
-    "public_drinking": "Drinking in the street is fined; street sellers of cans ('cerveza, beer') are unlicensed.",
-    "verification": "knowledge"
+    "public_drinking": "Drinking in public spaces where it isn't allowed is fined EUR 30-100 under the city's 2026 conduct rules, and the same goes for glass bottles and cans there. If it seriously disturbs the peace the fine is EUR 100-600, and up to EUR 1,500 near children or under night-time rules. Street sellers of cans are unlicensed: selling costs EUR 100-600, and buying from them can cost you up to EUR 600.",
+    "verification": "verified",
+    "source": "https://www.barcelona.cat/endrecembarcelona/en/what-are-we-doing/fines-anti-social-behaviour"
   },
   "events_by_month": {
     "Jan": [
@@ -545,6 +546,11 @@
       "label": "Catalan cannabis clubs",
       "url": "https://www.catalannews.com/society-science/item/cannabis-clubs-in-catalonia-permitted-places-for-an-illegal-drug",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "Barcelona City Council: fines for anti-social behaviour (2026)",
+      "url": "https://www.barcelona.cat/endrecembarcelona/en/what-are-we-doing/fines-anti-social-behaviour",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

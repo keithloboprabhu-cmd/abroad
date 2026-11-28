@@ -348,9 +348,10 @@
     "verification": "verified"
   },
   "alcohol_rules": {
-    "drinking_age": "18 (20 for spirits)",
-    "public_drinking": "Drinking in public places is banned under local police rules and can be fined. Supermarket beer sales end at 20:00 on weekdays and 18:00 on Saturdays; wine and spirits only from Vinmonopolet.",
-    "verification": "knowledge"
+    "drinking_age": "18 (20 for spirits over 22%)",
+    "public_drinking": "Drinking in streets, squares and parks is banned under the national Alcohol Act unless a place is licensed. Shops sell beer (up to 4.7%) until 20:00 at the latest on weekdays and 18:00 on Saturdays, never on Sundays or public holidays; anything stronger is sold only at Vinmonopolet.",
+    "verification": "verified",
+    "source": "https://lovdata.no/dokument/NL/lov/1989-06-02-27"
   },
   "events_by_month": {
     "May": [
@@ -527,6 +528,11 @@
       "label": "Visit Bergen: concert at Det Akademiske Kvarter, November 2026",
       "url": "https://en.visitbergen.com/whats-on/julebord-med-mar-og-sirenene-en-julekonsert-p8702263",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "Norwegian Alcohol Act (Lovdata)",
+      "url": "https://lovdata.no/dokument/NL/lov/1989-06-02-27",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

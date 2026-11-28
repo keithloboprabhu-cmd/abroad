@@ -344,8 +344,12 @@
   },
   "alcohol_rules": {
     "drinking_age": "16 beer/wine, 18 spirits",
-    "public_drinking": "Legal in most places (street beer is a Berlin norm).",
-    "verification": "knowledge"
+    "public_drinking": "Drinking in streets and parks is normal. When Mitte banned it at night in Monbijoupark and James-Simon-Park in 2022, a court suspended the ban, finding that drinking is in principle a normal use of public green space, and the district dropped it.",
+    "verification": "verified",
+    "sources": [
+      "https://www.gesetze-im-internet.de/juschg/__9.html",
+      "https://www.berlin.de/gerichte/verwaltungsgericht/presse/pressemitteilungen/2022/pressemitteilung.1241827.php"
+    ]
   },
   "events_by_month": {
     "Feb": [
@@ -506,6 +510,16 @@
       "label": "Berlin City Tax",
       "url": "https://www.visitberlin.de/en/node/23568",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "German Youth Protection Act, section 9 (age limits for alcohol)",
+      "url": "https://www.gesetze-im-internet.de/juschg/__9.html",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "Berlin Administrative Court: park alcohol ban suspended (2022)",
+      "url": "https://www.berlin.de/gerichte/verwaltungsgericht/presse/pressemitteilungen/2022/pressemitteilung.1241827.php",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

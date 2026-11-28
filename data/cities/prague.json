@@ -349,8 +349,9 @@
   },
   "alcohol_rules": {
     "drinking_age": "18",
-    "public_drinking": "Banned in much of the center (Prague 1) and near schools; fines apply.",
-    "verification": "knowledge"
+    "public_drinking": "A city decree (12/2008) bans drinking at a long list of squares, streets and parks, Wenceslas Square and Náměstí Republiky among them, within 100 m of metro stations and schools, and near tram and bus stops. Restaurant gardens, licensed markets and New Year's Eve celebrations are exempt.",
+    "verification": "verified",
+    "source": "https://sbirkapp.gov.cz/detail/SPPMB2E343ML6DXC/text"
   },
   "events_by_month": {
     "Mar": [
@@ -506,6 +507,11 @@
       "label": "Prague accommodation fee",
       "url": "https://www.expats.cz/czech-news/article/prague-pushes-for-new-airbnb-rules-as-residents-demand-more-control",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "Prague decree 12/2008 banning alcohol in listed public places (Sbírka právních předpisů)",
+      "url": "https://sbirkapp.gov.cz/detail/SPPMB2E343ML6DXC/text",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

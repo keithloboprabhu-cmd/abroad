@@ -382,8 +382,9 @@
   },
   "alcohol_rules": {
     "drinking_age": "18",
-    "public_drinking": "Street drinking (botellón) is banned under Andalusian law and fined, including at the viewpoints.",
-    "verification": "knowledge"
+    "public_drinking": "Andalusia's 'anti-botellón' law bans gathering to drink in the street and other open spaces outside the zones the city allows. It is a minor offence, fined up to EUR 300.",
+    "verification": "verified",
+    "source": "https://www.boe.es/boe/dias/2006/11/30/pdfs/A42133-42136.pdf"
   },
   "events_by_month": {
     "Jan": [
@@ -572,6 +573,11 @@
       "label": "El Español: regional government refuses a tourist tax (18 September 2026)",
       "url": "https://www.elespanol.com/sevilla/20260918/alcalde-sevilla-reune-nuevo-consejero-turismo-pedir-tasa-turistica/1003744388454_0.html",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "Andalusian law 7/2006 on leisure in open spaces (BOE)",
+      "url": "https://www.boe.es/boe/dias/2006/11/30/pdfs/A42133-42136.pdf",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

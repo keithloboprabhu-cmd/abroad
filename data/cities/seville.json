@@ -380,8 +380,9 @@
   },
   "alcohol_rules": {
     "drinking_age": "18",
-    "public_drinking": "Street drinking (botellón) is banned under Andalusian law and fined; drinking on a bar's licensed terrace is fine. Rules are relaxed inside the Feria grounds.",
-    "verification": "knowledge"
+    "public_drinking": "Andalusia's 'anti-botellón' law bans gathering to drink in the street and other open spaces outside the zones the city allows. It is a minor offence, fined up to EUR 300. Drink on a bar terrace instead.",
+    "verification": "verified",
+    "source": "https://www.boe.es/boe/dias/2006/11/30/pdfs/A42133-42136.pdf"
   },
   "events_by_month": {
     "Jan": [
@@ -560,6 +561,11 @@
       "label": "Moncloa.com: Seville tourist tax needs regional approval (August 2026)",
       "url": "https://www.moncloa.com/2026/08/06/tasa-turistica-sevilla-ayuntamiento-patronal-3411627/",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "Andalusian law 7/2006 on leisure in open spaces (BOE)",
+      "url": "https://www.boe.es/boe/dias/2006/11/30/pdfs/A42133-42136.pdf",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

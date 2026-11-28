@@ -55,13 +55,17 @@
     {
       "from_iata": "SCL",
       "mode": "taxi",
-      "route": "Official taxi or shared-van counters inside arrivals, or Uber/Cabify/DiDi",
+      "route": "Prepaid official taxi booth in arrivals, or a ride-hailing app",
       "to": "Any address (Providencia, Lastarria, Bellavista)",
       "minutes": 30,
       "price": null,
       "currency": "CLP",
-      "notes": "Book only at the official counters inside the terminal or through an app; the State Department warns against unauthorized drivers and touts outside airports, which have led to theft. Fixed counter fares were not confirmed.",
-      "verification": "knowledge"
+      "notes": "Pay at one of the official booths right after customs, or book through an app. Ignore anyone offering a ride inside the hall: unlicensed drivers there have inflated fares and posed as official ones. Licensed taxis have orange or yellow plates.",
+      "verification": "verified",
+      "sources": [
+        "https://www.gov.uk/foreign-travel-advice/chile/safety-and-security",
+        "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Chile.html"
+      ]
     }
   ],
   "getting_around": {
@@ -274,7 +278,18 @@
       "why": "Pottery village famous for giant empanadas"
     }
   ],
-  "weekend_trips_from_here": ["cajon-del-maipo", "san-pedro-de-atacama", "pucon", "torres-del-paine", "valparaiso", "mendoza", "buenos-aires", "lima", "cusco", "rio-de-janeiro"],
+  "weekend_trips_from_here": [
+    "cajon-del-maipo",
+    "san-pedro-de-atacama",
+    "pucon",
+    "torres-del-paine",
+    "valparaiso",
+    "mendoza",
+    "buenos-aires",
+    "lima",
+    "cusco",
+    "rio-de-janeiro"
+  ],
   "food_drink": {
     "must_try": [
       "Completo italiano (hot dog with avocado, tomato and mayonnaise)",
@@ -561,6 +576,16 @@
       "label": "El Mostrador: Club de Jazz de Santiago concert series (July 2026)",
       "url": "https://www.elmostrador.cl/cultura/agenda/2026/07/21/ciclo-de-jazz-y-copas-en-sala-scd-egana/",
       "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK travel advice for Chile: safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/chile/safety-and-security",
+      "accessed": "2026-11-28"
+    },
+    {
+      "label": "US State Department: Chile country information",
+      "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Chile.html",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {

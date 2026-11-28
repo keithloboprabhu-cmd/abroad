@@ -422,8 +422,9 @@
   },
   "alcohol_rules": {
     "drinking_age": "18",
-    "public_drinking": "Drinking in the street or parks (botellón) is banned across the Madrid region and fined, reportedly up to EUR 600. Shops cannot sell alcohol at night, and unlicensed street can-sellers are illegal.",
-    "verification": "knowledge"
+    "public_drinking": "Madrid regional law bans selling and drinking alcohol in the street (botellón), except on licensed terraces and during local fiestas, and police fine it. Shops cannot sell alcohol at night: 10pm to 8am unless the city sets other hours. Street can-sellers are breaking the same law.",
+    "verification": "verified",
+    "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-14844"
   },
   "events_by_month": {
     "Jan": [
@@ -630,6 +631,11 @@
       "label": "Travelers Today: Santiago Bernabéu metro station closure",
       "url": "https://www.travelerstoday.com/articles/61195/20261028/bernabeu-metro-station-closed-until-2027-how-reach-stadium-now.htm",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "Madrid regional law 5/2002 on drug dependency, art. 30 (BOE consolidated text)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-14844",
+      "accessed": "2026-11-28"
     }
   ],
   "meta": {
