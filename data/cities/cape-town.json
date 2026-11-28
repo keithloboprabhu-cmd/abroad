@@ -321,11 +321,7 @@
       "why": "Harbour market, seals and the Atlantic coast road"
     }
   ],
-  "weekend_trips_from_here": [
-    "stellenbosch",
-    "johannesburg",
-    "nairobi"
-  ],
+  "weekend_trips_from_here": ["garden-route", "hermanus", "cederberg", "stellenbosch", "johannesburg", "nairobi"],
   "food_drink": {
     "must_try": [
       "Gatsby (a huge sub roll of chips, meat and sauce, made for sharing)",

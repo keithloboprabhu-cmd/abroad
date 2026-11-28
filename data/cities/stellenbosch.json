@@ -263,11 +263,7 @@
       "why": "Helderberg Nature Reserve hikes and Strand beach"
     }
   ],
-  "weekend_trips_from_here": [
-    "cape-town",
-    "johannesburg",
-    "nairobi"
-  ],
+  "weekend_trips_from_here": ["franschhoek", "hermanus", "garden-route", "cape-town", "johannesburg", "nairobi"],
   "food_drink": {
     "must_try": [
       "Wine tasting with a cheese or charcuterie platter",

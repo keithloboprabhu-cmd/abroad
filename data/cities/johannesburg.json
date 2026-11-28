@@ -313,12 +313,7 @@
       "why": "Hiking, hot-air balloon flights and country weekends"
     }
   ],
-  "weekend_trips_from_here": [
-    "cape-town",
-    "stellenbosch",
-    "nairobi",
-    "arusha"
-  ],
+  "weekend_trips_from_here": ["kruger", "drakensberg", "pilanesberg", "victoria-falls", "cape-town", "stellenbosch", "nairobi", "arusha"],
   "food_drink": {
     "must_try": [
       "Shisa nyama (braai meat bought and grilled on the spot), with pap and chakalaka",
