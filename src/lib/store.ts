@@ -114,7 +114,7 @@ interface Actions {
   setTripStatus: (windowId: string, status: TripStatus) => void;
   updateTrip: (
     windowId: string,
-    patch: Partial<Pick<Trip, "estimatedCost" | "lodgingId" | "stops" | "customPlaces" | "arrive" | "leave" | "pace" | "evenings" | "baseId">>,
+    patch: Partial<Pick<Trip, "estimatedCost" | "lodgingId" | "stops" | "customPlaces" | "arrive" | "leave" | "pace" | "evenings" | "baseId" | "dayTrips">>,
   ) => void;
 
   setBudgetTotal: (total: number) => void;

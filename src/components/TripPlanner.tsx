@@ -12,10 +12,11 @@ import { useGuide } from "@/kb/useGuide";
 import { byPriority, isVisit, useCityPlaces } from "@/kb/usePlaces";
 import { addDays, formatWithWeekday } from "@/lib/dates";
 import { formatMinutes, legBetween, normalizeStops } from "@/lib/itinerary";
-import type { City, Place, PlaceCategory, TravelWindow, Trip, TripStop } from "@/lib/model";
+import { itineraryToIcs } from "@/lib/ics";
+import type { City, DayTrip, Place, PlaceCategory, TravelWindow, Trip, TripStop } from "@/lib/model";
 import { describeDay, parseHours } from "@/lib/openingHours";
 import { insertStop, planDays, tidyDay, type Point } from "@/lib/route";
-import { buildSchedule, problemsOf, type Base } from "@/lib/schedule";
+import { buildSchedule, fillGaps, problemsOf, type Base, type ScheduleInput } from "@/lib/schedule";
 import { useSemester } from "@/lib/store";
 import { windowDays } from "@/lib/windows";
 import { HourByHour } from "./HourByHour";
@@ -186,31 +187,63 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
   const transfer = transferRow ? { minutes: transferRow.minutes!, label: `${transferRow.mode[0].toUpperCase()}${transferRow.mode.slice(1)} from ${transferRow.from_iata}: ${transferRow.route}` } : null;
   const nightArea = places.find((p) => p.from === "nightlife_areas") ?? places.find((p) => p.category === "night") ?? null;
 
-  const schedule = useMemo(
-    () =>
-      buildSchedule({
-        start: w.start,
-        days,
-        stops,
-        places,
-        base,
-        arrive: trip.arrive,
-        leave: trip.leave,
-        transfer,
-        pace: trip.pace,
-        evenings: trip.evenings,
-        nightArea,
-      }),
+  const dayTrips = useMemo(() => (trip.dayTrips ?? []).filter((t) => t.day > 1 && t.day < days), [trip.dayTrips, days]);
+  const skipDays = dayTrips.map((t) => t.day);
+  const input: ScheduleInput = useMemo(
+    () => ({
+      start: w.start,
+      days,
+      stops,
+      places,
+      base,
+      arrive: trip.arrive,
+      leave: trip.leave,
+      transfer,
+      pace: trip.pace,
+      evenings: trip.evenings,
+      nightArea,
+      tz: city.tz,
+      dayTrips,
+    }),
     // base and transfer are rebuilt each render from stable inputs.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [w.start, days, stops, places, base.lat, base.lon, base.name, trip.arrive, trip.leave, transfer?.minutes, transfer?.label, trip.pace, trip.evenings, nightArea],
+    [w.start, days, stops, places, base.lat, base.lon, base.name, trip.arrive, trip.leave, transfer?.minutes, transfer?.label, trip.pace, trip.evenings, nightArea, city.tz, dayTrips],
   );
+  const schedule = useMemo(() => buildSchedule(input), [input]);
   const problems = problemsOf(schedule);
+  const dayTripOptions: Omit<DayTrip, "day">[] = (record?.day_trips ?? []).map((t) => ({ name: t.name, minutes: t.minutes, mode: t.mode, why: t.why }));
+  const month = Number(w.start.slice(5, 7));
+  const rainDays = city.rainDays?.[month - 1];
 
   const save = (patch: Parameters<typeof updateTrip>[1]) => updateTrip(w.id, patch);
   const saveStops = (next: TripStop[]) => save({ stops: normalizeStops(next) });
 
-  const add = (place: Place) => saveStops(insertStop(stops, place, byId, days, basePoint));
+  const add = (place: Place) => saveStops(insertStop(stops, place, byId, days, basePoint, skipDays));
+  const addAt = (place: Place, day: number, order: number) => saveStops([...stops.filter((s) => s.placeId !== place.id), { day, order, placeId: place.id }]);
+  const fill = () => saveStops(fillGaps(input));
+  const swap = (stop: TripStop, place: Place) => saveStops(stops.map((s) => (s.placeId === stop.placeId ? { day: s.day, order: s.order, placeId: place.id } : s)));
+  const setDayTrip = (day: number, choice: Omit<DayTrip, "day"> | null) => {
+    const rest = dayTrips.filter((t) => t.day !== day);
+    const next = choice ? [...rest, { ...choice, day }].sort((a, b) => a.day - b.day) : rest;
+    // Stops on the day you leave town move to the day that passes closest.
+    let moved = stops;
+    if (choice) {
+      const skip = next.map((t) => t.day);
+      for (const s of stops.filter((x) => x.day === day)) moved = insertStop(moved, byId.get(s.placeId)!, byId, days, basePoint, skip);
+    }
+    save({ dayTrips: next, stops: normalizeStops(moved) });
+  };
+  const downloadCalendar = () => {
+    const blob = new Blob([itineraryToIcs(schedule, city, trip.id)], { type: "text/calendar;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `abroad-${city.id}-${w.start}.ics`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
   const remove = (placeId: string) => {
     saveStops(stops.filter((s) => s.placeId !== placeId));
     if (byId.get(placeId)?.custom) save({ customPlaces: custom.filter((c) => c.id !== placeId) });
@@ -236,7 +269,7 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
     const picked = stops.map((s) => byId.get(s.placeId)!).filter(Boolean);
     if (picked.length) {
       const fixed = new Map(stops.filter((s) => s.at).map((s) => [s.placeId, s]));
-      let next: TripStop[] = planDays(picked, days, { base: basePoint, start: w.start }).map((s): TripStop => {
+      let next: TripStop[] = planDays(picked, days, { base: basePoint, start: w.start, skipDays }).map((s): TripStop => {
         const f = fixed.get(s.placeId);
         return f ? { ...s, day: f.day, at: f.at, minutes: f.minutes } : { ...s, minutes: stopOf.get(s.placeId)?.minutes };
       });
@@ -244,7 +277,7 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
       saveStops(next);
     } else {
       const pool = places.filter((p) => AUTO_CATEGORIES.includes(p.category)).sort(byPriority);
-      saveStops(planDays(pool, days, { base: basePoint, start: w.start, fitOnly: true }));
+      saveStops(planDays(pool, days, { base: basePoint, start: w.start, fitOnly: true, skipDays }));
     }
     setFocusDay(null);
   };
@@ -267,7 +300,7 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
     };
     const nextById = new Map(byId);
     nextById.set(place.id, place);
-    save({ customPlaces: [...custom, place], stops: normalizeStops(insertStop(stops, place, nextById, days, basePoint)) });
+    save({ customPlaces: [...custom, place], stops: normalizeStops(insertStop(stops, place, nextById, days, basePoint, skipDays)) });
     setDropAt(null);
     setDropping(false);
     setSelected(place.id);
@@ -470,6 +503,13 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
         onRemove={(s) => remove(s.placeId)}
         onSelect={(id) => setSelected(id)}
         hasTransfer={Boolean(transfer)}
+        onAddAt={addAt}
+        onFill={fill}
+        onSwap={swap}
+        onDayTrip={setDayTrip}
+        dayTripOptions={dayTripOptions}
+        onCalendar={downloadCalendar}
+        rainDays={rainDays}
       />
     </section>
   );

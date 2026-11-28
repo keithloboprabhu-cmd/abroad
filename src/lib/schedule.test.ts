@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Place } from "./model";
 import { planDays, shortPath } from "./route";
-import { buildSchedule, problemsOf, type Block } from "./schedule";
+import { buildSchedule, fillGaps, problemsOf, type Block } from "./schedule";
 
 const place = (id: string, lat: number, lon: number, minutes: number, extra: Partial<Place> = {}): Place => ({
   id,
@@ -152,5 +152,75 @@ describe("insertStop", () => {
     const next = insertStop(stops, mercato, all, 2, base);
     expect(next.find((s) => s.placeId === "Mercato Centrale")?.day).toBe(1);
     expect(next.filter((s) => s.day === 1).map((s) => s.order).sort()).toEqual([0, 1, 2]);
+  });
+});
+
+describe("filling the day", () => {
+  const all = [accademia, duomo, uffizi, pitti, michelangelo, mercato, trattoria];
+  // 2026-12-08 is a Tuesday; day 2 is the Wednesday.
+  const input = { start: "2026-12-08", days: 3, places: all, base, tz: "Europe/Rome" };
+
+  it("offers places that fit a long gap, and none you already planned", () => {
+    const [, day2] = buildSchedule({ ...input, stops: [{ day: 2, order: 0, placeId: "Duomo" }] });
+    const gap = day2.blocks.find((b) => b.kind === "free" && b.suggestions);
+    expect(gap?.kind).toBe("free");
+    if (gap?.kind !== "free") return;
+    const offered = gap.suggestions!.map((s) => s.place.id);
+    expect(offered.length).toBeGreaterThan(0);
+    expect(offered).not.toContain("Duomo");
+    expect(offered).not.toContain("Trattoria");
+    // Each fits: there and back inside the gap.
+    for (const s of gap.suggestions!) expect(s.minutes + s.stay).toBeLessThanOrEqual(gap.end - gap.start);
+  });
+
+  it("times a viewpoint for sunset and puts dinner after it", () => {
+    const [, day2] = buildSchedule({ ...input, stops: [{ day: 2, order: 0, placeId: "Duomo" }] });
+    expect(day2.sunset).toBeGreaterThan(16 * 60 + 30);
+    expect(day2.sunset).toBeLessThan(17 * 60);
+    const sunset = day2.blocks.find((b) => b.kind === "sunset");
+    expect(sunset?.kind === "sunset" && sunset.place.id).toBe("Piazzale Michelangelo");
+    const k = kinds(day2.blocks);
+    expect(k.indexOf("sunset")).toBeLessThan(k.lastIndexOf("meal"));
+  });
+
+  it("puts a late summer sunset after dinner", () => {
+    // Sunset in Florence on 21 June is near 20:55.
+    const [, day2] = buildSchedule({ ...input, start: "2027-06-20", stops: [{ day: 2, order: 0, placeId: "Duomo" }] });
+    expect(day2.sunset).toBeGreaterThan(20 * 60 + 40);
+    expect(day2.blocks.some((b) => b.kind === "sunset")).toBe(true);
+  });
+
+  it("fills the gaps until the days are full", () => {
+    const stops = fillGaps({ ...input, stops: [{ day: 2, order: 0, placeId: "Duomo" }] });
+    expect(stops.length).toBeGreaterThan(2);
+    expect(new Set(stops.map((s) => s.placeId)).size).toBe(stops.length);
+    const days = buildSchedule({ ...input, stops });
+    const longGaps = days.flatMap((d) => d.blocks).filter((b) => b.kind === "free" && b.suggestions?.length && b.end - b.start >= 75);
+    expect(longGaps).toHaveLength(0);
+    // Nothing added breaks the plan.
+    expect(problemsOf(days).filter((p) => /Closed|Closes/.test(p.text))).toHaveLength(0);
+  });
+
+  it("offers a museum when an outdoor stop meets rain", () => {
+    const [, day2] = buildSchedule({ ...input, stops: [{ day: 2, order: 0, placeId: "Piazzale Michelangelo" }] });
+    const view = visits(day2.blocks)[0];
+    expect(view.rainSwap?.place.category).toBe("museum");
+  });
+
+  it("spends a day trip out of town and leaves planned stops out with a warning", () => {
+    const trip = { day: 2, name: "Siena", minutes: 75, mode: "Bus", why: "Gothic hill town" };
+    const [, day2] = buildSchedule({ ...input, stops: [{ day: 2, order: 0, placeId: "Duomo" }], dayTrips: [trip] });
+    expect(kinds(day2.blocks).slice(0, 3)).toEqual(["travel", "daytrip", "travel"]);
+    const there = day2.blocks[1];
+    expect(there.end - there.start).toBeGreaterThanOrEqual(240);
+    expect(visits(day2.blocks)).toHaveLength(0);
+    expect(day2.warnings.join(" ")).toMatch(/left out/);
+    expect(day2.blocks.some((b) => b.kind === "meal" && b.meal === "dinner")).toBe(true);
+  });
+
+  it("plans around day-trip days", () => {
+    const stops = planDays([accademia, duomo, uffizi, pitti, mercato], 3, { base, skipDays: [2] });
+    expect(stops.every((s) => s.day !== 2)).toBe(true);
+    expect(stops).toHaveLength(5);
   });
 });

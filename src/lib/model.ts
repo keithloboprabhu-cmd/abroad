@@ -137,6 +137,16 @@ export interface TripStop {
   minutes?: number;
 }
 
+/** A whole day spent out of the city, from the guide's day trips. */
+export interface DayTrip {
+  day: number;
+  name: string;
+  /** One way, door to door, as the guide gives it. */
+  minutes: number;
+  mode: string;
+  why?: string;
+}
+
 /** How full the days are: start time, time on site and when sightseeing stops. */
 export type Pace = "relaxed" | "balanced" | "packed";
 
@@ -162,6 +172,8 @@ export interface Trip {
   pace?: Pace;
   /** Plan an evening out after dinner. */
   evenings?: boolean;
+  /** Days spent on a day trip out of the city. */
+  dayTrips?: DayTrip[];
 }
 
 /** A cached fare: the cheapest round trip seen for these dates. */

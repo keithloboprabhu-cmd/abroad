@@ -3,14 +3,16 @@
 /**
  * The trip as a timetable: every hour from landing to take-off. Visits can
  * be moved, given a booked time or dropped; meals, walks and free time fill
- * in around them. All days at once doubles as the printable itinerary.
+ * in around them. Free time offers places that fit it, a viewpoint is timed
+ * for sunset, outdoor stops carry a rain swap, and a day can become a day
+ * trip. All days at once doubles as the printable itinerary.
  */
 import { useState } from "react";
 import { addDays, formatWithWeekday } from "@/lib/dates";
 import { formatMinutes } from "@/lib/itinerary";
-import type { City, Pace, Trip, TripStop } from "@/lib/model";
+import type { City, DayTrip, Pace, Place, Trip, TripStop } from "@/lib/model";
 import { hhmm } from "@/lib/openingHours";
-import { PACES, type Block, type DaySchedule } from "@/lib/schedule";
+import { PACES, type Block, type DaySchedule, type Suggestion } from "@/lib/schedule";
 import { Glyph, dayAccent } from "./map/glyphs";
 
 interface Props {
@@ -28,7 +30,19 @@ interface Props {
   onRemove: (stop: TripStop) => void;
   onSelect: (placeId: string) => void;
   hasTransfer: boolean;
+  onAddAt: (place: Place, day: number, order: number) => void;
+  onFill: () => void;
+  onSwap: (stop: TripStop, place: Place) => void;
+  onDayTrip: (day: number, choice: Omit<DayTrip, "day"> | null) => void;
+  dayTripOptions: Omit<DayTrip, "day">[];
+  onCalendar: () => void;
+  /** Average rainy days in the trip's month. */
+  rainDays?: number;
 }
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const away = (s: Suggestion) => `${formatMinutes(s.minutes)} ${s.mode === "walk" ? "walk" : "by transit"}`;
+const fillable = (schedule: DaySchedule[]) => schedule.some((d) => d.blocks.some((b) => b.kind === "free" && b.suggestions?.length && b.end - b.start >= 75));
 
 const Icon = ({ d }: { d: string }) => (
   <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
@@ -60,6 +74,14 @@ function VisitRow({ block, props, count }: { block: Extract<Block, { kind: "visi
         {block.note && (
           <p className="hbh-note" role={block.problem && block.problem !== "wait" ? "note" : undefined}>
             {block.note}
+          </p>
+        )}
+        {block.rainSwap && (
+          <p className="hbh-rain">
+            If it rains: {block.rainSwap.place.name}, {away(block.rainSwap)} away.{" "}
+            <button type="button" className="text-link" onClick={() => props.onSwap(stop, block.rainSwap!.place)} aria-label={`Swap ${place.name} for ${block.rainSwap.place.name}`}>
+              Swap
+            </button>
           </p>
         )}
         <div className="hbh-tools">
@@ -115,7 +137,7 @@ function VisitRow({ block, props, count }: { block: Extract<Block, { kind: "visi
   );
 }
 
-function Row({ block, props, count }: { block: Block; props: Props; count: number }) {
+function Row({ block, props, count, day }: { block: Block; props: Props; count: number; day: number }) {
   const time = <time className="hbh-time mono">{hhmm(block.start)}</time>;
   switch (block.kind) {
     case "visit":
@@ -147,6 +169,36 @@ function Row({ block, props, count }: { block: Block; props: Props; count: numbe
         </li>
       );
     case "free":
+      return (
+        <li className="hbh-row" data-kind="free">
+          {time}
+          <div className="hbh-free">
+            <p>
+              {block.label}
+              <span className="hbh-dur">{formatMinutes(block.end - block.start)}</span>
+            </p>
+            {block.suggestions && (
+              <ul className="hbh-suggest" aria-label={`Places that fit this time`}>
+                {block.suggestions.map((sg) => (
+                  <li key={sg.place.id}>
+                    <button type="button" className="hbh-fit" onClick={() => props.onAddAt(sg.place, day, block.order ?? 999)} aria-label={`Add ${sg.place.name} to day ${day}`}>
+                      <span className="hbh-fit-plus" aria-hidden="true">
+                        <Icon d="M8 3v10M3 8h10" />
+                      </span>
+                      <span className="hbh-fit-text">
+                        <strong>{sg.place.name}</strong>
+                        <span>
+                          {away(sg)}, then {formatMinutes(sg.stay)}
+                        </span>
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </li>
+      );
     case "wait":
       return (
         <li className="hbh-row" data-kind="free">
@@ -155,6 +207,30 @@ function Row({ block, props, count }: { block: Block; props: Props; count: numbe
             {block.label}
             <span className="hbh-dur">{formatMinutes(block.end - block.start)}</span>
           </p>
+        </li>
+      );
+    case "sunset":
+      return (
+        <li className="hbh-row" data-kind="sunset">
+          {time}
+          <p>
+            <Glyph category="view" size={14} /> Sunset at {hhmm(block.at)} from{" "}
+            <button type="button" className="text-link" onClick={() => props.onSelect(block.place.id)}>
+              {block.place.name}
+            </button>
+          </p>
+        </li>
+      );
+    case "daytrip":
+      return (
+        <li className="hbh-row" data-kind="daytrip">
+          {time}
+          <div className="hbh-daytrip">
+            <h4>Day in {block.trip.name}</h4>
+            <p>
+              {block.trip.why ? `${block.trip.why}. ` : ""}About {formatMinutes(block.end - block.start)} there with lunch; head back at {hhmm(block.end)}.
+            </p>
+          </div>
         </li>
       );
     case "evening":
@@ -196,16 +272,33 @@ function Day({ day, props }: { day: DaySchedule; props: Props }) {
         <i aria-hidden="true" />
         Day {day.day} <span>{formatWithWeekday(day.date)}</span>
         {day.walkKm > 0 && <span className="hbh-walk mono">{day.walkKm.toFixed(1)} km on foot</span>}
+        {day.sunset !== null && <span className="hbh-walk mono">Sunset {hhmm(day.sunset)}</span>}
       </h4>
+      {props.dayTripOptions.length > 0 && day.day !== 1 && day.day !== props.days && (
+        <label className="hbh-daytrip-pick">
+          <span>Spend the day</span>
+          <select
+            value={day.dayTrip?.name ?? ""}
+            onChange={(e) => props.onDayTrip(day.day, props.dayTripOptions.find((t) => t.name === e.target.value) ?? null)}
+          >
+            <option value="">In {props.city.name}</option>
+            {props.dayTripOptions.map((t) => (
+              <option key={t.name} value={t.name}>
+                Day trip to {t.name}, {formatMinutes(t.minutes)} each way
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
       {day.warnings.map((wn) => (
         <p key={wn} className="flag">
           {wn}
         </p>
       ))}
-      {count === 0 && day.day !== 1 && day.day !== props.days && <p className="day-free">Nothing planned yet. Add places from the map, or keep it free.</p>}
+      {count === 0 && !day.dayTrip && day.day !== 1 && day.day !== props.days && <p className="day-free">Nothing planned yet. Add places from the map, take a suggestion below, or keep it free.</p>}
       <ol className="hbh-list">
         {day.blocks.map((b, i) => (
-          <Row key={`${b.kind}-${i}-${b.start}`} block={b} props={props} count={count} />
+          <Row key={`${b.kind}-${i}-${b.start}`} block={b} props={props} count={count} day={day.day} />
         ))}
       </ol>
     </section>
@@ -223,9 +316,17 @@ export function HourByHour(props: Props) {
         <h3 id="hbh-title" className="guide-sub">
           Hour by hour
         </h3>
-        <button type="button" className="btn btn-quiet btn-small hbh-print" onClick={() => (onFocusDay(null), setTimeout(() => window.print(), 50))}>
-          Print or save as PDF
-        </button>
+        <div className="hbh-actions">
+          <button type="button" className="btn btn-primary btn-small" onClick={props.onFill} disabled={!fillable(schedule)} title="Adds the best-fitting place to each long gap">
+            Fill free time
+          </button>
+          <button type="button" className="btn btn-quiet btn-small" onClick={props.onCalendar}>
+            Add to calendar
+          </button>
+          <button type="button" className="btn btn-quiet btn-small hbh-print" onClick={() => (onFocusDay(null), setTimeout(() => window.print(), 50))}>
+            Print or save as PDF
+          </button>
+        </div>
       </div>
 
       <div className="hbh-settings">
@@ -258,6 +359,12 @@ export function HourByHour(props: Props) {
         {PACES[pace].note}.{" "}
         {props.hasTransfer ? `Airport times use the usual way into ${city.name}; ` : ""}
         walks and rides are estimates from distance, not live directions. Opening hours come from OpenStreetMap where it has them.
+        {props.rainDays != null && (
+          <>
+            {" "}
+            In {MONTHS[Number(schedule[0]?.date.slice(5, 7)) - 1]} it rains on about {Math.round(props.rainDays)} days in {city.name}; outdoor stops show an indoor swap.
+          </>
+        )}
       </p>
 
       {problems.length > 0 && (
@@ -286,7 +393,7 @@ export function HourByHour(props: Props) {
           {schedule.map((d) => (
             <button key={d.day} type="button" role="radio" className="chip plan-daychip" data-accent={dayAccent(d.day)} aria-checked={focusDay === d.day} onClick={() => onFocusDay(d.day)}>
               <i aria-hidden="true" />
-              Day {d.day} <span className="hbh-chipdate">{formatWithWeekday(addDays(schedule[0].date, d.day - 1)).split(",")[0]}</span>
+              Day {d.day} <span className="hbh-chipdate">{formatWithWeekday(addDays(schedule[0].date, d.day - 1)).split(" ")[0]}</span>
             </button>
           ))}
         </div>

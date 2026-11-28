@@ -144,6 +144,13 @@ test("one trip can be planned end to end", async ({ page }) => {
   await plan.getByRole("button", { name: "Remove Colosseum from the trip" }).click();
   await expect(plan.getByRole("button", { name: "Add Colosseum to the trip" })).toBeVisible();
   await plan.getByRole("button", { name: "Add Colosseum to the trip" }).click();
+  await expect(hours.getByText(/^Sunset \d\d:\d\d$/).first()).toBeVisible();
+  await expect(hours.getByRole("button", { name: "Fill free time" })).toBeVisible();
+  // A middle day can go to one of the guide's day trips.
+  await hours.getByLabel("Spend the day").first().selectOption({ label: "Day trip to Pompeii, 2 h 30 min each way" });
+  await expect(hours.getByRole("heading", { name: "Day in Pompeii" })).toBeVisible();
+  await hours.getByLabel("Spend the day").first().selectOption({ label: "In Rome" });
+  await expect(hours.getByRole("heading", { name: "Day in Pompeii" })).toHaveCount(0);
 
   // The budget check, then book it.
   await expect(cost.getByText(/safe spend of \$[\d,]+ per weekend/)).toBeVisible();

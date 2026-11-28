@@ -85,9 +85,10 @@ export function runMinutes(run: Place[], from: Point | null): number {
  * Splits an ordered path into `days` contiguous runs so the fullest day,
  * measured against what that day can hold, is as light as possible.
  */
-function balancedSplit(path: Place[], days: number, base: Point | null): Place[][] {
+function balancedSplit(path: Place[], dayNumbers: number[], totalDays: number, base: Point | null): Place[][] {
   const n = path.length;
-  const cap = (d: number) => dayCapacity(d, days);
+  const days = dayNumbers.length;
+  const cap = (d: number) => dayCapacity(dayNumbers[d - 1], totalDays);
   // best[d][i]: the lowest worst-load using days 1..d for the first i places.
   const best: number[][] = Array.from({ length: days + 1 }, () => Array(n + 1).fill(Infinity));
   const cut: number[][] = Array.from({ length: days + 1 }, () => Array(n + 1).fill(0));
@@ -127,6 +128,8 @@ export interface PlanOptions {
    * yourself are never dropped.
    */
   fitOnly?: boolean;
+  /** Days taken by something else (a day trip): nothing is planned on them. */
+  skipDays?: number[];
 }
 
 /** Rough travel allowance per stop when choosing what fits, before the route is known. */
@@ -140,8 +143,11 @@ const TRAVEL_ALLOWANCE = 15;
 export function planDays(places: Place[], days: number, options: PlanOptions = {}): TripStop[] {
   if (places.length === 0 || days < 1) return [];
   const base = options.base ?? null;
+  const skip = new Set(options.skipDays ?? []);
+  let free = Array.from({ length: days }, (_, i) => i + 1).filter((d) => !skip.has(d));
+  if (free.length === 0) free = [1];
   if (options.fitOnly) {
-    let room = Array.from({ length: days }, (_, i) => dayCapacity(i + 1, days)).reduce((a, b) => a + b, 0);
+    let room = free.map((d) => dayCapacity(d, days)).reduce((a, b) => a + b, 0);
     const kept: Place[] = [];
     for (const p of places) {
       const need = p.minutes + TRAVEL_ALLOWANCE;
@@ -153,19 +159,19 @@ export function planDays(places: Place[], days: number, options: PlanOptions = {
     places = kept;
   }
   const path = shortPath(places, base, Boolean(base));
-  const runs = balancedSplit(path, days, base);
+  const runs = balancedSplit(path, free, days, base);
 
   if (options.start) {
     const hoursOf = new Map(places.map((p) => [p.id, parseHours(p.hours)]));
     const closedOnDay = (p: Place, day: number) => {
       const h = hoursOf.get(p.id);
-      return h ? closedOn(h, addDays(options.start!, day - 1)) : false;
+      return h ? closedOn(h, addDays(options.start!, free[day - 1] - 1)) : false;
     };
     for (let d = 0; d < runs.length; d++) {
       for (const p of [...runs[d]]) {
         if (!closedOnDay(p, d + 1)) continue;
         const target = runs
-          .map((run, k) => ({ k, load: runMinutes(run, base) / dayCapacity(k + 1, days) }))
+          .map((run, k) => ({ k, load: runMinutes(run, base) / dayCapacity(free[k], days) }))
           .filter(({ k }) => k !== d && !closedOnDay(p, k + 1))
           .sort((a, b) => a.load - b.load)[0];
         if (!target) continue;
@@ -175,7 +181,7 @@ export function planDays(places: Place[], days: number, options: PlanOptions = {
     }
   }
 
-  return runs.flatMap((run, d) => shortPath(run, base, Boolean(base)).map((p, order) => ({ day: d + 1, order, placeId: p.id })));
+  return runs.flatMap((run, d) => shortPath(run, base, Boolean(base)).map((p, order) => ({ day: free[d], order, placeId: p.id })));
 }
 
 /** Re-orders one day's stops into the shortest loop from the base, keeping the day. */
@@ -195,12 +201,13 @@ export function tidyDay(stops: TripStop[], day: number, places: Map<string, Plac
  * passes closest, weighed against how full that day already is, then
  * re-orders that day. Returns the new stops.
  */
-export function insertStop(stops: TripStop[], place: Place, places: Map<string, Place>, days: number, base: Point | null): TripStop[] {
+export function insertStop(stops: TripStop[], place: Place, places: Map<string, Place>, days: number, base: Point | null, skipDays: number[] = []): TripStop[] {
   const all = new Map(places);
   all.set(place.id, place);
   let bestDay = 1;
   let bestCost = Infinity;
   for (let day = 1; day <= days; day++) {
+    if (skipDays.includes(day) && skipDays.length < days) continue;
     const run = stops
       .filter((s) => s.day === day && all.has(s.placeId))
       .sort((a, b) => a.order - b.order)

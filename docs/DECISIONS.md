@@ -5,6 +5,38 @@ picking this up would otherwise have to rediscover. Newest first.
 
 ## City maps and hour-by-hour itineraries
 
+**2026-11-28 · Filling the itinerary: what is suggested, and when.**
+Free time of an hour or more lists up to three of the guide's places that fit
+it: within 35 minutes, open then (by OpenStreetMap hours), there and back
+before the next fixed point, with parks and views only before dark. Top
+attractions and hidden gems rank ahead of closer but lesser places. "Fill free
+time" adds the best fit to each gap of 75 minutes or more, one at a time,
+re-planning after each. Nothing is added without that click.
+
+**2026-11-28 · Sunsets are computed on the device.**
+The sunrise equation, from the city's coordinates and time zone, good to a few
+minutes. A viewpoint within half an hour is timed for sunset: before dinner
+when the sun sets by 21:15 (dinner moves later if needed), after dinner when
+later. No sunset data is fetched.
+
+**2026-11-28 · Rain and day trips use what the guide already has.**
+Rain: the month's average rainy days from the climate data, and for each park
+or viewpoint the nearest open museum not on the plan, offered as a swap.
+Day trips: the guide's own list with its one-way times; 20 minutes are added
+each way for getting to the station, at least 4 hours are spent there, and
+the day ends with dinner back in the city. Stops on that day move to the
+day that passes closest.
+
+**2026-11-28 · Calendar export writes UTC times.**
+The .ics file gives every event in UTC, converted with the city's zone on the
+device, so calendars place them right without a time-zone table, across
+daylight-saving changes too.
+
+**2026-11-28 · Trips with more than one city are not built yet.**
+A trip is one city by design: fares, the cost estimate, the semester
+optimizer and the wishlist all key on it. A second city per trip touches all
+of them, so it is left for its own change. Day trips cover nearby towns.
+
 **2026-11-27 · Map tiles load straight from OpenFreeMap, not through Supabase.**
 The architecture rule says the client never calls outside APIs. Map tiles are
 treated as a public static asset, like a font: no key, no user data in the
