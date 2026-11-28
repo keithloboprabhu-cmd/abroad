@@ -1,0 +1,557 @@
+{
+  "id": "arusha",
+  "name": "Arusha",
+  "country_code": "TZ",
+  "region": "East Africa",
+  "lat": -3.3869,
+  "lng": 36.683,
+  "timezone": "Africa/Dar_es_Salaam",
+  "currency": "TZS",
+  "languages": [
+    "Kiswahili",
+    "English"
+  ],
+  "tagline": "Safari capital under Mount Meru: the launch pad for the Serengeti, Ngorongoro and Kilimanjaro.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Nelson Mandela African Institution of Science and Technology",
+      "Tumaini University Makumira",
+      "SIT Tanzania and conservation field programs (e.g. School for Field Studies)"
+    ],
+    "note": "Arusha hosts US programs in wildlife ecology, conservation and Swahili, often with homestays and field camps. The East African Community headquarters is here."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "JRO",
+        "name": "Kilimanjaro International",
+        "km_to_center": 50
+      },
+      {
+        "iata": "ARK",
+        "name": "Arusha Airport (domestic and safari flights)",
+        "km_to_center": 8
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "Buses to Dar es Salaam, Moshi and Dodoma leave from the main bus stand near the central market; daily shuttle buses (Riverside, Impala and others) run to Nairobi via the Namanga border in about 5-6 hours. Travel by day only."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "JRO",
+      "mode": "shared shuttle",
+      "route": "Airport shuttle bus to Arusha, stopping in town",
+      "to": "Arusha town centre",
+      "minutes": 90,
+      "price": 10000,
+      "currency": "TZS",
+      "notes": "The cheapest option. A 2026 transport guide reports a KADCO-published fare of TZS 10,000; another guide describes informal shared buses at about USD 4 that leave when full. You still need a ride from the drop-off point to your accommodation.",
+      "verification": "estimate",
+      "sources": [
+        "https://wearetanzania.nuxt.dev/transport/kilimanjaro-airport-taxi-prices-2026",
+        "https://altezzatravel.com/articles/kilimanjaro-airport-to-arusha"
+      ]
+    },
+    {
+      "from_iata": "JRO",
+      "mode": "taxi",
+      "route": "Accredited airport taxis outside arrivals",
+      "to": "Arusha hotels",
+      "minutes": 70,
+      "price": null,
+      "currency": "TZS",
+      "notes": "Taxis are not metered and fares are usually quoted in US dollars: about USD 50 according to a 2026 guide, with other guides quoting USD 55-75 when negotiated on arrival. Agree the price and currency before leaving. App rides (Bolt, inDrive) are not reliable at the airport.",
+      "verification": "estimate",
+      "source": "https://altezzatravel.com/articles/kilimanjaro-airport-to-arusha"
+    },
+    {
+      "from_iata": "JRO",
+      "mode": "pre-booked transfer",
+      "route": "Hotel, program or safari-operator pickup",
+      "to": "Your accommodation",
+      "minutes": 70,
+      "price": null,
+      "currency": "TZS",
+      "notes": "Most safari and Kilimanjaro packages and study programs include airport pickup; recommended for night arrivals, since driving after dark is risky.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "ARK",
+      "mode": "taxi or ride-hail",
+      "route": "Taxi rank or Bolt/inDrive from Arusha Airport",
+      "to": "Arusha town centre",
+      "minutes": 20,
+      "price": null,
+      "currency": "TZS",
+      "notes": "Short ride from the domestic airport used by safari flights to the Serengeti and Zanzibar; fares not confirmed.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Arusha is compact enough to walk in the centre by day. Dala dalas (minibuses) run fixed routes with fares set by the transport regulator LATRA; bajajis (tuk-tuks) and boda bodas (motorbike taxis) fill the gaps, and Bolt and inDrive operate in town. The State Department advises using taxis or reputable drivers rather than dala dalas, bajajis or bodas.",
+    "tickets": [
+      {
+        "name": "Dala dala minimum fare (up to 10 km)",
+        "price": 700,
+        "currency": "TZS",
+        "notes": "National LATRA commuter-bus structure gazetted on 17 April 2026, taking effect about 1 May 2026 (up from TZS 600); students in uniform pay a flat TZS 200. Pay the conductor in cash.",
+        "verification": "verified",
+        "source": "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-announces-new-fares-after-fuel-prices-increase-5428338"
+      }
+    ],
+    "passes": [
+      "No passes; carry small shilling notes.",
+      "Safari vehicles with driver-guides are how you reach the parks; there is no public transport into them."
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Bolt",
+      "inDrive",
+      "M-Pesa",
+      "Google Maps",
+      "TANAPA Go (park permits)"
+    ],
+    "rideshare": [
+      "Bolt",
+      "inDrive"
+    ],
+    "bikes_scooters": "No bike or scooter share. Boda bodas are everywhere but crashes are frequent; the State Department advises against them.",
+    "night_transport": "Do not walk after dark; use Bolt, inDrive or a taxi your guesthouse calls. Home invasions and muggings have been reported in Arusha."
+  },
+  "neighborhoods": [
+    {
+      "name": "Town centre (Clock Tower / Boma Road)",
+      "vibe": "Banks, safari offices, the old German boma, cafes and the central market",
+      "stay_here_if": "You want to walk to operators and restaurants by day"
+    },
+    {
+      "name": "Njiro",
+      "vibe": "Residential suburb with guesthouses, budget lodges and some bars",
+      "stay_here_if": "You want quieter, cheaper lodging"
+    },
+    {
+      "name": "Kijenge / Sekei",
+      "vibe": "Leafy area near the centre with hotels and restaurants",
+      "stay_here_if": "You want calm but central"
+    },
+    {
+      "name": "Usa River / Tengeru",
+      "vibe": "Green coffee-farm lodges on the road to Kilimanjaro, near Arusha National Park",
+      "stay_here_if": "You want lodge style and an early start to the parks"
+    },
+    {
+      "name": "Ngaramtoni / Mount Meru foothills",
+      "vibe": "Cooler hill villages and campsites north-west of town",
+      "stay_here_if": "You're hiking or on a homestay program"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Arusha National Park",
+      "category": "outdoors",
+      "why": "Giraffes, colobus monkeys and flamingos at Momella Lakes, canoe trips and walking safaris under Mount Meru, 40 minutes from town",
+      "price_note": "Non-resident adults about USD 59 per 24 hours including VAT, per a 2026 operator rate sheet; parks are paid by card or online, not cash",
+      "booking": "recommended",
+      "student_tip": "Cheapest real safari from Arusha: a day trip with a shared vehicle",
+      "verification": "estimate",
+      "source": "https://www.jaynevytours.com/tanzania-safari-park-fees.html"
+    },
+    {
+      "name": "Ngorongoro Crater",
+      "category": "outdoors",
+      "why": "A collapsed volcano packed with lions, rhinos and wildebeest; one of the best game drives in Africa",
+      "price_note": "Conservation fee about USD 70.80 per non-resident adult per 24 hours plus a crater service fee of about USD 295 per vehicle per descent (2026 operator figures)",
+      "booking": "required",
+      "student_tip": "Split the vehicle fee: join a group safari",
+      "verification": "estimate",
+      "source": "https://www.jaynevytours.com/tanzania-safari-park-fees.html"
+    },
+    {
+      "name": "Serengeti National Park",
+      "category": "outdoors",
+      "why": "Endless plains and the Great Migration; calving in the south about January-February, river crossings in the north about July-October",
+      "price_note": "About USD 82.60 per non-resident adult per 24 hours, plus concession fees for nights inside the park (2026 operator figures)",
+      "booking": "required",
+      "verification": "estimate",
+      "source": "https://www.jaynevytours.com/tanzania-safari-park-fees.html"
+    },
+    {
+      "name": "Tarangire National Park",
+      "category": "outdoors",
+      "why": "Huge elephant herds and baobabs, best in the dry season (about Jun-Oct), two hours away",
+      "price_note": "About USD 59 per non-resident adult per 24 hours (2026 operator figures)",
+      "booking": "recommended",
+      "verification": "estimate",
+      "source": "https://www.jaynevytours.com/tanzania-safari-park-fees.html"
+    },
+    {
+      "name": "Mount Kilimanjaro",
+      "category": "experience",
+      "why": "Africa's highest peak (5,895 m), a non-technical trek from Moshi, about 1.5 hours east",
+      "price_note": "Climbs must be with a licensed operator and registered guides; park fees make up a large share of the cost, which runs to thousands of US dollars",
+      "booking": "required",
+      "student_tip": "Choose a 7- or 8-day route (Lemosho, Machame) for better acclimatisation and summit odds; check porter welfare (KPAP partner operators)"
+    },
+    {
+      "name": "Arusha Declaration Museum and Natural History Museum",
+      "category": "museum",
+      "why": "Tanzania's post-independence history and human-origins displays in the old German boma",
+      "price_note": "Small entrance fees",
+      "booking": "none"
+    },
+    {
+      "name": "Central Market and Maasai Market",
+      "category": "food",
+      "why": "Produce, spices, kangas and Maasai crafts",
+      "price_note": "Free entry; bargain",
+      "booking": "none"
+    },
+    {
+      "name": "Cultural Heritage Centre",
+      "category": "culture",
+      "why": "Large gallery of East African art and crafts on the Dodoma road",
+      "price_note": "Free to browse; high prices in the shop",
+      "booking": "none"
+    },
+    {
+      "name": "Materuni waterfalls and coffee farm (near Moshi)",
+      "category": "outdoors",
+      "why": "Chagga village coffee tour and a tall waterfall on Kilimanjaro's slopes",
+      "price_note": "Local guide and village fees; book through a guesthouse",
+      "booking": "recommended"
+    },
+    {
+      "name": "Kikuletwa (Chemka) hot springs",
+      "category": "outdoors",
+      "why": "Clear, warm spring pool under fig trees, between Arusha and Moshi",
+      "price_note": "Entry fee at the gate",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walking the town centre, clock tower and Boma Road by day",
+    "Central market for cheap fruit and street food",
+    "Sunday afternoon at Lake Duluti (small walking fee)",
+    "Coffee at local cafes for a fraction of lodge prices",
+    "Swahili lessons and cultural exchanges offered by local NGOs"
+  ],
+  "student_discounts": [
+    "Student and youth park rates generally apply only to Tanzanian or East African residents; programs at local institutions may arrange resident rates",
+    "Students in uniform (local schools) pay a flat TZS 200 on dala dalas; international students should not expect this",
+    "Group safaris: joining other travellers splits the per-vehicle costs, the biggest saving available"
+  ],
+  "hidden_gems": [
+    "Lake Duluti canoeing and forest walk",
+    "Mount Meru (4,566 m) three- or four-day climb, quieter and cheaper than Kilimanjaro, good acclimatisation",
+    "Mto wa Mbu village tours and red bananas on the way to Manyara",
+    "Lake Natron's flamingos and Ol Doinyo Lengai volcano (long, rough drive)",
+    "Ng'iresi or Mulala cultural tourism villages on Meru's slopes"
+  ],
+  "day_trips": [
+    {
+      "name": "Arusha National Park",
+      "minutes": 40,
+      "mode": "safari vehicle",
+      "why": "Giraffes, canoeing and walking safaris"
+    },
+    {
+      "name": "Tarangire National Park",
+      "minutes": 120,
+      "mode": "safari vehicle",
+      "why": "Elephants and baobabs"
+    },
+    {
+      "name": "Lake Manyara National Park",
+      "minutes": 120,
+      "mode": "safari vehicle",
+      "why": "Lakeside forest, baboons and flamingos"
+    },
+    {
+      "name": "Ngorongoro Crater",
+      "minutes": 210,
+      "mode": "safari vehicle via Karatu",
+      "why": "Crater game drive; better with a night in Karatu"
+    },
+    {
+      "name": "Moshi and Materuni waterfalls",
+      "minutes": 90,
+      "mode": "bus or car east",
+      "why": "Kilimanjaro views, coffee tours and waterfalls"
+    },
+    {
+      "name": "Kikuletwa (Chemka) hot springs",
+      "minutes": 90,
+      "mode": "car",
+      "why": "Swim in a warm spring"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "nairobi",
+    "cape-town",
+    "johannesburg"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Nyama choma (grilled meat) with ndizi (plantain)",
+      "Chipsi mayai (chips omelette)",
+      "Ugali with mchicha (greens) and beans",
+      "Mishkaki (skewers) at night",
+      "Pilau and coconut rice",
+      "Mbege (Chagga banana beer) and Kilimanjaro or Safari lager",
+      "Northern Tanzanian coffee"
+    ],
+    "cheap_eats": [
+      "Local 'hotelis' (canteens) for rice, beans and stew at lunch",
+      "Mishkaki and chipsi mayai stalls in the evening",
+      "Central market fruit stalls"
+    ],
+    "coffee": [
+      "Local roasters and cafes around the clock tower and Njiro",
+      "Coffee farm tours near Moshi and Usa River"
+    ],
+    "markets": [
+      "Central Market",
+      "Kilombero Market",
+      "Maasai Market (curios)"
+    ],
+    "typical_prices": {
+      "coffee": 4000,
+      "beer": 4000,
+      "cheap_meal": 7000,
+      "sit_down_meal": 30000,
+      "currency": "TZS",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Town centre and Boma Road",
+        "vibe": "Bars and restaurants with live music on some nights, busy with safari crews and travellers"
+      },
+      {
+        "name": "Njiro and Kijenge",
+        "vibe": "Local bars, nyama choma joints and lounges, more Tanzanian crowd"
+      }
+    ],
+    "venues": [],
+    "venues_note": "No venue could be confirmed open from recent sources in this research, so none are listed; check with your guesthouse and verify any venue before display.",
+    "typical_hours": "Bars get busy from about 8pm; weekend clubs run past midnight. Most safari travellers sleep early before 6am departures.",
+    "dress_code_note": "Casual; dress a little more modestly than at the beach.",
+    "student_nights": "No student nights; Thursday and weekend live-music nights at garden bars are the social events."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified",
+    "source": "https://cadataapi.state.gov/api/CountryTravelInformation"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not illegal everywhere but frowned upon in the street; drink in bars, restaurants and lodges. Drinking and driving is common locally but dangerous and illegal.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Wildebeest calving season begins in the southern Serengeti and Ngorongoro area (about Jan-Feb)"
+    ],
+    "Feb": [
+      "Kilimanjaro Marathon in Moshi (late Feb or early Mar; check dates)"
+    ],
+    "Jun": [
+      "Karibu-KiliFair tourism expo in Arusha (usually early June)"
+    ],
+    "Jul": [
+      "Saba Saba (7 July) public holiday; Great Migration river crossings in the northern Serengeti (about Jul-Oct)"
+    ],
+    "Aug": [
+      "Nane Nane farmers' show, 8 August, at Arusha's Themi grounds"
+    ],
+    "Dec": [
+      "Independence Day, 9 December; Christmas peak safari season"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Jan",
+      "Feb"
+    ],
+    "shoulder": [
+      "Oct",
+      "Nov",
+      "Dec",
+      "Mar"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Apr-May",
+        "why": "Long rains: muddy roads, some lodges close, Kilimanjaro routes wet and cold (but lowest prices)"
+      },
+      {
+        "month": "Jul-Aug",
+        "why": "Peak safari season: highest lodge prices and crowded crater"
+      }
+    ],
+    "weather_summary": "At about 1,400 m Arusha is mild: warm days (about 20-28°C) and cool nights, cold in June-August (bring a fleece). Long rains about March-May, short rains about November. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      25000,
+      50000
+    ],
+    "budget_hotel": [
+      70000,
+      150000
+    ],
+    "mid_hotel": [
+      150000,
+      350000
+    ],
+    "daily_budget": 100000,
+    "currency": "TZS",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "USD 1.50 per person per night (the national Tourism Development Levy, which hotels collect for the Tanzania Revenue Authority; mainland lodges may combine it with village fees).",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Tanzania is State Department Level 2. Arusha is busy and generally friendly by day, but pickpockets and bag snatchers target foreigners, and violent home invasions have been reported. Touts selling safaris and climbs are relentless near the clock tower.",
+    "pickpocket_hotspots": [
+      "Central market and bus stand",
+      "Clock tower and Boma Road",
+      "Dala dala stops"
+    ],
+    "scams": [
+      "Unlicensed 'flycatcher' touts selling cheap safaris or Kilimanjaro climbs; use operators licensed by the Tanzania Tourist Board and members of TATO",
+      "Fake e-visa sites charging extra; use visa.immigration.go.tz",
+      "Taxi fare switching between shillings and dollars at the end of the ride",
+      "Fake charity and school 'donations' and offers to visit 'Maasai villages' with surprise fees"
+    ],
+    "areas_caution_night": [
+      "Town centre streets after dark",
+      "Unlit roads in Njiro and the outskirts"
+    ],
+    "emergency": "112 (also 111); response can be slow",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://cadataapi.state.gov/api/TravelAdvisories"
+    ]
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Shillings in cash for daily spending; mobile money widely used; safaris, parks and hotels in US dollars by card or transfer.",
+    "tap_water": "Not safe to drink; use bottled or filtered water.",
+    "plug": "Types G and D, 230V",
+    "sim_esim": "See country rules.",
+    "closures": "Shops close on Sundays and Muslim and Christian holidays; Ramadan affects some restaurants' hours. Power cuts are frequent.",
+    "lgbtq": "Dangerous: same-sex relations carry up to 30 years in prison and police target LGBTQ+ people. See country rules.",
+    "accessibility": "Very limited: few pavements, frequent power cuts, no accessible public transport. Some safari operators offer adapted vehicles; ask in advance."
+  },
+  "etiquette": [
+    "Greet first: 'Jambo' or 'Habari'; elders get 'Shikamoo'",
+    "Use your right hand to give, receive and eat",
+    "Ask before photographing Maasai and other people; some will ask for a fee",
+    "Dress modestly in town and villages",
+    "Never photograph military sites, police, airports or government buildings"
+  ],
+  "rules_and_fines_2026": [
+    "Tourist visa (USD 100, one-year multiple entry) for US citizens; apply for the e-visa in advance",
+    "Plastic carrier bags banned since 2019; don't pack them",
+    "Kilimanjaro and Meru climbs only with licensed operators and registered guides",
+    "Photographing government buildings, bridges, airports and military sites is forbidden",
+    "Dala dala fares rose to a TZS 700 minimum in May 2026"
+  ],
+  "whats_new_2026": [
+    "LATRA's new commuter and bus fare structure, gazetted 17 April 2026 (dala dala minimum TZS 700)",
+    "Arusha hosted the Cape to Cairo tourism festival and marathon (28 May-3 June 2026)",
+    "CDC lists Tanzania under a Level 2 global polio notice (updated September 2026)"
+  ],
+  "entry_us_citizens": {
+    "summary": "See country rules: tourist visa USD 100 (one-year multiple entry), e-visa recommended.",
+    "verification": "verified",
+    "source": "https://cadataapi.state.gov/api/CountryTravelInformation"
+  },
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "safari",
+      "wildlife",
+      "hiking",
+      "mountains",
+      "nature",
+      "culture"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Town costs are low, but park fees (USD, non-resident rates, per 24 hours) and vehicles make safaris and Kilimanjaro climbs expensive; plan the budget around them. Nairobi is a 5-6 hour shuttle or a short flight; Cape Town and Johannesburg need a connection (no nonstop from JRO found), so they suit long weekends only. The real weekend trips (Serengeti, Ngorongoro, Moshi/Kilimanjaro, Tarangire, Zanzibar) are not yet in the catalog."
+  },
+  "sources": [
+    {
+      "label": "Altezza Travel: Kilimanjaro Airport to Arusha (revised May 2026)",
+      "url": "https://altezzatravel.com/articles/kilimanjaro-airport-to-arusha",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "We Are Tanzania: Kilimanjaro Airport taxi prices 2026",
+      "url": "https://wearetanzania.nuxt.dev/transport/kilimanjaro-airport-taxi-prices-2026",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "The Citizen: Tanzania announces new fares (18 April 2026)",
+      "url": "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-announces-new-fares-after-fuel-prices-increase-5428338",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Tanzania safari park fees 2026 (operator rate sheet)",
+      "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "US State Department country information (data feed)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "US State Department travel advisories (data feed)",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "CDC Travelers' Health: Tanzania",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tanzania",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Daily News: Arusha hosts Cape to Cairo tourism festival",
+      "url": "https://dailynews.co.tz/?p=132558",
+      "accessed": "2026-11-27"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-27",
+    "verify_before_launch": [
+      "Tourism Development Levy rate per person per night (USD 1.50 is background knowledge; no official schedule could be read)",
+      "KADCO airport shuttle fare (TZS 10,000 reported by a guide) and JRO taxi fares",
+      "TANAPA and Ngorongoro fees against official tariffs (operator figures used)",
+      "Kilimanjaro National Park fees",
+      "whether the LATRA TZS 700 minimum applies to Arusha city routes",
+      "nightlife venues (none confirmed)",
+      "event dates for the study year"
+    ]
+  }
+}

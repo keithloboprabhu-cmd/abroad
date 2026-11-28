@@ -1,0 +1,597 @@
+{
+  "id": "dakar",
+  "name": "Dakar",
+  "country_code": "SN",
+  "region": "West Africa",
+  "lat": 14.7167,
+  "lng": -17.4677,
+  "timezone": "Africa/Dakar",
+  "currency": "XOF",
+  "languages": [
+    "French",
+    "Wolof"
+  ],
+  "tagline": "Surf breaks, mbalax nights and Gorée Island on Africa's westernmost tip, with French and Wolof in every conversation.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Université Cheikh Anta Diop (UCAD)",
+      "West African Research Center (WARC)",
+      "Baobab Center and other French and Wolof language schools",
+      "CIEE, SIT and US university programs"
+    ],
+    "note": "Dakar is the main West African base for US programs in French, Wolof, Islamic studies, development and public health; homestays are common. Senegal is State Department Level 1."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "DSS",
+        "name": "Blaise Diagne International (AIBD)",
+        "km_to_center": 50
+      }
+    ],
+    "main_rail_stations": [
+      "Gare de Dakar (TER to Diamniadio and AIBD airport)"
+    ],
+    "intercity_bus": "Shared 'sept-place' taxis and buses to Saint-Louis, Touba, Mbour and the Gambian border leave from the Baux Maraîchers station in Pikine; Dem Dikk runs some intercity coaches, and a ferry links Dakar with Ziguinchor in Casamance."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "DSS",
+      "mode": "train",
+      "route": "TER regional express, AIBD station to Gare de Dakar (change at Diamniadio if needed)",
+      "to": "Gare de Dakar (Plateau), with stops at Hann, Colobane and Rufisque",
+      "minutes": 55,
+      "price": 4000,
+      "currency": "XOF",
+      "notes": "Opened to the airport on 28 September 2026. Second class about XOF 4,000 one way (cheaper from stations nearer the airport); first class reported at XOF 7,500 before opening and implied at XOF 10,000 by the 10-trip carnet prices. Trains every 24 minutes on the Diamniadio-AIBD section at launch. Allowance: two suitcases and a handbag. Check first and last trains at terdakar.sn.",
+      "verification": "verified",
+      "sources": [
+        "https://au-senegal.com/ter-dakar-aibd-tarifs-horaires-et-guide-pratique-pour-rejoindre-l-aeroport,18552.html",
+        "https://au-senegal.com/ter-jusqu-a-l-aibd-ce-qui-va-changer-pour-les-voyageurs-au-senegal,18530.html"
+      ]
+    },
+    {
+      "from_iata": "DSS",
+      "mode": "bus",
+      "route": "Dakar Dem Dikk express shuttle AIBD to HLM Grand Yoff (opposite Stade LSS)",
+      "to": "Grand Yoff, then taxi or app ride onward",
+      "minutes": 75,
+      "price": 3000,
+      "currency": "XOF",
+      "notes": "Listed as running 24 hours, every 30 minutes, at XOF 3,000 or XOF 6,000 (air-conditioned vs standard is not stated). Cheaper 'classic' lines (XOF 700-1,000) run 6am-8pm from Yoff, Parcelles, Palais 2 and Dieupeul. The listing is undated and readers report that some lines no longer run; confirm with Dem Dikk (33 824 10 10).",
+      "verification": "verified",
+      "source": "https://www.au-senegal.com/navettes-de-bus-dem-dikk-dakar-aibd-les-tarifs-et,14953.html"
+    },
+    {
+      "from_iata": "DSS",
+      "mode": "taxi or ride-hail",
+      "route": "Airport taxi rank, or Yango/Heetch, via the toll motorway",
+      "to": "Plateau / Almadies / Ngor",
+      "minutes": 50,
+      "price": null,
+      "currency": "XOF",
+      "notes": "The most direct option for late arrivals and heavy bags. Taxis from AIBD have posted fixed rates; agree the price before leaving, and check whether the motorway toll is included. No confirmed 2026 fare was found.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Dakar's transport was transformed by the TER regional express train (Dakar to Diamniadio and the airport) and the fully electric Sunu BRT bus line (Petersen to Guédiawaye, 18.3 km). Dakar Dem Dikk runs the city buses, and the old 'cars rapides' and Ndiaga Ndiaye minibuses fill the gaps. Yellow-and-black taxis are everywhere; Yango and Heetch give fixed app fares.",
+    "tickets": [
+      {
+        "name": "Sunu BRT single, one zone",
+        "price": 400,
+        "currency": "XOF",
+        "notes": "XOF 500 for a trip crossing one or two zone boundaries. Buy QR or contactless tickets at station counters (cash or mobile money) or in the SunuBRT app; no sales on board. Line B1 runs 6am-9pm.",
+        "verification": "verified",
+        "source": "https://au-senegal.com/brt-dakar-lignes-stations-tarifs-et-comment-l-utiliser,18546.html"
+      },
+      {
+        "name": "Sunu BRT single, all zones",
+        "price": 500,
+        "currency": "XOF",
+        "verification": "verified",
+        "source": "https://au-senegal.com/brt-dakar-lignes-stations-tarifs-et-comment-l-utiliser,18546.html"
+      },
+      {
+        "name": "Gorée ferry (chaloupe), adult",
+        "price": 1500,
+        "currency": "XOF",
+        "notes": "Fare shown on the official online booking site dakargoree.sn (sales since 29 October 2026); older fare grids charged non-resident foreigners much more, about XOF 5,200 return, so check which category applies to you.",
+        "verification": "verified",
+        "source": "https://au-senegal.com/goree-reservez-desormais-votre-billet-de-chaloupe-en-ligne,18591.html"
+      }
+    ],
+    "passes": [
+      "Sunu BRT monthly passes, including a discounted 'jeune' pass for under-25s with ID from the BRT agencies at Guédiawaye, Grand Médine and Petersen",
+      "The Sama TER card can be loaded with TER tickets; 10-trip carnets exist for the airport section"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Yango",
+      "Heetch",
+      "SunuBRT",
+      "Wave",
+      "Orange Money",
+      "Google Maps"
+    ],
+    "rideshare": [
+      "Yango",
+      "Heetch"
+    ],
+    "bikes_scooters": "No public bike or scooter share. Motorbike taxis ('Jakarta') exist in the suburbs but the State Department advises against them.",
+    "night_transport": "The BRT stops around 9pm; after that use Yango, Heetch or a taxi with an agreed fare. Avoid walking the Corniche Ouest at night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Plateau",
+      "vibe": "Colonial downtown: ministries, Kermel market, Independence Square, cafes; empties at night",
+      "stay_here_if": "You want to be near the Gorée ferry and the TER"
+    },
+    {
+      "name": "Point E / Fann / Mermoz",
+      "vibe": "Residential and student area near UCAD, with Just 4 U, cheap restaurants and cafes",
+      "stay_here_if": "Your program is at UCAD or you want a local, central base"
+    },
+    {
+      "name": "Ngor / Almadies",
+      "vibe": "Surf beaches, Ngor Island boats, seafood restaurants and the upmarket nightlife strip",
+      "stay_here_if": "You want beaches, surfing and nightlife"
+    },
+    {
+      "name": "Ouakam / Mamelles",
+      "vibe": "Fishing village roots, the lighthouse, the Renaissance Monument and the Mosque of the Divinity",
+      "stay_here_if": "You want a mix of local life and sea views"
+    },
+    {
+      "name": "Yoff",
+      "vibe": "Lebou fishing community with long beaches and a few surf camps, near the old airport",
+      "stay_here_if": "You want quiet, cheaper beach stays"
+    },
+    {
+      "name": "Médina",
+      "vibe": "Dense, historic African quarter around the Grande Mosquée and tailors' streets",
+      "stay_here_if": "You want to experience everyday Dakar (visit with a local)"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Gorée Island and the Maison des Esclaves",
+      "category": "history",
+      "why": "UNESCO-listed island, a 20-minute ferry ride away, whose House of Slaves and 'Door of No Return' memorialise the Atlantic slave trade; car-free streets of bougainvillea",
+      "price_note": "Ferry from XOF 1,500 (online at dakargoree.sn); separate entry fees for the House of Slaves and museums; non-residents may pay more",
+      "booking": "recommended",
+      "student_tip": "Take an early ferry on a weekday; agree a price before accepting a guide",
+      "verification": "verified",
+      "source": "https://au-senegal.com/goree-reservez-desormais-votre-billet-de-chaloupe-en-ligne,18591.html"
+    },
+    {
+      "name": "African Renaissance Monument",
+      "category": "landmark",
+      "why": "Huge bronze statue on a hill in Ouakam with views over the city; climb to the viewing deck in the crown",
+      "price_note": "Fee to go inside and up; free to see from the steps",
+      "booking": "none"
+    },
+    {
+      "name": "Museum of Black Civilisations",
+      "category": "museum",
+      "why": "Striking modern museum (opened 2018) on African and diaspora art, history and science",
+      "price_note": "Entrance fee; check for student rates",
+      "booking": "none"
+    },
+    {
+      "name": "IFAN Théodore Monod Museum of African Art",
+      "category": "museum",
+      "why": "Masks, textiles and instruments from across West Africa, near Place Soweto",
+      "price_note": "Small entrance fee",
+      "booking": "none"
+    },
+    {
+      "name": "Ngor Island and the Almadies point",
+      "category": "outdoors",
+      "why": "Pirogue hop to a tiny surf island; the westernmost point of mainland Africa nearby",
+      "price_note": "Cheap pirogue crossing; agree the return time",
+      "booking": "none",
+      "student_tip": "Surf schools in Ngor and Yoff rent boards and give lessons"
+    },
+    {
+      "name": "Soumbédioune fish market and craft village",
+      "category": "food",
+      "why": "Colourful pirogues landing the catch at sunset, with a crafts village next door",
+      "price_note": "Free; grilled fish stalls cheap",
+      "booking": "none"
+    },
+    {
+      "name": "Village des Arts",
+      "category": "culture",
+      "why": "Artists' studios where you can meet painters and sculptors",
+      "price_note": "Free to visit studios",
+      "booking": "none"
+    },
+    {
+      "name": "Mosque of the Divinity (Ouakam)",
+      "category": "landmark",
+      "why": "Seaside mosque with twin minarets, beautiful at sunset",
+      "price_note": "Free; view from outside unless invited in, and dress modestly",
+      "booking": "none"
+    },
+    {
+      "name": "Lac Rose (Lake Retba)",
+      "category": "outdoors",
+      "why": "Salt lake that can turn pink in the dry season, with salt harvesters at work, about an hour north-east",
+      "price_note": "Free to see; pay for pirogue rides or guides",
+      "booking": "none"
+    },
+    {
+      "name": "Phare des Mamelles",
+      "category": "viewpoint",
+      "why": "Hilltop lighthouse with the best panorama of Dakar; weekend live music at night",
+      "price_note": "Small fee to visit; event nights charge entry",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunset walk along the Corniche (by day and early evening)",
+    "Watching wrestling ('laamb') training on the beaches and big fights at the arena when you can get a cheap ticket",
+    "Pirogue landings at Soumbédioune and Yoff",
+    "Street art in Médina and Ouakam",
+    "Thieboudienne lunch at a local 'gargote' for a couple of thousand francs",
+    "Free and cheap concerts at the Institut Français and cultural centres"
+  ],
+  "student_discounts": [
+    "Sunu BRT 'jeune' monthly pass for under-25s with ID",
+    "Student rates at some museums with ID (ask for 'tarif étudiant')",
+    "UCAD students can use campus restaurants and libraries cheaply"
+  ],
+  "hidden_gems": [
+    "Kermel market's 19th-century hall in the Plateau",
+    "Île de la Madeleine national park (boat from Soumbédioune; check if open)",
+    "Mamelles and Ouakam rooftop bars at sunset",
+    "Marché HLM for wax-print fabric and tailors",
+    "Keur Moussa monastery, famous for kora music at Sunday mass"
+  ],
+  "day_trips": [
+    {
+      "name": "Gorée Island",
+      "minutes": 20,
+      "mode": "ferry from the port in the Plateau",
+      "why": "Slave-trade memorial and car-free island"
+    },
+    {
+      "name": "Lac Rose (Lake Retba)",
+      "minutes": 60,
+      "mode": "car or taxi north-east",
+      "why": "Pink salt lake and dunes"
+    },
+    {
+      "name": "Bandia Reserve",
+      "minutes": 75,
+      "mode": "car on the road to Mbour",
+      "why": "Giraffes, rhinos and baobabs in a fenced reserve"
+    },
+    {
+      "name": "Saly and Somone lagoon",
+      "minutes": 90,
+      "mode": "car or Dem Dikk to Mbour",
+      "why": "Beaches, lagoon birdlife and the Petite Côte"
+    },
+    {
+      "name": "Joal-Fadiouth",
+      "minutes": 150,
+      "mode": "car or sept-place",
+      "why": "Island village built on shells, with a shell cemetery"
+    },
+    {
+      "name": "Keur Moussa monastery",
+      "minutes": 60,
+      "mode": "car towards Thiès",
+      "why": "Kora-accompanied mass on Sunday mornings"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "lisbon",
+    "paris",
+    "madrid",
+    "marrakech",
+    "accra"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Thieboudienne (fish and rice, the national dish, usually at lunch)",
+      "Yassa poulet (chicken in onion and lemon sauce)",
+      "Mafé (peanut stew)",
+      "Dibi (grilled lamb from a dibiterie, eaten late)",
+      "Fataya and accara street snacks",
+      "Café Touba (spiced coffee) and attaya (sweet mint tea in three rounds)",
+      "Bissap and bouye (baobab) juices"
+    ],
+    "cheap_eats": [
+      "Gargotes (local canteens) for a plate of thieb at lunch",
+      "Dibiteries for grilled meat at night",
+      "Shawarma and fataya stands in Point E and the Plateau",
+      "Grilled fish at Soumbédioune"
+    ],
+    "coffee": [
+      "Café Touba sellers on street corners",
+      "French-style cafés and bakeries in the Plateau and Almadies"
+    ],
+    "markets": [
+      "Kermel",
+      "Sandaga",
+      "HLM (fabric)",
+      "Soumbédioune (fish and crafts)",
+      "Tilène (Médina)"
+    ],
+    "typical_prices": {
+      "coffee": 500,
+      "beer": 1500,
+      "cheap_meal": 2000,
+      "sit_down_meal": 8000,
+      "currency": "XOF",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Almadies and Ngor",
+        "vibe": "Upmarket bars, beach lounges and clubs, busy Thursday to Saturday"
+      },
+      {
+        "name": "Point E and Fann",
+        "vibe": "Live music and student crowd near UCAD"
+      },
+      {
+        "name": "Mamelles and Ouakam",
+        "vibe": "Lighthouse and rooftop venues with live bands and reggae nights"
+      },
+      {
+        "name": "Plateau",
+        "vibe": "After-work bars and a few clubs"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Just 4 U (Just For You)",
+        "type": "live music club and restaurant",
+        "note": "Long-running open-air stage on Avenue Cheikh Anta Diop in Point E that has hosted Senegal's biggest acts; 2026 concerts included Positive Black Soul (entry XOF 15,000 that night)"
+      },
+      {
+        "name": "Phare des Mamelles",
+        "type": "lighthouse bar and live music venue",
+        "note": "Hilltop lighthouse in Ouakam with live music nights and DJs; entry around XOF 5,000-10,000 with a drink on event nights"
+      }
+    ],
+    "venues_note": "Both appeared in 2026 event listings; confirm opening and programme before display.",
+    "typical_hours": "Dinner late; live music starts around 10-11pm and clubs fill after midnight, running to 4-6am on weekends.",
+    "dress_code_note": "Dakarois dress well when going out; smart casual is expected in Almadies clubs. Dress modestly in the street on the way.",
+    "student_nights": "No formal student nights; UCAD students go to Point E venues and free or cheap concerts at cultural centres."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not done in the street in this mostly Muslim city; drink in bars, restaurants and hotels. Public drunkenness causes offence and trouble with police.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Apr": [
+      "Independence Day, 4 April (parade)"
+    ],
+    "May": [
+      "Saint-Louis Jazz Festival (about 4 hours north; usually May or June)",
+      "Dak'Art Biennale of contemporary African art (in even-numbered years; dates vary)"
+    ],
+    "Jul": [
+      "Wrestling season peaks with big 'laamb' fights in Dakar's national arena (dates vary)"
+    ],
+    "Dec": [
+      "Christmas and New Year events in Almadies; Abéné festival in Casamance (Dec-Jan)"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates; Tabaski, Magal of Touba and Ramadan move each year with the Islamic calendar)",
+  "seasonality": {
+    "best_months": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "shoulder": [
+      "Apr",
+      "May",
+      "Jun",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Jul-Sep",
+        "why": "Rainy season: hot, humid, flooding in low-lying districts and highest malaria risk"
+      },
+      {
+        "month": "Dec-Feb",
+        "why": "Harmattan dust can make the air hazy and poor"
+      }
+    ],
+    "weather_summary": "Dakar's ocean breezes keep it milder than inland Senegal: dry and pleasant (about 20-27°C) from November to May, then hot and humid with rain from about July to October. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      10000,
+      20000
+    ],
+    "budget_hotel": [
+      25000,
+      45000
+    ],
+    "mid_hotel": [
+      50000,
+      100000
+    ],
+    "daily_budget": 30000,
+    "currency": "XOF",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "XOF 1000 per person per night (taxe de promotion touristique, collected by all paid accommodation and not always included in the quoted price).",
+      "verification": "verified",
+      "sources": [
+        "https://www.vie-publique.sn/documents/6284/loi-n-2012-04-du-03-janvier-2012-6284",
+        "https://www.routard.com/fr/guide/a/ou-dormir/afrique/senegal"
+      ]
+    }
+  },
+  "safety": {
+    "overall": "Senegal is State Department Level 1 and Dakar is one of West Africa's easier capitals, but street crime is common: bag snatching from scooters, pickpocketing and knife-point robberies, with robberies reported regularly along the Corniche Ouest.",
+    "pickpocket_hotspots": [
+      "Sandaga and Tilène markets",
+      "Gorée ferry terminal",
+      "Plateau around Independence Square",
+      "Corniche Ouest"
+    ],
+    "scams": [
+      "Unofficial 'guides' on Gorée and at the Renaissance Monument who demand payment afterwards; agree prices first",
+      "'Friendly' strangers who claim to know you from your hotel and lead you to a shop or ask for money",
+      "Taxi drivers who change the agreed price on arrival; agree before you get in",
+      "Fake charity or 'baptism' donations requests"
+    ],
+    "areas_caution_night": [
+      "Corniche Ouest after dark (robberies reported regularly)",
+      "Empty Plateau streets at night",
+      "Unlit beaches"
+    ],
+    "emergency": "17 (police); SAMU ambulance +221 800 881 881; fire 18",
+    "verification": "verified",
+    "source": "https://cadataapi.state.gov/api/CountryTravelInformation"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cash and mobile money (Wave, Orange Money); cards only in hotels, supermarkets and upmarket restaurants. ATMs mainly in Dakar and not always reliable.",
+    "tap_water": "Not safe to drink; buy bottled water.",
+    "plug": "Types C and E (two round pins), 230V",
+    "sim_esim": "See country rules.",
+    "closures": "Friday early afternoon prayers slow business; Sunday is the day off. Tabaski, Korité (end of Ramadan) and the Magal of Touba empty the city and stop transport for days, with dates moving each year.",
+    "lgbtq": "Dangerous: a March 2026 law raised penalties for same-sex acts to 5-10 years in prison and criminalised 'promotion'. Be completely discreet. See country rules.",
+    "accessibility": "Limited: uneven pavements and sand, few ramps. The TER and BRT are newer and more accessible than the rest of the network."
+  },
+  "etiquette": [
+    "Greet everyone and take time over it ('Salaam aleekum' / 'Aleekum salaam', 'Nanga def?')",
+    "Use your right hand for eating, giving and receiving",
+    "Dress modestly in town; beachwear only at the beach",
+    "Accept attaya tea when offered; the three rounds take time",
+    "Ask before photographing people, especially at markets and mosques",
+    "Take shoes off when entering a mosque or someone's room"
+  ],
+  "rules_and_fines_2026": [
+    "Carry your passport (not a copy) at all times; authorities can detain people without valid ID",
+    "Yellow fever card: the State Department lists it as an entry requirement",
+    "No tickets sold on board the Sunu BRT; buy at the station or in the app",
+    "Same-sex acts carry 5-10 years in prison and 'promotion' 3-7 years under the March 2026 law",
+    "Taxe de promotion touristique: XOF 1,000 per person per night at paid accommodation"
+  ],
+  "whats_new_2026": [
+    "The TER regional express reached Blaise Diagne airport on 28 September 2026 (about 55 minutes to central Dakar)",
+    "Gorée ferry tickets can be bought online at dakargoree.sn since 29 October 2026",
+    "Sunu BRT social fare (50% off) introduced September 2026",
+    "Harsher law on same-sex relations signed in March 2026",
+    "CDC notice on multidrug-resistant typhoid in travellers returning from Senegal (18 November 2026)"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "history",
+      "music",
+      "beaches",
+      "surfing",
+      "food",
+      "art",
+      "nightlife"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan"
+    ],
+    "notes": "Street food and transport are cheap, but hotels are expensive for the region and there are few hostels, so lodging drives the budget. Good flight links to Lisbon, Paris and Madrid. Saint-Louis, the Sine-Saloum delta, the Petite Côte (Saly) and Casamance are not yet in the catalog."
+  },
+  "sources": [
+    {
+      "label": "Au Sénégal: TER Dakar-AIBD fares and guide (12 October 2026)",
+      "url": "https://au-senegal.com/ter-dakar-aibd-tarifs-horaires-et-guide-pratique-pour-rejoindre-l-aeroport,18552.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Au Sénégal: TER to AIBD, what changes for travellers",
+      "url": "https://au-senegal.com/ter-jusqu-a-l-aibd-ce-qui-va-changer-pour-les-voyageurs-au-senegal,18530.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Au Sénégal: Dem Dikk AIBD shuttles",
+      "url": "https://www.au-senegal.com/navettes-de-bus-dem-dikk-dakar-aibd-les-tarifs-et,14953.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Au Sénégal: BRT Dakar lines, stations and fares (29 September 2026)",
+      "url": "https://au-senegal.com/brt-dakar-lignes-stations-tarifs-et-comment-l-utiliser,18546.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Au Sénégal: Gorée ferry tickets online (9 November 2026)",
+      "url": "https://au-senegal.com/goree-reservez-desormais-votre-billet-de-chaloupe-en-ligne,18591.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Vie publique Sénégal: Loi 2012-04 (taxe de promotion touristique XOF 1,000 per night)",
+      "url": "https://www.vie-publique.sn/documents/6284/loi-n-2012-04-du-03-janvier-2012-6284",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Routard: where to stay in Senegal (tourist tax per person per night)",
+      "url": "https://www.routard.com/fr/guide/a/ou-dormir/afrique/senegal",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Au Sénégal agenda: Positive Black Soul at Just For You, 20 June 2026",
+      "url": "https://au-senegal.com/positive-black-soul-en-concert,18462.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Au Sénégal agenda: Live Music Saturday at Phare des Mamelles",
+      "url": "https://au-senegal.com/live-music-saturday-avec-saliou-golden,18010.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "US State Department country information (data feed)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Africanews: Senegal law on same-sex relations signed (March 2026)",
+      "url": "https://www.africanews.com/amp/2026/03/31/senegal-doubles-prison-sentence-length-for-same-sex-relations/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "CDC Travelers' Health: Senegal",
+      "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal",
+      "accessed": "2026-11-27"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-27",
+    "verify_before_launch": [
+      "AIBD taxi fixed fares to Plateau and Almadies",
+      "TER first-class fare to AIBD (XOF 7,500 reported vs 10,000 implied) and first/last trains",
+      "which Dem Dikk AIBD lines still run, and the XOF 3,000 vs 6,000 split",
+      "Gorée ferry fare for non-resident foreigners and House of Slaves entry fee",
+      "museum and Renaissance Monument fees",
+      "venue list",
+      "event dates for the study year"
+    ]
+  }
+}

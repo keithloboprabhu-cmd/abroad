@@ -1,0 +1,78 @@
+{
+  "code": "TZ",
+  "name": "Tanzania",
+  "schengen": false,
+  "eu": false,
+  "currency": "TZS (Tanzanian shilling)",
+  "languages": [
+    "Kiswahili (national language; used everywhere)",
+    "English (official, used in higher education, safari and tourism businesses); learning basic Swahili greetings goes a long way"
+  ],
+  "entry_us_citizens": {
+    "summary": "Tanzania is outside Schengen, so Schengen rules do not apply. US citizens need a tourist visa: a one-year multiple-entry visa costing USD 100. Apply online for the e-visa in advance at the official Immigration Department portal (visa.immigration.go.tz) and show the emailed grant notice on arrival; a visa on arrival is also possible but queues can be long. You need a passport with six months' validity and at least one blank page, a return ticket and enough funds for your stay. A yellow fever certificate is required only if you arrive from a country with yellow fever risk, including airport transits or layovers of 12 hours or more there; it is not needed for direct travel from the US, but a safari combined with Kenya or Uganda can trigger it. Volunteering is banned on a tourist visa and needs a Class C residence permit. Tanzania does not accept passports with an X sex marker.",
+    "cost": "USD 100 (one-year multiple-entry tourist visa for US citizens)",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tanzania"
+    ]
+  },
+  "entry_notes_unverified": "Visa type, fee, e-visa process, passport rules, yellow fever rule and the volunteer ban are from the State Department's country information (updated 3 September 2026), read on 2026-11-27; the yellow fever rule matches CDC. The official e-visa portal could not be read by automated fetch (it renders only with JavaScript), so confirm the fee there. Use only visa.immigration.go.tz, not look-alike agents. Students on semester programs need a residence permit or student pass arranged by their host institution.",
+  "drinking_age": "18",
+  "alcohol_rules": "Alcohol is legal and widely sold on the mainland; Tanzanian beers (Safari, Kilimanjaro, Serengeti) are cheap. Drinking in the street is frowned upon, and in Muslim-majority Zanzibar alcohol is served mainly in hotels and tourist bars.",
+  "cannabis": {
+    "status": "illegal; strictly enforced with long prison sentences",
+    "summary": "Cannabis ('bangi') and all other recreational drugs are illegal in Tanzania. The State Department warns that penalties for possessing, using or trafficking drugs are severe, with long jail sentences and heavy fines, and that the government enforces laws arbitrarily: US citizens have been detained for weeks without charge. There is no legal or tolerated market. Turn down offers on the street, on beaches and from touts; they can be set-ups for extortion.",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "emergency": {
+    "general": "112",
+    "police": "111 or 112",
+    "us_embassy_listed_alternative": "+255 787 668 306"
+  },
+  "emergency_note": "111, 112 and the mobile number are listed by the State Department as Tanzania's equivalents of 911, with a warning that response times are slow and service unreliable. For medical emergencies a taxi or private vehicle to a major hospital is often faster. Kilimanjaro climbs and safaris rely on operators' own rescue arrangements and flying-doctor evacuation (AMREF), so check your operator and insurance.",
+  "plugs": "Type G (British three square pins) and Type D sockets; 230V. Bring a UK-style adapter; power cuts are frequent, so carry a power bank, especially on safari.",
+  "tipping": "Tipping is a big part of safari and Kilimanjaro income: guides, cooks and porters expect tips at the end, and reputable operators publish suggested daily amounts per crew member. In town, round up or leave about 10% at sit-down restaurants.",
+  "tap_water": "Do not drink tap water; the State Department says it is not potable in many areas and that ice may be made from it. Drink bottled or filtered water; safari camps provide drinking water.",
+  "payments": "Cash in shillings for daily spending in Arusha: dala dalas, bajajis, markets and local restaurants. Mobile money (Vodacom M-Pesa, Mixx by Yas, Airtel Money) is widely used and needs a local SIM registered with your passport. Safaris, park fees, Kilimanjaro climbs and many hotels are priced in US dollars and paid by card or bank transfer; national park gates are cashless. Bring newer US dollar notes (2013 or later is the usual rule), since older notes are often refused; that rule is background knowledge.",
+  "rideshare_apps": [
+    "Bolt",
+    "Uber",
+    "inDrive"
+  ],
+  "rideshare_note": "Bolt and inDrive operate in Dar es Salaam and Arusha, and Uber mainly in Dar es Salaam (app coverage is background knowledge; check on arrival); outside cities there is little or none. The State Department advises using taxis or drivers from reputable sources and avoiding dala dalas (minibuses), bajajis (tuk-tuks) and boda bodas (motorbike taxis) because of poor maintenance and reckless driving.",
+  "transit_note": "Intercity travel is by bus (book reputable companies and travel by day) or domestic flights (Air Tanzania, Precision Air, and bush airlines from Arusha Airport to the parks). The SGR electric railway now runs Dar es Salaam-Morogoro-Dodoma. Never photograph military sites, airports, bridges, government buildings, hospitals or schools; the State Department reports detentions and confiscated cameras.",
+  "plastic_bag_ban": "Tanzania banned plastic carrier bags in June 2019 and the government told visitors not to pack any in luggage; arrivals have been asked to surrender them at airports, and fines and even short jail terms were announced for offenders. Accounts differ on whether clear zip-lock bags for airport liquids are tolerated; keep them in your carry-on only, or use reusable pouches. Pack souvenirs and laundry in fabric bags.",
+  "plastic_bag_ban_sources": [
+    "https://www.irishtimes.com/news/world/africa/tanzania-to-impose-plastic-bag-ban-on-tourists-1.3898650",
+    "https://www.travelweekly.com/Middle-East-Africa-Travel/Tanzania-enacts-a-ban-on-plastic-bags?ct=afme"
+  ],
+  "lgbtq_note": "Consensual same-sex relations are a crime with sentences of up to 30 years. The State Department says police use the penal code to intimidate and arrest people for their real or perceived orientation, detainees have been threatened with forced anal examinations, LGBTQ+ travellers may be refused entry (including on Zanzibar) or targeted with unrelated charges, and same-sex affection in public can bring harassment or violence. It lists targeting of gay and lesbian people among the reasons for the Level 2 advisory.",
+  "lgbtq_note_sources": [
+    "https://cadataapi.state.gov/api/CountryTravelInformation",
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "dress_and_conduct": "Dress modestly away from the beach and safari lodges: the State Department warns that swimwear or revealing clothes in public draw negative attention, especially on Zanzibar and the coast. Be respectful during Ramadan. Criticising the government online has led to prosecutions, and the government may cut internet or mobile data during unrest.",
+  "safety_note": "The State Department rates Tanzania Level 2 for crime, terrorism, health, unrest, arbitrary enforcement of laws and targeting of gay and lesbian individuals, and says reconsider travel to the Mozambique border area in Mtwara Region. Violent crime, including express kidnappings and sometimes violent home invasions in Arusha and Dar es Salaam, occurs; pickpockets and bag snatchers target Westerners in tourist areas. Demonstrations bring checkpoints and roadblocks; avoid them.",
+  "health_notes": "Malaria occurs in all areas below 1,800 m, which includes Arusha town (about 1,400 m), the Serengeti, Tarangire and the coast: CDC recommends antimalarials (atovaquone-proguanil, doxycycline, mefloquine or tafenoquine), repellent and nets. Yellow fever vaccine is generally not recommended by CDC for Tanzania itself, but carry a certificate if you arrive from or transit 12+ hours through a risk country such as Kenya. CDC lists Tanzania under a Level 2 global polio notice: make sure your polio vaccination is up to date. Typhoid, hepatitis A, rabies, dengue and schistosomiasis (avoid freshwater swimming) also occur; see a travel clinic 4-6 weeks before departure. Climbing Kilimanjaro (5,895 m) carries real risk of altitude sickness: choose a route of seven days or more, ascend slowly and descend at once with worsening symptoms. Medical care is limited outside Dar es Salaam and Arusha, so carry insurance covering evacuation (and high-altitude trekking if you climb). Do not drink tap water. CDC page: https://wwwnc.cdc.gov/travel/destinations/traveler/none/tanzania",
+  "health_notes_sources": [
+    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tanzania",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-27",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tza.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution, published 16 October 2026 (15 October US Eastern time), read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-27 because travel.state.gov blocks automated page fetches. Reconsider Travel applies to the Mozambique border in Mtwara Region.",
+  "sim": "Vodacom has the best coverage in the north and on safari routes; Airtel and Yas (formerly Tigo) are alternatives. Buy at an official shop with your passport; biometric (fingerprint) registration is required. eSIMs that name Tanzania work for short trips.",
+  "driving_side": "left",
+  "student_cards": "National park, Ngorongoro and Kilimanjaro fees are set by residency in US dollars, and student discounts generally apply only to Tanzanian or East African residents; an ISIC rarely helps. Programs based at Arusha or Moshi institutions may arrange resident rates for registered students.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "verification": "knowledge"
+}

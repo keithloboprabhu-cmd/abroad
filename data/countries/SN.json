@@ -1,0 +1,72 @@
+{
+  "code": "SN",
+  "name": "Senegal",
+  "schengen": false,
+  "eu": false,
+  "currency": "XOF (West African CFA franc, pegged to the euro)",
+  "languages": [
+    "French (official; signs, government, universities)",
+    "Wolof is the everyday language of Dakar and most of the country; Pulaar, Serer, Diola and Mandinka are also widely spoken. English is limited outside hotels and tourist businesses"
+  ],
+  "entry_us_citizens": {
+    "summary": "Senegal is outside Schengen, so Schengen rules do not apply. US citizens do not need a visa for stays of up to 90 days. You need a passport valid at least six months. The State Department lists a yellow fever vaccination certificate (yellow card) as required for entry, while CDC says it is required only if you arrive from a country with yellow fever risk (including airport transits of more than 12 hours there); CDC recommends the vaccine for all travellers to Senegal anyway, so get it and carry the card. Senegalese law requires everyone to carry valid ID at all times: carry your passport or passport card, because a photocopy or US driver's licence is not accepted. Semester students staying beyond 90 days need a residence permit (carte de séjour) arranged with their host institution.",
+    "cost": "No visa fee for stays up to 90 days",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal"
+    ]
+  },
+  "entry_notes_unverified": "Visa-free 90 days, passport validity, the ID-carrying rule and the yellow card requirement are from the State Department's country information (last updated 4 December 2025), read on 2026-11-27. CDC's entry rule (certificate only when arriving from a risk country) conflicts; the stricter State Department wording is used here. The residence-permit route for semester students is background knowledge.",
+  "drinking_age": "18",
+  "alcohol_rules": "Alcohol is legal and sold in bars, hotels, restaurants and some supermarkets in Dakar, but most Senegalese are Muslim and many do not drink. Drinking in the street or getting visibly drunk in public is frowned upon; holy cities such as Touba ban alcohol and tobacco outright.",
+  "cannabis": {
+    "status": "illegal; strictly enforced",
+    "summary": "Cannabis ('yamba') and all other recreational drugs are illegal in Senegal, and drug laws are enforced with prison sentences. There is no legal, medical or tolerated market. Offers on beaches and in nightlife areas are common and can be set-ups for robbery or police extortion; refuse them. Never carry packages for others through Blaise Diagne airport.",
+    "verification": "knowledge"
+  },
+  "cannabis_note": "Illegal status and enforcement are background knowledge; the specific penalties in Senegal's drug law were not reopened in this research.",
+  "emergency": {
+    "general": "17 (police)",
+    "fire_and_rescue": "18 (sapeurs-pompiers)",
+    "ambulance": "SAMU toll-free +221 800 881 881",
+    "national_police_line": "+221 800 002 020"
+  },
+  "emergency_note": "The SAMU number, 17 and the national police line are from the State Department, which says ambulances in Dakar exist but often arrive with long delays, so a taxi to hospital may be faster. 18 for fire is background knowledge. The US Embassy is in Dakar (Ngor-Almadies).",
+  "plugs": "Types C and E (two round pins) are most common, with some Type D and K sockets; 230V. A universal European adapter usually works.",
+  "tipping": "Not expected in cheap places; round up or leave about 5-10% at sit-down restaurants if service is good. Tip guides on Gorée and at the Pink Lake, and porters. Agree taxi fares before getting in; no tip needed.",
+  "tap_water": "Do not drink tap water: the State Department says it is not potable and that restaurants may serve tap water or tap-water ice unless you ask for bottled. Buy bottled water (Kirène is the common brand) and wash raw fruit and vegetables.",
+  "payments": "Senegal runs mostly on cash: the State Department says credit cards are not widely accepted and ATMs, mainly in Dakar, are not always reliable. Carry small CFA notes and coins, because change for 10,000 notes is hard to find. Mobile money is everywhere: Wave (very low fees) and Orange Money are used for taxis, shops and transfers, and need a local SIM registered with your passport. The CFA franc is pegged to the euro (EUR 1 = XOF 655.957), so euros are easy to exchange.",
+  "payments_note": "Cash economy, ATM reliability and growing mobile money are from the State Department. Wave and Orange Money registration for foreigners and the euro peg rate are background knowledge.",
+  "rideshare_apps": [
+    "Yango",
+    "Heetch"
+  ],
+  "rideshare_note": "Yango and Heetch work in Dakar and show a fixed fare up front, usually paid in cash; the State Department points travellers to ride-share apps. Yellow-and-black taxis are everywhere but unmetered: agree the fare before getting in. The State Department advises against motorbike taxis, 'cars rapides' and other informal public transport; the new BRT buses and TER train are the safer modern options in Dakar.",
+  "transit_note": "In Dakar, the TER commuter train links the centre with Diamniadio and the Sunu BRT electric bus line runs north-south through the city. Intercity travel is by 'sept-place' shared taxis or buses from the Baux Maraîchers station in Pikine; ferries link Dakar with Ziguinchor (Casamance) and Gorée. Night road travel outside Dakar is risky.",
+  "lgbtq_note": "Same-sex relations are criminalised. A law signed by President Faye in March 2026 raised the penalty for 'acts against nature' to 5-10 years in prison and fines of XOF 2-10 million, and created a new offence of promoting or financing same-sex relationships (3-7 years). Arrests have occurred under the old law and discrimination is routine. Be very discreet: avoid public displays of affection, dating apps and anything online that could be seen as promotion.",
+  "lgbtq_note_sources": [
+    "https://www.africanews.com/amp/2026/03/31/senegal-doubles-prison-sentence-length-for-same-sex-relations/",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "dress_and_conduct": "Society is conservative and about 95% Muslim. Dress modestly away from the beach (shoulders and knees covered in markets, mosques and villages), avoid public displays of affection, and ask before photographing people. During Ramadan avoid eating, drinking or smoking openly in the street by day.",
+  "safety_note": "The State Department rates Senegal Level 1 (Exercise Normal Precautions) and calls it generally safe. Street crime is still common in Dakar: knife-point robberies, bag snatching by thieves on scooters and pickpocketing, with robberies reported regularly along the Corniche Ouest. There is sporadic armed banditry and leftover landmines in remote parts of Casamance; stick to main roads there. Strong Atlantic currents drown swimmers each year; swim only at guarded beaches.",
+  "health_notes": "Malaria is present throughout Senegal, including Dakar, with the highest risk in the rainy season (about July to October): CDC recommends antimalarials (atovaquone-proguanil, doxycycline, mefloquine or tafenoquine) plus repellent and nets. Yellow fever vaccine is recommended for all travellers and the State Department lists the certificate as an entry requirement. CDC posted a notice on 18 November 2026 about multidrug-resistant typhoid among travellers returning from Senegal: get the typhoid vaccine and be strict about food and water hygiene. Diphtheria outbreaks are active in sub-Saharan Africa, so check your tetanus-diphtheria booster. Dengue, rabies, meningitis and measles also occur. Do not drink tap water. The Harmattan brings dusty, poor air from about December to February. Dakar has decent private clinics, but care outside Dakar is very limited; carry insurance with medical evacuation. CDC page: https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal",
+  "health_notes_sources": [
+    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "travel_advisory": {
+    "level": 1,
+    "checked_on": "2026-11-27",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sen.html"
+  },
+  "travel_advisory_note": "Level 1: Exercise Normal Precautions, published 1 December 2025 (30 November US Eastern time) and still current, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-27 because travel.state.gov blocks automated page fetches. The country information still warns about banditry and landmines in remote Casamance.",
+  "sim": "Orange has the widest coverage; Free and Expresso are cheaper. Buy at an official shop with your passport (registration is required). Orange Money or Wave on the same SIM makes daily payments easy.",
+  "driving_side": "right",
+  "student_cards": "Bring your university ID and ISIC card; a few museums offer student prices, but most sites price by residency (Senegalese or resident vs. foreign visitor). Programs at Université Cheikh Anta Diop (UCAD) or language schools in Dakar may provide a local student card.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "verification": "knowledge"
+}

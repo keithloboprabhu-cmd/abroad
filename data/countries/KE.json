@@ -1,0 +1,81 @@
+{
+  "code": "KE",
+  "name": "Kenya",
+  "schengen": false,
+  "eu": false,
+  "currency": "KES (Kenyan shilling)",
+  "languages": [
+    "English and Kiswahili (both official)",
+    "Sheng, a Swahili-English street slang, is everywhere among young Nairobians; dozens of local languages such as Kikuyu, Luo and Kalenjin"
+  ],
+  "entry_us_citizens": {
+    "summary": "Kenya is outside Schengen, so Schengen rules do not apply. Every US citizen, including infants, needs an approved Electronic Travel Authorisation (eTA) before starting the journey, applied for only at etakenya.go.ke. Processing usually takes three working days; the government advises applying at least two weeks before travel, and an urgent option is processed immediately for an extra fee. You need a passport valid six months with at least one blank page (the State Department says two), a selfie or passport photo, your itinerary and an accommodation booking. Show a yellow fever certificate if you arrive from a country with yellow fever risk, or you may be refused entry; it is not required for direct travel from the US. Approval does not guarantee admission. Volunteering or working needs a permit applied for from home, and semester students need a student pass arranged with their host institution.",
+    "cost": "eTA from USD 30 (standard, up to 72 hours); expedited processing adds USD 100",
+    "verification": "verified",
+    "sources": [
+      "https://www.etakenya.go.ke/faqs",
+      "https://www.etakenya.go.ke/general-information",
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya"
+    ]
+  },
+  "entry_notes_unverified": "Fee, processing time, documents and the two-week advice are from the official eTA site's FAQ and general information pages (2026-11-27). Use only etakenya.go.ke: many look-alike sites charge extra. The permitted length of stay on an eTA (usually up to 90 days) was not stated on the pages read. The student pass route is background knowledge; follow your program's instructions.",
+  "drinking_age": "18",
+  "alcohol_rules": "The Alcoholic Drinks Control Act lets police arrest anyone drunk or disorderly in or near public places without a warrant; the State Department cites a maximum KES 500 fine and/or three months in jail. Drinking in the street is not accepted. Bars in Nairobi follow county licensing hours, and ID checks at clubs are common.",
+  "cannabis": {
+    "status": "illegal; strictly enforced with long prison sentences",
+    "summary": "Cannabis ('bhang') and all other recreational drugs are illegal in Kenya. The State Department warns that penalties for possessing, using or trafficking drugs are severe, with long jail sentences and heavy fines. There is no legal retail, medical or tolerated market for visitors. Police searches happen at checkpoints and in nightlife areas, and foreigners caught with even small amounts face arrest and bribe demands. Do not buy from anyone, and never carry a package for someone else through JKIA.",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "emergency": {
+    "general": "999, 112 or 911",
+    "us_embassy": "US Embassy Nairobi, United Nations Avenue, Gigiri"
+  },
+  "emergency_note": "999, 112 and 911 are from the State Department, which says ambulances are reliable only in Nairobi, Mombasa, Nakuru and Eldoret and that patients are often refused care without upfront payment. Private ambulance firms (St John, AMREF Flying Doctors, E-Plus) respond faster if your insurer covers them; that is background knowledge.",
+  "plugs": "Type G (British three square pins), 240V. Bring a UK-style adapter; short power cuts happen, so a power bank helps.",
+  "tipping": "Appreciated rather than required. Around 10% in sit-down restaurants if no service charge is added; tip safari drivers and guides per day (agree an amount with your operator); round up for app rides and give small notes to porters.",
+  "tap_water": "Do not drink tap water. Nairobi's mains water is treated but pipes and storage tanks are unreliable; drink bottled or filtered water, and ask whether ice is made from it.",
+  "payments": "M-Pesa (Safaricom's mobile money) is the national payment system: matatus, market stalls, taxis and even street vendors take it via 'Lipa na M-Pesa' till or paybill numbers. Visitors can register M-Pesa on a Safaricom SIM at an official shop with a passport. Cards work in malls, hotels, supermarkets and upmarket restaurants; carry some cash for small purchases. The State Department notes you can leave with no more than KES 100,000, destroying Kenyan banknotes is a crime, and banks often refuse old US dollar bills.",
+  "payments_note": "M-Pesa registration for foreigners with a passport is background knowledge; requirements and any visitor product change often. Currency rules are from the State Department.",
+  "rideshare_apps": [
+    "Uber",
+    "Bolt",
+    "Little",
+    "Faras"
+  ],
+  "rideshare_note": "Uber and Bolt are cheap and widely used in Nairobi and Mombasa and are the safest default after dark; Little and Faras are local alternatives. Agree in the app, check the plate, and keep windows up in traffic (phone snatching through open windows happens). US government staff are barred from matatus, and the State Department says boda boda motorbike taxis cause many injuries and deaths.",
+  "transit_note": "The Madaraka Express (SGR) train runs Nairobi Terminus-Mombasa in about 5-6 hours and is the comfortable way to the coast; book through Kenya Railways' Metick system. Domestic flights (Kenya Airways, Jambojet, Safarilink) serve the coast and parks. Long-distance roads are dangerous: the State Department notes the Nairobi-Nakuru and Nairobi-Mombasa highways are two-lane with reckless overtaking and that tourists have been killed in safari vehicle crashes; always wear a seatbelt.",
+  "plastic_bag_ban": "Kenya banned the use, manufacture and import of plastic carrier bags in 2017; arriving travellers have been told to leave duty-free shop bags at the airport. The law sets fines of KES 2-4 million or 1-4 years in jail; NEMA has renewed warnings in 2025-2026. Pack clothes in fabric or packing cubes, not plastic carrier bags. Single-use plastics are also banned in national parks, forests and beaches.",
+  "plastic_bag_ban_sources": [
+    "https://citizen.digital/article/nema-warns-kenyans-of-ksh4m-fine-four-year-jail-term-over-banned-plastic-bags-n393302",
+    "https://www.aljazeera.com/amp/news/2017/8/28/kenya-bans-plastic-bags-may-fine-violators-38000"
+  ],
+  "lgbtq_note": "Kenya's penal code criminalises 'carnal knowledge against the order of nature', interpreted to cover consensual same-sex activity, with up to 14 years in prison, and a separate provision on sex between men carries up to 21 years. Police have detained people under these laws, and societal discrimination is widespread, although LGBTQ+ advocacy groups are allowed to register. Be discreet in public and careful with dating apps.",
+  "lgbtq_note_sources": [
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "safety_note": "Kenya is State Department Level 3 (Reconsider Travel) since October 2026, citing health (an Ebola Bundibugyo outbreak linked to Nairobi), crime, kidnapping, terrorism, unrest and traffic. It says Do Not Travel to the Nairobi neighbourhoods of Eastleigh and Kibera, to Garissa, Wajir, Mandera, Lamu and Tana River counties (except Tsavo National Park), Kilifi north of highway C103 and the coast north of Malindi, West Pokot and western Turkana, and areas within 50 km of the Ethiopian border in Marsabit and Turkana. Protests are common, mainly in Nairobi and western Kenya, can turn violent and block roads; stay away. Street crime, often by thieves on motorbikes, happens even in daylight in seemingly safe areas. Check whether your university or program allows travel at Level 3 before booking.",
+  "health_notes": "CDC has a Level 1 notice (practise usual precautions) for Ebola disease caused by Bundibugyo virus after Kenya's Ministry of Health confirmed an imported case and linked cases in Nairobi (posted 19 October 2026): avoid contact with sick people and their body fluids, and if you develop fever, muscle pain, weakness, vomiting, diarrhoea or unexplained bleeding, isolate and call a doctor before travelling. Malaria occurs in all areas below 2,500 m, including game parks and the coast, with only rare cases in central Nairobi: CDC recommends antimalarials (atovaquone-proguanil, doxycycline, mefloquine or tafenoquine) if you leave central Nairobi, which almost every safari does. Yellow fever vaccine is recommended by CDC for most of Kenya (not for trips limited to Nairobi, the coast counties or the north-east) and a certificate is required only if you arrive from a risk country. Dengue, cholera, rabies, schistosomiasis (avoid swimming in Lake Victoria and other fresh water), hepatitis A and B and HIV are present; see a travel clinic 4-6 weeks ahead. Do not drink tap water. Nairobi's private hospitals (Aga Khan, Nairobi Hospital) are good but want payment or a guarantee up front; carry insurance with medical evacuation. Kenya restricts imported medicines: bring prescriptions in original packaging with a doctor's letter. CDC page: https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya",
+  "health_notes_sources": [
+    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya",
+    "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "travel_advisory": {
+    "level": 3,
+    "checked_on": "2026-11-27",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ken.html"
+  },
+  "travel_advisory_note": "Level 3: Reconsider Travel, published 19 October 2026 (18 October US Eastern time), read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-27 because travel.state.gov blocks automated page fetches. Region-specific Do Not Travel areas are listed in the safety note.",
+  "sim": "Safaricom has the best coverage and M-Pesa; Airtel is cheaper. Buy at the JKIA arrivals kiosk or an official shop and register with your passport (required by law). eSIMs naming Kenya work but cannot run M-Pesa.",
+  "driving_side": "left",
+  "student_cards": "Kenya Wildlife Service and National Museums of Kenya charge by residency (citizen, resident, non-resident) and non-residents pay far more, usually in US dollars. Student rates at museums and some parks generally need a Kenyan student ID or an institutional letter; an ISIC rarely helps. Programs placed at the University of Nairobi, Strathmore or USIU-Africa may help students get resident or student rates.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://www.tourismfund.go.ke/levy/"
+  ],
+  "verification": "knowledge"
+}

@@ -1,0 +1,644 @@
+{
+  "id": "nairobi",
+  "name": "Nairobi",
+  "country_code": "KE",
+  "region": "East Africa",
+  "lat": -1.2921,
+  "lng": 36.8219,
+  "timezone": "Africa/Nairobi",
+  "currency": "KES",
+  "languages": [
+    "English",
+    "Kiswahili",
+    "Sheng"
+  ],
+  "tagline": "Giraffes, baby elephants and lions with a skyline behind them, plus East Africa's liveliest tech and music scene.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Nairobi",
+      "Strathmore University",
+      "USIU-Africa",
+      "Kenyatta University",
+      "SIT, CIEE and other US program centers"
+    ],
+    "note": "Nairobi is East Africa's main base for US programs in public health, development, wildlife conservation and business. Kenya is at State Department Level 3 (Reconsider Travel) since October 2026, so check your university's travel policy before committing."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "NBO",
+        "name": "Jomo Kenyatta International (JKIA)",
+        "km_to_center": 18
+      },
+      {
+        "iata": "WIL",
+        "name": "Wilson Airport (domestic and safari flights)",
+        "km_to_center": 6
+      }
+    ],
+    "main_rail_stations": [
+      "Nairobi Terminus, Syokimau (Madaraka Express SGR to Mombasa)",
+      "Nairobi Central Station, CBD (commuter trains)"
+    ],
+    "intercity_bus": "Coaches to Mombasa, Kisumu and Arusha (Tanzania) leave from offices around River Road and Accra Road in the CBD; daily shuttle buses run Nairobi-Arusha via the Namanga border in about 5-6 hours."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "NBO",
+      "mode": "bus + commuter train",
+      "route": "Kenya Railways PickNDrop bus JKIA-Embakasi Village station, then commuter train to Nairobi Central",
+      "to": "Nairobi Central Station (CBD)",
+      "minutes": 60,
+      "price": 100,
+      "currency": "KES",
+      "notes": "Cheapest official option: KES 50 bus (pay on board) plus KES 50 train. Only a handful of departures a day (the July 2025 timetable shows buses from JKIA at 06:00, 06:40, 07:35, 09:50 and a few later), timed to trains, so it rarely suits international arrivals. Not ideal with big luggage.",
+      "verification": "verified",
+      "sources": [
+        "https://krc.co.ke/wp-content/uploads/2025/07/Nairobi-Commuter-Rail-Bus-Schedules.pdf",
+        "https://krc.co.ke/?p=3483"
+      ]
+    },
+    {
+      "from_iata": "NBO",
+      "mode": "ride-hail app",
+      "route": "Uber, Bolt or Little from the arrivals forecourt, often via the Nairobi Expressway toll road",
+      "to": "CBD / Westlands / Kilimani",
+      "minutes": 35,
+      "price": null,
+      "currency": "KES",
+      "notes": "The usual choice. 2026 guides quote anywhere from KES 700-1,500 to KES 1,800-4,000 depending on traffic, time and whether the Expressway toll is added. Check the app. Off-peak about 25-35 minutes; rush hour 60-80 minutes.",
+      "verification": "estimate",
+      "sources": [
+        "https://airconnect.live/en/airports/nairobi-airport-transport-guide"
+      ]
+    },
+    {
+      "from_iata": "NBO",
+      "mode": "taxi",
+      "route": "Authorised taxi desk in the arrivals hall",
+      "to": "CBD / Westlands",
+      "minutes": 35,
+      "price": null,
+      "currency": "KES",
+      "notes": "Quoted at about KES 1,500-3,000; agree the fare at the desk before leaving. Refuse touts offering rides in the arrivals hall.",
+      "verification": "estimate",
+      "source": "https://airconnect.live/en/airports/nairobi-airport-transport-guide"
+    },
+    {
+      "from_iata": "NBO",
+      "mode": "matatu",
+      "route": "Route 34 matatus and buses on the airport road (Mombasa Road)",
+      "to": "CBD (Kencom / Bus Station area)",
+      "minutes": 75,
+      "price": null,
+      "currency": "KES",
+      "notes": "Cheapest but crowded, slow in traffic and a pickpocketing risk with luggage; US government staff are barred from matatus. Fares were quoted around KES 50-100 but are not confirmed.",
+      "verification": "estimate",
+      "source": "https://airconnect.live/en/airports/nairobi-airport-transport-guide"
+    }
+  ],
+  "getting_around": {
+    "walkability": 2,
+    "transit_summary": "No metro. Most Nairobians ride matatus, privately run minibuses with loud music and painted art, on routes that fan out from the CBD; fares change with time of day, rain and demand and are paid by cash or M-Pesa. Kenya Railways runs a few commuter train lines from Nairobi Central to the suburbs. Visitors mostly use Uber, Bolt or Little, which are cheap. Traffic jams are severe at rush hour.",
+    "tickets": [
+      {
+        "name": "Commuter train, Nairobi Central to Embakasi",
+        "price": 50,
+        "currency": "KES",
+        "notes": "Other fares from Nairobi Central: Kikuyu KES 40, Ruiru and Syokimau KES 60, Athi River KES 80. Few trains, mostly at commuter peaks.",
+        "verification": "verified",
+        "source": "https://krc.co.ke/?p=3483"
+      },
+      {
+        "name": "Madaraka Express (SGR) economy, Nairobi-Mombasa",
+        "price": 1500,
+        "currency": "KES",
+        "notes": "Kenya Railways' own fare page still shows KES 1,000, but the January 2024 fare revision and 2026 coverage give KES 1,500; first class is higher. Book up to 60 days ahead on metickets.krc.co.ke with your passport; trains sell out at holidays.",
+        "verification": "verified",
+        "sources": [
+          "https://www.the-star.co.ke/news/infographics/2025-12-04-madaraka-express-train-fare-nairobi-mombasa-trip",
+          "https://krc.co.ke/train-fares/"
+        ]
+      }
+    ],
+    "passes": [
+      "No passes; matatus take cash or M-Pesa. Keep small notes and coins.",
+      "Ma3Route and Google Maps show matatu routes and traffic."
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Uber",
+      "Bolt",
+      "Little",
+      "M-Pesa",
+      "Google Maps",
+      "Ma3Route"
+    ],
+    "rideshare": [
+      "Uber",
+      "Bolt",
+      "Little",
+      "Faras"
+    ],
+    "bikes_scooters": "No reliable bike or scooter share. Boda boda motorbike taxis (also bookable in Uber and Bolt) are fast in traffic but the State Department reports frequent injuries and deaths; if you ride, insist on a helmet. Karura Forest rents bikes for its trails.",
+    "night_transport": "Use Uber, Bolt or Little after dark, even for short distances; the State Department notes violent street crime in seemingly safe areas. Matatus run late on major routes but are a theft target."
+  },
+  "neighborhoods": [
+    {
+      "name": "Westlands",
+      "vibe": "Malls, rooftop bars, clubs and restaurants; the nightlife hub",
+      "stay_here_if": "You want to go out and be close to everything"
+    },
+    {
+      "name": "Kilimani / Kileleshwa",
+      "vibe": "Residential, cafes, coworking spaces and hostels popular with young expats",
+      "stay_here_if": "You want a calmer base with good food"
+    },
+    {
+      "name": "Lavington",
+      "vibe": "Leafy and quiet, with guesthouses and some of the city's best coffee shops",
+      "stay_here_if": "You want peace and greenery"
+    },
+    {
+      "name": "Karen / Langata",
+      "vibe": "Suburban, near the giraffe centre, elephant orphanage and national park",
+      "stay_here_if": "Wildlife sights are your priority and you don't mind longer rides"
+    },
+    {
+      "name": "CBD",
+      "vibe": "Busy business district with the national archives, markets and cheap eats; quiet and less safe at night",
+      "stay_here_if": "You are on a tight budget or catching early buses (stay alert)"
+    },
+    {
+      "name": "Parklands",
+      "vibe": "Next to Westlands, with K1 and Indian restaurants, and close to the University of Nairobi's Chiromo campus",
+      "stay_here_if": "Your program is at the University of Nairobi"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Nairobi National Park",
+      "category": "outdoors",
+      "why": "Lions, rhinos, giraffes and buffalo grazing with skyscrapers on the horizon, 7 km from the CBD",
+      "price_note": "Non-resident adults USD 80, non-resident students and children USD 40 (from 1 October 2025), paid cashless via eCitizen; you also need a vehicle and driver or a tour",
+      "booking": "recommended",
+      "student_tip": "Go at opening (6am) for the best game viewing; share a driver or join a group game drive to split vehicle costs",
+      "verification": "verified",
+      "source": "https://ntvkenya.co.ke/news/what-youll-pay-to-visit-kenyas-parks-starting-october-1/"
+    },
+    {
+      "name": "Sheldrick Wildlife Trust Elephant Nursery",
+      "category": "unique",
+      "why": "Watch orphaned baby elephants being fed and mud-bathing, one hour a day (11am-12 noon)",
+      "price_note": "Donation USD 20 per non-resident adult, USD 5 under-12s, cash on arrival, plus the Nairobi National Park entry fee",
+      "booking": "required",
+      "student_tip": "Book by email directly with the Trust (no same-day bookings, no third-party tickets); arrive by 10:30am",
+      "verification": "verified",
+      "source": "https://www.sheldrickwildlifetrust.org/nursery-visit"
+    },
+    {
+      "name": "Giraffe Centre (Langata)",
+      "category": "outdoors",
+      "why": "Feed endangered Rothschild's giraffes from a raised platform; nature trail across the road",
+      "price_note": "Entry fee, higher for non-residents; check current rate",
+      "booking": "none",
+      "student_tip": "Pair with the elephant nursery on the same morning"
+    },
+    {
+      "name": "Karen Blixen Museum",
+      "category": "museum",
+      "why": "Farmhouse of the 'Out of Africa' author at the foot of the Ngong Hills",
+      "price_note": "Run by National Museums of Kenya; non-resident rate applies",
+      "booking": "none"
+    },
+    {
+      "name": "Nairobi National Museum and Snake Park",
+      "category": "museum",
+      "why": "Kenya's history, early human fossils, art and a botanical garden",
+      "price_note": "National Museums of Kenya entry; non-residents pay more",
+      "booking": "none"
+    },
+    {
+      "name": "Karura Forest",
+      "category": "outdoors",
+      "why": "Big urban forest with waterfalls, caves and bike and running trails, saved from developers by Wangari Maathai",
+      "price_note": "Small entry fee, higher for non-residents; bike hire available",
+      "booking": "none",
+      "student_tip": "Safer for walking and running than city streets; go in daylight"
+    },
+    {
+      "name": "Bomas of Kenya",
+      "category": "culture",
+      "why": "Traditional homesteads and daily dance performances from Kenya's many communities",
+      "price_note": "Entry fee; afternoon show included",
+      "booking": "none"
+    },
+    {
+      "name": "Maasai Market",
+      "category": "food",
+      "why": "Rotating open-air craft market for beadwork, kikoys, carvings and soapstone",
+      "price_note": "Free entry; bargain hard",
+      "booking": "none",
+      "student_tip": "Locations rotate by day (malls and the CBD); check the current schedule"
+    },
+    {
+      "name": "Kenyatta International Convention Centre (KICC) rooftop",
+      "category": "viewpoint",
+      "why": "Helipad viewpoint over the CBD skyline and, on clear days, to the national park",
+      "price_note": "Small fee to go up",
+      "booking": "none"
+    },
+    {
+      "name": "Ngong Hills",
+      "category": "outdoors",
+      "why": "Ridge hike with views over the Rift Valley and Nairobi",
+      "price_note": "Small KFS entry fee; go with a group or ranger",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Uhuru Park and Central Park picnics (daytime)",
+    "Street art and galleries in Kilimani and the CBD; the GoDown Arts Centre events",
+    "Matatu culture: ride a decorated 'nganya' on a busy route in daylight",
+    "Sunday flea market and live music at K1 Klubhouse",
+    "City Market for spices, flowers and cheap lunches",
+    "Arboretum walks in Kileleshwa"
+  ],
+  "student_discounts": [
+    "Non-resident student rate at Nairobi National Park (USD 40 instead of USD 80); KWS student rates may need advance approval and student ID",
+    "Students registered at Kenyan universities with a student pass can often get resident or student rates at parks and museums",
+    "Bring a university ID and ISIC for museum student prices"
+  ],
+  "hidden_gems": [
+    "Nairobi Gallery in the old PC's office, next to the city's 'point zero'",
+    "Kazuri bead workshop in Karen, where single mothers make ceramic beads",
+    "Oloolua Nature Trail in Karen (waterfall and caves)",
+    "Unseen Nairobi rooftop indie cinema in Kilimani",
+    "Paradise Lost caves and waterfall in Kiambu"
+  ],
+  "day_trips": [
+    {
+      "name": "Hell's Gate National Park and Lake Naivasha",
+      "minutes": 120,
+      "mode": "car or matatu to Naivasha",
+      "why": "Cycle among zebras and giraffes in a gorge, then a boat to see hippos"
+    },
+    {
+      "name": "Mount Longonot",
+      "minutes": 90,
+      "mode": "car or matatu towards Naivasha",
+      "why": "Volcano rim hike with crater views"
+    },
+    {
+      "name": "Ngong Hills",
+      "minutes": 60,
+      "mode": "ride-hail or matatu to Ngong town",
+      "why": "Ridge walk over the Rift Valley"
+    },
+    {
+      "name": "Lake Nakuru National Park",
+      "minutes": 180,
+      "mode": "car via Nakuru",
+      "why": "Rhinos, flamingos and tree-climbing lions; better as an overnight"
+    },
+    {
+      "name": "Amboseli National Park",
+      "minutes": 240,
+      "mode": "safari vehicle via Emali",
+      "why": "Elephants under Kilimanjaro; stay at least one night"
+    },
+    {
+      "name": "Masai Mara National Reserve",
+      "minutes": 330,
+      "mode": "safari vehicle or 45-minute flight from Wilson Airport",
+      "why": "Kenya's best game viewing and the wildebeest migration (about Jul-Oct); 2-3 nights minimum"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "arusha",
+    "cape-town",
+    "johannesburg",
+    "accra"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Nyama choma (grilled goat or beef) with kachumbari salad",
+      "Ugali with sukuma wiki (collard greens)",
+      "Pilau and Swahili coastal dishes",
+      "Chapati and beans (a cheap staple)",
+      "Mutura (Kenyan sausage) and smokies from street stalls",
+      "Kenyan tea (chai) and AA-grade Kenyan coffee",
+      "Tusker beer"
+    ],
+    "cheap_eats": [
+      "Kibandas (roadside food kiosks) for ugali, githeri and chapati",
+      "Nyama choma joints in Westlands and Kenyatta Market",
+      "Java House and Artcaffe chains for reliable, mid-priced meals",
+      "Indian food in Parklands and Ngara"
+    ],
+    "coffee": [
+      "Spring Valley Coffee",
+      "Connect Coffee",
+      "Java House",
+      "Dormans"
+    ],
+    "markets": [
+      "Maasai Market (rotating)",
+      "City Market",
+      "Toi Market (secondhand clothes)",
+      "Marula Studios and Kitengela Glass for crafts"
+    ],
+    "typical_prices": {
+      "coffee": 300,
+      "beer": 300,
+      "cheap_meal": 400,
+      "sit_down_meal": 1500,
+      "currency": "KES",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Westlands",
+        "vibe": "Clubs, rooftop bars and lounges; the busiest area on Friday and Saturday"
+      },
+      {
+        "name": "Kilimani and Lavington",
+        "vibe": "Cocktail bars, restaurants and smaller lounges"
+      },
+      {
+        "name": "Parklands",
+        "vibe": "Live music and reggae nights at K1, Indian food late"
+      },
+      {
+        "name": "Karen",
+        "vibe": "Garden bars and weekend afternoon drinks"
+      }
+    ],
+    "venues": [
+      {
+        "name": "The Alchemist",
+        "type": "bar and live music venue",
+        "note": "Westlands institution with DJs, live music, food trucks and open-air movie nights"
+      },
+      {
+        "name": "K1 Klubhouse",
+        "type": "bar and market",
+        "note": "Parklands bar and restaurant running for more than 25 years; reggae on Thursdays and a Sunday flea market with live music"
+      }
+    ],
+    "venues_note": "Both were recommended as open in 2026 travel coverage; verify on their social media before display.",
+    "typical_hours": "Bars busy from about 8pm; clubs run to 4-6am on weekends. Kenyan law and county licences set alcohol hours; police occasionally enforce closing times.",
+    "dress_code_note": "Smart casual in Westlands clubs and rooftop bars; some refuse shorts or flip-flops. Casual at K1 and the Alchemist.",
+    "student_nights": "No formal student nights; Wednesday and Thursday 'ladies' nights' and happy hours (often 5-7pm) are the cheap options."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "verified",
+    "source": "https://cadataapi.state.gov/api/CountryTravelInformation"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in public spaces is not allowed, and the Alcoholic Drinks Control Act lets police arrest anyone drunk or disorderly near public places (maximum KES 500 fine and/or three months). Smoking is allowed only in designated areas.",
+    "verification": "verified",
+    "source": "https://cadataapi.state.gov/api/CountryTravelInformation"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Back-to-school calm; good wildlife viewing in the dry season"
+    ],
+    "Mar": [
+      "WRC Safari Rally around Naivasha (dates vary)"
+    ],
+    "Jun": [
+      "Madaraka Day, 1 June (public holiday)"
+    ],
+    "Jul": [
+      "Wildebeest migration arrives in the Masai Mara (about Jul-Oct)"
+    ],
+    "Oct": [
+      "Mashujaa (Heroes) Day, 20 October",
+      "Wildebeest migration still in the Masai Mara early in the month"
+    ],
+    "Dec": [
+      "Jamhuri (Independence) Day, 12 December",
+      "Christmas and New Year concerts and festivals"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Jan",
+      "Feb",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "shoulder": [
+      "Jun",
+      "Oct",
+      "Dec"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Mar-May",
+        "why": "Long rains: flooding, muddy park roads and traffic chaos"
+      },
+      {
+        "month": "Nov",
+        "why": "Short rains; afternoon storms"
+      },
+      {
+        "month": "Jun-Jul",
+        "why": "Cool and grey (lows near 10°C); bring a jacket"
+      }
+    ],
+    "weather_summary": "Mild all year because of the altitude (about 1,700 m): warm days around 22-28°C and cool nights. Long rains about March-May, short rains about November; June-August is cool and dry. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      1200,
+      2800
+    ],
+    "budget_hotel": [
+      4000,
+      8000
+    ],
+    "mid_hotel": [
+      8000,
+      18000
+    ],
+    "daily_budget": 6000,
+    "currency": "KES",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "2% of the accommodation cost for all paid stays at regulated hotels (the national tourism levy, collected by the Tourism Fund and usually built into the room rate).",
+      "verification": "verified",
+      "source": "https://www.tourismfund.go.ke/levy/"
+    }
+  },
+  "safety": {
+    "overall": "Kenya is State Department Level 3 (Reconsider Travel) since October 2026, citing an Ebola Bundibugyo outbreak linked to Nairobi, crime, terrorism, kidnapping, unrest and traffic. In practice students live and study in Nairobi safely by using ride-hail apps door to door, avoiding walking after dark, keeping phones out of sight and staying away from protests.",
+    "pickpocket_hotspots": [
+      "CBD streets and matatu stages (Kencom, Ambassadeur, the bus station)",
+      "Maasai Market and City Market crowds",
+      "Car windows in traffic (phone snatching)",
+      "Moi Avenue and River Road"
+    ],
+    "scams": [
+      "Fake 'students' or 'refugees' with sad stories asking for money",
+      "Unlicensed safari touts selling cheap trips; use KATO-member or licensed operators",
+      "Fake eTA and visa websites charging extra; apply only at etakenya.go.ke",
+      "Gold and investment schemes, which the State Department says commonly target Americans",
+      "Robbers on motorbikes snatching bags and phones"
+    ],
+    "areas_caution_night": [
+      "Eastleigh and Kibera: State Department Do Not Travel (crime and kidnapping), day or night",
+      "CBD after dark",
+      "Uhuru Park and other parks after dark"
+    ],
+    "emergency": "999, 112 or 911",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/TravelAdvisories",
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "M-Pesa for almost everything; cards in malls, hotels and restaurants; small cash for matatus and tips.",
+    "tap_water": "Do not drink tap water; use bottled or filtered water.",
+    "plug": "Type G (British), 240V",
+    "sim_esim": "See country rules.",
+    "closures": "Public holidays include Madaraka Day (1 June), Mashujaa Day (20 October) and Jamhuri Day (12 December); many offices close on Sundays. Protests can shut parts of the CBD at short notice: follow local news and the US Embassy's alerts.",
+    "lgbtq": "Same-sex activity is criminalised (up to 14 years) and discrimination is widespread; Nairobi has quiet, private LGBTQ+ networks, but public discretion is essential. See country rules.",
+    "accessibility": "Hard: uneven pavements, few ramps, no accessible matatus. Malls, newer hotels and the SGR terminus are the most accessible; ride-hail apps are the practical option."
+  },
+  "etiquette": [
+    "Greet before you ask ('Habari?' or 'Sasa?'); handshakes are normal",
+    "Ask before photographing people, especially Maasai traders",
+    "Dress casually but neatly; Nairobians dress up more than visitors expect",
+    "Use your right hand to give and receive",
+    "Patience matters: 'Kenyan time' is real, but don't be late for official appointments"
+  ],
+  "rules_and_fines_2026": [
+    "eTA required before boarding: from USD 30 at etakenya.go.ke",
+    "Plastic carrier bags banned: fines of KES 2-4 million or 1-4 years in jail under the 2017 ban; leave duty-free bags at the airport",
+    "Drunk and disorderly in public: arrest without warrant, up to KES 500 fine and/or three months",
+    "Smoking only in designated areas",
+    "National park fees are cashless via eCitizen; non-resident adults pay USD 80 at Nairobi National Park since 1 October 2025",
+    "Destroying Kenyan banknotes is a crime; you may leave with no more than KES 100,000"
+  ],
+  "whats_new_2026": [
+    "State Department raised Kenya to Level 3 (Reconsider Travel) on 19 October 2026",
+    "CDC Level 1 notice (19 October 2026) for Ebola Bundibugyo cases linked to Nairobi",
+    "New KWS conservation fees in force since 1 October 2025, the first rise in about 18 years"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "wildlife",
+      "safari",
+      "nature",
+      "nightlife",
+      "food",
+      "hiking"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jul",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "City costs are low, but park fees (USD, non-resident rates) and safari vehicles drive the budget; a Masai Mara trip adds hundreds of dollars. Arusha is a 5-6 hour shuttle away; Masai Mara, Lake Naivasha, Amboseli, Diani and Lamu are not yet in the catalog."
+  },
+  "entry_us_citizens": {
+    "summary": "See country rules: eTA required before travel (from USD 30).",
+    "verification": "verified",
+    "source": "https://www.etakenya.go.ke/faqs"
+  },
+  "sources": [
+    {
+      "label": "Kenya Railways: PickNDrop bus schedules (July 2025)",
+      "url": "https://krc.co.ke/wp-content/uploads/2025/07/Nairobi-Commuter-Rail-Bus-Schedules.pdf",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Kenya Railways: Nairobi Commuter Rail routes and fares",
+      "url": "https://krc.co.ke/?p=3483",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Kenya Railways: Madaraka Express fares page",
+      "url": "https://krc.co.ke/train-fares/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "The Star: Madaraka Express fares (December 2025)",
+      "url": "https://www.the-star.co.ke/news/infographics/2025-12-04-madaraka-express-train-fare-nairobi-mombasa-trip",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "JKIA transport guide 2026",
+      "url": "https://airconnect.live/en/airports/nairobi-airport-transport-guide",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "NTV Kenya: park fees from 1 October 2025",
+      "url": "https://ntvkenya.co.ke/news/what-youll-pay-to-visit-kenyas-parks-starting-october-1/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Sheldrick Wildlife Trust: Nairobi Nursery visiting",
+      "url": "https://www.sheldrickwildlifetrust.org/nursery-visit",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Tourism Fund Kenya: 2% tourism levy",
+      "url": "https://www.tourismfund.go.ke/levy/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Kenya eTA official FAQ",
+      "url": "https://www.etakenya.go.ke/faqs",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Helen in Wonderlust: Nairobi nightlife (updated March 2026)",
+      "url": "https://www.heleninwonderlust.co.uk/?p=47986",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "US State Department travel advisories (data feed)",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "US State Department country information (data feed)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "CDC: Ebola Bundibugyo in Kenya travel notice",
+      "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya",
+      "accessed": "2026-11-27"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-27",
+    "verify_before_launch": [
+      "JKIA ride-hail and taxi fares (2026 guides conflict widely)",
+      "matatu route 34 fare",
+      "Madaraka Express economy fare (KRC page KES 1,000 vs 2025-2026 reports KES 1,500)",
+      "Giraffe Centre, Karen Blixen, National Museum and Karura fees",
+      "venue list",
+      "event dates for the study year",
+      "Ebola situation and Level 3 advisory status before departure"
+    ]
+  }
+}

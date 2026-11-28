@@ -1,0 +1,74 @@
+{
+  "code": "GH",
+  "name": "Ghana",
+  "schengen": false,
+  "eu": false,
+  "currency": "GHS (Ghanaian cedi)",
+  "languages": [
+    "English (official; used on signs, in business and at universities)",
+    "Akan languages (Twi, Fante) are the most widely spoken; Ga is the local language of Accra, Ewe is spoken in the Volta Region"
+  ],
+  "entry_us_citizens": {
+    "summary": "Ghana is outside Schengen, so Schengen rules do not apply. US citizens need a visa. The Ghana Immigration Service now issues tourist (B2) and business (B1) eVisas online at evisa.immigration.gov.gh: single entry only, valid for 90 days from issue, and the officer at the border decides the length of stay, up to 60 days. You need a passport valid six months beyond your departure with at least three blank pages, a return or onward ticket, proof of accommodation for the whole stay and recent bank or card statements as proof of funds. A valid yellow fever vaccination certificate is required for everyone over nine months old and is checked on arrival; travellers without one can be sent to airport health officials for vaccination. A visa on arrival (emergency entry visa) exists but is discretionary and costs more, so do not rely on it. Semester students need a student residence permit arranged through their host university; anyone present 90 days or more in a calendar year must also register for a non-citizen Ghana Card with the National Identification Authority.",
+    "cost": "eVisa USD 260 standard (96 hours), USD 338 priority (48 hours), USD 442 express (5 hours); emergency entry visa on arrival USD 200",
+    "verification": "verified",
+    "sources": [
+      "https://evisa.immigration.gov.gh/visa-information",
+      "https://evisa.immigration.gov.gh/applicant-guide.html",
+      "https://gis.gov.gh/fees-and-charges/",
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "entry_notes_unverified": "eVisa fees, validity, the 60-day stay limit, document list and the yellow fever rule are from the official Ghana eVisa portal (linked from gis.gov.gh) and its applicant guide, read on 2026-11-27. The USD 200 emergency entry visa and the student residence permit fee (GHS 259 for non-ECOWAS nationals) are from the Ghana Immigration Service fee schedule effective 15 May 2025. The 90-day Ghana Card registration rule is from the State Department. Whether Ghana's embassies in the US still issue paper visas alongside the eVisa was not checked (the embassy site refused automated fetches).",
+  "drinking_age": "18",
+  "cannabis": {
+    "status": "illegal for recreational use; strictly enforced",
+    "summary": "Recreational cannabis is illegal in Ghana and the police enforce drug laws, including at Kotoka airport. The Narcotics Control Commission Act allows licensed cultivation of low-THC hemp for industrial and medical purposes only; that licensing scheme gives visitors no right to buy, carry or use cannabis. Do not buy from street sellers or at beach parties: arrests, police shakedowns and extortion of foreigners are a real risk, and the US Embassy cannot get you released. Never carry anything across a border for someone else.",
+    "verification": "knowledge"
+  },
+  "cannabis_note": "Illegal status and strict enforcement are background knowledge consistent with the State Department's country information; the hemp-licensing details under the Narcotics Control Commission Act 2020 (Act 1019) and its later amendment were not reopened in this research. Smoking tobacco in public places is also illegal, and the State Department reports arrests for it.",
+  "emergency": {
+    "general": "112",
+    "us_state_department_listing": "211 (listed by the State Department for emergency services)",
+    "police": "191",
+    "fire": "192",
+    "ambulance": "193"
+  },
+  "emergency_note": "The State Department lists 211 for emergency services and says ambulances are scarce, poorly equipped and often slower than taking a taxi to a major hospital. 112, 191, 192 and 193 are background knowledge. The US Embassy in Accra is in Cantonments.",
+  "plugs": "Type G (British three square pins) is standard, with some older Type D sockets; 230V. Bring a UK-style adapter and a surge-protected power strip: power cuts ('dumsor') and voltage surges happen.",
+  "tipping": "Not obligatory but appreciated. 5-10% in sit-down restaurants if no service charge is on the bill, small tips (GHS 5-20) for porters and guides, and round up for drivers. Tip tour guides at Cape Coast and Elmina castles.",
+  "tap_water": "Not safe to drink. The State Department says tap water is not potable in many areas and that restaurants may serve tap water and tap-water ice unless you ask for bottled. Drink bottled water or the sealed 500 ml sachets ('pure water'), and brush teeth with bottled water if your stomach is sensitive.",
+  "payments": "Cash in cedis rules for tro-tros, markets, chop bars and taxis; carry small notes because change is scarce. Mobile money (MTN MoMo, Telecel Cash, AT Money) is how Ghanaians pay for almost everything; a visitor can usually register a MoMo wallet on a local SIM with a passport, though rules on ID (increasingly the Ghana Card) tighten often. Cards work at malls, hotels and upmarket restaurants in Accra but the State Department warns that card skimming and tampered terminals are common: keep your card in sight, prefer ATMs inside banks and malls, and watch your statements. US dollars are exchanged at forex bureaus; old or torn notes are refused.",
+  "rideshare_apps": [
+    "Uber",
+    "Bolt",
+    "Yango"
+  ],
+  "rideshare_note": "Uber, Bolt and Yango are widely used in Accra and Kumasi and are the easiest way for newcomers to get around without haggling; drivers often ask to be paid in cash or cancel after asking your destination. Check the plate and driver before getting in. Tro-tros (shared minibuses) carry most people cheaply but the State Department calls their safety standards substandard.",
+  "transit_note": "Long-distance travel is by intercity coach (STC, VIP Jeoun) or shared minibus, and domestic flights link Accra with Kumasi, Tamale and Takoradi. The Accra-Cape Coast highway has many crashes; avoid road travel after dark outside cities. Police checkpoints are routine; carry your passport or a copy plus your visa.",
+  "lgbtq_note": "Ghana's criminal code punishes 'unnatural carnal knowledge', used against consensual same-sex relations, as a misdemeanour with up to three years in prison; the State Department reports arrests and extortion attempts. On 29 May 2026 Parliament passed the Human Sexual Rights and Family Values Bill, which would add prison terms for identifying as LGBTQ+ and for promoting or supporting LGBTQ+ rights. In early June 2026 President Mahama said the bill would first undergo legal review by his advisers and the Attorney General; as of this research no report of presidential assent was found. Treat the climate as hostile: avoid public displays of affection, be careful with dating apps (police stings and extortion have been reported) and with what you post online.",
+  "lgbtq_note_sources": [
+    "https://cadataapi.state.gov/api/CountryTravelInformation",
+    "https://www.africanews.com/2026/06/02/ghanas-anti-lgbtq-bill-faces-further-review/"
+  ],
+  "safety_note": "The State Department rates Ghana Level 2 for crime, poor health infrastructure, violence against women and violence against lesbian and gay travellers, and advises reconsidering travel to the northern border areas (Upper East, North East, Upper West, and the Savannah Region west of the N12) because of crime. In Accra the main risks are bag and phone snatching, pickpocketing in crowded markets, night-time muggings in quiet areas and romance or gold-deal scams. The coast has powerful rip currents: the State Department strongly discourages swimming in the sea even for strong swimmers.",
+  "health_notes": "Yellow fever vaccination is required for entry (all travellers 9 months and older) and must be on your yellow card; CDC also notes a yellow fever outbreak in the Upper West Region (Level 2 notice, November 2026). Malaria is present everywhere in Ghana, including Accra, all year: CDC recommends prescription antimalarials (atovaquone-proguanil, doxycycline, mefloquine or tafenoquine) for all travellers, plus DEET or picaridin repellent and sleeping under a net or in air-conditioning. Dengue, typhoid, cholera, rabies, meningitis and schistosomiasis (do not swim in fresh water such as Lake Volta) also occur; see a travel clinic 4-6 weeks before departure about hepatitis A and B, typhoid, meningitis and rabies vaccines. Do not drink tap water or ice of unknown origin. Air pollution peaks with the Harmattan dust from October to February. Private hospitals in Accra are adequate for most problems but want payment up front, often in cash, and serious cases need evacuation, so carry insurance with medical evacuation. Counterfeit medicines are common: bring prescriptions in original packaging. CDC page: https://wwwnc.cdc.gov/travel/destinations/traveler/none/ghana",
+  "health_notes_sources": [
+    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ghana",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-27",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gha.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution, published 7 July 2026 (6 July US Eastern time), read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-27 because travel.state.gov blocks automated page fetches. Reconsider Travel applies to the northern border regions named in the safety note.",
+  "sim": "Buy a prepaid SIM from MTN (best coverage), Telecel or AirtelTigo at the airport or an official shop; registration needs your passport and is linked to the Ghana Card system, so expect forms. MTN data bundles are cheap and MoMo runs on the same SIM. eSIMs naming Ghana work for short stays.",
+  "driving_side": "right",
+  "student_cards": "Bring your university ID and an ISIC card; Ghanaian sites usually price by nationality (Ghanaian, other ECOWAS, non-resident foreigner) rather than by student status, but student rates exist at some museums and castles. US study-abroad programmes usually work with the University of Ghana (Legon) or Ashesi.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://gna.org.gh/2023/01/one-percent-tourism-levy-what-you-need-to-know/"
+  ],
+  "verification": "knowledge"
+}

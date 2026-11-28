@@ -1,0 +1,602 @@
+{
+  "id": "accra",
+  "name": "Accra",
+  "country_code": "GH",
+  "region": "West Africa",
+  "lat": 5.6037,
+  "lng": -0.187,
+  "timezone": "Africa/Accra",
+  "currency": "GHS",
+  "languages": [
+    "English",
+    "Twi",
+    "Ga"
+  ],
+  "tagline": "Highlife and Afrobeats in Osu, street art in Jamestown, and the slave castles of Cape Coast a day trip away.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "University of Ghana (Legon)",
+      "Ashesi University (Berekuso, outside Accra)",
+      "University of Professional Studies, Accra",
+      "CIEE, SIT and many US university programs"
+    ],
+    "note": "Ghana is the most popular sub-Saharan destination for US study abroad after South Africa; most programs are based at the University of Ghana's Legon campus in north Accra, so plan for traffic between campus and Osu."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "ACC",
+        "name": "Kotoka International",
+        "km_to_center": 10
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "STC (state transport) and VIP Jeoun coaches leave from their own stations (STC at Kaneshie and Circle) for Kumasi, Cape Coast, Takoradi and Tamale; cheaper shared minibuses leave from Kaneshie, Circle and Tema Station when full. Long-distance buses to Lomé and Abidjan also run from Accra."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "ACC",
+      "mode": "ride-hail app",
+      "route": "Bolt, Yango or Uber from the app pickup zone at Terminal 3",
+      "to": "Osu / Airport Residential / central Accra",
+      "minutes": 30,
+      "price": null,
+      "currency": "GHS",
+      "notes": "Usually the cheapest and least hassle. 2026 guides disagree on the fare: one quotes about GHS 30-60 with Bolt cheapest, another GHS 80-200 depending on traffic. Check the app's estimate before booking. Many drivers ask for cash; keep small notes. Evening rush hour can double the time.",
+      "verification": "estimate",
+      "sources": [
+        "https://airconnect.live/en/airports/accra-airport-transport-guide",
+        "https://www.travelwithhello.com/blog/ghana-transport-guide"
+      ]
+    },
+    {
+      "from_iata": "ACC",
+      "mode": "taxi",
+      "route": "Official yellow taxi rank outside arrivals",
+      "to": "Central Accra / Osu",
+      "minutes": 30,
+      "price": 100,
+      "currency": "GHS",
+      "notes": "Quoted at about GHS 100-200 in 2026; the figure here is the low end. Taxis are unmetered in practice: agree the price before loading bags. Ignore unmarked drivers and touts inside the terminal.",
+      "verification": "estimate",
+      "source": "https://airconnect.live/en/airports/accra-airport-transport-guide"
+    },
+    {
+      "from_iata": "ACC",
+      "mode": "hotel transfer",
+      "route": "Pre-booked pickup arranged by your hotel or program",
+      "to": "Your accommodation",
+      "minutes": 30,
+      "price": null,
+      "currency": "GHS",
+      "notes": "Most study-abroad programs meet arriving students; otherwise hotels charge roughly GHS 120-250. Worth it for a first late-night arrival.",
+      "verification": "estimate",
+      "source": "https://airconnect.live/en/airports/accra-airport-transport-guide"
+    }
+  ],
+  "getting_around": {
+    "walkability": 2,
+    "transit_summary": "No metro or tram. Locals ride tro-tros (privately run minibuses on fixed routes, with a 'mate' calling the destination) and shared 'line' taxis; visitors mostly use Bolt, Yango or Uber. Fares are set nationally by the transport unions and rose 8% on 26 September 2026. Traffic is heavy at rush hours and pavements are patchy, so walking long distances is slow and hot.",
+    "tickets": [
+      {
+        "name": "Tro-tro minimum intra-city fare",
+        "price": 5.5,
+        "currency": "GHS",
+        "notes": "Pay the mate in cash during the ride; longer intra-city routes go up to about GHS 37. Up from GHS 5.00 on 26 September 2026.",
+        "verification": "verified",
+        "source": "https://www.myjoyonline.com/public-transport-fares-go-up-by-8-from-september-26-check-how-much-you-will-pay/"
+      },
+      {
+        "name": "Shared taxi, first kilometre",
+        "price": 1.9,
+        "currency": "GHS",
+        "notes": "Shared 'line' taxis on fixed routes; 'dropping' (hiring the whole taxi) is negotiated and far more.",
+        "verification": "verified",
+        "source": "https://www.myjoyonline.com/public-transport-fares-go-up-by-8-from-september-26-check-how-much-you-will-pay/"
+      }
+    ],
+    "passes": [
+      "No passes or travel cards; carry small cedi notes for tro-tros and taxis.",
+      "Ask locals or the Trotro or Google Maps apps for tro-tro routes; stations like Circle, Kaneshie and 37 are hubs."
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Bolt",
+      "Yango",
+      "Uber",
+      "Google Maps",
+      "MTN MoMo"
+    ],
+    "rideshare": [
+      "Bolt",
+      "Yango",
+      "Uber"
+    ],
+    "bikes_scooters": "No public bike or scooter share. Okada motorbike taxis are common, but their legal status has long been contested and crashes are frequent; avoid them.",
+    "night_transport": "Tro-tros thin out after about 9pm. Use Bolt, Yango or Uber at night rather than walking or hailing unmarked cars."
+  },
+  "neighborhoods": [
+    {
+      "name": "Osu",
+      "vibe": "Oxford Street shops, bars, restaurants and most of the nightlife; busy and loud",
+      "stay_here_if": "You want to walk to bars and food and meet other travellers"
+    },
+    {
+      "name": "Labone / Cantonments",
+      "vibe": "Leafy, quieter streets with cafes and guesthouses, next to Osu",
+      "stay_here_if": "You want calm nights but quick rides to Osu"
+    },
+    {
+      "name": "Airport Residential / East Airport",
+      "vibe": "Business hotels, malls and expat restaurants near Kotoka",
+      "stay_here_if": "You have early flights or want polished, safe-feeling streets"
+    },
+    {
+      "name": "East Legon",
+      "vibe": "Upmarket suburb with lounges, art spaces and newer nightlife, near the University of Ghana",
+      "stay_here_if": "Your program is at Legon"
+    },
+    {
+      "name": "Jamestown / Ussher Town",
+      "vibe": "Old Ga fishing quarter with colonial forts, the lighthouse and street art; few places to stay",
+      "stay_here_if": "You want history and photography (visit by day with a local guide)"
+    },
+    {
+      "name": "Labadi / Teshie",
+      "vibe": "Beach bars, weekend music on the sand, some guesthouses",
+      "stay_here_if": "You want beach weekends (but never swim: rip currents are deadly)"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Kwame Nkrumah Memorial Park and Mausoleum",
+      "category": "history",
+      "why": "Resting place and museum of Ghana's first president, on the spot where he declared independence in 1957",
+      "price_note": "Non-Ghanaian adults GHS 100, tertiary students GHS 60; open Mon-Sat 9am-7pm, Sun from 10am",
+      "booking": "none",
+      "student_tip": "Bring your student ID for the GHS 60 rate",
+      "verification": "verified",
+      "source": "https://knmp.gov.gh/visiting-hours-rates/"
+    },
+    {
+      "name": "Jamestown and the lighthouse",
+      "category": "neighborhood",
+      "why": "Accra's oldest quarter: Ussher and James forts, fishing boats, boxing gyms and murals from the Chale Wote festival",
+      "price_note": "Free to walk; small fees to climb the lighthouse and for local guides",
+      "booking": "none",
+      "student_tip": "Go with a local guide or community tour; ask before photographing people"
+    },
+    {
+      "name": "Makola Market",
+      "category": "food",
+      "why": "Huge, chaotic central market for fabric, beads, spices and street food",
+      "price_note": "Free entry",
+      "booking": "none",
+      "student_tip": "Go in the morning, carry little, and keep your phone in a front pocket"
+    },
+    {
+      "name": "Independence Square and Black Star Gate",
+      "category": "landmark",
+      "why": "Vast parade ground and the arch topped with the black star, built for independence",
+      "price_note": "Free to view from outside",
+      "booking": "none"
+    },
+    {
+      "name": "W.E.B. Du Bois Memorial Centre",
+      "category": "history",
+      "why": "Home and grave of the African American scholar who moved to Ghana; key for Pan-African history",
+      "price_note": "Small entrance fee; check at the gate",
+      "booking": "none"
+    },
+    {
+      "name": "Artists Alliance Gallery",
+      "category": "culture",
+      "why": "Three floors of Ghanaian painting, sculpture and crafts near Labadi",
+      "price_note": "Free to browse",
+      "booking": "none"
+    },
+    {
+      "name": "Labadi and Kokrobite beaches",
+      "category": "outdoors",
+      "why": "Weekend beach bars, drumming and live music on the sand",
+      "price_note": "Labadi charges a small entry fee at weekends; Kokrobite is about an hour west",
+      "booking": "none",
+      "student_tip": "Do not swim: the State Department warns that rip currents drown people every year"
+    },
+    {
+      "name": "Cape Coast Castle (day trip)",
+      "category": "history",
+      "why": "UNESCO-listed slave-trade fort with the dungeons and the 'Door of No Return'; the most moving site in Ghana",
+      "price_note": "Non-Ghanaian adults GHS 80, non-Ghanaian tertiary students with ID GHS 60 (fees reviewed July 2023); open 9am-4:30pm",
+      "booking": "none",
+      "student_tip": "Combine with Elmina Castle and Kakum's canopy walk; stay overnight in Cape Coast rather than doing 7 hours of road in a day",
+      "verification": "verified",
+      "source": "https://gmmb.gov.gh/cape-coast-castle-cape-coast-1653/"
+    },
+    {
+      "name": "Aburi Botanical Gardens (day trip)",
+      "category": "outdoors",
+      "why": "Cooler hill gardens on the Akuapem ridge, about an hour north, with craft villages on the way",
+      "price_note": "Modest entrance fee",
+      "booking": "none"
+    },
+    {
+      "name": "National Museum of Ghana",
+      "category": "museum",
+      "why": "Ghana's main collection of archaeology, Asante gold-weights and ethnography",
+      "price_note": "Opening status and fees change; check before going",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walking Jamestown's streets and murals",
+    "Independence Square and the Black Star Gate",
+    "Browsing the Artists Alliance Gallery and the Arts Centre craft market (bargain hard)",
+    "Sunset drinks at a Labadi beach bar",
+    "Live highlife nights where entry is free or a few cedis",
+    "Street food: kelewele, waakye and roasted plantain for a few cedis"
+  ],
+  "student_discounts": [
+    "Tertiary-student rates at the Nkrumah Memorial Park (GHS 60 vs GHS 100) and at Cape Coast and Elmina castles with ID",
+    "University of Ghana students can use campus facilities, cafeterias and the Legon botanical gardens cheaply",
+    "Bring both your US university ID and an ISIC card; sites usually want a photo ID that says student"
+  ],
+  "hidden_gems": [
+    "Nubuke Foundation and Gallery 1957 for contemporary Ghanaian art",
+    "Jamestown boxing gyms (ask a guide to arrange a visit)",
+    "Legon Botanical Gardens' canopy walk and lake on the University of Ghana side of town",
+    "Coffin workshops in Teshie, where fantasy coffins are carved as fish, planes and cocoa pods",
+    "Shai Hills Resource Reserve for baboons and caves, an hour east"
+  ],
+  "day_trips": [
+    {
+      "name": "Cape Coast and Elmina castles",
+      "minutes": 210,
+      "mode": "STC or VIP coach or shared minibus west on the coast road",
+      "why": "Slave-trade forts, Kakum National Park canopy walkway; best as an overnight"
+    },
+    {
+      "name": "Aburi Botanical Gardens",
+      "minutes": 60,
+      "mode": "tro-tro from Tetteh Quarshie or ride-hail",
+      "why": "Cool hills, gardens, woodcarving villages"
+    },
+    {
+      "name": "Kokrobite beach",
+      "minutes": 60,
+      "mode": "tro-tro or ride-hail west",
+      "why": "Laid-back beach with music and art scene"
+    },
+    {
+      "name": "Shai Hills Resource Reserve",
+      "minutes": 75,
+      "mode": "car or ride-hail east",
+      "why": "Baboons, antelope, caves and a hike"
+    },
+    {
+      "name": "Akosombo and Lake Volta",
+      "minutes": 150,
+      "mode": "bus or car north-east",
+      "why": "Huge dam and lake, boat trips, Volta Region hills beyond"
+    },
+    {
+      "name": "Ada Foah",
+      "minutes": 120,
+      "mode": "car or bus east",
+      "why": "Estuary of the Volta, sandbar beaches and turtle season"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "dakar",
+    "lisbon",
+    "marrakech",
+    "nairobi",
+    "johannesburg"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Jollof rice (and the Ghana-vs-Nigeria jollof debate)",
+      "Waakye (rice and beans with shito pepper sauce, from a street stall at breakfast)",
+      "Banku or fufu with light soup, groundnut soup or okra stew",
+      "Kelewele (spiced fried plantain, a night snack)",
+      "Red red (bean stew with fried plantain)",
+      "Grilled tilapia with banku",
+      "Sobolo (hibiscus drink) and fresh coconut"
+    ],
+    "cheap_eats": [
+      "Chop bars (local canteens) for fufu and banku",
+      "Waakye and kenkey stalls in the morning",
+      "Kelewele and kebab sellers on Oxford Street at night",
+      "Papaye in Osu for fried rice and chicken"
+    ],
+    "coffee": [
+      "Ghanaian cafes such as Cafe Kwae and Vida e Caffè outlets in Osu and Airport",
+      "Instant coffee is the norm in local spots; try Ghanaian cocoa drinks instead"
+    ],
+    "markets": [
+      "Makola",
+      "Kaneshie",
+      "Osu night market",
+      "Arts Centre (Centre for National Culture) craft market"
+    ],
+    "typical_prices": {
+      "coffee": 40,
+      "beer": 25,
+      "cheap_meal": 50,
+      "sit_down_meal": 180,
+      "currency": "GHS",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Osu (Oxford Street and side lanes)",
+        "vibe": "The centre of Accra nightlife: pavement bars, live highlife, clubs and late street food"
+      },
+      {
+        "name": "East Legon",
+        "vibe": "Upmarket lounges and clubs, a growing scene near the university"
+      },
+      {
+        "name": "Labadi beach",
+        "vibe": "Weekend beach parties and reggae nights on the sand"
+      },
+      {
+        "name": "Airport and Labone",
+        "vibe": "Rooftop and hotel bars, cocktail lounges"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Republic Bar & Grill",
+        "type": "bar with live music",
+        "note": "Small, packed Osu bar opened in 2012, known for live highlife nights and cocktails made with local ingredients such as palm wine and sobolo"
+      },
+      {
+        "name": "+233 Jazz Bar & Grill",
+        "type": "live music venue",
+        "note": "North Ridge jazz and highlife club with bands most nights; hosted International Jazz Day concerts in 2026"
+      }
+    ],
+    "venues_note": "Both venues were confirmed operating in 2025-2026 press coverage; check social media before display, as Accra venues open and close often.",
+    "typical_hours": "Bars fill from about 9pm; clubs get going after midnight and run to 3-5am on Fridays and Saturdays. December ('Detty December') is the peak party season.",
+    "dress_code_note": "Smart casual for lounges and clubs; some clubs refuse shorts and slippers. Beach bars are relaxed.",
+    "student_nights": "No formal student nights; Legon students head to East Legon and Osu on Fridays, and many live music bars charge little or no entry midweek."
+  },
+  "cannabis": {
+    "status": "illegal",
+    "summary": "See country rules.",
+    "verification": "knowledge"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Not banned outright but frowned upon in the street away from beach bars and 'drinking spots'. Never drink and drive: police checkpoints are frequent. Smoking in public places is illegal.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Independence Day parade, 6 March"
+    ],
+    "Apr": [
+      "International Jazz Day concerts at Accra's jazz bars (30 April)"
+    ],
+    "Aug": [
+      "Emancipation Day events at Cape Coast and Assin Manso (around 1 August)",
+      "Chale Wote Street Art Festival in Jamestown",
+      "Homowo, the Ga harvest festival (Aug-Sep)"
+    ],
+    "Dec": [
+      "'Detty December': concerts, AfroFuture festival and diaspora homecoming parties",
+      "Christmas and New Year's Eve street parties"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jul",
+      "Aug",
+      "Oct"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "May-Jun",
+        "why": "Main rainy season: heavy downpours and flash floods that jam traffic"
+      },
+      {
+        "month": "Dec",
+        "why": "Detty December: flights and hotels triple in price and book out; traffic is gridlocked"
+      },
+      {
+        "month": "Dec-Feb",
+        "why": "Harmattan dust haze and poor air quality"
+      }
+    ],
+    "weather_summary": "Hot and humid all year (around 24-32°C), with a main rainy season from about April to June and shorter rains in September-October; the Harmattan brings dusty, hazy air from about December to February. Pull exact monthly averages from Open-Meteo."
+  },
+  "costs": {
+    "hostel_bed": [
+      100,
+      250
+    ],
+    "budget_hotel": [
+      450,
+      900
+    ],
+    "mid_hotel": [
+      900,
+      1800
+    ],
+    "daily_budget": 650,
+    "currency": "GHS",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "1% of the accommodation cost for all paid stays at registered hotels, guesthouses and hostels (the Tourism Development Levy, collected by the operator and usually shown on the bill).",
+      "verification": "verified",
+      "source": "https://gna.org.gh/2023/01/one-percent-tourism-levy-what-you-need-to-know/"
+    }
+  },
+  "safety": {
+    "overall": "Accra is friendly and calmer than many big West African cities, but the State Department rates Ghana Level 2 for crime. Bag and phone snatching, pickpocketing in markets and night muggings in quiet streets are the main risks; violent crime mostly happens at night and in isolated places.",
+    "pickpocket_hotspots": [
+      "Makola Market and Kantamanto",
+      "Circle and Kaneshie tro-tro stations",
+      "Oxford Street, Osu, at night",
+      "Kotoka arrivals hall"
+    ],
+    "scams": [
+      "Unofficial 'helpers' and porters at Kotoka airport; use uniformed porters and the app or official taxi rank",
+      "Card skimming and tampered card machines: keep your card in sight and use ATMs inside banks or malls",
+      "Gold, diamond and 'investment' deals offered to foreigners; the State Department reports large losses",
+      "Romance and online dating scams, sometimes followed by extortion",
+      "Staged accidents where someone bumps your car and demands money"
+    ],
+    "areas_caution_night": [
+      "Unlit beach areas and quiet streets after dark; take a ride-hail door to door",
+      "Jamestown after dark without a local contact"
+    ],
+    "emergency": "112 (State Department lists 211); police 191, ambulance 193",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://cadataapi.state.gov/api/TravelAdvisories"
+    ]
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cash and mobile money (MTN MoMo) for daily life; cards at malls, hotels and upmarket restaurants. Watch for card skimming.",
+    "tap_water": "Not safe to drink; use bottled water or sealed sachets.",
+    "plug": "Type G (British), 230V",
+    "sim_esim": "See country rules.",
+    "closures": "Shops often close early on Sundays, when many people are at church. Big public holidays include Independence Day (6 March), Christmas and Easter; power cuts ('dumsor') can close small businesses. Check the current holiday list, which the government has changed in recent years.",
+    "lgbtq": "Not safe to be open. Same-sex relations are criminalised and Parliament passed a harsher anti-LGBTQ+ bill in May 2026 that was awaiting presidential assent at last check; see country rules.",
+    "accessibility": "Difficult: broken or missing pavements, open gutters, few ramps and no accessible public transport. Malls and international hotels are the most accessible places."
+  },
+  "etiquette": [
+    "Greet people before asking anything ('Good morning, how are you?'); skipping greetings is rude",
+    "Give, receive and eat with your right hand",
+    "Dress modestly in markets, churches and villages",
+    "Ask before photographing people, especially in Jamestown and markets",
+    "Older people and chiefs are addressed with respect; at the castles, keep quiet in the dungeons"
+  ],
+  "rules_and_fines_2026": [
+    "Ghana eVisa required before travel: USD 260 standard, single entry, stay up to 60 days",
+    "Yellow fever certificate checked on arrival for everyone over 9 months",
+    "Smoking in public places is illegal; police have arrested people for it",
+    "Tro-tro and shared-taxi fares rose 8% on 26 September 2026 (minimum tro-tro fare GHS 5.50)",
+    "Carry your passport (or a copy) and visa; police checkpoints are common"
+  ],
+  "whats_new_2026": [
+    "Ghana launched an online eVisa (evisa.immigration.gov.gh) with standard, priority and express tiers from USD 260",
+    "Public transport fares up 8% from 26 September 2026",
+    "Parliament passed the Human Sexual Rights and Family Values Bill on 29 May 2026; the president said it would undergo legal review before any assent",
+    "GMMB piloted night tours at Cape Coast and Elmina castles in 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 6,
+    "trip_tags": [
+      "history",
+      "nightlife",
+      "music",
+      "food",
+      "beaches",
+      "markets",
+      "art"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Dec",
+      "Jan"
+    ],
+    "notes": "Everyday costs are low, but the USD 260 eVisa and long-haul flights make the trip itself expensive; December prices spike. Weekend trips listed are flights; the classic overland trips (Cape Coast, Volta Region, Kumasi, Mole National Park) are not yet in the catalog."
+  },
+  "sources": [
+    {
+      "label": "Ghana eVisa portal: fees and visa information",
+      "url": "https://evisa.immigration.gov.gh/visa-information",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Kotoka airport transfer guide (2026)",
+      "url": "https://airconnect.live/en/airports/accra-airport-transport-guide",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Ghana transport guide 2026 (fare estimates)",
+      "url": "https://www.travelwithhello.com/blog/ghana-transport-guide",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "MyJoyOnline: public transport fares up 8% from 26 September 2026",
+      "url": "https://www.myjoyonline.com/public-transport-fares-go-up-by-8-from-september-26-check-how-much-you-will-pay/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Kwame Nkrumah Memorial Park: visiting hours and rates",
+      "url": "https://knmp.gov.gh/visiting-hours-rates/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Ghana Museums and Monuments Board: Cape Coast Castle",
+      "url": "https://gmmb.gov.gh/cape-coast-castle-cape-coast-1653/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Ghana News Agency: the 1% tourism levy",
+      "url": "https://gna.org.gh/2023/01/one-percent-tourism-levy-what-you-need-to-know/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "US State Department country information (data feed)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "US State Department travel advisories (data feed)",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "MyJoyOnline: Republic Bar & Grill marks 13 years",
+      "url": "https://www.myjoyonline.com/republic-bar-grill-marks-13-years-with-burkina-faso-solidarity-concert/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "MyJoyOnline: International Jazz Day concert at +233",
+      "url": "https://www.myjoyonline.com/another-int-jazz-day-concert-delights-fans-at-233/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "MyJoyOnline: Accra among Time Out's top nightlife cities 2026",
+      "url": "https://www.myjoyonline.com/accra-ranks-among-worlds-top-20-cities-for-nightlife-in-2026/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Africanews: Ghana's anti-LGBTQ bill faces further review",
+      "url": "https://www.africanews.com/2026/06/02/ghanas-anti-lgbtq-bill-faces-further-review/",
+      "accessed": "2026-11-27"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-27",
+    "verify_before_launch": [
+      "Kotoka airport app and taxi fares (2026 guides conflict: GHS 30-60 vs 80-200)",
+      "venue list",
+      "event dates for the study year",
+      "National Museum opening status and fees",
+      "whether the anti-LGBTQ+ bill has received presidential assent",
+      "lodging bands and daily budget against current cedi exchange rate",
+      "whether Ghana embassies still issue paper visas alongside the eVisa"
+    ]
+  }
+}
