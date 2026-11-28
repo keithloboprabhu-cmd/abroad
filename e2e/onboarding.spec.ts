@@ -133,14 +133,17 @@ test("one trip can be planned end to end", async ({ page }) => {
   await expect(cost.getByText("€102")).toBeVisible(); // 3 nights at €34
   await expect(stay.getByRole("link", { name: /Booking/ })).toHaveAttribute("href", /checkin=2027-03-12&checkout=2027-03-15/);
 
-  // Itinerary: a first pass across the days, with travel times between stops.
-  const days = page.getByRole("region", { name: "Day by day" });
-  await days.getByRole("button", { name: "Plan my days" }).click();
-  await expect(days.locator(".days").getByText("Colosseum", { exact: true })).toBeVisible();
-  await expect(days.getByText(/min (walk|by transit)/).first()).toBeVisible();
-  await expect(days.getByRole("img", { name: /^Day \d in Rome: / })).toBeVisible();
-  await days.getByRole("button", { name: "Remove Trevi Fountain" }).click();
-  await expect(days.getByRole("button", { name: "Add Trevi Fountain" })).toBeVisible();
+  // Plan the days on the map: a first pass, then the trip hour by hour.
+  const plan = page.getByRole("region", { name: "Plan your days" });
+  await plan.getByRole("button", { name: "Plan my days" }).click();
+  const hours = page.locator(".hbh");
+  await expect(hours.getByRole("heading", { name: "Colosseum" }).first()).toBeVisible();
+  await expect(hours.getByText(/min (walk|by transit) to /).first()).toBeVisible();
+  await expect(hours.getByText(/^Lunch (at|near) /).first()).toBeVisible();
+  await expect(page.getByRole("region", { name: /^Map of Rome with \d+ planned stops$/ })).toBeVisible();
+  await plan.getByRole("button", { name: "Remove Colosseum from the trip" }).click();
+  await expect(plan.getByRole("button", { name: "Add Colosseum to the trip" })).toBeVisible();
+  await plan.getByRole("button", { name: "Add Colosseum to the trip" }).click();
 
   // The budget check, then book it.
   await expect(cost.getByText(/safe spend of \$[\d,]+ per weekend/)).toBeVisible();
@@ -151,7 +154,7 @@ test("one trip can be planned end to end", async ({ page }) => {
   await page.getByRole("navigation", { name: "Screens" }).getByRole("link", { name: "Map" }).click();
   await expect(page.getByRole("button", { name: /^March 12 to 15, Rome, .*Booked/ })).toBeVisible();
   await page.goto("/trip?w=w4");
-  await expect(page.getByRole("region", { name: "Day by day" }).locator(".days").getByText("Colosseum", { exact: true })).toBeVisible();
+  await expect(page.locator(".hbh").getByRole("heading", { name: "Colosseum" }).first()).toBeVisible();
 });
 
 test("the budget turns spending into a safe spend per weekend", async ({ page }) => {
@@ -342,39 +345,38 @@ test("city guides: browse, read a researched guide, and add it to the wishlist",
   await page.getByLabel("Find a city").fill("Firenze");
   await page.getByRole("link", { name: /^Florence/ }).click();
 
-  // A researched guide: status, tabs, and a verification mark on each price.
+  // A researched guide: the key facts up top, a map of its places, then sections.
   await expect(page.getByRole("heading", { name: "Florence", level: 1 })).toBeVisible();
   await expect(page.getByText("Auto-researched")).toBeVisible();
-  await expect(page.getByRole("tab")).toHaveCount(11);
-  await page.getByRole("tab", { name: "Getting in" }).click();
-  const tram = page.getByRole("listitem").filter({ hasText: "T2 Vespucci" });
+  await expect(page.getByLabel("Florence at a glance")).toContainText("From FLR");
+  await expect(page.getByRole("region", { name: /^Map of Florence: \d+ places from this guide$/ })).toBeVisible();
+
+  // Each section leads with the essentials; the sourced detail opens on demand.
+  const around = page.locator("#around");
+  await expect(around).toContainText("Tram: T2 Vespucci");
+  await around.getByText("All details and sources").click();
+  const tram = around.getByRole("listitem").filter({ hasText: "T2 Vespucci" }).last();
   await expect(tram).toContainText("20 min · €2");
   await expect(tram).toContainText("Verified");
   await expect(tram.getByRole("link", { name: "florence-on-line.com" })).toBeVisible();
-  await expect(page.getByRole("listitem").filter({ hasText: "PisaMover" })).toContainText("Not checked yet");
-  await expect(page.getByRole("heading", { name: "Entry for US citizens" })).toBeVisible();
-
-  // Keyboard: arrow keys move between tabs.
-  await page.getByRole("tab", { name: "Getting in" }).press("ArrowRight");
-  await expect(page.getByRole("tab", { name: "Getting around" })).toHaveAttribute("aria-selected", "true");
+  await expect(around.getByRole("listitem").filter({ hasText: "PisaMover" }).last()).toContainText("Not checked yet");
+  await expect(around.getByRole("heading", { name: "Entry for US citizens" })).toBeVisible();
 
   // Cannabis law is headed as law, comes from the country record, and can be hidden.
-  await page.getByRole("tab", { name: "Nightlife" }).click();
   await expect(page.getByRole("heading", { name: "Laws & safety" })).toBeVisible();
   await expect(page.getByText("General information, not legal advice.")).toBeVisible();
   await expect(page.getByText(/Recreational cannabis is illegal/)).toBeVisible();
   await page.getByRole("button", { name: "Show cannabis laws" }).click();
   await expect(page.getByText(/Recreational cannabis is illegal/)).toBeHidden();
 
-  await page.getByRole("tab", { name: "Sources" }).click();
+  await page.getByText("Sources, studying here and what is still to check").click();
   await expect(page.getByText("Weather data by Open-Meteo.com, CC BY 4.0.")).toBeVisible();
 
   // Add it to the wishlist from the guide.
   await page.getByRole("group", { name: "Add Florence as" }).getByRole("button", { name: "Must" }).click();
   await expect(page.getByText(/^On your wishlist, number \d+$/)).toBeVisible();
 
-  // A city with no guide yet says so, and can still be wished for.
-  await page.goto("/city?id=arusha");
-  await expect(page.getByText("Researching…")).toBeVisible();
-  await expect(page.getByRole("heading", { name: "This guide is being researched" })).toBeVisible();
+  // Every city in the catalog now has a guide; an unknown id says so.
+  await page.goto("/city?id=atlantis");
+  await expect(page.getByText(/There is no city called/)).toBeVisible();
 });

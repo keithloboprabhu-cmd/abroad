@@ -1,15 +1,20 @@
 "use client";
 
-import { useMemo, useRef, useState, type ReactNode } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import type { CityRecord, CountryRecord, Verification } from "@kb/schema";
 import { CITIES, CITY_LIST, KB_INDEX, REGIONS } from "@/data/cities";
 import { weatherSummary } from "@/kb/climate";
+import { monthNumbers, spanMonths } from "@/kb/record";
 import { searchCities } from "@/kb/search";
 import { useGuide, type GuideData } from "@/kb/useGuide";
-import { WISH_TIERS, tierOf, type City, type WishTier } from "@/lib/model";
+import { useCityPlaces } from "@/kb/usePlaces";
+import { WISH_TIERS, tierOf, type City, type Place, type PlaceCategory, type WishTier } from "@/lib/model";
+import { describeDay, parseHours } from "@/lib/openingHours";
 import { useSemester } from "@/lib/store";
+import { CityMap, type MapPin } from "./map/CityMap";
+import { CATEGORY_LABEL, Glyph } from "./map/glyphs";
 import { navFrom } from "./nav";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
@@ -19,6 +24,7 @@ import "./schedule.css";
 import "./trip.css";
 import "./wishlist.css";
 import "./guide.css";
+import "./plan.css";
 
 const LINKS = navFrom("/city");
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"] as const;
@@ -30,21 +36,6 @@ const STATUS: Record<NonNullable<City["kbStatus"]>, { label: string; note: strin
   needs_review: { label: "Being checked", note: "Parts of this guide have been flagged and are under review." },
   stub: { label: "Researching…", note: "This guide is not written yet." },
 };
-
-const TABS = [
-  ["overview", "Overview"],
-  ["in", "Getting in"],
-  ["around", "Getting around"],
-  ["see", "See & do"],
-  ["free", "Free & cheap"],
-  ["eat", "Eat & drink"],
-  ["night", "Nightlife"],
-  ["trips", "Day trips"],
-  ["events", "Events"],
-  ["practical", "Practical & rules"],
-  ["sources", "Sources"],
-] as const;
-type TabId = (typeof TABS)[number][0];
 
 const SYMBOL: Record<string, string> = { EUR: "€", GBP: "£", USD: "$" };
 const price = (amount: number, currency: string) => {
@@ -428,13 +419,7 @@ function EatAndDrink({ data }: { data: GuideData }) {
 }
 
 function Nightlife({ data }: { data: GuideData }) {
-  const { record: r, country } = data;
-  const n = r.nightlife;
-  const show = useSemester((s) => s.showCannabisLaws);
-  const setShow = useSemester((s) => s.setShowCannabisLaws);
-  // "See country rules." alone hands off to the country's text; anything after it is the city's own.
-  const own = r.cannabis.summary.replace(/^see country rules[.:]?\s*/i, "").trim();
-  const cannabis = own || country?.cannabis.summary || r.cannabis.summary;
+  const n = data.record.nightlife;
   return (
     <>
       <Panel title="Where to go out">
@@ -468,33 +453,45 @@ function Nightlife({ data }: { data: GuideData }) {
           </ul>
         </Panel>
       )}
-      <Panel title="Laws & safety" note="General information, not legal advice. Laws change; check before you rely on this.">
-        <Facts
-          rows={[
-            ["Drinking age", r.alcohol_rules.drinking_age],
-            ["Drinking in public", r.alcohol_rules.public_drinking],
-          ]}
-        />
-        <Verify of={r.alcohol_rules} date={r.meta.last_researched} />
-        <p>
-          Watch your drink being poured and keep it with you. If you or a friend feel suddenly unwell, tell the staff and call{" "}
-          <strong className="mono">{r.safety.emergency}</strong>.
-        </p>
-        <div className="guide-toggle">
-          <h3 className="guide-sub">Cannabis law</h3>
-          <button type="button" className="chip" aria-pressed={show} onClick={() => setShow(!show)}>
-            Show cannabis laws
-          </button>
-        </div>
-        {show && (
-          <>
-            <Facts rows={[["Status", r.cannabis.status]]} />
-            <p>{cannabis}</p>
-            <Verify of={r.cannabis.verification === "verified" && !r.cannabis.source && !r.cannabis.sources && country ? country.cannabis : r.cannabis} date={r.meta.last_researched} />
-          </>
-        )}
-      </Panel>
     </>
+  );
+}
+
+/** Laws & safety: always on the page, never folded away, headed as general information. */
+function Laws({ data }: { data: GuideData }) {
+  const { record: r, country } = data;
+  const show = useSemester((s) => s.showCannabisLaws);
+  const setShow = useSemester((s) => s.setShowCannabisLaws);
+  // "See country rules." alone hands off to the country's text; anything after it is the city's own.
+  const own = r.cannabis.summary.replace(/^see country rules[.:]?\s*/i, "").trim();
+  const cannabis = own || country?.cannabis.summary || r.cannabis.summary;
+  return (
+    <Panel title="Laws & safety" note="General information, not legal advice. Laws change; check before you rely on this.">
+      <Facts
+        rows={[
+          ["Drinking age", r.alcohol_rules.drinking_age],
+          ["Drinking in public", r.alcohol_rules.public_drinking],
+        ]}
+      />
+      <Verify of={r.alcohol_rules} date={r.meta.last_researched} />
+      <p>
+        Watch your drink being poured and keep it with you. If you or a friend feel suddenly unwell, tell the staff and call{" "}
+        <strong className="mono">{r.safety.emergency}</strong>.
+      </p>
+      <div className="guide-toggle">
+        <h3 className="guide-sub">Cannabis law</h3>
+        <button type="button" className="chip" aria-pressed={show} onClick={() => setShow(!show)}>
+          Show cannabis laws
+        </button>
+      </div>
+      {show && (
+        <>
+          <Facts rows={[["Status", r.cannabis.status]]} />
+          <p>{cannabis}</p>
+          <Verify of={r.cannabis.verification === "verified" && !r.cannabis.source && !r.cannabis.sources && country ? country.cannabis : r.cannabis} date={r.meta.last_researched} />
+        </>
+      )}
+    </Panel>
   );
 }
 
@@ -653,20 +650,6 @@ function Sources({ data }: { data: GuideData }) {
   );
 }
 
-const TAB_VIEW: Record<TabId, (p: { city: City; data: GuideData }) => ReactNode> = {
-  overview: Overview,
-  in: GettingIn,
-  around: GettingAround,
-  see: SeeAndDo,
-  free: FreeAndCheap,
-  eat: EatAndDrink,
-  night: Nightlife,
-  trips: Trips,
-  events: Events,
-  practical: Practical,
-  sources: Sources,
-};
-
 function Advisory({ record, country }: { record: CityRecord; country: CountryRecord | null }) {
   const advisory = record.travel_advisory ?? country?.travel_advisory;
   if (!advisory || advisory.level < 3) return null;
@@ -681,38 +664,488 @@ function Advisory({ record, country }: { record: CityRecord; country: CountryRec
   );
 }
 
+/** Month numbers as short runs: [4, 5, 9, 10] → "Apr–May, Sep–Oct". */
+function monthRuns(months: number[]): string {
+  const set = [...new Set(months)].sort((a, b) => a - b);
+  const runs: [number, number][] = [];
+  for (const m of set) {
+    const last = runs[runs.length - 1];
+    if (last && m === last[1] + 1) last[1] = m;
+    else runs.push([m, m]);
+  }
+  return runs.map(([a, b]) => (a === b ? MONTHS[a - 1] : `${MONTHS[a - 1]}–${MONTHS[b - 1]}`)).join(", ");
+}
+
+const SECTIONS = [
+  ["map", "Map"],
+  ["see", "See & do"],
+  ["stay", "Where to stay"],
+  ["eat", "Eat & drink"],
+  ["around", "Getting around"],
+  ["night", "Nights out"],
+  ["know", "Need to know"],
+  ["when", "When to go"],
+  ["trips", "Trips"],
+  ["sources", "Sources"],
+] as const;
+
+/** The guide's numbers on a luggage tag: what a trip here takes. */
+function KeyFacts({ city, data }: { city: City; data: GuideData }) {
+  const r = data.record;
+  const c = r.costs;
+  const transfer = r.airport_to_center.find((t) => t.price !== null && t.minutes !== null) ?? r.airport_to_center[0];
+  const best = monthRuns(monthNumbers(r.seasonality.best_months));
+  const facts: [string, ReactNode, string?][] = [
+    ["Give it", `${r.optimizer.ideal_stay_days} days`, `At least ${r.optimizer.min_stay_days}`],
+    ["A day here", price(c.daily_budget, c.currency), "All in, with a hostel bed"],
+    ["Hostel bed", `${price(c.hostel_bed[0], c.currency)}–${price(c.hostel_bed[1], c.currency).replace(/^[^\d]*/, "")}`, "A night"],
+    ["Best months", best || "Any time", city.rainDays ? undefined : undefined],
+    ...(transfer
+      ? [
+          [
+            `From ${transfer.from_iata}`,
+            [transfer.minutes !== null ? `${transfer.minutes} min` : null, transfer.price !== null ? price(transfer.price, transfer.currency) : null].filter(Boolean).join(", ") || transfer.mode,
+            `By ${transfer.mode}`,
+          ] as [string, ReactNode, string?],
+        ]
+      : []),
+  ];
+  return (
+    <dl className="gx-tag" aria-label={`${city.name} at a glance`}>
+      {facts.map(([label, value, sub]) => (
+        <div key={label}>
+          <dt>{label}</dt>
+          <dd>
+            <strong>{value}</strong>
+            {sub && <span>{sub}</span>}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+/** Explore the city's places on a real map; the card says why each one is worth it. */
+function ExploreMap({ city, selected, onSelect }: { city: City; selected: string | null; onSelect: (id: string | null) => void }) {
+  const placesState = useCityPlaces(city);
+  const [filter, setFilter] = useState("all");
+  const trip = useSemester((s) => s.trips.find((t) => t.cityId === city.id && t.status !== "done"));
+  const windows = useSemester((s) => s.windows);
+  const tripWindow = trip ? windows.find((w) => w.id === trip.windowId) : undefined;
+  const FILTERS: [string, string, PlaceCategory[]][] = [
+    ["all", "Everything", []],
+    ["see", "Sights", ["sight", "museum"]],
+    ["out", "Parks & views", ["park", "view"]],
+    ["eat", "Food & coffee", ["food", "market", "cafe"]],
+    ["night", "Nights out", ["night"]],
+  ];
+  const cats = FILTERS.find(([id]) => id === filter)![2];
+  const visible = placesState.places.filter((p) => p.category !== "area" && (cats.length === 0 || cats.includes(p.category)));
+  const pins: MapPin[] = visible.map((p) => ({ id: p.id, lat: p.lat, lon: p.lon, name: p.name, category: p.category }));
+  const sel = selected ? placesState.places.find((p) => p.id === selected) : undefined;
+  const today = new Date().toISOString().slice(0, 10);
+  const hours = sel ? parseHours(sel.hours) : null;
+
+  if (placesState.status === "ready" && placesState.places.length === 0) return null;
+  return (
+    <section id="map" className="gx-section gx-mapsec" aria-labelledby="gx-map-title">
+      <div className="gx-mapbar">
+        <h2 id="gx-map-title" className="gx-h2">
+          {city.name} on the map
+        </h2>
+        <div className="chips" role="radiogroup" aria-label="Kind of place to show">
+          {FILTERS.map(([id, label]) => (
+            <button key={id} type="button" role="radio" className="chip" aria-checked={filter === id} onClick={() => setFilter(id)}>
+              {label}
+            </button>
+          ))}
+        </div>
+      </div>
+      <div className="gx-mapbox">
+        <CityMap
+          className="gx-map"
+          center={{ lat: city.lat, lon: city.lon }}
+          pins={pins}
+          selectedId={selected}
+          onSelect={onSelect}
+          fitKey={`${city.id}:${placesState.status}`}
+          label={`Map of ${city.name}: ${visible.length} places from this guide`}
+        />
+        {sel && (
+          <div className="plan-card gx-card" role="dialog" aria-label={sel.name}>
+            <div className="plan-card-head">
+              <span className="plan-glyph" data-cat={sel.category}>
+                <Glyph category={sel.category} />
+              </span>
+              <div>
+                <h3>{sel.name}</h3>
+                <p className="plan-card-kind">{CATEGORY_LABEL[sel.category]}</p>
+              </div>
+              <button type="button" className="icon-btn" onClick={() => onSelect(null)} aria-label="Close">
+                <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+                  <path d="m4 4 8 8M12 4l-8 8" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+                </svg>
+              </button>
+            </div>
+            {sel.why && <p className="plan-card-why">{sel.why}</p>}
+            {sel.priceNote && <p className="plan-card-meta">{sel.priceNote}</p>}
+            {hours && <p className="plan-card-meta">Today: {describeDay(hours, today).toLowerCase()}.</p>}
+            <div className="plan-card-actions">
+              {tripWindow && (
+                <Link className="btn btn-primary btn-small" href={`/trip?w=${tripWindow.id}`}>
+                  Plan it into your trip
+                </Link>
+              )}
+              <a className="text-link" href={sel.link} target="_blank" rel="noopener noreferrer">
+                More on {sel.source}
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+        )}
+      </div>
+      <p className="panel-note">
+        {placesState.places.length
+          ? `${visible.length} places from this guide, located with OpenStreetMap and Wikidata.${tripWindow ? "" : " Add the city to a trip to plan your days hour by hour."}`
+          : "Loading the map…"}
+      </p>
+    </section>
+  );
+}
+
+/** One section of the guide: a short lead the eye can take in, the full sourced detail one tap away. */
+function Section({ id, title, lede, children, details }: { id: string; title: string; lede?: ReactNode; children: ReactNode; details?: ReactNode }) {
+  return (
+    <section id={id} className="gx-section" aria-labelledby={`gx-${id}-title`}>
+      <h2 id={`gx-${id}-title`} className="gx-h2">
+        {title}
+      </h2>
+      {lede && <p className="gx-lede">{lede}</p>}
+      {children}
+      {details && (
+        <details className="gx-more">
+          <summary>All details and sources</summary>
+          <div className="gx-more-body">{details}</div>
+        </details>
+      )}
+    </section>
+  );
+}
+
+function SeeSection({ data, places, onShow }: { data: GuideData; places: Place[]; onShow: (id: string) => void }) {
+  const r = data.record;
+  const pinFor = (name: string) => places.find((p) => p.guideName === name || p.name === name);
+  return (
+    <Section
+      id="see"
+      title="See & do"
+      lede={`${r.top_attractions.length} sights worth your time, then the places most visitors miss.`}
+      details={
+        <>
+          <SeeAndDo data={data} />
+          <FreeAndCheap data={data} />
+        </>
+      }
+    >
+      <ol className="gx-sights">
+        {r.top_attractions.map((a, i) => {
+          const pin = pinFor(a.name);
+          return (
+            <li key={a.name}>
+              <span className="gx-rank mono" aria-hidden="true">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <div>
+                <h3>{a.name}</h3>
+                <p>{a.why}</p>
+                <p className="gx-meta">
+                  <span data-booking={a.booking}>{BOOKING[a.booking]}</span>
+                  {a.price_note && <span>{a.price_note}</span>}
+                </p>
+                {pin && (
+                  <button type="button" className="gx-show" onClick={() => onShow(pin.id)}>
+                    Show on the map
+                  </button>
+                )}
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+      <div className="gx-pair">
+        <div>
+          <h3 className="guide-sub">Hidden gems</h3>
+          <Bullets items={r.hidden_gems} />
+        </div>
+        <div>
+          <h3 className="guide-sub">Free and cheap</h3>
+          <Bullets items={r.free_and_cheap.slice(0, 4)} />
+        </div>
+      </div>
+    </Section>
+  );
+}
+
+function StaySection({ data }: { data: GuideData }) {
+  const r = data.record;
+  const c = r.costs;
+  const range = ([lo, hi]: [number, number]) => `${price(lo, c.currency)}–${price(hi, c.currency).replace(/^[^\d]*/, "")}`;
+  return (
+    <Section id="stay" title="Where to stay" lede={`Hostel beds run ${range(c.hostel_bed)} a night; a budget hotel ${range(c.budget_hotel)}.`}>
+      <ul className="gx-hoods">
+        {r.neighborhoods.map((n) => (
+          <li key={n.name}>
+            <h3>{n.name}</h3>
+            <p>{n.vibe}</p>
+            <p className="gx-if">Stay here if {n.stay_here_if.replace(/^you /i, "you ")}</p>
+          </li>
+        ))}
+      </ul>
+      <p className="gx-tax">
+        <strong>Tourist tax.</strong> {c.tourist_tax.summary} <Verify of={c.tourist_tax} date={r.meta.last_researched} />
+      </p>
+    </Section>
+  );
+}
+
+function EatSection({ data }: { data: GuideData }) {
+  const r = data.record;
+  const p = r.food_drink.typical_prices;
+  const board: [string, number | undefined][] = [
+    ["Coffee", p.coffee],
+    [p.beer !== undefined ? "Beer" : "Pint", p.beer ?? p.pint],
+    ["Cheap meal", p.cheap_meal],
+    ["Sit-down dinner", p.sit_down_meal],
+  ];
+  return (
+    <Section id="eat" title="Eat & drink" lede="What to order, and what it costs." details={<EatAndDrink data={data} />}>
+      <ul className="gx-dishes" aria-label="Must try">
+        {r.food_drink.must_try.map((d) => (
+          <li key={d}>{d}</li>
+        ))}
+      </ul>
+      <dl className="gx-board" aria-label="Typical prices">
+        {board
+          .filter(([, v]) => v !== undefined)
+          .map(([label, v]) => (
+            <div key={label}>
+              <dt>{label}</dt>
+              <dd className="mono">{price(v!, p.currency)}</dd>
+            </div>
+          ))}
+      </dl>
+      <div className="gx-pair">
+        <div>
+          <h3 className="guide-sub">Cheap eats</h3>
+          <Bullets items={r.food_drink.cheap_eats} />
+        </div>
+        <div>
+          <h3 className="guide-sub">Markets and coffee</h3>
+          <Bullets items={[...r.food_drink.markets, ...r.food_drink.coffee]} />
+        </div>
+      </div>
+    </Section>
+  );
+}
+
+function AroundSection({ data }: { data: GuideData }) {
+  const r = data.record;
+  const g = r.getting_around;
+  const ticket = g.tickets.find((t) => t.price !== null) ?? g.tickets[0];
+  return (
+    <Section
+      id="around"
+      title="Getting in and around"
+      lede={g.transit_summary}
+      details={
+        <>
+          <GettingIn data={data} />
+          <GettingAround data={data} />
+        </>
+      }
+    >
+      <ul className="gx-routes">
+        {r.airport_to_center.slice(0, 3).map((t, i) => (
+          <li key={i}>
+            <span className="gx-iata mono">{t.from_iata}</span>
+            <div>
+              <h3>
+                {t.mode[0].toUpperCase() + t.mode.slice(1)}: {t.route}
+              </h3>
+              <p>{[t.to && `To ${t.to}`, t.minutes !== null && `${t.minutes} min`, t.price !== null ? price(t.price, t.currency) : "price not confirmed"].filter(Boolean).join(" · ")}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+      <Facts
+        rows={[
+          ["A ride in town", ticket ? `${ticket.price !== null ? price(ticket.price, ticket.currency) : "Price not confirmed"} (${ticket.name})` : null],
+          ["Tap to pay", g.pay_contactless ? "Yes, with a card or phone" : "No, buy a ticket first"],
+          ["Walkable?", `${g.walkability} out of 5`],
+          ["After midnight", g.night_transport],
+        ]}
+      />
+    </Section>
+  );
+}
+
+function NightSection({ data }: { data: GuideData }) {
+  const n = data.record.nightlife;
+  return (
+    <Section id="night" title="Nights out" lede={n.typical_hours} details={<Nightlife data={data} />}>
+      <ul className="gx-hoods">
+        {n.areas.map((a) => (
+          <li key={a.name}>
+            <h3>{a.name}</h3>
+            <p>{a.vibe}</p>
+          </li>
+        ))}
+      </ul>
+      {n.student_nights && <p className="gx-tax">{n.student_nights}</p>}
+    </Section>
+  );
+}
+
+function KnowSection({ data }: { data: GuideData }) {
+  const { record: r, country } = data;
+  const p = r.practical;
+  const tiles: [string, string][] = [
+    ["Money", `${r.currency}. ${orCountry(p.cash_vs_card, country?.payments)}`],
+    ["Tipping", orCountry(p.tipping, country?.tipping)],
+    ["Tap water", orCountry(p.tap_water, country?.tap_water)],
+    ["Plugs", p.plug],
+    ["Emergency", r.safety.emergency],
+    ["Safety", r.safety.overall],
+    ["Closures", p.closures],
+  ];
+  const entry = r.entry_us_citizens ?? country?.entry_us_citizens;
+  return (
+    <Section
+      id="know"
+      title="Need to know"
+      details={
+        <>
+          <Practical data={data} />
+          <EntryRules data={data} />
+        </>
+      }
+    >
+      <dl className="gx-tiles">
+        {tiles
+          .filter(([, v]) => v)
+          .map(([label, value]) => (
+            <div key={label}>
+              <dt>{label}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+      </dl>
+      {entry && (
+        <p className="gx-tax">
+          <strong>Entry for US citizens.</strong> {entry.summary}
+        </p>
+      )}
+      <Laws data={data} />
+      {r.safety.scams.length > 0 && (
+        <div>
+          <h3 className="guide-sub">Scams to know</h3>
+          <Bullets items={r.safety.scams} />
+        </div>
+      )}
+    </Section>
+  );
+}
+
+/** The year at a glance: one bar per month, its height the average high, marked best, shoulder or take care. */
+function WhenSection({ city, data }: { city: City; data: GuideData }) {
+  const r = data.record;
+  const best = new Set(monthNumbers(r.seasonality.best_months));
+  const shoulder = new Set(monthNumbers(r.seasonality.shoulder));
+  const avoid = new Set(r.seasonality.avoid_or_caution.flatMap((a) => spanMonths(a.month) ?? []));
+  const hi = Math.max(...city.highs, 1);
+  const lo = Math.min(...city.highs, 0);
+  const state = (m: number) => (avoid.has(m) ? "avoid" : best.has(m) ? "best" : shoulder.has(m) ? "shoulder" : "off");
+  const LABEL = { best: "Best", shoulder: "Shoulder", avoid: "Take care", off: "Quiet" } as const;
+  return (
+    <Section id="when" title="When to go" lede={r.seasonality.weather_summary} details={<Events data={data} />}>
+      <figure className="gx-year">
+        <ol aria-label="Average high and season, month by month">
+          {city.highs.map((h, i) => {
+            const m = i + 1;
+            const st = state(m);
+            return (
+              <li key={m} data-state={st} aria-label={`${MONTHS[i]}: ${Math.round(h)}°C, ${LABEL[st].toLowerCase()}${city.rainDays ? `, ${Math.round(city.rainDays[i])} rainy days` : ""}`}>
+                <span className="gx-temp mono">{Math.round(h)}°</span>
+                <span className="gx-bar" style={{ height: `${18 + ((h - lo) / Math.max(1, hi - lo)) * 62}%` }} />
+                <span className="gx-month">{MONTHS[i][0]}</span>
+              </li>
+            );
+          })}
+        </ol>
+        <figcaption className="gx-key">
+          <span data-state="best">Best</span>
+          <span data-state="shoulder">Shoulder</span>
+          <span data-state="avoid">Take care</span>
+          <span className="panel-note">Average highs, 2021 to 2025, Open-Meteo.</span>
+        </figcaption>
+      </figure>
+      {r.seasonality.avoid_or_caution.map((a) => (
+        <p key={a.month} className="gx-tax">
+          <strong>{a.month}.</strong> {a.why}
+        </p>
+      ))}
+    </Section>
+  );
+}
+
+function TripsSection({ data }: { data: GuideData }) {
+  const r = data.record;
+  return (
+    <Section id="trips" title="Day trips and weekends" details={<Trips data={data} />}>
+      <ul className="gx-hoods">
+        {r.day_trips.map((d) => (
+          <li key={d.name}>
+            <h3>{d.name}</h3>
+            <p>{d.why}</p>
+            <p className="gx-if mono">
+              {d.minutes >= 90 ? `${Math.round((d.minutes / 60) * 10) / 10} h` : `${d.minutes} min`} by {d.mode}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </Section>
+  );
+}
+
 function Guide({ city }: { city: City }) {
   const state = useGuide(city.id, city.kbStatus !== "stub");
-  const [tab, setTab] = useState<TabId>("overview");
-  const tabs = useRef<HTMLDivElement>(null);
+  const placesState = useCityPlaces(city);
+  const [selected, setSelected] = useState<string | null>(null);
   const status = STATUS[city.kbStatus ?? "stub"];
-  const View = TAB_VIEW[tab];
 
-  const onKey = (e: React.KeyboardEvent) => {
-    const i = TABS.findIndex(([id]) => id === tab);
-    const to = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : e.key === "Home" ? 0 : e.key === "End" ? TABS.length - 1 : -1;
-    if (to < 0 || to >= TABS.length || to === i) return;
-    e.preventDefault();
-    setTab(TABS[to][0]);
-    tabs.current?.querySelectorAll<HTMLButtonElement>("[role=tab]")[to]?.focus();
+  const showOnMap = (id: string) => {
+    setSelected(id);
+    document.getElementById("map")?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   };
 
   return (
-    <div className="page-body guide">
-      <header className="page-head guide-head">
+    <div className="page-body guide gx">
+      <header className="gx-hero">
         <p className="guide-crumb">
           <Link href="/city">Cities</Link> / {city.region}
         </p>
-        <h1 className="sheet-title">{city.name}</h1>
-        <p className="sheet-lede">{city.kb?.tagline ?? `${city.country}. ${status.note}`}</p>
-        <p className="guide-status" data-status={city.kbStatus ?? "stub"}>
-          <i aria-hidden="true" />
-          <strong>{status.label}</strong>
-          {city.kb && <span>Updated {longDate(city.kb.lastResearched)}</span>}
-        </p>
-        {city.kb && <p className="panel-note">{status.note}</p>}
+        <h1 className="gx-name">{city.name}</h1>
+        <p className="gx-tagline">{city.kb?.tagline ?? `${city.country}. ${status.note}`}</p>
+        <div className="gx-hero-row">
+          <p className="guide-status" data-status={city.kbStatus ?? "stub"} title={status.note}>
+            <i aria-hidden="true" />
+            <strong>{status.label}</strong>
+            {city.kb && <span>Updated {longDate(city.kb.lastResearched)}</span>}
+          </p>
+          <AddToWishlist city={city} />
+        </div>
         {city.kb && city.kb.quality < 50 && <p className="flag">Limited info. This guide is thin; treat it as a starting point.</p>}
-        <AddToWishlist city={city} />
+        {state.status === "ready" && <KeyFacts city={city} data={state.data} />}
       </header>
 
       {state.status === "stub" && (
@@ -736,16 +1169,35 @@ function Guide({ city }: { city: City }) {
       {state.status === "ready" && (
         <>
           <Advisory record={state.data.record} country={state.data.country} />
-          <div className="guide-tabs" role="tablist" aria-label={`${city.name} guide`} ref={tabs} onKeyDown={onKey}>
-            {TABS.map(([id, label]) => (
-              <button key={id} type="button" role="tab" id={`tab-${id}`} aria-selected={tab === id} aria-controls="guide-panel" tabIndex={tab === id ? 0 : -1} onClick={() => setTab(id)}>
+          <nav className="gx-nav" aria-label={`Sections of the ${city.name} guide`}>
+            {SECTIONS.map(([id, label]) => (
+              <a key={id} href={`#${id}`}>
                 {label}
-              </button>
+              </a>
             ))}
-          </div>
-          <div id="guide-panel" role="tabpanel" aria-labelledby={`tab-${tab}`} className="guide-panels" tabIndex={0}>
-            <View city={city} data={state.data} />
-          </div>
+          </nav>
+          <ExploreMap city={city} selected={selected} onSelect={setSelected} />
+          <SeeSection data={state.data} places={placesState.places} onShow={showOnMap} />
+          <StaySection data={state.data} />
+          <EatSection data={state.data} />
+          <AroundSection data={state.data} />
+          <NightSection data={state.data} />
+          <KnowSection data={state.data} />
+          <WhenSection city={city} data={state.data} />
+          <TripsSection data={state.data} />
+          <section id="sources" className="gx-section" aria-labelledby="gx-sources-title">
+            <h2 id="gx-sources-title" className="gx-h2">
+              About this guide
+            </h2>
+            <p className="gx-lede">{status.note}</p>
+            <details className="gx-more">
+              <summary>Sources, studying here and what is still to check</summary>
+              <div className="gx-more-body">
+                <Overview city={city} data={state.data} />
+                <Sources data={state.data} />
+              </div>
+            </details>
+          </section>
         </>
       )}
     </div>

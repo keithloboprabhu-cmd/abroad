@@ -361,3 +361,584 @@
 .guide-advisory a {
   font-weight: var(--fw-strong);
 }
+
+/* ==== The guide, redesigned: a hero tag, a map, then sections that lead with what matters ==== */
+
+.gx {
+  max-width: 1080px;
+  gap: 0;
+}
+
+.gx-hero {
+  display: grid;
+  gap: 10px;
+  padding: 8px 0 22px;
+}
+
+.gx-hero > * {
+  margin: 0;
+}
+
+.gx-name {
+  font-size: clamp(44px, 9vw, 84px);
+  font-weight: var(--fw-heavy);
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+}
+
+.gx-tagline {
+  max-width: 38rem;
+  color: var(--ink-soft);
+  font-size: var(--fs-md);
+  line-height: 1.3;
+  text-wrap: pretty;
+}
+
+.gx-hero-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 20px;
+}
+
+.gx-hero-row > * {
+  margin: 0;
+}
+
+/* A luggage tag: punched hole, perforated edge, the trip in five numbers. */
+.gx-tag {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0;
+  margin: 8px 0 0;
+  padding: 16px 18px 16px 44px;
+  border-radius: var(--r-lg);
+  background: var(--raised);
+  box-shadow: var(--shadow-card);
+}
+
+.gx-tag::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  width: 14px;
+  height: 14px;
+  margin-top: -7px;
+  border-radius: 50%;
+  background: var(--paper);
+  box-shadow: inset 0 1px 2px rgba(23, 32, 51, 0.25);
+}
+
+.gx-tag::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 34px;
+  border-left: 2px dashed var(--line);
+}
+
+.gx-tag > div {
+  display: grid;
+  gap: 2px;
+  padding: 6px 12px;
+}
+
+.gx-tag dt {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.gx-tag dd {
+  display: grid;
+  margin: 0;
+}
+
+.gx-tag strong {
+  font-variant-numeric: tabular-nums;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-heavy);
+  letter-spacing: -0.02em;
+}
+
+.gx-tag dd span {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+
+/* Section nav: sticks under the top bar and scrolls sideways on phones. */
+.gx-nav {
+  position: sticky;
+  top: 64px;
+  z-index: 6;
+  display: flex;
+  gap: 6px;
+  margin: 0 -14px;
+  padding: 10px 14px;
+  overflow-x: auto;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+  scrollbar-width: none;
+}
+
+.gx-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.gx-nav a {
+  flex: none;
+  padding: 8px 14px;
+  border-radius: var(--r-pill);
+  background: var(--raised);
+  box-shadow: var(--shadow-pill);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.gx-nav a:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.gx-section {
+  display: grid;
+  gap: 14px;
+  padding: 34px 0 6px;
+  scroll-margin-top: 120px;
+}
+
+.gx-section > * {
+  margin: 0;
+}
+
+.gx-h2 {
+  margin: 0;
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-heavy);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.gx-lede {
+  max-width: 40rem;
+  color: var(--ink-soft);
+  font-size: var(--fs-base);
+  line-height: 1.45;
+}
+
+/* The map. */
+.gx-mapbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+}
+
+.gx-mapbar .chips {
+  flex-wrap: wrap;
+}
+
+.gx-mapbox {
+  position: relative;
+  height: min(70vh, 520px);
+  min-height: 360px;
+}
+
+.gx-map {
+  position: absolute;
+  inset: 0;
+}
+
+/* Top sights: ranked, roomy, each one can jump to its pin. */
+.gx-sights {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gx-sights > li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  padding: 16px;
+  border-radius: var(--r-md);
+  background: var(--raised);
+  box-shadow: var(--shadow-card);
+}
+
+.gx-rank {
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-heavy);
+  opacity: 0.6;
+}
+
+.gx-sights h3,
+.gx-hoods h3,
+.gx-routes h3 {
+  margin: 0;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-heavy);
+  line-height: 1.25;
+}
+
+.gx-sights p,
+.gx-hoods p,
+.gx-routes p {
+  margin: 4px 0 0;
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+}
+
+.gx-meta {
+  display: grid;
+  gap: 2px;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs) !important;
+}
+
+.gx-meta [data-booking] {
+  font-weight: var(--fw-strong);
+}
+
+.gx-meta [data-booking="required"] {
+  color: var(--ink);
+}
+
+.gx-meta [data-booking="required"]::before {
+  content: "●  ";
+  color: var(--coral);
+}
+
+.gx-show {
+  margin-top: 10px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--airmail-blue);
+  font: inherit;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+:root[data-theme="night"] .gx-show {
+  color: var(--board-line);
+}
+
+.gx-show:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}
+
+.gx-pair {
+  display: grid;
+  gap: 4px 28px;
+}
+
+@media (min-width: 760px) {
+  .gx-pair {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.gx-pair .guide-sub {
+  margin: 6px 0 4px;
+}
+
+/* Neighborhoods, nightlife areas and day trips: quiet cards on the paper. */
+.gx-hoods {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gx-hoods > li {
+  padding: 14px;
+  border-radius: var(--r-md);
+  box-shadow: inset 0 0 0 2px var(--line);
+}
+
+.gx-if {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs) !important;
+}
+
+.gx-tax {
+  max-width: 44rem;
+  font-size: var(--fs-sm);
+  line-height: 1.45;
+}
+
+/* Must-try dishes as tags. */
+.gx-dishes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gx-dishes li {
+  padding: 8px 14px;
+  border-radius: var(--r-pill);
+  background: var(--raised);
+  box-shadow: var(--shadow-pill);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+}
+
+/* Prices on a board, in the same split-flap colors as the departures board. */
+.gx-board {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 2px;
+  margin: 0;
+  padding: 2px;
+  border-radius: var(--r-md);
+  background: var(--flap-seam);
+  overflow: hidden;
+}
+
+.gx-board > div {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  background: var(--flap);
+}
+
+.gx-board dt {
+  color: var(--board-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.gx-board dd {
+  margin: 0;
+  color: var(--flap-text);
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-heavy);
+  letter-spacing: -0.02em;
+}
+
+/* Airport routes. */
+.gx-routes {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gx-routes > li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+}
+
+.gx-iata {
+  padding: 6px 8px;
+  border-radius: var(--r-sm);
+  background: var(--board);
+  color: var(--flap-text);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-heavy);
+  letter-spacing: 0.04em;
+}
+
+/* Need to know: short answers in tiles. */
+.gx-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 10px;
+  margin: 0;
+}
+
+.gx-tiles > div {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  padding: 14px;
+  border-radius: var(--r-md);
+  background: var(--raised);
+  box-shadow: var(--shadow-pill);
+}
+
+.gx-tiles dt {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.gx-tiles dd {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+}
+
+/* The year: twelve bars. */
+.gx-year {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 16px;
+  border-radius: var(--r-md);
+  background: var(--raised);
+  box-shadow: var(--shadow-card);
+}
+
+.gx-year ol {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: end;
+  gap: 6px;
+  height: 150px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gx-year li {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 4px;
+  height: 100%;
+}
+
+.gx-bar {
+  flex: none;
+  width: 100%;
+  max-width: 34px;
+  border-radius: 6px 6px 3px 3px;
+  background: var(--line);
+}
+
+.gx-year li[data-state="best"] .gx-bar,
+.gx-key [data-state="best"]::before { background: var(--mint); }
+.gx-year li[data-state="shoulder"] .gx-bar,
+.gx-key [data-state="shoulder"]::before { background: var(--sky); }
+.gx-year li[data-state="avoid"] .gx-bar,
+.gx-key [data-state="avoid"]::before { background: var(--coral); }
+
+.gx-temp {
+  color: var(--ink-soft);
+  font-size: 11px;
+  font-weight: var(--fw-strong);
+}
+
+.gx-month {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.gx-key {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.gx-key [data-state]::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 3px;
+  vertical-align: -1px;
+}
+
+.gx-key .panel-note {
+  margin-left: auto;
+  font-weight: var(--fw-regular);
+}
+
+/* Everything else, one tap away. */
+.gx-more {
+  border-radius: var(--r-md);
+  box-shadow: inset 0 0 0 2px var(--line);
+}
+
+.gx-more > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 16px;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+  cursor: pointer;
+  list-style: none;
+}
+
+.gx-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+.gx-more > summary::before {
+  content: "+";
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 15px;
+  line-height: 1;
+}
+
+.gx-more[open] > summary::before {
+  content: "−";
+}
+
+.gx-more > summary:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+  border-radius: var(--r-md);
+}
+
+.gx-more-body {
+  display: grid;
+  gap: 4px;
+  padding: 0 16px 16px;
+}
+
+/* The detailed panels inside sit flat on the page. */
+.gx-more-body .sheet.panel {
+  padding: 12px 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.gx-more-body .sheet.panel + .sheet.panel {
+  border-top: 2px solid var(--line);
+}
+
+.gx-more-body .panel-title {
+  font-size: var(--fs-base);
+}

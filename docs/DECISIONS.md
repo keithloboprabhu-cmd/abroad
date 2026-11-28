@@ -3,6 +3,52 @@
 Short notes on choices that differ from the build prompts, or that someone
 picking this up would otherwise have to rediscover. Newest first.
 
+## City maps and hour-by-hour itineraries
+
+**2026-11-27 · Map tiles load straight from OpenFreeMap, not through Supabase.**
+The architecture rule says the client never calls outside APIs. Map tiles are
+treated as a public static asset, like a font: no key, no user data in the
+request, nothing to cache per user. The tiles and fonts come from
+tiles.openfreemap.org (OpenStreetMap data, OpenMapTiles schema), drawn with our
+own style in `src/components/map/style.ts`. MapLibre GL JS (BSD-3) was added
+with the user's go-ahead. MapLibre 6 builds its worker URL at runtime, which
+bundlers cannot follow, so `scripts/copy-vendor.mjs` copies the worker into
+`public/vendor/` on `predev` and `prebuild`.
+
+**2026-11-27 · Places get coordinates at build time, from OpenStreetMap and Wikidata.**
+Guides name places but had no coordinates. `npm run kb:places` looks each one
+up once, at one request a second, and writes `data/places/<city>.json` with
+the point, OSM opening hours and a website where OSM has them. Nominatim cannot
+search English names that OSM has only as `name:en` ("Uffizi Gallery"), so a
+miss falls back to an English-label search on Wikidata. A hit only counts if
+its name shares a distinctive word with the query and it sits within 30 km of
+the center (neighborhoods: 5 km in walkable cities, 12 km otherwise). Lines
+that read as advice ("Konbini meals after 7pm") are not looked up. Misses are
+listed in each file; nothing is invented. Time on site is a per-kind estimate
+(museum 2 h, viewpoint 40 min).
+
+**2026-11-27 · Routes are planned without a routing service.**
+Days are planned locally: a nearest-neighbor tour plus 2-opt from where you
+sleep, split into balanced runs per day by dynamic programming, then places
+closed all day are moved to a day they are open. Legs are straight lines with
+the existing 30% detour and walk-or-transit rule, labeled as estimates.
+Street-following routes need a routing API (OpenRouteService has a free tier
+with a key); that waits for Supabase so the key stays server-side.
+
+**2026-11-27 · The itinerary assumes times until you give them.**
+With no flight times set, day 1 starts with an 11:00 arrival and the last day
+ends with a 17:00 departure, both marked "Assumed". You must be at the airport
+90 minutes before a flight. Lunch goes at the first gap after 12:30 (or before
+a long visit that would run past 13:45), near wherever you are, and a market or
+food stop at midday counts as lunch. Dinner is at 19:30.
+
+**2026-11-27 · The guide leads with summaries; full detail is one tap away.**
+The 11 tabs are gone. A guide is now one page: key facts, a map of its places,
+and sections that open with a short lead and the main points. The original
+sourced panels, with every verification mark, sit under "All details and
+sources" in each section. "Laws & safety" stays on the page, never folded
+away, as the content policy requires.
+
 ## Knowledge base (KB)
 
 **2026-11-26 · A tourist tax may be set in USD or EUR.**
