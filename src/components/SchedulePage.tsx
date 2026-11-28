@@ -12,6 +12,8 @@ import { useSemester } from "@/lib/store";
 import { findConflicts, suggestWindows, windowDays } from "@/lib/windows";
 import { SemesterCalendar } from "./SemesterCalendar";
 import { navFrom } from "./nav";
+import { Sheet, TopicSwitch } from "./Sheet";
+import { TagBoard, type TagDef } from "./Tags";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { WindowEditor } from "./WindowEditor";
@@ -26,6 +28,14 @@ const KINDS: { kind: EventKind; label: string }[] = [
   { kind: "break", label: "Break" },
 ];
 const KIND_LABEL: Record<EventKind, string> = { exam: "Exam", excursion: "Excursion", break: "Break" };
+
+type Topic = "classes" | "dates" | "weekends" | "bench";
+const TOPIC_LABEL: Record<Topic, string> = {
+  classes: "Classes",
+  dates: "Exams and breaks",
+  weekends: "Long weekends",
+  bench: "Cities waiting",
+};
 
 function RemoveIcon() {
   return (
@@ -159,16 +169,63 @@ function Schedule({ semester }: { semester: Semester }) {
   const bench = useMemo(() => currentBench(store), [store]);
 
   const suggestions = useMemo(() => suggestWindows(semester, classes, events, windows), [semester, classes, events, windows]);
-  const conflictIds = useMemo(
-    () => new Set(windows.filter((w) => findConflicts(w, events).length > 0).map((w) => w.id)),
-    [windows, events],
-  );
-  const tripNames = useMemo(
-    () => Object.fromEntries(trips.map((t) => [t.windowId, CITIES[t.cityId]?.name ?? ""])),
-    [trips],
-  );
+  const conflictIds = useMemo(() => new Set(windows.filter((w) => findConflicts(w, events).length > 0).map((w) => w.id)), [windows, events]);
+  const tripNames = useMemo(() => Object.fromEntries(trips.map((t) => [t.windowId, CITIES[t.cityId]?.name ?? ""])), [trips]);
   const selected = windows.find((w) => w.id === selectedId) ?? null;
   const home = CITIES[semester.cityId];
+  const [topic, setTopic] = useState<Topic | null>(null);
+
+  // One tag per part of the timetable, each with its answer up front.
+  const classDays = [...new Set(classes.flatMap((c) => c.weekdays))].sort((x, y) => x - y);
+  const kinds = (Object.keys(KIND_LABEL) as EventKind[]).flatMap((k) => {
+    const n = events.filter((e) => e.kind === k).length;
+    return n ? [`${n} ${KIND_LABEL[k].toLowerCase()}${n === 1 ? "" : "s"}`] : [];
+  });
+  const tags: TagDef[] = [
+    {
+      id: "classes",
+      label: TOPIC_LABEL.classes,
+      icon: "book",
+      accent: "sky",
+      answer: classes.length === 0 ? "None yet" : `${classes.length} ${classes.length === 1 ? "class" : "classes"}`,
+      sub: classes.length === 0 ? "Add them to find long weekends" : `On ${classDays.map((d) => WEEKDAYS_SHORT[d]).join(" ")}`,
+    },
+    {
+      id: "dates",
+      label: TOPIC_LABEL.dates,
+      icon: "calendar",
+      accent: "coral",
+      answer: events.length === 0 ? "None yet" : `${events.length} ${events.length === 1 ? "date" : "dates"}`,
+      sub: events.length === 0 ? "Add exams so trips miss them" : kinds.join(", "),
+    },
+    ...(classes.length > 0
+      ? [
+          {
+            id: "weekends",
+            label: TOPIC_LABEL.weekends,
+            icon: "when",
+            accent: "sunflower",
+            answer: suggestions.length === 0 ? "All added" : `${suggestions.length} to add`,
+            sub: suggestions[0] ? `First: ${formatWithWeekday(suggestions[0].start)} – ${formatWithWeekday(suggestions[0].end)}` : "Every long weekend your timetable allows",
+          } satisfies TagDef,
+        ]
+      : []),
+    ...(bench.length > 0
+      ? [
+          {
+            id: "bench",
+            label: TOPIC_LABEL.bench,
+            icon: "trips",
+            accent: "mint",
+            answer: `${bench.length} ${bench.length === 1 ? "city" : "cities"}`,
+            sub: bench
+              .slice(0, 3)
+              .map((b) => CITIES[b.cityId].name)
+              .join(", "),
+          } satisfies TagDef,
+        ]
+      : []),
+  ];
 
   return (
     <main className="page">
@@ -177,62 +234,12 @@ function Schedule({ semester }: { semester: Semester }) {
       <div className="page-body">
         <header className="page-head">
           <h1 className="sheet-title">Your schedule</h1>
-          <p className="sheet-lede">Your free weekends, on the right. Add your classes and we&rsquo;ll spot long weekends you could take; add exams so trips never land on them.</p>
+          <p className="sheet-lede">Tap a weekend on the calendar to add or remove it. Add classes and exams so trips miss them.</p>
         </header>
 
         <div className="schedule-grid">
           <div className="schedule-col">
-            <section className="sheet panel" aria-labelledby="classes-title">
-              <h2 id="classes-title" className="panel-title">
-                Classes
-              </h2>
-              {classes.length === 0 ? (
-                <p className="empty">No classes yet. Add one below.</p>
-              ) : (
-                <ul className="rows">
-                  {classes.map((c) => (
-                    <li className="row" key={c.id}>
-                      <div className="row-main">
-                        <div className="row-title">{c.name}</div>
-                        <div className="row-sub mono">
-                          {c.weekdays.map((d) => WEEKDAYS_SHORT[d]).join(" ")} {c.startTime}–{c.endTime}
-                        </div>
-                      </div>
-                      <button type="button" className="icon-btn" onClick={() => store.removeClass(c.id)} aria-label={`Remove ${c.name}`}>
-                        <RemoveIcon />
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              <ClassForm />
-            </section>
-
-            <section className="sheet panel" aria-labelledby="dates-title">
-              <h2 id="dates-title" className="panel-title">
-                Exams, excursions and breaks
-              </h2>
-              {events.length === 0 ? (
-                <p className="empty">No fixed dates yet. Add exams so trips never land on them.</p>
-              ) : (
-                <ul className="rows">
-                  {events.map((e) => (
-                    <li className="row" key={e.id}>
-                      <div className="row-main">
-                        <div className="row-title">{e.name}</div>
-                        <div className="row-sub">
-                          {KIND_LABEL[e.kind]}, <span className="mono">{formatRange(e.start, e.end)}</span>
-                        </div>
-                      </div>
-                      <button type="button" className="icon-btn" onClick={() => store.removeEvent(e.id)} aria-label={`Remove ${e.name}`}>
-                        <RemoveIcon />
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              <EventForm semester={semester} />
-            </section>
+            <TagBoard tags={tags} onOpen={(id) => setTopic(id as Topic)} label="Your timetable" className="schedule-tags" />
           </div>
 
           <div className="schedule-col">
@@ -282,19 +289,70 @@ function Schedule({ semester }: { semester: Semester }) {
                 </button>
               )}
             </section>
+          </div>
+        </div>
 
-            {classes.length > 0 && (
-            <section className="sheet panel" aria-labelledby="suggest-title">
-              <div className="panel-head">
-                <h2 id="suggest-title" className="panel-title">
-                  Long weekends you could add
-                </h2>
-                {classes.length > 0 && suggestions.length > 1 && (
-                  <button type="button" className="btn btn-quiet btn-small" onClick={() => suggestions.forEach(store.acceptSuggestion)}>
-                    Add all {suggestions.length}
-                  </button>
-                )}
-              </div>
+        <Sheet
+          open={topic != null}
+          onClose={() => setTopic(null)}
+          label={topic ? TOPIC_LABEL[topic] : "Timetable"}
+          head={topic && <TopicSwitch value={topic} options={tags.map((t) => ({ id: t.id as Topic, label: TOPIC_LABEL[t.id as Topic] }))} onChange={setTopic} label="Show" />}
+        >
+          {topic === "classes" && (
+            <>
+              {classes.length === 0 ? (
+                <p className="empty">No classes yet. Add one below and we&rsquo;ll spot long weekends you could take.</p>
+              ) : (
+                <ul className="rows">
+                  {classes.map((c) => (
+                    <li className="row" key={c.id}>
+                      <div className="row-main">
+                        <div className="row-title">{c.name}</div>
+                        <div className="row-sub mono">
+                          {c.weekdays.map((d) => WEEKDAYS_SHORT[d]).join(" ")} {c.startTime}–{c.endTime}
+                        </div>
+                      </div>
+                      <button type="button" className="icon-btn" onClick={() => store.removeClass(c.id)} aria-label={`Remove ${c.name}`}>
+                        <RemoveIcon />
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <ClassForm />
+            </>
+          )}
+          {topic === "dates" && (
+            <>
+              {events.length === 0 ? (
+                <p className="empty">No fixed dates yet. Add exams so trips never land on them.</p>
+              ) : (
+                <ul className="rows">
+                  {events.map((e) => (
+                    <li className="row" key={e.id}>
+                      <div className="row-main">
+                        <div className="row-title">{e.name}</div>
+                        <div className="row-sub">
+                          {KIND_LABEL[e.kind]}, <span className="mono">{formatRange(e.start, e.end)}</span>
+                        </div>
+                      </div>
+                      <button type="button" className="icon-btn" onClick={() => store.removeEvent(e.id)} aria-label={`Remove ${e.name}`}>
+                        <RemoveIcon />
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <EventForm semester={semester} />
+            </>
+          )}
+          {topic === "weekends" && (
+            <>
+              {suggestions.length > 1 && (
+                <button type="button" className="btn btn-primary btn-small" onClick={() => suggestions.forEach(store.acceptSuggestion)}>
+                  Add all {suggestions.length}
+                </button>
+              )}
               {suggestions.length === 0 ? (
                 <p className="empty">You&rsquo;ve got every long weekend your timetable allows.</p>
               ) : (
@@ -316,30 +374,26 @@ function Schedule({ semester }: { semester: Semester }) {
                   ))}
                 </ul>
               )}
-            </section>
-            )}
-            {bench.length > 0 && (
-              <section className="sheet panel bench" aria-labelledby="bench-title">
-                <h2 id="bench-title" className="panel-title">
-                  Cities still waiting for a weekend <span className="mono">{bench.length}</span>
-                </h2>
-                <ul className="bench-rows">
-                  {bench.map((b) => (
-                    <li key={b.cityId}>
-                      <strong>{CITIES[b.cityId].name}</strong> <span>{benchText(b)}</span>
-                    </li>
-                  ))}
-                </ul>
-                <p className="panel-note">
-                  <Link className="text-link" href="/city">
-                    Change your wishlist
-                  </Link>{" "}
-                  to reorder or remove cities.
-                </p>
-              </section>
-            )}
-          </div>
-        </div>
+            </>
+          )}
+          {topic === "bench" && (
+            <>
+              <ul className="bench-rows">
+                {bench.map((b) => (
+                  <li key={b.cityId}>
+                    <strong>{CITIES[b.cityId].name}</strong> <span>{benchText(b)}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="panel-note">
+                <Link className="text-link" href="/city">
+                  Change your wishlist
+                </Link>{" "}
+                to reorder or remove cities.
+              </p>
+            </>
+          )}
+        </Sheet>
       </div>
     </main>
   );

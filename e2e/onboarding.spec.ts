@@ -125,31 +125,38 @@ test("one trip can be planned end to end", async ({ page }) => {
   // The trip opens on its days, already planned: a map, then each day as an outline.
   const plan = page.getByRole("region", { name: "Plan your days" });
   await expect(page.getByRole("tab", { name: "Plan the days" })).toHaveAttribute("aria-selected", "true");
-  await expect(plan.getByRole("button", { name: "Re-plan my route" })).toBeVisible();
+  await plan.getByRole("button", { name: "More" }).click();
+  await expect(plan.getByRole("button", { name: /^Re-plan my route/ })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(plan.getByRole("button", { name: /^Re-plan my route/ })).toHaveCount(0);
   const hours = page.locator(".hbh");
   await expect(hours.locator(".hbh-glance")).toHaveCount(4);
   await expect(hours.locator(".hbh-glance").filter({ hasText: "Colosseum" })).toBeVisible();
   await expect(page.getByRole("region", { name: /^Map of Rome with \d+ planned stops$/ })).toBeVisible();
 
   // The places list starts short.
-  await expect(plan.getByRole("button", { name: /^Show all \d+ places$/ })).toBeVisible();
-  await plan.getByRole("button", { name: "Remove Colosseum from the trip" }).click();
-  await plan.getByRole("button", { name: /^Show all \d+ places$/ }).click();
-  await plan.getByRole("button", { name: "Add Colosseum to the trip" }).click();
-  await expect(plan.getByRole("button", { name: "Remove Colosseum from the trip" })).toBeVisible();
+  await plan.getByRole("button", { name: "Add places" }).click();
+  const places = page.getByRole("dialog", { name: "Places in Rome" });
+  await places.getByRole("button", { name: "Remove Colosseum from the trip" }).click();
+  await places.getByRole("button", { name: "Add Colosseum to the trip" }).click();
+  await expect(places.getByRole("button", { name: "Remove Colosseum from the trip" })).toBeVisible();
+  await places.getByRole("button", { name: "Close" }).click();
+  await expect(places).toBeHidden();
 
   // One day, hour by hour.
   await hours.getByRole("button", { name: "See the hours for day 2" }).click();
   await expect(hours.getByText(/min (walk|by transit) to /).first()).toBeVisible();
   await expect(hours.getByText(/Lunch (at|near) /).first()).toBeVisible();
   await expect(hours.getByText(/^Sunset \d\d:\d\d$/).first()).toBeVisible();
-  await expect(hours.getByRole("button", { name: "Fill free time" })).toBeVisible();
+  await expect(plan.getByRole("radio", { name: /^Day 2/ })).toHaveAttribute("aria-checked", "true");
+  await expect(plan.getByRole("button", { name: "Fill free time" })).toBeVisible();
   // A middle day can go to one of the guide's day trips.
   await hours.getByLabel("Spend the day").selectOption({ label: "Day trip to Pompeii, 2 h 30 min each way" });
   await expect(hours.getByRole("heading", { name: "Day in Pompeii" })).toBeVisible();
   await hours.getByLabel("Spend the day").selectOption({ label: "In Rome" });
   await expect(hours.getByRole("heading", { name: "Day in Pompeii" })).toHaveCount(0);
   // Arrival, flight home and pace sit in one sentence until the student asks to change them.
+  await plan.getByRole("radio", { name: /^Whole trip/ }).click();
   await expect(hours.getByLabel("Arrive, day 1")).toHaveCount(0);
   await hours.getByRole("button", { name: "Change" }).click();
   await hours.getByLabel("Arrive, day 1").fill("09:30");
@@ -197,18 +204,23 @@ test("the budget turns spending into a safe spend per weekend", async ({ page })
 
   // Logging an expense in another currency lowers what is left.
   const expenses = page.getByRole("region", { name: "Expenses" });
-  await expenses.getByLabel("Amount").fill("200");
-  await expenses.getByLabel("Currency").selectOption("EUR");
-  await expenses.getByRole("radio", { name: "Fun" }).click();
-  await expenses.getByLabel("Note (optional)").fill("Concert");
+  const log = page.getByRole("dialog", { name: "Log an expense" });
   await expenses.getByRole("button", { name: "Log expense" }).click();
+  await log.getByLabel("Amount").fill("200");
+  await log.getByLabel("Currency").selectOption("EUR");
+  await log.getByRole("radio", { name: "Fun" }).click();
+  await log.getByLabel("Note (optional)").fill("Concert");
+  await log.getByRole("button", { name: "Log expense" }).click();
+  await expect(log).toBeHidden();
   await expect(expenses.getByText("Concert")).toBeVisible();
   await expect(expenses.getByText("$216")).toBeVisible(); // €200 at the sample rate
   await expect(safe).not.toHaveText(before);
 
   // An empty amount is refused with a plain instruction.
   await expenses.getByRole("button", { name: "Log expense" }).click();
-  await expect(expenses.getByText("Add an amount above zero.")).toBeVisible();
+  await log.getByRole("button", { name: "Log expense" }).click();
+  await expect(log.getByText("Add an amount above zero.")).toBeVisible();
+  await page.keyboard.press("Escape");
 
   // The chart has a text alternative.
   await expect(page.getByRole("img", { name: /Money left over the semester/ })).toBeVisible();
@@ -223,16 +235,21 @@ test("the schedule suggests long weekends and flags exam clashes", async ({ page
   // Demo classes run Monday to Thursday, so free Fridays show up as suggestions.
   const windows = page.getByRole("region", { name: "Your free weekends" });
   await expect(windows.getByText("7 free")).toBeVisible();
-  const suggestions = page.getByRole("region", { name: "Long weekends you could add" });
+  await page.getByRole("button", { name: /^Long weekends 6 to add/ }).click();
+  const suggestions = page.getByRole("dialog", { name: "Long weekends" });
   await expect(suggestions.getByText("No Friday class").first()).toBeVisible();
   await suggestions.getByRole("button", { name: "Add", exact: true }).first().click();
+  await page.keyboard.press("Escape");
   await expect(windows.getByText("8 free")).toBeVisible();
 
   // An exam inside a window gets flagged.
-  const dates = page.getByRole("region", { name: "Exams, excursions and breaks" });
+  await page.getByRole("button", { name: /^Exams and breaks 4 dates/ }).click();
+  const dates = page.getByRole("dialog", { name: "Exams and breaks" });
   await dates.getByLabel("Name (optional)").fill("Mock exam");
   await dates.getByLabel("From").fill("2027-03-13");
   await dates.getByRole("button", { name: "Add date" }).click();
+  await expect(dates.getByText("Mock exam")).toBeVisible();
+  await page.keyboard.press("Escape");
   await expect(windows.getByText(/One weekend clashes/)).toBeVisible();
 });
 
@@ -382,13 +399,18 @@ test("city guides: browse, read a researched guide, and add it to the wishlist",
   await expect(page.getByRole("region", { name: /^Map of Florence: \d+ places from this guide$/ })).toBeVisible();
 
   // Long lists show their best few, then Show all.
-  const see = page.locator("#see");
+  await page.getByRole("button", { name: /^See & do/ }).click();
+  await expect(page).toHaveURL(/topic=see/);
+  const drawer = page.getByRole("dialog", { name: /^Florence: / });
+  const see = drawer.locator("#see");
   await expect(see.locator(".gx-sights > li:visible")).toHaveCount(4);
   await see.getByRole("button", { name: /^Show all \d+ sights$/ }).click();
   await expect(see.locator(".gx-sights > li:visible")).not.toHaveCount(4);
 
-  // Each section leads with the essentials; the sourced detail opens on demand.
-  const around = page.locator("#around");
+  // The drawer's title switches topic; each leads with the essentials, the sourced detail opens on demand.
+  await drawer.getByLabel("Topic in the Florence guide").selectOption("around");
+  await expect(page).toHaveURL(/topic=around/);
+  const around = drawer.locator("#around");
   await expect(around).toContainText("Tram: T2 Vespucci");
   await around.getByText("All details and sources").click();
   const tram = around.getByRole("listitem").filter({ hasText: "T2 Vespucci" }).last();
@@ -400,15 +422,20 @@ test("city guides: browse, read a researched guide, and add it to the wishlist",
 
   // Cannabis law is headed as law, comes from the country record, and can be hidden.
   // It sits in a fold under Need to know, so the section leads with the everyday facts.
-  await page.locator("#know").getByText("Laws and fines").click();
-  await expect(page.getByRole("heading", { name: "Laws & safety" })).toBeVisible();
-  await expect(page.getByText("General information, not legal advice.")).toBeVisible();
-  await expect(page.getByText(/Recreational cannabis is illegal/)).toBeVisible();
-  await page.getByRole("button", { name: "Show cannabis laws" }).click();
-  await expect(page.getByText(/Recreational cannabis is illegal/)).toBeHidden();
+  await drawer.getByLabel("Topic in the Florence guide").selectOption("know");
+  await drawer.locator("#know").getByText("Laws and fines").click();
+  await expect(drawer.getByRole("heading", { name: "Laws & safety" })).toBeVisible();
+  await expect(drawer.getByText("General information, not legal advice.")).toBeVisible();
+  await expect(drawer.getByText(/Recreational cannabis is illegal/)).toBeVisible();
+  await drawer.getByRole("button", { name: "Show cannabis laws" }).click();
+  await expect(drawer.getByText(/Recreational cannabis is illegal/)).toBeHidden();
 
-  await page.getByText("Sources, studying here and what is still to check").click();
-  await expect(page.getByText("Weather data by Open-Meteo.com, CC BY 4.0.")).toBeVisible();
+  // Sources live behind "About this guide"; Back closes the drawer.
+  await drawer.getByLabel("Topic in the Florence guide").selectOption("about");
+  await expect(drawer.getByText("Weather data by Open-Meteo.com, CC BY 4.0.")).toBeVisible();
+  await page.goBack();
+  await expect(drawer).toBeHidden();
+  await expect(page).toHaveURL(/\/city\?id=florence$/);
 
   // Add it to the wishlist from the guide.
   await page.getByRole("group", { name: "Add Florence as" }).getByRole("button", { name: "Must" }).click();

@@ -5,12 +5,37 @@ picking this up would otherwise have to rediscover. Newest first.
 
 ## Ease of use
 
+**2026-11-28 · Screens are a board of answers; the detail opens in a drawer.**
+One pattern across the app, so a student learns it once:
+- Tags. Each topic is a luggage-tag button with its answer in big type
+  ("10 sights", "€12 a meal", "Apr–May") and one line of context. Tapping it
+  opens the topic in a drawer: from the right on wide screens, from the
+  bottom on phones.
+- City guide: nine sections became eight tags beside the map, plus About
+  this guide. The drawer's title is a dropdown to switch topics without
+  closing. The topic is in the URL (`?topic=see`), so Back closes it and a
+  link opens it.
+- Schedule: the calendar fills the page. Classes, exams and breaks, long
+  weekends and cities waiting are tags beside it; their lists and forms
+  open in drawers.
+- Budget: the tiles and chart stay. Log expense opens the form in a drawer,
+  Change budget (on the Yours to spend tile) opens the total and fixed
+  costs, and the expense list filters by category with totals on each chip.
+- Trip, Plan the days: one row of actions (Add places, Fill free time,
+  More). More holds re-plan, drop a pin, calendar, print and start over. A
+  day strip picks Whole trip or one day for both the map and the itinerary,
+  with a red dot on days that need a fix. Places open in a side drawer that
+  leaves the map usable, and map and itinerary sit side by side on wide
+  screens. One day's view shows only that day's fixes; trip-wide settings
+  stay on Whole trip.
+- Home and Friends were already short and keep their layout.
+
 **2026-11-28 · Long pages show a summary first; the detail is one labelled tap away.**
 Nothing was cut. Each fold says what is inside or how many there are, so
 students know what they are opening:
 - Trip: two tabs, Plan the days and Flights, bed and cost. Whole trip shows
   each day as an outline (times and stops) with See the hours; printing
-  always prints every hour. The places list shows 8, then Show all.
+  always prints every hour.
 - City guide: sights show 4, neighborhoods, nightlife areas and day trips
   show 3, each with Show all. Laws and scams fold under Need to know, with
   the drinking age in the summary line; the everyday facts and the emergency

@@ -9,7 +9,7 @@
  */
 import { useEffect, useState } from "react";
 import { flushSync } from "react-dom";
-import { addDays, formatWithWeekday } from "@/lib/dates";
+import { formatWithWeekday } from "@/lib/dates";
 import { formatMinutes } from "@/lib/itinerary";
 import type { City, DayTrip, Pace, Place, Trip, TripStop } from "@/lib/model";
 import { hhmm } from "@/lib/openingHours";
@@ -43,7 +43,7 @@ interface Props {
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const away = (s: Suggestion) => `${formatMinutes(s.minutes)} ${s.mode === "walk" ? "walk" : "by transit"}`;
-const fillable = (schedule: DaySchedule[]) => schedule.some((d) => d.blocks.some((b) => b.kind === "free" && b.suggestions?.length && b.end - b.start >= 75));
+export const fillable = (schedule: DaySchedule[]) => schedule.some((d) => d.blocks.some((b) => b.kind === "free" && b.suggestions?.length && b.end - b.start >= 75));
 
 const Icon = ({ d }: { d: string }) => (
   <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
@@ -368,6 +368,8 @@ export function HourByHour(props: Props) {
   const { schedule, problems, trip, focusDay, onFocusDay, onSettings, city } = props;
   const pace: Pace = trip.pace ?? "balanced";
   const shown = focusDay == null ? schedule : schedule.filter((d) => d.day === focusDay);
+  // One day at a time shows only that day's fixes; the trip-wide settings stay on the whole-trip view.
+  const fixes = focusDay == null ? problems : problems.filter((p) => p.day === focusDay);
   const [editing, setEditing] = useState(false);
   // The whole trip shows each day as an outline; printing always shows every hour.
   const [printing, setPrinting] = useState(false);
@@ -387,35 +389,23 @@ export function HourByHour(props: Props) {
     <div className="hbh" aria-labelledby="hbh-title">
       <div className="hbh-head">
         <h3 id="hbh-title" className="guide-sub">
-          Hour by hour
+          {focusDay == null ? "Whole trip" : `Day ${focusDay}, hour by hour`}
         </h3>
-        <div className="hbh-actions">
-          <button type="button" className="btn btn-primary btn-small" onClick={props.onFill} disabled={!fillable(schedule)} title="Adds the best-fitting place to each long gap">
-            Fill free time
-          </button>
-          <button type="button" className="btn btn-quiet btn-small" onClick={props.onCalendar}>
-            Add to calendar
-          </button>
-          <button type="button" className="btn btn-quiet btn-small hbh-print" onClick={() => {
-              onFocusDay(null);
-              setTimeout(() => window.print(), 50);
-            }}>
-            Print or save as PDF
+      </div>
+
+      {(focusDay == null || printing) && (
+        <div className="hbh-summary">
+          <p>
+            {trip.arrive ? `Arriving ${trip.arrive}` : "Arriving 11:00 (a guess)"}, {trip.leave ? `flying home ${trip.leave}` : "flying home 17:00 (a guess)"},{" "}
+            {PACES[pace].label.toLowerCase()} pace, {trip.evenings ? "going out at night" : "staying in at night"}.
+          </p>
+          <button type="button" className="btn btn-quiet btn-small" aria-expanded={editing} aria-controls="hbh-settings" onClick={() => setEditing((e) => !e)}>
+            {editing ? "Done" : "Change"}
           </button>
         </div>
-      </div>
+      )}
 
-      <div className="hbh-summary">
-        <p>
-          {trip.arrive ? `Arriving ${trip.arrive}` : "Arriving 11:00 (a guess)"}, {trip.leave ? `flying home ${trip.leave}` : "flying home 17:00 (a guess)"},{" "}
-          {PACES[pace].label.toLowerCase()} pace, {trip.evenings ? "going out at night" : "staying in at night"}.
-        </p>
-        <button type="button" className="btn btn-quiet btn-small" aria-expanded={editing} aria-controls="hbh-settings" onClick={() => setEditing((e) => !e)}>
-          {editing ? "Done" : "Change"}
-        </button>
-      </div>
-
-      {editing && (
+      {editing && focusDay == null && (
         <div id="hbh-settings">
           <div className="hbh-settings">
             <label className="field">
@@ -449,19 +439,19 @@ export function HourByHour(props: Props) {
           </p>
         </div>
       )}
-      {props.rainDays != null && (
+      {props.rainDays != null && focusDay == null && (
         <p className="panel-note">
           In {month} it rains on about {Math.round(props.rainDays)} days in {city.name}. Parks and viewpoints show a nearby museum to swap in.
         </p>
       )}
 
-      {problems.length > 0 && (
+      {fixes.length > 0 && (
         <div className="hbh-problems" role="status">
           <strong>
-            {problems.length} {problems.length === 1 ? "thing" : "things"} to fix
+            {fixes.length} {fixes.length === 1 ? "thing" : "things"} to fix
           </strong>
           <ul>
-            {problems.map((p) => (
+            {fixes.map((p) => (
               <li key={`${p.day}-${p.text}`}>
                 <button type="button" className="text-link" onClick={() => onFocusDay(p.day)}>
                   Day {p.day}
@@ -470,28 +460,6 @@ export function HourByHour(props: Props) {
               </li>
             ))}
           </ul>
-        </div>
-      )}
-
-      {schedule.length > 1 && (
-        <div className="chips hbh-days" role="radiogroup" aria-label="Day to show">
-          <button type="button" role="radio" className="chip" aria-checked={focusDay === null} onClick={() => onFocusDay(null)}>
-            Whole trip
-          </button>
-          {schedule.map((d) => (
-            <button
-              key={d.day}
-              type="button"
-              role="radio"
-              className="chip plan-daychip"
-              data-accent={dayAccent(d.day)}
-              aria-checked={focusDay === d.day}
-              onClick={() => onFocusDay(d.day)}
-            >
-              <i aria-hidden="true" />
-              Day {d.day} <span className="hbh-chipdate">{formatWithWeekday(addDays(schedule[0].date, d.day - 1)).split(" ")[0]}</span>
-            </button>
-          ))}
         </div>
       )}
 

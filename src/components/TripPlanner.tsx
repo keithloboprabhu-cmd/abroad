@@ -19,9 +19,11 @@ import { insertStop, planDays, tidyDay, type Point } from "@/lib/route";
 import { buildSchedule, fillGaps, problemsOf, type Base, type ScheduleInput } from "@/lib/schedule";
 import { useSemester } from "@/lib/store";
 import { windowDays } from "@/lib/windows";
-import { HourByHour } from "./HourByHour";
+import { HourByHour, fillable } from "./HourByHour";
 import { CityMap, type MapLeg, type MapPin } from "./map/CityMap";
 import { CATEGORY_LABEL, Glyph, dayAccent } from "./map/glyphs";
+import { Menu } from "./Menu";
+import { Sheet } from "./Sheet";
 import "./plan.css";
 
 const FILTERS: { id: string; label: string; cats: PlaceCategory[] }[] = [
@@ -177,7 +179,7 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
 
   const [filter, setFilter] = useState("all");
   const [query, setQuery] = useState("");
-  const [allPlaces, setAllPlaces] = useState(false);
+  const [placesOpen, setPlacesOpen] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
   const [dropping, setDropping] = useState(false);
   const [dropAt, setDropAt] = useState<{ lat: number; lon: number } | null>(null);
@@ -353,10 +355,6 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
     .filter((p) => !q || p.name.toLowerCase().includes(q) || p.why?.toLowerCase().includes(q))
     .sort((a, b) => Number(Boolean(stopOf.get(b.id))) - Number(Boolean(stopOf.get(a.id))) || byPriority(a, b));
 
-  // A short list first; searching, filtering or Show all opens the rest.
-  const LIST_SHORT = 8;
-  const narrowed = Boolean(q) || filter !== FILTERS[0].id;
-  const shownPlaces = allPlaces || narrowed ? listed : listed.slice(0, LIST_SHORT);
 
   const pins: MapPin[] = places
     .filter((p) => isVisit(p) || p.id === trip.baseId)
@@ -409,31 +407,70 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
           </p>
         </div>
         <div className="plan-actions">
-          {!noPlaces && (
-            <button type="button" className="btn btn-primary btn-small" onClick={planRoute} disabled={placesState.status === "loading"}>
-              {stops.length ? "Re-plan my route" : "Plan my days"}
-            </button>
-          )}
-          {stops.length > 0 && (
-            <button type="button" className="btn btn-quiet btn-small" onClick={clearPlan}>
-              Start over
-            </button>
-          )}
-          <button
-            type="button"
-            className="btn btn-quiet btn-small"
-            aria-pressed={dropping}
-            onClick={() => {
-              setDropping((d) => !d);
-              setDropAt(null);
-            }}
-          >
-            {dropping ? "Cancel pin" : "Drop a pin"}
+          <button type="button" className="btn btn-primary btn-small" aria-expanded={placesOpen} onClick={() => setPlacesOpen((o) => !o)}>
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+              <path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+            </svg>
+            Add places
           </button>
+          <button type="button" className="btn btn-quiet btn-small" onClick={fill} disabled={!fillable(schedule)} title="Adds the best-fitting place to each long gap">
+            Fill free time
+          </button>
+          <Menu
+            label="More"
+            items={[
+              !noPlaces && { label: stops.length ? "Re-plan my route" : "Plan my days", hint: "Picks the best sights and orders them", onSelect: planRoute, disabled: placesState.status === "loading" },
+              {
+                label: dropping ? "Cancel pin" : "Drop a pin",
+                hint: "For a place that is not on the map",
+                onSelect: () => {
+                  setDropping((d) => !d);
+                  setDropAt(null);
+                },
+              },
+              { label: "Add to calendar", hint: "An .ics file for Google, Apple or Outlook", onSelect: downloadCalendar },
+              {
+                label: "Print or save as PDF",
+                onSelect: () => {
+                  setFocusDay(null);
+                  setTimeout(() => window.print(), 50);
+                },
+              },
+              stops.length > 0 && { label: "Start over", hint: "Clears every stop", onSelect: clearPlan },
+            ]}
+          />
         </div>
       </header>
 
-      <div className="plan-work">
+      {days > 1 && (
+        <div className="day-strip" role="radiogroup" aria-label="Day to show">
+          <button type="button" role="radio" className="day-strip-day" aria-checked={focusDay === null} onClick={() => setFocusDay(null)}>
+            <strong>Whole trip</strong>
+            <span>{days} days</span>
+          </button>
+          {schedule.map((d) => {
+            const issues = problems.filter((p) => p.day === d.day).length;
+            return (
+              <button
+                key={d.day}
+                type="button"
+                role="radio"
+                className="day-strip-day"
+                data-accent={dayAccent(d.day)}
+                aria-checked={focusDay === d.day}
+                onClick={() => setFocusDay(d.day)}
+                aria-label={`Day ${d.day}, ${formatWithWeekday(d.date)}${issues ? `, ${issues === 1 ? "1 thing" : `${issues} things`} to fix` : ""}`}
+              >
+                <strong>Day {d.day}</strong>
+                <span>{formatWithWeekday(d.date)}</span>
+                {issues > 0 && <i className="day-strip-flag" aria-hidden="true" />}
+              </button>
+            );
+          })}
+        </div>
+      )}
+
+      <Sheet open={placesOpen} onClose={() => setPlacesOpen(false)} modal={false} label={`Places in ${city.name}`} head={<h2 className="sheet-drawer-h">Places in {city.name}</h2>}>
         <aside className="plan-list" aria-label={`Places in ${city.name}`}>
           {areas.length > 0 && (
             <label className="field plan-base">
@@ -471,7 +508,7 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
             </p>
           ) : (
             <ul className="plan-places">
-              {shownPlaces.map((p) => {
+              {listed.map((p) => {
                 const s = stopOf.get(p.id);
                 return (
                   <li key={p.id} data-selected={p.id === selected || undefined}>
@@ -501,18 +538,13 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
                 );
               })}
               {listed.length === 0 && <li className="panel-note">Nothing matches.</li>}
-              {shownPlaces.length < listed.length && (
-                <li className="plan-more">
-                  <button type="button" className="btn btn-quiet btn-small" onClick={() => setAllPlaces(true)}>
-                    Show all {listed.length} places
-                  </button>
-                </li>
-              )}
             </ul>
           )}
           {placesState.source === "osm" && <p className="panel-note plan-credit">Places located with OpenStreetMap and Wikidata. Times on site are typical, not fixed.</p>}
         </aside>
+      </Sheet>
 
+      <div className="plan-work">
         <div className="plan-mapwrap">
           <CityMap
             className="plan-map"
@@ -542,29 +574,7 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
               onClose={() => setSelected(null)}
             />
           )}
-          {stops.length > 0 && (
-            <div className="plan-legend chips" role="radiogroup" aria-label="Day to show on the map">
-              <button type="button" role="radio" className="chip" aria-checked={focusDay === null} onClick={() => setFocusDay(null)}>
-                All days
-              </button>
-              {schedule.map((d) => (
-                <button
-                  key={d.day}
-                  type="button"
-                  role="radio"
-                  className="chip plan-daychip"
-                  data-accent={dayAccent(d.day)}
-                  aria-checked={focusDay === d.day}
-                  onClick={() => setFocusDay(d.day)}
-                >
-                  <i aria-hidden="true" />
-                  Day {d.day}
-                </button>
-              ))}
-            </div>
-          )}
         </div>
-      </div>
 
       <HourByHour
         schedule={schedule}
@@ -589,6 +599,7 @@ export function TripPlanner({ city, w, trip }: { city: City; w: TravelWindow; tr
         onCalendar={downloadCalendar}
         rainDays={rainDays}
       />
+      </div>
     </section>
   );
 }

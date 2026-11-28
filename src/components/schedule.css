@@ -91,3 +91,17 @@
     gap: 20px;
   }
 }
+
+/* The timetable's tags sit beside the calendar and stay in view as it scrolls.
+   On phones they pair up, so the calendar starts sooner. */
+.schedule-tags {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+@media (min-width: 900px) {
+  .schedule-tags {
+    grid-template-columns: 1fr;
+    position: sticky;
+    top: 84px;
+  }
+}

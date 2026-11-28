@@ -11,6 +11,7 @@ import type { PlanContext, PlanState } from "@/lib/plan";
 import { useSemester } from "@/lib/store";
 import { sortWindows } from "@/lib/windows";
 import { navFrom } from "./nav";
+import { Sheet } from "./Sheet";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { usePlan } from "./usePlan";
@@ -206,6 +207,18 @@ function Budget({ ctx, state }: { ctx: PlanContext; state: PlanState }) {
   const [note, setNote] = useState("");
   const [error, setError] = useState("");
 
+  // Drawers and the expense filter
+  const [logging, setLogging] = useState(false);
+  const [editingBudget, setEditingBudget] = useState(false);
+  const [filter, setFilter] = useState<ExpenseCategory | "all">("all");
+  const [showAll, setShowAll] = useState(false);
+  const byCategory = useMemo(() => {
+    const sums = new Map<ExpenseCategory, number>();
+    for (const e of expenses) sums.set(e.category, (sums.get(e.category) ?? 0) + convert(e.amount, e.currency, currency, RATES));
+    return CATEGORIES.flatMap((c) => (sums.has(c.id) ? [[c.id, sums.get(c.id)!] as const] : [])).sort((a, b) => b[1] - a[1]);
+  }, [expenses, currency]);
+  const shownExpenses = filter === "all" ? expenses : expenses.filter((e) => e.category === filter);
+
   const addExpense = (e: React.FormEvent) => {
     e.preventDefault();
     const n = Number(amount);
@@ -222,6 +235,7 @@ function Budget({ ctx, state }: { ctx: PlanContext; state: PlanState }) {
     setAmount("");
     setNote("");
     setError("");
+    setLogging(false);
   };
 
   return (
@@ -277,6 +291,9 @@ function Budget({ ctx, state }: { ctx: PlanContext; state: PlanState }) {
                 <p>
                   {money(s.total, currency)} minus {money(s.fixed, currency)} fixed
                 </p>
+                <button type="button" className="text-link tile-link" aria-haspopup="dialog" onClick={() => setEditingBudget(true)}>
+                  Change budget
+                </button>
               </div>
               <div className="tile">
                 <dt>Spent</dt>
@@ -304,187 +321,202 @@ function Budget({ ctx, state }: { ctx: PlanContext; state: PlanState }) {
         )}
 
         {ctx.hasBudget && (
-          <div className="schedule-grid">
-            <div className="schedule-col">
-              <section className="sheet panel" aria-labelledby="setup-title">
-                <h2 id="setup-title" className="panel-title">
-                  Your budget
-                </h2>
-                <label className="field">
-                  <span>Total for the semester, in {currency}</span>
-                  <input
-                    type="number"
-                    inputMode="decimal"
-                    min={0}
-                    step={50}
-                    value={budget.total || ""}
-                    placeholder="5000"
-                    onChange={(e) => store.setBudgetTotal(Number(e.target.value) || 0)}
-                  />
-                </label>
-
-                <details className="fold">
-                  <summary>
-                    Fixed costs <span className="fold-meta">{budget.fixed.length === 0 ? "none yet" : `${money(s.fixed, currency)} in total`}</span>
-                  </summary>
-                  {budget.fixed.length === 0 ? (
-                    <p className="empty">Nothing fixed yet. Add things you will pay no matter what, like a phone plan or a transit pass.</p>
-                  ) : (
-                    <ul className="rows">
-                      {budget.fixed.map((f) => (
-                        <li className="row" key={f.id}>
-                          <div className="row-main">
-                            <div className="row-title">{f.name}</div>
-                            {f.currency !== currency && <div className="row-sub">about {money(convert(f.amount, f.currency, currency, RATES), currency)}</div>}
-                          </div>
-                          <span className="mono row-price">{money(f.amount, f.currency)}</span>
-                          <button type="button" className="icon-btn" onClick={() => store.removeFixedCost(f.id)} aria-label={`Remove ${f.name}`}>
-                            <RemoveIcon />
-                          </button>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                  <form
-                    className="add-form"
-                    onSubmit={(e) => {
-                      e.preventDefault();
-                      const n = Number(fixedAmount);
-                      if (!fixedName.trim() || !Number.isFinite(n) || n <= 0) return;
-                      store.addFixedCost({
-                        name: fixedName.trim(),
-                        amount: n,
-                        currency: fixedCurrency,
-                      });
-                      setFixedName("");
-                      setFixedAmount("");
-                    }}
-                  >
-                    <label className="field">
-                      <span>Fixed cost</span>
-                      <input type="text" value={fixedName} onChange={(e) => setFixedName(e.target.value)} placeholder="Phone plan" />
-                    </label>
-                    <div className="field-row">
-                      <label className="field">
-                        <span>Amount</span>
-                        <input type="number" inputMode="decimal" min={0} value={fixedAmount} onChange={(e) => setFixedAmount(e.target.value)} />
-                      </label>
-                      <label className="field">
-                        <span>Currency</span>
-                        <select value={fixedCurrency} onChange={(e) => setFixedCurrency(e.target.value)}>
-                          {CURRENCIES.map((c) => (
-                            <option key={c}>{c}</option>
-                          ))}
-                        </select>
-                      </label>
-                    </div>
-                    <button type="submit" className="btn btn-quiet">
-                      Add fixed cost
-                    </button>
-                  </form>
-                </details>
-              </section>
+          <section className="sheet panel" aria-labelledby="expenses-title">
+            <div className="panel-head">
+              <h2 id="expenses-title" className="panel-title">
+                Expenses
+              </h2>
+              <button type="button" className="btn btn-primary btn-small" aria-haspopup="dialog" onClick={() => setLogging(true)}>
+                <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                  <path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+                </svg>
+                Log expense
+              </button>
             </div>
-
-            <div className="schedule-col">
-              <section className="sheet panel" aria-labelledby="expenses-title">
-                <h2 id="expenses-title" className="panel-title">
-                  Expenses
-                </h2>
-                <form className="expense-form" onSubmit={addExpense} noValidate>
-                  <div className="field-row">
-                    <label className="field">
-                      <span>Amount</span>
-                      <input type="number" inputMode="decimal" min={0} step="0.01" value={amount} onChange={(e) => setAmount(e.target.value)} />
-                    </label>
-                    <label className="field">
-                      <span>Currency</span>
-                      <select value={expCurrency} onChange={(e) => setExpCurrency(e.target.value)}>
-                        {CURRENCIES.map((c) => (
-                          <option key={c}>{c}</option>
-                        ))}
-                      </select>
-                    </label>
-                  </div>
-                  <div className="field">
-                    <span id="cat-label">What for</span>
-                    <div className="chips" role="radiogroup" aria-labelledby="cat-label">
-                      {CATEGORIES.map((c) => (
-                        <button key={c.id} type="button" role="radio" className="chip" aria-checked={category === c.id} onClick={() => setCategory(c.id)}>
-                          {c.label}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                  <details className="fold">
-                    <summary>
-                      When and which trip{" "}
-                      <span className="fold-meta">
-                        {date === ctx.today ? "today" : formatShort(date)}, {windowId && tripLabel[windowId] ? tripLabel[windowId] : "not a trip"}
-                      </span>
-                    </summary>
-                    <div className="field-row">
-                      <label className="field">
-                        <span>Date paid</span>
-                        <input type="date" value={date} onChange={(e) => setDate(e.target.value)} />
-                      </label>
-                      <label className="field">
-                        <span>Trip (optional)</span>
-                        <select value={windowId} onChange={(e) => setWindowId(e.target.value)}>
-                          <option value="">Not a trip</option>
-                          {tripOptions.map((o) => (
-                            <option key={o.id} value={o.id}>
-                              {o.label}
-                            </option>
-                          ))}
-                        </select>
-                      </label>
-                    </div>
-                  </details>
-                  <label className="field">
-                    <span>Note (optional)</span>
-                    <input type="text" value={note} onChange={(e) => setNote(e.target.value)} />
-                  </label>
-                  {error && <p className="field-error">{error}</p>}
-                  <button type="submit" className="btn btn-primary">
-                    Log expense
+            {byCategory.length > 1 && (
+              <div className="chips spend-filter" role="radiogroup" aria-label="Show expenses for">
+                <button type="button" role="radio" className="chip" aria-checked={filter === "all"} onClick={() => setFilter("all")}>
+                  All <span className="mono">{money(s.spent, currency)}</span>
+                </button>
+                {byCategory.map(([id, total]) => (
+                  <button key={id} type="button" role="radio" className="chip" aria-checked={filter === id} onClick={() => setFilter(id)}>
+                    {CATEGORY_LABEL[id]} <span className="mono">{money(total, currency)}</span>
                   </button>
-                </form>
-
-                {expenses.length === 0 ? (
-                  <p className="empty">Nothing logged yet. Log what you pay and it replaces the estimate for that trip.</p>
-                ) : (
-                  <ul className="rows">
-                    {expenses.map((e) => (
-                      <li className="row" key={e.id}>
-                        <div className="row-main">
-                          <div className="row-title">{e.note || CATEGORY_LABEL[e.category]}</div>
-                          <div className="row-sub">
-                            <span className="mono">{formatShort(e.date)}</span>, {CATEGORY_LABEL[e.category]}
-                            {e.windowId && tripLabel[e.windowId] ? `, ${tripLabel[e.windowId]}` : ""}
-                          </div>
-                        </div>
-                        <div className="band-prices mono">
-                          <span>{money(e.amount, e.currency)}</span>
-                          {e.currency !== currency && <span>{money(convert(e.amount, e.currency, currency, RATES), currency)}</span>}
-                        </div>
-                        <button
-                          type="button"
-                          className="icon-btn"
-                          onClick={() => store.removeExpense(e.id)}
-                          aria-label={`Remove ${e.note || CATEGORY_LABEL[e.category]}, ${money(e.amount, e.currency)}`}
-                        >
-                          <RemoveIcon />
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                <p className="panel-note">Converted at sample rates from {formatLong(ratesDate)}.</p>
-              </section>
-            </div>
-          </div>
+                ))}
+              </div>
+            )}
+            {shownExpenses.length === 0 ? (
+              <p className="empty">{expenses.length === 0 ? "Nothing logged yet. Log what you pay and it replaces the estimate for that trip." : "Nothing in this group."}</p>
+            ) : (
+              <ul className="rows">
+                {shownExpenses.slice(0, showAll ? undefined : 5).map((e) => (
+                  <li className="row" key={e.id}>
+                    <div className="row-main">
+                      <div className="row-title">{e.note || CATEGORY_LABEL[e.category]}</div>
+                      <div className="row-sub">
+                        <span className="mono">{formatShort(e.date)}</span>, {CATEGORY_LABEL[e.category]}
+                        {e.windowId && tripLabel[e.windowId] ? `, ${tripLabel[e.windowId]}` : ""}
+                      </div>
+                    </div>
+                    <div className="band-prices mono">
+                      <span>{money(e.amount, e.currency)}</span>
+                      {e.currency !== currency && <span>{money(convert(e.amount, e.currency, currency, RATES), currency)}</span>}
+                    </div>
+                    <button
+                      type="button"
+                      className="icon-btn"
+                      onClick={() => store.removeExpense(e.id)}
+                      aria-label={`Remove ${e.note || CATEGORY_LABEL[e.category]}, ${money(e.amount, e.currency)}`}
+                    >
+                      <RemoveIcon />
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {shownExpenses.length > 5 && (
+              <button type="button" className="text-link" aria-expanded={showAll} onClick={() => setShowAll((v) => !v)}>
+                {showAll ? "Show fewer" : `Show all ${shownExpenses.length} expenses`}
+              </button>
+            )}
+            <p className="panel-note">Converted at sample rates from {formatLong(ratesDate)}.</p>
+          </section>
         )}
+
+        <Sheet open={logging} onClose={() => setLogging(false)} label="Log an expense" head={<h2 className="sheet-drawer-h">Log an expense</h2>}>
+          <form className="expense-form" onSubmit={addExpense} noValidate>
+            <div className="field-row">
+              <label className="field">
+                <span>Amount</span>
+                <input type="number" inputMode="decimal" min={0} step="0.01" value={amount} onChange={(e) => setAmount(e.target.value)} />
+              </label>
+              <label className="field">
+                <span>Currency</span>
+                <select value={expCurrency} onChange={(e) => setExpCurrency(e.target.value)}>
+                  {CURRENCIES.map((c) => (
+                    <option key={c}>{c}</option>
+                  ))}
+                </select>
+              </label>
+            </div>
+            <div className="field">
+              <span id="cat-label">What for</span>
+              <div className="chips" role="radiogroup" aria-labelledby="cat-label">
+                {CATEGORIES.map((c) => (
+                  <button key={c.id} type="button" role="radio" className="chip" aria-checked={category === c.id} onClick={() => setCategory(c.id)}>
+                    {c.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <details className="fold">
+              <summary>
+                When and which trip{" "}
+                <span className="fold-meta">
+                  {date === ctx.today ? "today" : formatShort(date)}, {windowId && tripLabel[windowId] ? tripLabel[windowId] : "not a trip"}
+                </span>
+              </summary>
+              <div className="field-row">
+                <label className="field">
+                  <span>Date paid</span>
+                  <input type="date" value={date} onChange={(e) => setDate(e.target.value)} />
+                </label>
+                <label className="field">
+                  <span>Trip (optional)</span>
+                  <select value={windowId} onChange={(e) => setWindowId(e.target.value)}>
+                    <option value="">Not a trip</option>
+                    {tripOptions.map((o) => (
+                      <option key={o.id} value={o.id}>
+                        {o.label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              </div>
+            </details>
+            <label className="field">
+              <span>Note (optional)</span>
+              <input type="text" value={note} onChange={(e) => setNote(e.target.value)} />
+            </label>
+            {error && <p className="field-error">{error}</p>}
+            <button type="submit" className="btn btn-primary">
+              Log expense
+            </button>
+          </form>
+        </Sheet>
+
+        <Sheet open={editingBudget} onClose={() => setEditingBudget(false)} label="Your budget" head={<h2 className="sheet-drawer-h">Your budget</h2>}>
+          <label className="field">
+            <span>Total for the semester, in {currency}</span>
+            <input
+              type="number"
+              inputMode="decimal"
+              min={0}
+              step={50}
+              value={budget.total || ""}
+              placeholder="5000"
+              onChange={(e) => store.setBudgetTotal(Number(e.target.value) || 0)}
+            />
+          </label>
+          <h3 className="guide-sub">
+            Fixed costs <span className="fold-meta">{budget.fixed.length === 0 ? "none yet" : `${money(s.fixed, currency)} in total`}</span>
+          </h3>
+          {budget.fixed.length === 0 ? (
+            <p className="empty">Nothing fixed yet. Add things you will pay no matter what, like a phone plan or a transit pass.</p>
+          ) : (
+            <ul className="rows">
+              {budget.fixed.map((f) => (
+                <li className="row" key={f.id}>
+                  <div className="row-main">
+                    <div className="row-title">{f.name}</div>
+                    {f.currency !== currency && <div className="row-sub">about {money(convert(f.amount, f.currency, currency, RATES), currency)}</div>}
+                  </div>
+                  <span className="mono row-price">{money(f.amount, f.currency)}</span>
+                  <button type="button" className="icon-btn" onClick={() => store.removeFixedCost(f.id)} aria-label={`Remove ${f.name}`}>
+                    <RemoveIcon />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+          <form
+            className="add-form"
+            onSubmit={(e) => {
+              e.preventDefault();
+              const n = Number(fixedAmount);
+              if (!fixedName.trim() || !Number.isFinite(n) || n <= 0) return;
+              store.addFixedCost({
+                name: fixedName.trim(),
+                amount: n,
+                currency: fixedCurrency,
+              });
+              setFixedName("");
+              setFixedAmount("");
+            }}
+          >
+            <label className="field">
+              <span>Fixed cost</span>
+              <input type="text" value={fixedName} onChange={(e) => setFixedName(e.target.value)} placeholder="Phone plan" />
+            </label>
+            <div className="field-row">
+              <label className="field">
+                <span>Amount</span>
+                <input type="number" inputMode="decimal" min={0} value={fixedAmount} onChange={(e) => setFixedAmount(e.target.value)} />
+              </label>
+              <label className="field">
+                <span>Currency</span>
+                <select value={fixedCurrency} onChange={(e) => setFixedCurrency(e.target.value)}>
+                  {CURRENCIES.map((c) => (
+                    <option key={c}>{c}</option>
+                  ))}
+                </select>
+              </label>
+            </div>
+            <button type="submit" className="btn btn-quiet">
+              Add fixed cost
+            </button>
+          </form>
+        </Sheet>
       </div>
     </main>
   );

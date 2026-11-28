@@ -982,3 +982,44 @@
 .gx-more-body .panel-title {
   font-size: var(--fs-base);
 }
+
+/* The guide on one screen: topic tags beside the map. */
+.gx-deck {
+  display: grid;
+  gap: 20px;
+  margin-top: 8px;
+}
+.gx-deck .lt-board {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+}
+.gx-deck .gx-section {
+  margin: 0;
+}
+@media (min-width: 1000px) {
+  .gx-deck {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    align-items: start;
+  }
+  .gx-deck > .gx-section {
+    position: sticky;
+    top: 84px;
+  }
+}
+@media (min-width: 560px) and (max-width: 999px) {
+  .gx-deck .lt-board {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+.lt-sub {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.gx-about {
+  margin: 24px 0 8px;
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+}

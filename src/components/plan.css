@@ -839,7 +839,12 @@
   .there,
   .status-row,
   .plan-head,
-  .plan-work,
+  .plan-mapwrap,
+  .day-strip,
+  .menu,
+  .sheet-drawer,
+  .tabs-list,
+  .hbh-summary,
   .hbh-settings,
   .hbh-days,
   .hbh-tools,
@@ -941,4 +946,117 @@
   color: var(--airmail-red);
   font-size: var(--fs-sm);
   font-weight: var(--fw-strong);
+}
+
+
+/* ---- Plan the days: one day strip drives the map and the itinerary ---- */
+.day-strip {
+  display: flex;
+  min-width: 0;
+  gap: 8px;
+  margin: 4px 0 2px;
+  padding-bottom: 4px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.day-strip-day {
+  --day: var(--ink);
+  position: relative;
+  display: grid;
+  flex: 1 0 auto;
+  justify-items: start;
+  gap: 2px;
+  min-width: 108px;
+  min-height: 56px;
+  padding: 8px 14px 8px 16px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--raised);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color var(--dur-quick) var(--ease-out), background var(--dur-quick) var(--ease-out);
+}
+.day-strip-day::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 10px;
+  bottom: 10px;
+  width: 4px;
+  border-radius: 2px;
+  background: var(--day);
+}
+.day-strip-day strong {
+  font-size: var(--fs-sm);
+}
+.day-strip-day span {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  white-space: nowrap;
+}
+.day-strip-day:hover {
+  border-color: var(--ink);
+}
+.day-strip-day[aria-checked="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+.day-strip-day[aria-checked="true"] span {
+  color: inherit;
+  opacity: 0.8;
+}
+.day-strip-day:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}
+.day-strip-flag {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--airmail-red);
+}
+
+.plan-work > .hbh {
+  padding-top: 0;
+  border-top: 0;
+}
+@media (min-width: 900px) {
+  .plan-work {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    height: auto;
+  }
+  .plan-mapwrap {
+    position: sticky;
+    top: 84px;
+    height: min(640px, calc(100vh - 110px));
+  }
+}
+
+/* Places sit in a side drawer that leaves the map usable. */
+.sheet-drawer:not([data-modal]) {
+  z-index: 90;
+  width: min(420px, 100vw);
+}
+.sheet-drawer-h {
+  margin: 0;
+  font-size: var(--fs-lg);
+}
+.sheet-drawer .plan-list {
+  overflow: visible;
+  grid-template-rows: none;
+}
+.sheet-drawer .plan-places {
+  overflow: visible;
+}
+@media (prefers-reduced-motion: reduce) {
+  .day-strip-day {
+    transition: none;
+  }
 }

@@ -172,3 +172,13 @@
   flex: 1 1 200px;
   margin: 0;
 }
+
+/* The budget and the expense form live in drawers; the page keeps the answers. */
+.tile-link {
+  margin-top: 6px;
+  font-size: var(--fs-xs);
+}
+.spend-filter .chip .mono {
+  margin-left: 4px;
+  opacity: 0.75;
+}
