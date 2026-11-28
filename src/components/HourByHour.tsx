@@ -1,0 +1,300 @@
+"use client";
+
+/**
+ * The trip as a timetable: every hour from landing to take-off. Visits can
+ * be moved, given a booked time or dropped; meals, walks and free time fill
+ * in around them. All days at once doubles as the printable itinerary.
+ */
+import { useState } from "react";
+import { addDays, formatWithWeekday } from "@/lib/dates";
+import { formatMinutes } from "@/lib/itinerary";
+import type { City, Pace, Trip, TripStop } from "@/lib/model";
+import { hhmm } from "@/lib/openingHours";
+import { PACES, type Block, type DaySchedule } from "@/lib/schedule";
+import { Glyph, dayAccent } from "./map/glyphs";
+
+interface Props {
+  schedule: DaySchedule[];
+  problems: { day: number; text: string }[];
+  trip: Trip;
+  days: number;
+  city: City;
+  focusDay: number | null;
+  onFocusDay: (day: number | null) => void;
+  onSettings: (patch: Partial<Pick<Trip, "arrive" | "leave" | "pace" | "evenings">>) => void;
+  onShift: (stop: TripStop, direction: -1 | 1) => void;
+  onDay: (stop: TripStop, day: number) => void;
+  onTime: (stop: TripStop, at: string | undefined) => void;
+  onRemove: (stop: TripStop) => void;
+  onSelect: (placeId: string) => void;
+  hasTransfer: boolean;
+}
+
+const Icon = ({ d }: { d: string }) => (
+  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+    <path d={d} fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
+function VisitRow({ block, props, count }: { block: Extract<Block, { kind: "visit" }>; props: Props; count: number }) {
+  const { place, stop } = block;
+  const [booking, setBooking] = useState(false);
+  return (
+    <div className="hbh-visit" data-problem={block.problem}>
+      <button type="button" className="plan-glyph hbh-num" data-accent={dayAccent(stop.day)} onClick={() => props.onSelect(place.id)} aria-label={`Show ${place.name} on the map`}>
+        <b>{stop.order + 1}</b>
+      </button>
+      <div className="hbh-visit-main">
+        <h4>
+          {place.name}
+          <span className="hbh-range mono">
+            {hhmm(block.start)}–{hhmm(block.end)}
+          </span>
+        </h4>
+        <p className="hbh-meta">
+          <Glyph category={place.category} size={13} /> {formatMinutes(block.end - block.start)}
+          {block.hoursToday && <> · Open {block.hoursToday}</>}
+          {stop.at && <> · Booked for {stop.at}</>}
+          {place.booking === "required" && !stop.at && <> · Book a slot</>}
+        </p>
+        {block.note && (
+          <p className="hbh-note" role={block.problem && block.problem !== "wait" ? "note" : undefined}>
+            {block.note}
+          </p>
+        )}
+        <div className="hbh-tools">
+          <button type="button" className="icon-btn" disabled={stop.order === 0} onClick={() => props.onShift(stop, -1)} aria-label={`Move ${place.name} earlier`}>
+            <Icon d="M8 13V3M3.5 7.5 8 3l4.5 4.5" />
+          </button>
+          <button type="button" className="icon-btn" disabled={stop.order === count - 1} onClick={() => props.onShift(stop, 1)} aria-label={`Move ${place.name} later`}>
+            <Icon d="M8 3v10M3.5 8.5 8 13l4.5-4.5" />
+          </button>
+          {props.days > 1 && (
+            <label className="plan-day-select">
+              <span className="sr-only">Day for {place.name}</span>
+              <select value={stop.day} onChange={(e) => props.onDay(stop, Number(e.target.value))}>
+                {Array.from({ length: props.days }, (_, i) => (
+                  <option key={i} value={i + 1}>
+                    Day {i + 1}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
+          {stop.at ? (
+            <button type="button" className="btn btn-quiet btn-small" onClick={() => props.onTime(stop, undefined)}>
+              Clear booked time
+            </button>
+          ) : booking ? (
+            <label className="hbh-book">
+              <span className="sr-only">Booked time for {place.name}</span>
+              <input
+                type="time"
+                autoFocus
+                step={900}
+                onBlur={() => setBooking(false)}
+                onChange={(e) => {
+                  if (e.target.value) {
+                    props.onTime(stop, e.target.value);
+                    setBooking(false);
+                  }
+                }}
+              />
+            </label>
+          ) : (
+            <button type="button" className="btn btn-quiet btn-small" onClick={() => setBooking(true)}>
+              Set a booked time
+            </button>
+          )}
+          <button type="button" className="icon-btn" onClick={() => props.onRemove(stop)} aria-label={`Remove ${place.name}`}>
+            <Icon d="m4 4 8 8M12 4l-8 8" />
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Row({ block, props, count }: { block: Block; props: Props; count: number }) {
+  const time = <time className="hbh-time mono">{hhmm(block.start)}</time>;
+  switch (block.kind) {
+    case "visit":
+      return (
+        <li className="hbh-row" data-kind="visit">
+          {time}
+          <VisitRow block={block} props={props} count={count} />
+        </li>
+      );
+    case "travel":
+      return (
+        <li className="hbh-row hbh-leg" data-kind="travel" data-mode={block.mode}>
+          {time}
+          <p>
+            {block.mode === "transfer"
+              ? `${block.label}, about ${formatMinutes(block.end - block.start)}`
+              : `${formatMinutes(block.end - block.start)} ${block.mode === "walk" ? "walk" : "by transit"} to ${block.to}`}
+          </p>
+        </li>
+      );
+    case "meal":
+      return (
+        <li className="hbh-row" data-kind="meal">
+          {time}
+          <p>
+            <Glyph category="food" size={14} /> {block.meal === "lunch" ? "Lunch" : "Dinner"} {block.place ? `at ${block.place.name}` : `near ${block.near}`}
+            <span className="hbh-dur">{formatMinutes(block.end - block.start)}</span>
+          </p>
+        </li>
+      );
+    case "free":
+    case "wait":
+      return (
+        <li className="hbh-row" data-kind="free">
+          {time}
+          <p>
+            {block.label}
+            <span className="hbh-dur">{formatMinutes(block.end - block.start)}</span>
+          </p>
+        </li>
+      );
+    case "evening":
+      return (
+        <li className="hbh-row" data-kind="evening">
+          {time}
+          <p>
+            <Glyph category="night" size={14} /> Evening out around {block.place.name}
+          </p>
+        </li>
+      );
+    case "arrive":
+    case "depart":
+      return (
+        <li className="hbh-row" data-kind="edge">
+          {time}
+          <p>
+            <strong>{block.kind === "arrive" ? "Arrive" : block.label}</strong>
+            {block.assumed && <span className="hbh-assumed"> Assumed time. Set yours above.</span>}
+          </p>
+        </li>
+      );
+    case "settle":
+    case "home":
+      return (
+        <li className="hbh-row" data-kind="home">
+          {time}
+          <p>{block.label}</p>
+        </li>
+      );
+  }
+}
+
+function Day({ day, props }: { day: DaySchedule; props: Props }) {
+  const count = day.blocks.filter((b) => b.kind === "visit").length;
+  return (
+    <section className="hbh-day" data-accent={dayAccent(day.day)} aria-labelledby={`hbh-d${day.day}`}>
+      <h4 id={`hbh-d${day.day}`} className="hbh-day-title">
+        <i aria-hidden="true" />
+        Day {day.day} <span>{formatWithWeekday(day.date)}</span>
+        {day.walkKm > 0 && <span className="hbh-walk mono">{day.walkKm.toFixed(1)} km on foot</span>}
+      </h4>
+      {day.warnings.map((wn) => (
+        <p key={wn} className="flag">
+          {wn}
+        </p>
+      ))}
+      {count === 0 && day.day !== 1 && day.day !== props.days && <p className="day-free">Nothing planned yet. Add places from the map, or keep it free.</p>}
+      <ol className="hbh-list">
+        {day.blocks.map((b, i) => (
+          <Row key={`${b.kind}-${i}-${b.start}`} block={b} props={props} count={count} />
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+export function HourByHour(props: Props) {
+  const { schedule, problems, trip, focusDay, onFocusDay, onSettings, city } = props;
+  const pace: Pace = trip.pace ?? "balanced";
+  const shown = focusDay == null ? schedule : schedule.filter((d) => d.day === focusDay);
+
+  return (
+    <div className="hbh" aria-labelledby="hbh-title">
+      <div className="hbh-head">
+        <h3 id="hbh-title" className="guide-sub">
+          Hour by hour
+        </h3>
+        <button type="button" className="btn btn-quiet btn-small hbh-print" onClick={() => (onFocusDay(null), setTimeout(() => window.print(), 50))}>
+          Print or save as PDF
+        </button>
+      </div>
+
+      <div className="hbh-settings">
+        <label className="field">
+          <span>Arrive, day 1</span>
+          <input type="time" step={900} value={trip.arrive ?? ""} onChange={(e) => onSettings({ arrive: e.target.value || undefined })} />
+        </label>
+        <label className="field">
+          <span>Flight home, day {props.days}</span>
+          <input type="time" step={900} value={trip.leave ?? ""} onChange={(e) => onSettings({ leave: e.target.value || undefined })} />
+        </label>
+        <div className="field">
+          <span id="pace-label">Pace</span>
+          <div className="chips" role="radiogroup" aria-labelledby="pace-label">
+            {(Object.keys(PACES) as Pace[]).map((p) => (
+              <button key={p} type="button" role="radio" className="chip" aria-checked={pace === p} onClick={() => onSettings({ pace: p })} title={PACES[p].note}>
+                {PACES[p].label}
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="field">
+          <span id="eve-label">Evenings</span>
+          <button type="button" className="chip" aria-pressed={Boolean(trip.evenings)} aria-labelledby="eve-label" onClick={() => onSettings({ evenings: !trip.evenings })}>
+            {trip.evenings ? "Going out" : "Staying in"}
+          </button>
+        </div>
+      </div>
+      <p className="panel-note">
+        {PACES[pace].note}.{" "}
+        {props.hasTransfer ? `Airport times use the usual way into ${city.name}; ` : ""}
+        walks and rides are estimates from distance, not live directions. Opening hours come from OpenStreetMap where it has them.
+      </p>
+
+      {problems.length > 0 && (
+        <div className="hbh-problems" role="status">
+          <strong>
+            {problems.length} {problems.length === 1 ? "thing" : "things"} to fix
+          </strong>
+          <ul>
+            {problems.map((p) => (
+              <li key={`${p.day}-${p.text}`}>
+                <button type="button" className="text-link" onClick={() => onFocusDay(p.day)}>
+                  Day {p.day}
+                </button>
+                : {p.text}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {schedule.length > 1 && (
+        <div className="chips hbh-days" role="radiogroup" aria-label="Day to show">
+          <button type="button" role="radio" className="chip" aria-checked={focusDay === null} onClick={() => onFocusDay(null)}>
+            Whole trip
+          </button>
+          {schedule.map((d) => (
+            <button key={d.day} type="button" role="radio" className="chip plan-daychip" data-accent={dayAccent(d.day)} aria-checked={focusDay === d.day} onClick={() => onFocusDay(d.day)}>
+              <i aria-hidden="true" />
+              Day {d.day} <span className="hbh-chipdate">{formatWithWeekday(addDays(schedule[0].date, d.day - 1)).split(",")[0]}</span>
+            </button>
+          ))}
+        </div>
+      )}
+
+      {shown.map((d) => (
+        <Day key={d.day} day={d} props={props} />
+      ))}
+    </div>
+  );
+}

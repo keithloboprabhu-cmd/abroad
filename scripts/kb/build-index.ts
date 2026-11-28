@@ -5,13 +5,15 @@
  *   the globe and the optimizer work offline
  * - public/kb/cities/<id>.json: the full guide, fetched when a guide opens
  * - public/kb/countries.json and public/kb/stubs.json
+ * - public/kb/places/<id>.json: the guide's places with coordinates and
+ *   opening hours, from data/places (npm run kb:places), for the city map
  *
  * A city with no guide yet is a stub: its optimizer hints are derived from
  * climate and conservative defaults until research fills them in.
  *
  *   node scripts/kb/build-index.ts
  */
-import { existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { seasons } from "../../src/kb/climate.ts";
 import { avoidMonths, cityStatus, monthNumbers, quality } from "../../src/kb/record.ts";
 import { parseTouristTax } from "../../src/kb/touristTaxParse.ts";
@@ -88,5 +90,21 @@ writeFileSync(new URL("src/kb/index.generated.json", root), "[\n" + index.map((c
 if (countriesFile) writeFileSync(new URL("countries.json", out), JSON.stringify(countriesFile));
 writeFileSync(new URL("stubs.json", out), JSON.stringify(stubs));
 
-console.log(`${index.length} cities in the index: ${guides.size} with a guide, ${index.length - guides.size} stubs, ${missingClimate} without climate data.`);
+// Places for the city map. Typical time on site is an estimate by kind of place.
+const MINUTES: Record<string, number> = { museum: 120, sight: 60, park: 60, view: 40, market: 60, cafe: 30, food: 60, night: 120, area: 75 };
+let placed = 0;
+const placesDir = new URL("data/places/", root);
+if (existsSync(placesDir)) {
+  mkdirSync(new URL("places/", out), { recursive: true });
+  for (const file of readdirSync(placesDir).filter((f) => f.endsWith(".json"))) {
+    const id = file.replace(/\.json$/, "");
+    if (!guides.has(id)) continue;
+    const data = readJson(`data/places/${file}`) as { places: Record<string, unknown>[]; source: unknown; fetched: string };
+    const places = data.places.map((p) => ({ ...p, km_from_center: undefined, minutes: MINUTES[p.category as string] ?? 60 }));
+    placed += places.length;
+    writeFileSync(new URL(`places/${id}.json`, out), JSON.stringify({ source: data.source, fetched: data.fetched, places }));
+  }
+}
+
+console.log(`${index.length} cities in the index: ${guides.size} with a guide, ${index.length - guides.size} stubs, ${missingClimate} without climate data. ${placed} places on city maps.`);
 if (skipped.length) console.log(`Left out as invalid (run npm run kb:validate): ${skipped.join(", ")}`);

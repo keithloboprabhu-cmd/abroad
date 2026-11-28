@@ -9,8 +9,8 @@
     "lint": "eslint",
     "tokens": "node scripts/build-tokens.mjs",
     "heightmap": "node --max-old-space-size=4096 scripts/build-heightmap.mjs",
-    "predev": "npm run tokens && npm run kb:index",
-    "prebuild": "npm run tokens && npm run kb:index",
+    "predev": "npm run tokens && npm run kb:index && node scripts/copy-vendor.mjs",
+    "prebuild": "npm run tokens && npm run kb:index && node scripts/copy-vendor.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -22,10 +22,12 @@
     "kb:coverage": "node --no-warnings scripts/kb/coverage.ts",
     "kb:seed": "node --no-warnings scripts/kb/seed.ts",
     "kb:airports": "node scripts/kb/fetch-airports.mjs",
+    "kb:places": "node scripts/kb/geocode-places.mjs",
     "kb:research": "node --no-warnings scripts/kb/research-city.ts"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",
+    "maplibre-gl": "^6.20.0",
     "motion": "^14.14.0",
     "next": "16.4.6",
     "react": "19.3.0",

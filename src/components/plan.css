@@ -1,0 +1,714 @@
+/* Trip planner: places beside a real map, then the trip hour by hour. */
+
+.plan {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+}
+
+.plan-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.plan-head .panel-note {
+  max-width: 36rem;
+  margin-top: 4px;
+}
+
+.plan-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.plan-work {
+  display: grid;
+  gap: 14px;
+}
+
+/* On phones the map comes first; the list follows. */
+.plan-mapwrap {
+  position: relative;
+  order: -1;
+  min-height: 360px;
+  height: 58vh;
+  max-height: 560px;
+}
+
+.plan-map {
+  position: absolute;
+  inset: 0;
+}
+
+.plan-list {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  min-width: 0;
+}
+
+.plan-list .field {
+  margin: 0;
+}
+
+.plan-filters {
+  flex-wrap: wrap;
+}
+
+.plan-places {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plan-places > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 4px 4px 0;
+  border-radius: var(--r-md);
+}
+
+.plan-places > li[data-selected] {
+  background: color-mix(in srgb, var(--airmail-blue) 9%, transparent);
+}
+
+.plan-place {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 4px 6px;
+  border: 0;
+  border-radius: var(--r-md);
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.plan-place:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 1px;
+}
+
+.plan-place-text {
+  display: grid;
+  min-width: 0;
+}
+
+.plan-place-text strong {
+  overflow: hidden;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.plan-place-text span {
+  overflow: hidden;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.plan-add {
+  border-color: var(--airmail-blue);
+  color: var(--airmail-blue);
+}
+
+.plan-credit {
+  margin-top: 4px;
+}
+
+/* A round badge: the kind of place, or its stop number in the day's color. */
+.plan-glyph {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 2px var(--line);
+}
+
+.plan-glyph b {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-heavy);
+}
+
+.plan-glyph[data-accent] {
+  color: #172033;
+  box-shadow: none;
+}
+
+[data-accent="sky"] { --day: var(--sky); }
+[data-accent="coral"] { --day: var(--coral); }
+[data-accent="mint"] { --day: var(--mint); }
+[data-accent="lilac"] { --day: var(--lilac); }
+[data-accent="sunflower"] { --day: var(--sunflower); }
+
+.plan-glyph[data-accent] {
+  background: var(--day);
+}
+
+/* Floating card over the map for the selected place. */
+.plan-card {
+  position: absolute;
+  inset: auto 12px 12px 12px;
+  z-index: 5;
+  display: grid;
+  gap: 8px;
+  max-width: 380px;
+  max-height: calc(100% - 80px);
+  overflow-y: auto;
+  padding: 14px;
+  border-radius: var(--r-md);
+  background: var(--raised);
+  box-shadow: var(--shadow-lift);
+}
+
+.plan-card-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 10px;
+}
+
+.plan-card h3 {
+  margin: 0;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-heavy);
+  line-height: 1.2;
+}
+
+.plan-card-kind,
+.plan-card-meta {
+  margin: 2px 0 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  line-height: 1.35;
+}
+
+.plan-card-why {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+}
+
+.plan-raw {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.plan-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.plan-drop .field {
+  margin: 0;
+}
+
+.plan-day-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.plan-day-select select {
+  min-height: 40px;
+  padding: 0 10px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-pill);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--fs-xs);
+}
+
+.plan-hint {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  z-index: 5;
+  margin: 0;
+  padding: 8px 14px;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+/* Day chips over the map: one row, scrolling sideways when there are many days. */
+.plan-legend {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 56px;
+  z-index: 4;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding: 2px 2px 8px;
+  scrollbar-width: none;
+}
+
+.plan-legend::-webkit-scrollbar {
+  display: none;
+}
+
+.plan-legend .chip {
+  flex: none;
+  min-height: 36px;
+  background: var(--raised);
+  box-shadow: var(--shadow-pill);
+}
+
+.plan-daychip i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--day);
+  vertical-align: -1px;
+}
+
+@media (min-width: 900px) {
+  .plan {
+    padding: 22px;
+  }
+
+  .plan-work {
+    grid-template-columns: 330px minmax(0, 1fr);
+    height: 620px;
+  }
+
+  .plan-mapwrap {
+    order: 0;
+    height: auto;
+    max-height: none;
+  }
+
+  .plan-list {
+    grid-template-rows: auto auto auto minmax(0, 1fr) auto;
+    overflow: hidden;
+  }
+
+  .plan-places {
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    align-content: start;
+    padding-right: 4px;
+  }
+
+  .plan-card {
+    inset: auto auto 16px 16px;
+    width: 360px;
+  }
+}
+
+/* ---- Hour by hour ---- */
+
+.hbh {
+  display: grid;
+  gap: 14px;
+  padding-top: 18px;
+  border-top: 2px solid var(--line);
+}
+
+.hbh-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.hbh-head .guide-sub {
+  margin: 0;
+  font-size: var(--fs-md);
+}
+
+.hbh-settings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 14px;
+}
+
+.hbh-settings .field {
+  margin: 0;
+}
+
+.hbh-settings .chips {
+  flex-wrap: wrap;
+}
+
+@media (min-width: 720px) {
+  .hbh-settings {
+    grid-template-columns: 150px 150px auto auto;
+    align-items: end;
+  }
+}
+
+.hbh-problems {
+  padding: 12px 14px;
+  border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--coral) 16%, var(--raised));
+  font-size: var(--fs-sm);
+}
+
+.hbh-problems ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+.hbh-problems li + li {
+  margin-top: 4px;
+}
+
+.hbh-days {
+  flex-wrap: wrap;
+}
+
+.hbh-chipdate {
+  margin-left: 4px;
+  color: var(--ink-soft);
+  font-weight: var(--fw-regular);
+}
+
+.hbh-day {
+  display: grid;
+  gap: 8px;
+}
+
+.hbh-day + .hbh-day {
+  margin-top: 10px;
+}
+
+.hbh-day-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-heavy);
+  letter-spacing: -0.015em;
+}
+
+.hbh-day-title i {
+  align-self: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  background: var(--day);
+}
+
+.hbh-day-title span {
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+}
+
+.hbh-walk {
+  margin-left: auto;
+  font-size: var(--fs-xs) !important;
+}
+
+/* The timetable: times in a column, a rail in the day's color, then the plan. */
+.hbh-list {
+  position: relative;
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hbh-list::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  bottom: 10px;
+  left: 61px;
+  width: 3px;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--day) 55%, transparent);
+}
+
+.hbh-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 50px minmax(0, 1fr);
+  gap: 26px;
+  align-items: start;
+  padding: 5px 0;
+}
+
+.hbh-row::before {
+  content: "";
+  position: absolute;
+  top: 13px;
+  left: 57px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--raised);
+  box-shadow: inset 0 0 0 3px var(--day);
+}
+
+.hbh-time {
+  padding-top: 5px;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  text-align: right;
+}
+
+.hbh-row > p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding-top: 3px;
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+}
+
+.hbh-row > p svg {
+  flex: none;
+  color: var(--ink-soft);
+}
+
+.hbh-dur {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+
+.hbh-dur::before {
+  content: "· ";
+}
+
+/* Walks and rides are quiet connectors. */
+.hbh-leg::before {
+  width: 7px;
+  height: 7px;
+  top: 14px;
+  left: 59px;
+  box-shadow: none;
+  background: color-mix(in srgb, var(--day) 55%, var(--paper));
+}
+
+.hbh-leg > p {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+
+.hbh-leg .hbh-time,
+.hbh-row[data-kind="free"] .hbh-time {
+  opacity: 0.65;
+}
+
+.hbh-row[data-kind="free"] > p {
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+.hbh-row[data-kind="edge"] > p {
+  font-size: var(--fs-base);
+}
+
+.hbh-row[data-kind="edge"]::before {
+  border-radius: 3px;
+  background: var(--day);
+}
+
+.hbh-assumed {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-regular);
+}
+
+.hbh-visit {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  padding: 12px;
+  border-radius: var(--r-md);
+  background: var(--paper);
+  box-shadow: inset 0 0 0 2px var(--line);
+}
+
+.hbh-visit[data-problem="closed"],
+.hbh-visit[data-problem="closes"],
+.hbh-visit[data-problem="late"] {
+  box-shadow: inset 0 0 0 2px var(--coral);
+}
+
+.hbh-num {
+  border: 0;
+  cursor: pointer;
+}
+
+.hbh-num:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}
+
+.hbh-visit h4 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 10px;
+  margin: 0;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-heavy);
+  line-height: 1.25;
+}
+
+.hbh-range {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.hbh-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin: 4px 0 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+
+.hbh-note {
+  margin: 8px 0 0;
+  padding: 6px 10px;
+  border-radius: var(--r-sm);
+  background: color-mix(in srgb, var(--sunflower) 22%, transparent);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  line-height: 1.35;
+}
+
+.hbh-visit[data-problem="closed"] .hbh-note,
+.hbh-visit[data-problem="closes"] .hbh-note,
+.hbh-visit[data-problem="late"] .hbh-note {
+  background: color-mix(in srgb, var(--coral) 20%, transparent);
+}
+
+.hbh-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.hbh-tools .icon-btn {
+  width: 36px;
+  height: 36px;
+}
+
+@media (min-width: 720px) {
+  .hbh-visit-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 14px;
+  }
+
+  .hbh-visit-main > * {
+    grid-column: 1;
+  }
+
+  .hbh-visit-main > .hbh-tools {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    align-self: start;
+    justify-content: flex-end;
+    max-width: 300px;
+    margin-top: 0;
+  }
+}
+
+.hbh-settings .chip {
+  justify-self: start;
+}
+
+.hbh-book input {
+  min-height: 36px;
+  padding: 0 10px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-pill);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--fs-xs);
+}
+
+/* ---- Printing: the whole trip on paper ---- */
+
+@media print {
+  .topbar,
+  .ticket,
+  .there,
+  .status-row,
+  .plan-head,
+  .plan-work,
+  .hbh-settings,
+  .hbh-days,
+  .hbh-tools,
+  .hbh-print,
+  .logistics,
+  .hbh > .panel-note {
+    display: none !important;
+  }
+
+  .page,
+  .page-body,
+  .plan,
+  .sheet {
+    box-shadow: none !important;
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  .hbh {
+    border: 0;
+    padding: 0;
+  }
+
+  .hbh-day {
+    break-inside: avoid-page;
+  }
+
+  .hbh-visit {
+    break-inside: avoid;
+    background: #fff;
+  }
+}

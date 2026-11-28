@@ -50,3 +50,4 @@ next-env.d.ts
 
 # generated from data/ by npm run kb:index
 /public/kb/
+/public/vendor/

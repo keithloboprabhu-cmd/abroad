@@ -5,15 +5,14 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useReducedMotion } from "motion/react";
 import { CITIES, CITY_LIST } from "@/data/cities";
-import { hasSeededLodging, lodgingFor, placesFor, wikivoyageLink } from "@/data/places";
+import { hasSeededLodging, lodgingFor } from "@/data/places";
 import { RATES, money, ratesDate } from "@/data/rates";
 import { convert, overSafeSpend } from "@/lib/budget";
 import { addDays, formatRange, formatShort, formatWithWeekday, WEEKDAYS_SHORT, weekday } from "@/lib/dates";
 import { flightLinks, stayLinks } from "@/lib/deeplinks";
 import { isFar } from "@/lib/draftPlan";
 import { friendsIn } from "@/lib/friends";
-import { autoItinerary, dayPlans, formatMinutes, normalizeStops } from "@/lib/itinerary";
-import type { City, Place, TravelWindow, Trip, TripStatus, TripStop } from "@/lib/model";
+import type { City, TravelWindow, Trip, TripStatus } from "@/lib/model";
 import { fitScore } from "@/lib/optimizer/score";
 import type { PlanContext } from "@/lib/plan";
 import { useSemester } from "@/lib/store";
@@ -21,7 +20,7 @@ import { useTheme } from "@/lib/theme";
 import { windowDays } from "@/lib/windows";
 import { CitySticker } from "./CitySticker";
 import { Globe } from "./Globe";
-import { ItineraryMap } from "./ItineraryMap";
+import { TripPlanner } from "./TripPlanner";
 import { buildGlobe } from "./globeData";
 import { STATUS_LABEL } from "./StatusGlyph";
 import { navFrom } from "./nav";
@@ -36,14 +35,6 @@ import "./trip.css";
 
 const LINKS = navFrom("/trip");
 const STATUSES: TripStatus[] = ["idea", "planned", "booked", "done"];
-const CATEGORY: Record<Place["category"], string> = {
-  sight: "Sight",
-  museum: "Museum",
-  food: "Food",
-  park: "Park",
-  view: "View",
-  market: "Market",
-};
 const NO_INSETS = { top: 0, right: 0, bottom: 0, left: 0 };
 
 const fetchedLabel = (iso: string) =>
@@ -310,151 +301,6 @@ function Stay({ city, w, trip }: { city: City; w: TravelWindow; trip: Trip }) {
   );
 }
 
-function Itinerary({ city, w, trip }: { city: City; w: TravelWindow; trip: Trip }) {
-  const updateTrip = useSemester((s) => s.updateTrip);
-  const places = useMemo(() => placesFor(city), [city]);
-  const days = windowDays(w);
-  const stops = useMemo(() => trip.stops ?? [], [trip.stops]);
-  const plans = useMemo(() => dayPlans(stops, places, days), [stops, places, days]);
-  const planned = new Set(stops.map((s) => s.placeId));
-  const unplanned = places.filter((p) => !planned.has(p.id));
-
-  const save = (next: TripStop[]) => updateTrip(w.id, { stops: normalizeStops(next) });
-
-  /** Moves a stop up or down. At the edge of a day it hops to the day before or after. */
-  const shift = (stop: TripStop, direction: -1 | 1) => {
-    const sameDay = stops.filter((s) => s.day === stop.day).sort((a, b) => a.order - b.order);
-    const i = sameDay.findIndex((s) => s.placeId === stop.placeId);
-    const neighbour = sameDay[i + direction];
-    if (neighbour) {
-      save(stops.map((s) => (s === stop ? { ...s, order: neighbour.order } : s === neighbour ? { ...s, order: stop.order } : s)));
-      return;
-    }
-    const day = stop.day + direction;
-    if (day < 1 || day > days) return;
-    save(stops.map((s) => (s === stop ? { ...s, day, order: direction === 1 ? -1 : 999 } : s)));
-  };
-
-  const add = (place: Place) => {
-    // Onto the day with the most room.
-    const lightest = [...plans].sort((a, b) => a.minutes - b.minutes)[0];
-    save([...stops, { day: lightest.day, order: 999, placeId: place.id }]);
-  };
-
-  return (
-    <section className="sheet panel" aria-labelledby="days-title">
-      <div className="panel-head">
-        <h2 id="days-title" className="panel-title">
-          Day by day
-        </h2>
-        {places.length > 0 && (
-          <button type="button" className="btn btn-quiet btn-small" onClick={() => save(autoItinerary(places, days))}>
-            {stops.length ? "Start over" : "Plan my days"}
-          </button>
-        )}
-      </div>
-
-      {city.kb && (
-        <p className="panel-note">
-          Sights, transport, prices and rules are in the{" "}
-          <Link className="text-link" href={`/city?id=${city.id}`}>
-            {city.name} guide
-          </Link>
-          .
-        </p>
-      )}
-      {places.length === 0 ? (
-        <p className="empty">
-          No places seeded for {city.name} yet.{" "}
-          <a className="text-link" href={wikivoyageLink(city)} target="_blank" rel="noopener noreferrer">
-            Read the Wikivoyage guide
-          </a>
-          .
-        </p>
-      ) : stops.length === 0 ? (
-        <p className="empty">Nothing planned yet. Press &ldquo;Plan my days&rdquo; for a first pass, or add places one at a time.</p>
-      ) : (
-        <>
-        <ItineraryMap plans={plans} places={places} cityName={city.name} />
-        <ol className="days">
-          {plans.map((plan) => (
-            <li key={plan.day}>
-              <h3 className="day-title">
-                Day {plan.day} <span className="mono">{formatWithWeekday(addDays(w.start, plan.day - 1))}</span>
-                {plan.minutes > 0 && <span className="day-total">{formatMinutes(plan.minutes)}</span>}
-              </h3>
-              {plan.items.length === 0 ? (
-                <p className="day-free">Free</p>
-              ) : (
-                <ol className="stops">
-                  {plan.items.map(({ place, stop, leg }) => (
-                    <li key={place.id}>
-                      {leg && (
-                        <p className="leg" data-mode={leg.mode}>
-                          {formatMinutes(leg.minutes)} {leg.mode === "walk" ? "walk" : "by transit"}
-                        </p>
-                      )}
-                      <div className="row">
-                        <div className="row-main">
-                          <div className="row-title">{place.name}</div>
-                          <div className="row-sub">
-                            {CATEGORY[place.category]}, about {formatMinutes(place.minutes)}.{" "}
-                            <a className="text-link" href={place.link} target="_blank" rel="noopener noreferrer">
-                              Map<span className="sr-only"> of {place.name} (opens in a new tab)</span>
-                            </a>
-                          </div>
-                        </div>
-                        <button type="button" className="icon-btn" onClick={() => shift(stop, -1)} aria-label={`Move ${place.name} earlier`}>
-                          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                            <path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-                          </svg>
-                        </button>
-                        <button type="button" className="icon-btn" onClick={() => shift(stop, 1)} aria-label={`Move ${place.name} later`}>
-                          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                            <path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-                          </svg>
-                        </button>
-                        <button type="button" className="icon-btn" onClick={() => save(stops.filter((s) => s !== stop))} aria-label={`Remove ${place.name}`}>
-                          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                            <path d="m4 4 8 8M12 4l-8 8" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
-                          </svg>
-                        </button>
-                      </div>
-                    </li>
-                  ))}
-                </ol>
-              )}
-            </li>
-          ))}
-        </ol>
-        </>
-      )}
-
-      {unplanned.length > 0 && (
-        <>
-          <h3 className="day-title">Not planned yet</h3>
-          <ul className="rows">
-            {unplanned.map((p) => (
-              <li className="row" key={p.id}>
-                <div className="row-main">
-                  <div className="row-title">{p.name}</div>
-                  <div className="row-sub">
-                    {CATEGORY[p.category]}, about {formatMinutes(p.minutes)}
-                  </div>
-                </div>
-                <button type="button" className="btn btn-quiet btn-small" onClick={() => add(p)} aria-label={`Add ${p.name}`}>
-                  Add
-                </button>
-              </li>
-            ))}
-          </ul>
-        </>
-      )}
-      {places.length > 0 && <p className="panel-note">Walking and transit times are estimates from straight-line distance, not routed directions.</p>}
-    </section>
-  );
-}
-
 function Cost({ ctx, city, w, trip }: { ctx: PlanContext; city: City; w: TravelWindow; trip: Trip }) {
   const updateTrip = useSemester((s) => s.updateTrip);
   const currency = useSemester((s) => s.budget.currency);
@@ -563,7 +409,7 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
         <header className="page-head">
           <h1 className="sheet-title">{city ? `${city.name}, ${formatRange(w.start, w.end)}` : `Where to, ${formatRange(w.start, w.end)}?`}</h1>
           <p className="sheet-lede">
-            {city ? "Flights, a place to stay and what to do. Book on the sites you know; Abroad! keeps the plan." : `You have ${windowDays(w)} days. Pick a city to plan the trip.`}
+            {city ? "Pick what to see on the map and get the trip hour by hour. Book flights and beds on the sites you know; Abroad! keeps the plan." : `You have ${windowDays(w)} days. Pick a city to plan the trip.`}
           </p>
         </header>
 
@@ -613,16 +459,18 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
         )}
 
         {city && trip && !picking && (
-          <div className="schedule-grid">
-            <div className="schedule-col">
-              <Flights ctx={ctx} city={city} w={w} />
-              <Stay city={city} w={w} trip={trip} />
-              <Cost ctx={ctx} city={city} w={w} trip={trip} />
+          <>
+            <TripPlanner city={city} w={w} trip={trip} />
+            <div className="schedule-grid logistics">
+              <div className="schedule-col">
+                <Flights ctx={ctx} city={city} w={w} />
+                <Cost ctx={ctx} city={city} w={w} trip={trip} />
+              </div>
+              <div className="schedule-col">
+                <Stay city={city} w={w} trip={trip} />
+              </div>
             </div>
-            <div className="schedule-col">
-              <Itinerary city={city} w={w} trip={trip} />
-            </div>
-          </div>
+          </>
         )}
       </div>
     </main>
