@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import type { CityRecord, CountryRecord, Verification } from "@kb/schema";
@@ -65,10 +65,21 @@ const VERIFY: Record<Verification, { label: string; hint: string }> = {
 };
 
 /** How far to trust a number: a labelled mark, with its source and date when it has one. */
-function Verify({ of, date }: { of: Sourced; date: string }) {
+/** When each of the guide's sources was read, so a fact shows the day it was checked. */
+const SourceDates = createContext<ReadonlyMap<string, string>>(new Map());
+
+/** `date` is the fallback when none of the fact's sources says when it was read. */
+function Verify({ of, date: fallback }: { of: Sourced; date: string }) {
+  const read = useContext(SourceDates);
   if (!of.verification) return null;
   const v = VERIFY[of.verification];
   const links = [...(of.source ? [of.source] : []), ...(of.sources ?? [])];
+  const date =
+    links
+      .map((u) => read.get(u))
+      .filter((d): d is string => Boolean(d))
+      .sort()
+      .at(-1) ?? fallback;
   return (
     <span className="verify" data-state={of.verification} title={v.hint}>
       <i aria-hidden="true" />
@@ -1352,29 +1363,31 @@ function Guide({ city }: { city: City }) {
           <p className="gx-about">
             {status.note} <TagLink onClick={() => openTopic("about")}>About this guide and its sources</TagLink>
           </p>
-          <Sheet
-            open={topic !== null}
-            onClose={closeTopic}
-            label={`${city.name}: ${TOPICS.find((t) => t.id === topic)?.label ?? ""}`}
-            head={<TopicSwitch label={`Topic in the ${city.name} guide`} value={topic ?? "see"} options={[...TOPICS]} onChange={(t) => openTopic(t, "replace")} />}
-          >
-            {topic === "see" && <SeeSection data={state.data} places={placesState.places} onShow={showOnMap} />}
-            {topic === "stay" && <StaySection data={state.data} />}
-            {topic === "eat" && <EatSection data={state.data} />}
-            {topic === "around" && <AroundSection data={state.data} />}
-            {topic === "night" && <NightSection data={state.data} />}
-            {topic === "know" && <KnowSection data={state.data} />}
-            {topic === "when" && <WhenSection city={city} data={state.data} />}
-            {topic === "trips" && <TripsSection data={state.data} />}
-            {topic === "about" && (
-              <section className="gx-section" aria-label="About this guide">
-                <Overview city={city} data={state.data} />
-                <WhatChanged cityId={city.id} />
-                <Sources data={state.data} />
-              </section>
-            )}
-            {topic && <ReportIssue key={topic} cityId={city.id} cityName={city.name} topic={topic} />}
-          </Sheet>
+          <SourceDates.Provider value={new Map(state.data.record.sources.map((s) => [s.url, s.accessed]))}>
+            <Sheet
+              open={topic !== null}
+              onClose={closeTopic}
+              label={`${city.name}: ${TOPICS.find((t) => t.id === topic)?.label ?? ""}`}
+              head={<TopicSwitch label={`Topic in the ${city.name} guide`} value={topic ?? "see"} options={[...TOPICS]} onChange={(t) => openTopic(t, "replace")} />}
+            >
+              {topic === "see" && <SeeSection data={state.data} places={placesState.places} onShow={showOnMap} />}
+              {topic === "stay" && <StaySection data={state.data} />}
+              {topic === "eat" && <EatSection data={state.data} />}
+              {topic === "around" && <AroundSection data={state.data} />}
+              {topic === "night" && <NightSection data={state.data} />}
+              {topic === "know" && <KnowSection data={state.data} />}
+              {topic === "when" && <WhenSection city={city} data={state.data} />}
+              {topic === "trips" && <TripsSection data={state.data} />}
+              {topic === "about" && (
+                <section className="gx-section" aria-label="About this guide">
+                  <Overview city={city} data={state.data} />
+                  <WhatChanged cityId={city.id} />
+                  <Sources data={state.data} />
+                </section>
+              )}
+              {topic && <ReportIssue key={topic} cityId={city.id} cityName={city.name} topic={topic} />}
+            </Sheet>
+          </SourceDates.Provider>
         </>
       )}
     </div>

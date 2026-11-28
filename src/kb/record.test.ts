@@ -19,7 +19,10 @@ const ctx = (id: string): ValidationContext => ({
   bounds: json("data/country-bounds.json"),
   catalog: catalog.find((c) => c.id === id) ?? null,
 });
-const errorsOf = (raw: unknown, id: string) => validateCity(raw, ctx(id), id).issues.filter((i) => i.level === "error").map((i) => i.path);
+const errorsOf = (raw: unknown, id: string) =>
+  validateCity(raw, ctx(id), id)
+    .issues.filter((i) => i.level === "error")
+    .map((i) => i.path);
 
 describe("the ten sample cities", () => {
   it("are all in data/cities and pass the schema and every custom check", () => {
@@ -27,24 +30,28 @@ describe("the ten sample cities", () => {
     for (const { id } of samples) {
       const { record, issues } = validateCity(json(`data/cities/${id}.json`), ctx(id), id);
       expect(record, id).not.toBeNull();
-      expect(issues.filter((i) => i.level === "error"), id).toEqual([]);
+      expect(
+        issues.filter((i) => i.level === "error"),
+        id,
+      ).toEqual([]);
     }
   });
 
-  it("match the seed file, apart from Florence's time zone and two ticket prices filled in", () => {
+  it("match the seed file, apart from Florence's time zone and facts research has since checked", () => {
     // Rome and Amsterdam arrived with no priced transit ticket; research filled those in.
     const filled = new Set(["rome", "amsterdam"]);
-    const strip = (r: Record<string, unknown>) => {
+    // A fact carrying a verification is research's to update, along with the sources and meta that record it.
+    const facts = (v: unknown): unknown =>
+      Array.isArray(v) ? v.map(facts) : v && typeof v === "object" ? ("verification" in v ? "fact" : Object.fromEntries(Object.entries(v).map(([k, x]) => [k, facts(x)]))) : v;
+    const strip = (r: Record<string, unknown>, id: string) => {
       const { getting_around, sources, meta, ...rest } = r as { getting_around: Record<string, unknown>; sources: unknown; meta: unknown };
       void sources;
       void meta;
-      return { ...rest, getting_around: { ...getting_around, tickets: null } };
+      return facts({ ...rest, getting_around: filled.has(id) ? { ...getting_around, tickets: null } : getting_around });
     };
     for (const s of samples) {
       const fixed = s.id === "florence" ? { ...s, timezone: "Europe/Rome" } : s;
-      const onDisk = json(`data/cities/${s.id}.json`);
-      if (filled.has(s.id)) expect(strip(onDisk), s.id).toEqual(strip(fixed as Record<string, unknown>));
-      else expect(onDisk, s.id).toEqual(fixed);
+      expect(strip(json(`data/cities/${s.id}.json`), s.id), s.id).toEqual(strip(fixed as Record<string, unknown>, s.id));
     }
   });
 
@@ -148,10 +155,14 @@ describe("validateCity catches", () => {
     const istanbul = { ...structuredClone(sample("rome")), id: "istanbul", country_code: "TR", currency: "TRY", lat: 41.01, lng: 28.98, timezone: "Europe/Istanbul" };
     const tr = { ...countries.IT, code: "TR", name: "Türkiye", eu: false, schengen: false, currency: "TRY" };
     const context = { ...ctx("istanbul"), countries: { ...countries, TR: tr } };
-    const paths = validateCity(istanbul, context, "istanbul").issues.filter((i) => i.level === "error").map((i) => i.path);
+    const paths = validateCity(istanbul, context, "istanbul")
+      .issues.filter((i) => i.level === "error")
+      .map((i) => i.path);
     expect(paths).toEqual(expect.arrayContaining(["travel_advisory", "health_notes"]));
     const withThem = { ...istanbul, health_notes: "Tap water is not for drinking.", travel_advisory: { level: 2, checked_on: "2026-11-25", url: "https://travel.state.gov/" } };
-    const after = validateCity(withThem, context, "istanbul").issues.filter((i) => i.level === "error").map((i) => i.path);
+    const after = validateCity(withThem, context, "istanbul")
+      .issues.filter((i) => i.level === "error")
+      .map((i) => i.path);
     expect(after).not.toContain("travel_advisory");
     expect(after).not.toContain("health_notes");
   });
