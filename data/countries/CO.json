@@ -1,0 +1,91 @@
+{
+  "code": "CO",
+  "name": "Colombia",
+  "schengen": false,
+  "eu": false,
+  "currency": "COP (Colombian peso)",
+  "languages": [
+    "Spanish",
+    "English spoken in some hostels, tour companies and upscale restaurants; limited elsewhere",
+    "Indigenous languages and Creole (San Andrés and Providencia) in some regions"
+  ],
+  "entry_us_citizens": {
+    "summary": "Colombia is outside Schengen, so Schengen rules do not apply. US citizens need no visa for tourism or business stays of up to 90 days, and no more than 180 days in total per calendar year; Migración Colombia can grant one 90-day extension if you apply before your permitted stay runs out. You need a valid US passport, and airlines or immigration officers may ask for a return or onward ticket. Overstaying brings a fine that you must pay before you are allowed to leave. Check-MIG is Migración Colombia's free online pre-registration form for anyone entering or leaving the country, open from 72 hours to 1 hour before travel; in July 2026 Migración Colombia said it is not mandatory for air travel but recommended, and some airlines ask for it at check-in, so fill it in on the official site and ignore third-party sites that charge for it. Expect strict anti-narcotics screening at airports: officers may question, search or fingerprint travellers. Colombia also lists proof of yellow fever vaccination as an entry requirement for arriving travellers aged 1 and over (see health_notes). A semester of study longer than 90 days needs a student visa arranged through your program before you travel.",
+    "cost": "No visa fee for stays up to 90 days; Check-MIG is free",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://apps.migracioncolombia.gov.co/pre-registro/en",
+      "https://www.cronista.com/colombia/actualidad-co/va-a-salir-o-entrar-a-colombia-el-formulario-check-mig-que-migracion-exige-72-horas-antes-del-vuelo/",
+      "https://wwwnc.cdc.gov/travel/destinations/traveler/none/colombia"
+    ]
+  },
+  "entry_notes_unverified": "The 90/180-day rules, extension and return-ticket check come from the State Department's country page (feed last updated 11 August 2025). Check-MIG timing comes from Migración Colombia's own pre-registration page; that it is optional by air comes from a July 2026 press report quoting Migración Colombia, and rules have flipped between mandatory and optional before (it was made mandatory again in 2022), so check before each flight. The student visa requirement for stays over 90 days is background knowledge; programs normally handle it. migracioncolombia.gov.co itself could not be opened.",
+  "drinking_age": "18 (bars and clubs check ID; carry a photo of your passport and its entry stamp, and keep the original locked away)",
+  "cannabis": {
+    "status": "illegal to sell; possession of a personal dose decriminalised; public use restricted",
+    "summary": "Selling cannabis or any other drug is a crime in Colombia, whatever the amount, and there is no legal recreational market: no shop, delivery service or street seller can legally sell to you. Possessing a small 'personal dose' (dosis personal) for your own use is not a crime: Law 30 of 1986 sets it at up to 20 g of marijuana, 5 g of hashish or 1 g of cocaine, and the Constitutional Court has upheld that line since 1994. Carrying any amount with intent to sell is trafficking. Using in public is a separate matter: in 2023 the Constitutional Court upheld the national ban on consuming psychoactive substances in parks and other public spaces, leaving cities to set the details, and Bogotá already bans carrying drugs in public space by decree. Police can stop and search you, confiscate drugs and fine you under the Police Code, and arrests lead to long pre-trial detention and harsh prison conditions. Medical cannabis is legal only through licensed medical channels, not for visitors to buy recreationally. Buying on the street also funds armed groups and is a common set-up for robbery, extortion and fake-police shakedowns. Ayahuasca 'ceremonies' sold to tourists contain DMT, an illegal drug, and are unregulated.",
+    "verification": "verified",
+    "sources": [
+      "https://normograma.mintic.gov.co/mintic/compilacion/docs/ley_0030_1986.htm",
+      "https://www.elcolombiano.com/colombia/consumo-de-sustancias-psicoactivas-en-parques-sigue-prohibido-dice-la-corte-constitucional-BH21266799",
+      "https://www.lasillavacia.com/?p=345157",
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "cannabis_note": "Law 30 of 1986, article 2(j), defines the personal dose and says drugs carried for distribution or sale are never a personal dose. The Constitutional Court upheld the definition in C-221 of 1994 and the public-space ban in C-127 of 2023 (27 April 2023). Bogotá's public-space carrying ban is Decree 825 of 2019 (described in a 2025 La Silla Vacía column; the decree itself was not opened). Police Code fine amounts were not checked. The legal medical cannabis framework is background knowledge.",
+  "drugging_safety_note": "The State Department and the UK Foreign Office both warn that criminals in Colombia drug people in order to rob them, and the UK names scopolamine (known locally as 'burundanga'), which can leave a victim compliant and with little memory of what happened; large doses can kill. The State Department says many US citizens have been drugged, robbed and in some cases killed by people posing as dates met on dating apps, often working with accomplices, and that this affects people of every gender and orientation. Practical steps: meet dates in busy public places and get there and back on your own app ride; tell a friend who you are meeting, with their profile and photo, and share your location; do a video call first; do not go back to a private apartment or invite a new acquaintance to yours, and warn your building's doorman if you do; never leave a drink or food unattended and refuse drinks, cigarettes, gum or flyers from strangers; keep one card and a day's cash on you and switch on card controls in your banking app. If you feel suddenly unwell or confused, get to a safe place and to medical care straight away, then report it to police (123) and the US Embassy (+57 601 275 2000). Being drugged is never the victim's fault.",
+  "drugging_sources": [
+    "https://cadataapi.state.gov/api/CountryTravelInformation",
+    "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security"
+  ],
+  "emergency": {
+    "general": "123",
+    "us_embassy_bogota": "+57 601 275 2000 (after hours +57 601 275 4021)"
+  },
+  "emergency_note": "123 covers police, ambulance and fire nationwide. Few police officers speak English outside big cities. The State Department notes ambulances in big cities can be slow and some travellers take a taxi or app ride to hospital instead.",
+  "plugs": "Type A and B (the same flat-pin plugs as the US), 110-120V. US chargers work without an adapter; some older sockets take only two-pin plugs.",
+  "tipping": "Restaurants usually add a 'propina voluntaria' (voluntary tip) of about 10% to the bill and the server must ask whether you want it included; you can say no or change it. No tip expected for taxis or app rides; tip tour guides and hotel porters a little.",
+  "tipping_note": "The 10% suggested tip and the rule that it is voluntary and must be offered are background knowledge.",
+  "tap_water": "Bogotá and Medellín treat their tap water and locals drink it, but the State Department warns that tap water in rural areas is not safe and that supply in some places, including parts of Bogotá, is not available every day; ice may be made from tap water. Many visitors stick to bottled or filtered water, especially on the Caribbean coast and in small towns.",
+  "payments": "Cash still matters: small restaurants, markets, street food, buses and many taxis want pesos, and street vendors cannot change big notes. Cards work in malls, supermarkets, chains and most mid-range restaurants in big cities. Colombians pay each other with Nequi, Daviplata and the Bre-B instant transfer system, which need a Colombian account (background knowledge). Use ATMs inside banks or malls in daylight, not street machines; refuse the ATM's own currency conversion; carry one card and a day's cash and leave a backup card elsewhere. Express kidnapping, where victims are forced to empty accounts at several ATMs, is reported by the State Department.",
+  "rideshare_apps": [
+    "Uber",
+    "DiDi",
+    "inDrive"
+  ],
+  "rideshare_note": "The State Department says US citizens have been killed in robberies after hailing taxis on the street, and its own staff may not hail cabs or use public transport; use an app ride, a taxi called through an app or by your hotel, or an official airport taxi rank. Uber works in the big cities but its legal status has long been disputed; drivers may ask you to sit in the front. Check the plate and driver name before you get in.",
+  "transit_note": "Cities run integrated card systems: Medellín's Metro with the Cívica card, Bogotá's TransMilenio with the TuLlave card. Between cities, domestic flights on Avianca, LATAM, Wingo and Clic are often cheaper and safer than long overnight buses; the State Department tells its staff not to travel by road outside cities at night.",
+  "altitude_note": "Bogotá sits at about 2,600 m (8,600 ft) and Medellín at about 1,500 m. Many people feel breathless, tired or headachy in Bogotá for the first day or two, and alcohol hits harder. The State Department flags high altitude (exact elevations are background knowledge).",
+  "natural_hazards_note": "Colombia has active volcanoes and frequent earthquakes; landslides threaten informal settlements in mountain cities such as Bogotá and Medellín. Rainy seasons run roughly March to May and October to November, with tropical storm risk on the Caribbean coast from June to November. The State Department warns that seas off the north coast between Cartagena and nearby islands can be dangerous for small boats in December and January: check for life jackets before boarding.",
+  "health_notes": "Yellow fever: the CDC lists proof of yellow fever vaccination as required for all travellers aged 1 and over arriving in Colombia, and has a Level 2 travel notice (reviewed 16 October 2026) for a rise in cases, mostly in Tolima. The vaccine is recommended for most of the country but generally not for travel limited to Medellín, Cartagena, Cali or Barranquilla, and not for Bogotá or areas above 2,300 m; get it at least 10 days before you fly, since many US clinics do not stock it, and carry the yellow card. Dengue, Zika and chikungunya are spread by mosquitoes year-round in lowland areas, including Cartagena and Medellín: use repellent, and anyone pregnant or planning pregnancy should read the CDC's Zika advice. Malaria prophylaxis is recommended for the Amazon and some Pacific and northern areas, not the main cities. Hepatitis A is recommended and typhoid worth considering. Bogotá's altitude causes headaches and shortness of breath for many new arrivals. Private clinics in Bogotá, Medellín and Cartagena are good but usually want payment up front, often in cash, and do not take US insurance; carry travel or student insurance with medical evacuation. Counterfeit medicines are common, so buy from established pharmacies. Never accept drinks from strangers (see drugging_safety_note). Dial 123 in an emergency.",
+  "health_sources": [
+    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/colombia",
+    "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-colombia",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "health_note_unverified": "The CDC's entry-requirement line was last updated 9 July 2025, after Colombia declared a yellow fever health emergency in April 2025; press reports disagree on how strictly proof is checked at the border, so treat it as required and carry the certificate. Whether national parks such as Tayrona ask for proof separately was not confirmed.",
+  "travel_advisory": {
+    "level": 3,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.col.html"
+  },
+  "travel_advisory_note": "Level 3: Reconsider Travel (crime, terrorism, civil unrest, kidnapping and natural disasters), published 30 March 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. Level 4 Do Not Travel areas: the departments of Arauca, Cauca (except Popayán), Valle del Cauca (except Cali) and Norte de Santander, and anywhere within 10 km of the Venezuelan border. Bogotá, Medellín and Cartagena are under the national Level 3, not separately listed. US government staff may not hail street taxis, use public transport, ride motorcycles or visit land borders without permission. The advisory also warns of frequent demonstrations, especially in Bogotá, that can block roads and turn violent, and of earthquakes, volcanoes and landslides.",
+  "travel_advisory_sources": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "lodging_tax_note": "Colombia charges 19% VAT on hotel stays, but tourism services sold to non-resident foreign visitors have long been exempt (Tax Statute article 481(d)); hotels usually ask to see your passport and entry record. In July 2026 the government proposed ending the exemption and moving to a refund at departure; Congress had rejected the government's two previous tax reforms, and its passage was not confirmed during this research. Some hotels also add a small, optional 'seguro hotelero' (hotel insurance) per night that you can decline (background knowledge).",
+  "lodging_tax_sources": [
+    "https://www.infobae.com/colombia/2026/07/22/los-turistas-extranjeros-en-colombia-tendrian-que-pagar-iva-en-caso-de-que-el-congreso-apruebe-propuesta-del-gobierno-petro/"
+  ],
+  "lgbtq_note": "Same-sex marriage is legal and discrimination is banned; Bogotá, Medellín and Cartagena have visible gay scenes. The State Department notes harassment and violence remain high, particularly in rural areas, and that criminals use dating apps to target victims.",
+  "protest_note": "Demonstrations and road blockades are common and can stop buses and flights to and from airports at short notice. Foreigners should not take part in political protests.",
+  "sim": "Many US plans include Colombia roaming; otherwise buy a prepaid Claro, Movistar or Tigo SIM at a carrier shop (bring your passport) or an eSIM that names Colombia. Keep your phone out of sight on the street: ride-by phone snatching is common.",
+  "driving_side": "right",
+  "student_cards": "Student prices at museums and transit discounts mostly require a Colombian student ID; ISIC is accepted at some museums and tours, so carry it and ask.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "verification": "knowledge"
+}

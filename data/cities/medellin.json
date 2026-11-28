@@ -1,0 +1,554 @@
+{
+  "id": "medellin",
+  "name": "Medellín",
+  "country_code": "CO",
+  "region": "Latin America",
+  "lat": 6.2442,
+  "lng": -75.5812,
+  "timezone": "America/Bogota",
+  "currency": "COP",
+  "languages": [
+    "Spanish"
+  ],
+  "tagline": "Colombia's 'city of eternal spring': a green valley city of cable cars, salsa bars, street art and the country's best-run metro.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universidad EAFIT",
+      "Universidad de Antioquia",
+      "Universidad Pontificia Bolivariana (UPB)",
+      "Universidad Nacional de Colombia, Medellín campus",
+      "Universidad CES"
+    ],
+    "note": "A growing study-abroad and Spanish-immersion base, popular with digital nomads; a cheap hub for domestic flights to Cartagena, Bogotá and the coffee region."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "MDE",
+        "name": "José María Córdova International (Rionegro)",
+        "km_to_center": 35
+      },
+      {
+        "iata": "EOH",
+        "name": "Olaya Herrera (city airport, small regional flights only)",
+        "km_to_center": 4
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "Terminal del Norte (next to Caribe metro station) for Guatapé, Santa Fe de Antioquia, the Caribbean coast and Bogotá; Terminal del Sur (near Olaya Herrera airport) for Jardín, the coffee region and Cali."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "MDE",
+      "mode": "bus",
+      "route": "Combuses airport bus",
+      "to": "San Diego (by the San Diego mall), Hotel Nutibara in the center, or Exposiciones metro station",
+      "minutes": 60,
+      "price": 20000,
+      "currency": "COP",
+      "notes": "Fare rose from COP 17,000 on 1 January 2026. Runs 24 hours, 7 days a week, without reservations; buses leave from outside national arrivals. Pay in cash, with a Cívica card or the Cívica app QR code, or by debit or credit card at the Combuses agents by national departures gates 2 and 3. The airport is in Rionegro, about 20 km from Medellín as the crow flies but over a mountain ridge, so expect 45-75 minutes depending on traffic (time is an estimate). From the drop-off, take an app ride to your lodging rather than walking with luggage, especially at night.",
+      "verification": "verified",
+      "source": "https://www.elcolombiano.com/medellin/bus-aeropuerto-medellin-sube-20000-nueva-tarifa-combuses-2026-AJ32191890"
+    },
+    {
+      "from_iata": "MDE",
+      "mode": "taxi",
+      "route": "Official airport taxi (white airport taxis from the rank) or Medellín yellow taxi",
+      "to": "El Poblado, Laureles or the center",
+      "minutes": 45,
+      "price": 132000,
+      "currency": "COP",
+      "notes": "Medellín set the regulated Medellín-to-airport fare at COP 132,000 for a basic taxi (COP 134,100 electric, COP 143,100 luxury) from 2 February 2026; the airport rank posts its own fixed fares into the city, which are in the same range. Agree the fare before you get in and only use the official rank. Shared colectivo vans also run from San Diego and Hotel Nutibara for less.",
+      "verification": "verified",
+      "source": "https://telemedellin.tv/?p=163287"
+    },
+    {
+      "from_iata": "MDE",
+      "mode": "rideshare",
+      "route": "Uber, DiDi or inDrive",
+      "to": "Anywhere in the city",
+      "minutes": 45,
+      "price": null,
+      "currency": "COP",
+      "notes": "Often cheaper than the taxi, but app pickups at the terminal are contested by taxi drivers; drivers usually ask you to walk to a pickup point. No fixed price; check the fare in the app.",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "Colombia's only metro: two rail lines, the Ayacucho tram, Metroplús rapid buses and Metrocable gondolas up the hillsides, all on one Cívica card. Walking works inside El Poblado, Laureles and the center, but the city is long and hilly, so most trips combine metro and app rides.",
+    "tickets": [
+      {
+        "name": "Metro single (portador / eventual fare)",
+        "price": 4400,
+        "currency": "COP",
+        "notes": "Applies to metro, tram, Metrocable commuter lines and Metroplús from 10 January 2026. Holders of a personalised Cívica card pay the frequent-user fare of COP 3,820. Transfers inside the system are included.",
+        "verification": "verified",
+        "source": "https://www.publimetro.co/noticias/2026/01/09/asi-quedaron-las-tarifas-de-transporte-publico-en-medellin-pasaje-del-metro-subio-a-3820-pesos/"
+      },
+      {
+        "name": "Metro frequent-user fare (personalised Cívica)",
+        "price": 3820,
+        "currency": "COP",
+        "notes": "Up from COP 3,430 on 10 January 2026. The student fare (COP 1,600) is for registered Colombian students, not visitors.",
+        "verification": "verified",
+        "source": "https://www.publimetro.co/noticias/2026/01/09/asi-quedaron-las-tarifas-de-transporte-publico-en-medellin-pasaje-del-metro-subio-a-3820-pesos/"
+      },
+      {
+        "name": "Metrocable Line L to Parque Arví",
+        "price": null,
+        "currency": "COP",
+        "notes": "A separate tourist fare, not included in the normal ticket; buy it at Santo Domingo station. A travel site quotes COP 13,700, not confirmed on an official page. The line closes for a week of maintenance each year (late September in 2026).",
+        "verification": "knowledge"
+      }
+    ],
+    "passes": [
+      "Cívica card: the rechargeable metro card, which can be personalised at customer-service points with a passport for the cheaper frequent-user fare",
+      "No tourist day pass; top up the Cívica card at station ticket offices"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "Metro de Medellín / Cívica",
+      "Moovit",
+      "Google Maps",
+      "Uber",
+      "DiDi"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "inDrive"
+    ],
+    "bikes_scooters": "EnCicla is the city's free public bike scheme, but it requires local registration and is aimed at residents. Bike lanes are patchy and the valley sides are steep; Sunday ciclovía closes main roads to cars in the morning.",
+    "night_transport": "The metro stops around 11pm (10pm on Sundays and holidays); after that use Uber, DiDi or a taxi called by app. Do not hail taxis on the street, as the State Department warns."
+  },
+  "neighborhoods": [
+    {
+      "name": "El Poblado (Provenza, Manila, Parque Lleras)",
+      "vibe": "Leafy, hilly, most hostels, cafes and the busiest nightlife",
+      "stay_here_if": "It is your first visit and you want everything walkable"
+    },
+    {
+      "name": "Laureles-Estadio",
+      "vibe": "Flat, residential, tree-lined avenues and the bars of La 70",
+      "stay_here_if": "You want a more local feel and cheaper rooms"
+    },
+    {
+      "name": "Envigado",
+      "vibe": "Separate town on the south edge with a lively main park and food streets",
+      "stay_here_if": "You want calm, local and still on the metro line"
+    },
+    {
+      "name": "Belén",
+      "vibe": "Big working neighborhood with markets and great cheap food",
+      "stay_here_if": "You are on a semester and want local prices"
+    },
+    {
+      "name": "Centro (around Parque Berrío and Plaza Botero)",
+      "vibe": "Busy, chaotic commercial heart with the main museums",
+      "stay_here_if": "Visit by day; few students choose to stay here"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Comuna 13 (escalators and graffiti)",
+      "category": "neighborhood",
+      "why": "A hillside community transformed by outdoor escalators, murals and hip-hop, and the story of how it happened",
+      "price_note": "Free to walk the escalator route; most visitors join a tip-based or paid walking tour led by residents",
+      "booking": "recommended",
+      "student_tip": "Pick a guide who grew up in the comuna, go in the morning before the crowds, and buy snacks from local stalls"
+    },
+    {
+      "name": "Plaza Botero and Museo de Antioquia",
+      "category": "museum",
+      "why": "23 bronze Botero sculptures in the square and the largest collection of his paintings inside",
+      "price_note": "Square free; the museum charges entry",
+      "booking": "none",
+      "student_tip": "Keep your phone away in the busy square and visit in daylight"
+    },
+    {
+      "name": "Metrocable to Santo Domingo and Parque Arví",
+      "category": "experience",
+      "why": "Gondolas glide over hillside barrios to a cloud-forest park with trails and a weekend farmers' market",
+      "price_note": "Line K costs a normal metro fare; Line L to Arví is a separate tourist ticket",
+      "booking": "none",
+      "student_tip": "Go on a weekday morning; weekend lines at Santo Domingo can be an hour long"
+    },
+    {
+      "name": "Museo Casa de la Memoria",
+      "category": "history",
+      "why": "Powerful, thoughtful museum on Colombia's armed conflict and its victims",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Jardín Botánico and Parque Explora",
+      "category": "outdoors",
+      "why": "A free botanical garden with an orchid house next to an interactive science museum and aquarium",
+      "price_note": "Botanical garden free; Parque Explora charges entry",
+      "booking": "none"
+    },
+    {
+      "name": "Pueblito Paisa on Cerro Nutibara",
+      "category": "viewpoint",
+      "why": "A replica Antioquian village on a hill in the middle of the city with a 360-degree view",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Parque de los Pies Descalzos and Plaza de la Luz",
+      "category": "landmark",
+      "why": "Modern public spaces downtown showing Medellín's urban-renewal story",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Atanasio Girardot stadium (Nacional or Medellín match)",
+      "category": "sports",
+      "why": "One of South America's loudest football atmospheres",
+      "price_note": "Cheap tickets for league games; buy official tickets online and avoid the ultras' stands",
+      "booking": "required",
+      "student_tip": "Go with a local friend or an organised group and do not wear the rival team's colors"
+    },
+    {
+      "name": "Guatapé and El Peñol rock",
+      "category": "outdoors",
+      "why": "Climb 700-odd steps up a giant granite monolith above a lake, then wander the most colorful town in Antioquia",
+      "price_note": "Paid entry to climb the rock; bus fare about two hours each way",
+      "booking": "none",
+      "student_tip": "Take an early bus from Terminal del Norte to beat the heat and weekend crowds"
+    }
+  ],
+  "free_and_cheap": [
+    "Metrocable Line K over the barrios for a normal metro fare",
+    "Comuna 13 escalators on your own (tip-based tours are cheap)",
+    "Jardín Botánico and its orchid house",
+    "Museo Casa de la Memoria",
+    "Pueblito Paisa viewpoint at sunset",
+    "Sunday ciclovía, when main avenues close to cars",
+    "Plaza Botero's sculptures"
+  ],
+  "student_discounts": [
+    "Most attractions are already cheap or free; ISIC sometimes gets a reduced price at museums, so ask",
+    "Metro student fares are for registered Colombian students only"
+  ],
+  "hidden_gems": [
+    "Barrio Prado, a faded 1920s mansion district near the center (by day)",
+    "Cerro de las Tres Cruces for a dawn hike with locals",
+    "Mercado del Río food hall",
+    "Carrera Bolívar's old tango and tinto cafés",
+    "Parque Arví's Sunday farmers' market",
+    "Envigado's Parque Principal on a weekday evening"
+  ],
+  "day_trips": [
+    {
+      "name": "Guatapé and El Peñol",
+      "minutes": 120,
+      "mode": "bus from Terminal del Norte (Sotrapeñol or Sotrasanvicente)",
+      "why": "The granite rock, lake views and the zócalo-painted town"
+    },
+    {
+      "name": "Santa Fe de Antioquia",
+      "minutes": 90,
+      "mode": "bus from Terminal del Norte",
+      "why": "Hot, whitewashed colonial town and the old Puente de Occidente bridge"
+    },
+    {
+      "name": "Parque Arví",
+      "minutes": 60,
+      "mode": "metro to Acevedo, Metrocable Line K, then Line L",
+      "why": "Cloud-forest trails and a farmers' market above the city"
+    },
+    {
+      "name": "Jardín",
+      "minutes": 180,
+      "mode": "bus from Terminal del Sur",
+      "why": "A beautiful coffee town in the mountains; better as an overnight"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "cartagena",
+    "bogota",
+    "quito",
+    "lima",
+    "mexico-city"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Bandeja paisa (beans, rice, chicharrón, ground beef, egg, plantain, arepa and avocado)",
+      "Arepas, including arepa de chócolo (sweet corn) with cheese",
+      "Buñuelos and pandebono with a tinto (small black coffee)",
+      "Mazamorra (corn drink) with panela",
+      "Empanadas with ají",
+      "Fresh tropical juices: lulo, maracuyá, guanábana",
+      "Aguardiente antioqueño, the local anise spirit, in moderation"
+    ],
+    "cheap_eats": [
+      "Menú del día or 'corrientazo' set lunch with soup, main and juice",
+      "Empanadas and arepas from street stands",
+      "Mercado del Río food hall",
+      "Laureles and Belén local restaurants, much cheaper than Provenza"
+    ],
+    "coffee": [
+      "Pergamino (specialty coffee, El Poblado)",
+      "Café Velvet (specialty coffee, El Poblado)"
+    ],
+    "markets": [
+      "Plaza Minorista José María Villa (huge food market, by day)",
+      "Mercado del Río (food hall)",
+      "Parque Arví farmers' market (weekends)"
+    ],
+    "typical_prices": {
+      "coffee": 5000,
+      "beer": 7000,
+      "cheap_meal": 20000,
+      "sit_down_meal": 55000,
+      "currency": "COP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Provenza and Parque Lleras (El Poblado)",
+        "vibe": "Rooftops, cocktail bars and reggaetón clubs; busiest and priciest, very touristy"
+      },
+      {
+        "name": "La 70 and La 33 (Laureles)",
+        "vibe": "Local crowd, cheaper beer, salsa and crossover bars"
+      },
+      {
+        "name": "Envigado (Parque Principal and nearby streets)",
+        "vibe": "Local bars and discotecas, fewer foreigners"
+      },
+      {
+        "name": "Carrera Bolívar and Barrio Colombia",
+        "vibe": "Old tango cafés in the center; big electronic clubs in a former industrial zone"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Salón Málaga",
+        "type": "historic tango and music café-bar",
+        "note": "Opened in 1957 on Carrera Bolívar in the center; old-time tango, bolero and dancing, best on weekend afternoons"
+      },
+      {
+        "name": "Son Havana",
+        "type": "salsa bar",
+        "note": "Cuban-themed salsa bar near La 70 in Laureles, running since 2010; live Cuban bands on weekends"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Salón Málaga's hours are from the city tourism site (undated); Son Havana is listed by Frommer's.",
+    "typical_hours": "Bars fill from about 9pm; clubs run to about 2-3am, with closing hours set by the city and sometimes shortened in Parque Lleras.",
+    "dress_code_note": "Smart-casual for Provenza clubs (no sportswear or flip-flops for men at some doors); relaxed in Laureles and salsa bars.",
+    "student_nights": "No formal student nights; Wednesday and Thursday salsa nights and Laureles bars are the cheap options. Check cover charges, and agree any 'botella' (bottle service) price before ordering."
+  },
+  "cannabis": {
+    "status": "illegal to sell; personal-dose possession decriminalised; public use restricted",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Colombia's national Police Code restricts drinking in public space, and Medellín sets closing hours for bars and alcohol sales that it tightens in hotspots: in 2024 the city capped Parque Lleras venues at 1am in a pilot scheme. 'Ley seca' (no alcohol sales) applies around elections.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jun": [
+      "Festival Internacional de Tango (usually June)"
+    ],
+    "Jul": [
+      "Colombiamoda fashion week"
+    ],
+    "Aug": [
+      "Feria de las Flores, ten days of flower parades (Desfile de Silleteros), concerts and parties in early August"
+    ],
+    "Sep": [
+      "Amor y Amistad (Colombia's Valentine's Day), third Saturday"
+    ],
+    "Oct": [
+      "Medellín Book and Culture Festival (Fiesta del Libro), usually September or October"
+    ],
+    "Dec": [
+      "Alumbrados: millions of Christmas lights along the river and in parks from early December to early January",
+      "Noche de las Velitas (7 December), candles and lanterns everywhere"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Jul",
+      "Aug"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Sep"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Apr-May",
+        "why": "One of two rainy seasons: heavy afternoon downpours and occasional landslides on hillside roads."
+      },
+      {
+        "month": "Oct-Nov",
+        "why": "The second rainy season; plan outdoor trips for mornings."
+      }
+    ],
+    "weather_summary": "Mild all year at about 1,500 m: warm days, cool nights and little seasonal change, with afternoon rain in the two wet seasons."
+  },
+  "costs": {
+    "hostel_bed": [
+      40000,
+      90000
+    ],
+    "budget_hotel": [
+      130000,
+      250000
+    ],
+    "mid_hotel": [
+      250000,
+      450000
+    ],
+    "daily_budget": 180000,
+    "currency": "COP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Medellín as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Colombia is Level 3 (Reconsider Travel) in the US advisory, and Medellín falls under that national level. Most student visits are fine with precautions; the real risks are phone snatching and armed robbery, drugging set up through dating apps and bars, and street-hailed taxis.",
+    "pickpocket_hotspots": [
+      "Plaza Botero and Parque Berrío in the center",
+      "Metro trains and stations at rush hour",
+      "Comuna 13 at busy times",
+      "Parque Lleras and Provenza late at night",
+      "Phones used on the street or at outdoor tables (ride-by snatching)"
+    ],
+    "scams": [
+      "Dates met on apps who drug and rob victims, sometimes with accomplices (see country rules)",
+      "Street-hailed taxis linked to robberies; use apps",
+      "Fake police asking to inspect your cash or cards",
+      "Bar bills inflated with drinks you did not order; check before paying",
+      "Unofficial drivers inside the airport terminal"
+    ],
+    "areas_caution_night": [
+      "The center (Centro) once shops close; leave by app ride",
+      "Parque Lleras in the small hours, where drugging and sexual-exploitation cases led the city to impose special restrictions in 2024"
+    ],
+    "emergency": "123",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in Poblado and Laureles restaurants, malls and supermarkets; street food, markets, buses and small shops want cash. Carry small notes; COP 100,000 notes are hard to break.",
+    "tap_water": "The city's water utility treats tap water and locals drink it; bottled water is cheap if you prefer.",
+    "plug": "Type A/B, 110V (US plugs fit)",
+    "sim_esim": "Claro has the best coverage; buy a prepaid SIM at a Claro shop in a mall with your passport, or use an eSIM.",
+    "closures": "Many museums close on Mondays. Holidays ('festivos') fall on Mondays many weeks of the year and shut offices; the whole city slows between Christmas and 6 January.",
+    "lgbtq": "Friendly in El Poblado and Laureles, with gay bars and a Pride march in summer; more conservative elsewhere. Take dating-app precautions seriously.",
+    "accessibility": "Metro stations have lifts and the metro is the most accessible transport in Colombia, but hillside neighborhoods, broken pavements and steep streets make walking hard."
+  },
+  "etiquette": [
+    "Greet people with 'buenos días' or 'buenas' before asking anything",
+    "Paisas are proud of the city's transformation: avoid Pablo Escobar tourism and narco jokes, which many locals find offensive",
+    "Dress a little smarter than at home for nights out",
+    "'Dar papaya' means making yourself an easy target: locals will tell you not to"
+  ],
+  "rules_and_fines_2026": [
+    "Any sexual activity with a person under 18 is a serious crime in Colombia, whatever the circumstances; Medellín has added local restrictions around Parque Lleras aimed at protecting minors",
+    "Soliciting sexual services in public space around Parque Lleras, Provenza, Calle 10 and Parque El Poblado was banned by decree in 2024",
+    "Drug sales are crimes and public consumption is restricted (see country rules)",
+    "Only official airport taxis may pick up at the terminal rank; taxi meters must carry the certified-rate sticker"
+  ],
+  "whats_new_2026": [
+    "Metro fares rose about 12% on 10 January 2026: COP 4,400 single, COP 3,820 with a personalised Cívica card",
+    "Combuses airport bus rose to COP 20,000 on 1 January 2026",
+    "Regulated taxi fare from Medellín to José María Córdova airport set at COP 132,000 from 2 February 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "nightlife",
+      "street-art",
+      "salsa",
+      "food",
+      "day-trips",
+      "nature"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jan",
+      "Aug",
+      "Dec"
+    ],
+    "notes": "Very cheap by US standards; Provenza and Parque Lleras charge near-US prices. Pair with Guatapé as a day trip and a flight to Cartagena. Boost early August (Feria de las Flores) and December (Alumbrados); note the country-wide Level 3 advisory."
+  },
+  "sources": [
+    {
+      "label": "El Colombiano: airport bus fare rises to COP 20,000 (January 2026)",
+      "url": "https://www.elcolombiano.com/medellin/bus-aeropuerto-medellin-sube-20000-nueva-tarifa-combuses-2026-AJ32191890",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Telemedellín: Medellín-to-airport taxi fares from 2 February 2026",
+      "url": "https://telemedellin.tv/?p=163287",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Publimetro: Valle de Aburrá public transport fares from 10 January 2026",
+      "url": "https://www.publimetro.co/noticias/2026/01/09/asi-quedaron-las-tarifas-de-transporte-publico-en-medellin-pasaje-del-metro-subio-a-3820-pesos/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Alcaldía de Medellín: measures against sexual exploitation in El Poblado (April 2024)",
+      "url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/el-alcalde-federico-gutierrez-establecio-nuevas-medidas-contra-la-explotacion-sexual-comercial-en-varios-puntos-de-el-poblado/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Medellín Travel (city tourism): tango in Medellín, Salón Málaga",
+      "url": "https://medellin.travel/?p=33722",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Frommer's: Son Havana",
+      "url": "https://www.frommers.com/destinations/medellin/nightlife/son-havana/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department travel advisory data feed (Colombia Level 3)",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information feed (Colombia)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: no Medellín or national overnight tax found, but no official page confirming its absence was opened",
+      "Airport-to-city fixed taxi fares posted at the MDE rank (only the city-to-airport fare was confirmed)",
+      "Airport bus journey time (45-75 minutes is an estimate)",
+      "Metrocable Line L (Arví) tourist fare (COP 13,700 from a travel site only)",
+      "Whether metro gates accept contactless bank cards",
+      "Metro opening hours",
+      "Public-drinking rules and current Parque Lleras closing hour",
+      "Museo de Antioquia, Parque Explora and El Peñol entry prices",
+      "coffee shop list",
+      "venue list",
+      "event dates for 2027",
+      "Any 2026 decree restricting minors around Parque Lleras (reported in search results, not opened)"
+    ]
+  }
+}

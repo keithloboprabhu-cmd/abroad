@@ -1,0 +1,577 @@
+{
+  "id": "cartagena",
+  "name": "Cartagena",
+  "country_code": "CO",
+  "region": "Latin America",
+  "lat": 10.391,
+  "lng": -75.4794,
+  "timezone": "America/Bogota",
+  "currency": "COP",
+  "languages": [
+    "Spanish"
+  ],
+  "tagline": "Colombia's Caribbean jewel: a walled colonial city of bougainvillea balconies, salsa in Getsemaní and boat trips to island beaches.",
+  "study_abroad": {
+    "hub_level": "minor",
+    "host_institutions": [
+      "Universidad de Cartagena",
+      "Universidad Tecnológica de Bolívar",
+      "Spanish-language schools in the old city and Getsemaní"
+    ],
+    "note": "Mostly a long-weekend or spring-break destination for students based in Bogotá or Medellín; a few short programs and Spanish schools run here."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "CTG",
+        "name": "Rafael Núñez International",
+        "km_to_center": 3
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "Terminal de Transportes on the eastern edge of the city (about 40 minutes from the old city) for buses to Barranquilla, Santa Marta, Medellín and Bogotá; shuttle vans (Marsol and others) to Barranquilla and Santa Marta pick up from hotels."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "CTG",
+      "mode": "taxi",
+      "route": "Official taxi rank outside arrivals",
+      "to": "Old city, Getsemaní or Bocagrande",
+      "minutes": 15,
+      "price": null,
+      "currency": "COP",
+      "notes": "The airport is in Crespo, about 3 km from the walled city. Taxis from the official rank charge fixed zone fares set by city decree; the rank dispatcher gives you a slip with the price, and the official tariff card must be displayed in the cab. In 2024 the city had complaints of overcharging at the airport, so check the slip and refuse touts inside the terminal. Current 2026 zone fares were not found.",
+      "verification": "knowledge",
+      "source": "https://www.eltiempo.com/colombia/otras-ciudades/polemica-por-tarifas-de-taxis-en-aeropuerto-de-cartagena-conductores-dicen-que-carrera-hasta-santa-marta-a-4-horas-vale-800-mil-3399318"
+    },
+    {
+      "from_iata": "CTG",
+      "mode": "rideshare",
+      "route": "Uber, DiDi or inDrive",
+      "to": "Anywhere in the city",
+      "minutes": 15,
+      "price": null,
+      "currency": "COP",
+      "notes": "Usually cheaper than the rank, but taxi drivers contest app pickups at the terminal; drivers may meet you at the road outside. Check the fare in the app.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "CTG",
+      "mode": "bus",
+      "route": "Transcaribe or local buses along Avenida Santander and Crespo",
+      "to": "Old city (Centro) area",
+      "minutes": 30,
+      "price": 3900,
+      "currency": "COP",
+      "notes": "Cheapest option but awkward with luggage: there is no dedicated airport service, so you walk to the main road to catch a bus. The COP 3,900 Transcaribe fare has applied since 23 January 2026; Visa cards and phones can be tapped since August 2026.",
+      "verification": "verified",
+      "sources": [
+        "https://www.eluniversal.com.co/cartagena/2026/01/20/sube-pasaje-de-transcaribe-alcaldia-confirmo-en-cuanto-quedo-en-2026/",
+        "https://www.eluniversal.com.co/cartagena/2026/08/26/transcaribe-estrena-nueva-forma-de-pagar-el-pasaje-conozca-cual-es/"
+      ]
+    }
+  ],
+  "getting_around": {
+    "walkability": 4,
+    "transit_summary": "The walled city, Getsemaní and San Diego are compact and best on foot (in the heat, early or late). Bocagrande, Manga and the castle are a short taxi or app ride away. Transcaribe rapid buses link the center with the rest of the city but are of little use for most visitors.",
+    "tickets": [
+      {
+        "name": "Transcaribe single fare",
+        "price": 3900,
+        "currency": "COP",
+        "notes": "Set by Decree 017 of 2026 and in force since 23 January 2026, up COP 500 from 2025. A discounted COP 2,900 fare is for registered local students, seniors and disabled residents. Tap a Visa card or phone at the validator (since August 2026) or use a Transcaribe card.",
+        "verification": "verified",
+        "sources": [
+          "https://www.eluniversal.com.co/cartagena/2026/01/20/sube-pasaje-de-transcaribe-alcaldia-confirmo-en-cuanto-quedo-en-2026/",
+          "https://www.eluniversal.com.co/cartagena/2026/08/26/transcaribe-estrena-nueva-forma-de-pagar-el-pasaje-conozca-cual-es/"
+        ]
+      },
+      {
+        "name": "Electric carriage ride, old city (30 minutes)",
+        "price": 170000,
+        "currency": "COP",
+        "notes": "Per carriage, low season; COP 200,000 in high season, and COP 300,000-350,000 for an hour. Runs 9am-11pm daily. These replaced horse-drawn carriages, banned in the historic center since 29 December 2025.",
+        "verification": "verified",
+        "sources": [
+          "https://www.eltiempo.com/colombia/otras-ciudades/coches-electricos-comienzan-operacion-comercial-en-cartagena-y-fijan-tarifas-asi-quedaron-los-horarios-y-costos-por-recorrido-3563989",
+          "https://www.radionacional.co/actualidad/cartagena-prohibe-los-coches-de-caballos-e-incorpora-vehiculos-electricos"
+        ]
+      }
+    ],
+    "passes": [
+      "No tourist pass; most visitors walk and use app rides"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Uber",
+      "DiDi",
+      "inDrive",
+      "Google Maps",
+      "Moovit"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "inDrive"
+    ],
+    "bikes_scooters": "Bike tours of the walled city run early morning and evening; there is no useful public bike share. Motorbike taxis ('mototaxis') are common but unlicensed and risky.",
+    "night_transport": "No night buses worth using; take an app ride or a taxi called by your hotel. Inside the walls and Getsemaní you can walk between busy streets."
+  },
+  "neighborhoods": [
+    {
+      "name": "Getsemaní",
+      "vibe": "Street art, plazas full of people at night, hostels and salsa bars",
+      "stay_here_if": "You want the cheapest beds near the old city and nightlife on the doorstep"
+    },
+    {
+      "name": "Centro Histórico (inside the walls)",
+      "vibe": "Colonial streets, boutique hotels and restaurants; beautiful and pricey",
+      "stay_here_if": "You want to step out into the postcard and can pay more"
+    },
+    {
+      "name": "San Diego",
+      "vibe": "Quieter, more residential corner of the walled city",
+      "stay_here_if": "You want old-city charm with less noise"
+    },
+    {
+      "name": "Bocagrande",
+      "vibe": "High-rise beach strip with hotels, malls and the city beach",
+      "stay_here_if": "You want a beach on the doorstep (the water is murky)"
+    },
+    {
+      "name": "Manga",
+      "vibe": "Residential island with old mansions and the marina",
+      "stay_here_if": "You want local, calmer and good-value apartments"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "The walled city (Ciudad Amurallada)",
+      "category": "neighborhood",
+      "why": "UNESCO-listed colonial streets, plazas, balconies and churches; the city's main sight",
+      "price_note": "Free to wander; walk the walls at sunset",
+      "booking": "none",
+      "student_tip": "Free walking tours leave from Plaza de la Trinidad and the clock tower; go early morning to avoid the heat"
+    },
+    {
+      "name": "Castillo San Felipe de Barajas",
+      "category": "history",
+      "why": "The largest Spanish fortress in the Americas, with tunnels to explore",
+      "price_note": "Paid at the official ticket office on site; guides offer tours at the gate",
+      "booking": "none",
+      "student_tip": "Go at opening time: there is almost no shade"
+    },
+    {
+      "name": "Getsemaní street art and Plaza de la Trinidad",
+      "category": "neighborhood",
+      "why": "Murals, umbrellas strung over streets and the city's best evening atmosphere",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Las Murallas and Café del Mar sunset",
+      "category": "viewpoint",
+      "why": "Walk the sea walls for sunset over the Caribbean",
+      "price_note": "Walls free; drinks at the wall-top bars are expensive",
+      "booking": "none",
+      "student_tip": "Bring your own drink to sit on the wall nearby instead of paying for a table"
+    },
+    {
+      "name": "Palacio de la Inquisición (Museo Histórico de Cartagena)",
+      "category": "museum",
+      "why": "The colonial Inquisition building on Plaza Bolívar and the city's history",
+      "price_note": "Paid",
+      "booking": "none"
+    },
+    {
+      "name": "Convento de la Popa",
+      "category": "viewpoint",
+      "why": "Hilltop monastery with the widest view over the city and bay",
+      "price_note": "Paid entry; reach it by taxi only",
+      "booking": "none"
+    },
+    {
+      "name": "Islas del Rosario",
+      "category": "outdoors",
+      "why": "Coral islands with clear water for swimming and snorkelling, an hour by boat",
+      "price_note": "Day tours vary widely; a national park fee and pier fee are often charged on top",
+      "booking": "recommended",
+      "student_tip": "Leave only from the official Muelle de La Bodeguita, check life jackets, and confirm in writing what the price includes"
+    },
+    {
+      "name": "Playa Blanca (Barú)",
+      "category": "outdoors",
+      "why": "The nearest white-sand beach with turquoise water",
+      "price_note": "Free beach; boat or road transfer and food are extra",
+      "booking": "none",
+      "student_tip": "Agree prices for chairs, food and massages before you accept anything"
+    },
+    {
+      "name": "Museo del Oro Zenú",
+      "category": "museum",
+      "why": "Small, free Banco de la República gold museum on Plaza Bolívar",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Las Bóvedas",
+      "category": "culture",
+      "why": "Former vaults in the city wall now full of craft shops",
+      "price_note": "Free to browse",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Walking the walled city and the walls at sunset",
+    "Getsemaní's murals and Plaza de la Trinidad at night",
+    "Museo del Oro Zenú (free)",
+    "Free walking tours (tip-based)",
+    "Street food: arepas de huevo, fried fish and fresh fruit",
+    "Bocagrande city beach"
+  ],
+  "student_discounts": [
+    "Few student discounts for foreigners; ISIC is sometimes accepted at museums, so ask",
+    "Transcaribe's reduced fare is for registered local students only"
+  ],
+  "hidden_gems": [
+    "San Diego's Plaza de San Diego in the evening",
+    "Mercado de Bazurto, the chaotic city market (go with a local guide)",
+    "Manga's old Moorish-style mansions",
+    "San Basilio de Palenque, the first free African town in the Americas (day trip)",
+    "La Boquilla's mangroves by canoe"
+  ],
+  "day_trips": [
+    {
+      "name": "Islas del Rosario",
+      "minutes": 60,
+      "mode": "boat from Muelle de La Bodeguita",
+      "why": "Coral islands, snorkelling and beach clubs"
+    },
+    {
+      "name": "Playa Blanca (Barú)",
+      "minutes": 60,
+      "mode": "road via the Barú bridge or boat",
+      "why": "The closest postcard beach"
+    },
+    {
+      "name": "Volcán del Totumo",
+      "minutes": 60,
+      "mode": "tour van",
+      "why": "Float in a warm mud volcano, then wash off in the lagoon"
+    },
+    {
+      "name": "San Basilio de Palenque",
+      "minutes": 75,
+      "mode": "tour or private car",
+      "why": "Afro-Colombian town with its own language and music, on UNESCO's intangible heritage list"
+    },
+    {
+      "name": "Barranquilla",
+      "minutes": 120,
+      "mode": "shuttle van or bus",
+      "why": "Colombia's Carnival city; worth it in Carnival week"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "medellin",
+    "bogota",
+    "lima",
+    "quito",
+    "mexico-city"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Arepa de huevo (fried corn arepa with an egg inside)",
+      "Fried whole fish with coconut rice and patacones",
+      "Ceviche and cocteles de camarón from street carts",
+      "Posta negra cartagenera (beef in a dark sweet sauce)",
+      "Dulces from the Portal de los Dulces",
+      "Fresh coconut lemonade (limonada de coco)",
+      "Cold Club Colombia or Águila beer"
+    ],
+    "cheap_eats": [
+      "Corrientazo set lunches in Getsemaní and around the market",
+      "Street arepas de huevo and empanadas",
+      "Fruit carts and fresh juices",
+      "Eat outside the walls (Getsemaní, Manga) where prices drop by half"
+    ],
+    "coffee": [
+      "Época Café (old city)",
+      "Café San Alberto (old city)"
+    ],
+    "markets": [
+      "Mercado de Bazurto (main city market)",
+      "Portal de los Dulces (sweets arcade by the clock tower)",
+      "Las Bóvedas (crafts)"
+    ],
+    "typical_prices": {
+      "coffee": 7000,
+      "beer": 9000,
+      "cheap_meal": 25000,
+      "sit_down_meal": 80000,
+      "currency": "COP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Getsemaní (Calle del Arsenal, Plaza de la Trinidad)",
+        "vibe": "Salsa bars, rooftop hostels and street life; the student default"
+      },
+      {
+        "name": "Walled city",
+        "vibe": "Cocktail bars, rooftops and pricier clubs"
+      },
+      {
+        "name": "Bocagrande",
+        "vibe": "Big commercial clubs and hotel bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Café Havana",
+        "type": "salsa bar with live bands",
+        "note": "Getsemaní's best-known salsa bar, with live Cuban-style bands from about 8pm Tuesday to Sunday; cover charge on band nights"
+      },
+      {
+        "name": "Donde Fidel",
+        "type": "salsa bar",
+        "note": "Classic salsa bar on Plaza de los Coches by the clock tower, open since the 1980s; dancing and beer on the plaza"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display; hours and cover charges come from listing sites.",
+    "typical_hours": "Plazas and bars fill from 9pm; salsa bars peak around midnight; clubs close around 3am.",
+    "dress_code_note": "Light, smart-casual clothes; some walled-city clubs refuse shorts and flip-flops for men.",
+    "student_nights": "Hostel bars in Getsemaní run cheap happy hours and party nights; check cover charges and the drinks menu prices before ordering, and never accept a drink you did not see poured."
+  },
+  "cannabis": {
+    "status": "illegal to sell; personal-dose possession decriminalised; public use banned in the historic center",
+    "summary": "See country rules. Cartagena's 2024 public-order decree for the historic center bans consuming drugs in its public spaces, and street sellers in Getsemaní and on the beaches are a common set-up for robbery or police shakedowns.",
+    "verification": "verified",
+    "sources": [
+      "https://www.eluniversal.com.co/cartagena/las-6-restricciones-de-orden-publico-para-el-centro-historico-de-cartagena-EX9725565",
+      "https://normograma.mintic.gov.co/mintic/compilacion/docs/ley_0030_1986.htm"
+    ]
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Colombia's Police Code restricts drinking in public space, and Cartagena has repeatedly used decrees to limit street drinking in Getsemaní and the old city; in 2024 it banned drinking on party buses ('chivas rumberas'). Rules are often enforced loosely on plazas, but you can be fined.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Hay Festival of literature and ideas (late January)",
+      "Cartagena International Music Festival (classical, January)"
+    ],
+    "Feb": [
+      "Barranquilla Carnival, two hours away (February or March)"
+    ],
+    "Mar": [
+      "Cartagena International Film Festival (FICCI), usually March or April",
+      "Semana Santa (March or April): domestic tourists fill the city"
+    ],
+    "Nov": [
+      "Independence festivities around 11 November, with parades and the national beauty pageant"
+    ],
+    "Dec": [
+      "Christmas lights and the year-end high season; New Year's Eve on the walls"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "shoulder": [
+      "Apr",
+      "Jul",
+      "Aug"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Sep-Nov",
+        "why": "Wettest, most humid months, with sudden flooding downpours; the Caribbean storm season runs June to November."
+      },
+      {
+        "month": "Dec-Jan",
+        "why": "Peak holiday season: prices double and the State Department warns seas to the islands can be rough for small boats."
+      }
+    ],
+    "weather_summary": "Hot and humid all year (around 30°C by day); a breezy dry season from December to April and a rainy season peaking in October."
+  },
+  "costs": {
+    "hostel_bed": [
+      50000,
+      120000
+    ],
+    "budget_hotel": [
+      180000,
+      350000
+    ],
+    "mid_hotel": [
+      350000,
+      700000
+    ],
+    "daily_budget": 250000,
+    "currency": "COP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Cartagena as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Colombia is Level 3 (Reconsider Travel) in the US advisory; Cartagena falls under that national level. The tourist core is heavily policed, but expect pushy vendors and overcharging, pickpocketing in crowds, drugging linked to dating apps and bars, and unsafe small boats in rough seas.",
+    "pickpocket_hotspots": [
+      "Plaza de los Coches and the clock tower",
+      "Getsemaní plazas at night",
+      "Bocagrande beach",
+      "Boat pier at La Bodeguita",
+      "Playa Blanca"
+    ],
+    "scams": [
+      "Unlicensed boat 'tours' sold on the street; book at the official pier or a registered agency",
+      "Beach 'free' massages, oysters or chairs followed by a large bill",
+      "Restaurant menus without prices, or tourist prices quoted on the spot",
+      "Dates met on apps who drug and rob victims (see country rules)",
+      "Fake police checking your money"
+    ],
+    "areas_caution_night": [
+      "Quiet edges of Getsemaní and the walls after the plazas empty",
+      "Beaches after dark"
+    ],
+    "emergency": "123",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards work in restaurants, hotels and shops in the old city; cash for street food, beach vendors, boats and small bars. ATMs inside banks and malls; avoid street machines at night.",
+    "tap_water": "The city's water is treated, but many visitors stick to bottled water in the heat; carry plenty.",
+    "plug": "Type A/B, 110V (US plugs fit)",
+    "sim_esim": "Claro or Movistar prepaid SIM from a mall shop with your passport, or an eSIM.",
+    "closures": "Most sights open daily; some museums close Mondays. Holiday Mondays ('puentes') and Semana Santa bring crowds from the rest of Colombia.",
+    "lgbtq": "Generally welcoming in the tourist core, with a few gay bars in the walled city; the State Department warns of dating-app robberies.",
+    "accessibility": "Cobbled streets, high kerbs and narrow pavements in the old city; heat makes walking tiring. Transcaribe stations have ramps."
+  },
+  "etiquette": [
+    "Say a firm but polite 'no, gracias' to vendors and keep walking",
+    "Agree every price (boat, chair, food, carriage) before you accept",
+    "Do not photograph Palenqueras (fruit sellers in traditional dress) without paying or asking",
+    "Cover up away from the beach; locals do not walk around town in swimwear"
+  ],
+  "rules_and_fines_2026": [
+    "Horse-drawn carriages are banned in the historic center since 29 December 2025; electric carriages replace them",
+    "Under Decree 0003 of 2024, drug use and selling sex in the historic center's public spaces are banned, and under-16s may not be in the historic center after 8pm without a parent or guardian",
+    "Boats to Islas del Rosario and San Bernardo may only carry passengers commercially from Muelle de La Bodeguita",
+    "Drinking on 'chiva' party buses is banned",
+    "Sexual activity with anyone under 18 is a serious crime, and the city prosecutes sex tourism"
+  ],
+  "whats_new_2026": [
+    "Transcaribe fare rose to COP 3,900 on 23 January 2026",
+    "Transcaribe accepts contactless Visa cards and phones since August 2026",
+    "Electric carriages began paid rides in June 2026 (from COP 170,000 for 30 minutes)",
+    "A draft national rule (July 2026) would tighten registration for Airbnb-style rentals; not in force at the time of research"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "beach",
+      "history",
+      "nightlife",
+      "salsa",
+      "food",
+      "islands"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Jan",
+      "Mar",
+      "Jun",
+      "Jul",
+      "Dec"
+    ],
+    "notes": "Colombia's priciest city for visitors, especially inside the walls; Getsemaní keeps it affordable. Pair with Medellín or Bogotá by a one-hour flight. Penalize late December to mid-January prices and October rain; boost late January (Hay Festival)."
+  },
+  "sources": [
+    {
+      "label": "El Universal: Transcaribe fare COP 3,900 from 23 January 2026",
+      "url": "https://www.eluniversal.com.co/cartagena/2026/01/20/sube-pasaje-de-transcaribe-alcaldia-confirmo-en-cuanto-quedo-en-2026/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Universal: Transcaribe contactless Visa payments (August 2026)",
+      "url": "https://www.eluniversal.com.co/cartagena/2026/08/26/transcaribe-estrena-nueva-forma-de-pagar-el-pasaje-conozca-cual-es/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Tiempo: electric carriage fares and hours (June 2026)",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/coches-electricos-comienzan-operacion-comercial-en-cartagena-y-fijan-tarifas-asi-quedaron-los-horarios-y-costos-por-recorrido-3563989",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Radio Nacional: horse-drawn carriages banned (Decree 2296 of 2025)",
+      "url": "https://www.radionacional.co/actualidad/cartagena-prohibe-los-coches-de-caballos-e-incorpora-vehiculos-electricos",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Tiempo: airport taxi overcharging complaints (2024)",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/polemica-por-tarifas-de-taxis-en-aeropuerto-de-cartagena-conductores-dicen-que-carrera-hasta-santa-marta-a-4-horas-vale-800-mil-3399318",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Universal: the six restrictions of Decree 0003 of 2024 for the historic center",
+      "url": "https://www.eluniversal.com.co/cartagena/las-6-restricciones-de-orden-publico-para-el-centro-historico-de-cartagena-EX9725565",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Dimar: Muelle La Bodeguita, authorized pier for island boats",
+      "url": "https://www.dimar.mil.co/muelle-la-bodeguita-lugar-autorizado-para-el-transporte-publico-de-pasajeros-hacia-las-islas-del",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "El Universal: draft national short-term rental rule (July 2026)",
+      "url": "https://www.eluniversal.com.co/cartagena/2026/07/10/que-pasara-con-los-airbnb-el-nuevo-decreto-que-alerta-a-los-gremios-turisticos-en-cartagena/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Law 30 of 1986 (personal dose)",
+      "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/ley_0030_1986.htm",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Fodor's: Donde Fidel",
+      "url": "https://fodors.fodors.com/world/south-america/colombia/the-caribbean-coast/things-to-do/nightlife/reviews/donde-fidel-272253100",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "SalsaVida: live salsa nights at Café Havana",
+      "url": "https://www.salsavida.com/event/colombia/cartagena-colombia/live-salsa-nights-at-cafe-havana-cartagena/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department travel advisory and country information feeds (Colombia)",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: none found for Cartagena or nationally, but no official page confirming its absence was opened",
+      "2026 official airport taxi zone fares (city decree)",
+      "Castillo San Felipe, Palacio de la Inquisición and La Popa prices",
+      "Islas del Rosario national park fee and pier fee amounts",
+      "Public-drinking decree in force for Getsemaní",
+      "coffee shop list",
+      "venue list",
+      "event dates for 2027",
+      "Whether Decree 0003 of 2024's historic-center restrictions are still in force in 2026 (they were introduced as public-order measures)"
+    ]
+  }
+}

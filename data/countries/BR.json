@@ -1,0 +1,82 @@
+{
+  "code": "BR",
+  "name": "Brazil",
+  "schengen": false,
+  "eu": false,
+  "currency": "BRL (Brazilian real)",
+  "languages": [
+    "Portuguese (Brazilian)",
+    "English limited outside hostels, upscale hotels and tour companies; Spanish is partly understood"
+  ],
+  "entry_us_citizens": {
+    "summary": "Brazil is outside Schengen, so Schengen rules do not apply. Since 10 April 2025 US citizens again need a visa to visit Brazil for any purpose, and it must be approved before you leave: there is no visa on arrival and airlines will not board you without it. For tourism, the electronic visitor visa (e-visa) is applied for online through Brazil's official portal run by VFS Global (brazil.vfsevisa.com). The fee is USD 80.90 (an USD 80 consular fee plus a USD 0.90 service fee), each person including children needs their own, and processing takes about five business days, so apply at least two to three weeks ahead. For US passports it is issued for up to 10 years with multiple entries, allowing visitor stays of up to 90 days per year. The e-visa covers tourism, business, visiting friends and short events; it does not cover a semester of study for credit, which needs a student visa (VITEM IV) from a Brazilian consulate, normally arranged through your program. You also need a passport valid for your whole stay.",
+    "cost": "USD 80.90 e-visa fee",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "https://www.visaverge.com/news/brazil-reinstates-e-visa-for-us-canada-australia-80-90-fee/",
+      "https://www.stampednomad.com/updates/brazil-charges-us-travelers-81-for-the-e-visa-as-reciprocity-rules-continue"
+    ]
+  },
+  "entry_notes_unverified": "The State Department's Brazil page (last updated 6 August 2026) confirms that US citizens need a visa or e-visa approved before travel. The USD 80.90 fee, 10-year validity, 90-days-per-year stay and five-day processing come from two press summaries (August 2025 and an update of 28 June 2026 reporting no change in 2026); Brazil's foreign ministry pages on gov.br and the VFS portal blocked automated fetches, so confirm on brazil.vfsevisa.com before paying and use only that site (look-alike sites charge extra). The student-visa requirement (VITEM IV) and the passport-validity rule are background knowledge. A report of a lower BRL 257 processing fee from January 2026 could not be confirmed and conflicts with the other sources.",
+  "drinking_age": "18 (selling alcohol to under-18s is a crime; bars and clubs may ask for ID, so carry a copy of your passport)",
+  "cannabis": {
+    "status": "illegal; possession of up to 40 g for personal use decriminalised (administrative, not criminal); sale is a crime",
+    "summary": "Cannabis is still illegal in Brazil and there is no legal recreational market: selling, buying from dealers and trafficking remain crimes, with long prison sentences. What changed is possession for personal use. On 26 June 2024 the Supreme Federal Court (STF), in case RE 635659, ruled that carrying cannabis for personal use is not a crime but an administrative offence, with no criminal record. Anyone holding up to 40 g of cannabis, or six female plants, is presumed to be a user, but that presumption can be overturned: police can still seize the drug and take you to a police station below 40 g if packaging, scales, cash or messages suggest dealing, and a judge can treat larger amounts as personal use. The sanctions for personal use are a warning about the effects of drugs and an educational course or programme, applied outside the criminal courts. The ruling covers cannabis only; every other drug is treated as before. It does not make smoking in public legal, and police in Rio and São Paulo still stop and search people, which is also a route to bribe demands. Buying on the street puts you in contact with armed criminal groups and is a common set-up for robbery.",
+    "verification": "verified",
+    "sources": [
+      "https://noticias.stf.jus.br/postsnoticias/stf-define-40-gramas-de-maconha-como-criterio-para-diferenciar-usuario-de-traficante/"
+    ]
+  },
+  "cannabis_note": "The STF thesis (Tema 506) sets 40 g or six female plants as a relative presumption of personal use; the court's news page states the warning and educational-course sanctions (Drug Law, article 28, I and III). Trafficking under article 33 of the 2006 Drug Law (Law 11.343) carries 5 to 15 years in prison, and a constitutional amendment (PEC 45/2023) to criminalise possession of any amount has been moving through Congress; both are background knowledge, not checked in this research. Whether public use is separately sanctioned was not stated on the court's page.",
+  "drugging_safety_note": "The State Department warns of widespread use of sedatives to drug and rob people in Brazil, especially in Rio de Janeiro, both at bars and clubs and through dating apps, including against US citizens. Go out with friends and leave with them; do not accept drinks or food from strangers or leave a drink unattended; before meeting someone from an app, send a friend their profile and the meeting place; avoid bringing new acquaintances home, and tell the doorman in advance if you do. If you feel suddenly unwell, get medical help immediately (192), then report to police (190) and the US consulate. Victims are never to blame.",
+  "drugging_sources": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "emergency": {
+    "general": "190 (police)",
+    "ambulance": "192 (SAMU)",
+    "fire": "193 (fire brigade; also general rescue)",
+    "highway_police": "191"
+  },
+  "emergency_note": "There is no single 911-style number: 190 police, 192 ambulance, 193 fire and rescue. Operators speak Portuguese. Rio and São Paulo have tourist police units (DEAT) for reports by visitors. US Consulate General Rio de Janeiro +55 21 3823 2000; São Paulo +55 11 3250 5000.",
+  "plugs": "Type N (Brazil's three-pin standard), which also accepts two-pin Type C plugs. Voltage depends on the city: Rio and São Paulo are mostly 127V, Brasília and much of the northeast 220V. Bring a Type N or Type C adapter; most phone and laptop chargers handle both voltages.",
+  "plugs_note": "City voltages are background knowledge; check the label by the socket in hotels.",
+  "tipping": "Restaurants and bars normally add a 10% service charge ('serviço') to the bill; it is optional and you can ask to remove it, and nothing more is expected. No tipping for taxis or app rides; small tips for beach-chair attendants, hotel porters and tour guides are appreciated.",
+  "tap_water": "Do not drink it. Big cities treat their water, but pipes and building tanks vary, and the State Department says tap water is not potable in many areas. Brazilians drink filtered or bottled water; restaurant ice is usually made from filtered water.",
+  "payments": "Cards (including contactless and phone payments) are accepted almost everywhere in Rio and São Paulo, down to beach kiosks and taxis. Pix, the central bank's instant payment system, is how Brazilians pay for almost everything, but a standard Pix account needs a Brazilian bank account and a CPF (tax number), so most short-term visitors cannot open one; some foreign apps and wallets now let visitors pay Pix QR codes, and almost every business that shows a Pix code also takes cards. Never let anyone 'help' you with a Pix transfer on your phone. Keep a little cash for street vendors, markets and buses. Use ATMs inside banks, malls or airports in daytime. The State Department reports express kidnappings in which victims are forced to withdraw cash or make Pix transfers from their banking apps: carry one card, keep banking apps behind a separate password and set low transfer limits.",
+  "payments_note": "The CPF and bank-account requirement for Pix and the existence of foreign wallets that pay Pix QR codes are background knowledge; which apps work changes often.",
+  "rideshare_apps": [
+    "Uber",
+    "99"
+  ],
+  "rideshare_note": "Uber and 99 are cheap, widely used and the safest way to get around at night; the State Department encourages app rides with traceable trips and says to avoid drivers with few or low ratings and to wait for the car somewhere secure. It also advises against municipal buses because of robbery risk, and tells you to use marked taxis (red plates with company details) rather than street offers.",
+  "transit_note": "Metro systems in Rio and São Paulo are clean, fairly safe and cheap; watch for pickpockets in crowds. Long distances mean flying (LATAM, GOL, Azul) for most weekend trips; between Rio and São Paulo there are frequent flights and comfortable intercity buses. The State Department advises travelling between cities in daylight.",
+  "beach_safety_note": "Many Brazilian beaches have strong rip currents even when the water looks calm. Swim near lifeguard posts, obey red flags, never swim after drinking, and do not walk on beaches after dark, where assaults are common (State Department).",
+  "favela_note": "The State Department lists informal communities (favelas, vilas, comunidades) as Do Not Travel, including on guided tours, because police operations and gang clashes can start without warning. If you still choose to visit, go only with a licensed, community-based guide who lives there, check the day's news first, and follow the guide's rules on photography.",
+  "health_notes": "Yellow fever vaccination is not required to enter Brazil, but the CDC recommends it for travellers aged 9 months and over going to most of the country, including the cities of Rio de Janeiro and São Paulo; get it at least 10 days before travel (local supplies can be short), and note that Colombia and several other neighbours ask for proof of vaccination from people arriving from Brazil. Dengue is spread year-round, with big outbreaks in the hot, rainy months (roughly December to May): use repellent and screens, and see a doctor for sudden high fever; avoid aspirin and ibuprofen until dengue is ruled out. There is no malaria in the cities of Rio or São Paulo. Hepatitis A vaccination is recommended; typhoid is worth considering for longer stays. Do not drink tap water. Strong sun and heat cause sunburn and dehydration fast on the beach. Public hospitals treat emergencies free through the SUS; private hospitals in Rio and São Paulo are good but want payment up front, so carry travel or student insurance with medical evacuation. Counterfeit medicines circulate; use established pharmacies. Dial 192 for an ambulance.",
+  "health_sources": [
+    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/brazil",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "travel_advisory": {
+    "level": 2,
+    "checked_on": "2026-11-26",
+    "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bra.html"
+  },
+  "travel_advisory_note": "Level 2: Exercise Increased Caution (crime and kidnapping), published 30 August 2026, read from the State Department's travel advisory data feed (cadataapi.state.gov) on 2026-11-26 because travel.state.gov blocks automated page fetches. Do Not Travel areas: informal housing developments (favelas, vilas, comunidades, conglomerados), Brasília's satellite cities, and within 160 km of Brazil's land borders (except Foz do Iguaçu and the Pantanal). The advisory warns of violent crime day and night in cities, drink drugging (especially in Rio de Janeiro), criminals targeting foreigners through dating apps, express kidnappings with forced ATM withdrawals or Pix transfers, and advises against municipal buses.",
+  "travel_advisory_sources": [
+    "https://cadataapi.state.gov/api/TravelAdvisories"
+  ],
+  "lodging_tax_note": "Brazil has no general overnight tourist tax; Rio de Janeiro and São Paulo charge none. A few nature destinations charge visitor fees instead, such as Fernando de Noronha's daily environmental fee and some island and beach towns (background knowledge, amounts not checked).",
+  "lgbtq_note": "Same-sex marriage and relationships are legal and São Paulo's Pride parade is one of the world's largest; Rio and São Paulo have big, open scenes. The State Department notes violence against gay and lesbian people remains a serious concern, so take the usual dating-app precautions.",
+  "sim": "Some US plans include Brazil; otherwise buy an eSIM that names Brazil, or a prepaid Claro, Vivo or TIM SIM (registration asks for a CPF or a passport at a carrier store). Keep your phone out of sight on the street and on the beach: phone theft is the most common crime against visitors.",
+  "driving_side": "right",
+  "student_cards": "Brazilian law gives students half-price entry (meia-entrada) to cinemas, concerts, sports and many cultural venues, but it requires a Brazilian student ID; foreign students sometimes get it with an ISIC, at the venue's discretion. Many museums are free on set days.",
+  "sources_extra": [
+    "https://cadataapi.state.gov/api/TravelAdvisories",
+    "https://cadataapi.state.gov/api/CountryTravelInformation"
+  ],
+  "verification": "knowledge"
+}

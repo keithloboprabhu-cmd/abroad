@@ -1,0 +1,574 @@
+{
+  "id": "sao-paulo",
+  "name": "São Paulo",
+  "country_code": "BR",
+  "region": "Latin America",
+  "lat": -23.5505,
+  "lng": -46.6333,
+  "timezone": "America/Sao_Paulo",
+  "currency": "BRL",
+  "languages": [
+    "Portuguese"
+  ],
+  "tagline": "South America's biggest city: world-class museums, Japanese Liberdade, street art in Vila Madalena and food and nightlife that never stop.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universidade de São Paulo (USP)",
+      "Fundação Getulio Vargas (FGV-EAESP)",
+      "Insper",
+      "Pontifícia Universidade Católica de São Paulo (PUC-SP)",
+      "Universidade Presbiteriana Mackenzie"
+    ],
+    "note": "Brazil's business and university capital; business, economics and engineering exchanges are common. A semester needs a Brazilian student visa, not the tourist e-visa."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "GRU",
+        "name": "Guarulhos International (Governador André Franco Montoro)",
+        "km_to_center": 25
+      },
+      {
+        "iata": "CGH",
+        "name": "Congonhas (domestic, in the city)",
+        "km_to_center": 9
+      }
+    ],
+    "main_rail_stations": [
+      "Luz (CPTM commuter trains and metro hub; no long-distance passenger trains)"
+    ],
+    "intercity_bus": "Terminal Rodoviário Tietê (metro Line 1, Portuguese Tietê station) for Rio, Paraty and most of Brazil; Barra Funda for the interior; Jabaquara for Santos and the coast."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "GRU",
+      "mode": "train",
+      "route": "CPTM Expresso Aeroporto (hourly, non-stop to Luz and Palmeiras-Barra Funda) or Line 13-Jade (every 15 minutes on weekdays, change at Engenheiro Goulart) from Aeroporto-Guarulhos station",
+      "to": "Luz and Palmeiras-Barra Funda (Expresso), or Line 12 and the metro via Engenheiro Goulart (Line 13)",
+      "minutes": 36,
+      "price": 5.4,
+      "currency": "BRL",
+      "notes": "Both services charge the normal metro and train fare, BRL 5.40 since 6 January 2026, with free transfers inside the CPTM paid area; pay by contactless bank card, Bilhete Único, TOP app QR code or at the ticket office. The Expresso Aeroporto runs about hourly from 5am to midnight and takes about 36 minutes to Palmeiras-Barra Funda via Luz (Brás on the way out of the city); Line 13 runs every 15 minutes on weekdays and every 35 at weekends. The station is not at the terminals: a free GRU Airport shuttle bus runs 4am to midnight, and the free Aeromóvel people-mover to Terminals 1, 2 and 3 opened in March 2026 (evenings only at first). Timetables in the guide predate the 2026 fare rise.",
+      "verification": "verified",
+      "sources": [
+        "https://www.correiodamanha.com.br/nacional/sao-paulo/2026/01/245984-integracao-onibus-metro-sobe-para-rs-938.html",
+        "https://www.quintoandar.com.br/guias/?p=2468216",
+        "https://www.itatiaia.com.br/turismo/aeromovel-comeca-a-operar-no-aeroporto-de-guarulhos-e-muda-acesso-aos-terminais/"
+      ]
+    },
+    {
+      "from_iata": "GRU",
+      "mode": "bus",
+      "route": "Airport Bus Service (EMTU executive coaches) to Tatuapé metro, Paulista/Augusta hotels, Congonhas and Barra Funda; or EMTU line 257 to Tatuapé metro",
+      "to": "Paulista, Tatuapé (metro Line 3) and other hubs",
+      "minutes": null,
+      "price": null,
+      "currency": "BRL",
+      "notes": "Executive coaches with luggage space leave from all terminals; the regular 257 bus is far cheaper but slow and crowded. Fares and timetables were not confirmed.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "GRU",
+      "mode": "taxi or rideshare",
+      "route": "Guarucoop official airport taxis from the terminal counters, or Uber / 99 from the app pickup points",
+      "to": "Paulista, Jardins, Pinheiros or Vila Madalena",
+      "minutes": 60,
+      "price": null,
+      "currency": "BRL",
+      "notes": "Traffic on the Marginal Tietê can double the journey time at rush hour. Official airport taxis are expensive; app rides are usually much cheaper. Prices not confirmed.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "CGH",
+      "mode": "taxi or rideshare",
+      "route": "Uber, 99 or taxi from Congonhas",
+      "to": "Paulista or Jardins",
+      "minutes": 25,
+      "price": null,
+      "currency": "BRL",
+      "notes": "Congonhas is inside the city; an app ride is the simplest option. Buses link it to metro stations, and the Line 17-Gold monorail to the airport has been under construction for years (status not confirmed).",
+      "verification": "knowledge"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "A large, clean and busy metro (six lines, including the privately run Lines 4 and 5) plus CPTM commuter trains reach most places students go; the center to Paulista and Pinheiros is quick by metro. The city is huge, so evenings usually end with an Uber or 99.",
+    "tickets": [
+      {
+        "name": "Metro and CPTM single",
+        "price": 5.4,
+        "currency": "BRL",
+        "notes": "Up from BRL 5.20 on 6 January 2026 (also ViaMobilidade-run lines). Free transfers between metro and train lines inside the paid area. Contactless bank cards are accepted at the gates.",
+        "verification": "verified",
+        "sources": [
+          "https://www.correiodamanha.com.br/nacional/sao-paulo/2026/01/245984-integracao-onibus-metro-sobe-para-rs-938.html",
+          "https://www.quintoandar.com.br/guias/?p=2468216"
+        ]
+      },
+      {
+        "name": "City bus single (SPTrans)",
+        "price": 5.3,
+        "currency": "BRL",
+        "notes": "Up from BRL 5.00 on 6 January 2026. With the Bilhete Único, a bus-plus-metro or train integration costs BRL 9.38. The State Department advises against municipal buses because of robbery risk.",
+        "verification": "verified",
+        "source": "https://www.correiodamanha.com.br/nacional/sao-paulo/2026/01/245984-integracao-onibus-metro-sobe-para-rs-938.html"
+      }
+    ],
+    "passes": [
+      "Bilhete Único: São Paulo's rechargeable card for buses, metro and trains with transfer discounts",
+      "TOP card and QR tickets in the metro and CPTM apps"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "Metrô SP",
+      "TOP",
+      "Moovit",
+      "Google Maps",
+      "Uber",
+      "99"
+    ],
+    "rideshare": [
+      "Uber",
+      "99"
+    ],
+    "bikes_scooters": "Bike Itaú (Tembici) bike share across the expanded center; protected bike lanes on Paulista and along the Pinheiros river path. On Sundays Avenida Paulista closes to cars for walking and cycling.",
+    "night_transport": "The metro runs until about midnight (later on Saturdays); after that use Uber or 99, which are cheap and plentiful. Avoid walking alone on empty streets late at night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Vila Madalena",
+      "vibe": "Bars spilling onto the street, street art and live music",
+      "stay_here_if": "You want nightlife and a young crowd"
+    },
+    {
+      "name": "Pinheiros",
+      "vibe": "Restaurants, craft beer and design shops next to Vila Madalena",
+      "stay_here_if": "You want food and bars with a calmer night's sleep"
+    },
+    {
+      "name": "Avenida Paulista / Bela Vista",
+      "vibe": "The city's main avenue: museums, metro lines and many hostels and hotels",
+      "stay_here_if": "It is a first visit and you want transit on the doorstep"
+    },
+    {
+      "name": "Consolação and Baixo Augusta",
+      "vibe": "Alternative bars, clubs and the LGBTQ+ scene along Rua Augusta",
+      "stay_here_if": "You want to walk home from the clubs"
+    },
+    {
+      "name": "Jardins",
+      "vibe": "Leafy, upscale, boutiques and fine dining",
+      "stay_here_if": "You want safe-feeling, central and can pay more"
+    },
+    {
+      "name": "Liberdade",
+      "vibe": "The Japanese and East Asian district with markets and cheap food",
+      "stay_here_if": "You want budget rooms near the center and great food"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "MASP (Museu de Arte de São Paulo)",
+      "category": "museum",
+      "why": "The best Western art collection in Latin America, displayed on glass easels in a building suspended over Paulista",
+      "price_note": "Paid; free on Tuesdays (book a free slot online)",
+      "booking": "recommended"
+    },
+    {
+      "name": "Avenida Paulista on Sunday",
+      "category": "experience",
+      "why": "The avenue closes to cars for street music, skaters and food stalls",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Pinacoteca de São Paulo",
+      "category": "museum",
+      "why": "Brazilian art from colonial times to today in a restored building by Luz park",
+      "price_note": "Paid; free on Saturdays",
+      "booking": "none",
+      "student_tip": "Go by metro to Luz and walk straight in; avoid lingering around Luz at night"
+    },
+    {
+      "name": "Ibirapuera Park",
+      "category": "outdoors",
+      "why": "The city's Central Park, with Niemeyer buildings, the Afro Brasil museum and the MAM modern art museum",
+      "price_note": "Park free; museums paid with free days",
+      "booking": "none"
+    },
+    {
+      "name": "Beco do Batman",
+      "category": "culture",
+      "why": "Alleys covered in murals in Vila Madalena",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Go in daylight and combine with lunch in Vila Madalena"
+    },
+    {
+      "name": "Mercado Municipal (Mercadão)",
+      "category": "food",
+      "why": "Stained-glass market hall famous for giant mortadella sandwiches and pastel de bacalhau",
+      "price_note": "Free entry; tourist prices on fruit tastings, so agree prices first",
+      "booking": "none",
+      "student_tip": "Fruit sellers offer 'free' tastings then charge high prices: say no or ask the price per kilo"
+    },
+    {
+      "name": "Liberdade",
+      "category": "neighborhood",
+      "why": "Japanese lanterns, ramen, Asian groceries and a weekend street fair",
+      "price_note": "Free; cheap food",
+      "booking": "none"
+    },
+    {
+      "name": "Museu do Futebol",
+      "category": "museum",
+      "why": "Interactive football museum under the Pacaembu stadium stands",
+      "price_note": "Paid; free on set days",
+      "booking": "none"
+    },
+    {
+      "name": "Theatro Municipal and the historic center",
+      "category": "landmark",
+      "why": "Opera house, Praça da Sé cathedral and the Pátio do Colégio where the city began",
+      "price_note": "Free guided tours of the Theatro on set days; center streets free",
+      "booking": "recommended",
+      "student_tip": "Visit the center by day on weekdays; it empties at night and on Sundays"
+    },
+    {
+      "name": "Edifício Copan and Farol Santander viewpoint",
+      "category": "viewpoint",
+      "why": "Niemeyer's wavy apartment block and a former bank tower with a skyline view",
+      "price_note": "Copan lobby free; Farol Santander paid",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Sunday Avenida Paulista closed to cars",
+    "MASP free on Tuesdays and Pinacoteca free on Saturdays",
+    "Ibirapuera Park",
+    "Beco do Batman street art",
+    "Liberdade's weekend fair",
+    "Free concerts and events at SESC cultural centers across the city"
+  ],
+  "student_discounts": [
+    "Brazilian half-price (meia-entrada) for students needs a Brazilian student ID; ISIC is accepted at the venue's discretion",
+    "Exchange students at USP, FGV or Insper can get a local student card for meia-entrada and transit discounts"
+  ],
+  "hidden_gems": [
+    "SESC Pompeia, Lina Bo Bardi's converted factory with free events",
+    "Instituto Moreira Salles on Paulista (free photography exhibitions)",
+    "Minhocão elevated highway, closed to cars and full of people at weekends",
+    "Rooftop of Edifício Itália at sunset",
+    "Feira da Benedito Calixto antiques fair on Saturday in Pinheiros"
+  ],
+  "day_trips": [
+    {
+      "name": "Santos",
+      "minutes": 75,
+      "mode": "bus from Jabaquara",
+      "why": "Port city with a long beach, the coffee exchange museum and Pelé's club"
+    },
+    {
+      "name": "Embu das Artes",
+      "minutes": 60,
+      "mode": "bus",
+      "why": "Colonial town with a big weekend crafts fair"
+    },
+    {
+      "name": "Campos do Jordão",
+      "minutes": 180,
+      "mode": "bus from Tietê",
+      "why": "Alpine-style mountain town, popular in winter (June to August)"
+    },
+    {
+      "name": "Ilhabela",
+      "minutes": 210,
+      "mode": "bus to São Sebastião, then ferry",
+      "why": "Island of waterfalls and beaches; better overnight"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "rio-de-janeiro",
+    "buenos-aires",
+    "santiago",
+    "mendoza",
+    "lima"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Pizza paulistana (São Paulo claims more pizzerias than almost any city)",
+      "Mortadella sandwich at the Mercadão",
+      "Virado à paulista (Monday's traditional plate)",
+      "Pastel and caldo de cana at a street market",
+      "Japanese food in Liberdade",
+      "Coxinha from a padaria (bakery)",
+      "Feijoada on Wednesday or Saturday"
+    ],
+    "cheap_eats": [
+      "Comida a quilo (pay-by-weight lunch buffets)",
+      "Prato feito set plates at padarias and lanchonetes",
+      "Liberdade's street food",
+      "Weekly street markets (feiras livres) for pastel"
+    ],
+    "coffee": [
+      "Coffee Lab (specialty coffee, Vila Madalena)",
+      "Padarias (bakeries) on every corner for a pingado and pão na chapa"
+    ],
+    "markets": [
+      "Mercado Municipal (Mercadão)",
+      "Liberdade weekend fair",
+      "Feira da Benedito Calixto (Saturdays)",
+      "Mercado de Pinheiros"
+    ],
+    "typical_prices": {
+      "coffee": 8,
+      "beer": 14,
+      "cheap_meal": 40,
+      "sit_down_meal": 110,
+      "currency": "BRL",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Vila Madalena",
+        "vibe": "Street bars, samba and live music; packed on Thursday to Saturday"
+      },
+      {
+        "name": "Baixo Augusta and Consolação",
+        "vibe": "Alternative bars, rock and electronic clubs, LGBTQ+ venues"
+      },
+      {
+        "name": "Pinheiros and Largo da Batata",
+        "vibe": "Craft beer, cocktail bars and clubs"
+      },
+      {
+        "name": "Barra Funda",
+        "vibe": "Big electronic clubs and warehouse parties"
+      }
+    ],
+    "venues": [
+      {
+        "name": "D-Edge",
+        "type": "electronic music club",
+        "note": "Club at Av. Mário de Andrade 141, Barra Funda, with an LED-lit dance floor; a fixture of the city's techno scene since the early 2000s, with weekly party series in 2026"
+      },
+      {
+        "name": "Bar Brahma",
+        "type": "historic bar with live samba and MPB",
+        "note": "Traditional bar at the corner of Avenidas Ipiranga and São João, opened in 1948"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. D-Edge had events listed by Visit São Paulo in 2026; Bar Brahma appears in 2026 listings seen only in search results.",
+    "typical_hours": "Bars fill from 8pm; clubs open around midnight and run to 5-6am; afternoon and Sunday parties are common.",
+    "dress_code_note": "Casual in Vila Madalena and Augusta; smarter in Jardins and Itaim clubs.",
+    "student_nights": "University parties ('festas universitárias') and open-bar events run most weekends; many clubs use 'consumação' cards that you pay on leaving, so keep the card and check the total."
+  },
+  "cannabis": {
+    "status": "illegal; personal possession up to 40 g decriminalised (administrative); sale is a crime",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in the street outside bars is legal and common in Vila Madalena and Augusta; noise rules (the city's 'Psiu' program) push bars to close or quieten late at night. Drink-driving has zero tolerance nationwide.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Feb": [
+      "Carnival: samba school parades at the Anhembi Sambódromo on the Friday and Saturday of Carnival (5-6 February 2027) and huge street blocos"
+    ],
+    "Mar": [
+      "Lollapalooza Brasil at Interlagos (usually March)"
+    ],
+    "May": [
+      "Virada Cultural: 24 hours of free concerts across the city (usually May)"
+    ],
+    "Jun": [
+      "São Paulo LGBT+ Pride Parade on Avenida Paulista, one of the world's largest (usually June)",
+      "Festas Juninas"
+    ],
+    "Oct": [
+      "São Paulo International Film Festival (Mostra), October to early November"
+    ],
+    "Nov": [
+      "Formula 1 São Paulo Grand Prix at Interlagos (usually November)"
+    ],
+    "Dec": [
+      "Christmas lights on Avenida Paulista; New Year's Eve concert and fireworks on Paulista"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Aug",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec-Feb",
+        "why": "Hot, humid summer with violent late-afternoon storms that flood streets and stop traffic; dengue peaks in the rainy months."
+      },
+      {
+        "month": "Jul",
+        "why": "Winter cold snaps (single digits at night) in a city where buildings have no heating; dry air and pollution."
+      }
+    ],
+    "weather_summary": "Subtropical highland: warm, wet summers with daily storms and mild, dry winters with chilly nights; weather changes fast, so carry a layer and an umbrella."
+  },
+  "costs": {
+    "hostel_bed": [
+      60,
+      140
+    ],
+    "budget_hotel": [
+      200,
+      380
+    ],
+    "mid_hotel": [
+      380,
+      750
+    ],
+    "daily_budget": 280,
+    "currency": "BRL",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in São Paulo as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Brazil is Level 2 (Exercise Increased Caution) in the US advisory, which mentions enhanced security for executives in São Paulo, express kidnappings with forced ATM withdrawals or Pix transfers, and advises against municipal buses. For students the everyday risk is phone theft, often by thieves on bikes or motorbikes.",
+    "pickpocket_hotspots": [
+      "Phones held out on Avenida Paulista and at street corners (snatching by cyclists and motorbike riders)",
+      "Praça da Sé and the historic center",
+      "Luz station area",
+      "Metro at rush hour (Sé, República, Luz)",
+      "Street parties in Vila Madalena and Carnival blocos"
+    ],
+    "scams": [
+      "Drinks spiked by new acquaintances or dates from apps (State Department warning)",
+      "Mercadão fruit-tasting upsell",
+      "Card swaps and skimming at payment machines; keep your card in sight",
+      "Help offered at ATMs or with Pix transfers; refuse"
+    ],
+    "areas_caution_night": [
+      "The historic center and the area around Luz station (including the 'Cracolândia' drug scene) after dark",
+      "Empty streets between nightlife areas: take an app ride door to door"
+    ],
+    "emergency": "190 (police), 192 (ambulance), 193 (fire)",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and phone payments are accepted almost everywhere, even at street stalls; carry a little cash for markets. Use ATMs inside malls, banks or metro stations by day.",
+    "tap_water": "Do not drink it; use filtered or bottled water.",
+    "plug": "Type N/C, mostly 127V",
+    "sim_esim": "An eSIM that names Brazil, or a prepaid Claro, Vivo or TIM SIM from a carrier store with your passport.",
+    "closures": "Many museums close on Mondays. Carnival week shuts offices and banks; the city empties over Christmas and New Year as people head to the coast.",
+    "lgbtq": "One of Latin America's most open cities, with a huge Pride parade, Rua Augusta and the Frei Caneca area. Take dating-app precautions seriously.",
+    "accessibility": "Metro stations generally have lifts and tactile paths; pavements are uneven and hills steep in places, and buses vary."
+  },
+  "etiquette": [
+    "Paulistanos are more reserved and punctual than Cariocas, but a 'bom dia' and small talk go a long way",
+    "Stand on the right on metro escalators",
+    "Keep your phone out of sight on the street and away from car windows",
+    "Lunch is the main meal; dinner starts around 8-9pm"
+  ],
+  "rules_and_fines_2026": [
+    "Possessing cannabis is an administrative offence (not a crime) up to 40 g; selling is a crime (see country rules)",
+    "Smoking is banned in enclosed public places, including bars and restaurants (state law)",
+    "Fare evasion on the metro and trains is fined",
+    "Carry a copy of your passport; police may ask for ID"
+  ],
+  "whats_new_2026": [
+    "Metro and CPTM fare rose to BRL 5.40 and city buses to BRL 5.30 on 6 January 2026; bus-rail integration BRL 9.38",
+    "Free Aeromóvel people-mover links the Aeroporto-Guarulhos train station to Terminals 1, 2 and 3 since March 2026",
+    "US citizens need an e-visa (USD 80.90) to visit Brazil, required since April 2025 (see country rules)",
+    "Brazil's US travel advisory updated on 30 August 2026 (Level 2), warning of express kidnappings with forced Pix transfers"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "food",
+      "nightlife",
+      "museums",
+      "street-art",
+      "city-break"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Feb",
+      "Jun",
+      "Nov",
+      "Dec"
+    ],
+    "notes": "Brazil's main international hub (GRU), often the cheapest entry from the US; pair with Rio by a one-hour flight or a six-hour bus. Food and nightlife are the draw. Penalize summer storms; boost Sunday on Paulista and Pride in June."
+  },
+  "sources": [
+    {
+      "label": "US State Department travel advisory data feed (Brazil Level 2)",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information feed (Brazil)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "STF: possession of up to 40 g of cannabis presumed personal use (June 2024)",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-define-40-gramas-de-maconha-como-criterio-para-diferenciar-usuario-de-traficante/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Correio da Manhã: São Paulo 2026 fares (metro BRL 5.40, bus BRL 5.30, integration BRL 9.38)",
+      "url": "https://www.correiodamanha.com.br/nacional/sao-paulo/2026/01/245984-integracao-onibus-metro-sobe-para-rs-938.html",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "QuintoAndar guide: CPTM Expresso Aeroporto and Line 13-Jade",
+      "url": "https://www.quintoandar.com.br/guias/?p=2468216",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Itatiaia: Aeromóvel opens at Guarulhos airport (March 2026)",
+      "url": "https://www.itatiaia.com.br/turismo/aeromovel-comeca-a-operar-no-aeroporto-de-guarulhos-e-muda-acesso-aos-terminais/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Visit São Paulo: D-Edge event listing (February 2026)",
+      "url": "https://visitesaopaulo.com/evento/moving-d-edge-sp-pres-p1-adria-becker-2026/",
+      "accessed": "2026-11-27"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-27",
+    "verify_before_launch": [
+      "Airport Bus Service and EMTU 257 fares and timetables",
+      "Taxi and app-ride prices from GRU and CGH",
+      "Status of the Line 17-Gold monorail to Congonhas",
+      "Metro operating hours",
+      "MASP, Pinacoteca and other museum prices and free days",
+      "Tourist tax: none known, but no official page confirming its absence was opened",
+      "Carnival 2027 Anhembi parade dates (5-6 February 2027 follows from the calendar, not confirmed)",
+      "Venue list (Bar Brahma confirmed only in search-result snippets)",
+      "coffee shop list",
+      "event dates for 2027",
+      "Current Expresso Aeroporto and Line 13 timetables and Aeromóvel hours (guide predates the 2026 fare rise)",
+      "Most other São Paulo facts are background knowledge: research tools hit their usage limit before museum prices, airport buses and taxis could be checked"
+    ]
+  }
+}

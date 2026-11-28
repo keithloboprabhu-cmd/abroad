@@ -1,0 +1,576 @@
+{
+  "id": "bogota",
+  "name": "Bogotá",
+  "country_code": "CO",
+  "region": "Latin America",
+  "lat": 4.711,
+  "lng": -74.0721,
+  "timezone": "America/Bogota",
+  "currency": "COP",
+  "languages": [
+    "Spanish"
+  ],
+  "tagline": "Colombia's high-altitude capital: gold museums, street art, Sunday car-free avenues and a serious food and nightlife scene at 2,600 m.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "Universidad de los Andes",
+      "Pontificia Universidad Javeriana",
+      "Universidad Nacional de Colombia",
+      "Universidad del Rosario",
+      "Universidad Externado de Colombia"
+    ],
+    "note": "Colombia's main university city and the most common base for semester programs in the country, with the country's busiest airport for cheap domestic flights."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "BOG",
+        "name": "El Dorado International",
+        "km_to_center": 13
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "Terminal Salitre (Terminal Central) on Calle 26 near the airport road for most long-distance buses; satellite terminals in the north (Terminal del Norte) and south (Terminal del Sur)."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "BOG",
+      "mode": "bus",
+      "route": "TransMilenio: feeder 16-14 Aeropuerto or the KM86 dual route along Calle 26, or express routes from Portal El Dorado",
+      "to": "Calle 26 corridor into the center (Museo del Oro and Las Aguas stations for La Candelaria)",
+      "minutes": 50,
+      "price": 3550,
+      "currency": "COP",
+      "notes": "The COP 3,550 TransMilenio fare has applied since 14 January 2026. The airport has a TuLlave card sales and top-up point; free transfers within 125 minutes need a personalised TuLlave card. Bank cards and phones can be tapped only at a few stations so far, with no transfer discount. Routes serving the airport are listed by the city (June 2026); journey time is an estimate and buses are packed at rush hour, so it is awkward with big luggage.",
+      "verification": "verified",
+      "sources": [
+        "https://bogota.gov.co/mi-ciudad/movilidad/transmilenio-servicios-desde-y-hacia-el-aeropuerto-el-dorado-bogota",
+        "https://bogota.gov.co/mi-ciudad/movilidad/tarifa-transmilenio-transmicable-y-transmizonal-2026-bogota"
+      ]
+    },
+    {
+      "from_iata": "BOG",
+      "mode": "taxi",
+      "route": "Official yellow taxi from the rank outside arrivals (metered)",
+      "to": "La Candelaria, Chapinero or Zona Rosa",
+      "minutes": 30,
+      "price": null,
+      "currency": "COP",
+      "notes": "Metered under Decree 042 of 2026 (from 12 February 2026): COP 4,500 flag-fall, COP 159 per 100 m, plus an COP 8,000 airport surcharge and a COP 3,800 night, Sunday and holiday surcharge. The total to the center was not published; 2025 reports put airport rides at roughly COP 32,000-43,000. Only authorised taxis may pick up at the terminal: use the dispatch rank, which prints a slip with the plate.",
+      "verification": "verified",
+      "sources": [
+        "https://www.portafolio.co/economia/regiones/aliste-el-bolsillo-esto-es-lo-que-le-costara-utilizar-el-servicio-de-taxi-en-bogota-este-488415",
+        "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security"
+      ]
+    },
+    {
+      "from_iata": "BOG",
+      "mode": "rideshare",
+      "route": "Uber, DiDi, inDrive or app-booked taxis",
+      "to": "Anywhere in the city",
+      "minutes": 30,
+      "price": null,
+      "currency": "COP",
+      "notes": "App taxis pay a COP 8,100-8,300 airport surcharge under the 2026 tariff. Private-car apps meet passengers outside the terminal; follow the app's pickup instructions.",
+      "verification": "verified",
+      "source": "https://www.portafolio.co/economia/regiones/aliste-el-bolsillo-esto-es-lo-que-le-costara-utilizar-el-servicio-de-taxi-en-bogota-este-488415"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "TransMilenio, a huge bus rapid transit network with red trunk buses in their own lanes, blue SITP zonal buses and the TransMiCable gondola, all on the TuLlave card. It is cheap and covers the city but is crowded and a pickpocket hotspot. The city is long and grid-shaped; distances are big, so most students mix TransMilenio with app rides.",
+    "tickets": [
+      {
+        "name": "TransMilenio / TransMiZonal / TransMiCable single fare",
+        "price": 3550,
+        "currency": "COP",
+        "notes": "Unified fare since 14 January 2026, up 10.9%. Transfers within 125 minutes are free only with a personalised TuLlave card (register with your passport at a customer point).",
+        "verification": "verified",
+        "source": "https://bogota.gov.co/mi-ciudad/movilidad/tarifa-transmilenio-transmicable-y-transmizonal-2026-bogota"
+      },
+      {
+        "name": "Contactless bank card or phone (pilot stations)",
+        "price": 3550,
+        "currency": "COP",
+        "notes": "Visa and Mastercard cards and NFC phones work at a few stations (Portal Norte and El Tiempo-Cámara de Comercio as of January 2026), charged as a full fare without transfer discounts.",
+        "verification": "verified",
+        "source": "https://www.publimetro.co/bogota/2026/01/20/ya-no-necesitara-solo-la-tarjeta-tullave-para-el-pasaje-transmilenio-habilito-el-pago-con-celulares-y-tarjetas-bancarias/"
+      },
+      {
+        "name": "Monserrate funicular or cable car, return",
+        "price": 35000,
+        "currency": "COP",
+        "notes": "COP 21,000 one way (2026 prices reported in March 2026). The walking trail opens 5am-1pm for the ascent, closing earlier if full.",
+        "verification": "verified",
+        "source": "https://www.publimetro.co/entretenimiento/2026/03/31/conozca-los-horarios-que-manejara-el-sendero-peatonal-de-monserrate-durante-esta-semana-santa/"
+      }
+    ],
+    "passes": [
+      "TuLlave card: buy and top up at stations or the airport point; personalise it for free transfers within 125 minutes",
+      "No tourist day pass"
+    ],
+    "pay_contactless": false,
+    "apps": [
+      "TransMiApp",
+      "Moovit",
+      "Google Maps",
+      "Uber",
+      "DiDi"
+    ],
+    "rideshare": [
+      "Uber",
+      "DiDi",
+      "inDrive",
+      "app-booked yellow taxis"
+    ],
+    "bikes_scooters": "Over 500 km of bike lanes (ciclorrutas), and on Sundays and public holidays the Ciclovía closes main avenues to cars in the morning. Rent from bike tour companies in La Candelaria; keep a firm grip on your phone and bike in quiet areas.",
+    "night_transport": "TransMilenio runs until about 11pm on weekdays and less on Sundays; after dark, use app rides rather than walking or hailing a taxi."
+  },
+  "neighborhoods": [
+    {
+      "name": "La Candelaria",
+      "vibe": "Colonial center, hostels, universities, museums and street art",
+      "stay_here_if": "You want sights on foot and the cheapest beds (be careful after dark)"
+    },
+    {
+      "name": "Chapinero (Alto and Zona G)",
+      "vibe": "Student, LGBTQ+ and foodie district with cafes, bars and clubs",
+      "stay_here_if": "You want nightlife and good food at fair prices"
+    },
+    {
+      "name": "La Macarena",
+      "vibe": "Small bohemian enclave on the hillside with galleries and restaurants",
+      "stay_here_if": "You want quiet, walkable and close to the center"
+    },
+    {
+      "name": "Zona Rosa / Zona T and Parque 93",
+      "vibe": "Upscale shopping, bars and clubs in the north",
+      "stay_here_if": "You want the safest-feeling base and polished nightlife"
+    },
+    {
+      "name": "Usaquén",
+      "vibe": "Former colonial village in the far north with a Sunday flea market",
+      "stay_here_if": "You want calm and a village feel, far from the center"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Museo del Oro",
+      "category": "museum",
+      "why": "The world's largest collection of pre-Hispanic gold, including the Muisca raft",
+      "price_note": "Cheap entry; free on Sundays (confirm on the Banco de la República site). Closed Mondays.",
+      "booking": "none",
+      "student_tip": "Go on a weekday morning and finish in the darkened Offering Room"
+    },
+    {
+      "name": "Monserrate",
+      "category": "viewpoint",
+      "why": "Mountain-top church 3,152 m up with the whole city spread below",
+      "price_note": "Funicular or cable car COP 35,000 return, COP 21,000 one way (2026)",
+      "booking": "none",
+      "student_tip": "Hike up early in a group (the trail opens at 5am), then ride down; give yourself a few days to adjust to the altitude first",
+      "verification": "verified",
+      "source": "https://www.publimetro.co/entretenimiento/2026/03/31/conozca-los-horarios-que-manejara-el-sendero-peatonal-de-monserrate-durante-esta-semana-santa/"
+    },
+    {
+      "name": "Museo Botero",
+      "category": "museum",
+      "why": "Botero's own art and the European masters he donated, in a colonial mansion",
+      "price_note": "Free (Banco de la República museum)",
+      "booking": "none"
+    },
+    {
+      "name": "La Candelaria and Plaza de Bolívar",
+      "category": "neighborhood",
+      "why": "Colonial streets, the Capitol, the cathedral and the Chorro de Quevedo square",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Explore by day; streets empty fast after dark"
+    },
+    {
+      "name": "Graffiti tour",
+      "category": "culture",
+      "why": "Bogotá's street-art scene and the politics behind it",
+      "price_note": "Tip-based walking tours in La Candelaria",
+      "booking": "recommended"
+    },
+    {
+      "name": "Sunday Ciclovía",
+      "category": "experience",
+      "why": "Over 100 km of avenues closed to cars on Sunday and holiday mornings, with aerobics and juice stands",
+      "price_note": "Free; rent a bike",
+      "booking": "none"
+    },
+    {
+      "name": "Mercado de Paloquemao",
+      "category": "food",
+      "why": "Huge fruit, flower and food market; try fruits you have never seen",
+      "price_note": "Free to wander; cheap breakfast stalls",
+      "booking": "none",
+      "student_tip": "Arrive early (flowers are best before 8am) and keep your phone in a front pocket"
+    },
+    {
+      "name": "Usaquén Sunday flea market",
+      "category": "culture",
+      "why": "Crafts, food and street performers in a former colonial village",
+      "price_note": "Free",
+      "booking": "none"
+    },
+    {
+      "name": "Museo Nacional de Colombia",
+      "category": "museum",
+      "why": "Colombian history and art in a former star-shaped prison",
+      "price_note": "Cheap; free on set days",
+      "booking": "none"
+    },
+    {
+      "name": "Jardín Botánico José Celestino Mutis",
+      "category": "outdoors",
+      "why": "Colombia's ecosystems, from páramo to rainforest, in one garden",
+      "price_note": "Small entry fee",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "Museo Botero and the Banco de la República art collection (free)",
+    "Museo del Oro (free on Sundays)",
+    "Sunday Ciclovía",
+    "Graffiti and free walking tours (tip-based)",
+    "Usaquén flea market on Sunday",
+    "Chorro de Quevedo square for chicha and street music in the afternoon"
+  ],
+  "student_discounts": [
+    "Banco de la República museums are free or nearly free for everyone",
+    "Some museums and theaters give student rates with ISIC; ask at the ticket office"
+  ],
+  "hidden_gems": [
+    "Quinta de Bolívar, Simón Bolívar's country house below Monserrate",
+    "La Macarena's galleries and small restaurants",
+    "Parque Simón Bolívar's open-air concerts",
+    "Café culture tastings at specialty roasters",
+    "Teusaquillo's English-style brick houses"
+  ],
+  "day_trips": [
+    {
+      "name": "Zipaquirá Salt Cathedral",
+      "minutes": 75,
+      "mode": "bus from Portal Norte, or the weekend Turistren",
+      "why": "A cathedral carved inside a salt mine 180 m underground"
+    },
+    {
+      "name": "Laguna de Guatavita",
+      "minutes": 120,
+      "mode": "bus via Sesquilé or a tour",
+      "why": "The sacred Muisca lake behind the El Dorado legend"
+    },
+    {
+      "name": "Villa de Leyva",
+      "minutes": 210,
+      "mode": "bus from Terminal Salitre or Terminal del Norte",
+      "why": "One of Colombia's best-preserved colonial towns with a vast cobbled plaza; better overnight"
+    },
+    {
+      "name": "Chingaza or Sumapaz páramo",
+      "minutes": 120,
+      "mode": "guided tour",
+      "why": "High-altitude páramo with frailejón plants that supply the city's water"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "cartagena",
+    "medellin",
+    "quito",
+    "lima",
+    "mexico-city"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Ajiaco santafereño (chicken and three-potato soup with capers and cream)",
+      "Tamal tolimense for breakfast",
+      "Chocolate santafereño with cheese dunked in it",
+      "Changua (milk and egg breakfast soup)",
+      "Obleas with arequipe",
+      "Chicha at Chorro de Quevedo",
+      "Colombian specialty coffee from local roasters"
+    ],
+    "cheap_eats": [
+      "Corrientazo set lunches near the universities in La Candelaria and Chapinero",
+      "Empanadas and arepas from street stands",
+      "Paloquemao market stalls",
+      "Bakeries for almojábanas and pandebono"
+    ],
+    "coffee": [
+      "Café San Alberto (La Candelaria and other branches)",
+      "Varietale (specialty coffee, Chapinero and La Candelaria)"
+    ],
+    "markets": [
+      "Mercado de Paloquemao",
+      "Usaquén flea market (Sundays)",
+      "Mercado de las Pulgas San Alejo (Sunday flea market downtown)"
+    ],
+    "typical_prices": {
+      "coffee": 5000,
+      "beer": 8000,
+      "cheap_meal": 20000,
+      "sit_down_meal": 60000,
+      "currency": "COP",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Chapinero",
+        "vibe": "Student bars, LGBTQ+ clubs and underground electronic music"
+      },
+      {
+        "name": "Zona Rosa / Zona T",
+        "vibe": "Smart bars and big clubs in the north"
+      },
+      {
+        "name": "Parque 93",
+        "vibe": "Upscale restaurants and lounges"
+      },
+      {
+        "name": "La Candelaria",
+        "vibe": "Bohemian bars and chicha spots, busy early in the evening"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Andrés Carne de Res (Chía)",
+        "type": "restaurant-party venue",
+        "note": "Legendary steakhouse-turned-party in Chía, north of the city, open since the 1980s; go by app ride in a group (there is also an Andrés D.C. branch in Zona T)"
+      },
+      {
+        "name": "Theatron",
+        "type": "club",
+        "note": "Multi-room club in Chapinero, open since 2002 and often called Latin America's biggest gay club; popular with everyone, busiest Thursday to Saturday"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Andrés Chía hosted a festival in September 2026; Theatron's most recent confirmation is a February 2025 profile.",
+    "typical_hours": "Bars from about 8pm; clubs close around 3am, with some licensed later. Thursday to Saturday are the big nights.",
+    "dress_code_note": "Bogotá dresses up more than the coast and it is cold at night; smart-casual for northern clubs.",
+    "student_nights": "Chapinero bars near the universities run cheap drink nights midweek. Check cover charges and use the same app ride home with friends."
+  },
+  "cannabis": {
+    "status": "illegal to sell; personal-dose possession decriminalised; carrying in public space banned by city decree",
+    "summary": "See country rules. Bogotá's Decree 825 of 2019 bans carrying psychoactive substances in public space, so even a personal dose on the street can bring a police fine and confiscation.",
+    "verification": "verified",
+    "sources": [
+      "https://www.lasillavacia.com/?p=345157"
+    ]
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking in public space is restricted under the national Police Code and can be fined; bars must close at the hours set by the city. 'Ley seca' bans alcohol sales around elections.",
+    "verification": "knowledge"
+  },
+  "events_by_month": {
+    "Mar": [
+      "Festival Estéreo Picnic music festival (March or April)",
+      "Festival Iberoamericano de Teatro or the city's international arts festival in festival years"
+    ],
+    "Apr": [
+      "FILBo, Bogotá International Book Fair (late April to May)"
+    ],
+    "Jun": [
+      "Rock al Parque, a free three-day festival in Parque Simón Bolívar (usually June or July)"
+    ],
+    "Aug": [
+      "Bogotá's birthday (6 August) and the Festival de Verano in the parks"
+    ],
+    "Oct": [
+      "ArtBo art fair (usually October)"
+    ],
+    "Dec": [
+      "Christmas lights in parks and on Monserrate; Novenas from 16 to 24 December"
+    ]
+  },
+  "events_verification": "knowledge (recurring; confirm yearly dates)",
+  "seasonality": {
+    "best_months": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Jul",
+      "Aug"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Sep"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Apr-May",
+        "why": "Rainy season: daily downpours and hailstorms, cold evenings."
+      },
+      {
+        "month": "Oct-Nov",
+        "why": "The second rainy season; landslides can cut mountain roads out of the city."
+      }
+    ],
+    "weather_summary": "Cool all year at 2,600 m: mild sunny mornings, chilly nights (often under 10°C) and frequent rain; bring layers and a rain jacket."
+  },
+  "costs": {
+    "hostel_bed": [
+      35000,
+      80000
+    ],
+    "budget_hotel": [
+      120000,
+      220000
+    ],
+    "mid_hotel": [
+      220000,
+      450000
+    ],
+    "daily_budget": 170000,
+    "currency": "COP",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Bogotá as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Colombia is Level 3 (Reconsider Travel) in the US advisory, and Bogotá falls under that national level. The main risks are phone and bag theft (often armed), drugging linked to dating apps and bars, street-hailed taxis and frequent demonstrations.",
+    "pickpocket_hotspots": [
+      "TransMilenio buses and stations, especially at rush hour",
+      "La Candelaria and Carrera Séptima",
+      "Paloquemao and San Victorino markets",
+      "Monserrate trail at quiet times",
+      "Phones used on the street or in taxis with open windows"
+    ],
+    "scams": [
+      "Fake police asking to inspect your cash for counterfeits; ask to go to the nearest CAI police post",
+      "Street-hailed taxis linked to robberies and express kidnappings",
+      "Dates met on apps who drug and rob (see country rules)",
+      "Distraction thefts in markets and on TransMilenio"
+    ],
+    "areas_caution_night": [
+      "La Candelaria after dark, where the UK Foreign Office reports armed robberies of visitors",
+      "Around demonstrations, especially on Carrera Séptima and Plaza de Bolívar"
+    ],
+    "emergency": "123",
+    "verification": "knowledge"
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and phone payments are widely accepted in Chapinero, Zona Rosa and malls; carry cash for markets, small restaurants and street food.",
+    "tap_water": "The city utility treats the water from the páramos and locals drink it, though the State Department notes supply is not available every day in some areas; bottled water is cheap.",
+    "plug": "Type A/B, 110V (US plugs fit)",
+    "sim_esim": "Claro, Movistar or Tigo prepaid SIMs from mall shops (bring your passport), or an eSIM.",
+    "closures": "Many museums close on Mondays (Museo del Oro included). Holiday Mondays close offices; the city empties over Christmas and Semana Santa.",
+    "lgbtq": "One of Latin America's most open cities, with Chapinero as the gay district and a big Pride march in summer.",
+    "accessibility": "TransMilenio stations have ramps but are crowded; pavements are uneven and the altitude makes walking tiring. Northern districts are flatter and easier."
+  },
+  "etiquette": [
+    "Greet with 'buenos días' or 'buenas tardes' and use 'usted' with strangers",
+    "Bogotanos dress more formally than the coast: smart-casual goes a long way",
+    "Keep your phone out of sight on the street ('no dar papaya')",
+    "Expect lunch to be the main meal, from about 12:30 to 2pm"
+  ],
+  "rules_and_fines_2026": [
+    "Carrying drugs in public space is banned by city decree (Decree 825 of 2019) and can bring a fine and confiscation",
+    "Taxi fares follow Decree 042 of 2026: meters must be used, with fixed surcharges for the airport, nights, Sundays and holidays",
+    "Free TransMilenio transfers apply only with a personalised TuLlave card; jumping the turnstiles ('colarse') is fined",
+    "Sexual activity with anyone under 18 is a serious crime"
+  ],
+  "whats_new_2026": [
+    "TransMilenio, TransMiZonal and TransMiCable fare rose to COP 3,550 on 14 January 2026",
+    "Contactless bank cards and phones accepted at the first TransMilenio stations (pilot, from January 2026)",
+    "New taxi tariff (Decree 042 of 2026) from 12 February 2026, with an COP 8,000 airport surcharge",
+    "The city reinforced TransMilenio routes to El Dorado airport in June 2026"
+  ],
+  "optimizer": {
+    "min_stay_days": 2,
+    "ideal_stay_days": 4,
+    "trip_tags": [
+      "museums",
+      "street-art",
+      "food",
+      "nightlife",
+      "day-trips",
+      "coffee"
+    ],
+    "budget_tier": 1,
+    "daytrip_hub": true,
+    "crowd_peaks": [
+      "Mar",
+      "Apr",
+      "Dec"
+    ],
+    "notes": "Cheap capital and the best-connected airport in Colombia; good semester base. Allow a day for the altitude. Pair with Zipaquirá as a day trip and fly to Cartagena or Medellín for weekends. Boost Sundays (Ciclovía, free Museo del Oro); penalize April-May and October-November rain."
+  },
+  "sources": [
+    {
+      "label": "Bogotá city hall: 2026 TransMilenio, TransMiZonal and TransMiCable fare",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/tarifa-transmilenio-transmicable-y-transmizonal-2026-bogota",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bogotá city hall: TransMilenio services to and from El Dorado airport (June 2026)",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/transmilenio-servicios-desde-y-hacia-el-aeropuerto-el-dorado-bogota",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Publimetro: TransMilenio accepts bank cards and phones (January 2026)",
+      "url": "https://www.publimetro.co/bogota/2026/01/20/ya-no-necesitara-solo-la-tarjeta-tullave-para-el-pasaje-transmilenio-habilito-el-pago-con-celulares-y-tarjetas-bancarias/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Portafolio: Bogotá taxi tariffs under Decree 042 of 2026",
+      "url": "https://www.portafolio.co/economia/regiones/aliste-el-bolsillo-esto-es-lo-que-le-costara-utilizar-el-servicio-de-taxi-en-bogota-este-488415",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Publimetro: Monserrate fares and trail hours (March 2026)",
+      "url": "https://www.publimetro.co/entretenimiento/2026/03/31/conozca-los-horarios-que-manejara-el-sendero-peatonal-de-monserrate-durante-esta-semana-santa/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "La Silla Vacía: Bogotá's Decree 825 of 2019 on carrying drugs in public space",
+      "url": "https://www.lasillavacia.com/?p=345157",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "UK Foreign Office: Colombia safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Portafolio: Picnic Paseo de Olla 2026 at Andrés Carne de Res Chía",
+      "url": "https://www.portafolio.co/tendencias/entretenimiento/picnic-paseo-de-olla-2026-alzate-los-diablitos-y-proyecto-uno-estaran-en-andres-carne-de-res-500887",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Portafolio: Theatron profile (February 2025)",
+      "url": "https://www.portafolio.co/negocios/empresas/el-centro-de-entretenimiento-nocturno-theatron-le-apuesta-al-mercado-nocturno-622769",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department travel advisory and country information feeds (Colombia)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: none found for Bogotá or nationally, but no official page confirming its absence was opened",
+      "Total taxi fare from El Dorado to the center in 2026 (only the tariff components were confirmed)",
+      "Airport bus journey time and which route numbers go downtown (route list confirmed, destinations not)",
+      "Which TransMilenio stations accept bank cards now",
+      "TuLlave card price",
+      "Museo del Oro price and free Sunday rule; Museo Nacional and Jardín Botánico prices",
+      "TransMilenio operating hours",
+      "Public-drinking rules and bar closing hours",
+      "coffee shop list",
+      "venue list",
+      "event dates for 2027"
+    ]
+  }
+}

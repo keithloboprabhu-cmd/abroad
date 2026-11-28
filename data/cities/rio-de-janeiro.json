@@ -1,0 +1,602 @@
+{
+  "id": "rio-de-janeiro",
+  "name": "Rio de Janeiro",
+  "country_code": "BR",
+  "region": "Latin America",
+  "lat": -22.9068,
+  "lng": -43.1729,
+  "timezone": "America/Sao_Paulo",
+  "currency": "BRL",
+  "languages": [
+    "Portuguese"
+  ],
+  "tagline": "Mountains, beaches and samba: Copacabana and Ipanema, the Christ statue and Sugarloaf, and the world's biggest Carnival.",
+  "study_abroad": {
+    "hub_level": "moderate",
+    "host_institutions": [
+      "PUC-Rio (Pontifícia Universidade Católica do Rio de Janeiro)",
+      "Universidade Federal do Rio de Janeiro (UFRJ)",
+      "Fundação Getulio Vargas (FGV)",
+      "Universidade do Estado do Rio de Janeiro (UERJ)"
+    ],
+    "note": "Brazil's best-known study-abroad city; PUC-Rio in Gávea hosts most US exchange students. A semester needs a Brazilian student visa, not the tourist e-visa."
+  },
+  "getting_there": {
+    "airports": [
+      {
+        "iata": "GIG",
+        "name": "Galeão / Antônio Carlos Jobim International",
+        "km_to_center": 20
+      },
+      {
+        "iata": "SDU",
+        "name": "Santos Dumont (domestic, downtown)",
+        "km_to_center": 2
+      }
+    ],
+    "main_rail_stations": [],
+    "intercity_bus": "Rodoviária Novo Rio near the port (buses to São Paulo, Paraty, Búzios, Petrópolis and beyond), linked to the center by the VLT tram."
+  },
+  "airport_to_center": [
+    {
+      "from_iata": "GIG",
+      "mode": "bus + metro",
+      "route": "Conexão BRT line 95: Galeão Terminals 1 and 2, Fundão, Bonsucesso, Del Castilho metro (Line 2)",
+      "to": "Del Castilho metro station, then metro to the center or Zona Sul",
+      "minutes": null,
+      "price": null,
+      "currency": "BRL",
+      "notes": "New in November 2026: the first direct BRT link between the airport and a metro station, running daily 4am-11pm, operated by the city's Mobi-Rio. The fare, frequency and any discount on transferring to the metro were not published at launch; the metro costs BRL 7.90. Journey time to Zona Sul is long (over an hour); best by day and with light luggage.",
+      "verification": "verified",
+      "source": "https://diariodotransporte.com.br/2026/11/10/conexao-brt-estreia-duas-linhas-no-rio-de-janeiro-e-cria-ligacao-direta-entre-galeao-ilha-do-governador-e-metro/"
+    },
+    {
+      "from_iata": "GIG",
+      "mode": "express bus + VLT tram",
+      "route": "Expresso Gentileza: Galeão to Terminal Intermodal Gentileza (TIG), then VLT Line 1 to the center and Santos Dumont",
+      "to": "Downtown (Centro); change to the metro for Copacabana and Ipanema",
+      "minutes": 16,
+      "price": 15,
+      "currency": "BRL",
+      "notes": "Non-stop executive bus with luggage racks, seated passengers only, every 20 minutes from 6am to midnight; 16 minutes is the bus leg only. Pay with the city's Jaé card or Riocard. The BRL 15 fare was set when the service opened in February 2024 and may have risen since; the VLT costs extra.",
+      "verification": "knowledge",
+      "source": "https://diariodotransporte.com.br/2024/02/21/prefeitura-do-rio-de-janeiro-define-tarifa-de-r-15-para-servico-de-transporte-entre-o-terminal-intermodal-gentileza-tig-e-o-galeao/amp/"
+    },
+    {
+      "from_iata": "GIG",
+      "mode": "taxi or rideshare",
+      "route": "Prepaid official taxi from the arrivals counters, or Uber / 99 from the app pickup area",
+      "to": "Copacabana, Ipanema or Centro",
+      "minutes": 40,
+      "price": null,
+      "currency": "BRL",
+      "notes": "The safest choice on arrival, especially at night. Use the airport's official taxi counters or an app; refuse anyone offering a ride inside the terminal. Prices depend on traffic and demand; check the fare in the app. The Linha Vermelha expressway passes informal communities, so do not stop or take detours suggested by GPS.",
+      "verification": "knowledge"
+    },
+    {
+      "from_iata": "SDU",
+      "mode": "tram",
+      "route": "VLT Line 1 from the Santos Dumont stop",
+      "to": "Centro (Cinelândia, Carioca for the metro) and TIG",
+      "minutes": 15,
+      "price": null,
+      "currency": "BRL",
+      "notes": "Santos Dumont is on the edge of downtown; the VLT links it to the metro. Rio raised municipal fares (buses, BRT and VLT) on 4 January 2026; the BRL 5 figure is confirmed for buses, and the VLT's fare was not stated separately. An app ride to Copacabana takes about 20-30 minutes outside rush hour.",
+      "verification": "knowledge",
+      "source": "https://www.brasildefato.com.br/2026/01/12/rio-tem-aumento-na-tarifa-dos-transportes-e-no-repasse-as-empresas-de-onibus/"
+    }
+  ],
+  "getting_around": {
+    "walkability": 3,
+    "transit_summary": "MetrôRio's Lines 1 and 4 run along the beaches from Centro through Copacabana and Ipanema to Barra da Tijuca, with Line 2 to the north. The VLT tram covers downtown and the port, and BRT buses serve the west and north. The metro is the safest public transport; for anything else at night, use Uber or 99.",
+    "tickets": [
+      {
+        "name": "MetrôRio single",
+        "price": 7.9,
+        "currency": "BRL",
+        "notes": "Brazil's most expensive metro fare. The state government cancelled a planned rise to BRL 8.20 and froze the fare at BRL 7.90 until the end of December 2026; expect a rise in 2027. Riocard Mais cards and, at the gates, contactless bank cards are accepted (contactless is background knowledge).",
+        "verification": "verified",
+        "source": "https://diariodotransporte.com.br/2026/02/26/governo-do-rj-cancela-aumento-na-tarifa-do-metro-e-mantem-valor-em-r-790-ate-dezembro/"
+      },
+      {
+        "name": "Municipal bus single",
+        "price": 5,
+        "currency": "BRL",
+        "notes": "Up from BRL 4.70 on 4 January 2026; BRT and VLT fares also rose. The State Department advises against municipal buses because of robbery risk, especially at night.",
+        "verification": "verified",
+        "source": "https://www.brasildefato.com.br/2026/01/12/rio-tem-aumento-na-tarifa-dos-transportes-e-no-repasse-as-empresas-de-onibus/"
+      }
+    ],
+    "passes": [
+      "Jaé: the city's new card and app for buses, BRT, VLT and city express services",
+      "Riocard Mais: rechargeable card for the metro and SuperVia trains",
+      "Bilhete Único Carioca discounts on transfers between city services"
+    ],
+    "pay_contactless": true,
+    "apps": [
+      "MetrôRio",
+      "Jaé",
+      "Moovit",
+      "Google Maps",
+      "Uber",
+      "99"
+    ],
+    "rideshare": [
+      "Uber",
+      "99"
+    ],
+    "bikes_scooters": "Bike Itaú (Tembici) bike share docks line the beachfront and Lagoa; the cycle path from Leme to Leblon and around the Lagoa is the classic ride. Motorized scooters are banned on the beachfront promenade.",
+    "night_transport": "The metro runs until about midnight (later on Carnival and New Year's Eve). After that, Uber and 99 are cheap and the safest option; do not walk along the beach or empty streets late at night."
+  },
+  "neighborhoods": [
+    {
+      "name": "Copacabana",
+      "vibe": "Classic beach, big hotels and hostels, busy day and night",
+      "stay_here_if": "You want beach, metro and budget beds"
+    },
+    {
+      "name": "Ipanema and Leblon",
+      "vibe": "Rio's most famous beach, upscale bars and restaurants",
+      "stay_here_if": "You want the best beach and can pay more"
+    },
+    {
+      "name": "Botafogo",
+      "vibe": "Residential, bar-dense and well connected, with Sugarloaf views",
+      "stay_here_if": "You want a local feel, good nightlife and lower prices"
+    },
+    {
+      "name": "Santa Teresa",
+      "vibe": "Hilltop bohemian district of artists' studios and old mansions",
+      "stay_here_if": "You want charm and views (use app rides at night)"
+    },
+    {
+      "name": "Flamengo and Catete",
+      "vibe": "Older, cheaper residential area on the metro between Centro and Botafogo",
+      "stay_here_if": "You are on a long stay or a tight budget"
+    },
+    {
+      "name": "Gávea",
+      "vibe": "Leafy university district around PUC-Rio",
+      "stay_here_if": "You are studying at PUC-Rio"
+    }
+  ],
+  "top_attractions": [
+    {
+      "name": "Christ the Redeemer (Cristo Redentor)",
+      "category": "landmark",
+      "why": "The statue on Corcovado mountain and the most famous view in Brazil",
+      "price_note": "Paid: the Corcovado cog train or official vans from Paineiras include entry. Brazilians and residents pay less than foreigners.",
+      "booking": "recommended",
+      "student_tip": "Book the first morning train on a clear day; clouds often cover the top by midday"
+    },
+    {
+      "name": "Sugarloaf Mountain (Pão de Açúcar)",
+      "category": "viewpoint",
+      "why": "Two cable cars up granite peaks over Guanabara Bay; best at sunset",
+      "price_note": "Paid; Rio state residents pay BRL 89 with proof, and visitors pay more. Open 8:30am-9pm weekdays and 7:30am-9pm at weekends, last boarding 7:30pm.",
+      "booking": "recommended",
+      "student_tip": "Hike the Morro da Urca trail in a group by day and pay only for the upper cable car",
+      "verification": "verified",
+      "source": "https://bondinho.com.br/en/estado-rj"
+    },
+    {
+      "name": "Copacabana and Ipanema beaches",
+      "category": "outdoors",
+      "why": "Rio's living rooms: volleyball, biscoito Globo, caipirinhas and sunset at Arpoador",
+      "price_note": "Free; chairs and umbrellas rented by beach stalls (prices must be displayed)",
+      "booking": "none",
+      "student_tip": "Bring only cash and a cheap phone; never leave things unattended and swim near a lifeguard post"
+    },
+    {
+      "name": "Escadaria Selarón",
+      "category": "landmark",
+      "why": "Tiled staircase between Lapa and Santa Teresa",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Go in the morning before crowds and street vendors"
+    },
+    {
+      "name": "Museu do Amanhã and Praça Mauá",
+      "category": "museum",
+      "why": "Science museum by Santiago Calatrava in the revitalised port, near the Olympic Boulevard murals",
+      "price_note": "Paid; free on set days",
+      "booking": "recommended"
+    },
+    {
+      "name": "Jardim Botânico",
+      "category": "outdoors",
+      "why": "200-year-old botanical garden with royal palms and toucans",
+      "price_note": "Paid; foreigners pay a higher rate",
+      "booking": "none"
+    },
+    {
+      "name": "Pedra do Sal samba",
+      "category": "culture",
+      "why": "Open-air samba on the historic steps of 'Little Africa' on Monday and Friday nights",
+      "price_note": "Free; buy drinks from stalls",
+      "booking": "none",
+      "student_tip": "Go with friends, keep valuables at home and leave by app ride"
+    },
+    {
+      "name": "Maracanã stadium",
+      "category": "sports",
+      "why": "A Flamengo or Fluminense match is one of the great football atmospheres",
+      "price_note": "Match tickets sold online; stadium tours paid",
+      "booking": "required"
+    },
+    {
+      "name": "Parque Lage and Tijuca Forest",
+      "category": "outdoors",
+      "why": "Mansion café under Corcovado and one of the world's largest urban forests",
+      "price_note": "Free",
+      "booking": "none",
+      "student_tip": "Hike only popular trails, in a group, by day; the State Department warns of robberies on isolated trails"
+    },
+    {
+      "name": "Santa Teresa and the bonde tram",
+      "category": "neighborhood",
+      "why": "Cobbled hill neighborhood of studios, bars and the old yellow tram",
+      "price_note": "Free to wander; the tram charges a fare",
+      "booking": "none"
+    }
+  ],
+  "free_and_cheap": [
+    "The beaches and the Leme-to-Leblon promenade",
+    "Sunset clapping at Arpoador",
+    "Pedra do Sal samba on Monday and Friday",
+    "Free Carnival street parties (blocos) in the weeks before Carnival",
+    "Parque Lage and Tijuca Forest",
+    "Ferry to Niterói for the Niemeyer museum view back across the bay"
+  ],
+  "student_discounts": [
+    "Brazilian half-price (meia-entrada) for students needs a Brazilian student ID; ISIC is accepted at the venue's discretion",
+    "Exchange students at PUC-Rio or UFRJ can get a local student card for meia-entrada"
+  ],
+  "hidden_gems": [
+    "Feira de São Cristóvão, the northeastern culture fair",
+    "Real Gabinete Português de Leitura, a breathtaking reading room downtown",
+    "Ilha de Paquetá by ferry",
+    "Mureta da Urca for a cold beer by the bay at sunset",
+    "Confeitaria Colombo, the 1894 belle-époque café"
+  ],
+  "day_trips": [
+    {
+      "name": "Niterói",
+      "minutes": 20,
+      "mode": "ferry from Praça XV",
+      "why": "Niemeyer's flying-saucer museum and the best view of Rio"
+    },
+    {
+      "name": "Petrópolis",
+      "minutes": 90,
+      "mode": "bus from Rodoviária Novo Rio",
+      "why": "The emperors' mountain retreat and Imperial Museum"
+    },
+    {
+      "name": "Ilha Grande",
+      "minutes": 180,
+      "mode": "bus or transfer to Conceição de Jacareí or Angra, then boat",
+      "why": "Car-free island of jungle trails and beaches; better overnight"
+    },
+    {
+      "name": "Búzios",
+      "minutes": 180,
+      "mode": "bus from Rodoviária Novo Rio",
+      "why": "Beach resort town with dozens of coves; better overnight"
+    }
+  ],
+  "weekend_trips_from_here": [
+    "sao-paulo",
+    "buenos-aires",
+    "santiago",
+    "lima",
+    "valparaiso"
+  ],
+  "food_drink": {
+    "must_try": [
+      "Feijoada on Saturday (black-bean and pork stew)",
+      "Pão de queijo and a cafezinho",
+      "Açaí bowl",
+      "Pastel and caldo de cana at a street market",
+      "Biscoito Globo and mate on the beach",
+      "Caipirinha",
+      "Chopp (draft beer) at a botequim"
+    ],
+    "cheap_eats": [
+      "Prato feito (PF) or prato do dia set plates at botequins",
+      "Comida a quilo (pay-by-weight buffets) at lunch",
+      "Pastel at weekly street markets (feiras)",
+      "Juice bars (sucos) on every corner"
+    ],
+    "coffee": [
+      "Confeitaria Colombo (historic café, Centro)",
+      "Specialty coffee bars in Botafogo and Ipanema"
+    ],
+    "markets": [
+      "Feira Hippie de Ipanema (Sundays)",
+      "Feira de São Cristóvão",
+      "CADEG market (Benfica)"
+    ],
+    "typical_prices": {
+      "coffee": 8,
+      "beer": 14,
+      "cheap_meal": 40,
+      "sit_down_meal": 110,
+      "currency": "BRL",
+      "verification": "estimate"
+    }
+  },
+  "nightlife": {
+    "areas": [
+      {
+        "name": "Lapa",
+        "vibe": "Samba clubs and huge Friday street party under the Arches; go in a group"
+      },
+      {
+        "name": "Botafogo",
+        "vibe": "Craft beer and bar streets (Rua Voluntários da Pátria area)"
+      },
+      {
+        "name": "Ipanema and Leblon",
+        "vibe": "Upscale bars and clubs"
+      },
+      {
+        "name": "Pedra do Sal / Praça Mauá",
+        "vibe": "Open-air samba and port bars"
+      }
+    ],
+    "venues": [
+      {
+        "name": "Rio Scenarium",
+        "type": "samba and choro club",
+        "note": "Three-floor antiques-filled samba house on Rua do Lavradio in Lapa; live samba, gafieira and choro, mainly Wednesday to Saturday"
+      },
+      {
+        "name": "Carioca da Gema",
+        "type": "samba bar",
+        "note": "Long-running live samba bar on Avenida Mem de Sá in Lapa; late shows on weekends"
+      }
+    ],
+    "venues_note": "Verify each venue is open before display. Both had programs listed in 2026: Rio Scenarium in April 2026 and Carioca da Gema in June 2026 (Sopa Cultural).",
+    "typical_hours": "Botequins fill from late afternoon; clubs start after 11pm and run to 4-5am; Lapa peaks after midnight on Friday.",
+    "dress_code_note": "Casual is fine almost everywhere; shoes rather than flip-flops for clubs.",
+    "student_nights": "Many bars and clubs give women free or cheaper entry before a set hour and sell 'consumação' cards where you pay at exit: never lose the card and check the total before leaving."
+  },
+  "cannabis": {
+    "status": "illegal; personal possession up to 40 g decriminalised (administrative); sale is a crime",
+    "summary": "See country rules.",
+    "verification": "verified"
+  },
+  "alcohol_rules": {
+    "drinking_age": "18",
+    "public_drinking": "Drinking on the beach and in the street is legal and very common. On the beachfront, sand stalls may not serve drinks in glass bottles; kiosks on the promenade can, under the city's 2025 beach decree.",
+    "verification": "verified",
+    "source": "https://www.legisweb.com.br/legislacao/?id=478775"
+  },
+  "events_by_month": {
+    "Jan": [
+      "Summer high season; Carnival street parties (blocos) begin",
+      "São Sebastião, the city's patron saint (20 January)"
+    ],
+    "Feb": [
+      "Carnival 2027: Special Group samba school parades at the Sambódromo on Sunday 7, Monday 8 and Tuesday 9 February; general stand tickets BRL 250 per night (BRL 125 half price for those eligible), sold on Ticketmaster; hundreds of free street blocos across the city"
+    ],
+    "Jun": [
+      "Festas Juninas (June festivals) with forró and quadrilha dances"
+    ],
+    "Oct": [
+      "Festival do Rio international film festival (usually October)"
+    ],
+    "Dec": [
+      "Réveillon: New Year's Eve fireworks and concerts on Copacabana beach (31 December); wear white"
+    ]
+  },
+  "events_verification": "Carnival 2027 parade nights and stand prices verified (Diário do Rio, September 2026; dates follow from the 2027 calendar, with Ash Wednesday on 10 February 2027); other events knowledge (recurring; confirm yearly dates)",
+  "events_sources": [
+    "https://diariodorio.com/carnaval/2026/09/09/ingressos-para-o-carnaval-2027-na-sapucai-voltam-a-venda-com-precos-a-partir-de-rs-125.html",
+    "https://diariodorio.com/ingresso-sambista-libera-escolha-de-data-na-sapucai-veja-ordem-dos-desfiles/"
+  ],
+  "seasonality": {
+    "best_months": [
+      "Apr",
+      "May",
+      "Sep",
+      "Oct"
+    ],
+    "shoulder": [
+      "Mar",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Nov"
+    ],
+    "avoid_or_caution": [
+      {
+        "month": "Dec-Feb",
+        "why": "Very hot and humid summer with flash-flooding storms; Christmas, New Year and Carnival make it the most expensive and crowded time. Dengue peaks in the rainy months."
+      },
+      {
+        "month": "31 December",
+        "why": "Over two million people on Copacabana for Réveillon: book months ahead and expect pickpockets."
+      }
+    ],
+    "weather_summary": "Tropical: hot, humid summers (December to March) with heavy afternoon storms; warm, drier winters (June to August) still good for the beach."
+  },
+  "costs": {
+    "hostel_bed": [
+      60,
+      150
+    ],
+    "budget_hotel": [
+      200,
+      400
+    ],
+    "mid_hotel": [
+      400,
+      800
+    ],
+    "daily_budget": 300,
+    "currency": "BRL",
+    "verification": "estimate",
+    "tourist_tax": {
+      "summary": "No overnight tourist tax in force in Rio de Janeiro as of this research.",
+      "verification": "knowledge"
+    }
+  },
+  "safety": {
+    "overall": "Brazil is Level 2 (Exercise Increased Caution) in the US advisory, which singles out Rio for drink drugging. Street robbery and phone theft are the everyday risks, including on beaches. The advisory lists favelas as Do Not Travel, even on guided tours, and advises against municipal buses.",
+    "pickpocket_hotspots": [
+      "Copacabana and Ipanema beaches and promenade",
+      "Lapa on Friday and Saturday nights",
+      "Carnival blocos and Réveillon crowds",
+      "Centro around Carioca and Uruguaiana",
+      "Phones held at car windows in traffic and on the street"
+    ],
+    "scams": [
+      "Drinks spiked by new acquaintances in bars or by dates from apps (State Department warning)",
+      "Beach vendors adding unlisted extras; prices must be displayed by law",
+      "Card skimming and swapped cards at payment machines: keep your card in sight",
+      "'Arrastão' group snatch-and-run on crowded beaches: keep only what you can lose",
+      "Help offered with a Pix transfer or ATM; refuse"
+    ],
+    "areas_caution_night": [
+      "Beaches after dark, where the State Department says assaults are common",
+      "Isolated hiking trails near tourist sites, including around Corcovado and Tijuca (State Department)",
+      "Empty streets of Centro and Lapa away from the crowds late at night"
+    ],
+    "emergency": "190 (police), 192 (ambulance), 193 (fire)",
+    "verification": "verified",
+    "sources": [
+      "https://cadataapi.state.gov/api/TravelAdvisories",
+      "https://cadataapi.state.gov/api/CountryTravelInformation"
+    ]
+  },
+  "practical": {
+    "tipping": "See country rules.",
+    "cash_vs_card": "Cards and phone payments almost everywhere, including beach stalls and taxis; carry a little cash for street vendors and markets. Do not carry your main card to the beach or a party.",
+    "tap_water": "Do not drink it; use filtered or bottled water.",
+    "plug": "Type N/C, mostly 127V",
+    "sim_esim": "An eSIM that names Brazil, or a prepaid Claro, Vivo or TIM SIM bought at a carrier store with your passport.",
+    "closures": "Museums often close on Mondays. Carnival week shuts offices and banks from Monday to Ash Wednesday noon; the city's rhythm slows from Christmas to Carnival.",
+    "lgbtq": "Very open in Ipanema (Farme de Amoedo beach area), Copacabana and the center; big Pride parade on Copacabana. Take dating-app precautions seriously.",
+    "accessibility": "Metro stations have lifts; pavements are often broken and steep hills cut off Santa Teresa and the viewpoints. Christ the Redeemer has lifts and escalators to the top."
+  },
+  "etiquette": [
+    "Greet with a cheerful 'bom dia' or 'tudo bem?'; a kiss on the cheek is normal among friends",
+    "Beach etiquette: bring a canga (sarong), not a towel, and do not bring valuables",
+    "Cariocas run late socially; 30 minutes is normal",
+    "Do not photograph people or homes in favelas or near police operations"
+  ],
+  "rules_and_fines_2026": [
+    "Beach decree (in force since 28 May 2025): no speakers, instruments or amplified sound on the beach at any hour; kiosk music only 12pm-10pm; no glass bottles at sand stalls; unlicensed vending and aggressive sales are banned; stalls must display prices",
+    "Motorized scooters and mopeds are banned on the beachfront promenade",
+    "Possessing cannabis is an administrative offence (not a crime) up to 40 g; selling is a crime (see country rules)",
+    "Carry a copy of your passport; police may ask for ID"
+  ],
+  "whats_new_2026": [
+    "Metro fare frozen at BRL 7.90 until the end of December 2026 after the state cancelled a rise to BRL 8.20",
+    "Municipal bus fare rose to BRL 5 on 4 January 2026",
+    "Conexão BRT line 95 links Galeão airport directly to Del Castilho metro station since November 2026",
+    "Carnival 2027 Special Group parades run over three nights (7-9 February 2027)"
+  ],
+  "optimizer": {
+    "min_stay_days": 3,
+    "ideal_stay_days": 5,
+    "trip_tags": [
+      "beach",
+      "nightlife",
+      "samba",
+      "hiking",
+      "views",
+      "carnival"
+    ],
+    "budget_tier": 2,
+    "daytrip_hub": false,
+    "crowd_peaks": [
+      "Jan",
+      "Feb",
+      "Jul",
+      "Dec"
+    ],
+    "notes": "Mid-priced: hostels and botequins are cheap, but Zona Sul hotels and Carnival or New Year's Eve prices soar (book months ahead). Pair with São Paulo or a weekend on Ilha Grande. Penalize midsummer heat and storms; boost Carnival for those who want it."
+  },
+  "sources": [
+    {
+      "label": "Diário do Transporte: Rio metro fare frozen at BRL 7.90 until December 2026",
+      "url": "https://diariodotransporte.com.br/2026/02/26/governo-do-rj-cancela-aumento-na-tarifa-do-metro-e-mantem-valor-em-r-790-ate-dezembro/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Brasil de Fato: Rio bus fare rises to BRL 5 (January 2026)",
+      "url": "https://www.brasildefato.com.br/2026/01/12/rio-tem-aumento-na-tarifa-dos-transportes-e-no-repasse-as-empresas-de-onibus/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Diário do Transporte: Conexão BRT lines 91 and 95 link Galeão to the metro (November 2026)",
+      "url": "https://diariodotransporte.com.br/2026/11/10/conexao-brt-estreia-duas-linhas-no-rio-de-janeiro-e-cria-ligacao-direta-entre-galeao-ilha-do-governador-e-metro/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Diário do Transporte: TIG-Galeão express fare BRL 15 (February 2024)",
+      "url": "https://diariodotransporte.com.br/2024/02/21/prefeitura-do-rio-de-janeiro-define-tarifa-de-r-15-para-servico-de-transporte-entre-o-terminal-intermodal-gentileza-tig-e-o-galeao/amp/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "LegisWeb: Rio beach decree 56.160 of 27 May 2025",
+      "url": "https://www.legisweb.com.br/legislacao/?id=478775",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Bondinho Pão de Açúcar: Rio state resident tickets and hours",
+      "url": "https://bondinho.com.br/en/estado-rj",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Diário do Rio: Carnival 2027 Sambódromo ticket prices",
+      "url": "https://diariodorio.com/carnaval/2026/09/09/ingressos-para-o-carnaval-2027-na-sapucai-voltam-a-venda-com-precos-a-partir-de-rs-125.html",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Diário do Rio: Carnival 2027 parade order by night",
+      "url": "https://diariodorio.com/ingresso-sambista-libera-escolha-de-data-na-sapucai-veja-ordem-dos-desfiles/",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department travel advisory data feed (Brazil Level 2)",
+      "url": "https://cadataapi.state.gov/api/TravelAdvisories",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "US State Department country information feed (Brazil)",
+      "url": "https://cadataapi.state.gov/api/CountryTravelInformation",
+      "accessed": "2026-11-26"
+    },
+    {
+      "label": "Sopa Cultural: Rio Scenarium program (April 2026)",
+      "url": "https://sopacultural.com/rio-scenarium-apresenta-programacao-especial-com-liz-rosa-nando-do-cavaco-e-muito-mais/",
+      "accessed": "2026-11-27"
+    },
+    {
+      "label": "Sopa Cultural: Carioca da Gema festa junina (June 2026)",
+      "url": "https://sopacultural.com/carioca-da-gema-retoma-festa-junina-apos-cinco-anos-com-samba-forro-e-quadrilha-na-lapa/",
+      "accessed": "2026-11-27"
+    }
+  ],
+  "meta": {
+    "last_researched": "2026-11-26",
+    "verify_before_launch": [
+      "Tourist tax: none known for Rio, but no official page confirming its absence was opened",
+      "Fare and frequency of Conexão BRT line 95 (not published at launch) and journey time",
+      "Expresso Gentileza fare in 2026 (BRL 15 dates from February 2024) and VLT fare after the January 2026 rise",
+      "Airport taxi prices from Galeão and Santos Dumont",
+      "Whether MetrôRio gates accept contactless bank cards",
+      "Metro operating hours",
+      "Christ the Redeemer train and van prices for foreigners; Sugarloaf general price; Jardim Botânico and Museu do Amanhã prices",
+      "Carnival 2027 Champions' Parade date and whether foreign students can buy half-price tickets (needs a CPF)",
+      "venue list",
+      "Weekend trips by air (Buenos Aires, Santiago, Lima, Valparaíso via Santiago) are long-haul for a weekend",
+      "coffee shop list",
+      "event dates for 2027 other than Carnival"
+    ]
+  }
+}
