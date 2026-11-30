@@ -50,24 +50,29 @@
     {
       "from_iata": "LGW",
       "mode": "coach",
-      "route": "National Express from either terminal",
-      "to": "Pool Valley coach station (by the pier)",
-      "minutes": 50,
-      "price": null,
+      "route": "National Express or Flixbus from outside either terminal",
+      "to": "Brighton",
+      "minutes": null,
+      "price": 5.9,
       "currency": "GBP",
-      "notes": "Sometimes cheaper than the train when booked ahead, and it drops you at the seafront; slower in traffic.",
-      "verification": "knowledge"
+      "notes": "National Express's lowest advertised one-way fare, with limited availability and a GBP 1.50 booking fee included (fares correct for travel until 24 March 2027). Book online or at the National Express desks in both terminals. Gatwick lists the coach to Brighton as 30 minutes; allow more in traffic.",
+      "verification": "verified",
+      "sources": [
+        "https://www.nationalexpress.com/en/destinations/brighton/gatwick-to-brighton",
+        "https://www.gatwickairport.com/transport-options/coach-bus.html"
+      ]
     },
     {
       "from_iata": "LGW",
       "mode": "taxi",
-      "route": "Pre-booked private hire via the A23",
+      "route": "Airport Cars Gatwick, the airport's official private hire operator, at both terminals",
       "to": "Central Brighton",
-      "minutes": 40,
+      "minutes": 45,
       "price": null,
       "currency": "GBP",
-      "notes": "Many times the train fare and no quicker; only for groups with luggage at hours when you would rather not wait.",
-      "verification": "knowledge"
+      "notes": "Pre-bookings get a fixed rate. Gatwick gives 45 minutes as the average taxi time from Brighton. Other firms also serve the airport but add its drop-off charge to the fare.",
+      "verification": "verified",
+      "source": "https://www.gatwickairport.com/transport-options/taxi.html"
     }
   ],
   "getting_around": {
@@ -175,12 +180,12 @@
     {
       "name": "Brighton Palace Pier",
       "category": "landmark",
-      "why": "Victorian pleasure pier with arcades, fairground rides, doughnuts and deckchairs",
-      "price_note": "A small entry charge for non-residents on busy days since 2024 (GBP 2 from March to September in 2025); free at other times. Rides are paid separately.",
+      "why": "Grade II* listed seaside pier with fairground rides, kiosks and restaurants",
+      "price_note": "GBP 1 per person at peak times from March to October; free at other times, for under-2s, BN-postcode Local Resident Card holders and anyone with a pre-booked ride wristband. Rides are paid separately.",
       "booking": "none",
-      "student_tip": "Walk it at dusk, when it is quieter and lit up; ride wristbands are cheaper online",
-      "verification": "knowledge",
-      "source": "https://www.yahoo.com/news/brighton-pier-boss-warns-city-155141219.html"
+      "student_tip": "Ride wristbands are cheaper booked in advance, and a pre-booked wristband also covers the entry fee",
+      "verification": "verified",
+      "source": "https://www.brightonpier.co.uk/info-support/admission-fee/"
     },
     {
       "name": "The Lanes",
@@ -624,6 +629,26 @@
       "label": "GOV.UK: drug possession penalties",
       "url": "https://www.gov.uk/penalties-drug-possession-dealing",
       "accessed": "2026-11-28"
+    },
+    {
+      "label": "Brighton Palace Pier: admission fee",
+      "url": "https://www.brightonpier.co.uk/info-support/admission-fee/",
+      "accessed": "2026-11-30"
+    },
+    {
+      "label": "National Express: Gatwick to Brighton",
+      "url": "https://www.nationalexpress.com/en/destinations/brighton/gatwick-to-brighton",
+      "accessed": "2026-11-30"
+    },
+    {
+      "label": "London Gatwick: coach and bus",
+      "url": "https://www.gatwickairport.com/transport-options/coach-bus.html",
+      "accessed": "2026-11-30"
+    },
+    {
+      "label": "London Gatwick: taxis and transfers",
+      "url": "https://www.gatwickairport.com/transport-options/taxi.html",
+      "accessed": "2026-11-30"
     }
   ],
   "meta": {

@@ -58,13 +58,14 @@
     {
       "from_iata": "HAM",
       "mode": "taxi",
-      "route": "Metered taxi, Uber or Bolt",
+      "route": "Taxi stands in front of Terminals 1 and 2 on the arrivals level",
       "to": "City center or St. Pauli",
-      "minutes": 25,
+      "minutes": null,
       "price": null,
       "currency": "EUR",
-      "notes": "Roughly EUR 30-40 on the meter. The S-Bahn is as fast in daytime traffic.",
-      "verification": "knowledge"
+      "notes": "Pay in cash or by card. To avoid waiting, the airport suggests reserving with one of its partner firms, such as Hansa-Taxi (+49 40 211 1799), which also agree fixed prices in advance for pre-booked trips.",
+      "verification": "verified",
+      "source": "https://www.hamburg-airport.de/en/arrival-and-departure-to-the-airport-36990"
     }
   ],
   "getting_around": {
@@ -173,11 +174,15 @@
     {
       "name": "Miniatur Wunderland",
       "category": "unique",
-      "why": "The world's largest model railway, with a working miniature airport; far better than it sounds and Germany's most popular paid attraction",
-      "price_note": "Paid, about EUR 22 with a reduced student price; timed tickets sell out, especially on rainy days and weekends",
-      "booking": "required",
-      "student_tip": "Late-evening slots are the quietest",
-      "verification": "knowledge"
+      "why": "The largest model railway in the world",
+      "price_note": "EUR 22 for adults, EUR 19 for students and pupils from 16 with proof, EUR 13 for children under 16. Buy online in advance to avoid long waits.",
+      "booking": "recommended",
+      "student_tip": "Show your student ID at the entrance to get the EUR 19 reduced ticket",
+      "verification": "verified",
+      "sources": [
+        "https://www.miniatur-wunderland.com/visiting/plan-your-visit/admission-fees/",
+        "https://www.miniatur-wunderland.com/"
+      ]
     },
     {
       "name": "Landungsbrücken, harbor ferry 62 and the Old Elbe Tunnel",
@@ -610,6 +615,21 @@
       "label": "Rathausmarkt Christmas market 2026 (hamburg.de)",
       "url": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "Miniatur Wunderland: admission",
+      "url": "https://www.miniatur-wunderland.com/visiting/plan-your-visit/admission-fees/",
+      "accessed": "2026-11-30"
+    },
+    {
+      "label": "Miniatur Wunderland: home",
+      "url": "https://www.miniatur-wunderland.com/",
+      "accessed": "2026-11-30"
+    },
+    {
+      "label": "Hamburg Airport: arrival and departure",
+      "url": "https://www.hamburg-airport.de/en/arrival-and-departure-to-the-airport-36990",
+      "accessed": "2026-11-30"
     }
   ],
   "meta": {
