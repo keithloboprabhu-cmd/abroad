@@ -60,37 +60,41 @@
     {
       "from_iata": "LPL",
       "mode": "bus + train",
-      "route": "Bus 80A or 86A to Liverpool South Parkway, then Merseyrail or a mainline train",
+      "route": "Bus 80A or 86A to Liverpool South Parkway (about 3 miles), then Merseyrail or a mainline train",
       "to": "Liverpool Central / Lime Street",
-      "minutes": 35,
+      "minutes": null,
       "price": null,
       "currency": "GBP",
-      "notes": "Buses to South Parkway run every 7 to 8 minutes by day and cost GBP 2; the train fare is extra. Best if you are heading on to Manchester, Chester or North Wales without going into the centre.",
-      "verification": "knowledge",
-      "source": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-rail"
+      "notes": "Together the two buses run up to every 7-8 minutes (86A about every 10 minutes on weekday daytimes, 80A every 20). Every operator at South Parkway also calls at Lime Street or Central, and it has direct trains to Manchester, Chester, North Wales and beyond. Rail tickets to 'Liverpool Airport Bus' include the bus leg.",
+      "verification": "verified",
+      "sources": [
+        "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-rail",
+        "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-bus"
+      ]
     },
     {
       "from_iata": "LPL",
       "mode": "taxi",
-      "route": "Black cab from the rank outside arrivals",
+      "route": "Black cab from the rank directly outside the terminal exit",
       "to": "City centre",
-      "minutes": 25,
+      "minutes": null,
       "price": null,
       "currency": "GBP",
-      "notes": "Metered, takes cards, seats up to six and is wheelchair accessible, so it is good value split between a group. Pre-booked private hire cars pick up in the car parks.",
-      "verification": "knowledge",
+      "notes": "Cabs meet all arrivals, take cards and cash, seat up to six and are wheelchair accessible, so they suit a group. Pre-booked private hire cars pick up in the car parks.",
+      "verification": "verified",
       "source": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-taxi"
     },
     {
       "from_iata": "MAN",
       "mode": "train",
-      "route": "Direct Northern or TransPennine Express train from Manchester Airport",
+      "route": "Direct or one-change train from Manchester Airport",
       "to": "Liverpool Lime Street",
-      "minutes": 70,
+      "minutes": 66,
       "price": null,
       "currency": "GBP",
-      "notes": "Roughly hourly direct trains, more with a change at Manchester Piccadilly or Oxford Road. Advance tickets are cheaper; a 16-25 Railcard takes a third off.",
-      "verification": "knowledge"
+      "notes": "Fastest journeys take 1 hour 6 minutes; trains run from about 04:39 to 23:31, some with a change. Advance tickets can save up to half, and a Railcard takes a third off.",
+      "verification": "verified",
+      "source": "https://www.tpexpress.co.uk/travelling-with-us/routes/trains-from-manchester-airport-to-liverpool-lime-street"
     }
   ],
   "getting_around": {
@@ -329,7 +333,16 @@
       "why": "Seaside pier, a medieval castle and the edge of Snowdonia"
     }
   ],
-  "weekend_trips_from_here": ["manchester", "york", "eryri-snowdonia", "edinburgh", "glasgow", "london", "dublin", "belfast"],
+  "weekend_trips_from_here": [
+    "manchester",
+    "york",
+    "eryri-snowdonia",
+    "edinburgh",
+    "glasgow",
+    "london",
+    "dublin",
+    "belfast"
+  ],
   "food_drink": {
     "must_try": [
       "Scouse, the beef or lamb stew that gave locals their name, with pickled red cabbage and bread",
@@ -598,19 +611,19 @@
       "accessed": "2026-11-25"
     },
     {
-      "label": "Liverpool John Lennon Airport: by bus",
+      "label": "Liverpool Airport: by bus",
       "url": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-bus",
-      "accessed": "2026-11-25"
+      "accessed": "2026-11-30"
     },
     {
-      "label": "Liverpool John Lennon Airport: by rail",
+      "label": "Liverpool Airport: by rail",
       "url": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-rail",
-      "accessed": "2026-11-25"
+      "accessed": "2026-11-30"
     },
     {
-      "label": "Liverpool John Lennon Airport: by taxi",
+      "label": "Liverpool Airport: by taxi",
       "url": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-taxi",
-      "accessed": "2026-11-25"
+      "accessed": "2026-11-30"
     },
     {
       "label": "Liverpool Express: GBP 2 visitor charge ballot",
@@ -681,6 +694,11 @@
       "label": "ICAEW: government confirms visitor levy powers",
       "url": "https://www.icaew.com/insights/tax-news/2026/sep-2026/government-confirms-new-tourist-levy",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "TransPennine Express: Manchester Airport to Liverpool Lime Street",
+      "url": "https://www.tpexpress.co.uk/travelling-with-us/routes/trains-from-manchester-airport-to-liverpool-lime-street",
+      "accessed": "2026-11-30"
     }
   ],
   "meta": {

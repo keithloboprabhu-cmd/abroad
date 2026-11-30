@@ -45,13 +45,13 @@
     {
       "from_iata": "MAN",
       "mode": "train",
-      "route": "Northern or TransPennine Express from the airport station",
+      "route": "TransPennine Express or Northern from the airport station",
       "to": "Manchester Piccadilly",
       "minutes": 20,
       "price": null,
       "currency": "GBP",
-      "notes": "Fastest: about every 10 minutes, with trains through most of the night. No official fare page could be opened; booking sites showed singles of about GBP 2 to 3.50 in November 2026, so buy on the day in an app and check the price. The station is a 5 to 15 minute covered walk from the terminals.",
-      "verification": "knowledge",
+      "notes": "Every 10 minutes, 7 days a week; the first train to the city leaves at 04:12 and the last at 01:34. Buy on the day online, at the machines or at the rail desk. The station is between Terminals 2 and 3, a 5-15 minute walk.",
+      "verification": "verified",
       "source": "https://www.manchesterairport.co.uk/getting-to-and-from/by-train/"
     },
     {
@@ -87,24 +87,26 @@
     {
       "from_iata": "MAN",
       "mode": "taxi",
-      "route": "Black cab from the rank or pre-booked Uber/Bolt",
+      "route": "Black cab from the ranks outside both terminals and at The Station, or Uber",
       "to": "City centre",
-      "minutes": 25,
+      "minutes": null,
       "price": null,
       "currency": "GBP",
-      "notes": "Black cabs run on the meter; app cars pick up from marked zones in the car parks. Ignore anyone offering a ride inside the terminal.",
-      "verification": "knowledge"
+      "notes": "No booking needed; black cabs are all wheelchair accessible, take five or more passengers and accept cards with no fee. Fares within the Manchester licensed area are set and shown on the meter. Uber and other private hire cars pick up at the Express Pick Up areas at T2 and T3.",
+      "verification": "verified",
+      "source": "https://www.manchesterairport.co.uk/getting-to-and-from/by-taxi/"
     },
     {
       "from_iata": "LPL",
       "mode": "bus + train",
-      "route": "Bus to Liverpool South Parkway, then a train towards Manchester Oxford Road",
+      "route": "Bus 80A or 86A to Liverpool South Parkway, then a Northern or TransPennine Express train to Manchester",
       "to": "Manchester Oxford Road / Piccadilly",
-      "minutes": 80,
+      "minutes": null,
       "price": null,
       "currency": "GBP",
-      "notes": "Only worth it for a much cheaper flight. Check the last train before booking a late arrival.",
-      "verification": "knowledge"
+      "notes": "Only worth it for a much cheaper flight. The buses run up to every 7-8 minutes between them; rail tickets to 'Liverpool Airport Bus' include the bus leg.",
+      "verification": "verified",
+      "source": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-rail"
     }
   ],
   "getting_around": {
@@ -346,7 +348,17 @@
       "why": "England's biggest lake and easy fell walks (better as a weekend)"
     }
   ],
-  "weekend_trips_from_here": ["liverpool", "york", "lake-district", "edinburgh", "glasgow", "london", "dublin", "belfast", "amsterdam"],
+  "weekend_trips_from_here": [
+    "liverpool",
+    "york",
+    "lake-district",
+    "edinburgh",
+    "glasgow",
+    "london",
+    "dublin",
+    "belfast",
+    "amsterdam"
+  ],
   "food_drink": {
     "must_try": [
       "Curry on the Curry Mile in Rusholme",
@@ -629,7 +641,7 @@
     {
       "label": "Manchester Airport: by train",
       "url": "https://www.manchesterairport.co.uk/getting-to-and-from/by-train/",
-      "accessed": "2026-11-25"
+      "accessed": "2026-11-30"
     },
     {
       "label": "Manchester Airport: by bus",
@@ -710,6 +722,16 @@
       "label": "GOV.UK: overnight visitor levy for mayors",
       "url": "https://www.gov.uk/government/news/levy-on-overnight-trips-will-help-mayors-invest-in-local-growth",
       "accessed": "2026-11-25"
+    },
+    {
+      "label": "Manchester Airport: by taxi",
+      "url": "https://www.manchesterairport.co.uk/getting-to-and-from/by-taxi/",
+      "accessed": "2026-11-30"
+    },
+    {
+      "label": "Liverpool Airport: by rail",
+      "url": "https://www.liverpoolairport.com/prepare/getting-to-and-from/by-rail",
+      "accessed": "2026-11-30"
     }
   ],
   "meta": {
