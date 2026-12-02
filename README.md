@@ -8,8 +8,9 @@ A study-abroad planner built around an interactive globe: schedule, free
 weekends, trips, budget and friends in one place. Installable on a phone, and
 it works with no signal.
 
-**Live demo:** not deployed yet. Run it locally (below) and press "Try the
-demo" for a seeded Spring in London semester, no sign-up needed.
+**Live demo:** [dukeabroad.vercel.app](https://dukeabroad.vercel.app/onboarding).
+Press "Try the demo" for a seeded Spring in London semester, no sign-up
+needed. Every push to `main` redeploys it on Vercel.
 
 ## Status
 
