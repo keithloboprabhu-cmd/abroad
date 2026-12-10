@@ -460,8 +460,8 @@
     "The 2027 Woordfees is set for 2-10 October 2027"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "wine",
       "university-town",

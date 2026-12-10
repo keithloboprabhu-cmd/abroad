@@ -35,7 +35,7 @@ export function classifyWindow(w: Range, events: DatedEvent[] = []): WindowType 
   return days >= 3 ? "long-weekend" : "weekend";
 }
 
-/** Exams and excursions that fall inside a window. A break is never a conflict. */
+/** Exams that fall inside a window. A break is never a conflict. */
 export function findConflicts(w: Range, events: DatedEvent[]): DatedEvent[] {
   return events.filter((e) => e.kind !== "break" && rangesOverlap(w.start, w.end, e.start, e.end));
 }
@@ -110,7 +110,7 @@ export interface Suggestion extends Range {
 /**
  * Finds free windows from the class schedule.
  *
- * A day is busy if a class meets on that weekday or an exam or excursion
+ * A day is busy if a class meets on that weekday or an exam
  * covers it. Days inside a break are always free. For each weekend we start
  * from Saturday and Sunday and grow outward through free days (Friday first,
  * then Monday, then Thursday, then Tuesday) up to five days.
@@ -137,6 +137,8 @@ export function suggestWindows(
     if (d < semester.start || d > semester.end) return false;
     if (blockedDays.has(d)) return false;
     if (breakDays.has(d)) return true;
+    // With no timetable yet, only the weekend itself is known to be free.
+    if (classes.length === 0) return weekday(d) >= 5;
     return !classDays.has(weekday(d));
   };
 

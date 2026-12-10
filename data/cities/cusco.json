@@ -490,8 +490,8 @@
     "Chinchero's new international airport was about 40% built in January 2026; opening is now expected in late 2027 or early 2028"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "history",
       "hiking",

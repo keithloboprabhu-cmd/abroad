@@ -604,8 +604,8 @@
     "The UK government confirmed in September 2026 that mayors in England will get powers to add an overnight visitor levy; Greater Manchester has backed the idea, but no rate or start date is set"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "music",
       "football",

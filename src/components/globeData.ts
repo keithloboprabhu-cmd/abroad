@@ -4,7 +4,7 @@ import { frameFor, labelSideFor } from "@/globe/geo";
 import type { GlobeLabel, Overview } from "@/globe/GlobeCanvas";
 import type { PinSpec } from "@/globe/Pins";
 import { distanceKm } from "@/lib/draftPlan";
-import type { City, Trip, WishlistItem } from "@/lib/model";
+import { tripCityIds, type City, type Trip, type WishlistItem } from "@/lib/model";
 import { STATUS_LABEL } from "./StatusGlyph";
 
 /** How far "the neighborhood" reaches when framing the globe around home. */
@@ -62,25 +62,31 @@ export function buildGlobe({
   const rankOf = new Map(wishlist.map((w) => [w.cityId, w.rank]));
 
   for (const t of trips) {
-    const c = CITIES[t.cityId];
-    if (!c || !home) continue;
+    if (!home) continue;
     const selected = t.windowId === selectedWindowId;
-    arcs.push({ id: `${t.windowId}-${t.cityId}`, from: home, to: c, status: t.status, selected });
-    if (seen.has(c.id)) continue;
-    seen.add(c.id);
-    pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "city", sticker: t.status === "done", selected });
-    labels.push({
-      id: c.id,
-      name: c.name,
-      lat: c.lat,
-      lon: c.lon,
-      kind: "city",
-      side: labelSideFor(anchor, c),
-      selected,
-      sticker: t.status === "done",
-      statusLabel: STATUS_LABEL[t.status],
-      rank: showRanks ? rankOf.get(c.id) : undefined,
-    });
+    // Home to the main city, then on to each nearby city on the same weekend.
+    let from = home;
+    for (const id of tripCityIds(t)) {
+      const c = CITIES[id];
+      if (!c) continue;
+      arcs.push({ id: `${t.windowId}-${c.id}`, from, to: c, status: t.status, selected });
+      from = c;
+      if (seen.has(c.id)) continue;
+      seen.add(c.id);
+      // Pins take the trip's color, the same as its line and its row on the board.
+      pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "city", sticker: false, status: t.status, selected });
+      labels.push({
+        id: c.id,
+        name: c.name,
+        lat: c.lat,
+        lon: c.lon,
+        kind: "city",
+        side: labelSideFor(anchor, c),
+        selected,
+        statusLabel: STATUS_LABEL[t.status],
+        rank: showRanks ? rankOf.get(c.id) : undefined,
+      });
+    }
   }
 
   for (const w of [...wishlist].sort((a, b) => a.rank - b.rank)) {
@@ -139,7 +145,7 @@ export function buildGlobe({
       let label = labels.find((l) => l.id === c.id);
       if (!label) {
         seen.add(c.id);
-        pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "candidate", sticker: false, selected: false });
+        pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "candidate", sticker: false, selected: false, friend: true });
         label = { id: c.id, name: c.name, lat: c.lat, lon: c.lon, kind: "candidate", side: labelSideFor(anchor, c), selected: false };
         labels.push(label);
       }
@@ -151,7 +157,7 @@ export function buildGlobe({
   if (showDots && !showCandidates) {
     for (const c of CITY_LIST) {
       if (seen.has(c.id)) continue;
-      pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "candidate", sticker: false, selected: false });
+      pins.push({ id: c.id, lat: c.lat, lon: c.lon, accent: c.accent, kind: "candidate", sticker: false, selected: false, quiet: true });
     }
   }
 

@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { WishlistItem } from "./model";
 import { rankValue } from "./optimizer/score";
 import { currentBench, type PlanState } from "./plan";
-import { addWish, inTier, moveWithinTier, orderWishlist, removeWish, reorderTier, setTier } from "./wishlist";
+import { addWish, inTier, moveWithinTier, orderWishlist, placeWish, removeWish, reorderTier, setTier } from "./wishlist";
 
 const ids = (list: WishlistItem[]) => list.map((w) => `${w.rank}:${w.cityId}:${w.tier}`);
 
@@ -47,6 +47,18 @@ describe("wishlist tiers", () => {
     expect(more[0].cityId).toBe("paris");
   });
 
+  it("drops a city at any spot in any tier", () => {
+    const more = addWish(addWish(list, "lisbon", "want"), "porto", "must");
+    // Want to the top of Must.
+    expect(ids(placeWish(more, "lisbon", "must", 0))).toEqual(["1:lisbon:must", "2:paris:must", "3:porto:must", "4:rome:want", "5:oslo:maybe"]);
+    // Must to the middle of Want, then Maybe into an empty spot at the end of Want.
+    expect(ids(placeWish(more, "paris", "want", 1))).toEqual(["1:porto:must", "2:rome:want", "3:paris:want", "4:lisbon:want", "5:oslo:maybe"]);
+    expect(ids(placeWish(more, "oslo", "want", 99))).toEqual(["1:paris:must", "2:porto:must", "3:rome:want", "4:lisbon:want", "5:oslo:want"]);
+    // Within a tier: down one.
+    expect(ids(placeWish(more, "paris", "must", 1)).slice(0, 2)).toEqual(["1:porto:must", "2:paris:must"]);
+    expect(placeWish(more, "nowhere", "must", 0)).toBe(more);
+  });
+
   it("renumbers after a removal", () => {
     expect(ids(removeWish(list, "rome"))).toEqual(["1:paris:must", "2:oslo:maybe"]);
   });
@@ -82,7 +94,7 @@ describe("currentBench", () => {
       { id: "w1", start: "2027-02-05", end: "2027-02-07", type: "weekend", source: "user" },
       { id: "w2", start: "2027-03-05", end: "2027-03-07", type: "weekend", source: "user" },
     ],
-    wishlist: addWish(addWish(addWish([], "paris", "must"), "rome", "must"), "bruges", "want"),
+    wishlist: addWish(addWish(addWish([], "paris", "must"), "tokyo", "must"), "bruges", "want"),
     trips: [{ id: "w1:paris", windowId: "w1", cityId: "paris", status: "idea" }],
     skipped: [],
     weights: { price: 60, weather: 40 },
@@ -94,13 +106,14 @@ describe("currentBench", () => {
 
   it("lists wishlist cities with no trip, with the reason for each", () => {
     expect(currentBench(state())).toEqual([
-      { cityId: "rome", reason: "too-short", needs: 4 },
+      // Tokyo is long-haul from London: 2 days there and 2 of travel.
+      { cityId: "tokyo", reason: "too-short", needs: 4 },
       { cityId: "bruges", reason: "can-fit" },
     ]);
   });
 
   it("says so when every window is taken", () => {
     const trips = [...state().trips, { id: "w2:bruges", windowId: "w2", cityId: "bruges", status: "idea" as const }];
-    expect(currentBench(state({ trips }))).toEqual([{ cityId: "rome", reason: "no-windows" }]);
+    expect(currentBench(state({ trips }))).toEqual([{ cityId: "tokyo", reason: "no-windows" }]);
   });
 });

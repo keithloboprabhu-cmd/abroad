@@ -512,8 +512,8 @@
     "The mayor asked the new regional tourism chief for a tourist tax in August-September 2026; the regional government said no"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "architecture",
       "food",

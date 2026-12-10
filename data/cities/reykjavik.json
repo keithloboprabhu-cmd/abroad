@@ -472,8 +472,8 @@
     "A district court ruled on 8 April 2026 that private online alcohol sales break the state monopoly"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "nature",
       "hot-springs",

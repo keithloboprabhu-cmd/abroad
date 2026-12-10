@@ -492,8 +492,8 @@
     "Winter bus fare of EUR 2.00 applies from 18 October 2026 to 12 June 2027"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "history",
       "beaches",

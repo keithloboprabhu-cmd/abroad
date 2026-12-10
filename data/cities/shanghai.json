@@ -500,8 +500,8 @@
     "WeChat Pay waives its 3% fee on foreign-card payments under CNY 200"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 2,
+    "ideal_stay_days": 2,
     "trip_tags": [
       "city",
       "food",

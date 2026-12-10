@@ -59,7 +59,7 @@
   background: var(--line);
 }
 
-/* A free window. Hollow = still open, solid = a city is planned there. */
+/* A free window. Hollow = still open; filled in the trip's color once a city is there. */
 .scrub-window {
   position: absolute;
   top: 14px;
@@ -74,6 +74,22 @@
 .scrub-window[data-filled] {
   border-color: var(--sunflower);
   background: var(--sunflower);
+}
+
+/* Same colors as the globe and the board: grey idea, blue planned, red booked, gold done. */
+.scrub-window[data-status="idea"] {
+  border-color: var(--ink-soft);
+  background: color-mix(in srgb, var(--ink-soft) 35%, var(--raised));
+}
+
+.scrub-window[data-status="planned"] {
+  border-color: var(--airmail-blue);
+  background: var(--airmail-blue);
+}
+
+.scrub-window[data-status="booked"] {
+  border-color: var(--airmail-red);
+  background: var(--airmail-red);
 }
 
 .scrub-window[data-current] {

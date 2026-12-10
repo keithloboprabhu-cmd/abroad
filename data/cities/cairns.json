@@ -450,8 +450,8 @@
     "Queensland government advice for the 2026-27 season: marine stingers are present year-round, with the highest risk November to May; pour vinegar on stings and call 000"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "reef",
       "snorkeling",

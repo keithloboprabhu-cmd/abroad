@@ -1,6 +1,6 @@
 /* Departure board: the optimizer's plan as a split-flap display. */
 
-.board {
+.departures {
   --gap: 7px;
   --glyph: 24px;
   /* 26 cells per row, sized to fill the board. */
@@ -15,7 +15,7 @@
   transition: background-color var(--dur-slow) var(--ease-out);
 }
 
-.board-head {
+.dep-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -23,7 +23,7 @@
   margin-bottom: 10px;
 }
 
-.board-title {
+.dep-title {
   margin: 0;
   font-size: var(--fs-base);
   white-space: nowrap;
@@ -33,23 +33,23 @@
 }
 
 @container (min-width: 380px) {
-  .board-title {
+  .dep-title {
     font-size: var(--fs-md);
   }
 }
 
-.board-from {
+.dep-from {
   color: var(--board-soft);
   font-weight: var(--fw-regular);
 }
 
-.board-tools {
+.dep-tools {
   display: flex;
   gap: 8px;
   margin-bottom: 12px;
 }
 
-.board-btn {
+.dep-btn {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -70,27 +70,27 @@
 }
 
 /* Re-plan is the board's main action. */
-.board-btn-main {
+.dep-btn-main {
   border-color: var(--flap-text);
   background: var(--flap-text);
   color: var(--board);
 }
 
-.board-btn:active {
+.dep-btn:active {
   scale: 0.95;
 }
 
-.board-btn[aria-expanded="true"] {
+.dep-btn[aria-expanded="true"] {
   background: var(--flap);
 }
 
-.board-btn:focus-visible,
-.board-row:focus-visible {
+.dep-btn:focus-visible,
+.dep-row:focus-visible {
   outline: 3px solid var(--sunflower);
   outline-offset: 2px;
 }
 
-.board-tune {
+.dep-tune {
   display: grid;
   gap: 8px;
   margin-bottom: 12px;
@@ -100,7 +100,7 @@
   font-size: var(--fs-xs);
 }
 
-.board-tune label {
+.dep-tune label {
   display: grid;
   grid-template-columns: 64px 1fr 30px;
   align-items: center;
@@ -108,35 +108,35 @@
   font-weight: var(--fw-strong);
 }
 
-.board-tune output {
+.dep-tune output {
   text-align: right;
 }
 
-.board-tune p {
+.dep-tune p {
   margin: 0;
   color: var(--board-soft);
   line-height: 1.3;
 }
 
-.board-tune input[type="range"] {
+.dep-tune input[type="range"] {
   width: 100%;
   height: 28px;
   accent-color: var(--sunflower);
 }
 
-.board-tune input[type="range"]:focus-visible {
+.dep-tune input[type="range"]:focus-visible {
   outline: 3px solid var(--sunflower);
   outline-offset: 2px;
 }
 
-.board-cols,
-.board-row {
+.dep-cols,
+.dep-row {
   display: flex;
   align-items: center;
   gap: var(--gap);
 }
 
-.board-cols {
+.dep-cols {
   margin-bottom: 5px;
   color: var(--board-soft);
   font-size: var(--fs-xs);
@@ -144,23 +144,23 @@
   line-height: 1;
 }
 
-.board-cols > span {
+.dep-cols > span {
   width: calc(var(--cells) * var(--cell));
   flex: none;
 }
 
-.board-cols > .board-col-glyph {
+.dep-cols > .dep-col-glyph {
   width: var(--glyph);
 }
 
-.board-rows,
-.board-legend {
+.dep-rows,
+.dep-legend {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.board-rows {
+.dep-rows {
   display: grid;
   gap: 5px;
   max-height: min(40dvh, 430px);
@@ -171,7 +171,7 @@
   overscroll-behavior: contain;
 }
 
-.board-lock {
+.dep-lock {
   display: grid;
   place-items: center;
   flex: none;
@@ -183,11 +183,11 @@
   flex: none;
 }
 
-.board-legend .lock-mark {
+.dep-legend .lock-mark {
   color: var(--sunflower);
 }
 
-.board-row {
+.dep-row {
   position: relative;
   width: 100%;
   padding: 0;
@@ -200,7 +200,7 @@
 }
 
 /* Selected row: a sunflower tab on the left edge, plus the pressed state. */
-.board-row::before {
+.dep-row::before {
   content: "";
   position: absolute;
   left: -9px;
@@ -213,11 +213,11 @@
   transition: scale var(--dur-base) var(--ease-bounce);
 }
 
-.board-row[aria-pressed="true"]::before {
+.dep-row[aria-pressed="true"]::before {
   scale: 1 1;
 }
 
-.board-row[aria-pressed="true"] .flap-half {
+.dep-row[aria-pressed="true"] .flap-half {
   background: color-mix(in srgb, var(--flap) 82%, var(--flap-text));
 }
 
@@ -228,13 +228,13 @@
 }
 
 /* Ideas are not real yet, so their rows sit back. */
-.board-row[data-status="idea"] .flap,
-.board-row[data-status="open"] .flap {
+.dep-row[data-status="idea"] .flap,
+.dep-row[data-status="open"] .flap {
   color: var(--board-soft);
 }
 
-.board-row[data-status="idea"][aria-pressed="true"] .flap,
-.board-row[data-status="open"][aria-pressed="true"] .flap {
+.dep-row[data-status="idea"][aria-pressed="true"] .flap,
+.dep-row[data-status="open"][aria-pressed="true"] .flap {
   color: var(--flap-text);
 }
 
@@ -339,14 +339,14 @@
 
 /* ---- Footer ---- */
 
-.board-foot {
+.dep-foot {
   margin-top: 12px;
   color: var(--board-soft);
   font-size: var(--fs-xs);
   line-height: 1.3;
 }
 
-.board-legend {
+.dep-legend {
   display: flex;
   flex-wrap: wrap;
   gap: 4px 14px;
@@ -357,7 +357,7 @@
   line-height: 1.3;
 }
 
-.board-legend li {
+.dep-legend li {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -365,12 +365,12 @@
   font-weight: var(--fw-regular);
 }
 
-.board-legend .status-glyph {
+.dep-legend .status-glyph {
   width: 20px;
   height: 10px;
 }
 
-.board-note {
+.dep-note {
   margin: 0;
 }
 
@@ -382,8 +382,8 @@
     transform: none;
     animation: flap-fade var(--dur-base) linear;
   }
-  .board-row::before,
-  .board-btn {
+  .dep-row::before,
+  .dep-btn {
     transition: none;
   }
 }
@@ -396,7 +396,7 @@
 
 /* ---- Folding on phones ---- */
 
-.board-toggle {
+.dep-toggle {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -412,28 +412,28 @@
   cursor: pointer;
 }
 
-.board-toggle svg {
+.dep-toggle svg {
   transition: rotate var(--dur-base) var(--ease-bounce);
 }
 
-.board[data-open="true"] .board-toggle svg {
+.departures[data-open="true"] .dep-toggle svg {
   rotate: 180deg;
 }
 
-.board-toggle:focus-visible {
+.dep-toggle:focus-visible {
   outline: 3px solid var(--sunflower);
   outline-offset: 2px;
 }
 
-.board[data-open="false"] .board-body {
+.departures[data-open="false"] .dep-body {
   display: none;
 }
 
-.board[data-open="false"] .board-head {
+.departures[data-open="false"] .dep-head {
   margin-bottom: 0;
 }
 
-.board-empty {
+.dep-empty {
   margin: 4px 0 0;
   color: var(--board-soft);
   font-size: var(--fs-sm);
@@ -441,21 +441,50 @@
 }
 
 @media (min-width: 900px) {
-  .board-toggle {
+  .dep-toggle {
     display: none;
   }
 
-  .board[data-open="false"] .board-body {
+  .departures[data-open="false"] .dep-body {
     display: block;
   }
 
-  .board[data-open="false"] .board-head {
+  .departures[data-open="false"] .dep-head {
     margin-bottom: 10px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .board-toggle svg {
+  .dep-toggle svg {
     transition: none;
   }
+}
+
+/* Dragging a trip to another weekend. */
+.dep-row[data-draggable] {
+  cursor: grab;
+  -webkit-touch-callout: none;
+  user-select: none;
+}
+
+.dep-rows[data-dragging] .dep-row {
+  cursor: grabbing;
+}
+
+.dep-row[data-lifted] {
+  opacity: 0.45;
+}
+
+.dep-row[data-drop] {
+  outline: 2px dashed var(--sunflower);
+  outline-offset: 2px;
+}
+
+/* A fare well under the route's usual price shows in green; the row's label says "a good deal" too. */
+.dep-fare {
+  display: contents;
+}
+
+.dep-fare[data-deal] .flap-half span {
+  color: var(--mint);
 }

@@ -517,8 +517,8 @@
     "Norway's municipal visitor levy law took effect on 1 July 2026; Oslo has not adopted an overnight levy"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "architecture",
       "museums",

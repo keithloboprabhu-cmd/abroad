@@ -575,8 +575,8 @@
     "The UK government confirmed in September 2026 that mayors in England will get powers to add an overnight visitor levy; the Liverpool City Region mayor backs one, but no rate or start date is set"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 2,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "music",
       "beatles",

@@ -505,8 +505,8 @@
     "Bali stepped up levy checks and a crackdown on unlicensed tourist accommodation in 2026 (knowledge)"
   ],
   "optimizer": {
-    "min_stay_days": 4,
-    "ideal_stay_days": 7,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "beach",
       "surf",

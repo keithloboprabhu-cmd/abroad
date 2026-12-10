@@ -545,8 +545,8 @@
     "From 1 September 2026 Lignes d'Azur is free for Métropole residents over 65 (visitors still pay)"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "beach",
       "coast",

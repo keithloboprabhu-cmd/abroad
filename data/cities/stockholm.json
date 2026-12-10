@@ -519,7 +519,7 @@
   ],
   "optimizer": {
     "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "ideal_stay_days": 2,
     "trip_tags": [
       "museums",
       "islands",

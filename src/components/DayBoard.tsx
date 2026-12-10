@@ -220,7 +220,7 @@ export function DayBoard({
 
   return (
     <div className="board-wrap">
-      <div className="board" ref={board} role="list" aria-label={label} data-dragging={drag ? "true" : undefined}>
+      <div className="day-board" ref={board} role="list" aria-label={label} data-dragging={drag ? "true" : undefined}>
         {columns.map((col) => {
           const visible = col.cards.filter((c) => c.id !== drag?.id);
           const dropAt = drag && target?.slot === col.slot ? Math.min(target.index, visible.length) : -1;

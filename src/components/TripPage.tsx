@@ -4,19 +4,22 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useReducedMotion } from "motion/react";
-import { CITIES, CITY_LIST } from "@/data/cities";
+import { CITIES, CITY_LIST, tripTitle } from "@/data/cities";
 import { formatRange } from "@/lib/dates";
-import { isFar } from "@/lib/draftPlan";
+import { minDaysFor } from "@/lib/draftPlan";
+import type { Deal } from "@/lib/fares";
 import { friendsIn } from "@/lib/friends";
 import type { City, TravelWindow, Trip, TripStatus } from "@/lib/model";
 import { fitScore } from "@/lib/optimizer/score";
 import type { PlanContext } from "@/lib/plan";
 import { useSemester } from "@/lib/store";
+import { nextStep } from "@/lib/nextStep";
 import { useTheme } from "@/lib/theme";
 import { windowDays } from "@/lib/windows";
 import { CitySticker } from "./CitySticker";
 import { Globe } from "./Globe";
-import { TripBooking } from "./TripBooking";
+import { CostPanel, FlightStep, StayStep } from "./TripBooking";
+import { TripTips } from "./CityGuidePage";
 import { TripPlanner, type PlanStep } from "./TripPlanner";
 import { buildGlobe } from "./globeData";
 import { STATUS_LABEL } from "./StatusGlyph";
@@ -29,6 +32,7 @@ import "./ui.css";
 import "./onboarding.css";
 import "./schedule.css";
 import "./trip.css";
+import { tripCityIds } from "@/lib/model";
 
 const LINKS = navFrom("/trip");
 const STATUSES: TripStatus[] = ["idea", "planned", "booked", "done"];
@@ -37,7 +41,7 @@ const NO_INSETS = { top: 0, right: 0, bottom: 0, left: 0 };
 const fetchedLabel = (iso: string) => new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(iso));
 
 /** The trip as a boarding pass. When the trip is done the stub tears off and shows the city's sticker. */
-function Ticket({ home, city, w, trip, fare, fetched }: { home: City; city: City; w: TravelWindow; trip: Trip; fare: number | null; fetched: string | null }) {
+function Ticket({ home, city, w, trip, deal }: { home: City; city: City; w: TravelWindow; trip: Trip; deal: Deal | null }) {
   const done = trip.status === "done";
 
   return (
@@ -78,8 +82,9 @@ function Ticket({ home, city, w, trip, fare, fetched }: { home: City; city: City
           <CitySticker city={city} size={240} />
         ) : (
           <>
-            <div className="ticket-fare mono">{fare !== null ? `€${fare}` : "No fare"}</div>
-            <div className="ticket-seen">{fetched ? `Seen recently, fetched ${fetched}` : "Not in the fare cache yet"}</div>
+            <div className="ticket-fare mono">{deal ? `€${deal.quote.price}` : "No fare"}</div>
+            {deal?.good && <div className="deal-tag">Good deal</div>}
+            <div className="ticket-seen">{deal ? `Round trip, seen ${fetchedLabel(deal.quote.fetchedAt)}` : "No fare seen for these dates yet"}</div>
           </>
         )}
       </div>
@@ -95,7 +100,7 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
   const trips = useSemester((s) => s.trips);
   const days = windowDays(w);
   // Cities already planned, booked or done in another window keep that window.
-  const taken = useMemo(() => new Set(trips.filter((t) => t.status !== "idea" && t.windowId !== w.id).map((t) => t.cityId)), [trips, w.id]);
+  const taken = useMemo(() => new Set(trips.filter((t) => t.status !== "idea" && t.windowId !== w.id).flatMap(tripCityIds)), [trips, w.id]);
 
   const options = useMemo(() => {
     const rank = new Map(wishlist.map((x) => [x.cityId, x.rank]));
@@ -103,8 +108,9 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
       .map((c) => ({
         city: c,
         fare: ctx.fareFor(c, w),
+        deal: Boolean(ctx.dealFor(c, w)?.good),
         high: ctx.highFor(c, w),
-        fits: fitScore(days, isFar(ctx.home, c), c.minStay) !== null,
+        fits: fitScore(days, minDaysFor(ctx.home, c)) !== null,
         rank: rank.get(c.id) ?? null,
         taken: taken.has(c.id),
       }))
@@ -169,7 +175,10 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
                 </div>
                 <div className="row-sub">{o.taken ? "Already on your plan" : o.fits ? `${o.city.country}, high of ${o.high}°C` : `Too far for ${days} days`}</div>
               </div>
-              <span className="mono row-price">{o.fare !== null ? `€${o.fare}` : "No fare"}</span>
+              <span className="row-price">
+                {o.deal && <span className="deal-tag">Deal</span>}
+                <span className="mono">{o.fare !== null ? `€${o.fare}` : "No fare"}</span>
+              </span>
             </button>
           </li>
         ))}
@@ -183,30 +192,38 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
   );
 }
 
-type Step = "book" | PlanStep;
+/** Planning a trip, in order. Tips wait until the end, once the trip is real. */
+type Step = "flight" | "stay" | PlanStep | "go";
 const STEPS: { id: Step; label: string }[] = [
-  { id: "book", label: "Flights and stay" },
-  { id: "pick", label: "Pick places" },
-  { id: "days", label: "Build the days" },
+  { id: "flight", label: "Flight" },
+  { id: "stay", label: "Place to stay" },
+  { id: "pick", label: "What to see" },
+  { id: "days", label: "Itinerary" },
+  { id: "go", label: "Before you go" },
 ];
 const isStep = (v: string | null): v is Step => STEPS.some((s) => s.id === v);
+// Links from before the flight and stay were separate steps.
+const readStep = (v: string | null): Step | null => (v === "book" ? "flight" : isStep(v) ? v : null);
 
 /** Where a trip starts when you open it: the first step that still needs you. */
 function firstStep(trip: Trip): Step {
   if ((trip.stops?.length ?? 0) > 0) return "days";
   if ((trip.picks?.length ?? 0) > 0) return "pick";
-  return trip.flight || trip.stay ? "pick" : "book";
+  if (trip.flight && trip.stay) return "pick";
+  return trip.flight ? "stay" : "flight";
 }
 
 function Steps({ step, trip, days, onStep }: { step: Step; trip: Trip; days: number; onStep: (s: Step) => void }) {
   const picked = new Set([...(trip.picks ?? []), ...(trip.stops ?? []).map((s) => s.placeId)]).size;
   const placed = trip.stops?.length ?? 0;
   const status: Record<Step, string> = {
-    book: trip.flight && trip.stay ? "Both saved" : trip.flight ? "Flight saved" : trip.stay ? "Stay saved" : "Not saved yet",
+    flight: trip.flight ? "Saved" : "Not yet",
+    stay: trip.stay ? "Saved" : trip.lodgingId ? "Area picked" : "Not yet",
     pick: picked ? `${picked} picked` : "Nothing yet",
-    days: placed ? `${placed} on ${days} days` : "Not started",
+    days: placed ? `${placed} stops, ${days} days` : "Not started",
+    go: "Tips and your pass",
   };
-  const done: Record<Step, boolean> = { book: Boolean(trip.flight && trip.stay), pick: picked > 0, days: placed > 0 };
+  const done: Record<Step, boolean> = { flight: Boolean(trip.flight), stay: Boolean(trip.stay), pick: picked > 0, days: placed > 0, go: false };
   return (
     <nav className="steps" aria-label="Plan this trip">
       <ol>
@@ -234,6 +251,51 @@ function Steps({ step, trip, days, onStep }: { step: Step; trip: Trip; days: num
   );
 }
 
+/**
+ * What comes after this trip, once its days are built. Until then the steps
+ * above are the guide, so this stays out of the way.
+ */
+function UpNext({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
+  const windows = useSemester((s) => s.windows);
+  const trips = useSemester((s) => s.trips);
+  const wishlist = useSemester((s) => s.wishlist);
+  const setTripStatus = useSemester((s) => s.setTripStatus);
+  const replanAll = useSemester((s) => s.replan);
+  const router = useRouter();
+  const next = useMemo(
+    () => nextStep({ today: ctx.today, windows, trips, wishlist, hasBudget: ctx.hasBudget, cities: CITIES }),
+    [ctx.today, ctx.hasBudget, windows, trips, wishlist],
+  );
+  if (next?.windowId === w.id) return null;
+  return (
+    <section className="up-next" aria-labelledby="up-next-title">
+      <p className="up-next-kind">{next ? "Up next" : "All planned"}</p>
+      <h2 id="up-next-title" className="up-next-title">
+        {next ? next.title : "Every trip is planned"}
+      </h2>
+      <p className="row-sub">{next ? next.detail : "Check your trip pass before you go, and mark trips done when you're back."}</p>
+      {next ? (
+        <button
+          type="button"
+          className="btn btn-primary"
+          onClick={() => {
+            const a = next.action;
+            if ("href" in a) router.push(a.href);
+            else if (a.run === "replan") replanAll();
+            else setTripStatus(a.windowId, "done");
+          }}
+        >
+          {next.action.label}
+        </button>
+      ) : (
+        <Link className="btn btn-quiet" href="/">
+          Back to my map
+        </Link>
+      )}
+    </section>
+  );
+}
+
 function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
   const trip = useSemester((s) => s.trips.find((t) => t.windowId === w.id)) ?? null;
   const setDestination = useSemester((s) => s.setDestination);
@@ -242,64 +304,48 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
   const [picking, setPicking] = useState(!city);
   const router = useRouter();
   const asked = useSearchParams().get("step");
-  const step: Step = isStep(asked) ? asked : trip ? firstStep(trip) : "book";
+  // Where to open is decided once, so saving something doesn't jump you to the next step.
+  const [opening] = useState<Step>(() => (trip ? firstStep(trip) : "flight"));
+  const step: Step = readStep(asked) ?? opening;
   const goTo = (s: Step) => {
     router.replace(`/trip?w=${w.id}&step=${s}`, { scroll: false });
     document.querySelector(".steps")?.scrollIntoView({ block: "start", behavior: "smooth" });
   };
-  const quote = city ? ctx.quoteFor(city, w) : null;
+  const deal = city ? ctx.dealFor(city, w) : null;
   const friends = useSemester((s) => s.friends);
   const presences = useSemester((s) => s.presences);
   const there = city ? friendsIn(city.id, w, friends, presences) : [];
+  // Nothing saved yet: greet the trip as a fresh start.
+  const fresh = Boolean(trip && !trip.flight && !trip.stay && trip.status === "idea");
 
   return (
     <main className="page">
       <TopBar clock={{ city: ctx.home.name, timeZone: ctx.home.tz }} links={LINKS} />
       <div className="page-body trip">
-        <header className="page-head">
-          <h1 className="sheet-title">{city ? `${city.name}, ${formatRange(w.start, w.end)}` : `Where to, ${formatRange(w.start, w.end)}?`}</h1>
-          <p className="sheet-lede">
-            {city
-              ? "Sort flights and a bed, pick what you want to do, then build the days. Everything ends up on your trip pass."
-              : `You have ${windowDays(w)} days. Pick a city to plan the trip.`}
-          </p>
+        <header className="page-head trip-head">
+          <div>
+            <h1 className="sheet-title">
+              {city && trip
+                ? fresh
+                  ? `Let's plan your trip to ${tripTitle(trip)}`
+                  : `${tripTitle(trip)}, ${formatRange(w.start, w.end)}`
+                : `Where to, ${formatRange(w.start, w.end)}?`}
+            </h1>
+            <p className="sheet-lede">
+              {city
+                ? `${fresh ? `${formatRange(w.start, w.end)}, ${windowDays(w)} days. ` : ""}One step at a time: a flight, a bed, what to see, then Abroad! builds your days.`
+                : `You have ${windowDays(w)} days. Pick a city to plan the trip.`}
+              {city && trip?.also?.length
+                ? ` ${trip.also.map((id) => CITIES[id]?.name).filter(Boolean).join(" and ")} ${trip.also.length === 1 ? "is" : "are"} close enough to fit in the same weekend; these steps plan ${city.name}.`
+                : ""}
+            </p>
+          </div>
+          {city && trip && (
+            <button type="button" className="btn btn-quiet btn-small" aria-expanded={picking} onClick={() => setPicking((p) => !p)}>
+              {picking ? "Keep this city" : "Change city"}
+            </button>
+          )}
         </header>
-
-        {city && trip && (
-          <>
-            <Ticket home={ctx.home} city={city} w={w} trip={trip} fare={quote?.price ?? null} fetched={quote ? fetchedLabel(quote.fetchedAt) : null} />
-            {there.length > 0 && (
-              <ul className="there" aria-label={`Friends in ${city.name} then`}>
-                {there.map((x) => (
-                  <li className="ok" key={x.friend.id}>
-                    {x.friend.name} {x.presence ? `is in ${city.name} then` : `studies in ${city.name}`}
-                    {x.canHost ? ", and can host" : ""}.
-                  </li>
-                ))}
-              </ul>
-            )}
-            <div className="status-row">
-              <div className="chips" role="radiogroup" aria-label="Trip status">
-                {STATUSES.map((s) => (
-                  <button key={s} type="button" role="radio" className="chip" aria-checked={trip.status === s} onClick={() => setTripStatus(w.id, s)}>
-                    {STATUS_LABEL[s]}
-                  </button>
-                ))}
-              </div>
-              <div className="status-actions">
-                <button type="button" className="btn btn-quiet btn-small" aria-expanded={picking} onClick={() => setPicking((p) => !p)}>
-                  {picking ? "Keep this city" : "Change city"}
-                </button>
-                <Link className="btn btn-primary btn-small pass-link" href={`/trip/pass?w=${w.id}`}>
-                  <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-                    <path d="M2 4.5h12v2a1.5 1.5 0 0 0 0 3v2H2v-2a1.5 1.5 0 0 0 0-3Z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
-                  </svg>
-                  Trip pass
-                </Link>
-              </div>
-            </div>
-          </>
-        )}
 
         {picking && (
           <section className="sheet panel" aria-labelledby="where-title">
@@ -321,10 +367,50 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
         {city && trip && !picking && (
           <>
             <Steps step={step} trip={trip} days={windowDays(w)} onStep={goTo} />
-            {step === "book" ? (
-              <TripBooking ctx={ctx} city={city} w={w} trip={trip} onNext={() => goTo("pick")} />
+            {step === "flight" ? (
+              <FlightStep ctx={ctx} city={city} w={w} trip={trip} onNext={() => goTo("stay")} />
+            ) : step === "stay" ? (
+              <StayStep city={city} w={w} trip={trip} onNext={() => goTo("pick")} />
+            ) : step === "go" ? (
+              <div className="trip-go">
+                <Ticket home={ctx.home} city={city} w={w} trip={trip} deal={deal} />
+                {there.length > 0 && (
+                  <ul className="there" aria-label={`Friends in ${city.name} then`}>
+                    {there.map((x) => (
+                      <li className="ok" key={x.friend.id}>
+                        {x.friend.name} {x.presence ? `is in ${city.name} then` : `studies in ${city.name}`}
+                        {x.canHost ? ", and can host" : ""}.
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                <div className="status-row">
+                  <div className="chips" role="radiogroup" aria-label="Trip status">
+                    {STATUSES.map((s) => (
+                      <button key={s} type="button" role="radio" className="chip" aria-checked={trip.status === s} onClick={() => setTripStatus(w.id, s)}>
+                        {STATUS_LABEL[s]}
+                      </button>
+                    ))}
+                  </div>
+                  <Link className="btn btn-primary btn-small pass-link" href={`/trip/pass?w=${w.id}`}>
+                    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                      <path d="M2 4.5h12v2a1.5 1.5 0 0 0 0 3v2H2v-2a1.5 1.5 0 0 0 0-3Z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+                    </svg>
+                    Trip pass
+                  </Link>
+                </div>
+                <div className="schedule-grid logistics">
+                  <div className="schedule-col">
+                    <CostPanel ctx={ctx} city={city} w={w} trip={trip} />
+                  </div>
+                  <div className="schedule-col">
+                    <TripTips city={city} />
+                  </div>
+                </div>
+                <UpNext ctx={ctx} w={w} />
+              </div>
             ) : (
-              <TripPlanner key={trip.id} city={city} w={w} trip={trip} step={step} onStep={goTo} />
+              <TripPlanner key={trip.id} city={city} w={w} trip={trip} step={step} onStep={goTo} onDone={() => goTo("go")} />
             )}
           </>
         )}

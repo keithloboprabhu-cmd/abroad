@@ -536,8 +536,8 @@
     "The Züri Can cannabis pilot for residents was extended into 2028"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "lake",
       "swimming",

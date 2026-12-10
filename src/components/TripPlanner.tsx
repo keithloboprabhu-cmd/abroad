@@ -19,6 +19,7 @@ import { HourByHour, fillable } from "./HourByHour";
 import { CityMap, type MapLeg, type MapPin } from "./map/CityMap";
 import { CATEGORY_LABEL, Glyph, dayAccent } from "./map/glyphs";
 import { Menu } from "./Menu";
+import { StepNext } from "./TripBooking";
 import { useTripPlan, type TripPlan } from "./useTripPlan";
 import "./plan.css";
 
@@ -222,12 +223,12 @@ function PickPlaces({ plan, city, w, onNext }: { plan: TripPlan; city: City; w: 
       <header className="plan-head">
         <div>
           <h2 id="pick-title" className="panel-title">
-            Pick what you want to do
+            What do you want to see?
           </h2>
           <p className="panel-note">
             {places.length === 0 && placesState.status !== "loading"
               ? `${city.name}'s places are not on the map yet. Add your own: tap Add your own place, then the map.`
-              : "Tap a place on the map or + in the list. Not listed? Add your own place. Nothing goes on a day until the next step."}
+              : "The most popular places come first. Tap + in the list or a place on the map. Not listed? Add your own place. Abroad! works out the days next."}
           </p>
         </div>
         <div className="plan-actions">
@@ -242,8 +243,8 @@ function PickPlaces({ plan, city, w, onNext }: { plan: TripPlan; city: City; w: 
           >
             {dropping ? "Cancel" : "Add your own place"}
           </button>
-          <button type="button" className="btn btn-primary btn-small" onClick={onNext}>
-            Build the days{chosen.size ? ` with ${chosen.size}` : ""}
+          <button type="button" className="btn btn-primary btn-small" onClick={onNext} disabled={placesState.status === "loading"}>
+            {chosen.size ? `Build my itinerary with ${chosen.size}` : "Suggest an itinerary"}
           </button>
         </div>
       </header>
@@ -373,7 +374,7 @@ function PickPlaces({ plan, city, w, onNext }: { plan: TripPlan; city: City; w: 
 }
 
 /** Step 3: put the picks on days, by hand or by Plan it for me, and move anything anywhere. */
-function BuildDays({ plan, city, w, trip, onPickMore }: { plan: TripPlan; city: City; w: TravelWindow; trip: Trip; onPickMore: () => void }) {
+function BuildDays({ plan, city, w, trip, onPickMore, onDone }: { plan: TripPlan; city: City; w: TravelWindow; trip: Trip; onPickMore: () => void; onDone: () => void }) {
   const [focusDay, setFocusDay] = useState<number | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
   const { schedule, problems, stops, picks, byId, days } = plan;
@@ -429,14 +430,14 @@ function BuildDays({ plan, city, w, trip, onPickMore }: { plan: TripPlan; city: 
       <header className="plan-head">
         <div>
           <h2 id="plan-title" className="panel-title">
-            Build your days
+            Your itinerary
           </h2>
           <p className="panel-note">
             {nothing
               ? `Nothing picked yet. Pick places first, or let Abroad! suggest the best of ${city.name} for your ${days} days.`
               : picks.length
                 ? `${picks.length} still to place. Drag them onto a day, or tap Plan it for me and change what you like.`
-                : `${stops.length} ${stops.length === 1 ? "stop" : "stops"} over ${days} days, about ${walk.toFixed(1)} km on foot. Drag any card to move it.`}
+                : `${stops.length} ${stops.length === 1 ? "stop" : "stops"} over ${days} days, about ${walk.toFixed(1)} km on foot, in the order that walks least. Drag any card to move it, or open its menu to remove it.`}
           </p>
         </div>
         <div className="plan-actions">
@@ -560,17 +561,41 @@ function BuildDays({ plan, city, w, trip, onPickMore }: { plan: TripPlan; city: 
           }
         />
       </div>
+      {stops.length > 0 && <StepNext note="Change anything any time; the times update as you go." label="Next: before you go" onNext={onDone} />}
     </section>
   );
 }
 
 export type PlanStep = "pick" | "days";
 
-export function TripPlanner({ city, w, trip, step, onStep }: { city: City; w: TravelWindow; trip: Trip; step: PlanStep; onStep: (s: PlanStep) => void }) {
+export function TripPlanner({
+  city,
+  w,
+  trip,
+  step,
+  onStep,
+  onDone,
+}: {
+  city: City;
+  w: TravelWindow;
+  trip: Trip;
+  step: PlanStep;
+  onStep: (s: PlanStep) => void;
+  onDone: () => void;
+}) {
   const plan = useTripPlan(city, w, trip);
   return step === "pick" ? (
-    <PickPlaces plan={plan} city={city} w={w} onNext={() => onStep("days")} />
+    <PickPlaces
+      plan={plan}
+      city={city}
+      w={w}
+      onNext={() => {
+        // Work out the days straight away; anything already on a day stays put.
+        if (plan.picks.length > 0 || plan.stops.length === 0) plan.planForMe();
+        onStep("days");
+      }}
+    />
   ) : (
-    <BuildDays plan={plan} city={city} w={w} trip={trip} onPickMore={() => onStep("pick")} />
+    <BuildDays plan={plan} city={city} w={w} trip={trip} onPickMore={() => onStep("pick")} onDone={onDone} />
   );
 }

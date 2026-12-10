@@ -77,3 +77,27 @@ describe("FareIndex", () => {
     expect(index.cheapestWindow("LON", "ATH", windows)).toBeNull();
   });
 });
+
+describe("good deals", () => {
+  // Fridays in March: three seen, so the usual Friday fare is the middle one, €100.
+  const fridays = [quote("2027-03-05", 100), quote("2027-03-19", 120), quote("2027-03-26", 90)];
+
+  it("knows the usual fare for that day of the week, and needs three to say", () => {
+    const idx = new FareIndex([...fridays, quote("2027-03-10", 40)]);
+    expect(idx.usualFor("LON", "ROM", "2027-03-12")).toBe(100);
+    expect(idx.usualFor("LON", "ROM", "2027-03-11")).toBeNull();
+  });
+
+  it("calls a fare a good deal at 15% or more under the usual", () => {
+    const cheap = new FareIndex([...fridays, quote("2027-03-12", 75)]).dealFor("LON", "ROM", { start: "2027-03-12" })!;
+    expect(cheap.usual).toBe(95); // the middle of 75, 90, 100 and 120
+    expect(cheap.good).toBe(true);
+    expect(cheap.saving).toBe(20);
+    const usual = new FareIndex([...fridays, quote("2027-03-12", 99)]).dealFor("LON", "ROM", { start: "2027-03-12" })!;
+    expect(usual.good).toBe(false);
+  });
+
+  it("has nothing to say with no fare for the weekend", () => {
+    expect(new FareIndex(fridays).dealFor("LON", "ROM", { start: "2027-04-02" })).toBeNull();
+  });
+});

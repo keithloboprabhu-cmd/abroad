@@ -150,6 +150,20 @@
   font-weight: var(--fw-strong);
 }
 
+.field > .field-heading {
+  margin-top: 6px;
+  color: var(--ink);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-heavy);
+}
+
+.field-hint {
+  margin: -2px 0 2px;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  line-height: 1.35;
+}
+
 .field input,
 .field select {
   width: 100%;

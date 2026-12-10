@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { CITIES } from "@/data/cities";
+import { CITIES, tripTitle } from "@/data/cities";
 import { CURRENCIES, RATES, money, ratesDate } from "@/data/rates";
 import { burnDown, convert, type BurnPoint } from "@/lib/budget";
 import { addDays, dayOfMonth, diffDays, formatLong, formatRange, formatShort, isISODate, month } from "@/lib/dates";
@@ -185,7 +185,7 @@ function Budget({ ctx, state }: { ctx: PlanContext; state: PlanState }) {
     return sortWindows(state.windows).flatMap((w) => {
       const t = byWindow.get(w.id);
       const city = t && CITIES[t.cityId];
-      return city ? [{ id: w.id, label: `${city.name}, ${formatRange(w.start, w.end)}` }] : [];
+      return city ? [{ id: w.id, label: `${tripTitle(t)}, ${formatRange(w.start, w.end)}` }] : [];
     });
   }, [trips, state.windows]);
   const tripLabel = Object.fromEntries(tripOptions.map((o) => [o.id, o.label]));

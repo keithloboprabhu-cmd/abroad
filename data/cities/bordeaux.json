@@ -525,8 +525,8 @@
     "TBM fares rise about 3% in 2027: 10 trips EUR 16.10 and the evening pass EUR 4, while the single ticket stays EUR 1.90"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "wine",
       "food",

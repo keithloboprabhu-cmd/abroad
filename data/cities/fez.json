@@ -436,8 +436,8 @@
     "Fez to Tangier takes about 3h25 by changing to Al Boraq at Kenitra (12 daily connections), against about 4h13 on the direct Al Atlas train"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "medina",
       "history",

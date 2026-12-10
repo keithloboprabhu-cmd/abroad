@@ -54,3 +54,22 @@ export function reorderTier(list: WishlistItem[], tier: WishTier, cityIds: strin
     list.map((w) => (tierOf(w) === tier && position.has(w.cityId) ? { ...w, rank: position.get(w.cityId)! - cityIds.length } : w)),
   );
 }
+
+/**
+ * Puts a city at `index` (0 = top) in a tier, from wherever it was: the drop
+ * at the end of a drag, within a tier or across. The index counts the tier's
+ * other cities, so it reads the same as the gap shown while dragging.
+ */
+export function placeWish(list: WishlistItem[], cityId: string, tier: WishTier, index: number): WishlistItem[] {
+  const ordered = orderWishlist(list);
+  const item = ordered.find((w) => w.cityId === cityId);
+  if (!item) return list;
+  const rest = ordered.filter((w) => w.cityId !== cityId);
+  const out: WishlistItem[] = [];
+  for (const t of WISH_TIERS) {
+    const group = rest.filter((w) => w.tier === t);
+    if (t === tier) group.splice(Math.max(0, Math.min(index, group.length)), 0, { ...item, tier });
+    out.push(...group);
+  }
+  return out.map((w, i) => ({ ...w, rank: i + 1 }));
+}

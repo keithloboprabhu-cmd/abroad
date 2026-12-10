@@ -10,7 +10,7 @@ import { KB_YEAR, monthNumbers, newsOf, rulesOf, spanMonths } from "@/kb/record"
 import { searchCities } from "@/kb/search";
 import { useGuide, type GuideData } from "@/kb/useGuide";
 import { useCityPlaces } from "@/kb/usePlaces";
-import { WISH_TIERS, tierOf, type City, type Place, type PlaceCategory, type WishTier, type WishlistItem } from "@/lib/model";
+import { WISH_TIERS, tierOf, tripCityIds, type City, type Place, type PlaceCategory, type WishTier, type WishlistItem } from "@/lib/model";
 import { describeDay, parseHours } from "@/lib/openingHours";
 import { useSemester } from "@/lib/store";
 import { CityMap, type MapPin } from "./map/CityMap";
@@ -19,6 +19,7 @@ import { navFrom } from "./nav";
 import { ReportIssue } from "./ReportIssue";
 import { Sheet, TopicSwitch } from "./Sheet";
 import { TagBoard, TagLink, type TagDef } from "./Tags";
+import { Tabs } from "./Tabs";
 import { WishlistEditor } from "./WishlistEditor";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
@@ -177,7 +178,7 @@ function Overview({ city, data }: { city: City; data: GuideData }) {
             ["Shoulder", r.seasonality.shoulder.join(", ")],
             ...r.seasonality.avoid_or_caution.map((a): [string, ReactNode] => [`Take care: ${a.month}`, a.why]),
             ["Weather", r.seasonality.weather_summary],
-            ["Stay", `At least ${r.optimizer.min_stay_days} days; ${r.optimizer.ideal_stay_days} is ideal`],
+            ["Give it", stayText(r.optimizer.min_stay_days)],
           ]}
         />
         {city.rainDays && (
@@ -702,6 +703,9 @@ function monthRuns(months: number[]): string {
   return runs.map(([a, b]) => (a === b ? MONTHS[a - 1] : `${MONTHS[a - 1]}–${MONTHS[b - 1]}`)).join(", ");
 }
 
+/** "1 day", "2 days". */
+const stayText = (n: number) => `${n} ${n === 1 ? "day" : "days"}`;
+
 /** The guide's numbers on a luggage tag: what a trip here takes. */
 function KeyFacts({ city, data }: { city: City; data: GuideData }) {
   const r = data.record;
@@ -709,7 +713,7 @@ function KeyFacts({ city, data }: { city: City; data: GuideData }) {
   const transfer = r.airport_to_center.find((t) => t.price !== null && t.minutes !== null) ?? r.airport_to_center[0];
   const best = monthRuns(monthNumbers(r.seasonality.best_months));
   const facts: [string, ReactNode, string?][] = [
-    ["Give it", `${r.optimizer.ideal_stay_days} days`, `At least ${r.optimizer.min_stay_days}`],
+    ["Give it", stayText(r.optimizer.min_stay_days), r.optimizer.min_stay_days === 1 ? "Pair it with a city nearby" : undefined],
     ["A day here", price(c.daily_budget, c.currency), "All in, with a hostel bed"],
     ["Hostel bed", `${price(c.hostel_bed[0], c.currency)}–${price(c.hostel_bed[1], c.currency).replace(/^[^\d]*/, "")}`, "A night"],
     ["Best months", best || "Any time", city.rainDays ? undefined : undefined],
@@ -743,7 +747,7 @@ function KeyFacts({ city, data }: { city: City; data: GuideData }) {
 function ExploreMap({ city, selected, onSelect }: { city: City; selected: string | null; onSelect: (id: string | null) => void }) {
   const placesState = useCityPlaces(city);
   const [filter, setFilter] = useState("all");
-  const trip = useSemester((s) => s.trips.find((t) => t.cityId === city.id && t.status !== "done"));
+  const trip = useSemester((s) => s.trips.find((t) => tripCityIds(t).includes(city.id) && t.status !== "done"));
   const windows = useSemester((s) => s.windows);
   const tripWindow = trip ? windows.find((w) => w.id === trip.windowId) : undefined;
   const FILTERS: [string, string, PlaceCategory[]][] = [
@@ -1281,6 +1285,53 @@ function guideTags(city: City, data: GuideData): TagDef[] {
       : null,
   ];
   return tags.filter((t): t is TagDef => t !== null);
+}
+
+/**
+ * The guide's practical sections for a trip you have planned: how to get in
+ * from the airport, how to get around, the rules and staying safe. Shown at
+ * the end of planning a trip, once the bookings and days are done.
+ */
+export function TripTips({ city }: { city: City }) {
+  const state = useGuide(city.id, city.kbStatus !== "stub");
+  const [tab, setTab] = useState<"in" | "around" | "rules">("in");
+  return (
+    <section className="sheet panel trip-tips" aria-labelledby="tips-title">
+      <h2 id="tips-title" className="panel-title">
+        Good to know in {city.name}
+      </h2>
+      {state.status === "loading" ? (
+        <p className="panel-note">Loading the guide…</p>
+      ) : state.status !== "ready" ? (
+        <p className="panel-note">There is no researched guide for {city.name} yet.</p>
+      ) : (
+        <Tabs
+          label={`Tips for ${city.name}`}
+          value={tab}
+          onChange={setTab}
+          tabs={[
+            { id: "in", label: "Arriving" },
+            { id: "around", label: "Getting around" },
+            { id: "rules", label: "Rules and safety" },
+          ]}
+        >
+          {tab === "in" ? (
+            <GettingIn data={state.data} />
+          ) : tab === "around" ? (
+            <GettingAround data={state.data} />
+          ) : (
+            <>
+              <Practical data={state.data} />
+              <Laws data={state.data} />
+            </>
+          )}
+        </Tabs>
+      )}
+      <Link className="text-link" href={`/city?id=${city.id}`}>
+        Read the full {city.name} guide
+      </Link>
+    </section>
+  );
 }
 
 function Guide({ city }: { city: City }) {

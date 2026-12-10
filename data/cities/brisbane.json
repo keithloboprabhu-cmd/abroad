@@ -493,8 +493,8 @@
     "Queensland's flat 50-cent fare on all Translink services continues in 2026"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "outdoors",
       "river",

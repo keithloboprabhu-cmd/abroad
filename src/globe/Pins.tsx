@@ -23,6 +23,7 @@ import type { GlobeController } from "./controller";
 import { latLonToVec3 } from "./geo";
 import { makeMatte, vec3FromHex } from "./materials";
 import { drawSticker } from "./stickerArt";
+import type { TripStatus } from "@/lib/model";
 
 export interface PinSpec {
   id: string;
@@ -36,7 +37,16 @@ export interface PinSpec {
   selected: boolean;
   /** Price glow, 0 to 1: the cheaper the city is for the chosen window, the brighter. */
   glow?: number;
+  /** A trip's state colors its pin: grey idea, blue planned, red booked, gold done. */
+  status?: TripStatus;
+  /** A backdrop dot: tiny and faint, there for a sense of place, never to compete. */
+  quiet?: boolean;
+  /** Only friends are here: a small lilac dot, the same as the dot by their names. */
+  friend?: boolean;
 }
+
+/** Pin colors by trip state, matching the lines and the board. */
+const STATUS_COLOR: Record<TripStatus, string> = { idea: "#56617D", planned: arc.day.line, booked: arc.day.booked, done: accent.sunflower };
 
 const bead = new SphereGeometry(1, 24, 16);
 const collar = new CircleGeometry(1, 32);
@@ -104,9 +114,13 @@ function Bead({ spec, controller, reducedMotion }: { spec: PinSpec; controller: 
   const group = useRef<Group>(null);
   const frame = useMemo(() => surfaceFrame(spec.lat, spec.lon, 0.0012), [spec.lat, spec.lon]);
   const candidate = spec.kind === "candidate";
+  const quiet = Boolean(spec.quiet);
   const material = useMemo(
-    () => makeMatte({ color: candidate ? arc.day.idea : accent[spec.accent] }),
-    [spec.accent, candidate],
+    () =>
+      quiet
+        ? makeMatte({ color: "#9AA5BC", alpha: 0.45 })
+        : makeMatte({ color: spec.friend ? accent.lilac : candidate ? arc.day.idea : spec.status ? STATUS_COLOR[spec.status] : accent[spec.accent] }),
+    [spec.accent, spec.status, spec.friend, candidate, quiet],
   );
   const collarMaterial = useMemo(() => makeMatte({ color: airmail.white }), []);
   const glowMaterial = useMemo(() => makeGlow(), []);
@@ -121,7 +135,7 @@ function Bead({ spec, controller, reducedMotion }: { spec: PinSpec; controller: 
 
   const spring = useRef(new Spring(1, 1, 320, 15));
   const glow = useRef(new Spring(0, 0, 90, 16));
-  const size = candidate ? 0.0046 : 0.0072;
+  const size = quiet ? 0.0026 : candidate ? 0.0046 : 0.0066;
 
   useFrame((state, delta) => {
     const s = spring.current;
@@ -143,7 +157,7 @@ function Bead({ spec, controller, reducedMotion }: { spec: PinSpec; controller: 
   return (
     <group ref={group} position={frame.position} quaternion={frame.quaternion}>
       <mesh geometry={stickerPlane} material={glowMaterial} scale={glowScale} position={[0, 0, -0.05]} renderOrder={1} />
-      <mesh geometry={collar} material={collarMaterial} scale={1.55} />
+      {!quiet && <mesh geometry={collar} material={collarMaterial} scale={1.55} />}
       <mesh geometry={bead} material={material} position={[0, 0, 0.42]} />
     </group>
   );

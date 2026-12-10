@@ -464,8 +464,8 @@
     "Chiang Mai topped global air-pollution rankings on several days in March and April 2026"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "temples",
       "food",

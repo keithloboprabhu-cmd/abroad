@@ -468,8 +468,8 @@
     "Kenitra-Marrakech high-speed line under construction; the 2027 budget funds work and a rail link to Casablanca's Mohammed V airport"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "history",
       "beach",

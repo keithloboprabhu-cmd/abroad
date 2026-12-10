@@ -20,16 +20,33 @@ export function distanceKm(a: { lat: number; lon: number }, b: { lat: number; lo
   return 2 * EARTH_KM * Math.asin(Math.min(1, Math.sqrt(h)));
 }
 
-/** Beyond this, a city needs a 4 to 5 day window to be worth the travel time. */
-export const FAR_KM = 1100;
+/** Long-haul: beyond this the flight itself eats about a day each way. */
+export const FAR_KM = 3000;
 
 export function isFar(home: City, city: City): boolean {
   return distanceKm(home, city) > FAR_KM;
 }
 
-/** Shortest window a city should get from this home base. */
+/** Days spent getting there and back: two on a long-haul trip, none otherwise. */
+export function travelDays(home: City, city: City): number {
+  return isFar(home, city) ? 2 : 0;
+}
+
+/**
+ * Days a city takes: 3 for London and Paris, 2 for other big cities, 1 for
+ * the rest (the guide's `min_stay_days`), plus the travel days of a long-haul trip.
+ */
 export function minDaysFor(home: City, city: City): number {
-  return Math.max(isFar(home, city) ? 4 : 2, city.minStay ?? 1);
+  return (city.minStay ?? 1) + travelDays(home, city);
+}
+
+/** Two cities this close (about three hours by train or bus) can share a weekend. */
+export const NEARBY_KM = 300;
+
+/** Days a weekend visiting all these cities takes. The first is the main city; the rest are nearby. */
+export function bundleDays(home: City, cities: City[]): number {
+  if (cities.length === 0) return 0;
+  return travelDays(home, cities[0]) + cities.reduce((sum, c) => sum + (c.minStay ?? 1), 0);
 }
 
 /**

@@ -456,8 +456,8 @@
     "Statens vegvesen launched a winter tourist-traffic safety push for Northern Norway in October 2026, after a serious E10 accident in January"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 4,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "northern-lights",
       "arctic",

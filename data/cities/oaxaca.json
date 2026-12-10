@@ -448,8 +448,8 @@
     "The Guelaguetza 2026 ran over two Mondays, 20 and 27 July, with more than 140 related events"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 6,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "food",
       "mezcal",

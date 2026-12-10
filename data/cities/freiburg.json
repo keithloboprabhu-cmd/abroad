@@ -534,8 +534,8 @@
     "Christmas market 2026: 19 November to 23 December, closed on 22 November"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "university-town",
       "black-forest",

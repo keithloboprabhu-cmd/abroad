@@ -516,8 +516,8 @@
     "The Metro Tunnel's five new stations (Anzac, Arden, Parkville, State Library and Town Hall) are in service"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 2,
+    "ideal_stay_days": 2,
     "trip_tags": [
       "coffee",
       "food",

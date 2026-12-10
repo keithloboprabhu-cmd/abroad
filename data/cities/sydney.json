@@ -541,8 +541,8 @@
     "A flat-fare taxi trial from Sydney Airport to the CBD (AUD 60) has run since November 2025"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 2,
+    "ideal_stay_days": 2,
     "trip_tags": [
       "beaches",
       "harbour",

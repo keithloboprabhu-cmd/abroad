@@ -514,7 +514,7 @@
   ],
   "optimizer": {
     "min_stay_days": 1,
-    "ideal_stay_days": 3,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "lakes",
       "scenery",

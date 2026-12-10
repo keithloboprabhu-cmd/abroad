@@ -584,7 +584,7 @@
   ],
   "optimizer": {
     "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "ideal_stay_days": 2,
     "trip_tags": [
       "fashion",
       "design",

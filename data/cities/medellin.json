@@ -467,8 +467,8 @@
     "Regulated taxi fare from Medellín to José María Córdova airport set at COP 132,000 from 2 February 2026"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "nightlife",
       "street-art",

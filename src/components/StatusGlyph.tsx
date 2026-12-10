@@ -10,7 +10,7 @@ export const STATUS_LABEL: Record<TripStatus, string> = {
 /**
  * A swatch of exactly what the trip looks like on the globe, so state never
  * relies on color alone: grey dots = idea, thin blue line = planned, heavy
- * red line = booked, sticker = done. An open window is a hollow ring.
+ * red line = booked, gold check = done. An open window is a hollow ring.
  */
 export function StatusGlyph({ status }: { status: TripStatus | "open" }) {
   return (
@@ -23,7 +23,7 @@ export function StatusGlyph({ status }: { status: TripStatus | "open" }) {
         <path d="M2.5 6h19" fill="none" stroke="var(--board-line)" strokeWidth="2.5" strokeLinecap="round" />
       )}
       {status === "booked" && (
-        <path d="M3.5 6h17" fill="none" stroke="var(--board-booked)" strokeWidth="5.5" strokeLinecap="round" />
+        <path d="M2.5 6h19" fill="none" stroke="var(--board-booked)" strokeWidth="3" strokeLinecap="round" />
       )}
       {status === "done" && (
         <>

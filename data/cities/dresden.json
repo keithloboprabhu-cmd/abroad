@@ -479,8 +479,8 @@
     "The Carolabrücke, which partly collapsed in September 2024, is still out of use; construction of a replacement is planned from 2028 with completion targeted for 2031, so cross the Elbe by the Augustus or Albert bridges"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "baroque",
       "museums",

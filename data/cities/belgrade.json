@@ -472,8 +472,8 @@
     "Free city transport, introduced 1 January 2025, continues in 2026"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "budget",
       "nightlife",

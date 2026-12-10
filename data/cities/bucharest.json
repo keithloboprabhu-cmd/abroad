@@ -469,8 +469,8 @@
     "A rise in the STB fare from RON 3 to RON 5 was proposed in 2026 but not approved as of late November"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "budget",
       "nightlife",

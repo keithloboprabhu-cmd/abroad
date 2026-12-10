@@ -8,7 +8,7 @@
 import type { KbIndexEntry } from "@kb/schema";
 import type { AccentName } from "@/design/tokens";
 import index from "@/kb/index.generated.json";
-import type { City } from "@/lib/model";
+import { tripCityIds, type City, type Trip } from "@/lib/model";
 
 export const KB_INDEX = index as KbIndexEntry[];
 
@@ -71,3 +71,11 @@ export const CITIES: Record<string, City> = Object.fromEntries(CITY_LIST.map((c)
 
 /** Catalog regions in the order they are browsed. */
 export const REGIONS: string[] = [...new Set(CITY_LIST.map((c) => c.region ?? "Other"))];
+
+/** "Bruges + Ghent": every city a trip visits, main one first. */
+export function tripTitle(t: Pick<Trip, "cityId" | "also">): string {
+  return tripCityIds(t)
+    .map((id) => CITIES[id]?.name)
+    .filter(Boolean)
+    .join(" + ");
+}

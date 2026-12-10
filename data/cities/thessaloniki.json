@@ -463,8 +463,8 @@
     "The metro, opened in late 2024, is now the fastest way across the centre"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "food",
       "nightlife",

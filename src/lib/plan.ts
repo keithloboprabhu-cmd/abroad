@@ -8,14 +8,16 @@ import { lodgingFor } from "@/data/places";
 import { RATES } from "@/data/rates";
 import { sampleFareIndex, sampleHigh, weatherComfort } from "@/data/sample";
 import { convert, summarize, type BudgetSummary } from "./budget";
-import type { FareIndex } from "./fares";
-import type { Budget, City, Expense, FareQuote, ISODate, Semester, TravelWindow, Trip, WishlistItem } from "./model";
+import type { Deal, FareIndex } from "./fares";
+import type { Budget, City, Expense, FareQuote, Friend, FriendPresence, ISODate, Semester, TravelPrefs, TravelWindow, Trip, WishlistItem } from "./model";
+import { friendsIn } from "./friends";
 import { daysNeeded, optimize, type BenchEntry, type OptimizeResult } from "./optimizer/optimize";
 import type { ScoreParts, Weights } from "./optimizer/score";
 import { touristTax } from "@/kb/touristTax";
-import { cheapestBed, estimateTripCost, type CostBreakdown, type CostExtras } from "./tripCost";
+import { cheapestBed, cheapestRoom, estimateTripCost, type CostBreakdown, type CostExtras } from "./tripCost";
 import { orderWishlist } from "./wishlist";
 import { windowDays } from "./windows";
+import { tripCityIds } from "./model";
 
 /** Today as a calendar day in the device's own time zone. */
 export function todayISO(): ISODate {
@@ -35,6 +37,10 @@ export interface PlanState {
   expenses: Expense[];
   /** The demo runs on a fixed "today" so its past trips make sense. */
   clock: ISODate | null;
+  /** How you like to travel; costs use your kind of stay. Defaults to a dorm bed. */
+  prefs?: TravelPrefs;
+  friends?: Friend[];
+  presences?: FriendPresence[];
 }
 
 export interface PlanContext {
@@ -43,6 +49,8 @@ export interface PlanContext {
   fares: FareIndex;
   quoteFor: (city: City, w: TravelWindow) => FareQuote | null;
   fareFor: (city: City, w: TravelWindow) => number | null;
+  /** The weekend's fare against the route's usual price: is it a good deal? */
+  dealFor: (city: City, w: TravelWindow) => Deal | null;
   highFor: (city: City, w: TravelWindow) => number;
   /** Estimated cost in EUR. `lodgingId` picks a neighborhood; otherwise the cheapest bed. */
   costFor: (city: City, w: TravelWindow, lodgingId?: string) => CostBreakdown;
@@ -85,9 +93,14 @@ export function planContext(s: PlanState): PlanContext | null {
 
   const quoteFor = (city: City, w: TravelWindow) => fares.forWindow(home.code, city.code, w);
   const fareFor = (city: City, w: TravelWindow) => quoteFor(city, w)?.price ?? null;
+  const dealFor = (city: City, w: TravelWindow) => fares.dealFor(home.code, city.code, w);
   const costFor = (city: City, w: TravelWindow, lodgingId?: string) => {
     const bands = lodgingFor(city);
-    const nightly = bands.find((b) => b.id === lodgingId)?.hostel ?? cheapestBed(bands);
+    const band = bands.find((b) => b.id === lodgingId);
+    const priv = s.prefs?.stay === "private";
+    // A neighborhood you picked means you're paying to stay there; otherwise a friend who can host makes the nights free.
+    const hosted = !band && s.prefs?.stayWithFriends !== false && friendsIn(city.id, w, s.friends ?? [], s.presences ?? []).some((f) => f.canHost);
+    const nightly = hosted ? 0 : band ? (priv ? band.privateRoom : band.hostel) : priv ? cheapestRoom(bands) : cheapestBed(bands);
     return estimateTripCost(city, windowDays(w), fareFor(city, w), nightly, guideExtras(home, city, windowDays(w), nightly, w.start));
   };
   const estimateFor = (trip: Trip) => {
@@ -108,10 +121,9 @@ export function planContext(s: PlanState): PlanContext | null {
     today,
   });
   const hasBudget = s.budget.total > 0;
-  const safeSpendEur =
-    hasBudget && summary.safeSpend !== null ? convert(summary.safeSpend, s.budget.currency, "EUR", RATES) : null;
+  const safeSpendEur = hasBudget && summary.safeSpend !== null ? convert(summary.safeSpend, s.budget.currency, "EUR", RATES) : null;
 
-  return { home, today, fares, quoteFor, fareFor, highFor: sampleHigh, costFor, estimateFor, hasBudget, summary, safeSpendEur };
+  return { home, today, fares, quoteFor, fareFor, dealFor, highFor: sampleHigh, costFor, estimateFor, hasBudget, summary, safeSpendEur };
 }
 
 function optimizeInput(s: PlanState, ctx: PlanContext, trips: Trip[]) {
@@ -153,7 +165,7 @@ export function scorePlan(s: PlanState): Record<string, ScoreParts> {
 export function currentBench(s: PlanState): BenchEntry[] {
   const ctx = planContext(s);
   if (!ctx) return [];
-  const placed = new Set(s.trips.map((t) => t.cityId));
+  const placed = new Set(s.trips.flatMap(tripCityIds));
   const taken = new Set(s.trips.map((t) => t.windowId));
   const skipped = new Set(s.skipped);
   const open = s.windows.filter((w) => !taken.has(w.id) && !skipped.has(w.id) && w.end >= ctx.today);

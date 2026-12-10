@@ -494,8 +494,8 @@
     "Eindhoven Airport closes to flights from 1 February to 18 July 2027"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "architecture",
       "museums",

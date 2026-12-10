@@ -516,8 +516,8 @@
     "MovimEMT pay-per-trip (EUR 0.51 a trip, capped at EUR 21 a month) started on 1 July 2025"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "food",
       "beaches",

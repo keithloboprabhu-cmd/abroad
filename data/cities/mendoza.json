@@ -435,8 +435,8 @@
     "Bus and Metrotranvía fare up 20% to ARS 1,680 from 13 July 2026, a 40% rise over the year"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "wine",
       "food",

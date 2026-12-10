@@ -498,8 +498,8 @@
     "Finland is drafting an optional municipal tourist tax of 2-5% of the room price; collection could start from 2028 at the earliest"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "sauna",
       "design",

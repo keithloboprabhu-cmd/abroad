@@ -45,15 +45,13 @@ export function weatherScore(high: number): number {
 }
 
 /**
- * Window length against travel time. Far cities need 4 days or more (null
- * means not allowed) and deserve the 5-day windows; near cities are best in
- * 2 to 3 days, so long windows are left for the places that need them.
+ * Window length against the days a trip takes (null means it does not fit).
+ * A day to spare is fine; more than that wastes a weekend another trip could use.
  */
-export function fitScore(days: number, far: boolean, minStay = 1): number | null {
-  if (days < minStay) return null;
-  if (far) return days < 4 ? null : days === 4 ? 0.85 : 1;
-  if (days < 2) return null;
-  return days <= 3 ? 1 : days === 4 ? 0.75 : 0.6;
+export function fitScore(days: number, needs: number): number | null {
+  if (days < needs) return null;
+  const spare = days - needs;
+  return spare <= 1 ? 1 : spare === 2 ? 0.75 : 0.6;
 }
 
 /**

@@ -37,17 +37,26 @@ describe("the ten sample cities", () => {
     }
   });
 
-  it("match the seed file, apart from Florence's time zone and facts research has since checked", () => {
+  it("match the seed file, apart from Florence's time zone, stay lengths and facts research has since checked", () => {
     // Rome and Amsterdam arrived with no priced transit ticket; research filled those in.
     const filled = new Set(["rome", "amsterdam"]);
     // A fact carrying a verification is research's to update, along with the sources and meta that record it.
     const facts = (v: unknown): unknown =>
       Array.isArray(v) ? v.map(facts) : v && typeof v === "object" ? ("verification" in v ? "fact" : Object.fromEntries(Object.entries(v).map(([k, x]) => [k, facts(x)]))) : v;
     const strip = (r: Record<string, unknown>, id: string) => {
-      const { getting_around, sources, meta, ...rest } = r as { getting_around: Record<string, unknown>; sources: unknown; meta: unknown };
+      const { getting_around, sources, meta, optimizer, ...rest } = r as {
+        getting_around: Record<string, unknown>;
+        sources: unknown;
+        meta: unknown;
+        optimizer: Record<string, unknown>;
+      };
       void sources;
       void meta;
-      return facts({ ...rest, getting_around: filled.has(id) ? { ...getting_around, tickets: null } : getting_around });
+      // Stay lengths were reset to 3, 2 or 1 days by city size after seeding.
+      const { min_stay_days, ideal_stay_days, ...hints } = optimizer;
+      void min_stay_days;
+      void ideal_stay_days;
+      return facts({ ...rest, optimizer: hints, getting_around: filled.has(id) ? { ...getting_around, tickets: null } : getting_around });
     };
     for (const s of samples) {
       const fixed = s.id === "florence" ? { ...s, timezone: "Europe/Rome" } : s;

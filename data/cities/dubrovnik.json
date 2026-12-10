@@ -472,8 +472,8 @@
     "The city has fixed its per-ship cruise tourist tax for 2027 at 2026 levels (EUR 265.45 to EUR 5,308.91)"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "history",
       "beach",

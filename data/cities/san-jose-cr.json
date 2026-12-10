@@ -466,8 +466,8 @@
     "Since 8 September 2026 Booking.com, Expedia and Agoda are on Costa Rica's VAT collection list for digital providers"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "museums",
       "volcanoes",

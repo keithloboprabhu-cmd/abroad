@@ -430,8 +430,8 @@
     "Cruise fee of EUR 20 per passenger in summer is now in its second season"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "islands",
       "beaches",

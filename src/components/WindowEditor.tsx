@@ -1,6 +1,6 @@
 "use client";
 
-import { formatRange, formatWithWeekday } from "@/lib/dates";
+import { formatRange, formatWithWeekday, rangesOverlap } from "@/lib/dates";
 import type { DatedEvent, Semester, TravelWindow } from "@/lib/model";
 import { findConflicts, resizeWindow, windowDays } from "@/lib/windows";
 
@@ -64,7 +64,10 @@ export function WindowEditor({ window: w, semester, windows, events, onResize, o
           <div className="row-title">
             {formatRange(w.start, w.end)}, {days} days
           </div>
-          <div className="row-sub">{TYPE_LABEL[w.type]}</div>
+          {/* Without a named break, a 5-day window is still just a long weekend. */}
+          <div className="row-sub">
+            {TYPE_LABEL[w.type === "break" && !events.some((e) => e.kind === "break" && rangesOverlap(w.start, w.end, e.start, e.end)) ? "long-weekend" : w.type]}
+          </div>
         </div>
         <button type="button" className="btn btn-quiet btn-small" onClick={onRemove}>
           Remove

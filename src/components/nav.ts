@@ -5,7 +5,7 @@ const SCREENS = [
   { href: "/city", label: "Cities" },
   { href: "/budget", label: "Budget" },
   { href: "/friends", label: "Friends" },
-  { href: "/stickers", label: "Stickers" },
+  { href: "/stamps", label: "Stamps" },
 ];
 
 export interface NavLink {

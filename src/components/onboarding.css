@@ -188,3 +188,44 @@
 .bench-rows span {
   color: var(--ink-soft);
 }
+
+/* People count on the travel-style step: the shared stepper, kept narrow. */
+.people-stepper {
+  max-width: 220px;
+}
+
+.people-stepper .stepper-value {
+  font-size: var(--fs-sm);
+}
+
+.budget-step {
+  display: grid;
+  gap: 4px;
+}
+
+.budget-step .field > .chip {
+  justify-self: start;
+}
+
+/* The draft hands you to your first trip. */
+.draft-first {
+  display: grid;
+  gap: 4px;
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-left: 4px solid var(--airmail-blue);
+  border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--airmail-blue) 7%, var(--raised));
+}
+
+.draft-first-title {
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-heavy);
+}
+
+.draft-first .text-link {
+  justify-self: start;
+  margin-top: 4px;
+}

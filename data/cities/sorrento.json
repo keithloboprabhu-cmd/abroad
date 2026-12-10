@@ -517,8 +517,8 @@
     "Salerno Costa d'Amalfi airport is adding routes: easyJet has returned with flights to London, Paris and Basel, and Aeroitalia has opened a base"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "coast",
       "beach",

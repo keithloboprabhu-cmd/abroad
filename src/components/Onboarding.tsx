@@ -4,14 +4,17 @@ import { useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useReducedMotion } from "motion/react";
-import { CITIES, CITY_LIST, REGIONS } from "@/data/cities";
-import { diffDays, formatRange, isISODate } from "@/lib/dates";
-import type { Semester } from "@/lib/model";
+import { CITIES, CITY_LIST, REGIONS, tripTitle } from "@/data/cities";
+import { diffDays, formatRange, isISODate, rangesOverlap } from "@/lib/dates";
+import type { DatedEvent, Semester } from "@/lib/model";
 import { benchText } from "@/lib/optimizer/optimize";
-import { replan } from "@/lib/plan";
+import { DEFAULT_WEIGHTS, type Weights } from "@/lib/optimizer/score";
+import { replan, todayISO } from "@/lib/plan";
+import { nextStep } from "@/lib/nextStep";
+import { RATES } from "@/data/rates";
 import { useSemester, type WeekendLength } from "@/lib/store";
 import { useTheme } from "@/lib/theme";
-import { sortWindows, windowDays } from "@/lib/windows";
+import { sortWindows, suggestWindows, windowDays } from "@/lib/windows";
 import { Globe } from "./Globe";
 import { buildGlobe } from "./globeData";
 import { SemesterCalendar } from "./SemesterCalendar";
@@ -19,12 +22,24 @@ import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { useInsets } from "./useInsets";
 import { WindowEditor } from "./WindowEditor";
+import { AddFriends, FriendCard } from "./FriendsEditor";
+import { ClassList, DateList } from "./ScheduleEditor";
+import { Tabs } from "./Tabs";
 import { WishlistEditor } from "./WishlistEditor";
 import "./app.css";
 import "./ui.css";
 import "./onboarding.css";
 
-const STEPS = ["Home base", "Wishlist", "Free time", "First draft"];
+type StepId = "home" | "wishlist" | "timetable" | "weekends" | "friends" | "budget" | "draft";
+const STEPS: { id: StepId; name: string }[] = [
+  { id: "home", name: "Home base" },
+  { id: "wishlist", name: "Wishlist" },
+  { id: "timetable", name: "Classes, exams and breaks" },
+  { id: "weekends", name: "Free time" },
+  { id: "friends", name: "Friends" },
+  { id: "budget", name: "Budget and travel style" },
+  { id: "draft", name: "First draft" },
+];
 
 const WEEKEND_OPTIONS: { n: WeekendLength; label: string }[] = [
   { n: 2, label: "Sat to Sun" },
@@ -68,14 +83,255 @@ function validate(f: Form): Partial<Record<keyof Form, string>> {
   return e;
 }
 
+const CURRENCIES = Object.keys(RATES).sort((a, b) => (a === "USD" ? -1 : b === "USD" ? 1 : a.localeCompare(b)));
+
+/** What matters more when two weekends compete for a city. */
+const PRIORITIES: { label: string; hint: string; weights: Weights }[] = [
+  { label: "Cheaper fares", hint: "Goes when flights are cheapest", weights: { price: 80, weather: 20 } },
+  { label: "A bit of both", hint: "Balances fares and weather", weights: DEFAULT_WEIGHTS },
+  { label: "Better weather", hint: "Goes when it is warm and dry", weights: { price: 20, weather: 80 } },
+];
+
+/** Trip budget and priorities, both optional: the optimizer uses them to choose between weekends. */
+function BudgetStep() {
+  const budget = useSemester((s) => s.budget);
+  const weights = useSemester((s) => s.weights);
+  const setBudgetTotal = useSemester((s) => s.setBudgetTotal);
+  const setBudgetCurrency = useSemester((s) => s.setBudgetCurrency);
+  const setWeights = useSemester((s) => s.setWeights);
+  const [total, setTotal] = useState(budget.total > 0 ? String(budget.total) : "");
+
+  return (
+    <div className="budget-step">
+      <div className="field-row">
+        <label className="field">
+          <span>Trip budget for the semester</span>
+          <input
+            type="number"
+            inputMode="decimal"
+            min={0}
+            step={50}
+            value={total}
+            onChange={(e) => {
+              setTotal(e.target.value);
+              const n = Number(e.target.value);
+              setBudgetTotal(Number.isFinite(n) && n > 0 ? n : 0);
+            }}
+          />
+        </label>
+        <label className="field">
+          <span>Currency</span>
+          <select value={budget.currency} onChange={(e) => setBudgetCurrency(e.target.value)}>
+            {CURRENCIES.map((c) => (
+              <option key={c} value={c}>
+                {c}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+      <p className="field-hint">Flights, beds and days out across all your weekends. A rough number is fine; Abroad! splits it across your free weekends.</p>
+
+      <div className="field">
+        <span id="priority-label" className="field-heading">
+          What matters more?
+        </span>
+        <div className="chips" role="radiogroup" aria-labelledby="priority-label">
+          {PRIORITIES.map((p) => (
+            <button
+              key={p.label}
+              type="button"
+              role="radio"
+              className="chip"
+              aria-checked={weights.price === p.weights.price && weights.weather === p.weights.weather}
+              onClick={() => setWeights(p.weights)}
+            >
+              {p.label}
+            </button>
+          ))}
+        </div>
+        <p className="field-hint">
+          {PRIORITIES.find((p) => p.weights.price === weights.price && p.weights.weather === weights.weather)?.hint ?? "Set on the map with Priorities."}
+        </p>
+      </div>
+      <TravelStyle />
+    </div>
+  );
+}
+
+/** How you like to travel: the kind of stay prices every trip, the rest shapes searches and days. */
+function TravelStyle() {
+  const prefs = useSemester((s) => s.prefs);
+  const setPrefs = useSemester((s) => s.setPrefs);
+  return (
+    <>
+      <ChipRadio
+        id="stay"
+        label="Where you usually sleep"
+        value={prefs.stay}
+        onChange={(stay) => setPrefs({ stay })}
+        options={[
+          { value: "hostel", label: "Hostel dorm", hint: "Trip costs use a dorm bed's typical price." },
+          { value: "private", label: "Private room or flat", hint: "Trip costs use a private room's typical price." },
+        ]}
+      />
+      <div className="field">
+        <button type="button" className="chip" aria-pressed={prefs.stayWithFriends} onClick={() => setPrefs({ stayWithFriends: !prefs.stayWithFriends })}>
+          Stay with friends when they can host
+        </button>
+        <p className="field-hint">{prefs.stayWithFriends ? "Nights with a friend who can host count as free." : "Every night is priced as a paid stay."}</p>
+      </div>
+      <ChipRadio
+        id="bags"
+        label="What you fly with"
+        value={prefs.bags}
+        onChange={(bags) => setPrefs({ bags })}
+        options={[
+          { value: "personal", label: "Backpack only", hint: "A small under-seat bag, which the cheapest fares usually include." },
+          { value: "carry-on", label: "Cabin bag", hint: "Many budget fares charge for one, so each trip reminds you to check." },
+          { value: "checked", label: "Checked bag", hint: "Budget fares rarely include one, so each trip reminds you to add the fee." },
+        ]}
+      />
+      <ChipRadio
+        id="pace"
+        label="How full you like your days"
+        value={prefs.pace}
+        onChange={(pace) => setPrefs({ pace })}
+        options={[
+          { value: "relaxed", label: "Relaxed", hint: "Later starts and fewer stops each day." },
+          { value: "balanced", label: "Balanced", hint: "A steady day with time to wander." },
+          { value: "packed", label: "Packed", hint: "Early starts and as much as fits." },
+        ]}
+      />
+      <div className="field">
+        <span id="travelers-label" className="field-heading">
+          Usually traveling as
+        </span>
+        <div className="stepper people-stepper" role="group" aria-labelledby="travelers-label">
+          <button type="button" className="icon-btn" aria-label="One fewer person" disabled={prefs.travelers <= 1} onClick={() => setPrefs({ travelers: prefs.travelers - 1 })}>
+            &minus;
+          </button>
+          <span className="stepper-value mono" aria-live="polite">
+            {prefs.travelers === 1 ? "Just me" : `${prefs.travelers} people`}
+          </span>
+          <button type="button" className="icon-btn" aria-label="One more person" disabled={prefs.travelers >= 8} onClick={() => setPrefs({ travelers: prefs.travelers + 1 })}>
+            +
+          </button>
+        </div>
+        <p className="field-hint">Flight and stay searches open for this many people. Costs stay per person.</p>
+      </div>
+    </>
+  );
+}
+
+/** A labeled row of chips where one is picked, with a hint for the picked one. */
+function ChipRadio<T extends string>({
+  id,
+  label,
+  value,
+  onChange,
+  options,
+}: {
+  id: string;
+  label: string;
+  value: T;
+  onChange: (v: T) => void;
+  options: { value: T; label: string; hint: string }[];
+}) {
+  return (
+    <div className="field">
+      <span id={`${id}-label`} className="field-heading">
+        {label}
+      </span>
+      <div className="chips" role="radiogroup" aria-labelledby={`${id}-label`} aria-describedby={`${id}-hint`}>
+        {options.map((o) => (
+          <button key={o.value} type="button" role="radio" className="chip" aria-checked={value === o.value} onClick={() => onChange(o.value)}>
+            {o.label}
+          </button>
+        ))}
+      </div>
+      <p id={`${id}-hint`} className="field-hint">
+        {options.find((o) => o.value === value)?.hint}
+      </p>
+    </div>
+  );
+}
+
+/** Classes, exams and breaks, one list at a time so the step stays short. */
+function TimetableStep({ semester }: { semester: Semester }) {
+  const classes = useSemester((s) => s.classes);
+  const events = useSemester((s) => s.events);
+  const [tab, setTab] = useState<"classes" | "exam" | "break">("classes");
+  const count = (n: number) => (n ? String(n) : undefined);
+  return (
+    <Tabs
+      label="Timetable"
+      value={tab}
+      onChange={setTab}
+      tabs={[
+        { id: "classes", label: "Classes", meta: count(classes.length) },
+        { id: "exam", label: "Exams", meta: count(events.filter((e) => e.kind === "exam").length) },
+        { id: "break", label: "Breaks", meta: count(events.filter((e) => e.kind === "break").length) },
+      ]}
+    >
+      {tab === "classes" ? <ClassList /> : <DateList semester={semester} kind={tab} />}
+    </Tabs>
+  );
+}
+
+/** Friends' cities you haven't wishlisted yet, one tap to add them so the draft plans a visit. */
+function VisitFriends() {
+  const friends = useSemester((s) => s.friends);
+  const wishlist = useSemester((s) => s.wishlist);
+  const homeId = useSemester((s) => s.semester?.cityId);
+  const addWish = useSemester((s) => s.addWish);
+  const listed = new Set(wishlist.map((w) => w.cityId));
+  const byCity = new Map<string, string[]>();
+  for (const f of friends) {
+    if (f.programCityId === homeId || !CITIES[f.programCityId]) continue;
+    byCity.set(f.programCityId, [...(byCity.get(f.programCityId) ?? []), f.name.split(" ")[0]]);
+  }
+  if (byCity.size === 0) return null;
+  const open = [...byCity].filter(([id]) => !listed.has(id));
+
+  return (
+    <div className="field visit-friends">
+      <span id="visit-label" className="field-heading">
+        Visit them
+      </span>
+      {open.length === 0 ? (
+        <p className="field-hint">Every friend&rsquo;s city is on your wishlist, so the draft plans a weekend there.</p>
+      ) : (
+        <>
+          <p className="field-hint">Add their cities to your wishlist and the draft finds a weekend for each.</p>
+          <div className="chips" role="group" aria-labelledby="visit-label">
+            {open.map(([id, names]) => (
+              <button
+                key={id}
+                type="button"
+                className="chip"
+                onClick={() => addWish(id, "must")}
+                aria-label={`Add ${CITIES[id].name} to your wishlist, to see ${names.join(" and ")}`}
+              >
+                + {CITIES[id].name} ({names.join(", ")})
+              </button>
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
 function Flow() {
   const router = useRouter();
   const reducedMotion = useReducedMotion() ?? false;
   const theme = useTheme((s) => s.theme);
   const store = useSemester();
-  const { semester, wishlist, windows, events, trips, weekendLength } = store;
+  const { semester, wishlist, windows, trips, weekendLength, friends, classes, events } = store;
 
   const [step, setStep] = useState(0);
+  const at = STEPS[step].id;
   const [form, setForm] = useState<Form>(() => initialForm(useSemester.getState().semester));
   const [errors, setErrors] = useState<Partial<Record<keyof Form, string>>>({});
   const [selectedWindowId, setSelectedWindowId] = useState<string | null>(null);
@@ -85,22 +341,30 @@ function Flow() {
   const dock = useRef<HTMLDivElement>(null);
   const insets = useInsets(bar, dock);
 
-  const home = step === 0 ? (CITIES[form.cityId] ?? null) : semester ? CITIES[semester.cityId] : null;
+  const home = at === "home" ? (CITIES[form.cityId] ?? null) : semester ? CITIES[semester.cityId] : null;
   const sorted = useMemo(() => sortWindows(windows), [windows]);
   const selectedWindow = windows.find((w) => w.id === selectedWindowId) ?? null;
   const tripByWindow = useMemo(() => new Map(trips.map((t) => [t.windowId, t])), [trips]);
+
+  const friendNames = useMemo(() => {
+    const out = new Map<string, string[]>();
+    for (const f of friends) out.set(f.programCityId, [...(out.get(f.programCityId) ?? []), f.name.split(" ")[0]]);
+    return out;
+  }, [friends]);
 
   const globe = useMemo(
     () =>
       buildGlobe({
         home,
-        wishlist: step >= 1 ? wishlist : [],
-        trips: step === 3 ? trips : [],
+        wishlist: at === "home" ? [] : wishlist,
+        trips: at === "draft" ? trips : [],
         selectedCityId: focusCityId,
-        showCandidates: step <= 1,
-        showRanks: step === 1 || step === 2,
+        showCandidates: at === "home" || at === "wishlist",
+        showRanks: at === "wishlist" || at === "weekends",
+        // On the friends step, each friend's name sits under their program city.
+        friendsByCity: at === "friends" ? friendNames : undefined,
       }),
-    [home, wishlist, trips, step, focusCityId],
+    [home, wishlist, trips, at, focusCityId, friendNames],
   );
 
   const set = <K extends keyof Form>(key: K, value: Form[K]) => {
@@ -109,14 +373,14 @@ function Flow() {
   };
 
   const onGlobeSelect = (id: string) => {
-    if (step === 0) set("cityId", id);
-    else if (step === 1 && id !== semester?.cityId) store.toggleWish(id);
+    if (at === "home") set("cityId", id);
+    else if (at === "wishlist" && id !== semester?.cityId) store.toggleWish(id);
     else setFocusCityId((c) => (c === id ? null : id));
     navigator.vibrate?.(8);
   };
 
   const next = () => {
-    if (step === 0) {
+    if (at === "home") {
       const e = validate(form);
       setErrors(e);
       if (Object.keys(e).length > 0) return;
@@ -132,22 +396,31 @@ function Flow() {
       });
     }
     // Most students are free most weekends: start with all of them marked, and take off the busy ones.
-    if (step === 1 && useSemester.getState().windows.length === 0) store.markAllWeekends();
-    if (step === 2) store.replan();
-    if (step === 3) {
-      router.push("/");
+    if (at === "timetable" && useSemester.getState().windows.length === 0) {
+      store.markAllWeekends();
+      // Stretch weekends around class-free days and add breaks, from the timetable you just gave.
+      const st = useSemester.getState();
+      // With no classes every weekday looks free, so only breaks are worth adding then.
+      if (st.semester)
+        for (const sug of suggestWindows(st.semester, st.classes, st.events, st.windows))
+          if (st.classes.length > 0 || st.events.some((e) => e.kind === "break" && rangesOverlap(e.start, e.end, sug.start, sug.end))) store.acceptSuggestion(sug);
+    }
+    if (at === "budget") store.replan();
+    if (at === "draft") {
+      // Straight into the first trip, so the plan turns into something real.
+      router.push(first && "href" in first.action ? first.action.href : "/");
       return;
     }
     setFocusCityId(null);
     setStep((s) => s + 1);
   };
 
-  const canNext = step === 1 ? wishlist.length > 0 : step === 2 ? windows.length > 0 : true;
+  const canNext = at === "wishlist" ? wishlist.length > 0 : at === "weekends" ? windows.length > 0 : true;
+  // The trip the draft hands you to first: the soonest one, ready to plan.
+  const hasBudget = useSemester((s) => s.budget.total > 0);
+  const first = at === "draft" && trips.length ? nextStep({ today: todayISO(), windows, trips, wishlist, hasBudget, cities: CITIES }) : null;
   // The draft is the optimizer's own output, so running it again gives the same plan plus the bench.
-  const bench = useMemo(
-    () => (step === 3 ? (replan({ ...useSemester.getState(), trips, wishlist, windows })?.bench ?? []) : []),
-    [step, trips, wishlist, windows],
-  );
+  const bench = useMemo(() => (at === "draft" ? (replan({ ...useSemester.getState(), trips, wishlist, windows })?.bench ?? []) : []), [at, trips, wishlist, windows]);
 
   return (
     <main className="app">
@@ -168,8 +441,8 @@ function Flow() {
       <div ref={dock} className="dock dock-tall">
         <section className="sheet" aria-labelledby="step-title">
           <div className="sheet-head">
-            <p className="steps" aria-label={`Step ${step + 1} of ${STEPS.length}: ${STEPS[step]}`}>
-              {STEPS.map((name, i) => (
+            <p className="steps" aria-label={`Step ${step + 1} of ${STEPS.length}: ${STEPS[step].name}`}>
+              {STEPS.map(({ name }, i) => (
                 <i key={name} data-state={i < step ? "done" : i === step ? "now" : "todo"} />
               ))}
               <span>
@@ -177,15 +450,18 @@ function Flow() {
               </span>
             </p>
 
-            {step === 0 && (
+            {at === "home" && (
               <>
                 <h1 id="step-title" className="sheet-title">
                   Where&rsquo;s home this semester?
                 </h1>
-                <p className="sheet-lede">Abroad! fits your weekend trips around your semester. Three quick questions: where you live, where you want to go, and when you&rsquo;re free.</p>
+                <p className="sheet-lede">
+                  Abroad! fits your weekend trips around your semester. A few minutes now: where you live, where you want to go, your timetable, friends abroad and how you like to
+                  travel. Skip anything you don&rsquo;t know yet.
+                </p>
               </>
             )}
-            {step === 1 && (
+            {at === "wishlist" && (
               <>
                 <h1 id="step-title" className="sheet-title">
                   Where do you want to go?
@@ -193,7 +469,18 @@ function Flow() {
                 <p className="sheet-lede">Add every city you&rsquo;d like to see. Mark the ones you can&rsquo;t miss as Must; you can change this any time.</p>
               </>
             )}
-            {step === 2 && (
+            {at === "timetable" && (
+              <>
+                <h1 id="step-title" className="sheet-title">
+                  Classes, exams and breaks
+                </h1>
+                <p className="sheet-lede">
+                  Add what you know so far. Class days show which weekends can run long, trips stay clear of exams, and breaks become longer trips. Skip it if you don&rsquo;t have
+                  a timetable yet.
+                </p>
+              </>
+            )}
+            {at === "weekends" && (
               <>
                 <h1 id="step-title" className="sheet-title">
                   When are you free?
@@ -201,7 +488,23 @@ function Flow() {
                 <p className="sheet-lede">Every weekend starts out free. Tap any weekend you&rsquo;re busy to take it off. You can change this any time.</p>
               </>
             )}
-            {step === 3 && (
+            {at === "friends" && (
+              <>
+                <h1 id="step-title" className="sheet-title">
+                  Who else is abroad?
+                </h1>
+                <p className="sheet-lede">Add friends at other programs to see when you&rsquo;re in the same city. Abroad! only ever knows the city, never a live location.</p>
+              </>
+            )}
+            {at === "budget" && (
+              <>
+                <h1 id="step-title" className="sheet-title">
+                  Budget and travel style
+                </h1>
+                <p className="sheet-lede">How you like to travel shapes what every trip costs and how its days run. You can change any of it later.</p>
+              </>
+            )}
+            {at === "draft" && (
               <>
                 <h1 id="step-title" className="sheet-title">
                   Your first draft
@@ -215,7 +518,7 @@ function Flow() {
           </div>
 
           <div className="sheet-body">
-            {step === 0 && (
+            {at === "home" && (
               <form
                 id="home-form"
                 noValidate
@@ -225,7 +528,7 @@ function Flow() {
                 }}
               >
                 <label className="field">
-                  <span>City</span>
+                  <span>Home city</span>
                   <select value={form.cityId} onChange={(e) => set("cityId", e.target.value)} aria-invalid={Boolean(errors.cityId)}>
                     <option value="">Pick a city</option>
                     {REGIONS.map((region) => (
@@ -253,17 +556,23 @@ function Flow() {
                 </div>
                 {errors.start && <p className="field-error">{errors.start}</p>}
                 {errors.end && <p className="field-error">{errors.end}</p>}
-
               </form>
             )}
 
-            {step === 1 && <WishlistEditor home={home} guideLinks={false} />}
+            {at === "wishlist" && <WishlistEditor home={home} guideLinks={false} />}
 
-            {step === 2 && semester && (
+            {at === "timetable" && semester && <TimetableStep semester={semester} />}
+
+            {at === "weekends" && semester && (
               <>
                 <div className="field">
-                  <span id="weekend-label">A usual weekend for you</span>
-                  <div className="chips" role="radiogroup" aria-labelledby="weekend-label">
+                  <span id="weekend-label" className="field-heading">
+                    Weekend preset
+                  </span>
+                  <p id="weekend-hint" className="field-hint">
+                    Sets the days for every free weekend at once. Tap a weekend in the calendar to change just that one.
+                  </p>
+                  <div className="chips" role="radiogroup" aria-labelledby="weekend-label" aria-describedby="weekend-hint">
                     {WEEKEND_OPTIONS.map((o) => (
                       <button
                         key={o.n}
@@ -271,7 +580,11 @@ function Flow() {
                         role="radio"
                         className="chip"
                         aria-checked={weekendLength === o.n}
-                        onClick={() => store.setWeekendLength(o.n)}
+                        onClick={() => {
+                          store.setWeekendLength(o.n);
+                          // After Clear all, picking a preset marks every weekend again.
+                          if (useSemester.getState().windows.length === 0) store.markAllWeekends();
+                        }}
                       >
                         {o.label}
                       </button>
@@ -279,9 +592,6 @@ function Flow() {
                   </div>
                 </div>
                 <div className="tools">
-                  <button type="button" className="btn btn-quiet btn-small" onClick={store.markAllWeekends}>
-                    Mark every weekend
-                  </button>
                   <button
                     type="button"
                     className="btn btn-quiet btn-small"
@@ -313,6 +623,7 @@ function Flow() {
                   end={semester.end}
                   windows={windows}
                   events={events}
+                  classes={classes}
                   selectedId={selectedWindowId}
                   onDay={(day) => {
                     store.toggleWeekend(day);
@@ -324,7 +635,23 @@ function Flow() {
               </>
             )}
 
-            {step === 3 && semester && (
+            {at === "friends" && semester && (
+              <>
+                {friends.length > 0 && (
+                  <ul className="friends" aria-label="Friends you added">
+                    {friends.map((f) => (
+                      <FriendCard key={f.id} friend={f} semester={semester} />
+                    ))}
+                  </ul>
+                )}
+                <VisitFriends />
+                <AddFriends />
+              </>
+            )}
+
+            {at === "budget" && <BudgetStep />}
+
+            {at === "draft" && semester && (
               <>
                 <ol className="rows" aria-label="Draft plan by weekend">
                   {sorted.map((w) => {
@@ -334,8 +661,10 @@ function Flow() {
                       <li className="row" key={w.id} data-open={!c || undefined}>
                         <span className="row-date mono">{formatRange(w.start, w.end)}</span>
                         <div className="row-main">
-                          <div className="row-title">{c ? c.name : "Open"}</div>
-                          <div className="row-sub">{windowDays(w)} days</div>
+                          <div className="row-title">{t && c ? tripTitle(t) : "Open"}</div>
+                          <div className="row-sub">
+                            {windowDays(w)} days{t?.also?.length ? ", close enough to do in one weekend" : ""}
+                          </div>
                         </div>
                       </li>
                     );
@@ -357,15 +686,23 @@ function Flow() {
                     {bench.length > 6 && <p className="row-sub">And {bench.length - 6} more.</p>}
                   </section>
                 )}
-                <p className="sheet-lede draft-next">
-                  Next, <Link href="/schedule">add your class schedule</Link> to find long weekends you might be missing.
-                </p>
+                {first ? (
+                  <div className="draft-first">
+                    <p className="draft-first-title">First up: {first.title.replace(/^Let's plan your trip to /, "")}</p>
+                    <p className="row-sub">{first.detail} After that come what to see and the day-by-day plan, one step at a time.</p>
+                    <Link className="text-link" href="/">
+                      Or look around the map first
+                    </Link>
+                  </div>
+                ) : (
+                  <p className="sheet-lede draft-next">Your map has the whole semester. Tap any trip to plan it.</p>
+                )}
               </>
             )}
           </div>
 
           <div className="sheet-foot">
-            {step === 0 ? (
+            {at === "home" ? (
               <button
                 type="button"
                 className="btn btn-quiet"
@@ -381,9 +718,17 @@ function Flow() {
                 Back
               </button>
             )}
-            {!canNext && <p className="sheet-hint">{step === 1 ? "Add a city to go on." : "Mark a free weekend to go on."}</p>}
+            {!canNext && <p className="sheet-hint">{at === "wishlist" ? "Add a city to go on." : "Mark a free weekend to go on."}</p>}
             <button type="button" className="btn btn-primary" onClick={next} disabled={!canNext}>
-              {step === 3 ? "Open my map" : step === 2 ? "Draft my semester" : "Next"}
+              {at === "draft"
+                ? first && "href" in first.action
+                  ? `Plan my trip to ${CITIES[tripByWindow.get(first.windowId ?? "")?.cityId ?? ""]?.name ?? "it"}`
+                  : "Open my map"
+                : at === "budget"
+                  ? "Draft my semester"
+                  : (at === "friends" && friends.length === 0) || (at === "timetable" && classes.length === 0 && events.length === 0)
+                    ? "Skip for now"
+                    : "Next"}
             </button>
           </div>
         </section>

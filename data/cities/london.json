@@ -591,8 +591,8 @@
     "Elizabeth line Heathrow fare up to GBP 15.50; Zone 1-6 cap frozen at GBP 16.30"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "min_stay_days": 3,
+    "ideal_stay_days": 3,
     "trip_tags": [
       "museums",
       "nightlife",

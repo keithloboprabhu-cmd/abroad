@@ -520,8 +520,8 @@
     "City-tax rates set from 1 July 2025 run up to EUR 5 a night in 5-star hotels"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "street-food",
       "history",

@@ -545,8 +545,8 @@
     "A network of five 'bustram' rapid bus lines is being rolled out to fill gaps between tram lines"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "beach",
       "student-life",

@@ -451,8 +451,8 @@
     "Several historic ascensores remain closed for repair; check which lines are running before you go"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "street-art",
       "viewpoints",

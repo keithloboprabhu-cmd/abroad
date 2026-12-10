@@ -494,8 +494,8 @@
     "AT fares rose by an average of 5.1% on 1 February 2026; contactless daily cap NZD 20, HOP seven-day cap NZD 50"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "harbour",
       "islands",

@@ -504,8 +504,8 @@
     "2026 Barik metro fare: EUR 0.61 per zone-1 trip"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "architecture",
       "art",

@@ -559,8 +559,8 @@
     "Load shedding has been suspended since May 2025; Eskom said in April 2026 the Western Cape had been taken off load-reduction schedules"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 6,
+    "min_stay_days": 2,
+    "ideal_stay_days": 2,
     "trip_tags": [
       "hiking",
       "beaches",

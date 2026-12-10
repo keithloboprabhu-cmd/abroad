@@ -57,11 +57,30 @@ export function useTripPlan(city: City, w: TravelWindow, trip: Trip) {
   // Your flight times plan day 1 and the last day, unless you set them by hand.
   const arrive = trip.arrive ?? trip.flight?.out.arrives;
   const leave = trip.leave ?? trip.flight?.back?.departs;
+  const usualPace = useSemester((st) => st.prefs.pace);
   const input: ScheduleInput = useMemo(
-    () => ({ start: w.start, days, stops, places, base, arrive, leave, transfer, pace: trip.pace, evenings: trip.evenings, nightArea, tz: city.tz, dayTrips }),
+    () => ({ start: w.start, days, stops, places, base, arrive, leave, transfer, pace: trip.pace ?? usualPace, evenings: trip.evenings, nightArea, tz: city.tz, dayTrips }),
     // base and transfer are rebuilt each render from stable inputs.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [w.start, days, stops, places, base.lat, base.lon, base.name, arrive, leave, transfer?.minutes, transfer?.label, trip.pace, trip.evenings, nightArea, city.tz, dayTrips],
+    [
+      w.start,
+      days,
+      stops,
+      places,
+      base.lat,
+      base.lon,
+      base.name,
+      arrive,
+      leave,
+      transfer?.minutes,
+      transfer?.label,
+      trip.pace,
+      usualPace,
+      trip.evenings,
+      nightArea,
+      city.tz,
+      dayTrips,
+    ],
   );
   const schedule = useMemo(() => buildSchedule(input), [input]);
   const problems = problemsOf(schedule);

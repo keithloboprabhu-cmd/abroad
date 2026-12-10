@@ -434,8 +434,8 @@
     "Vamus Aerobus runs about 8 times daily in summer but only twice daily in winter"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "beach",
       "hiking",

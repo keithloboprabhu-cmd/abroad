@@ -11,7 +11,7 @@
 import { overSafeSpend } from "./budget";
 import { formatLong, formatRange } from "./dates";
 import { whereIs } from "./friends";
-import type { City, Friend, FriendPresence, ISODate, TravelWindow, Trip, WishlistItem } from "./model";
+import { tripCityIds, type City, type Friend, type FriendPresence, type ISODate, type TravelWindow, type Trip, type WishlistItem } from "./model";
 import { sortWindows } from "./windows";
 
 export type NudgeAction =
@@ -67,14 +67,16 @@ export function buildNudges(input: NudgeInput): Nudge[] {
   const { home, cities, today } = input;
   const upcoming = sortWindows(input.windows).filter((w) => w.start >= today);
   const tripByWindow = new Map(input.trips.map((t) => [t.windowId, t]));
-  const tripByCity = new Map(input.trips.map((t) => [t.cityId, t]));
+  const tripByCity = new Map(input.trips.flatMap((t) => tripCityIds(t).map((id) => [id, t] as const)));
+  // A weekend with several nearby cities moves as one, so price nudges leave it alone.
+  const grouped = (t: Trip | undefined) => Boolean(t?.also?.length);
   const out: Nudge[] = [];
 
   // ---- Price timing ----
   for (const item of input.wishlist) {
     const city = cities[item.cityId];
     const current = tripByCity.get(item.cityId);
-    if (!city || isCommitted(current)) continue;
+    if (!city || isCommitted(current) || grouped(current)) continue;
 
     if (current) {
       // An idea with a window: is another window you could use clearly cheaper?
@@ -85,7 +87,7 @@ export function buildNudges(input: NudgeInput): Nudge[] {
       for (const w of upcoming) {
         if (w.id === from.id || !input.fits(city, w)) continue;
         const other = tripByWindow.get(w.id);
-        if (isCommitted(other)) continue;
+        if (isCommitted(other) || grouped(other)) continue;
         // A swap only works if the trip coming back the other way fits too.
         if (other && !input.fits(cities[other.cityId], from)) continue;
         const fare = input.fareFor(city, w);

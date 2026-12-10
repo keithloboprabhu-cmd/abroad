@@ -491,8 +491,8 @@
     "Kraków is consulting on a PLN 5 per night tourist fee that a new national law would allow from 1 January 2027"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "budget",
       "history",

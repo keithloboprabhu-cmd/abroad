@@ -536,8 +536,8 @@
     "Paris tourist tax rates rose 1 Jan 2026"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "min_stay_days": 3,
+    "ideal_stay_days": 3,
     "trip_tags": [
       "art",
       "museums",

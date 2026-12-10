@@ -495,8 +495,8 @@
     "CDC notice on multidrug-resistant typhoid in travellers returning from Senegal (18 November 2026)"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "history",
       "music",

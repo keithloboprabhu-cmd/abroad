@@ -494,8 +494,8 @@
     "Carnival 2027 Special Group parades run over three nights (7-9 February 2027)"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 2,
+    "ideal_stay_days": 2,
     "trip_tags": [
       "beach",
       "nightlife",

@@ -439,7 +439,13 @@ a.nudge-action {
     align-content: end;
   }
 
-  .dock .board-rows {
+  .dock .dep-rows {
     max-height: max(96px, calc(100dvh - 560px));
   }
+}
+
+/* Next step: a blue arrow, the one path through the semester. */
+.nudge-kind[data-type="next"] i {
+  background: var(--airmail-blue);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
 }

@@ -19,6 +19,9 @@ export function usePlan(): { state: PlanState; ctx: PlanContext | null; parts: R
       budget: s.budget,
       expenses: s.expenses,
       clock: s.clock,
+      prefs: s.prefs,
+      friends: s.friends,
+      presences: s.presences,
     })),
   );
   const ctx = useMemo(() => planContext(state), [state]);

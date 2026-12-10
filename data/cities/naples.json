@@ -528,8 +528,8 @@
     "Naples hosts the 38th America's Cup in 2027; expect higher prices and fuller hotels around the race dates"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "food",
       "history",

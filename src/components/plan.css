@@ -1078,13 +1078,13 @@
 .board-wrap {
   min-width: 0;
 }
-.board {
+.day-board {
   display: grid;
   grid-auto-flow: row;
   gap: 12px;
 }
 @media (min-width: 720px) {
-  .board {
+  .day-board {
     display: flex;
     align-items: flex-start;
     overflow-x: auto;

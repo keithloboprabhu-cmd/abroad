@@ -458,8 +458,8 @@
     "Entry fees at Yucatán's major ruins rose for 2026 (Uxmal MXN 586 and Ek Balam MXN 691 for foreign visitors)"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 6,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "maya-ruins",
       "cenotes",

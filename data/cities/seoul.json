@@ -522,8 +522,8 @@
     "The AREX Express from Incheon to Seoul Station costs KRW 13,000 (43 minutes from Terminal 1)"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 2,
+    "ideal_stay_days": 2,
     "trip_tags": [
       "food",
       "nightlife",

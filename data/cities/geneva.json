@@ -509,8 +509,8 @@
     "The canton's tourist tax page (updated May 2026) sets CHF 4.25 per person per night for every category except campsites"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "lake",
       "international",

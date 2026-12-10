@@ -552,8 +552,8 @@
     "Tienda León sells cheaper web fares on its airport buses (Ezeiza to the center ARS 16,500 online)"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 2,
+    "ideal_stay_days": 2,
     "trip_tags": [
       "food",
       "nightlife",

@@ -51,7 +51,6 @@ export function demoSemester(): SemesterData {
   ];
 
   const events: DatedEvent[] = [
-    { id: "e1", kind: "excursion", name: "Bath and Stonehenge", start: "2027-02-27", end: "2027-02-27" },
     { id: "e2", kind: "exam", name: "Midterms", start: "2027-03-04", end: "2027-03-05" },
     { id: "e3", kind: "break", name: "Easter break", start: "2027-03-26", end: "2027-04-02" },
     { id: "e4", kind: "exam", name: "Finals", start: "2027-04-19", end: "2027-04-23" },

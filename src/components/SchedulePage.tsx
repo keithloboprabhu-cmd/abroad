@@ -4,10 +4,10 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { CITIES } from "@/data/cities";
-import { WEEKDAYS_SHORT, formatRange, formatWithWeekday, isISODate } from "@/lib/dates";
-import type { EventKind, Semester } from "@/lib/model";
+import { WEEKDAYS_SHORT, formatRange, formatWithWeekday } from "@/lib/dates";
+import type { Semester } from "@/lib/model";
 import { benchText } from "@/lib/optimizer/optimize";
-import { currentBench } from "@/lib/plan";
+import { currentBench, todayISO } from "@/lib/plan";
 import { useSemester } from "@/lib/store";
 import { findConflicts, suggestWindows, windowDays } from "@/lib/windows";
 import { SemesterCalendar } from "./SemesterCalendar";
@@ -17,148 +17,20 @@ import { TagBoard, type TagDef } from "./Tags";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
 import { WindowEditor } from "./WindowEditor";
-import { clockOf } from "@/lib/openingHours";
+import { ClassList, DateList } from "./ScheduleEditor";
 import "./app.css";
 import "./ui.css";
 import "./onboarding.css";
 import "./schedule.css";
 
-const KINDS: { kind: EventKind; label: string }[] = [
-  { kind: "exam", label: "Exam" },
-  { kind: "excursion", label: "Excursion" },
-  { kind: "break", label: "Break" },
-];
-const KIND_LABEL: Record<EventKind, string> = { exam: "Exam", excursion: "Excursion", break: "Break" };
-
-type Topic = "classes" | "dates" | "weekends" | "bench";
+type Topic = "classes" | "exams" | "breaks" | "weekends" | "bench";
 const TOPIC_LABEL: Record<Topic, string> = {
   classes: "Classes",
-  dates: "Exams and breaks",
+  exams: "Exams",
+  breaks: "Breaks",
   weekends: "Long weekends",
   bench: "Cities waiting",
 };
-
-function RemoveIcon() {
-  return (
-    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-      <path d="m4 4 8 8M12 4l-8 8" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-function ClassForm() {
-  const addClass = useSemester((s) => s.addClass);
-  const [name, setName] = useState("");
-  const [weekdays, setWeekdays] = useState<number[]>([]);
-  const [startTime, setStartTime] = useState("10:00");
-  const [endTime, setEndTime] = useState("11:30");
-  const [error, setError] = useState("");
-
-  const submit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!name.trim()) return setError("Give the class a name.");
-    if (weekdays.length === 0) return setError("Pick the days it meets.");
-    if (endTime <= startTime) return setError("Pick an end time after the start.");
-    addClass({ name: name.trim(), weekdays: [...weekdays].sort(), startTime, endTime });
-    setName("");
-    setWeekdays([]);
-    setError("");
-  };
-
-  return (
-    <form className="add-form" onSubmit={submit} noValidate>
-      <label className="field">
-        <span>Class name</span>
-        <input type="text" value={name} onChange={(e) => setName(e.target.value)} />
-      </label>
-      <div className="field">
-        <span id="days-label">Meets on</span>
-        <div className="chips" role="group" aria-labelledby="days-label">
-          {WEEKDAYS_SHORT.map((d, i) => (
-            <button
-              key={d}
-              type="button"
-              className="chip"
-              aria-pressed={weekdays.includes(i)}
-              onClick={() => setWeekdays((w) => (w.includes(i) ? w.filter((x) => x !== i) : [...w, i]))}
-            >
-              {d}
-            </button>
-          ))}
-        </div>
-      </div>
-      <div className="field-row">
-        <label className="field">
-          <span>Starts</span>
-          <input type="time" value={startTime} onChange={(e) => setStartTime(e.target.value)} />
-        </label>
-        <label className="field">
-          <span>Ends</span>
-          <input type="time" value={endTime} onChange={(e) => setEndTime(e.target.value)} />
-        </label>
-      </div>
-      {error && <p className="field-error">{error}</p>}
-      <button type="submit" className="btn btn-quiet">
-        Add class
-      </button>
-    </form>
-  );
-}
-
-function EventForm({ semester }: { semester: Semester }) {
-  const addEvent = useSemester((s) => s.addEvent);
-  const [kind, setKind] = useState<EventKind>("exam");
-  const [name, setName] = useState("");
-  const [start, setStart] = useState("");
-  const [end, setEnd] = useState("");
-  const [error, setError] = useState("");
-
-  const submit = (e: React.FormEvent) => {
-    e.preventDefault();
-    const last = end || start;
-    if (!isISODate(start)) return setError("Add the date.");
-    if (!isISODate(last) || last < start) return setError("Pick an end date on or after the start.");
-    if (last < semester.start || start > semester.end) return setError("That's outside your semester dates.");
-    addEvent({ kind, name: name.trim() || KIND_LABEL[kind], start, end: last });
-    setName("");
-    setStart("");
-    setEnd("");
-    setError("");
-  };
-
-  return (
-    <form className="add-form" onSubmit={submit} noValidate>
-      <div className="field">
-        <span id="kind-label">What is it?</span>
-        <div className="chips" role="radiogroup" aria-labelledby="kind-label">
-          {KINDS.map((k) => (
-            <button key={k.kind} type="button" role="radio" className="chip" aria-checked={kind === k.kind} onClick={() => setKind(k.kind)}>
-              {k.label}
-            </button>
-          ))}
-        </div>
-      </div>
-      <label className="field">
-        <span>Name (optional)</span>
-        <input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder={kind === "break" ? "Reading week" : kind === "exam" ? "Midterm" : "Day trip"} />
-      </label>
-      <div className="field-row">
-        <label className="field">
-          <span>From</span>
-          <input type="date" value={start} min={semester.start} max={semester.end} onChange={(e) => setStart(e.target.value)} />
-        </label>
-        <label className="field">
-          <span>To (if longer)</span>
-          <input type="date" value={end} min={start || semester.start} max={semester.end} onChange={(e) => setEnd(e.target.value)} />
-        </label>
-      </div>
-      {error && <p className="field-error">{error}</p>}
-      <button type="submit" className="btn btn-quiet">
-        Add date
-      </button>
-    </form>
-  );
-}
 
 function Schedule({ semester }: { semester: Semester }) {
   const classes = useSemester((s) => s.classes);
@@ -178,10 +50,10 @@ function Schedule({ semester }: { semester: Semester }) {
 
   // One tag per part of the timetable, each with its answer up front.
   const classDays = [...new Set(classes.flatMap((c) => c.weekdays))].sort((x, y) => x - y);
-  const kinds = (Object.keys(KIND_LABEL) as EventKind[]).flatMap((k) => {
-    const n = events.filter((e) => e.kind === k).length;
-    return n ? [`${n} ${KIND_LABEL[k].toLowerCase()}${n === 1 ? "" : "s"}`] : [];
-  });
+  const exams = events.filter((e) => e.kind === "exam");
+  const breaks = events.filter((e) => e.kind === "break");
+  const firstOf = (list: typeof events) => [...list].sort((a, b) => (a.start < b.start ? -1 : 1))[0];
+  const nextExam = firstOf(exams.filter((e) => e.end >= todayISO()));
   const tags: TagDef[] = [
     {
       id: "classes",
@@ -192,14 +64,22 @@ function Schedule({ semester }: { semester: Semester }) {
       sub: classes.length === 0 ? "Add them to find long weekends" : `On ${classDays.map((d) => WEEKDAYS_SHORT[d]).join(" ")}`,
     },
     {
-      id: "dates",
-      label: TOPIC_LABEL.dates,
+      id: "exams",
+      label: TOPIC_LABEL.exams,
       icon: "calendar",
       accent: "coral",
-      answer: events.length === 0 ? "None yet" : `${events.length} ${events.length === 1 ? "date" : "dates"}`,
-      sub: events.length === 0 ? "Add exams so trips miss them" : kinds.join(", "),
+      answer: exams.length === 0 ? "None yet" : `${exams.length} ${exams.length === 1 ? "exam" : "exams"}`,
+      sub: exams.length === 0 ? "Add them so trips miss them" : nextExam ? `Next: ${nextExam.name}, ${formatRange(nextExam.start, nextExam.end)}` : "All done",
     },
-    ...(classes.length > 0
+    {
+      id: "breaks",
+      label: TOPIC_LABEL.breaks,
+      icon: "plane",
+      accent: "lilac",
+      answer: breaks.length === 0 ? "None yet" : `${breaks.length} ${breaks.length === 1 ? "break" : "breaks"}`,
+      sub: breaks.length === 0 ? "Add one for a longer trip" : `${firstOf(breaks).name}, ${formatRange(firstOf(breaks).start, firstOf(breaks).end)}`,
+    },
+    ...(classes.length > 0 || breaks.length > 0
       ? [
           {
             id: "weekends",
@@ -207,7 +87,9 @@ function Schedule({ semester }: { semester: Semester }) {
             icon: "when",
             accent: "sunflower",
             answer: suggestions.length === 0 ? "All added" : `${suggestions.length} to add`,
-            sub: suggestions[0] ? `First: ${formatWithWeekday(suggestions[0].start)} – ${formatWithWeekday(suggestions[0].end)}` : "Every long weekend your timetable allows",
+            sub: suggestions[0]
+              ? `First: ${suggestions[0].reason === "Weekend" ? "" : `${suggestions[0].reason}, `}${formatWithWeekday(suggestions[0].start)} – ${formatWithWeekday(suggestions[0].end)}`
+              : "Every long weekend your timetable allows",
           } satisfies TagDef,
         ]
       : []),
@@ -235,7 +117,7 @@ function Schedule({ semester }: { semester: Semester }) {
       <div className="page-body">
         <header className="page-head">
           <h1 className="sheet-title">Your schedule</h1>
-          <p className="sheet-lede">Tap a weekend on the calendar to add or remove it. Add classes and exams so trips miss them.</p>
+          <p className="sheet-lede">Your classes, exams and breaks decide which weekends are free. Tap a weekend on the calendar to add or remove it.</p>
         </header>
 
         <div className="schedule-grid">
@@ -252,9 +134,7 @@ function Schedule({ semester }: { semester: Semester }) {
                 <span className="mono tools-count">{windows.length} free</span>
               </div>
               {conflictIds.size > 0 && (
-                <p className="flag">
-                  {conflictIds.size === 1 ? "One weekend clashes" : `${conflictIds.size} weekends clash`} with an exam or excursion. Tap a striped weekend to fix it.
-                </p>
+                <p className="flag">{conflictIds.size === 1 ? "One weekend clashes" : `${conflictIds.size} weekends clash`} with an exam. Tap a striped weekend to fix it.</p>
               )}
               {selected && (
                 <WindowEditor
@@ -274,6 +154,7 @@ function Schedule({ semester }: { semester: Semester }) {
                 end={semester.end}
                 windows={windows}
                 events={events}
+                classes={classes}
                 selectedId={selectedId}
                 conflictIds={conflictIds}
                 tripNames={tripNames}
@@ -299,54 +180,9 @@ function Schedule({ semester }: { semester: Semester }) {
           label={topic ? TOPIC_LABEL[topic] : "Timetable"}
           head={topic && <TopicSwitch value={topic} options={tags.map((t) => ({ id: t.id as Topic, label: TOPIC_LABEL[t.id as Topic] }))} onChange={setTopic} label="Show" />}
         >
-          {topic === "classes" && (
-            <>
-              {classes.length === 0 ? (
-                <p className="empty">No classes yet. Add one below and we&rsquo;ll spot long weekends you could take.</p>
-              ) : (
-                <ul className="rows">
-                  {classes.map((c) => (
-                    <li className="row" key={c.id}>
-                      <div className="row-main">
-                        <div className="row-title">{c.name}</div>
-                        <div className="row-sub mono">
-                          {c.weekdays.map((d) => WEEKDAYS_SHORT[d]).join(" ")} {clockOf(c.startTime)}–{clockOf(c.endTime)}
-                        </div>
-                      </div>
-                      <button type="button" className="icon-btn" onClick={() => store.removeClass(c.id)} aria-label={`Remove ${c.name}`}>
-                        <RemoveIcon />
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              <ClassForm />
-            </>
-          )}
-          {topic === "dates" && (
-            <>
-              {events.length === 0 ? (
-                <p className="empty">No fixed dates yet. Add exams so trips never land on them.</p>
-              ) : (
-                <ul className="rows">
-                  {events.map((e) => (
-                    <li className="row" key={e.id}>
-                      <div className="row-main">
-                        <div className="row-title">{e.name}</div>
-                        <div className="row-sub">
-                          {KIND_LABEL[e.kind]}, <span className="mono">{formatRange(e.start, e.end)}</span>
-                        </div>
-                      </div>
-                      <button type="button" className="icon-btn" onClick={() => store.removeEvent(e.id)} aria-label={`Remove ${e.name}`}>
-                        <RemoveIcon />
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              <EventForm semester={semester} />
-            </>
-          )}
+          {topic === "classes" && <ClassList />}
+          {topic === "exams" && <DateList semester={semester} kind="exam" />}
+          {topic === "breaks" && <DateList semester={semester} kind="break" />}
           {topic === "weekends" && (
             <>
               {suggestions.length > 1 && (

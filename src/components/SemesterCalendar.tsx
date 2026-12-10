@@ -1,7 +1,7 @@
 "use client";
 
 import { addDays, dayOfMonth, formatLong, month, weekStart, weekday, WEEKDAYS_LONG } from "@/lib/dates";
-import type { DatedEvent, ISODate, TravelWindow } from "@/lib/model";
+import type { ClassMeeting, DatedEvent, ISODate, TravelWindow } from "@/lib/model";
 import "./calendar.css";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -12,8 +12,10 @@ interface Props {
   end: ISODate;
   windows: TravelWindow[];
   events?: DatedEvent[];
+  /** Weekly classes: the days they meet get a light tint, except in breaks. */
+  classes?: ClassMeeting[];
   selectedId?: string | null;
-  /** Window ids that clash with an exam or excursion. */
+  /** Window ids that clash with an exam. */
   conflictIds?: Set<string>;
   /** City name per window, for screen readers and tooltips. */
   tripNames?: Record<string, string>;
@@ -25,9 +27,9 @@ interface Props {
 
 /**
  * The semester as week rows, Monday to Sunday. Free windows are bands across
- * the days; exams, excursions and breaks get their own small marks.
+ * the days. Class days are tinted blue, break days lilac, and exams get a diamond.
  */
-export function SemesterCalendar({ start, end, windows, events = [], selectedId, conflictIds, tripNames, onDay, onWindow }: Props) {
+export function SemesterCalendar({ start, end, windows, events = [], classes = [], selectedId, conflictIds, tripNames, onDay, onWindow }: Props) {
   const weeks: ISODate[] = [];
   for (let d = weekStart(start); d <= end; d = addDays(d, 7)) weeks.push(d);
 
@@ -59,8 +61,8 @@ export function SemesterCalendar({ start, end, windows, events = [], selectedId,
               const w = inSemester ? windowAt(day) : undefined;
               const evs = inSemester ? eventsAt(day) : [];
               const exam = evs.find((e) => e.kind === "exam");
-              const excursion = evs.find((e) => e.kind === "excursion");
               const brk = evs.find((e) => e.kind === "break");
+              const todays = brk ? [] : classes.filter((c) => c.weekdays.includes(weekday(day)));
               const edge = w ? (w.start === day ? "start" : w.end === day ? "end" : "mid") : undefined;
               const selected = Boolean(w && w.id === selectedId);
               const conflict = Boolean(w && conflictIds?.has(w.id));
@@ -69,13 +71,12 @@ export function SemesterCalendar({ start, end, windows, events = [], selectedId,
               if (w) parts.push(tripNames?.[w.id] ? `free weekend, ${tripNames[w.id]}` : "free weekend");
               if (conflict) parts.push("clashes with your schedule");
               for (const e of evs) parts.push(e.name || e.kind);
+              if (todays.length) parts.push(`class: ${todays.map((c) => c.name).join(", ")}`);
 
               const content = (
                 <>
                   <span className="cal-num">{dayOfMonth(day)}</span>
                   {exam && <i className="cal-mark cal-exam" />}
-                  {excursion && !exam && <i className="cal-mark cal-excursion" />}
-                  {brk && <i className="cal-break" />}
                 </>
               );
               const shared = {
@@ -85,6 +86,9 @@ export function SemesterCalendar({ start, end, windows, events = [], selectedId,
                 "data-window": edge,
                 "data-selected": selected || undefined,
                 "data-conflict": conflict || undefined,
+                "data-class": (inSemester && todays.length > 0) || undefined,
+                "data-break": (inSemester && Boolean(brk)) || undefined,
+                title: inSemester && todays.length ? todays.map((c) => c.name).join(", ") : undefined,
               };
 
               if (!inSemester || !interactive) {
@@ -115,19 +119,19 @@ export function SemesterCalendar({ start, end, windows, events = [], selectedId,
         <li>
           <i className="cal-key-window" /> Free weekend
         </li>
+        {classes.length > 0 && (
+          <li>
+            <i className="cal-key-day" data-class /> Class day
+          </li>
+        )}
         {events.some((e) => e.kind === "exam") && (
           <li>
             <i className="cal-mark cal-exam" /> Exam
           </li>
         )}
-        {events.some((e) => e.kind === "excursion") && (
-          <li>
-            <i className="cal-mark cal-excursion" /> Excursion
-          </li>
-        )}
         {events.some((e) => e.kind === "break") && (
           <li>
-            <i className="cal-break" /> Break
+            <i className="cal-key-day" data-break /> Break
           </li>
         )}
       </ul>

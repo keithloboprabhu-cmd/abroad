@@ -116,7 +116,7 @@ function Wrapped({ ctx, state }: { ctx: PlanContext; state: PlanState }) {
 
             <section className="wrapped-card" aria-labelledby="w-stickers">
               <h2 id="w-stickers">
-                {stats.cityIds.length} {stats.cityIds.length === 1 ? "sticker" : "stickers"}
+                {stats.cityIds.length} {stats.cityIds.length === 1 ? "stamp" : "stamps"}
               </h2>
               <ul className="wrapped-stickers">
                 {stats.cityIds.map((id, i) => (

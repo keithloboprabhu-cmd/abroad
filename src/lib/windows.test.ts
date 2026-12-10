@@ -75,10 +75,10 @@ describe("classifying and conflicts", () => {
     expect(classifyWindow({ start: "2027-02-13", end: "2027-02-15" }, events)).toBe("break");
   });
 
-  it("flags exams and excursions but not breaks", () => {
+  it("flags exams but not breaks", () => {
     const events = [
       event("exam", "2027-03-15"),
-      event("excursion", "2027-03-20", "2027-03-21"),
+      event("exam", "2027-03-20", "2027-03-21"),
       event("break", "2027-03-12", "2027-03-16"),
     ];
     expect(findConflicts({ start: "2027-03-12", end: "2027-03-15" }, events).map((e) => e.kind)).toEqual(["exam"]);
@@ -120,6 +120,13 @@ describe("suggesting windows from classes", () => {
   it("falls back to plain weekends with a full week of class", () => {
     const s = suggestWindows(semester, [cls([0, 1, 2, 3, 4])], []);
     expect(s[0]).toMatchObject({ start: "2027-01-16", end: "2027-01-17", type: "weekend", reason: "Weekend" });
+  });
+
+  it("with no classes yet, only stretches a weekend into a break", () => {
+    const easter: DatedEvent = { id: "e", kind: "break", name: "Easter break", start: "2027-03-26", end: "2027-04-02" };
+    const s = suggestWindows(semester, [], [easter]);
+    expect(s.filter((x) => x.type !== "weekend").every((x) => x.start <= easter.end && x.end >= easter.start)).toBe(true);
+    expect(s.find((x) => x.start === "2027-01-16")).toMatchObject({ end: "2027-01-17", type: "weekend" });
   });
 
   it("never suggests more than five days or overlapping windows", () => {

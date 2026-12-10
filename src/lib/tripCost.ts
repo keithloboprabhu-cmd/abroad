@@ -50,3 +50,8 @@ export function estimateTripCost(city: City, days: number, fare: number | null, 
 export function cheapestBed(bands: LodgingBand[]): number {
   return bands.length ? Math.min(...bands.map((b) => b.hostel)) : 30;
 }
+
+/** The cheapest private room in the city's neighborhoods; with none listed, the bed fallback. */
+export function cheapestRoom(bands: LodgingBand[]): number {
+  return bands.length ? Math.min(...bands.map((b) => b.privateRoom)) : cheapestBed(bands);
+}

@@ -23,14 +23,14 @@ type DrawnStatus = Exclude<TripStatus, "done">;
 const SURFACE = 1 + RELIEF + 0.003;
 
 /**
- * Tube radius per state, in globe radii at normal zoom. The more committed
- * the trip, the heavier the line: grey dots, a blue line, a thicker red line.
- * Done trips have no arc at all; the sticker on the city says it.
+ * Tube radius per state, in globe radii at normal zoom. Thin lines, told
+ * apart by color: grey dots for an idea, blue once planned, red once booked.
+ * Done trips have no line; the city's gold pin says it.
  */
 const RADIUS: Record<DrawnStatus, number> = {
-  idea: 0.0017,
-  planned: 0.0024,
-  booked: 0.004,
+  idea: 0.0011,
+  planned: 0.0015,
+  booked: 0.0018,
 };
 
 /** A great-circle path that lifts off the surface in the middle. */
@@ -72,7 +72,8 @@ function Arc({
     const a = latLonToVec3(from.lat, from.lon);
     const b = latLonToVec3(to.lat, to.lon);
     const angle = angleBetween(a, b);
-    const lift = Math.min(0.42, Math.max(0.018, angle * 0.16));
+    // A low, gentle arc: enough to read as a flight, not a rainbow.
+    const lift = Math.min(0.2, Math.max(0.012, angle * 0.09));
     const radius = RADIUS[status];
 
     const curve = new RibbonCurve(a, b, lift);
@@ -85,19 +86,8 @@ function Arc({
       length: curve.getLength(),
     });
 
-    // Only committed trips cast a shadow; ideas stay light on the page.
-    const shadow =
-      status === "idea"
-        ? null
-        : {
-            geometry: new TubeGeometry(new RibbonCurve(a, b, 0), segments, radius * 0.8, 5, false),
-            material: makeMatte({
-              color: arcTokens.day.shadow,
-              mode: RIBBON_MODE.planned,
-              baseRadius: radius * 0.8,
-              alpha: 0.14,
-            }),
-          };
+    // No ground shadow: flat lines read faster than floating tubes.
+    const shadow = null as null | { geometry: TubeGeometry; material: ReturnType<typeof makeMatte> };
     return { geometry, material, shadow };
   }, [from.lat, from.lon, to.lat, to.lon, status]);
 

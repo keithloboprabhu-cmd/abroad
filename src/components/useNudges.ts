@@ -4,7 +4,7 @@ import { useMemo } from "react";
 import { useShallow } from "zustand/react/shallow";
 import { CITIES } from "@/data/cities";
 import { money } from "@/data/rates";
-import { isFar } from "@/lib/draftPlan";
+import { minDaysFor } from "@/lib/draftPlan";
 import { buildNudges, type Nudge } from "@/lib/nudges";
 import { fitScore } from "@/lib/optimizer/score";
 import type { PlanContext, PlanState } from "@/lib/plan";
@@ -28,7 +28,7 @@ export function useNudges(ctx: PlanContext | null, state: PlanState): Nudge[] {
       friends,
       presences,
       fareFor: ctx.fareFor,
-      fits: (city, w) => fitScore(windowDays(w), isFar(ctx.home, city)) !== null,
+      fits: (city, w) => fitScore(windowDays(w), minDaysFor(ctx.home, city)) !== null,
       estimateFor: ctx.estimateFor,
       safeSpend: ctx.hasBudget ? ctx.summary.safeSpend : null,
       left: ctx.hasBudget ? ctx.summary.left : null,

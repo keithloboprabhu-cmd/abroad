@@ -496,8 +496,8 @@
     "Beijing-Xiong'an intercity trains link Daxing Airport and Beijing West in under 30 minutes"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 2,
+    "ideal_stay_days": 2,
     "trip_tags": [
       "history",
       "culture",

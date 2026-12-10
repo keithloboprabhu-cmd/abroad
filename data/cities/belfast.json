@@ -533,8 +533,8 @@
     "The Strand Arts Centre in east Belfast reopened in summer 2026 after a GBP 6.5 million refit"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "history",
       "pubs",

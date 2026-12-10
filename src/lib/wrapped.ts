@@ -7,6 +7,7 @@ import { distanceKm } from "./draftPlan";
 import { friendsIn } from "./friends";
 import type { City, Friend, FriendPresence, ISODate, TravelWindow, Trip } from "./model";
 import { sortWindows, windowDays } from "./windows";
+import { tripCityIds } from "./model";
 
 export interface NextTrip {
   trip: Trip;
@@ -43,7 +44,7 @@ export function homeStats(home: City, windows: TravelWindow[], trips: Trip[], ci
     next,
     windowsLeft: upcoming.filter((w) => !committed.has(w.id)).length,
     countries,
-    citiesDone: new Set(done.map((t) => t.cityId)).size,
+    citiesDone: new Set(done.flatMap(tripCityIds)).size,
   };
 }
 

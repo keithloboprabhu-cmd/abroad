@@ -471,8 +471,8 @@
     "A draft national rule (July 2026) would tighten registration for Airbnb-style rentals; not in force at the time of research"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 4,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "beach",
       "history",

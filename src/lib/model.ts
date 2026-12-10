@@ -84,9 +84,9 @@ export interface ClassMeeting {
   endTime: string;
 }
 
-export type EventKind = "exam" | "excursion" | "break";
+export type EventKind = "exam" | "break";
 
-/** Something on fixed dates: an exam, a program excursion, or a break. */
+/** Something on fixed dates: an exam or a break. */
 export interface DatedEvent {
   id: string;
   kind: EventKind;
@@ -202,6 +202,8 @@ export interface Trip {
   id: string;
   windowId: string;
   cityId: string;
+  /** Other cities on the same weekend, close to `cityId`, in the order you visit them after it. */
+  also?: string[];
   status: TripStatus;
   /** Locked picks stay put when the semester is re-planned. */
   locked?: boolean;
@@ -282,6 +284,20 @@ export interface LodgingBand {
   privateRoom: number;
 }
 
+/** How you like to travel. Set once in onboarding; every trip starts from it. */
+export interface TravelPrefs {
+  /** Where you usually sleep: a dorm bed, or a private room or small flat. Costs use the matching price. */
+  stay: "hostel" | "private";
+  /** Stay with a friend for free when one can host you there. */
+  stayWithFriends: boolean;
+  /** What you usually fly with. Budget fares often cover only a small under-seat bag. */
+  bags: "personal" | "carry-on" | "checked";
+  /** How full you like your days; a trip's own pace overrides it. */
+  pace: Pace;
+  /** How many of you usually travel together, for booking searches. */
+  travelers: number;
+}
+
 export interface FixedCost {
   id: string;
   name: string;
@@ -320,6 +336,12 @@ export interface Friend {
   programCityId: string;
   /** They have said you can stay with them in their program city. */
   canHost: boolean;
+  /**
+   * Their public Abroad! account, when they have one. Their trips then come
+   * from their own calendar. Without one they are assumed to be in their
+   * program city every weekend until you add a trip for them.
+   */
+  accountId?: string;
 }
 
 /** A stretch when a friend is somewhere other than their program city. */
@@ -331,4 +353,11 @@ export interface FriendPresence {
   end: ISODate;
   /** They can put you up there (a rented flat with a spare couch, say). */
   canHost: boolean;
+  /** "calendar" when it comes from a linked friend's own account; you cannot edit those. */
+  source?: "calendar";
+}
+
+/** Every city a trip visits: the main one first, then the nearby ones added to the same weekend. */
+export function tripCityIds(t: Pick<Trip, "cityId" | "also">): string[] {
+  return t.also?.length ? [t.cityId, ...t.also] : [t.cityId];
 }

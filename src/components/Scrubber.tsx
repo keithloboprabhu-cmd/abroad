@@ -2,7 +2,7 @@
 
 import { useMemo, useRef } from "react";
 import { addDays, dayOfMonth, diffDays, formatRange, formatShort, month } from "@/lib/dates";
-import type { ISODate, TravelWindow } from "@/lib/model";
+import type { ISODate, TravelWindow, TripStatus } from "@/lib/model";
 import "./scrubber.css";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -11,6 +11,8 @@ export interface ScrubStop {
   window: TravelWindow;
   /** Where you are that window, or null if it is still open. */
   city: string | null;
+  /** The trip's state, which colors its block the same as its line on the globe. */
+  status?: TripStatus;
 }
 
 interface Props {
@@ -103,6 +105,7 @@ export function Scrubber({ start, end, stops, home, value, onChange, company }: 
             key={s.window.id}
             className="scrub-window"
             data-filled={s.city ? true : undefined}
+            data-status={s.city ? s.status : undefined}
             data-current={current?.window.id === s.window.id || undefined}
             style={{
               left: `${pct(s.window.start)}%`,

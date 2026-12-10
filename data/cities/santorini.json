@@ -440,8 +440,8 @@
     "KTEL bus fares updated in May 2026 (EUR 2.20 for most routes from Fira)"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "islands",
       "beaches",

@@ -16,10 +16,11 @@ import "./app.css";
 import "./ui.css";
 import "./schedule.css";
 import "./stickers.css";
+import { tripCityIds } from "@/lib/model";
 
-const LINKS = navFrom("/stickers");
+const LINKS = navFrom("/stamps");
 
-/** Your profile: one die-cut sticker for every city you have been to, and the ones still to earn. */
+/** Your profile: a stamp for every city you have been to, and the ones still to earn. */
 export function StickerBook() {
   const ready = useAppReady();
   const router = useRouter();
@@ -45,7 +46,7 @@ export function StickerBook() {
   const stats = homeStats(ctx.home, windows, state.trips, CITIES, ctx.today);
   const mine = CITY_LIST.filter((c) => earned.has(c.id));
   // With 150 cities in the catalog, only the ones in play are shown as still to earn.
-  const inPlay = new Set([...state.wishlist.map((w) => w.cityId), ...state.trips.map((t) => t.cityId)]);
+  const inPlay = new Set([...state.wishlist.map((w) => w.cityId), ...state.trips.flatMap(tripCityIds)]);
   const rest = CITY_LIST.filter((c) => inPlay.has(c.id) && !earned.has(c.id) && c.id !== ctx.home.id);
   const beyond = CITY_LIST.length - 1 - mine.length - rest.length;
 
@@ -54,9 +55,9 @@ export function StickerBook() {
       <TopBar clock={{ city: ctx.home.name, timeZone: ctx.home.tz }} links={LINKS} />
       <div className="page-body">
         <header className="page-head">
-          <h1 className="sheet-title">Sticker book</h1>
+          <h1 className="sheet-title">Stamp book</h1>
           <p className="sheet-lede">
-            Every city you finish earns its sticker. {mine.length === 0 ? "Mark a trip done to earn your first." : `${mine.length} so far, across ${stats.countries.length + 1} ${stats.countries.length === 0 ? "country" : "countries"}.`}
+            Every city you finish stamps your book. {mine.length === 0 ? "Mark a trip done to earn your first." : `${mine.length} so far, across ${stats.countries.length + 1} ${stats.countries.length === 0 ? "country" : "countries"}.`}
           </p>
         </header>
 
@@ -97,14 +98,14 @@ export function StickerBook() {
           <ul className="sticker-grid">
             {rest.map((c) => (
               <li className="sticker-card" data-locked key={c.id}>
-                <CitySticker city={c} label={`${c.name} sticker, not earned yet`} />
+                <CitySticker city={c} label={`${c.name} stamp, not earned yet`} />
                 <span>{c.name}</span>
                 <span className="sticker-when">Not yet</span>
               </li>
             ))}
           </ul>
           {rest.length === 0 && <p className="empty">Cities on your wishlist show up here until you earn them.</p>}
-          {beyond > 0 && <p className="sheet-lede sticker-beyond">Plus {beyond} more cities in the catalog, each with a sticker to earn.</p>}
+          {beyond > 0 && <p className="sheet-lede sticker-beyond">Plus {beyond} more cities in the catalog, each with a stamp to earn.</p>}
         </section>
       </div>
     </main>

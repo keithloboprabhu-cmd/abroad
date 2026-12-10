@@ -533,8 +533,8 @@
     "New KWS conservation fees in force since 1 October 2025, the first rise in about 18 years"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "wildlife",
       "safari",

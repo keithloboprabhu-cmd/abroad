@@ -447,8 +447,8 @@
     "Chania Urban Bus app sells e-tickets, avoiding the on-board surcharge"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "islands",
       "beaches",

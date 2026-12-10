@@ -497,8 +497,8 @@
     "IVB fares for 2026: single EUR 3.30 (EUR 2.20 reduced for students), 24-hour EUR 7.30, semester ticket EUR 176.70"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "mountains",
       "skiing",

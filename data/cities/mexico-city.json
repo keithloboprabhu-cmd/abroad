@@ -553,8 +553,8 @@
     "Since 16 November 2026 the Metrobús between AICM Terminals 1 and 2 costs MXN 6"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 6,
+    "min_stay_days": 2,
+    "ideal_stay_days": 2,
     "trip_tags": [
       "museums",
       "food",

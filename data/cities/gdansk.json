@@ -465,8 +465,8 @@
     "A new national law raises the maximum tourist fee to PLN 5 a night from 1 January 2027"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "history",
       "beaches",

@@ -213,10 +213,28 @@
 }
 
 .row-price {
+  display: inline-flex;
   flex: none;
+  align-items: center;
+  gap: 6px;
   padding-right: 8px;
   font-size: var(--fs-sm);
   font-weight: var(--fw-strong);
+}
+
+/* A fare well under the route's usual price for that day of the week. The word carries it, not only the green. */
+.deal-tag {
+  display: inline-block;
+  justify-self: start;
+  padding: 2px 8px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-pill);
+  background: var(--mint);
+  color: #172033;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  line-height: 1.3;
+  white-space: nowrap;
 }
 
 .tag {
@@ -558,7 +576,7 @@
   justify-self: start;
 }
 
-/* ---------- The three steps of a trip ---------- */
+/* ---------- The steps of a trip, in one row ---------- */
 .status-actions {
   display: flex;
   flex-wrap: wrap;
@@ -566,7 +584,7 @@
 }
 .steps ol {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 8px;
   margin: 4px 0 0;
   padding: 0;
@@ -760,4 +778,113 @@
   width: 20px;
   height: 20px;
   accent-color: var(--ink);
+}
+
+/* After a trip is planned: what to do next, so you never wonder where to go. */
+.up-next {
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-left: 5px solid var(--airmail-blue);
+  border-radius: var(--r-lg);
+  background: var(--raised);
+  box-shadow: var(--shadow-card);
+}
+
+.up-next-kind {
+  margin: 0;
+  color: var(--airmail-blue);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-heavy);
+}
+
+.up-next-title {
+  margin: 0;
+  font-size: var(--fs-lg);
+  line-height: 1.15;
+}
+
+.up-next .btn {
+  margin-top: 6px;
+}
+
+/* The trip's header: what you're planning, and a way to change the city. */
+.trip-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.trip-head .btn {
+  flex: none;
+  margin-top: 6px;
+}
+
+/* Before you go: the pass, the cost and the guide's tips, once the trip is planned. */
+.trip-go {
+  display: grid;
+  gap: 16px;
+}
+
+/* ---- The best fare for your weekend: one card, one button ---- */
+
+.deal-card {
+  display: grid;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 2px solid var(--ink);
+  border-radius: var(--r-md);
+  background: var(--paper);
+}
+
+.deal-card[data-good] {
+  background: color-mix(in srgb, var(--mint) 22%, var(--paper));
+}
+
+.deal-card > .btn {
+  justify-self: start;
+}
+
+.deal-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.deal-route {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-strong);
+  line-height: 1.1;
+}
+
+.deal-dates {
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+}
+
+.deal-price {
+  display: grid;
+  justify-items: end;
+  line-height: 1.1;
+}
+
+.deal-price .mono {
+  font-size: var(--fs-xl, 1.75rem);
+  font-weight: var(--fw-heavy);
+}
+
+.deal-price span:last-child {
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+}
+
+.deal-why {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.4;
 }

@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { CITIES } from "@/data/cities";
 import { guideUrl } from "@/kb/useGuide";
 import { useSemester } from "@/lib/store";
+import { tripCityIds } from "@/lib/model";
 
 /**
  * Registers the service worker so the app opens with no signal. Production
@@ -31,7 +32,7 @@ export function OfflineSupport() {
 
   useEffect(() => {
     if (process.env.NODE_ENV !== "production" || !("serviceWorker" in navigator) || !navigator.onLine) return;
-    const ids = new Set([semester?.cityId, ...wishlist.map((w) => w.cityId), ...trips.map((t) => t.cityId)]);
+    const ids = new Set([semester?.cityId, ...wishlist.map((w) => w.cityId), ...trips.flatMap(tripCityIds)]);
     const urls = [...ids].filter((id): id is string => Boolean(id && CITIES[id]?.kb)).map(guideUrl);
     if (urls.length === 0) return;
     let live = true;
@@ -39,7 +40,7 @@ export function OfflineSupport() {
       if (!live) return;
       // The worker stores each response as it passes through.
       // Each trip's places too, so its trip pass shows the days with no signal.
-      const places = [...new Set(trips.map((t) => t.cityId))].map((id) => `/kb/places/${id}.json`);
+      const places = [...new Set(trips.flatMap(tripCityIds))].map((id) => `/kb/places/${id}.json`);
       for (const url of ["/kb/countries.json", "/kb/stubs.json", ...urls, ...places]) void fetch(url).catch(() => {});
     });
     return () => {

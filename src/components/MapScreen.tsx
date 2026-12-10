@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { motion as motionTokens } from "@/design/tokens";
-import { CITIES } from "@/data/cities";
+import { CITIES, tripTitle } from "@/data/cities";
 import { faresFetchedAt } from "@/data/sample";
 import { midpoint } from "@/globe/geo";
 import { addDays, boardDate, dayOfMonth, diffDays, formatLong, formatRange } from "@/lib/dates";
@@ -27,9 +27,15 @@ import { useInsets } from "./useInsets";
 import { money } from "@/data/rates";
 import { homeStats } from "@/lib/wrapped";
 import { useNudges } from "./useNudges";
+import { nextStep, type NextStep } from "@/lib/nextStep";
+import type { Nudge } from "@/lib/nudges";
+
+/** A card in the slot above the board: the guide's next step, or a suggestion. */
+type Card = Nudge | { id: string; type: "next"; text: string; guide: NextStep };
 import { usePlan } from "./usePlan";
 import "./app.css";
 import "./ui.css";
+import { tripCityIds } from "@/lib/model";
 
 const LINKS = navFrom("/");
 
@@ -43,7 +49,13 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
   const router = useRouter();
   const friends = useSemester((s) => s.friends);
   const presences = useSemester((s) => s.presences);
-  const nudges = useNudges(ctx, state);
+  const suggestions = useNudges(ctx, state);
+  // The guide leads: the one next step for the semester, then the suggestions behind it.
+  const guide = useMemo(
+    () => nextStep({ today: ctx.today, windows: state.windows, trips: state.trips, wishlist: state.wishlist, hasBudget: ctx.hasBudget, cities: CITIES }),
+    [ctx.today, ctx.hasBudget, state.windows, state.trips, state.wishlist],
+  );
+  const nudges: Card[] = useMemo(() => (guide ? [{ id: `next-${guide.id}`, type: "next" as const, text: guide.title, guide }, ...suggestions] : suggestions), [guide, suggestions]);
   const [nudgeAt, setNudgeAt] = useState(0);
 
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -72,18 +84,24 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
           windowId: w.id,
           date: boardDate(w.start, w.end),
           dateSpoken: `${formatLong(w.start)} to ${dayOfMonth(w.end)}`,
-          city: city?.name ?? null,
+          city: t && city ? tripTitle(t) : null,
+          flap: t?.also?.length && city ? `${city.name.slice(0, 6)} +${t.also.length}` : undefined,
           fare: city ? ctx.fareFor(city, w) : null,
+          deal: city ? Boolean(ctx.dealFor(city, w)?.good) : false,
           high: city ? ctx.highFor(city, w) : null,
           status: t && city ? t.status : "open",
           locked: Boolean(t && (t.locked || t.status === "planned" || t.status === "booked")),
+          saved: Boolean(t && (t.flight || t.stay)),
         };
       }),
     [sorted, tripByWindow, ctx],
   );
 
   const stops: ScrubStop[] = useMemo(
-    () => sorted.map((w) => ({ window: w, city: CITIES[tripByWindow.get(w.id)?.cityId ?? ""]?.name ?? null })),
+    () => sorted.map((w) => {
+        const t = tripByWindow.get(w.id);
+        return { window: w, city: t && CITIES[t.cityId] ? tripTitle(t) : null, status: t?.status };
+      }),
     [sorted, tripByWindow],
   );
 
@@ -112,7 +130,7 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
         // Only cities that could still go there glow: not ones already planned, booked or done.
         fareOf:
           openSelected && selectedWindow
-            ? (c) => (trips.some((t) => t.cityId === c.id && t.status !== "idea") ? null : ctx.fareFor(c, selectedWindow))
+            ? (c) => (trips.some((t) => tripCityIds(t).includes(c.id) && t.status !== "idea") ? null : ctx.fareFor(c, selectedWindow))
             : undefined,
         friendsByCity,
       }),
@@ -144,14 +162,21 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
     [show, sorted],
   );
 
+  // Move a trip to another weekend, by the Move button or by dragging its row.
+  const moveTo = (from: string, to: string) => {
+    const moving = tripByWindow.get(from);
+    const ok = store.moveTrip(from, to);
+    setMovingFrom(null);
+    if (ok) {
+      select(to);
+      navigator.vibrate?.(8);
+    } else setNotice(`That swap does not fit. ${moving ? tripTitle(moving) : "This trip"} or the trip it would swap with needs a longer weekend.`);
+  };
+
   const onRow = (windowId: string) => {
     if (movingFrom) {
       if (windowId !== movingFrom) {
-        const city = CITIES[tripByWindow.get(movingFrom)?.cityId ?? ""];
-        const ok = store.moveTrip(movingFrom, windowId);
-        setMovingFrom(null);
-        if (ok) select(windowId);
-        else setNotice(`That swap does not fit. ${city?.name ?? "A far city"} or the trip it would swap with needs 4 days or more.`);
+        moveTo(movingFrom, windowId);
       } else {
         setMovingFrom(null);
       }
@@ -173,7 +198,7 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
   const selectCity = (cityId: string) => {
     if (cityId === home.id) return select(null);
     // With an open window selected, tapping a city puts it there.
-    const trip = trips.find((t) => t.cityId === cityId);
+    const trip = trips.find((t) => tripCityIds(t).includes(cityId));
     if (openSelected && selectedWindow && (!trip || trip.status === "idea")) {
       store.setDestination(selectedWindow.id, cityId);
       navigator.vibrate?.(10);
@@ -189,6 +214,13 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
 
   const nudge = nudges.length ? nudges[Math.min(nudgeAt, nudges.length - 1)] : null;
   const runNudge = () => {
+    if (nudge && "guide" in nudge) {
+      const a = nudge.guide.action;
+      if ("href" in a) router.push(a.href);
+      else if (a.run === "replan") store.replan();
+      else store.setTripStatus(a.windowId, "done");
+      return;
+    }
     const a = nudge?.action;
     if (!a) return;
     if (a.kind === "place") {
@@ -224,8 +256,8 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
   } else if (notice) {
     text = notice;
   } else if (selected && selectedCity && selectedWindow) {
-    const fare = ctx.fareFor(selectedCity, selectedWindow);
-    text = `${selectedCity.name}, ${formatRange(selectedWindow.start, selectedWindow.end)}${fare !== null ? `, €${fare}` : ""}`;
+    const deal = ctx.dealFor(selectedCity, selectedWindow);
+    text = `${selectedCity.name}, ${formatRange(selectedWindow.start, selectedWindow.end)}${deal ? `, €${deal.quote.price}${deal.good ? `, a good deal` : ""}` : ""}`;
     detail = parts[selectedWindow.id] ? `${explain(parts[selectedWindow.id])}.` : null;
   } else if (selectedWindow) {
     text = `${formatRange(selectedWindow.start, selectedWindow.end)} is free.`;
@@ -243,9 +275,9 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
   const showNudge = Boolean(nudge && !selectedWindow && !movingFrom && !notice);
   if (showNudge && nudge) {
     text = nudge.text;
-    detail = null;
+    detail = "guide" in nudge ? nudge.guide.detail : null;
   }
-  const NUDGE_KIND = { price: "Price", friend: "Friends", budget: "Budget" } as const;
+  const NUDGE_KIND = { next: "Next step", price: "Price", friend: "Friends", budget: "Budget" } as const;
 
   return (
     <main className="app">
@@ -293,7 +325,7 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
           </li>
           {stats.countries.length > 0 && (
             <li>
-              <Link className="home-stat" href="/stickers">
+              <Link className="home-stat" href="/stamps">
                 <strong>{stats.countries.length}</strong> {stats.countries.length === 1 ? "country" : "countries"} visited
               </Link>
             </li>
@@ -331,9 +363,11 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
 
               {showNudge && nudge && (
                 <div className="nudge-actions">
-                  <button type="button" className="btn btn-quiet btn-small" onClick={() => store.dismissNudge(nudge.id)}>
-                    Not now
-                  </button>
+                  {!("guide" in nudge) && (
+                    <button type="button" className="btn btn-quiet btn-small" onClick={() => store.dismissNudge(nudge.id)}>
+                      Not now
+                    </button>
+                  )}
                   {nudges.length > 1 && (
                     <button
                       type="button"
@@ -346,10 +380,16 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
                       </svg>
                     </button>
                   )}
-                  {nudge.action && (
+                  {"guide" in nudge ? (
                     <button type="button" className="nudge-action" onClick={runNudge}>
-                      {nudge.action.label}
+                      {nudge.guide.action.label}
                     </button>
+                  ) : (
+                    nudge.action && (
+                      <button type="button" className="nudge-action" onClick={runNudge}>
+                        {nudge.action.label}
+                      </button>
+                    )
                   )}
                 </div>
               )}
@@ -385,11 +425,27 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
                           </svg>
                         </button>
                       )}
-                      <button type="button" className="icon-btn" aria-label="Move to another weekend" title="Move to another weekend" onClick={() => setMovingFrom(selectedWindow.id)}>
-                        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                          <path d="M8 2v12M4.5 5.5 8 2l3.5 3.5M4.5 10.5 8 14l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
-                      </button>
+                      {/* Moving a trip drops its saved flight and bed, which were for these dates. */}
+                      {!selected.flight && !selected.stay && (
+                        <button
+                          type="button"
+                          className="icon-btn"
+                          aria-label="Move to another weekend"
+                          title="Move to another weekend"
+                          onClick={() => setMovingFrom(selectedWindow.id)}
+                        >
+                          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+                            <path
+                              d="M8 2v12M4.5 5.5 8 2l3.5 3.5M4.5 10.5 8 14l3.5-3.5"
+                              fill="none"
+                              stroke="currentColor"
+                              strokeWidth="2"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                            />
+                          </svg>
+                        </button>
+                      )}
                       {selected.status === "idea" && (
                         <button
                           type="button"
@@ -452,6 +508,7 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
           open={boardOpen || Boolean(movingFrom)}
           onToggle={() => setBoardOpen((o) => !o)}
           onSelect={onRow}
+          onMove={moveTo}
           onWeights={store.setWeights}
           onReplan={() => {
             store.replan();

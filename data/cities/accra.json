@@ -495,8 +495,8 @@
     "GMMB piloted night tours at Cape Coast and Elmina castles in 2026"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 6,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "history",
       "nightlife",

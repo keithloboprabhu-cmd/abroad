@@ -18,11 +18,19 @@ const city = (id: string, lat: number, lon: number): City => ({
 });
 
 const london = city("london", 51.5074, -0.1278);
+// Paris takes 3 days, the other big cities 2. Tokyo is long-haul, so 2 days there plus 2 of travel.
 const cities = {
-  paris: city("paris", 48.8566, 2.3522),
-  dublin: city("dublin", 53.3498, -6.2603),
-  rome: city("rome", 41.9028, 12.4964),
-  lisbon: city("lisbon", 38.7223, -9.1393),
+  paris: { ...city("paris", 48.8566, 2.3522), minStay: 3 },
+  dublin: { ...city("dublin", 53.3498, -6.2603), minStay: 2 },
+  rome: { ...city("rome", 41.9028, 12.4964), minStay: 2 },
+  lisbon: { ...city("lisbon", 38.7223, -9.1393), minStay: 2 },
+  tokyo: { ...city("tokyo", 35.6762, 139.6503), minStay: 2 },
+};
+// Small cities close together: Bruges, Ghent and Brussels are 38 to 88 km apart.
+const flanders = {
+  bruges: city("bruges", 51.2093, 3.2247),
+  ghent: city("ghent", 51.0543, 3.7174),
+  brussels: city("brussels", 50.8503, 4.3517),
 };
 
 const win = (id: string, start: string, end: string): TravelWindow => ({ id, start, end, type: "weekend", source: "user" });
@@ -66,10 +74,12 @@ describe("score parts", () => {
     expect(weatherScore(32)).toBeCloseTo(0.5);
   });
 
-  it("rules out short windows for far cities and saves long ones for them", () => {
-    expect(fitScore(3, true)).toBeNull();
-    expect(fitScore(5, true)).toBeGreaterThan(fitScore(4, true)!);
-    expect(fitScore(3, false)).toBeGreaterThan(fitScore(5, false)!);
+  it("rules out windows shorter than the trip and marks down wasted days", () => {
+    expect(fitScore(2, 3)).toBeNull();
+    expect(fitScore(3, 3)).toBe(1);
+    expect(fitScore(3, 2)).toBe(1);
+    expect(fitScore(3, 1)).toBeLessThan(1);
+    expect(fitScore(5, 1)).toBeLessThan(fitScore(3, 1)!);
   });
 
   it("rates price against the city's own range and in absolute terms", () => {
@@ -106,16 +116,35 @@ describe("score parts", () => {
 });
 
 describe("optimize", () => {
-  it("places every city once, with far cities only in 4 or 5 day windows", () => {
+  it("places every city once, each in a weekend with room for its days", () => {
     const { trips, unplaced } = optimize(base());
     expect(unplaced).toEqual([]);
     expect(new Set(trips.map((t) => t.cityId)).size).toBe(4);
     expect(new Set(trips.map((t) => t.windowId)).size).toBe(4);
-    const windowOf = Object.fromEntries(trips.map((t) => [t.cityId, t.windowId]));
-    expect(["w2", "w4"]).toContain(windowOf.rome);
-    expect(["w2", "w4"]).toContain(windowOf.lisbon);
-    expect(["w1", "w3"]).toContain(windowOf.paris);
-    expect(["w1", "w3"]).toContain(windowOf.dublin);
+    expect(trips.every((t) => !t.also)).toBe(true);
+  });
+
+  it("puts nearby cities on one weekend", () => {
+    const { trips, unplaced } = optimize(base({ cities: flanders, wishlist: wish("bruges", "ghent", "brussels"), windows: [windows[0]] }));
+    expect(unplaced).toEqual([]);
+    expect(trips).toHaveLength(1);
+    expect(trips[0].cityId).toBe("bruges");
+    expect(trips[0].also).toEqual(["ghent", "brussels"]);
+  });
+
+  it("only groups as many nearby cities as the weekend has days", () => {
+    const two = [win("w1", "2027-01-23", "2027-01-24"), win("w3", "2027-02-20", "2027-02-21")];
+    const { trips, unplaced } = optimize(base({ cities: flanders, wishlist: wish("bruges", "ghent", "brussels"), windows: two }));
+    expect(unplaced).toEqual([]);
+    const all = trips.flatMap((t) => [t.cityId, ...(t.also ?? [])]);
+    expect(all.sort()).toEqual(["bruges", "brussels", "ghent"]);
+    expect(trips.every((t) => 1 + (t.also?.length ?? 0) <= 2)).toBe(true);
+  });
+
+  it("keeps cities far apart on separate weekends", () => {
+    const { trips } = optimize(base({ wishlist: wish("paris", "dublin"), windows: [windows[3]] }));
+    expect(trips).toHaveLength(1);
+    expect(trips[0].also).toBeUndefined();
   });
 
   it("chases the cheap dates when price matters most", () => {
@@ -132,28 +161,24 @@ describe("optimize", () => {
   });
 
   it("finds the best overall plan, not the greedy one", () => {
-    // Rome scores best in w4, but Lisbon needs w4 far more than Rome does.
-    const fareFor: OptimizeInput["fareFor"] = (c, w) => {
-      if (c.id === "rome") return w.id === "w4" ? 60 : 70;
-      if (c.id === "lisbon") return w.id === "w4" ? 40 : 290;
-      return 80;
-    };
-    const { trips } = optimize(base({ wishlist: wish("rome", "lisbon"), fareFor, weights: { price: 100, weather: 0 } }));
-    expect(pairs(trips)).toEqual(["w2:rome", "w4:lisbon"]);
+    // Rome scores a little better in the 4-day w2, but Tokyo can only go in w2.
+    const fareFor: OptimizeInput["fareFor"] = (c, w) => (c.id === "rome" ? (w.id === "w2" ? 60 : 70) : 80);
+    const { trips } = optimize(base({ windows: windows.slice(0, 2), wishlist: wish("rome", "tokyo"), fareFor, weights: { price: 100, weather: 0 } }));
+    expect(pairs(trips)).toEqual(["w1:rome", "w2:tokyo"]);
   });
 
   it("leaves locked, planned and booked trips where they are and plans around them", () => {
     const trips = [
       trip("w4", "paris", { locked: true }),
       trip("w2", "dublin", { status: "booked" }),
-      trip("w1", "rome"), // an unlocked idea in a window Rome cannot use
+      trip("w1", "rome"), // an unlocked idea, free to move
     ];
-    const result = optimize(base({ trips }));
+    const result = optimize(base({ trips, wishlist: wish("rome", "paris", "lisbon", "dublin", "tokyo") }));
     expect(pairs(result.trips)).toContain("w4:paris");
     expect(pairs(result.trips)).toContain("w2:dublin");
     expect(result.trips.find((t) => t.windowId === "w2")?.status).toBe("booked");
-    // Both long windows are taken, so the far cities cannot be placed.
-    expect(result.unplaced.sort()).toEqual(["lisbon", "rome"]);
+    // Both long windows are taken, so long-haul Tokyo cannot be placed; Rome and Lisbon share the rest.
+    expect(result.unplaced).toEqual(["tokyo"]);
   });
 
   it("honors a pin and locks it", () => {
@@ -163,7 +188,7 @@ describe("optimize", () => {
     const paris = trips.find((t) => t.cityId === "paris")!;
     expect(paris.windowId).toBe("w4");
     expect(paris.locked).toBe(true);
-    expect(trips.find((t) => t.cityId === "rome")?.windowId).toBe("w2");
+    expect(trips.filter((t) => t.windowId === "w4")).toHaveLength(1);
   });
 
   it("keeps skipped windows open", () => {
@@ -223,7 +248,8 @@ describe("optimize with a ranked, tiered wishlist", () => {
 
   it("takes any number of cities and benches the rest in rank order", () => {
     const many: Record<string, City> = {};
-    for (let i = 0; i < 60; i++) many[`c${i}`] = city(`c${i}`, 48 + (i % 6), 2 + (i % 9));
+    // Spread out so no two share a weekend.
+    for (let i = 0; i < 60; i++) many[`c${i}`] = city(`c${i}`, -60 + 2 * i, 5 * i);
     const wishlist = Object.keys(many).map((cityId, i): WishlistItem => ({ cityId, rank: i + 1, tier: i < 5 ? "must" : "want" }));
     const result = optimize(base({ cities: many, wishlist }));
     expect(result.trips).toHaveLength(4);
@@ -235,11 +261,11 @@ describe("optimize with a ranked, tiered wishlist", () => {
 
   it("says why a city is on the bench", () => {
     const short = [win("w1", "2027-01-22", "2027-01-24"), win("w3", "2027-02-19", "2027-02-21")];
-    const result = optimize(base({ windows: short, wishlist: wish("rome", "paris", "dublin", "lisbon") }));
+    const result = optimize(base({ windows: short, wishlist: wish("tokyo", "paris", "dublin", "rome") }));
     const reason = Object.fromEntries(result.bench.map((b) => [b.cityId, b]));
-    expect(reason.rome).toEqual({ cityId: "rome", reason: "too-short", needs: 4 });
-    expect(reason.lisbon.reason).toBe("too-short");
-    expect(benchText(reason.rome)).toBe("Needs 4 days, and no free weekend is that long.");
+    expect(reason.tokyo).toEqual({ cityId: "tokyo", reason: "too-short", needs: 4 });
+    expect(reason.rome.reason).toBe("outranked");
+    expect(benchText(reason.tokyo)).toBe("Takes 4 days, and no free weekend is that long.");
     expect(optimize(base({ windows: [] })).bench.every((b) => b.reason === "no-windows")).toBe(true);
   });
 

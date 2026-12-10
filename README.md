@@ -26,13 +26,13 @@ What works today:
 - **Ranked wishlist**: search 150 cities by name or local name ("Praha", "Firenze"), add each as a Must, Want or Maybe, and drag to rank within a tier. Cities the plan cannot place go to a bench with the reason. Edit it any time on the schedule screen.
 - **Map** (`/`): the globe with your trips, a timeline you drag to see where you are each weekend, and the departure board.
 - **Semester optimizer**: the board's Re-plan button assigns wishlist cities to free windows, scored on fare, weather, fit, budget and wishlist rank. Lock a pick, move it to another window (it swaps if that one is taken), remove it, or shift the price and weather priorities; everything unlocked is re-planned around what is fixed.
-- **Trip planner** (`/trip`): pick a destination (cheaper cities glow brighter on the globe), compare fares by departure day, choose a neighborhood, build a day-by-day itinerary, check the cost against your safe spend, and book through deep links.
+- **Trip planner** (`/trip`): pick a destination (cheaper cities glow brighter on the globe), see the weekend's fare from the flight API (flagged when it is a good deal against the usual price for that day of the week) and book it on Aviasales, compare other days, choose a neighborhood, build a day-by-day itinerary, check the cost against your safe spend, and book through deep links.
 - **Budget** (`/budget`): total, fixed costs and expenses in several currencies, and the safe spend per weekend they leave.
 - **Friends** (`/friends`): add friends at other programs with the city they study in and any trips they are taking, and see who is where each weekend. Their names sit under the city they are in on the globe, for whichever day the timeline is on.
 - **Nudges**: the card on the map offers suggestions you can act on, skip or dismiss. Three kinds: a cheaper weekend for a city, a friend who is somewhere when you are free, and a trip that runs over your safe spend.
-- **Class schedule** (`/schedule`): classes, exams, excursions and breaks. It suggests the long weekends your timetable allows and flags windows that clash with an exam.
-- **Trips in four states**: grey dots (idea), blue line (planned), heavier red line (booked), city sticker (done).
-- **Sticker book** (`/stickers`): your profile. Every city has its own landmark sticker; you earn one by finishing the trip.
+- **Class schedule** (`/schedule`): classes, exams and breaks. It suggests the long weekends your timetable allows and flags windows that clash with an exam.
+- **Trips in four states**: grey dots (idea), blue line (planned), heavier red line (booked), a city stamp (done).
+- **Stamp book** (`/stamps`): your profile. Every city has its own landmark stamp; you earn one by finishing the trip.
 - **Abroad Wrapped** (`/wrapped`): your semester added up, for finished trips or as a preview of the whole plan, with a line to share.
 - **Home summary**: the next trip, money left, free windows left and countries visited, along the top of the map.
 - **Works offline**: a service worker caches the app, and your data is already on the device.
@@ -132,28 +132,39 @@ unchanged.
 A window is 2 to 5 free days. You can mark weekends by hand, or add your
 classes and let the app find them: for each weekend it starts from Saturday and
 Sunday and grows outward through days with no class (Friday first, then
-Monday), stopping at five days, an exam or an excursion. Days inside a break
+Monday), stopping at five days or an exam. Days inside a break
 are always free. Windows never overlap, and one that lands on an exam is
 flagged rather than silently removed. The rules live in `src/lib/windows.ts`
 with tests beside them.
 
 ## How the optimizer works
 
-Planning a semester is an assignment problem: each free window gets at most one
-city and each city at most one window. Every possible pairing gets a feature
-score from 0 to 1, built from four parts:
+Each city takes a set number of days: 3 for London and Paris, 2 for other big
+cities (Dublin, Amsterdam, Berlin, Vienna), and 1 for everywhere else (Bath,
+Riga, Split, Verona). A long-haul trip adds two travel days.
+
+First, cities within 300 km of each other are grouped so one weekend can take
+several of them, such as Bruges and Ghent or Florence and Siena. Groups are
+sized to your usual free weekend, and a longer weekend takes more nearby
+cities.
+
+Then it is an assignment problem: each free window gets at most one group and
+each group at most one window. Every possible pairing gets a feature score from
+0 to 1, built from four parts:
 
 | Part | What scores well |
 | --- | --- |
 | Price | A cheap date for that city, and cheap in absolute terms |
 | Weather | A comfortable high and few rainy days, in a month the city is at its best |
-| Fit | Far cities in 4 to 5 day windows; near cities in 2 to 3; never under a city's minimum stay |
+| Fit | A window with room for every city in the group, and no more than a day to spare |
 | Budget | A trip cost at or under your safe spend per weekend |
 
 Price and weather share 65% of the feature score in the proportion you set
 with the sliders; fit takes 23% and budget 12%.
 
-The feature score is then multiplied by the city's rank value:
+The feature score is then multiplied by the rank value of every city in the
+group added together, so a weekend that fits two cities you want beats one
+that fits a single city. A city's rank value is
 `1 / (1 + 0.15 × (rank − 1))`, times 1.0 for a Must, 0.6 for a Want and 0.3 for
 a Maybe. Your top city counts in full, the eighth counts half, and a Maybe has
 to be a far better deal than a Must to take a window from it.
@@ -170,7 +181,7 @@ force on small cases.
 
 ## Decisions
 
-- **Cached fares, not live ones.** A nightly job stores the cheapest fare seen per route and day in Postgres, and the app only ever reads that table. It is free, fast, and works on a train with no signal. The cost is that a price can be a day or two old, so every price is shown as "seen recently" with the date it was fetched, and booking always happens on the airline or search site.
+- **Cached fares, not live ones.** A nightly job stores the cheapest fare seen per route and day in Postgres, and the app only ever reads that table. It is free, fast, and works on a train with no signal. The cost is that a price can be a day or two old, so every fare is shown with the day it was seen, a "good deal" flag only when it is at least 15% under the route's usual fare for that day of the week, and booking always happens on Aviasales or another search site, where the live price is.
 - **The client never calls outside APIs.** Fares, places, routing, weather and exchange rates all go through Supabase and are cached there. API keys stay on the server, one student's lookup warms the cache for everyone, and a third-party outage cannot break the app.
 - **Cities, never coordinates.** Friends are stored with a city and dates and nothing finer. There is no column for a live location anywhere in the schema, so the app cannot leak one.
 - **Nudges are computed, not generated.** Each nudge is a pure function of your plan, so it appears exactly when it is true and disappears when it stops being true. A language model may polish the wording later; it will never decide what is suggested.

@@ -14,6 +14,7 @@ import { formatMinutes } from "@/lib/itinerary";
 import type { City, DayTrip, Pace, Place, Trip, TripStop } from "@/lib/model";
 import { clock, clockOf } from "@/lib/openingHours";
 import { PACES, problemsOf, type Block, type DaySchedule, type Suggestion } from "@/lib/schedule";
+import { useSemester } from "@/lib/store";
 import { Glyph, dayAccent } from "./map/glyphs";
 
 interface Props {
@@ -368,7 +369,8 @@ function DayGlance({ day, onOpen }: { day: DaySchedule; onOpen: () => void }) {
 
 export function HourByHour(props: Props) {
   const { schedule, problems, trip, focusDay, onFocusDay, onSettings, city } = props;
-  const pace: Pace = trip.pace ?? "balanced";
+  const usualPace = useSemester((s) => s.prefs.pace);
+  const pace: Pace = trip.pace ?? usualPace;
   const shown = focusDay == null ? schedule : schedule.filter((d) => d.day === focusDay);
   // One day at a time shows only that day's fixes; the trip-wide settings stay on the whole-trip view.
   const fixes = focusDay == null ? problems : problems.filter((p) => p.day === focusDay);

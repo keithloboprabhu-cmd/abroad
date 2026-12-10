@@ -508,8 +508,8 @@
     "Public transport fares rose on 1 July 2025 (60-minute ticket EUR 1.25)"
   ],
   "optimizer": {
-    "min_stay_days": 2,
-    "ideal_stay_days": 3,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "budget",
       "old-town",

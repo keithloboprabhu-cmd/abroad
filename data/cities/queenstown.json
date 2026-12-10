@@ -460,8 +460,8 @@
     "The proposed Queenstown visitor levy remains unlegislated; in September 2026 National proposed sharing International Visitor Levy revenue with councils from July 2027 instead"
   ],
   "optimizer": {
-    "min_stay_days": 3,
-    "ideal_stay_days": 5,
+    "min_stay_days": 1,
+    "ideal_stay_days": 1,
     "trip_tags": [
       "adventure",
       "outdoors",
