@@ -6,7 +6,6 @@ import { useRouter } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { motion as motionTokens } from "@/design/tokens";
 import { CITIES, tripTitle } from "@/data/cities";
-import { faresFetchedAt } from "@/data/sample";
 import { midpoint } from "@/globe/geo";
 import { addDays, boardDate, dayOfMonth, diffDays, formatLong, formatRange } from "@/lib/dates";
 import { friendsOn, nameList } from "@/lib/friends";
@@ -243,9 +242,9 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
     window.setTimeout(() => setLive(true), reducedMotion ? 0 : 900);
   }, [reducedMotion]);
 
-  const fetched = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(
-    new Date(`${faresFetchedAt}T00:00:00Z`),
-  );
+  const fareNote = ctx.faresSeen
+    ? `Cheapest round trip seen on Aviasales, ${new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(ctx.faresSeen))}. Green is a good deal for that day of the week.${ctx.fareSource === "sample" ? " Sample data." : ""}`
+    : "Fares for your cities arrive after tonight's update from Aviasales.";
   const spring = reducedMotion ? motionTokens.fade : motionTokens.spring.bouncy;
 
   // What the card above the board says about the current selection.
@@ -503,7 +502,7 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
           from={home.name}
           selectedId={movingFrom ?? selectedId}
           live={live}
-          fetchedLabel={fetched}
+          fareNote={fareNote}
           weights={weights}
           open={boardOpen || Boolean(movingFrom)}
           onToggle={() => setBoardOpen((o) => !o)}

@@ -88,7 +88,7 @@ export function cachedFares(fares: FareIndex): FlightSource {
     name: "Fares seen recently",
     async search({ home, city, depart, back }) {
       const nights = Math.round((Date.parse(back) - Date.parse(depart)) / 86_400_000);
-      return fares.calendar(home.code, city.code, addDays(depart, -3), addDays(depart, 3)).map(({ date, quote }) => {
+      return fares.calendar(home.code, city.code, addDays(depart, -3), addDays(depart, 3), nights).map(({ date, quote }) => {
         const ret = addDays(date, nights);
         return {
           id: `fare-cache:${date}`,

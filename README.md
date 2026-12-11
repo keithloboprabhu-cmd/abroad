@@ -41,7 +41,7 @@ What works today:
 Not built yet:
 
 - **Most city guides.** The guide screen, schema, validator and scoring are built, and the ten sample cities have full guides. The other 140 are being researched region by region; until then they show "Researching…". The on-demand research engine, student reports and the admin review queue are not built: they need a live Supabase project. See `docs/KB.md` and `docs/DECISIONS.md`.
-- **Saving to Supabase and sign-in.** The schema, row level security and the nightly fare job are written, but no project is connected, so the fare job has never run against the live Travelpayouts API.
+- **Saving to Supabase and sign-in.** The schema, row level security and the nightly fare job are written, but no project is connected, so the fare job has never run against the live Travelpayouts API. The app already asks its own `/api/fares` and switches from sample to cached fares once the server has Supabase keys; `docs/GO-LIVE-FARES.md` lists the steps.
 - **Street-level city maps.** The trip planner draws each day to scale without streets. MapLibre takes over once a tile source is chosen.
 - **Real friend accounts.** Friends are "ghosts" you type in yourself.
 - **Nudge copy from a language model.** It comes from templates today.

@@ -6,11 +6,12 @@
 import { CITIES } from "@/data/cities";
 import { lodgingFor } from "@/data/places";
 import { RATES } from "@/data/rates";
-import { sampleFareIndex, sampleHigh, weatherComfort } from "@/data/sample";
+import { faresFetchedAt, sampleFareIndex, sampleHigh, weatherComfort } from "@/data/sample";
 import { convert, summarize, type BudgetSummary } from "./budget";
 import type { Deal, FareIndex } from "./fares";
 import type { Budget, City, Expense, FareQuote, Friend, FriendPresence, ISODate, Semester, TravelPrefs, TravelWindow, Trip, WishlistItem } from "./model";
 import { friendsIn } from "./friends";
+import { liveFaresFrom } from "./liveFares";
 import { daysNeeded, optimize, type BenchEntry, type OptimizeResult } from "./optimizer/optimize";
 import type { ScoreParts, Weights } from "./optimizer/score";
 import { touristTax } from "@/kb/touristTax";
@@ -47,6 +48,10 @@ export interface PlanContext {
   home: City;
   today: ISODate;
   fares: FareIndex;
+  /** "live" once the server's fare cache answers; "sample" until then, and always in the demo. */
+  fareSource: "live" | "sample";
+  /** When the newest fare was seen, as an ISO timestamp; null if no real fare has been seen yet. */
+  faresSeen: string | null;
   quoteFor: (city: City, w: TravelWindow) => FareQuote | null;
   fareFor: (city: City, w: TravelWindow) => number | null;
   /** The weekend's fare against the route's usual price: is it a good deal? */
@@ -88,7 +93,11 @@ export function planContext(s: PlanState): PlanContext | null {
   const home = s.semester && CITIES[s.semester.cityId];
   if (!s.semester || !home) return null;
   const today = s.clock ?? todayISO();
-  const fares = sampleFareIndex(home, s.semester.start, s.semester.end);
+  // Real fares when the server has them. Routes it has not fetched yet show no fare, never a sample one.
+  const live = s.clock ? null : liveFaresFrom(home.code);
+  const fares = live?.index ?? sampleFareIndex(home, s.semester.start, s.semester.end);
+  const fareSource = live ? "live" : "sample";
+  const faresSeen = live ? live.seen : `${faresFetchedAt}T03:00:00Z`;
   const windowById = new Map(s.windows.map((w) => [w.id, w]));
 
   const quoteFor = (city: City, w: TravelWindow) => fares.forWindow(home.code, city.code, w);
@@ -123,7 +132,7 @@ export function planContext(s: PlanState): PlanContext | null {
   const hasBudget = s.budget.total > 0;
   const safeSpendEur = hasBudget && summary.safeSpend !== null ? convert(summary.safeSpend, s.budget.currency, "EUR", RATES) : null;
 
-  return { home, today, fares, quoteFor, fareFor, dealFor, highFor: sampleHigh, costFor, estimateFor, hasBudget, summary, safeSpendEur };
+  return { home, today, fares, fareSource, faresSeen, quoteFor, fareFor, dealFor, highFor: sampleHigh, costFor, estimateFor, hasBudget, summary, safeSpendEur };
 }
 
 function optimizeInput(s: PlanState, ctx: PlanContext, trips: Trip[]) {

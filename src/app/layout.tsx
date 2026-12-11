@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Geist_Mono } from "next/font/google";
+import { LiveFares } from "@/components/LiveFares";
 import { OfflineSupport } from "@/components/OfflineSupport";
 import { surface } from "@/design/tokens";
 import "./globals.css";
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         {children}
         <OfflineSupport />
+        <LiveFares />
       </body>
     </html>
   );

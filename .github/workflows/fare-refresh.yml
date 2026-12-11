@@ -10,17 +10,37 @@ on:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Refresh the fare cache
         env:
           FUNCTIONS_URL: ${{ secrets.SUPABASE_FUNCTIONS_URL }}
           CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        # Each call runs under two minutes (the free plan stops a function at
+        # 150 s) and says how many routes are left. Call again until none are,
+        # at most 8 times a night; whatever is left goes first tomorrow.
         run: |
           if [ -z "$FUNCTIONS_URL" ] || [ -z "$CRON_SECRET" ]; then
             echo "Supabase is not connected yet; nothing to refresh."
             exit 0
           fi
-          curl --fail-with-body --silent --show-error --max-time 540 \
-            -X POST "$FUNCTIONS_URL/refresh-fares" \
-            -H "Authorization: Bearer $CRON_SECRET"
+          ok=0
+          for i in 1 2 3 4 5 6 7 8; do
+            # A failed call (say the function hit a limit) doesn't end the night; the next one carries on.
+            if ! out=$(curl --fail-with-body --silent --show-error --max-time 170 \
+              -X POST "$FUNCTIONS_URL/refresh-fares" \
+              -H "Authorization: Bearer $CRON_SECRET" 2>&1); then
+              echo "::warning::Call $i failed: $out"
+              sleep 30
+              continue
+            fi
+            ok=$((ok + 1))
+            echo "Call $i: $out"
+            remaining=$(echo "$out" | jq -r '.remaining // 0')
+            limited=$(echo "$out" | jq -r '.rateLimited // false')
+            [ "$remaining" = "0" ] && break
+            # Rate limited: wait out the minute before asking again.
+            if [ "$limited" = "true" ]; then sleep 60; else sleep 5; fi
+          done
+          # Fail the run only if no call got through, so a broken setup shows up red.
+          [ "$ok" -gt 0 ]

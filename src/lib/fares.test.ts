@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { addDays } from "./dates";
 import { FareIndex, isStale, mergeQuotes, refreshQueue } from "./fares";
 import type { FareQuote } from "./model";
 
@@ -99,5 +100,38 @@ describe("good deals", () => {
 
   it("has nothing to say with no fare for the weekend", () => {
     expect(new FareIndex(fridays).dealFor("LON", "ROM", { start: "2027-04-02" })).toBeNull();
+  });
+});
+
+describe("trip length", () => {
+  // The cache keeps the cheapest round trip per day, whatever its length.
+  const weekend = { start: "2027-03-12", end: "2027-03-15" };
+
+  it("never prices a weekend with a much longer trip", () => {
+    const idx = new FareIndex([quote("2027-03-12", 30, { returnDate: "2027-03-26" })]);
+    expect(idx.forWindow("LON", "ROM", weekend)).toBeNull();
+    expect(idx.dealFor("LON", "ROM", weekend)).toBeNull();
+    expect(idx.calendar("LON", "ROM", "2027-03-12", "2027-03-12", 3)[0].quote).toBeNull();
+  });
+
+  it("takes the cheapest trip within a day of the weekend's length", () => {
+    const idx = new FareIndex([
+      quote("2027-03-12", 30, { returnDate: "2027-03-26" }),
+      quote("2027-03-12", 70, { returnDate: "2027-03-16" }),
+      quote("2027-03-12", 65, { returnDate: "2027-03-14" }),
+    ]);
+    expect(idx.forWindow("LON", "ROM", weekend)?.price).toBe(65);
+    // With no end date, any length counts, as before.
+    expect(idx.forWindow("LON", "ROM", { start: "2027-03-12" })?.price).toBe(30);
+  });
+
+  it("compares a weekend fare with the usual for weekends, not for long trips", () => {
+    const fridays = ["2027-03-05", "2027-03-19", "2027-03-26"].flatMap((d, i) => [
+      quote(d, 100 + i * 10, { returnDate: addDays(d, 3) }),
+      quote(d, 40, { returnDate: addDays(d, 14) }),
+    ]);
+    const deal = new FareIndex([...fridays, quote("2027-03-12", 80, { returnDate: "2027-03-15" })]).dealFor("LON", "ROM", weekend)!;
+    expect(deal.usual).toBe(105); // the middle of 80, 100, 110 and 120; the €40 fortnights don't count
+    expect(deal.good).toBe(true);
   });
 });

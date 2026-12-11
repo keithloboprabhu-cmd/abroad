@@ -35,7 +35,8 @@ interface Props {
   selectedId: string | null;
   /** False until the intro is ready; rows show blank flaps, then flip in. */
   live: boolean;
-  fetchedLabel: string;
+  /** Where the fares come from and when they were seen. */
+  fareNote: string;
   weights: Weights;
   /** On phones the board folds down to its title bar. Wide screens always show it. */
   open: boolean;
@@ -59,7 +60,7 @@ function rowLabel(r: BoardRow): string {
 /** Ideas and planned trips can be dragged. Anything with a flight or a bed saved has real dates behind it. */
 const canDrag = (r: BoardRow) => Boolean(r.city) && !r.saved && (r.status === "idea" || r.status === "planned");
 
-export function DepartureBoard({ rows, from, selectedId, live, fetchedLabel, weights, open, onToggle, onSelect, onMove, onReplan, onWeights }: Props) {
+export function DepartureBoard({ rows, from, selectedId, live, fareNote, weights, open, onToggle, onSelect, onMove, onReplan, onWeights }: Props) {
   const [tuning, setTuning] = useState(false);
   const tuneId = useId();
   const trips = rows.filter((r) => r.city).length;
@@ -192,7 +193,7 @@ export function DepartureBoard({ rows, from, selectedId, live, fetchedLabel, wei
         <footer className="dep-foot">
           <p className="dep-note">
             {onMove && rows.some(canDrag) ? "Drag a trip onto another weekend to move it. " : ""}
-            {`Cheapest round trip seen on Aviasales, ${fetchedLabel}. Green is a good deal for that day of the week. Sample data.`}
+            {fareNote}
           </p>
         </footer>
       </div>

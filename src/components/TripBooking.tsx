@@ -302,7 +302,8 @@ function Flights({ ctx, city, w, trip, onAdd }: { ctx: PlanContext; city: City; 
   const { options } = useOptions<Parameters<(typeof sources)[number]["search"]>[0], FlightOption>(
     sources,
     { home: ctx.home, city, depart: w.start, back: w.end },
-    `${city.id}:${w.start}:${w.end}`,
+    // Search again when real fares replace the sample ones.
+    `${city.id}:${w.start}:${w.end}:${ctx.fareSource}:${ctx.faresSeen}`,
   );
   const cal = options.filter((o) => o.source === "fare-cache");
   const priced = cal.filter((o) => o.price !== null);
@@ -388,7 +389,10 @@ function Flights({ ctx, city, w, trip, onAdd }: { ctx: PlanContext; city: City; 
               <span className="sr-only"> (opens in a new tab)</span>
             </a>
           )}
-          <p className="panel-note">Seen on Aviasales {fetchedLabel(deal.quote.fetchedAt)}. Sample data. Fares move, so check the price on the next page before you pay.</p>
+          <p className="panel-note">
+            Seen on Aviasales {fetchedLabel(deal.quote.fetchedAt)}.{ctx.fareSource === "sample" ? " Sample data." : ""} Fares move, so check the price on the next page before you
+            pay.
+          </p>
         </div>
       )}
       {!f && !deal && <p className="empty">No fare seen for this route yet. The links below search live.</p>}
