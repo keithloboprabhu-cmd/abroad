@@ -3,14 +3,14 @@ import { fareCacheConfig, readFares, watchFares } from "@/lib/fareCache";
 import { parseFareQuery } from "@/lib/fareQuery";
 
 /**
- * GET /api/fares?from=LON&to=ROM,PAR&start=2027-01-06&end=2027-05-10
+ * GET /api/fares?from=LON&to=ROM,PAR&w=2027-01-15_2027-01-18,2027-01-22_2027-01-24
  *
- * The cached fares for a semester's routes, read from Supabase on the server,
+ * The cached fares for a semester's routes around its free weekends, read from Supabase on the server,
  * so the browser never calls an outside service. `{ live: false }` until
  * Supabase is connected, and the app keeps its sample fares.
  *
- * Every request also notes the routes as wanted, after the response is sent,
- * so the nightly job fetches them.
+ * Every request also notes each destination on each weekend as wanted, after
+ * the response is sent, so the nightly job looks those trips up.
  */
 export async function GET(request: NextRequest) {
   const query = parseFareQuery(request.nextUrl.searchParams);

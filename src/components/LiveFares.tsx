@@ -9,17 +9,19 @@ import { useSemester } from "@/lib/store";
 
 /**
  * Keeps real fares in step with the semester: whenever the home city, the
- * dates or the wishlist change, asks the app's own /api/fares again. Renders
+ * free weekends or the wishlist change, asks the app's own /api/fares again. Renders
  * nothing. If the server has no fare cache yet, the plan keeps its sample fares.
  */
 export function LiveFares() {
   // Today is read in the effect, not during render, so prerendering stays deterministic.
   const query = useSemester((s) => {
     const q = fareQueryFor(s, "");
-    return q ? `${q.origin}|${q.end}|${fareQueryString(q)}` : null;
+    const last = q?.windows.reduce((m, w) => (w.end > m ? w.end : m), "") ?? "";
+    return q ? `${q.origin}|${last}|${fareQueryString(q)}` : null;
   });
 
   useEffect(() => {
+    // Nothing to ask once every weekend is over.
     if (!query || query.split("|")[1] < todayISO()) {
       useLiveFares.getState().clear();
       return;

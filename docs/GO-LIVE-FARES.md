@@ -54,9 +54,12 @@ supabase link --project-ref YOUR_PROJECT_REF
 supabase db push
 ```
 
-`db push` creates the tables from `supabase/migrations/`. Next, make a cron
-secret and save it in your password manager; GitHub needs the same value in
-step 4:
+`db push` creates the tables from `supabase/migrations/`.
+
+If `supabase/.env.secrets` already exists with your token and a generated
+`CRON_SECRET`, copy the cron secret into your password manager (GitHub needs
+it in step 4) and skip to `supabase secrets set` below. Otherwise, make a
+cron secret and save it in your password manager:
 
 ```bash
 openssl rand -hex 32
@@ -98,49 +101,47 @@ It runs on its own at 03:17 UTC every night after that.
 
 ## 5. How it fits together (built)
 
-- **Which routes.** When someone plans, the app asks its own `/api/fares` for
-  home to every wishlist and trip city over the semester. The server checks
-  the cities against the app's list, reads `fare_cache`, and notes the routes
-  in `fare_watch`. The nightly job fetches what is in `fare_queue`: routes
-  wanted in the last 30 days, stalest first. A new wishlist city gets its fares
-  the night after it is added.
+- **Which trips.** When someone plans, the app asks its own `/api/fares` for
+  home to every wishlist and trip city, on each free weekend's exact dates.
+  The server checks the cities against the app's list, reads `fare_cache`, and
+  notes each trip in `fare_watch`.
+- **What the job asks for.** The Travelpayouts cache only holds prices people
+  have searched lately. In a test on Dec 11, 2026 (London to Rome), its
+  calendar endpoint gave one cheapest trip per day of any length, 1 to 15
+  nights, and ignored `trip_duration`. Asking for a weekend's exact dates
+  gave 30 fares for a weekend five weeks out, and none for weekends three or
+  four months out. So the job looks up each weekend by its exact dates, only
+  in the next 10 weeks: nightly for the next three, every three days after
+  that. It also asks the calendar once per route and month, for the "leaving
+  a day earlier is cheaper" comparison. A fare not seen again for a week is
+  dropped.
 - **What the app shows.** Until `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`
   are set, `/api/fares` says so and the app keeps its sample fares, labelled
-  "Sample data". Once they are set, every fare comes from the cache. A route
-  the job has not fetched yet shows no fare rather than a sample one, so real
-  and made-up prices never mix. The demo always uses sample fares.
-- **Only fares for trips your length.** The API keeps the cheapest round trip
-  per departure day, which can be a two-week trip. A fare counts for a weekend
-  only when its trip is within a day of the weekend's length, and "usual" is
-  worked out the same way, so a cheap fortnight never shows up as a weekend
-  price or a good deal.
+  "Sample data". Once they are set, every fare is real, and a fare counts for
+  a weekend only when its trip is within a day of the weekend's length. A
+  weekend with nothing cached shows "no fare seen yet", never a sample price.
+  Far-off weekends fill in as they get closer. The demo always uses sample
+  fares.
 - **Sized to the limits.** The free plan stops an Edge Function after 150
-  seconds. Each call stops taking routes after 110 seconds, makes about three
-  requests a second (Travelpayouts allows 300 a minute on this endpoint), and
-  reports how many routes are left. The workflow calls it up to 8 times a
-  night; a failed call is logged and the next one carries on.
+  seconds; Travelpayouts allows 300 requests a minute (its `X-Rate-Limit`
+  header says so). Each call stops taking weekends after 110 seconds, makes
+  about three requests a second, and reports how many are left. The workflow
+  calls it up to 8 times a night; a failed call is logged and the next one
+  carries on.
 - **Anyone can add to the queue.** `/api/fares` is public, so anyone could ask
-  for routes nobody plans. It only accepts the app's own cities, costs nothing,
-  and routes drop out after 30 days, so the worst case is real routes waiting
-  a night longer. Worth revisiting once sign-in exists.
+  for trips nobody plans. It only accepts the app's own cities, costs nothing,
+  and trips drop out after 30 days, so the worst case is real trips waiting a
+  night longer. Worth revisiting once sign-in exists.
 
-**Not yet checked against the real API.** Everything above was tested against
-a stand-in for Supabase, never Travelpayouts itself. On the first real run,
-look at the workflow log for:
-
-1. **Trip lengths.** How many weekends get a fare. If the calendar endpoint
-   mostly returns long trips, most weekends will show no fare, and the job
-   should ask for the trip length instead. A `trip_duration` parameter and the
-   `v3/prices_for_dates` endpoint (exact dates) are the likely options; neither
-   is confirmed yet.
-2. **The CPU limit.** Besides the 150 seconds, Supabase allows 2 seconds of CPU
-   time per request. A call that fails with a limit error means the job should
-   take fewer routes per call.
-3. **Capacity.** About 330 requests a call and 8 calls a night suggests
-   roughly 500 routes, or 50 students with ten cities each. That is an
-   estimate from the limits, not a measurement.
+**Tested so far.** The job was run against the real Travelpayouts API with a
+stand-in for Supabase: for the demo's 21 weekend trips in the next 10 weeks it
+made 35 requests in 8 seconds and found an exact fare for 5 of them. The app
+then showed those fares with a stand-in Supabase. Not yet tested: the real
+Supabase project, the Edge Function's 2-second CPU limit per request, and how
+far the 8 calls a night stretch (roughly 2,500 requests, an estimate).
 
 To check it after step 4, open a semester of your own (not the demo) on the
 live site. The departures board note should read "Cheapest round trip seen on
 Aviasales" with no "Sample data", or "Fares for your cities arrive after
-tonight's update" before the first run.
+tonight's update" before the first run. Expect some weekends to show no fare:
+that is the cache being honest about what people have searched.

@@ -6,7 +6,7 @@
  * Needs SUPABASE_URL (or NEXT_PUBLIC_SUPABASE_URL) and SUPABASE_SERVICE_ROLE_KEY.
  * Without them the app stays on sample fares.
  */
-import type { FareQuery } from "./fareQuery";
+import { readRange, type FareQuery } from "./fareQuery";
 import type { FareQuote } from "./model";
 
 export interface FareCacheConfig {
@@ -38,17 +38,18 @@ interface FareRow {
 const PAGE = 1000;
 const MAX_PAGES = 20;
 
-/** Every cached fare on the query's routes and dates, oldest departure first. */
+/** Every cached fare on the query's routes leaving around its weekends. */
 export async function readFares(cfg: FareCacheConfig, q: FareQuery, fetcher: typeof fetch = fetch): Promise<FareQuote[]> {
-  if (q.destinations.length === 0) return [];
+  const range = readRange(q);
+  if (q.destinations.length === 0 || !range) return [];
   const params = new URLSearchParams({
     select: "origin,destination,depart_date,return_date,price,currency,fetched_at",
     origin: `eq.${q.origin}`,
     destination: `in.(${q.destinations.join(",")})`,
     order: "destination,depart_date,return_date",
   });
-  params.append("depart_date", `gte.${q.start}`);
-  params.append("depart_date", `lte.${q.end}`);
+  params.append("depart_date", `gte.${range.from}`);
+  params.append("depart_date", `lte.${range.to}`);
 
   const out: FareQuote[] = [];
   for (let page = 0; page < MAX_PAGES; page++) {
@@ -69,13 +70,13 @@ export async function readFares(cfg: FareCacheConfig, q: FareQuery, fetcher: typ
   return out;
 }
 
-/** Tells the nightly job these routes are wanted. */
+/** Tells the nightly job these trips are wanted: every destination on every weekend. */
 export async function watchFares(cfg: FareCacheConfig, q: FareQuery, fetcher: typeof fetch = fetch): Promise<void> {
-  if (q.destinations.length === 0) return;
+  if (q.destinations.length === 0 || q.windows.length === 0) return;
   const res = await fetcher(`${cfg.url}/rest/v1/rpc/watch_fares`, {
     method: "POST",
     headers: { ...headers(cfg), "Content-Type": "application/json" },
-    body: JSON.stringify({ p_origin: q.origin, p_destinations: q.destinations, p_from: q.start, p_to: q.end }),
+    body: JSON.stringify({ p_origin: q.origin, p_destinations: q.destinations, p_departs: q.windows.map((w) => w.start), p_returns: q.windows.map((w) => w.end) }),
     cache: "no-store",
   });
   if (!res.ok) throw new Error(`watch_fares failed: HTTP ${res.status}`);
