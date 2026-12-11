@@ -33,8 +33,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         {children}
         <OfflineSupport />
-        {/* TEMPORARY: Travelpayouts Drive, only long enough to verify the site. Remove right after. */}
-        <script async src="https://tp-em.com/NjE1MDU3.js?t=615057" data-cmp-ab="2" />
       </body>
     </html>
   );
