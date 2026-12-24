@@ -17,8 +17,11 @@ export function useAppReady(): boolean {
     void useTheme.persist.rehydrate();
   }, []);
 
+  // Only once the saved theme is read: before that the store still holds the day default,
+  // and applying it would undo the theme the page opened with.
   useEffect(() => {
-    document.documentElement.dataset.theme = theme;
+    if (!useTheme.persist.hasHydrated()) return;
+    document.documentElement.dataset.theme = useTheme.getState().theme;
   }, [theme]);
 
   return hydrated;

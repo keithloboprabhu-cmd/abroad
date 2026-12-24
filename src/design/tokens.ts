@@ -24,6 +24,8 @@ export const surface = {
     flapSeam: "rgba(8, 12, 24, 0.55)",
     boardLine: "#86A8FF",
     boardBooked: "#FF6A5C",
+    /** Blue as text or a focus ring on this theme's surfaces: airmail blue by day, a lighter blue at night. */
+    accentText: "#1F4FD1",
   },
   night: {
     paper: "#0D1630",
@@ -38,6 +40,7 @@ export const surface = {
     flapSeam: "rgba(0, 0, 0, 0.6)",
     boardLine: "#86A8FF",
     boardBooked: "#FF6A5C",
+    accentText: "#86A8FF",
   },
 } as const;
 

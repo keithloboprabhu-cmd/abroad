@@ -228,7 +228,7 @@ function PickPlaces({ plan, city, w, onNext }: { plan: TripPlan; city: City; w: 
           <p className="panel-note">
             {places.length === 0 && placesState.status !== "loading"
               ? `${city.name}'s places are not on the map yet. Add your own: tap Add your own place, then the map.`
-              : "The most popular places come first. Tap + in the list or a place on the map. Not listed? Add your own place. Abroad! works out the days next."}
+              : "Most popular first. Tap + in the list or a place on the map; Abroad! works out the days next."}
           </p>
         </div>
         <div className="plan-actions">
@@ -369,6 +369,17 @@ function PickPlaces({ plan, city, w, onNext }: { plan: TripPlan; city: City; w: 
           {placesState.source === "osm" && <p className="panel-note plan-credit">Places located with OpenStreetMap and Wikidata. Times on site are typical, not fixed.</p>}
         </aside>
       </div>
+      {/* Phones: the way on stays in reach while you scroll the list. */}
+      {chosen.size > 0 && (
+        <div className="pick-next">
+          <span>
+            <strong className="mono">{chosen.size}</strong> picked
+          </span>
+          <button type="button" className="btn btn-primary btn-small" onClick={onNext} disabled={placesState.status === "loading"}>
+            Build my itinerary
+          </button>
+        </div>
+      )}
     </section>
   );
 }
@@ -387,8 +398,9 @@ function BuildDays({ plan, city, w, trip, onPickMore, onDone }: { plan: TripPlan
     {
       slot: "picks",
       title: "To place",
-      sub: picks.length ? "Drag onto a day" : "All placed",
+      sub: picks.length ? "Drag onto a day" : stops.length ? "All placed" : "Nothing picked yet",
       cards: picks.map((id) => ({ id, place: byId.get(id)! })),
+      empty: stops.length ? undefined : "Tap Suggest a plan above, or pick places first.",
     },
     ...schedule.map((d): BoardColumn => {
       const run = stops.filter((s) => s.day === d.day).sort((a, b) => a.order - b.order);
@@ -434,10 +446,10 @@ function BuildDays({ plan, city, w, trip, onPickMore, onDone }: { plan: TripPlan
           </h2>
           <p className="panel-note">
             {nothing
-              ? `Nothing picked yet. Pick places first, or let Abroad! suggest the best of ${city.name} for your ${days} days.`
+              ? `Pick places first, or let Abroad! suggest the best of ${city.name} for ${days} days.`
               : picks.length
-                ? `${picks.length} still to place. Drag them onto a day, or tap Plan it for me and change what you like.`
-                : `${stops.length} ${stops.length === 1 ? "stop" : "stops"} over ${days} days, about ${walk.toFixed(1)} km on foot, in the order that walks least. Drag any card to move it, or open its menu to remove it.`}
+                ? `${picks.length} still to place. Drag them onto a day, or tap Plan it for me.`
+                : `${stops.length} ${stops.length === 1 ? "stop" : "stops"} over ${days} days, about ${walk.toFixed(1)} km on foot. Drag a card to move it.`}
           </p>
         </div>
         <div className="plan-actions">
@@ -561,7 +573,7 @@ function BuildDays({ plan, city, w, trip, onPickMore, onDone }: { plan: TripPlan
           }
         />
       </div>
-      {stops.length > 0 && <StepNext note="Change anything any time; the times update as you go." label="Next: before you go" onNext={onDone} />}
+      {stops.length > 0 && <StepNext note="" label="Next: before you go" onNext={onDone} />}
     </section>
   );
 }

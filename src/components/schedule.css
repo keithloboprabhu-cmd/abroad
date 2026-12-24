@@ -15,8 +15,7 @@
 .page-body {
   max-width: 1080px;
   margin: 0 auto;
-  padding: 4px max(14px, env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom))
-    max(14px, env(safe-area-inset-left));
+  padding: 4px max(14px, env(safe-area-inset-right)) max(40px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
 }
 
 .page-head {
@@ -37,6 +36,8 @@
 
 .panel {
   display: grid;
+  /* One column that can't grow past the panel, whatever the widest thing inside wants. */
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
   padding: 18px;
   box-shadow: var(--shadow-card);
@@ -92,16 +93,104 @@
   }
 }
 
-/* The timetable's tags sit beside the calendar and stay in view as it scrolls.
-   On phones they pair up, so the calendar starts sooner. */
+/* The timetable: compact tags beside the calendar, which is the main thing here.
+   On phones they pair up above it, so the calendar starts sooner. */
+.schedule-side {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.side-title {
+  margin: 0 4px;
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+}
+
 .schedule-tags {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
+  gap: 8px;
 }
+
+.schedule-tags > li:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.schedule-tags .lt {
+  min-height: 0;
+  gap: 2px;
+  padding: 10px 12px 10px 14px;
+  border-left-width: 6px;
+}
+
+.schedule-tags .lt-eyelet {
+  top: 10px;
+  right: 10px;
+  width: 10px;
+  height: 10px;
+  border-width: 2px;
+}
+
+.schedule-tags .lt-label {
+  font-size: var(--fs-xs);
+}
+
+.schedule-tags .lt-answer {
+  font-size: var(--fs-md);
+}
+
+.schedule-tags .lt-sub {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: var(--fs-xs);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+/* A next step on the calendar: long weekends the timetable leaves free. */
+.callout {
+  display: grid;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--sunflower) 22%, var(--raised));
+  box-shadow: inset 4px 0 0 var(--sunflower);
+}
+
+.callout p {
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.35;
+}
+
+.callout p span {
+  color: var(--ink-soft);
+}
+
+.callout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 @media (min-width: 900px) {
+  /* (Two classes: only the schedule's own grid, not the others that share the base.) */
+  .schedule-grid.timetable-grid {
+    grid-template-columns: minmax(240px, 1fr) minmax(0, 2.2fr);
+  }
+
+  .schedule-side {
+    position: sticky;
+    top: 92px;
+  }
+
   .schedule-tags {
     grid-template-columns: 1fr;
-    position: sticky;
-    top: 84px;
+  }
+
+  .callout {
+    grid-template-columns: 1fr auto;
+    align-items: center;
   }
 }

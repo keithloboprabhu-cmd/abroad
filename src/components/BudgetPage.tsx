@@ -49,7 +49,8 @@ function RemoveIcon() {
  */
 function BurnChart({ points, start, end, today, total, currency }: { points: BurnPoint[]; start: ISODate; end: ISODate; today: ISODate; total: number; currency: string }) {
   const wrap = useRef<HTMLDivElement>(null);
-  const [width, setWidth] = useState(560);
+  // Starts narrow, so the chart can never be what makes its container wide; the observer sets the real width.
+  const [width, setWidth] = useState(280);
   const [hover, setHover] = useState<number | null>(null);
 
   useEffect(() => {
@@ -238,16 +239,38 @@ function Budget({ ctx, state }: { ctx: PlanContext; state: PlanState }) {
     setLogging(false);
   };
 
+  // How spending compares with an even pace to zero, in one line.
+  const asOf = points[points.length - 1];
+  const span = Math.max(1, diffDays(semester.start, semester.end));
+  const evenLeft = s.discretionary * (1 - Math.min(1, Math.max(0, diffDays(semester.start, asOf.date) / span)));
+  const ahead = asOf.left - evenLeft;
+  const pace =
+    ctx.today < semester.start
+      ? "Starts when the semester does."
+      : Math.abs(ahead) < 1
+        ? "Right on an even pace."
+        : ahead > 0
+          ? `${money(ahead, currency)} more left than an even pace.`
+          : `${money(-ahead, currency)} less left than an even pace.`;
+
+  // Where "yours to spend" has gone: spent, set aside for trips, and what is left.
+  const parts = [
+    { id: "spent", label: "Spent", value: s.spent, note: `${expenses.length} ${expenses.length === 1 ? "expense" : "expenses"}` },
+    { id: "trips", label: "Set aside for trips", value: s.planned, note: "planned and booked" },
+    { id: "left", label: "Left", value: Math.max(0, s.left), note: `${s.freeWindowsLeft} free ${s.freeWindowsLeft === 1 ? "weekend" : "weekends"}` },
+  ];
+  const whole = Math.max(
+    1,
+    parts.reduce((n, p) => n + p.value, 0),
+  );
+
   return (
     <main className="page">
       <TopBar clock={{ city: ctx.home.name, timeZone: ctx.home.tz }} links={LINKS} />
       <div className="page-body">
         <header className="page-head">
           <h1 className="sheet-title">Budget</h1>
-          <p className="sheet-lede">
-            What you have, what is spoken for, and what you can spend on each free weekend.
-            {state.clock && ` The demo treats ${formatLong(state.clock)} as today.`}
-          </p>
+          {state.clock && <p className="sheet-lede">The demo treats {formatLong(state.clock)} as today.</p>}
         </header>
 
         {!ctx.hasBudget ? (
@@ -275,112 +298,117 @@ function Budget({ ctx, state }: { ctx: PlanContext; state: PlanState }) {
           </section>
         ) : (
           <>
-            <dl className="tiles">
-              <div className="tile tile-hero">
-                <dt>Safe spend per weekend</dt>
-                <dd className="mono">{s.safeSpend === null ? "–" : money(s.safeSpend, currency)}</dd>
-                <p>
-                  {s.safeSpend === null
-                    ? "No free weekends left."
-                    : `${money(Math.max(0, s.left), currency)} left across ${s.freeWindowsLeft} free ${s.freeWindowsLeft === 1 ? "weekend" : "weekends"}.`}
-                </p>
-              </div>
-              <div className="tile">
-                <dt>Yours to spend</dt>
-                <dd className="mono">{money(s.discretionary, currency)}</dd>
-                <p>
-                  {money(s.total, currency)} minus {money(s.fixed, currency)} fixed
-                </p>
-                <button type="button" className="text-link tile-link" aria-haspopup="dialog" onClick={() => setEditingBudget(true)}>
+            <section className="money" aria-label="Safe to spend">
+              <dl className="money-top">
+                <div className="tile-hero">
+                  <dt>Safe to spend per weekend</dt>
+                  <dd className="mono">{s.safeSpend === null ? "–" : money(s.safeSpend, currency)}</dd>
+                  {s.safeSpend === null && <p className="money-none">No free weekends left.</p>}
+                </div>
+              </dl>
+              <div className="money-actions">
+                <button type="button" className="btn btn-primary" aria-haspopup="dialog" onClick={() => setLogging(true)}>
+                  <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                    <path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+                  </svg>
+                  Log expense
+                </button>
+                <button type="button" className="btn btn-quiet money-edit" aria-haspopup="dialog" onClick={() => setEditingBudget(true)}>
                   Change budget
                 </button>
               </div>
-              <div className="tile">
-                <dt>Spent</dt>
-                <dd className="mono">{money(s.spent, currency)}</dd>
-                <p>
-                  {expenses.length} {expenses.length === 1 ? "expense" : "expenses"} logged
-                </p>
-              </div>
-              <div className="tile">
-                <dt>Set aside for trips</dt>
-                <dd className="mono">{money(s.planned, currency)}</dd>
-                <p>Still to pay on planned and booked trips</p>
-              </div>
-            </dl>
-            {s.left < 0 && <p className="flag">You are {money(-s.left, currency)} over. Trim a planned trip or raise the budget.</p>}
 
-            <section className="sheet panel" aria-labelledby="burn-title">
-              <h2 id="burn-title" className="panel-title">
-                Money left
-              </h2>
-              <BurnChart points={points} start={semester.start} end={semester.end} today={ctx.today} total={s.discretionary} currency={currency} />
-              <p className="panel-note">Above the dashed line means you are spending slower than an even pace.</p>
+              <div className="money-split">
+                <p className="money-of">
+                  Of <strong className="mono">{money(s.discretionary, currency)}</strong> yours to spend{" "}
+                  <span>
+                    ({money(s.total, currency)} minus {money(s.fixed, currency)} fixed)
+                  </span>
+                </p>
+                <div className="money-bar" aria-hidden="true">
+                  {parts.map((p) => p.value > 0 && <i key={p.id} data-part={p.id} style={{ flexGrow: p.value / whole }} />)}
+                </div>
+                <dl className="money-key">
+                  {parts.map((p) => (
+                    <div key={p.id} data-part={p.id}>
+                      <dt>{p.label}</dt>
+                      <dd className="mono">{money(p.value, currency)}</dd>
+                      <p>{p.note}</p>
+                    </div>
+                  ))}
+                </dl>
+              </div>
             </section>
+            {s.left < 0 && <p className="flag">You are {money(-s.left, currency)} over. Trim a planned trip or raise the budget.</p>}
           </>
         )}
 
         {ctx.hasBudget && (
-          <section className="sheet panel" aria-labelledby="expenses-title">
-            <div className="panel-head">
+          <div className="budget-grid">
+            <section className="sheet panel" aria-labelledby="expenses-title">
               <h2 id="expenses-title" className="panel-title">
                 Expenses
               </h2>
-              <button type="button" className="btn btn-primary btn-small" aria-haspopup="dialog" onClick={() => setLogging(true)}>
-                <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-                  <path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-                </svg>
-                Log expense
-              </button>
-            </div>
-            {byCategory.length > 1 && (
-              <div className="chips spend-filter" role="radiogroup" aria-label="Show expenses for">
-                <button type="button" role="radio" className="chip" aria-checked={filter === "all"} onClick={() => setFilter("all")}>
-                  All <span className="mono">{money(s.spent, currency)}</span>
-                </button>
-                {byCategory.map(([id, total]) => (
-                  <button key={id} type="button" role="radio" className="chip" aria-checked={filter === id} onClick={() => setFilter(id)}>
-                    {CATEGORY_LABEL[id]} <span className="mono">{money(total, currency)}</span>
+              {byCategory.length > 1 && (
+                <div className="chips spend-filter" role="radiogroup" aria-label="Show expenses for">
+                  <button type="button" role="radio" className="chip" aria-checked={filter === "all"} onClick={() => setFilter("all")}>
+                    All <span className="mono">{money(s.spent, currency)}</span>
                   </button>
-                ))}
-              </div>
-            )}
-            {shownExpenses.length === 0 ? (
-              <p className="empty">{expenses.length === 0 ? "Nothing logged yet. Log what you pay and it replaces the estimate for that trip." : "Nothing in this group."}</p>
-            ) : (
-              <ul className="rows">
-                {shownExpenses.slice(0, showAll ? undefined : 5).map((e) => (
-                  <li className="row" key={e.id}>
-                    <div className="row-main">
-                      <div className="row-title">{e.note || CATEGORY_LABEL[e.category]}</div>
-                      <div className="row-sub">
-                        <span className="mono">{formatShort(e.date)}</span>, {CATEGORY_LABEL[e.category]}
-                        {e.windowId && tripLabel[e.windowId] ? `, ${tripLabel[e.windowId]}` : ""}
-                      </div>
-                    </div>
-                    <div className="band-prices mono">
-                      <span>{money(e.amount, e.currency)}</span>
-                      {e.currency !== currency && <span>{money(convert(e.amount, e.currency, currency, RATES), currency)}</span>}
-                    </div>
-                    <button
-                      type="button"
-                      className="icon-btn"
-                      onClick={() => store.removeExpense(e.id)}
-                      aria-label={`Remove ${e.note || CATEGORY_LABEL[e.category]}, ${money(e.amount, e.currency)}`}
-                    >
-                      <RemoveIcon />
+                  {byCategory.map(([id, total]) => (
+                    <button key={id} type="button" role="radio" className="chip" aria-checked={filter === id} onClick={() => setFilter(id)}>
+                      {CATEGORY_LABEL[id]} <span className="mono">{money(total, currency)}</span>
                     </button>
-                  </li>
-                ))}
-              </ul>
-            )}
-            {shownExpenses.length > 5 && (
-              <button type="button" className="text-link" aria-expanded={showAll} onClick={() => setShowAll((v) => !v)}>
-                {showAll ? "Show fewer" : `Show all ${shownExpenses.length} expenses`}
-              </button>
-            )}
-            <p className="panel-note">Converted at sample rates from {formatLong(ratesDate)}.</p>
-          </section>
+                  ))}
+                </div>
+              )}
+              {shownExpenses.length === 0 ? (
+                <p className="empty">{expenses.length === 0 ? "Nothing logged yet. Log what you pay and it replaces the estimate for that trip." : "Nothing in this group."}</p>
+              ) : (
+                <ul className="rows">
+                  {shownExpenses.slice(0, showAll ? undefined : 5).map((e) => (
+                    <li className="row" key={e.id}>
+                      <div className="row-main">
+                        <div className="row-title">{e.note || CATEGORY_LABEL[e.category]}</div>
+                        <div className="row-sub">
+                          <span className="mono">{formatShort(e.date)}</span>, {CATEGORY_LABEL[e.category]}
+                          {e.windowId && tripLabel[e.windowId] ? `, ${tripLabel[e.windowId]}` : ""}
+                        </div>
+                      </div>
+                      <div className="band-prices mono">
+                        <span>{money(e.amount, e.currency)}</span>
+                        {e.currency !== currency && <span>{money(convert(e.amount, e.currency, currency, RATES), currency)}</span>}
+                      </div>
+                      <button
+                        type="button"
+                        className="icon-btn"
+                        onClick={() => store.removeExpense(e.id)}
+                        aria-label={`Remove ${e.note || CATEGORY_LABEL[e.category]}, ${money(e.amount, e.currency)}`}
+                      >
+                        <RemoveIcon />
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {shownExpenses.length > 5 && (
+                <button type="button" className="text-link" aria-expanded={showAll} onClick={() => setShowAll((v) => !v)}>
+                  {showAll ? "Show fewer" : `Show all ${shownExpenses.length} expenses`}
+                </button>
+              )}
+              <p className="panel-note">Converted at sample rates from {formatLong(ratesDate)}.</p>
+            </section>
+
+            <details className="sheet panel fold pace">
+              <summary>
+                <span className="pace-sum">
+                  <span className="panel-title">Spending pace</span>
+                  <span className="fold-meta">{pace}</span>
+                </span>
+              </summary>
+              <BurnChart points={points} start={semester.start} end={semester.end} today={ctx.today} total={s.discretionary} currency={currency} />
+              <p className="panel-note">The line is money left. Above the dashed even pace means you are spending slower than you could.</p>
+            </details>
+          </div>
         )}
 
         <Sheet open={logging} onClose={() => setLogging(false)} label="Log an expense" head={<h2 className="sheet-drawer-h">Log an expense</h2>}>

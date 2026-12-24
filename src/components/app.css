@@ -72,7 +72,7 @@
 }
 
 .home-stat:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
 }
 
@@ -83,28 +83,22 @@
 }
 
 .logo-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: inherit;
   text-decoration: none;
   border-radius: var(--r-sm);
 }
 
 .logo-link:focus-visible,
-.topbar-link:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+.topbar-link:focus-visible,
+.screens-menu-link:focus-visible {
+  outline: 3px solid var(--accent-text);
   outline-offset: 4px;
 }
 
-.topbar-menu {
-  position: relative;
-}
-
-.topbar-nav {
-  display: flex;
-  gap: 6px;
-}
-
-/* (Two classes so this beats .topbar-link's own display.) */
-.topbar-menu-btn.topbar-link {
+.topbar-link {
   display: none;
   border: 0;
   cursor: pointer;
@@ -128,10 +122,6 @@
 .topbar-link[aria-current="page"] {
   background: var(--ink);
   color: var(--paper);
-}
-
-.topbar-menu-btn svg {
-  margin-left: 6px;
 }
 
 .logo {
@@ -202,7 +192,7 @@
 
 .theme-toggle:focus-visible,
 .nudge-action:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 3px;
 }
 
@@ -211,6 +201,8 @@
   inset: auto 0 0 0;
   z-index: 10;
   display: grid;
+  /* One column no wider than the screen, whatever the widest field inside wants. */
+  grid-template-columns: minmax(0, 1fr);
   gap: 8px;
   padding: 0 max(10px, env(safe-area-inset-right)) max(10px, env(safe-area-inset-bottom))
     max(10px, env(safe-area-inset-left));
@@ -358,43 +350,6 @@ a.nudge-action {
 
 }
 
-/* Below this width the screen links fold into a menu under the Menu button. */
-@media (max-width: 759px) {
-  .topbar-menu-btn.topbar-link {
-    display: inline-flex;
-  }
-
-  .topbar-menu-btn[aria-expanded="true"] {
-    background: var(--ink);
-    color: var(--paper);
-  }
-
-  .topbar-nav {
-    position: absolute;
-    top: calc(100% + 8px);
-    right: 0;
-    z-index: 30;
-    display: none;
-    flex-direction: column;
-    gap: 4px;
-    min-width: 168px;
-    padding: 8px;
-    border-radius: var(--r-md);
-    background: var(--raised);
-    box-shadow: var(--shadow-lift);
-  }
-
-  .topbar-menu[data-open="true"] .topbar-nav {
-    display: flex;
-  }
-
-  .topbar-nav .topbar-link {
-    justify-content: flex-start;
-    background: var(--paper);
-    box-shadow: none;
-  }
-}
-
 @media (min-width: 900px) {
   .logo {
     font-size: var(--fs-xl);
@@ -448,4 +403,265 @@ a.nudge-action {
 .nudge-kind[data-type="next"] i {
   background: var(--airmail-blue);
   clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+/* Screens: the bar of four plus More. In the top bar on wide screens. */
+:root {
+  --tabbar: 0px;
+}
+
+.screens {
+  display: flex;
+  gap: 6px;
+}
+
+.screens-link {
+  gap: 7px;
+}
+
+.screens-link .nav-icon {
+  display: none;
+  flex: none;
+}
+
+.topbar-link[aria-current="true"],
+.screens-more [data-here] {
+  background: color-mix(in srgb, var(--ink) 12%, var(--raised));
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+
+button.topbar-link {
+  border: 0;
+  font: inherit;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  cursor: pointer;
+}
+
+.screens-more {
+  position: relative;
+}
+
+/* An open More menu floats over the map's board and the page below the bar. */
+.topbar:has(.screens-more[data-open="true"]) {
+  z-index: 50;
+}
+
+.screens-more [aria-expanded="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.screens-chev {
+  transition: rotate var(--dur-quick) var(--ease-out);
+}
+
+.screens-more [aria-expanded="true"] .screens-chev {
+  rotate: 180deg;
+}
+
+.screens-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 30;
+  display: none;
+  min-width: 190px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  border-radius: var(--r-md);
+  background: var(--raised);
+  box-shadow: var(--shadow-lift);
+}
+
+.screens-more[data-open="true"] .screens-menu {
+  display: grid;
+  gap: 2px;
+}
+
+.screens-menu-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: var(--r-sm);
+  color: var(--ink);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+  text-decoration: none;
+}
+
+.screens-menu-link:hover {
+  background: var(--paper);
+}
+
+.screens-menu-link[aria-current="page"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Phones: the screens sit in a bar along the bottom, an icon above each label. */
+@media (max-width: 759px) {
+  :root:has(.screens) {
+    --tabbar: calc(62px + env(safe-area-inset-bottom));
+  }
+
+  .screens {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 40;
+    gap: 0;
+    padding: 4px max(6px, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(6px, env(safe-area-inset-left));
+    background: var(--raised);
+    box-shadow:
+      0 -1px 0 var(--line),
+      0 -6px 18px rgb(0 0 0 / 0.06);
+    pointer-events: auto;
+  }
+
+  .screens > .screens-link,
+  .screens-more {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .screens .screens-link {
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    width: 100%;
+    min-height: 54px;
+    padding: 4px 2px;
+    border-radius: var(--r-sm);
+    background: transparent;
+    box-shadow: none;
+    font-size: 0.75rem;
+    line-height: 1.1;
+  }
+
+  .screens .screens-link span {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .screens-link .nav-icon {
+    display: block;
+  }
+
+  .screens-chev {
+    display: none;
+  }
+
+  .screens .screens-link[aria-current="page"],
+  .screens .screens-link[aria-current="true"],
+  .screens-more [data-here],
+  .screens-more [aria-expanded="true"] {
+    background: transparent;
+    box-shadow: none;
+    color: var(--accent-text);
+  }
+
+  .screens .screens-link[aria-current="page"] .nav-icon,
+  .screens .screens-link[aria-current="true"] .nav-icon,
+  .screens-more [data-here] .nav-icon {
+    padding: 1px 12px;
+    box-sizing: content-box;
+    border-radius: var(--r-pill);
+    background: color-mix(in srgb, var(--accent-text) 18%, transparent);
+  }
+
+  .screens-menu {
+    top: auto;
+    bottom: calc(100% + 10px);
+  }
+
+  /* The map's board and every page's end sit clear of the bar. */
+  .dock {
+    padding-bottom: calc(var(--tabbar) + 10px);
+  }
+
+  /* (Two classes, so this beats each page's own padding shorthand.) */
+  .page .page-body {
+    padding-bottom: calc(var(--tabbar) + 32px);
+  }
+}
+
+/* No page to show: a wrong link, or a screen that broke. */
+.lost {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  padding: max(12px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+}
+
+.lost-body {
+  align-self: center;
+  justify-self: center;
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  max-width: 30rem;
+  padding-bottom: 12vh;
+}
+
+.lost-body .sheet-title {
+  font-size: var(--fs-xl);
+}
+
+.lost-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+@media (min-width: 900px) {
+  .lost {
+    padding: 22px 28px 28px;
+  }
+}
+
+/* Phones and tablets, board open: the board's rows are the timeline in detail, so the timeline steps
+   aside. The stack runs from the top bar's bottom edge to the tab bar, and the rows scroll in
+   whatever height that leaves. */
+@media (max-width: 899px) {
+  .dock[data-board="open"] {
+    top: calc(var(--bar-bottom, 124px) + 8px);
+    grid-template-rows: auto minmax(0, auto);
+    align-content: end;
+  }
+
+  .dock[data-board="open"] .scrub-slot {
+    display: none;
+  }
+
+  .dock[data-board="open"] .departures,
+  .dock[data-board="open"] .dep-body {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .dock[data-board="open"] .dep-body {
+    overflow-y: auto;
+  }
+
+  .dock[data-board="open"] .dep-body > * {
+    flex: none;
+  }
+
+  .dock[data-board="open"] .dep-body > .dep-rows {
+    flex: 1 1 auto;
+    min-height: 84px;
+    max-height: none;
+  }
+}
+
+/* Short phones: the footnote gives its room to the rows. */
+@media (max-width: 899px) and (max-height: 720px) {
+  .dock[data-board="open"] .dep-foot {
+    display: none;
+  }
 }

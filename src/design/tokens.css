@@ -13,6 +13,7 @@
   --flap-seam: rgba(8, 12, 24, 0.55);
   --board-line: #86A8FF;
   --board-booked: #FF6A5C;
+  --accent-text: #1F4FD1;
   --sky: #4FB4F2;
   --coral: #FF7B62;
   --sunflower: #FFC83A;
@@ -61,6 +62,7 @@
   --flap-seam: rgba(0, 0, 0, 0.6);
   --board-line: #86A8FF;
   --board-booked: #FF6A5C;
+  --accent-text: #86A8FF;
   color-scheme: dark;
 }
 
@@ -85,6 +87,7 @@
   --color-flap-seam: var(--flap-seam);
   --color-board-line: var(--board-line);
   --color-board-booked: var(--board-booked);
+  --color-accent-text: var(--accent-text);
   --color-sky: var(--sky);
   --color-coral: var(--coral);
   --color-sunflower: var(--sunflower);

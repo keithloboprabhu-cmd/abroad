@@ -130,7 +130,7 @@ function BudgetStep() {
           </select>
         </label>
       </div>
-      <p className="field-hint">Flights, beds and days out across all your weekends. A rough number is fine; Abroad! splits it across your free weekends.</p>
+      <p className="field-hint">For flights, beds and days out. A rough number is fine; Abroad! splits it across your free weekends.</p>
 
       <div className="field">
         <span id="priority-label" className="field-heading">
@@ -345,6 +345,7 @@ function Flow() {
   const sorted = useMemo(() => sortWindows(windows), [windows]);
   const selectedWindow = windows.find((w) => w.id === selectedWindowId) ?? null;
   const tripByWindow = useMemo(() => new Map(trips.map((t) => [t.windowId, t])), [trips]);
+  const openWindows = sorted.filter((w) => !tripByWindow.get(w.id) || !CITIES[tripByWindow.get(w.id)!.cityId]);
 
   const friendNames = useMemo(() => {
     const out = new Map<string, string[]>();
@@ -455,10 +456,7 @@ function Flow() {
                 <h1 id="step-title" className="sheet-title">
                   Where&rsquo;s home this semester?
                 </h1>
-                <p className="sheet-lede">
-                  Abroad! fits your weekend trips around your semester. A few minutes now: where you live, where you want to go, your timetable, friends abroad and how you like to
-                  travel. Skip anything you don&rsquo;t know yet.
-                </p>
+                <p className="sheet-lede">Abroad! plans your weekend trips around your semester. Setup takes a few minutes; skip anything you don&rsquo;t know yet.</p>
               </>
             )}
             {at === "wishlist" && (
@@ -466,7 +464,7 @@ function Flow() {
                 <h1 id="step-title" className="sheet-title">
                   Where do you want to go?
                 </h1>
-                <p className="sheet-lede">Add every city you&rsquo;d like to see. Mark the ones you can&rsquo;t miss as Must; you can change this any time.</p>
+                <p className="sheet-lede">Add every city you&rsquo;d like to see, and mark the ones you can&rsquo;t miss as Must.</p>
               </>
             )}
             {at === "timetable" && (
@@ -474,10 +472,7 @@ function Flow() {
                 <h1 id="step-title" className="sheet-title">
                   Classes, exams and breaks
                 </h1>
-                <p className="sheet-lede">
-                  Add what you know so far. Class days show which weekends can run long, trips stay clear of exams, and breaks become longer trips. Skip it if you don&rsquo;t have
-                  a timetable yet.
-                </p>
+                <p className="sheet-lede">Add what you know so far. Trips stay clear of exams, and breaks become longer trips.</p>
               </>
             )}
             {at === "weekends" && (
@@ -485,7 +480,7 @@ function Flow() {
                 <h1 id="step-title" className="sheet-title">
                   When are you free?
                 </h1>
-                <p className="sheet-lede">Every weekend starts out free. Tap any weekend you&rsquo;re busy to take it off. You can change this any time.</p>
+                <p className="sheet-lede">Every weekend starts out free. Tap any you&rsquo;re busy to take it off.</p>
               </>
             )}
             {at === "friends" && (
@@ -501,7 +496,7 @@ function Flow() {
                 <h1 id="step-title" className="sheet-title">
                   Budget and travel style
                 </h1>
-                <p className="sheet-lede">How you like to travel shapes what every trip costs and how its days run. You can change any of it later.</p>
+                <p className="sheet-lede">How you travel shapes what each trip costs. You can change any of it later.</p>
               </>
             )}
             {at === "draft" && (
@@ -510,14 +505,14 @@ function Flow() {
                   Your first draft
                 </h1>
                 <p className="sheet-lede">
-                  {trips.length} of your {windows.length} free weekends have a city. Nothing is booked; these are ideas you can change on the map.
-                  {trips.length < windows.length ? " Open weekends stay free until you add more cities." : ""}
+                  {trips.length} of your {windows.length} free weekends {trips.length === 1 ? "has" : "have"} a city. Nothing is booked; you can change any of it on the map.
                 </p>
               </>
             )}
           </div>
 
-          <div className="sheet-body">
+          {/* Keyed by step, so each one opens scrolled to its top. */}
+          <div className="sheet-body" key={at}>
             {at === "home" && (
               <form
                 id="home-form"
@@ -570,7 +565,7 @@ function Flow() {
                     Weekend preset
                   </span>
                   <p id="weekend-hint" className="field-hint">
-                    Sets the days for every free weekend at once. Tap a weekend in the calendar to change just that one.
+                    Sets every free weekend at once. Tap one in the calendar to change just that one.
                   </p>
                   <div className="chips" role="radiogroup" aria-labelledby="weekend-label" aria-describedby="weekend-hint">
                     {WEEKEND_OPTIONS.map((o) => (
@@ -653,23 +648,40 @@ function Flow() {
 
             {at === "draft" && semester && (
               <>
-                <ol className="rows" aria-label="Draft plan by weekend">
-                  {sorted.map((w) => {
-                    const t = tripByWindow.get(w.id);
-                    const c = t ? CITIES[t.cityId] : null;
-                    return (
-                      <li className="row" key={w.id} data-open={!c || undefined}>
-                        <span className="row-date mono">{formatRange(w.start, w.end)}</span>
-                        <div className="row-main">
-                          <div className="row-title">{t && c ? tripTitle(t) : "Open"}</div>
-                          <div className="row-sub">
-                            {windowDays(w)} days{t?.also?.length ? ", close enough to do in one weekend" : ""}
-                          </div>
-                        </div>
-                      </li>
-                    );
-                  })}
-                </ol>
+                {/* Weekends with a plan lead; the open ones fold into one line. */}
+                {trips.length > 0 && (
+                  <ol className="rows" aria-label="Draft plan by weekend">
+                    {sorted
+                      .filter((w) => tripByWindow.get(w.id) && CITIES[tripByWindow.get(w.id)!.cityId])
+                      .map((w) => {
+                        const t = tripByWindow.get(w.id)!;
+                        return (
+                          <li className="row" key={w.id}>
+                            <span className="row-date mono">{formatRange(w.start, w.end)}</span>
+                            <div className="row-main">
+                              <div className="row-title">{tripTitle(t)}</div>
+                              <div className="row-sub">
+                                {windowDays(w)} days{t.also?.length ? ", close enough to do in one weekend" : ""}
+                              </div>
+                            </div>
+                          </li>
+                        );
+                      })}
+                  </ol>
+                )}
+                {openWindows.length > 0 && (
+                  <details className="fold draft-open">
+                    <summary>
+                      {openWindows.length} {openWindows.length === 1 ? "weekend" : "weekends"} still open
+                      <span className="fold-meta">free until you add more cities</span>
+                    </summary>
+                    <ul className="draft-open-list mono">
+                      {openWindows.map((w) => (
+                        <li key={w.id}>{formatRange(w.start, w.end)}</li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
                 {bench.length > 0 && (
                   <section className="bench" aria-labelledby="bench-title">
                     <h2 id="bench-title" className="bench-title">
@@ -689,7 +701,7 @@ function Flow() {
                 {first ? (
                   <div className="draft-first">
                     <p className="draft-first-title">First up: {first.title.replace(/^Let's plan your trip to /, "")}</p>
-                    <p className="row-sub">{first.detail} After that come what to see and the day-by-day plan, one step at a time.</p>
+                    <p className="row-sub">{first.detail}</p>
                     <Link className="text-link" href="/">
                       Or look around the map first
                     </Link>

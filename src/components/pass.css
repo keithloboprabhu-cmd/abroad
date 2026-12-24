@@ -9,9 +9,8 @@
   display: grid;
   gap: 4px;
 }
-.pass-head .text-link {
+.pass-head .back-link {
   justify-self: start;
-  font-size: var(--fs-sm);
 }
 .pass-head .sheet-title {
   margin: 4px 0 0;
@@ -169,7 +168,7 @@
   margin: 0;
 }
 @media print {
-  .pass-head .text-link,
+  .pass-head .back-link,
   .pass .btn {
     display: none !important;
   }

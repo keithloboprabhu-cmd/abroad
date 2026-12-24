@@ -197,7 +197,7 @@ test("one trip can be planned end to end", async ({ page }) => {
   await page.getByRole("button", { name: "Change city" }).click();
   await page.locator(".picker-list").getByRole("button", { name: /^Rome/ }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Let's plan your trip to Rome");
-  await expect(page.getByText(/^Mar 12–15, 4 days\. One step at a time/)).toBeVisible();
+  await expect(page.getByText(/^Mar 12–15, 4 days\.$/)).toBeVisible();
 
   // Planning goes one step at a time: a flight, a bed, what to see, the itinerary, then tips.
   const steps = page.getByRole("navigation", { name: "Plan this trip" });
@@ -213,6 +213,8 @@ test("one trip can be planned end to end", async ({ page }) => {
   await expect(best).toContainText(/usual €\d+ for a Friday/);
   await expect(best.getByRole("link", { name: /Book on Aviasales/ })).toHaveAttribute("href", /LON1203ROM1503/);
   await expect(best).toContainText("Seen on Aviasales Nov 22");
+  // Other days and other sites wait behind one line that names the lowest fare.
+  await flights.getByText("Other days and sites").click();
   await expect(flights.getByRole("list", { name: "Cheapest fare by departure day" }).getByRole("listitem")).toHaveCount(7);
   await expect(flights.getByRole("link", { name: /Google Flights/ })).toHaveAttribute("href", /London.*Rome.*2027-03-12.*2027-03-15/);
 
@@ -336,9 +338,11 @@ test("the budget turns spending into a safe spend per weekend", async ({ page })
   expect(before).toMatch(/^\$[\d,]+$/);
 
   // Logging an expense in another currency lowers what is left.
+  // Logging sits with the safe spend, the one action the screen leads with.
   const expenses = page.getByRole("region", { name: "Expenses" });
+  const card = page.getByRole("region", { name: "Safe to spend" });
   const log = page.getByRole("dialog", { name: "Log an expense" });
-  await expenses.getByRole("button", { name: "Log expense" }).click();
+  await card.getByRole("button", { name: "Log expense" }).click();
   await log.getByLabel("Amount").fill("200");
   await log.getByLabel("Currency").selectOption("EUR");
   await log.getByRole("radio", { name: "Fun" }).click();
@@ -350,12 +354,14 @@ test("the budget turns spending into a safe spend per weekend", async ({ page })
   await expect(safe).not.toHaveText(before);
 
   // An empty amount is refused with a plain instruction.
-  await expenses.getByRole("button", { name: "Log expense" }).click();
+  await card.getByRole("button", { name: "Log expense" }).click();
   await log.getByRole("button", { name: "Log expense" }).click();
   await expect(log.getByText("Add an amount above zero.")).toBeVisible();
   await page.keyboard.press("Escape");
 
-  // The chart has a text alternative.
+  // The pace is summed up in a line; the chart, with a text alternative, opens under it.
+  await expect(page.getByText(/(more left than|less left than|Right on) an even pace\.$/)).toBeVisible();
+  await page.getByText("Spending pace").click();
   await expect(page.getByRole("img", { name: /Money left over the semester/ })).toBeVisible();
 });
 
@@ -368,7 +374,8 @@ test("the schedule suggests long weekends and flags exam clashes", async ({ page
   // Demo classes run Monday to Thursday, so free Fridays show up as suggestions.
   const windows = page.getByRole("region", { name: "Your free weekends" });
   await expect(windows.getByText("7 free")).toBeVisible();
-  await page.getByRole("button", { name: /^Long weekends 7 to add/ }).click();
+  await expect(windows.getByText("7 more long weekends fit your timetable.")).toBeVisible();
+  await windows.getByRole("button", { name: "Choose" }).click();
   const suggestions = page.getByRole("dialog", { name: "Long weekends" });
   await expect(suggestions.getByText("No Friday class").first()).toBeVisible();
   await suggestions.getByRole("button", { name: "Add", exact: true }).first().click();
@@ -428,10 +435,17 @@ test("friends appear by weekend, and nudges can be dismissed or acted on", async
   await expect(page.getByRole("list", { name: "Friends in Amsterdam then" })).toContainText("Noor is in Amsterdam then.");
 
   // Friends screen: who's where, by weekend.
+  // Friends and Stamps sit under More.
+  await page.getByRole("navigation", { name: "Screens" }).getByRole("button", { name: "More" }).click();
   await page.getByRole("navigation", { name: "Screens" }).getByRole("link", { name: "Friends" }).click();
   await expect(page.getByRole("heading", { name: "Friends", level: 1 })).toBeVisible();
   const table = page.getByRole("table");
   await expect(table.getByRole("columnheader")).toHaveText(["Weekend", "You", "Maya", "Sam", "Priya", "Leo", "Noor"]);
+  // The table needs a column per friend, so on a laptop it gets the wide side and every friend shows.
+  const where = (await page.getByRole("region", { name: /^Who.s where, by weekend/ }).boundingBox())!;
+  const list = (await page.getByRole("region", { name: "Your friends" }).boundingBox())!;
+  expect(where.width).toBeGreaterThan(list.width);
+  await expect(table.getByRole("columnheader", { name: "Noor" })).toBeInViewport({ ratio: 1 });
   const amsterdamWeekend = table.getByRole("row", { name: /Feb 19–22/ });
   await expect(amsterdamWeekend).toContainText("same city as you");
 
@@ -461,11 +475,15 @@ test("friends appear by weekend, and nudges can be dismissed or acted on", async
       .last(),
   ).toContainText("same city as you");
 
-  // On a phone the screens fold into a menu.
+  // On a phone the screens sit in a bar along the bottom; the rest open from More.
   await page.setViewportSize({ width: 390, height: 844 });
-  await expect(page.getByRole("link", { name: "Budget" })).toBeHidden();
-  await page.getByRole("button", { name: /^Menu/ }).click();
-  await page.getByRole("link", { name: "Budget" }).click();
+  const screens = page.getByRole("navigation", { name: "Screens" });
+  await expect(screens.getByRole("link", { name: "Budget" })).toBeInViewport();
+  await expect(screens.getByRole("link", { name: "Stamps" })).toBeHidden();
+  await screens.getByRole("button", { name: /^More/ }).click();
+  await screens.getByRole("link", { name: "Stamps" }).click();
+  await expect(page).toHaveURL(/\/stamps$/);
+  await screens.getByRole("link", { name: "Budget" }).click();
   await expect(page).toHaveURL(/\/budget$/);
 });
 
@@ -512,6 +530,7 @@ test("stamps, Wrapped and the home summary reflect the semester", async ({ page 
   await expect(summary.getByRole("link", { name: "4 free weekends left" })).toBeVisible();
   // No countries yet, so the summary leaves that line out; stamps are a page of their own.
   await expect(summary.getByRole("link", { name: /countries visited/ })).toHaveCount(0);
+  await page.getByRole("navigation", { name: "Screens" }).getByRole("button", { name: "More" }).click();
   await page.getByRole("navigation", { name: "Screens" }).getByRole("link", { name: "Stamps" }).click();
 
   // Stamp book: Edinburgh is earned, the rest are waiting.
@@ -521,7 +540,7 @@ test("stamps, Wrapped and the home summary reflect the semester", async ({ page 
   await expect(page.getByRole("img", { name: "Rome stamp, not earned yet" })).toBeVisible();
 
   // Wrapped: so far it is one trip; the preview counts the whole plan.
-  await page.getByRole("link", { name: "See your Wrapped" }).click();
+  await page.getByRole("link", { name: "See your semester recap" }).click();
   await expect(page.getByRole("heading", { name: "Your semester in London", level: 1 })).toBeVisible();
   const numbers = page.locator(".wrapped-numbers");
   await expect(numbers).toContainText("1trip");
@@ -591,7 +610,97 @@ test("city guides: browse, read a researched guide, and add it to the wishlist",
   await page.getByRole("group", { name: "Add Florence as" }).getByRole("button", { name: "Must" }).click();
   await expect(page.getByText(/^On your wishlist, number \d+$/)).toBeVisible();
 
+  // The tab names the guide, through its drawers, and goes back to the list's name with the list.
+  await expect(page).toHaveTitle("Florence guide | Abroad!");
+  await page.getByRole("button", { name: /^See & do/ }).click();
+  await expect(page).toHaveURL(/topic=see/);
+  await expect(page).toHaveTitle("Florence guide | Abroad!");
+  await page.keyboard.press("Escape");
+  await page.getByRole("navigation", { name: "Screens" }).getByRole("link", { name: "Cities" }).click();
+  await expect(page).toHaveURL(/\/city$/);
+  await expect(page).toHaveTitle("City guides | Abroad!");
+
   // Every city in the catalog now has a guide; an unknown id says so.
   await page.goto("/city?id=atlantis");
   await expect(page.getByText(/There is no city called/)).toBeVisible();
+});
+
+test("a wrong link lands on a page with a way back", async ({ page }) => {
+  const res = await page.goto("/no/such/page");
+  expect(res?.status()).toBe(404);
+  await expect(page.getByRole("heading", { name: "That page isn't here", level: 1 })).toBeVisible();
+  await page.getByRole("link", { name: "Browse cities" }).click();
+  await expect(page).toHaveURL(/\/city$/);
+});
+
+test.describe("on a phone", () => {
+  test.use({ viewport: { width: 375, height: 812 } });
+
+  /** How far the page can scroll sideways. Zero means everything fits the screen. */
+  const sideways = (page: Page) =>
+    page.evaluate(() => {
+      const main = document.querySelector("main")!;
+      return Math.max(main.scrollWidth - main.clientWidth, document.documentElement.scrollWidth - window.innerWidth);
+    });
+
+  test("setup and every screen fit the screen's width", async ({ page }) => {
+    // The setup card holds two date fields side by side; it must not grow past the screen.
+    await page.goto("/onboarding");
+    const card = (await page.locator(".dock .sheet").boundingBox())!;
+    expect(card.x + card.width).toBeLessThanOrEqual(375);
+    await expect(page.getByRole("button", { name: "Next" })).toBeInViewport({ ratio: 1 });
+    await page.getByRole("button", { name: "Try the demo" }).click();
+    await expect(page).toHaveURL(/\/$/);
+
+    // The open board fits under the top bar: the logo stays clear of the cards.
+    await page.getByRole("button", { name: /^Show \d+ departures$/ }).click();
+    const logo = (await page.getByRole("link", { name: "Abroad! home" }).boundingBox())!;
+    const dock = (await page.locator(".dock > *").first().boundingBox())!;
+    expect(dock.y).toBeGreaterThanOrEqual(logo.y + logo.height);
+
+    // Budget: the pace chart opens inside its panel instead of widening the page.
+    await page.getByRole("navigation", { name: "Screens" }).getByRole("link", { name: "Budget" }).click();
+    await page.getByText("Spending pace").click();
+    await expect(page.getByRole("img", { name: /Money left over the semester/ })).toBeVisible();
+    expect(await sideways(page)).toBe(0);
+
+    // Friends: the wide table scrolls inside its own box.
+    for (const path of ["/friends", "/schedule", "/city", "/stamps", "/wrapped", "/trip?w=w4&step=flight", "/trip/pass?w=w2"]) {
+      await page.goto(path);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      expect(await sideways(page), path).toBe(0);
+    }
+  });
+
+  test("night mode is on from the first paint, and the tab names the trip", async ({ page }) => {
+    await page.goto("/onboarding");
+    await page.getByRole("button", { name: "Try the demo" }).click();
+    await page.getByRole("button", { name: "Night mode" }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "night");
+
+    // The tab is named for the trip, and stays that way from step to step.
+    await page.goto("/trip?w=w4&step=flight");
+    await expect(page).toHaveTitle(/^Rome, Mar 12–15 \| Abroad!$/);
+    await page.getByRole("button", { name: "Skip for now" }).click();
+    await expect(page).toHaveURL(/step=stay$/);
+    await expect(page).toHaveTitle(/^Rome, Mar 12–15 \| Abroad!$/);
+
+    // The trip pass sends "add where you're staying" to the stay step, not the flight step.
+    // Opened directly, its links are still styled as links: shared styles don't depend on the route you came from.
+    await page.goto("/trip/pass?w=w4");
+    const addStay = page.getByRole("link", { name: /Add where you.re staying/ });
+    await expect(addStay).toHaveCSS("text-decoration-line", "underline");
+    await addStay.click();
+    await expect(page).toHaveURL(/step=stay$/);
+
+    // Every page ends clear of the bottom bar.
+    const pad = await page.locator(".page-body.trip").evaluate((el) => parseFloat(getComputedStyle(el).paddingBottom));
+    const bar = (await page.getByRole("navigation", { name: "Screens" }).boundingBox())!;
+    expect(pad).toBeGreaterThanOrEqual(bar.height + 16);
+
+    // A full load with the app's own scripts blocked: only the script in the page itself can have set the theme.
+    await page.route("**/_next/static/**/*.js", (route) => route.abort());
+    await page.goto("/schedule", { waitUntil: "commit" });
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "night");
+  });
 });

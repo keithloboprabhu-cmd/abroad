@@ -79,20 +79,6 @@ function Schedule({ semester }: { semester: Semester }) {
       answer: breaks.length === 0 ? "None yet" : `${breaks.length} ${breaks.length === 1 ? "break" : "breaks"}`,
       sub: breaks.length === 0 ? "Add one for a longer trip" : `${firstOf(breaks).name}, ${formatRange(firstOf(breaks).start, firstOf(breaks).end)}`,
     },
-    ...(classes.length > 0 || breaks.length > 0
-      ? [
-          {
-            id: "weekends",
-            label: TOPIC_LABEL.weekends,
-            icon: "when",
-            accent: "sunflower",
-            answer: suggestions.length === 0 ? "All added" : `${suggestions.length} to add`,
-            sub: suggestions[0]
-              ? `First: ${suggestions[0].reason === "Weekend" ? "" : `${suggestions[0].reason}, `}${formatWithWeekday(suggestions[0].start)} – ${formatWithWeekday(suggestions[0].end)}`
-              : "Every long weekend your timetable allows",
-          } satisfies TagDef,
-        ]
-      : []),
     ...(bench.length > 0
       ? [
           {
@@ -109,6 +95,10 @@ function Schedule({ semester }: { semester: Semester }) {
         ]
       : []),
   ];
+  // Long weekends are offered on the calendar itself; the drawer can still switch to them.
+  const canSuggest = classes.length > 0 || breaks.length > 0;
+  const topics: Topic[] = [...tags.map((t) => t.id as Topic), ...(canSuggest ? (["weekends"] as const) : [])];
+  const first = suggestions[0];
 
   return (
     <main className="page">
@@ -117,68 +107,88 @@ function Schedule({ semester }: { semester: Semester }) {
       <div className="page-body">
         <header className="page-head">
           <h1 className="sheet-title">Your schedule</h1>
-          <p className="sheet-lede">Your classes, exams and breaks decide which weekends are free. Tap a weekend on the calendar to add or remove it.</p>
+          <p className="sheet-lede">Tap a weekend on the calendar to add or remove it.</p>
         </header>
 
-        <div className="schedule-grid">
-          <div className="schedule-col">
-            <TagBoard tags={tags} onOpen={(id) => setTopic(id as Topic)} label="Your timetable" className="schedule-tags" />
-          </div>
+        <div className="schedule-grid timetable-grid">
+          <section className="schedule-side" aria-labelledby="timetable-title">
+            <h2 id="timetable-title" className="side-title">
+              Your timetable
+            </h2>
+            <TagBoard tags={tags} onOpen={(id) => setTopic(id as Topic)} label="Classes, exams and breaks" className="schedule-tags" />
+          </section>
 
-          <div className="schedule-col">
-            <section className="sheet panel" aria-labelledby="windows-title">
-              <div className="panel-head">
-                <h2 id="windows-title" className="panel-title">
-                  Your free weekends
-                </h2>
-                <span className="mono tools-count">{windows.length} free</span>
+          <section className="sheet panel" aria-labelledby="windows-title">
+            <div className="panel-head">
+              <h2 id="windows-title" className="panel-title">
+                Your free weekends
+              </h2>
+              <span className="mono tools-count">{windows.length} free</span>
+            </div>
+            {conflictIds.size > 0 && (
+              <p className="flag">{conflictIds.size === 1 ? "One weekend clashes" : `${conflictIds.size} weekends clash`} with an exam. Tap a striped weekend to fix it.</p>
+            )}
+            {canSuggest && first && (
+              <div className="callout">
+                <p>
+                  <strong>{suggestions.length === 1 ? "1 more long weekend fits" : `${suggestions.length} more long weekends fit`} your timetable.</strong>{" "}
+                  <span>
+                    First: {first.reason === "Weekend" ? "" : `${first.reason}, `}
+                    {formatWithWeekday(first.start)} – {formatWithWeekday(first.end)}
+                  </span>
+                </p>
+                <div className="callout-actions">
+                  <button type="button" className="btn btn-primary btn-small" onClick={() => suggestions.forEach(store.acceptSuggestion)}>
+                    {suggestions.length === 1 ? "Add it" : `Add all ${suggestions.length}`}
+                  </button>
+                  <button type="button" className="btn btn-quiet btn-small" aria-haspopup="dialog" onClick={() => setTopic("weekends")}>
+                    Choose
+                  </button>
+                </div>
               </div>
-              {conflictIds.size > 0 && (
-                <p className="flag">{conflictIds.size === 1 ? "One weekend clashes" : `${conflictIds.size} weekends clash`} with an exam. Tap a striped weekend to fix it.</p>
-              )}
-              {selected && (
-                <WindowEditor
-                  window={selected}
-                  semester={semester}
-                  windows={windows}
-                  events={events}
-                  onResize={(edge, delta) => store.resizeWindow(selected.id, edge, delta)}
-                  onRemove={() => {
-                    store.removeWindow(selected.id);
-                    setSelectedId(null);
-                  }}
-                />
-              )}
-              <SemesterCalendar
-                start={semester.start}
-                end={semester.end}
+            )}
+            {selected && (
+              <WindowEditor
+                window={selected}
+                semester={semester}
                 windows={windows}
                 events={events}
-                classes={classes}
-                selectedId={selectedId}
-                conflictIds={conflictIds}
-                tripNames={tripNames}
-                onDay={(day) => {
-                  store.toggleWeekend(day);
-                  const added = useSemester.getState().windows.find((w) => w.start <= day && day <= w.end);
-                  setSelectedId(added?.id ?? null);
+                onResize={(edge, delta) => store.resizeWindow(selected.id, edge, delta)}
+                onRemove={() => {
+                  store.removeWindow(selected.id);
+                  setSelectedId(null);
                 }}
-                onWindow={(id) => setSelectedId((cur) => (cur === id ? null : id))}
               />
-              {windows.length > 0 && (
-                <button type="button" className="btn btn-quiet btn-small redraft" onClick={store.replan}>
-                  Fill free weekends from my wishlist
-                </button>
-              )}
-            </section>
-          </div>
+            )}
+            <SemesterCalendar
+              start={semester.start}
+              end={semester.end}
+              windows={windows}
+              events={events}
+              classes={classes}
+              selectedId={selectedId}
+              conflictIds={conflictIds}
+              tripNames={tripNames}
+              onDay={(day) => {
+                store.toggleWeekend(day);
+                const added = useSemester.getState().windows.find((w) => w.start <= day && day <= w.end);
+                setSelectedId(added?.id ?? null);
+              }}
+              onWindow={(id) => setSelectedId((cur) => (cur === id ? null : id))}
+            />
+            {windows.length > 0 && (
+              <button type="button" className="btn btn-quiet btn-small redraft" onClick={store.replan}>
+                Re-plan trips onto these weekends
+              </button>
+            )}
+          </section>
         </div>
 
         <Sheet
           open={topic != null}
           onClose={() => setTopic(null)}
           label={topic ? TOPIC_LABEL[topic] : "Timetable"}
-          head={topic && <TopicSwitch value={topic} options={tags.map((t) => ({ id: t.id as Topic, label: TOPIC_LABEL[t.id as Topic] }))} onChange={setTopic} label="Show" />}
+          head={topic && <TopicSwitch value={topic} options={topics.map((id) => ({ id, label: TOPIC_LABEL[id] }))} onChange={setTopic} label="Show" />}
         >
           {topic === "classes" && <ClassList />}
           {topic === "exams" && <DateList semester={semester} kind="exam" />}

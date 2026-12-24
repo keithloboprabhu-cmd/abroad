@@ -131,7 +131,7 @@ export function AdminKb() {
                   </p>
                   {r.reports.length > 0 && (
                     <section>
-                      <h3>Reports from this device</h3>
+                      <h2>Reports from this device</h2>
                       <ul className="admin-reports">
                         {r.reports.map((rep) => (
                           <li key={rep.id} data-kind={rep.kind}>
@@ -146,7 +146,7 @@ export function AdminKb() {
                     </section>
                   )}
                   <section>
-                    <h3>Before it can be verified</h3>
+                    <h2>Before it can be verified</h2>
                     {r.blockers.length ? (
                       <ul className="guide-list">
                         {r.blockers.map((b) => (
@@ -159,7 +159,7 @@ export function AdminKb() {
                   </section>
                   {r.verify_before_launch.length > 0 && (
                     <section>
-                      <h3>Check before launch</h3>
+                      <h2>Check before launch</h2>
                       <ul className="guide-list">
                         {r.verify_before_launch.map((v) => (
                           <li key={v}>{v}</li>
@@ -169,7 +169,7 @@ export function AdminKb() {
                   )}
                   {r.stale.length > 0 && (
                     <section>
-                      <h3>Facts past six months</h3>
+                      <h2>Facts past six months</h2>
                       <p>{r.stale.join(", ")}</p>
                     </section>
                   )}

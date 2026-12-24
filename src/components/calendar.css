@@ -50,7 +50,7 @@ button.cal-day:hover:not([data-window]) {
 }
 
 button.cal-day:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: -3px;
   z-index: 1;
 }

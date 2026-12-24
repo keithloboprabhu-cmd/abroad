@@ -33,7 +33,7 @@
 .guide-tabs button:focus-visible,
 .guide-panels:focus-visible,
 .guide-scroll:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
 }
 
@@ -125,12 +125,6 @@
   margin: 0;
   max-width: 62ch;
   line-height: 1.5;
-}
-
-.guide-sub {
-  margin: 6px 0 0;
-  font-size: var(--fs-sm);
-  font-weight: var(--fw-heavy);
 }
 
 /* ---- Lists ---- */
@@ -348,7 +342,7 @@
 }
 
 .guide-city-add:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
 }
 
@@ -665,7 +659,7 @@
   padding: 0;
   border: 0;
   background: none;
-  color: var(--airmail-blue);
+  color: var(--accent-text);
   font: inherit;
   font-size: var(--fs-xs);
   font-weight: var(--fw-strong);
@@ -680,7 +674,7 @@
 }
 
 .gx-show:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
 }
 
@@ -962,7 +956,7 @@
 }
 
 .gx-more > summary:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
   border-radius: var(--r-md);
 }
@@ -1074,7 +1068,7 @@
 }
 .gx-report-form textarea:focus-visible {
   border-color: var(--ink);
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 1px;
 }
 .gx-report-actions {
@@ -1090,4 +1084,124 @@
 }
 .gx-report-done p {
   margin: 0;
+}
+
+/* Cities: search, or pick one region to see all of its cities. */
+.guide-filters {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.guide-filters .guide-search {
+  margin: 0;
+}
+@media (min-width: 640px) {
+  .guide-filters {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: end;
+  }
+}
+
+/* Browse: each region is a cluster of city names to scan, not paragraphs to read.
+   The tagline shows on hover; search results and the guide carry the detail. */
+.region-grid {
+  display: grid;
+  gap: 14px;
+  align-items: start;
+}
+.region-panel {
+  gap: 12px;
+}
+.city-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.city-pill {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 44px;
+  border: 2px solid var(--line);
+  border-radius: var(--r-pill);
+  background: var(--paper);
+  transition: border-color var(--dur-quick) var(--ease-out);
+}
+.city-pill:hover {
+  border-color: var(--ink);
+}
+.city-pill[data-on] {
+  border-color: var(--ink);
+  background: var(--raised);
+}
+.city-pill-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: stretch;
+  padding: 0 14px;
+  border-radius: var(--r-pill);
+  color: var(--ink);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-strong);
+  text-decoration: none;
+  /* One line where it fits; the longest names wrap on the narrowest phones. */
+  padding-block: 6px;
+  line-height: 1.2;
+}
+.city-pill:has(.city-pill-add) .city-pill-link {
+  padding-right: 4px;
+}
+.city-pill-link[data-status="stub"] {
+  color: var(--ink-soft);
+  font-weight: var(--fw-regular);
+}
+.city-pill-link:focus-visible,
+.city-pill-add:focus-visible {
+  outline: 3px solid var(--accent-text);
+  outline-offset: 2px;
+}
+.city-pill-home {
+  padding: 1px 7px;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 11px;
+}
+.city-pill-add {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin-right: 2px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.city-pill-add:hover {
+  background: var(--line);
+  color: var(--ink);
+}
+.city-pill-add[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+@media (min-width: 900px) {
+  .region-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .region-grid > :only-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .city-pill {
+    transition: none;
+  }
 }

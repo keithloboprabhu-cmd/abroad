@@ -323,6 +323,46 @@ function Flights({ ctx, city, w, trip, onAdd }: { ctx: PlanContext; city: City; 
   const aviasales = links.find((l) => l.site === "Aviasales");
   const day = WEEKDAYS_LONG[weekday(dealDepart)];
 
+  // Other departure days and other booking sites: folded away once there is a fare or a booking.
+  const extras = (
+    <>
+      {priced.length > 0 && (
+        <>
+          <h3 className="guide-sub">{f ? "Fares around your trip" : "Other days"}</h3>
+          <ol className="fare-cal" aria-label="Cheapest fare by departure day">
+            {cal.map((o) => {
+              const isMine = o.depart === w.start;
+              const isLowest = lowest?.depart === o.depart;
+              return (
+                <li key={o.depart} data-mine={isMine || undefined} data-lowest={isLowest || undefined}>
+                  <span className="fare-flag">{isLowest ? "Lowest" : isMine ? "Yours" : ""}</span>
+                  <span className="fare-bar" style={{ height: o.price !== null ? `${Math.max(12, (o.price / max) * 100)}%` : "0%" }} />
+                  <span className="fare-price mono">{o.price !== null ? `€${o.price}` : "–"}</span>
+                  <span className="fare-day">
+                    {WEEKDAYS_SHORT[weekday(o.depart)]}
+                    <span className="mono">{formatShort(o.depart).split(" ")[1]}</span>
+                  </span>
+                </li>
+              );
+            })}
+          </ol>
+          <p className="panel-note">{BAG_NOTE[prefs.bags]}</p>
+        </>
+      )}
+      <h3 className="guide-sub">{f ? "Search and book" : "Compare elsewhere"}</h3>
+      <div className="link-row">
+        {links
+          .filter((l) => f || !deal || l.site !== "Aviasales")
+          .map((l) => (
+            <a key={l.site} className="btn btn-quiet btn-small" href={l.url} target="_blank" rel="noopener noreferrer">
+              {l.site}
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+          ))}
+      </div>
+    </>
+  );
+
   return (
     <section className="sheet panel" aria-labelledby="flights-title">
       <div className="panel-head">
@@ -383,12 +423,17 @@ function Flights({ ctx, city, w, trip, onAdd }: { ctx: PlanContext; city: City; 
               {saving > 0 && better ? ` Leaving ${formatWithWeekday(better.depart)} is €${saving} cheaper.` : ""}
             </p>
           ) : null}
-          {aviasales && (
-            <a className="btn btn-primary" href={aviasales.url} target="_blank" rel="noopener noreferrer">
-              Book on Aviasales
-              <span className="sr-only"> (opens in a new tab)</span>
-            </a>
-          )}
+          <div className="deal-actions">
+            {aviasales && (
+              <a className="btn btn-primary" href={aviasales.url} target="_blank" rel="noopener noreferrer">
+                Book on Aviasales
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            )}
+            <button type="button" className="btn btn-quiet" onClick={onAdd} aria-haspopup="dialog">
+              Add your flight
+            </button>
+          </div>
           <p className="panel-note">
             Seen on Aviasales {fetchedLabel(deal.quote.fetchedAt)}.{ctx.fareSource === "sample" ? " Sample data." : ""} Fares move, so check the price on the next page before you
             pay.
@@ -396,47 +441,25 @@ function Flights({ ctx, city, w, trip, onAdd }: { ctx: PlanContext; city: City; 
         </div>
       )}
       {!f && !deal && <p className="empty">No fare seen for this route yet. The links below search live.</p>}
-      {priced.length > 0 && (
+      {f || deal ? (
+        <details className="fold trip-fold">
+          <summary>
+            {f ? "Fares and booking sites" : "Other days and sites"}
+            {lowest?.price != null && (
+              <span className="fold-meta">
+                lowest €{lowest.price}, {WEEKDAYS_SHORT[weekday(lowest.depart)]} {formatShort(lowest.depart)}
+              </span>
+            )}
+          </summary>
+          {extras}
+        </details>
+      ) : (
         <>
-          <h3 className="guide-sub">{f ? "Fares around your trip" : "Other days"}</h3>
-          <ol className="fare-cal" aria-label="Cheapest fare by departure day">
-            {cal.map((o) => {
-              const isMine = o.depart === w.start;
-              const isLowest = lowest?.depart === o.depart;
-              return (
-                <li key={o.depart} data-mine={isMine || undefined} data-lowest={isLowest || undefined}>
-                  <span className="fare-flag">{isLowest ? "Lowest" : isMine ? "Yours" : ""}</span>
-                  <span className="fare-bar" style={{ height: o.price !== null ? `${Math.max(12, (o.price / max) * 100)}%` : "0%" }} />
-                  <span className="fare-price mono">{o.price !== null ? `€${o.price}` : "–"}</span>
-                  <span className="fare-day">
-                    {WEEKDAYS_SHORT[weekday(o.depart)]}
-                    <span className="mono">{formatShort(o.depart).split(" ")[1]}</span>
-                  </span>
-                </li>
-              );
-            })}
-          </ol>
-          <p className="panel-note">{BAG_NOTE[prefs.bags]}</p>
-        </>
-      )}
-      <h3 className="guide-sub">{f ? "Search and book" : "Compare elsewhere"}</h3>
-      <div className="link-row">
-        {links
-          .filter((l) => f || !deal || l.site !== "Aviasales")
-          .map((l) => (
-            <a key={l.site} className="btn btn-quiet btn-small" href={l.url} target="_blank" rel="noopener noreferrer">
-              {l.site}
-              <span className="sr-only"> (opens in a new tab)</span>
-            </a>
-          ))}
-      </div>
-      {!f && (
-        <div className="booked-empty">
-          <p>Booked one? Save it here and your first and last days plan around its times.</p>
-          <button type="button" className="btn btn-primary btn-small" onClick={onAdd} aria-haspopup="dialog">
+          {extras}
+          <button type="button" className="btn btn-primary btn-small trip-add" onClick={onAdd} aria-haspopup="dialog">
             Add your flight
           </button>
-        </div>
+        </>
       )}
     </section>
   );
@@ -536,7 +559,7 @@ function Stay({ city, w, trip, onAdd }: { city: City; w: TravelWindow; trip: Tri
         ))}
       </div>
       <p className="panel-note">
-        Typical prices per night, not live quotes. Pick an area to price the trip. {nights} {nights === 1 ? "night" : "nights"} for this trip.
+        Typical prices per night for {nights} {nights === 1 ? "night" : "nights"}, not live quotes.
       </p>
       <h3 className="guide-sub">Search and book</h3>
       <div className="link-row">
@@ -548,12 +571,9 @@ function Stay({ city, w, trip, onAdd }: { city: City; w: TravelWindow; trip: Tri
         ))}
       </div>
       {!st && (
-        <div className="booked-empty">
-          <p>Booked a bed, or staying with someone? Save it here; your days start and end there.</p>
-          <button type="button" className="btn btn-primary btn-small" onClick={() => onAdd(null)} aria-haspopup="dialog">
-            Add where you&rsquo;re staying
-          </button>
-        </div>
+        <button type="button" className="btn btn-primary btn-small trip-add" onClick={() => onAdd(null)} aria-haspopup="dialog">
+          Add where you&rsquo;re staying
+        </button>
       )}
     </section>
   );
@@ -654,7 +674,7 @@ export function CostPanel({ ctx, city, w, trip }: { ctx: PlanContext; city: City
 export function StepNext({ note, label, onNext, quiet }: { note: string; label: string; onNext: () => void; quiet?: boolean }) {
   return (
     <div className="step-next">
-      <p>{note}</p>
+      {note && <p>{note}</p>}
       <button type="button" className={`btn ${quiet ? "btn-quiet" : "btn-primary"}`} onClick={onNext}>
         {label}
       </button>
@@ -668,12 +688,7 @@ export function FlightStep({ ctx, city, w, trip, onNext }: { ctx: PlanContext; c
   return (
     <>
       <Flights ctx={ctx} city={city} w={w} trip={trip} onAdd={() => setOpen(true)} />
-      <StepNext
-        note={trip.flight ? "Flight saved." : "Not booked yet? Carry on and come back to it."}
-        label={trip.flight ? "Next: a place to stay" : "Skip for now"}
-        quiet={!trip.flight}
-        onNext={onNext}
-      />
+      <StepNext note={trip.flight ? "Flight saved." : ""} label={trip.flight ? "Next: a place to stay" : "Skip for now"} quiet={!trip.flight} onNext={onNext} />
       <Sheet open={open} onClose={() => setOpen(false)} label="Your flight" head={<h2 className="sheet-drawer-h">Your flight</h2>}>
         <FlightForm home={ctx.home} city={city} w={w} trip={trip} onDone={() => setOpen(false)} />
       </Sheet>
@@ -687,12 +702,7 @@ export function StayStep({ city, w, trip, onNext }: { city: City; w: TravelWindo
   return (
     <>
       <Stay city={city} w={w} trip={trip} onAdd={(prefill) => setForm({ prefill })} />
-      <StepNext
-        note={trip.stay ? "Stay saved." : "Not booked yet? Carry on and come back to it."}
-        label={trip.stay ? "Next: what to see" : "Skip for now"}
-        quiet={!trip.stay}
-        onNext={onNext}
-      />
+      <StepNext note={trip.stay ? "Stay saved." : ""} label={trip.stay ? "Next: what to see" : "Skip for now"} quiet={!trip.stay} onNext={onNext} />
       <Sheet open={form !== null} onClose={() => setForm(null)} label="Where you're staying" head={<h2 className="sheet-drawer-h">Where you&rsquo;re staying</h2>}>
         <StayForm key={JSON.stringify(form?.prefill ?? null)} city={city} w={w} trip={trip} prefill={form?.prefill ?? null} onDone={() => setForm(null)} />
       </Sheet>

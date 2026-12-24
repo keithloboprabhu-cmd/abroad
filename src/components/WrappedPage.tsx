@@ -74,7 +74,7 @@ function Wrapped({ ctx, state }: { ctx: PlanContext; state: PlanState }) {
       <TopBar clock={{ city: ctx.home.name, timeZone: ctx.home.tz }} links={LINKS} />
       <div className="page-body wrapped">
         <header className="wrapped-hero">
-          <p className="wrapped-kicker">Abroad Wrapped</p>
+          <p className="wrapped-kicker">Semester recap</p>
           <h1>Your semester in {ctx.home.name}</h1>
           <div className="chips" role="radiogroup" aria-label="What to count">
             <button type="button" role="radio" className="chip" aria-checked={scope === "done"} onClick={() => setScope("done")}>

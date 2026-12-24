@@ -1,12 +1,7 @@
 /* Sticker book: your profile. Earned stickers in full color, the rest waiting. */
 
-.sticker {
-  width: 100%;
-  height: auto;
-  filter: drop-shadow(0 6px 10px rgba(23, 32, 51, 0.18));
-}
-
-.sticker-home {
+/* (Two classes, so these columns hold whichever stylesheet loads last.) */
+.panel.sticker-home {
   grid-template-columns: 120px minmax(0, 1fr);
   align-items: center;
   gap: 18px;
@@ -14,8 +9,32 @@
   margin-bottom: 22px;
 }
 
+/* The recap button sits under the name beside the stamp; on phones it takes the card's full width. */
+.sticker-home > :first-child {
+  grid-row: span 2;
+}
+
 .sticker-home .btn {
-  margin-top: 12px;
+  grid-column: 2;
+  justify-self: start;
+  margin-top: -6px;
+}
+
+@media (max-width: 480px) {
+  .panel.sticker-home {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .sticker-home > :first-child {
+    grid-row: auto;
+  }
+
+  .sticker-home .btn {
+    grid-column: 1 / -1;
+    justify-self: stretch;
+    margin-top: 0;
+  }
 }
 
 .sticker-heading {

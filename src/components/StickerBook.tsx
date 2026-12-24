@@ -66,10 +66,10 @@ export function StickerBook() {
           <div>
             <h2 className="panel-title">{ctx.home.name}</h2>
             <p className="sheet-lede">Home base this semester.</p>
-            <Link className="btn btn-primary" href="/wrapped">
-              See your Wrapped
-            </Link>
           </div>
+          <Link className="btn btn-primary" href="/wrapped">
+            See your semester recap
+          </Link>
         </section>
 
         <section aria-labelledby="earned-title">

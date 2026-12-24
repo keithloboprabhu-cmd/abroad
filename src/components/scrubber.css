@@ -123,7 +123,7 @@
 }
 
 .scrub-track:focus-visible .scrub-thumb::after {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
 }
 

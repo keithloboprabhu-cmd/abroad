@@ -2,6 +2,8 @@
 
 .plan {
   display: grid;
+  /* A column that can't grow past its container, whatever the widest control inside wants. */
+  grid-template-columns: minmax(0, 1fr);
   gap: 16px;
   padding: 18px;
 }
@@ -27,6 +29,7 @@
 
 .plan-work {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
 }
 
@@ -97,7 +100,7 @@
 }
 
 .plan-place:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 1px;
 }
 
@@ -123,8 +126,8 @@
 }
 
 .plan-add {
-  border-color: var(--airmail-blue);
-  color: var(--airmail-blue);
+  border-color: var(--accent-text);
+  color: var(--accent-text);
 }
 
 .plan-credit {
@@ -329,6 +332,7 @@
 
 .hbh {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
   padding-top: 18px;
   border-top: 2px solid var(--line);
@@ -398,6 +402,7 @@
 
 .hbh-day {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 8px;
 }
 
@@ -571,7 +576,7 @@
 }
 
 .hbh-num:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
 }
 
@@ -730,7 +735,7 @@
 }
 
 .hbh-fit:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
 }
 
@@ -815,6 +820,11 @@
   margin: 0 0 10px;
   font-size: var(--fs-xs);
   font-weight: var(--fw-strong);
+}
+
+.hbh-daytrip-pick select {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .hbh-daytrip-pick select {
@@ -967,10 +977,6 @@
   z-index: 90;
   width: min(420px, 100vw);
 }
-.sheet-drawer-h {
-  margin: 0;
-  font-size: var(--fs-lg);
-}
 .sheet-drawer .plan-list {
   overflow: visible;
   grid-template-rows: none;
@@ -1038,12 +1044,12 @@
 }
 .pick-chip:focus-visible,
 .pick-chip-x:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 1px;
   border-radius: var(--r-pill);
 }
 .plan-places > li[data-picked] .plan-place-text > span {
-  color: var(--airmail-blue);
+  color: var(--accent-text);
   font-weight: var(--fw-strong);
 }
 .icon-btn.plan-on {
@@ -1055,7 +1061,7 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  color: var(--airmail-blue);
+  color: var(--accent-text);
   font-weight: var(--fw-strong);
 }
 @media (min-width: 900px) {
@@ -1167,7 +1173,7 @@ button.board-title:hover strong {
   text-underline-offset: 3px;
 }
 button.board-title:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
 }
 .board-title strong {
   font-size: var(--fs-sm);
@@ -1235,7 +1241,7 @@ button.board-title:focus-visible {
   cursor: inherit;
 }
 .board-main:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
 }
 .board-text {
   display: grid;
@@ -1302,5 +1308,33 @@ button.board-title:focus-visible {
   .steps,
   .step-next {
     display: none !important;
+  }
+}
+
+/* What to see, on phones: the count and the way on, pinned above the tab bar while the list scrolls. */
+.pick-next {
+  display: none;
+}
+@media (max-width: 899px) {
+  .pick-next {
+    position: sticky;
+    bottom: calc(var(--tabbar) + 8px);
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 12px 0 0;
+    padding: 8px 8px 8px 16px;
+    border-radius: var(--r-pill);
+    background: var(--ink);
+    color: var(--paper);
+    box-shadow: var(--shadow-lift);
+    font-size: var(--fs-sm);
+  }
+}
+@media print {
+  .pick-next {
+    display: none;
   }
 }

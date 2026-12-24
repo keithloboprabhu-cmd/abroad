@@ -192,7 +192,7 @@ export function DepartureBoard({ rows, from, selectedId, live, fareNote, weights
 
         <footer className="dep-foot">
           <p className="dep-note">
-            {onMove && rows.some(canDrag) ? "Drag a trip onto another weekend to move it. " : ""}
+            {onMove && rows.some(canDrag) ? "Drag a trip to another weekend to move it. " : ""}
             {fareNote}
           </p>
         </footer>

@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
@@ -243,7 +243,7 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
   }, [reducedMotion]);
 
   const fareNote = ctx.faresSeen
-    ? `Cheapest round trip seen on Aviasales, ${new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(ctx.faresSeen))}. Green is a good deal for that day of the week.${ctx.fareSource === "sample" ? " Sample data." : ""}`
+    ? `Round-trip fares seen on Aviasales, ${new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(ctx.faresSeen))}. Green is a good deal for that weekday.${ctx.fareSource === "sample" ? " Sample data." : ""}`
     : "Fares for your cities arrive after tonight's update from Aviasales.";
   const spring = reducedMotion ? motionTokens.fade : motionTokens.spring.bouncy;
 
@@ -332,7 +332,8 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
         </ul>
       </TopBar>
 
-      <div ref={dock} className="dock">
+      {/* --bar-bottom: where the top bar ends, so the open board can stop there on phones. */}
+      <div ref={dock} className="dock" data-board={boardOpen || movingFrom ? "open" : undefined} style={{ "--bar-bottom": `${insets.top}px` } as CSSProperties}>
         <div className="nudge-slot" aria-live="polite">
           <AnimatePresence mode="popLayout" initial={false}>
             <motion.div
@@ -471,12 +472,12 @@ function SemesterMap({ home, ctx }: { home: City; ctx: PlanContext }) {
                 </div>
               )}
 
-              {!selectedWindow && !movingFrom && windows.length === 0 && (
+              {!selectedWindow && !movingFrom && !(showNudge && nudge) && windows.length === 0 && (
                 <Link href="/schedule" className="nudge-action">
                   Mark free weekends
                 </Link>
               )}
-              {!selectedWindow && !movingFrom && windows.length > 0 && wishlist.length === 0 && (
+              {!selectedWindow && !movingFrom && !(showNudge && nudge) && windows.length > 0 && wishlist.length === 0 && (
                 <Link href="/city" className="nudge-action">
                   Add cities
                 </Link>

@@ -26,6 +26,7 @@ import { STATUS_LABEL } from "./StatusGlyph";
 import { navFrom } from "./nav";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
+import { useDocumentTitle } from "./useDocumentTitle";
 import { usePlan } from "./usePlan";
 import "./app.css";
 import "./ui.css";
@@ -194,12 +195,12 @@ function DestinationPicker({ ctx, w, currentId, onPick }: { ctx: PlanContext; w:
 
 /** Planning a trip, in order. Tips wait until the end, once the trip is real. */
 type Step = "flight" | "stay" | PlanStep | "go";
-const STEPS: { id: Step; label: string }[] = [
-  { id: "flight", label: "Flight" },
-  { id: "stay", label: "Place to stay" },
-  { id: "pick", label: "What to see" },
-  { id: "days", label: "Itinerary" },
-  { id: "go", label: "Before you go" },
+const STEPS: { id: Step; label: string; short: string }[] = [
+  { id: "flight", label: "Flight", short: "Flight" },
+  { id: "stay", label: "Place to stay", short: "Stay" },
+  { id: "pick", label: "What to see", short: "See" },
+  { id: "days", label: "Itinerary", short: "Days" },
+  { id: "go", label: "Before you go", short: "Go" },
 ];
 const isStep = (v: string | null): v is Step => STEPS.some((s) => s.id === v);
 // Links from before the flight and stay were separate steps.
@@ -221,7 +222,7 @@ function Steps({ step, trip, days, onStep }: { step: Step; trip: Trip; days: num
     stay: trip.stay ? "Saved" : trip.lodgingId ? "Area picked" : "Not yet",
     pick: picked ? `${picked} picked` : "Nothing yet",
     days: placed ? `${placed} stops, ${days} days` : "Not started",
-    go: "Tips and your pass",
+    go: "Tips and pass",
   };
   const done: Record<Step, boolean> = { flight: Boolean(trip.flight), stay: Boolean(trip.stay), pick: picked > 0, days: placed > 0, go: false };
   return (
@@ -240,7 +241,12 @@ function Steps({ step, trip, days, onStep }: { step: Step; trip: Trip; days: num
                 )}
               </span>
               <span className="step-text">
-                <strong>{s.label}</strong>
+                <strong>
+                  <span className="step-long">{s.label}</span>
+                  <span className="step-short" aria-hidden="true">
+                    {s.short}
+                  </span>
+                </strong>
                 <span>{status[s.id]}</span>
               </span>
             </button>
@@ -317,6 +323,7 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
   const there = city ? friendsIn(city.id, w, friends, presences) : [];
   // Nothing saved yet: greet the trip as a fresh start.
   const fresh = Boolean(trip && !trip.flight && !trip.stay && trip.status === "idea");
+  useDocumentTitle(trip && city ? `${tripTitle(trip)}, ${formatRange(w.start, w.end)}` : `Where to, ${formatRange(w.start, w.end)}?`);
 
   return (
     <main className="page">
@@ -324,19 +331,20 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
       <div className="page-body trip">
         <header className="page-head trip-head">
           <div>
-            <h1 className="sheet-title">
-              {city && trip
-                ? fresh
-                  ? `Let's plan your trip to ${tripTitle(trip)}`
-                  : `${tripTitle(trip)}, ${formatRange(w.start, w.end)}`
-                : `Where to, ${formatRange(w.start, w.end)}?`}
-            </h1>
+            <Link className="back-link" href="/">
+              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+                <path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+              Your semester
+            </Link>
+            <h1 className="sheet-title">{city && trip ? (fresh ? `Let's plan your trip to ${tripTitle(trip)}` : tripTitle(trip)) : `Where to, ${formatRange(w.start, w.end)}?`}</h1>
             <p className="sheet-lede">
-              {city
-                ? `${fresh ? `${formatRange(w.start, w.end)}, ${windowDays(w)} days. ` : ""}One step at a time: a flight, a bed, what to see, then Abroad! builds your days.`
-                : `You have ${windowDays(w)} days. Pick a city to plan the trip.`}
+              {city ? `${formatRange(w.start, w.end)}, ${windowDays(w)} days.` : `You have ${windowDays(w)} days. Pick a city to plan the trip.`}
               {city && trip?.also?.length
-                ? ` ${trip.also.map((id) => CITIES[id]?.name).filter(Boolean).join(" and ")} ${trip.also.length === 1 ? "is" : "are"} close enough to fit in the same weekend; these steps plan ${city.name}.`
+                ? ` ${trip.also
+                    .map((id) => CITIES[id]?.name)
+                    .filter(Boolean)
+                    .join(" and ")} ${trip.also.length === 1 ? "fits" : "fit"} in the same weekend; these steps plan ${city.name}.`
                 : ""}
             </p>
           </div>
@@ -399,6 +407,7 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
                     Trip pass
                   </Link>
                 </div>
+                <UpNext ctx={ctx} w={w} />
                 <div className="schedule-grid logistics">
                   <div className="schedule-col">
                     <CostPanel ctx={ctx} city={city} w={w} trip={trip} />
@@ -407,7 +416,6 @@ function Planner({ ctx, w }: { ctx: PlanContext; w: TravelWindow }) {
                     <TripTips city={city} />
                   </div>
                 </div>
-                <UpNext ctx={ctx} w={w} />
               </div>
             ) : (
               <TripPlanner key={trip.id} city={city} w={w} trip={trip} step={step} onStep={goTo} onDone={() => goTo("go")} />

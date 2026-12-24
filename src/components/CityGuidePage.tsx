@@ -23,6 +23,7 @@ import { Tabs } from "./Tabs";
 import { WishlistEditor } from "./WishlistEditor";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
+import { useDocumentTitle } from "./useDocumentTitle";
 import "./app.css";
 import "./ui.css";
 import "./schedule.css";
@@ -268,7 +269,8 @@ function EntryRules({ data }: { data: GuideData }) {
       <p>{entry.summary}</p>
       <Verify of={entry} date={r.meta.last_researched} />
       {schengen && (
-        <>
+        <details className="fold">
+          <summary>Schengen stays and border checks</summary>
           <p>{schengen.rule_90_180}</p>
           <Facts
             rows={[
@@ -277,7 +279,7 @@ function EntryRules({ data }: { data: GuideData }) {
             ]}
           />
           <Verify of={schengen.etias} date={r.meta.last_researched} />
-        </>
+        </details>
       )}
       {typeof country?.uk_ireland_note === "string" && <p>{country.uk_ireland_note}</p>}
     </Panel>
@@ -290,22 +292,24 @@ function GettingIn({ data }: { data: GuideData }) {
   return (
     <>
       <Panel title="From the airport">
-        <ul className="guide-cards">
-          {r.airport_to_center.map((t, i) => (
-            <li key={i}>
-              <strong>
-                <span className="mono">{t.from_iata}</span> by {t.mode}: {t.route}
-              </strong>
-              <span>
-                {[t.to && `To ${t.to}`, t.minutes !== null && `${t.minutes} min`, t.price !== null ? price(t.price, t.currency) : "price not confirmed"]
-                  .filter(Boolean)
-                  .join(" · ")}
-              </span>
-              {t.notes && <span>{t.notes}</span>}
-              <Verify of={t} date={r.meta.last_researched} />
-            </li>
-          ))}
-        </ul>
+        <Short total={r.airport_to_center.length} limit={3} noun="ways in">
+          <ul className="guide-cards">
+            {r.airport_to_center.map((t, i) => (
+              <li key={i}>
+                <strong>
+                  <span className="mono">{t.from_iata}</span> by {t.mode}: {t.route}
+                </strong>
+                <span>
+                  {[t.to && `To ${t.to}`, t.minutes !== null && `${t.minutes} min`, t.price !== null ? price(t.price, t.currency) : "price not confirmed"]
+                    .filter(Boolean)
+                    .join(" · ")}
+                </span>
+                {t.notes && <span>{t.notes}</span>}
+                <Verify of={t} date={r.meta.last_researched} />
+              </li>
+            ))}
+          </ul>
+        </Short>
       </Panel>
       <Panel title="Airports, trains and buses">
         <Facts
@@ -1335,6 +1339,7 @@ export function TripTips({ city }: { city: City }) {
 }
 
 function Guide({ city }: { city: City }) {
+  useDocumentTitle(`${city.name} guide`);
   const state = useGuide(city.id, city.kbStatus !== "stub");
   const placesState = useCityPlaces(city);
   const [selected, setSelected] = useState<string | null>(null);
@@ -1455,7 +1460,11 @@ function wishSummary(wishlist: WishlistItem[]): string {
 }
 
 function Browse() {
+  // Same route as a single guide, so the tab would otherwise keep that guide's name.
+  useDocumentTitle("City guides");
   const [query, setQuery] = useState("");
+  // One region at a time, or every region with its first few cities.
+  const [region, setRegion] = useState<string | null>(null);
   const hits = useMemo(() => searchCities(query, KB_INDEX, { limit: 12 }).map((h) => CITIES[h.city.id]), [query]);
   const written = CITY_LIST.filter((c) => c.kbStatus !== "stub").length;
   const semester = useSemester((s) => s.semester);
@@ -1488,6 +1497,33 @@ function Browse() {
       </li>
     );
   };
+  const pill = (c: City) => {
+    const on = listed.has(c.id);
+    const isHome = c.id === home?.id;
+    return (
+      <li key={c.id} className="city-pill" data-on={on || undefined}>
+        <Link href={`/city?id=${c.id}`} className="city-pill-link" data-status={c.kbStatus} title={c.kbStatus === "stub" ? "Guide coming soon" : c.kb?.tagline}>
+          {c.name}
+          {isHome && <span className="city-pill-home">home</span>}
+        </Link>
+        {semester && !isHome && (
+          <button
+            type="button"
+            className="city-pill-add"
+            aria-pressed={on}
+            aria-label={on ? `Remove ${c.name} from your wishlist` : `Add ${c.name} to your wishlist`}
+            title={on ? "On your wishlist" : "Add to your wishlist"}
+            onClick={() => toggleWish(c.id)}
+          >
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+              <path d={on ? "m3.5 8.5 3 3 6-7" : "M8 3v10M3 8h10"} fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </button>
+        )}
+      </li>
+    );
+  };
+  const slug = (r: string) => `r-${r.toLowerCase().replace(/[^a-z]+/g, "-")}`;
   return (
     <div className="page-body guide">
       <header className="page-head">
@@ -1496,7 +1532,7 @@ function Browse() {
           {written === CITY_LIST.length
             ? `${CITY_LIST.length} study-abroad cities, each with a full guide.`
             : `${CITY_LIST.length} study-abroad cities. ${written} have a full guide so far; the rest are coming.`}{" "}
-          {semester ? "Tap + to add a city to your wishlist, or open one to read its guide." : "Open one to read its guide."}
+          {semester ? "Tap a name for its guide, + for your wishlist." : "Tap a name for its guide."}
         </p>
       </header>
       {semester && (
@@ -1513,25 +1549,43 @@ function Browse() {
           </details>
         </section>
       )}
-      <label className="field guide-search">
-        <span>Find a city</span>
-        <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Lisbon, Praha, Amalfi…" autoComplete="off" spellCheck={false} />
-      </label>
+      <div className="guide-filters">
+        <label className="field guide-search">
+          <span>Find a city</span>
+          <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Lisbon, Praha, Amalfi…" autoComplete="off" spellCheck={false} />
+        </label>
+        {!query.trim() && (
+          <label className="field">
+            <span>Region</span>
+            <select value={region ?? ""} onChange={(e) => setRegion(e.target.value || null)}>
+              <option value="">All regions</option>
+              {REGIONS.map((r) => (
+                <option key={r} value={r}>
+                  {r}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
+      </div>
       {query.trim() ? (
         <section className="sheet panel" aria-label={`Cities matching ${query.trim()}`}>
           {hits.length ? <ul className="guide-cities">{hits.map(row)}</ul> : <p className="empty">No match for &ldquo;{query.trim()}&rdquo;.</p>}
         </section>
       ) : (
-        REGIONS.map((region) => (
-          <section key={region} className="sheet panel" aria-labelledby={`r-${region}`}>
-            <h2 id={`r-${region}`} className="panel-title">
-              {region}
-            </h2>
-            <Short total={CITY_LIST.filter((c) => c.region === region).length} limit={6} noun={`cities in ${region}`}>
-              <ul className="guide-cities">{CITY_LIST.filter((c) => c.region === region).map(row)}</ul>
-            </Short>
-          </section>
-        ))
+        <div className="region-grid">
+          {(region ? [region] : REGIONS).map((r) => {
+            const inRegion = CITY_LIST.filter((c) => c.region === r);
+            return (
+              <section key={r} className="sheet panel region-panel" aria-labelledby={slug(r)}>
+                <h2 id={slug(r)} className="panel-title">
+                  {r} <span className="fold-meta">{inRegion.length}</span>
+                </h2>
+                <ul className="city-pills">{inRegion.map(pill)}</ul>
+              </section>
+            );
+          })}
+        </div>
       )}
     </div>
   );

@@ -1,7 +1,7 @@
 /* Onboarding and other tall sheets: taller dock, step pips, small tools. */
 
 .dock-tall .sheet {
-  max-height: min(62dvh, 620px);
+  max-height: min(70dvh, 620px);
 }
 
 .steps {
@@ -38,19 +38,6 @@
 
 .steps span {
   margin-left: 6px;
-}
-
-.rank {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 28px;
-  height: 28px;
-  border-radius: var(--r-pill);
-  background: var(--ink);
-  color: var(--paper);
-  font-size: var(--fs-xs);
-  font-weight: var(--fw-strong);
 }
 
 .row-date {
@@ -130,8 +117,7 @@
   margin: 12px 0 6px;
 }
 
-.draft-next a,
-.text-link {
+.draft-next a {
   color: var(--ink);
   font-weight: var(--fw-strong);
   text-decoration: underline;
@@ -228,4 +214,27 @@
 .draft-first .text-link {
   justify-self: start;
   margin-top: 4px;
+}
+
+/* The draft: weekends with no city yet, folded into one line. */
+.draft-open {
+  margin-top: 10px;
+}
+.draft-open > summary {
+  flex-wrap: wrap;
+}
+.draft-open-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-xs);
+}
+.draft-open-list li {
+  padding: 4px 10px;
+  border-radius: var(--r-pill);
+  background: var(--paper);
+  color: var(--ink-soft);
 }

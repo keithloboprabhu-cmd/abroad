@@ -35,6 +35,8 @@ export interface BoardColumn {
   onOpen?: () => void;
   /** Days spent out of town take no cards. */
   locked?: string;
+  /** What an empty column says, in place of the default. */
+  empty?: string;
 }
 
 interface Drag {
@@ -312,7 +314,7 @@ export function DayBoard({
                       </li>
                     ),
                   )}
-                  {rows.length === 0 && <li className="board-empty">{col.slot === "picks" ? "Everything you picked is on a day." : "Drag places here."}</li>}
+                  {rows.length === 0 && <li className="board-empty">{col.empty ?? (col.slot === "picks" ? "Everything you picked is on a day." : "Drag places here.")}</li>}
                 </ol>
               )}
             </section>

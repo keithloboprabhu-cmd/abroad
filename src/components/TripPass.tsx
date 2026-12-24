@@ -21,6 +21,7 @@ import { useSemester } from "@/lib/store";
 import { navFrom } from "./nav";
 import { TopBar } from "./TopBar";
 import { useAppReady } from "./useAppReady";
+import { useDocumentTitle } from "./useDocumentTitle";
 import { usePlan } from "./usePlan";
 import { useTripPlan } from "./useTripPlan";
 import { dayAccent } from "./map/glyphs";
@@ -115,11 +116,15 @@ function Pass({ city, w, trip, today }: { city: City; w: TravelWindow; trip: Tri
   const area = plan.byId.get(trip.baseId ?? "");
   const editLink = (step: string) => `/trip?w=${w.id}&step=${step}`;
   const until = diffDays(today, w.start);
+  useDocumentTitle(`${city.name} trip pass`);
 
   return (
     <div className="pass">
       <header className="pass-head">
-        <Link className="text-link" href={editLink("days")}>
+        <Link className="back-link" href={editLink("days")}>
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+            <path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
           Edit trip
         </Link>
         <h1 className="sheet-title">{city.name}</h1>
@@ -131,7 +136,7 @@ function Pass({ city, w, trip, today }: { city: City; w: TravelWindow; trip: Tri
               Day {dayNow} of {plan.days}
             </strong>
           ) : until > 0 ? (
-            ` In ${until} ${until === 1 ? "day" : "days"}`
+            `, in ${until} ${until === 1 ? "day" : "days"}`
           ) : (
             ""
           )}
@@ -156,7 +161,7 @@ function Pass({ city, w, trip, today }: { city: City; w: TravelWindow; trip: Tri
         ) : (
           <p className="pass-empty">
             No flight saved.{" "}
-            <Link className="text-link" href={editLink("book")}>
+            <Link className="text-link" href={editLink("flight")}>
               Add your flight
             </Link>
           </p>
@@ -212,7 +217,7 @@ function Pass({ city, w, trip, today }: { city: City; w: TravelWindow; trip: Tri
         ) : (
           <p className="pass-empty">
             No stay saved.{" "}
-            <Link className="text-link" href={editLink("book")}>
+            <Link className="text-link" href={editLink("stay")}>
               Add where you&rsquo;re staying
             </Link>
           </p>

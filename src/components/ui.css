@@ -85,7 +85,7 @@
 .btn:focus-visible,
 .chip:focus-visible,
 .icon-btn:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
 }
 
@@ -167,6 +167,8 @@
 .field input,
 .field select {
   width: 100%;
+  /* Date and number fields have a wide built-in minimum; let them shrink with their column. */
+  min-width: 0;
   min-height: 48px;
   padding: 0 14px;
   border: 2px solid var(--line);
@@ -194,14 +196,18 @@
 .field input:focus-visible,
 .field select:focus-visible {
   border-color: var(--ink);
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 1px;
 }
 
 .field-row {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 10px;
+}
+
+.field-row > .field {
+  min-width: 0;
 }
 
 /* Errors say what to do next; the icon keeps them from relying on color. */
@@ -405,7 +411,7 @@
   color: var(--ink);
 }
 .tabs-tab:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
   border-radius: var(--r-sm);
 }
@@ -556,7 +562,7 @@
   transform: translateY(0);
 }
 .lt:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 3px;
 }
 /* The punched hole a tag hangs from. */
@@ -750,7 +756,7 @@
   border-color: var(--line);
 }
 .topic-switch select:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
 }
 .topic-switch svg {
@@ -876,7 +882,7 @@
   opacity: 0.8;
 }
 .day-strip-day:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
 }
 .day-strip-flag {
@@ -904,4 +910,103 @@
 }
 [data-accent="sunflower"] {
   --day: var(--sunflower);
+}
+
+/* A way back up from a page that lives inside another: a trip, its pass, a city guide. */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  margin: -8px 0 -4px;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+  text-decoration: none;
+}
+.back-link:hover {
+  color: var(--ink);
+}
+.back-link:focus-visible {
+  outline: 3px solid var(--accent-text);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---- Shared pieces used on several screens. They live here so a page opened directly has them,
+   whichever other stylesheets it loads. ---- */
+
+.text-link {
+  color: var(--ink);
+  font-weight: var(--fw-strong);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.panel-note {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-xs);
+  line-height: 1.35;
+}
+
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.guide-sub {
+  margin: 6px 0 0;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-heavy);
+}
+
+.sheet-drawer-h {
+  margin: 0;
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-heavy);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.rank {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-strong);
+}
+
+.sticker {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 6px 10px rgba(23, 32, 51, 0.18));
+}
+
+button.text-link {
+  padding-inline: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-weight: var(--fw-strong);
+  cursor: pointer;
+}
+
+/* A taller tap area without moving the text around it. */
+.text-link {
+  padding-block: 10px;
+  margin-block: -10px;
+}
+
+.text-link:focus-visible {
+  outline: 3px solid var(--accent-text);
+  outline-offset: 2px;
+  border-radius: 4px;
 }

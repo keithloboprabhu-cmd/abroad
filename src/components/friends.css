@@ -53,13 +53,15 @@
 /* ---- Who's where ---- */
 
 .where-scroll {
+  /* Anchors the hidden screen-reader text in its cells, so it scrolls with the table instead of widening the page. */
+  position: relative;
   overflow-x: auto;
   margin: 0 -18px;
   padding: 0 18px;
 }
 
 .where-scroll:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: -3px;
 }
 
@@ -142,8 +144,9 @@
 }
 
 @media (min-width: 900px) {
-  .friends-grid {
-    grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  /* The table needs a column per friend, so it gets the wide side. */
+  .schedule-grid.friends-grid {
+    grid-template-columns: minmax(0, 1fr) 300px;
   }
 }
 
@@ -196,7 +199,7 @@
 }
 
 .link-btn:focus-visible {
-  outline: 3px solid var(--airmail-blue);
+  outline: 3px solid var(--accent-text);
   outline-offset: 2px;
 }
 

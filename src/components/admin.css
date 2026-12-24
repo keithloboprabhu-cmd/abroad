@@ -31,7 +31,7 @@
   display: grid;
   gap: 14px;
 }
-.admin-detail h3 {
+.admin-detail h2 {
   margin: 0 0 4px;
   font-size: var(--fs-sm);
 }
